@@ -327,6 +327,30 @@ def cabecera(d):
 PIE = "\n<!-- generado:inicio -->\n<!-- generado:fin -->\n"
 
 
+def _palabras(s):
+    """Palabras de un texto sin comentarios HTML, <br> ni sintaxis de tabla (para comparar parches)."""
+    s = re.sub(r"<!--.*?-->|<br>", " ", s, flags=re.S)
+    s = re.sub(r"\|\s*-{3,}\s*(?=\|)", " ", s)
+    return sorted(w for w in re.split(r"[\s|]+", s) if w and not re.fullmatch(r"-{3,}", w))
+
+
+def aplicar_parche_tabla(nid, texto, parches):
+    """Sustituye, desde el marcador `desde` hasta el final del texto, el bloque aplanado por una tabla Markdown.
+    Exige que las palabras (como multiconjunto) sean las mismas: solo cambia la disposicion, no el texto."""
+    pa = parches.get(nid)
+    if not pa:
+        return texto
+    i = re.search(re.escape(pa["desde"]).replace(r"\ ", r"\s+"), texto)
+    if not i:
+        sys.exit(f"ERROR: parche de tabla de {nid}: no se encuentra el marcador {pa['desde']!r}")
+    if _palabras(texto[i.start():]) != _palabras(pa["tabla"]):
+        a, b = _palabras(texto[i.start():]), _palabras(pa["tabla"])
+        from collections import Counter
+        ca, cb = Counter(a), Counter(b)
+        sys.exit(f"ERROR: parche de tabla de {nid} altera palabras. Solo en oficial: {dict(ca - cb)}; solo en tabla: {dict(cb - ca)}")
+    return texto[:i.start()].rstrip() + "\n\n" + pa["tabla"].strip()
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("slug")
@@ -380,13 +404,23 @@ def main():
         padre["hijos"].append(nodo)
         nodos.append(nodo)
         pila.append((p["nivel"], nodo))
+    # secciones extra (no vienen en BCN) declaradas en el archivo de parches
+    pf = RAIZ / "herramientas" / "parches_tablas" / f"{slug}.json"
+    parches = json.loads(pf.read_text(encoding="utf-8")) if pf.exists() else {}
+    for sx in parches.get("_secciones", []):
+        nodo = {"id": sx["id"], "tipo": "seccion", "titulo": sx["titulo"], "padre": raiz["id"], "texto": sx["texto"],
+                "vigencia": "vigente", "kind": "seccion", "hijos": [], "p": None}
+        raiz["hijos"].append(nodo)
+        nodos.append(nodo)
     existentes = {n["id"]: n for n in nodos}
     existentes_cortos = {n["id"]: n for n in nodos}
+
+    # parches de tabla por id (herramientas/parches_tablas/<slug>.json): el XML de BCN aplana las tablas
 
     # pasada 2: escribir
     total_art = 0
     for n in nodos:
-        txt = n["texto"]
+        txt = aplicar_parche_tabla(n["id"], n["texto"], parches)
         txt = re.sub(r"\(\.\./\.\./nodos/leyes/[^/]+/img/", "(img/", txt)
         cita, ext = extraer_citas(n["texto"], n["id"], cfg, existentes_cortos) if n["kind"] != "raiz" else ([], [])
         d = {"id": n["id"], "tipo": n["tipo"], "fuente": fuente, "titulo": n["titulo"], "padre": n["padre"],
