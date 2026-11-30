@@ -10,8 +10,8 @@ Cada nodo es un archivo `nodos/<carpeta>/<id>.md`. Con el id se conoce la ruta:
 
 | id | carpeta |
 |---|---|
-| `oguc-5.1.4`, `oguc-titulo-5-cap-1` | `nodos/oguc/` |
-| `lguc-116-bis` | `nodos/lguc/` |
+| `oguc-5.1.4`, `oguc-titulo-5-cap-1`, `oguc-transitorio-3`, `oguc-anexo-ds-5-2026` (transitorios de decretos modificatorios) | `nodos/oguc/` |
+| `lguc-116-bis`, `lguc-transitorio-12` | `nodos/lguc/` |
 | `ley-21442-48`, `ds-7-2025-8`, `dfl-2-1959-1`, `ley-20898-1`, `ley-19880-64`, `ley-17288-30`, `ds-223-2016-5` … | `nodos/leyes/<norma>/` (la carpeta es el id sin el número final) |
 | `def-oguc-<termino>` | `nodos/definiciones/` |
 | `ddu-553`, `ddu-esp-22-07`, `ddu-109-fig-3` | `nodos/ddu/` |
@@ -30,6 +30,7 @@ Abre solo los nodos que necesites. No leas `fuentes/` salvo para verificar un pr
 - **Cabecera**: `vigencia` (vigente / derogado / suprimido), `version`, `modificaciones` (historial), `relaciones` (qué cita, qué interpreta, qué modifica).
 - **`## Texto literal`**: el texto oficial. Es lo único que se cita como norma.
 - **`resumen`** y las descripciones de figuras están marcados como **generados, no oficiales**: sirven para orientarse, nunca para citar.
+- Circulares con `transcripcion: pendiente` aún no tienen texto: solo su materia del índice. No afirmes su contenido; di que existe y de qué trata.
 - **`## Referenciado por`** (al final): quién cita, interpreta o modifica este nodo. **Revísalo siempre** en los artículos que uses: ahí aparecen las circulares DDU que lo interpretan o cambian su lectura, y las discrepancias conocidas.
 - Las figuras de DDU (`ddu-…-fig-n`) tienen rótulos literales, una descripción generada y la imagen en `nodos/ddu/img/`. Si la respuesta depende de la geometría exacta, mira la imagen.
 
