@@ -7,7 +7,7 @@ codigo: "15-1"
 grupo: "Grupo 15 – Formato tipo de informes del revisor independiente"
 url_fuente: "https://www.minvu.gob.cl/wp-content/uploads/2019/07/15-1-Solicitud-de-Permiso-o-DJ_JULIO-2026.pdf"
 pdf: "formularios/pdf/form-15-1.pdf"
-descargado: 2026-11-30
+fecha_descarga: 2026-11-30
 resumen: "Formato obligatorio del informe favorable del revisor independiente para permisos y declaraciones juradas de inicio; no usarlo es causal de rechazo del ingreso. GENERADO, no es texto oficial."
 palabras_clave: [formato tipo, informe revisor independiente, 15-1, grupo 15, art. 116 bis, informe favorable]
 relaciones:

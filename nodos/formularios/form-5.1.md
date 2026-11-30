@@ -7,7 +7,7 @@ codigo: "5.1"
 grupo: "Grupo 0 – Certificados y otros"
 url_fuente: "https://www.minvu.gob.cl/wp-content/uploads/2019/06/5.1-S.C.I.P.pdf"
 pdf: "formularios/pdf/form-5.1.pdf"
-descargado: 2026-11-30
+fecha_descarga: 2026-11-30
 resumen: "Formulario de una página para pedir a la DOM el Certificado de Informaciones Previas de un predio. GENERADO, no es texto oficial."
 palabras_clave: [CIP, solicitud CIP, certificado de informaciones previas, formulario 5.1]
 relaciones:

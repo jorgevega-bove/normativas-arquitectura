@@ -7,7 +7,7 @@ codigo: "sin código; grupo 7"
 grupo: "Grupo 7 – Encuesta edificación INE"
 url_fuente: "https://www.minvu.gob.cl/wp-content/uploads/2019/06/01_Formulario_Estadìsticas-INE.pdf"
 pdf: "formularios/pdf/form-7-ine.pdf"
-descargado: 2026-11-30
+fecha_descarga: 2026-11-30
 resumen: "Formulario estadístico del INE que acompaña los permisos y recepciones de edificación (antecedente n.º 3 del art. 5.1.6 OGUC); hoy se exige el certificado de ingreso en línea. GENERADO, no es texto oficial."
 palabras_clave: [INE, estadísticas de edificación, formulario único de estadísticas, encuesta de edificación]
 relaciones:

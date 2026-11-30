@@ -7,7 +7,7 @@ codigo: "2.1.2.3.1"
 grupo: "Grupo 2 – Obras de edificación (declaraciones juradas)"
 url_fuente: "https://www.minvu.gob.cl/wp-content/uploads/2019/07/2.1.2.3.1-DJ-de-Termino_Obra-Nueva_FORMULARIO.pdf"
 pdf: "formularios/pdf/form-2.1.2.3.1.pdf"
-descargado: 2026-11-30
+fecha_descarga: 2026-11-30
 resumen: "Formulario con que el propietario y el arquitecto declaran terminada una obra nueva habilitada por declaración jurada de inicio; su archivo reemplaza la recepción definitiva. GENERADO, no es texto oficial."
 palabras_clave: [declaración jurada de término, DJ término, término de ejecución, recepción, formulario 2.1.2.3.1]
 relaciones:

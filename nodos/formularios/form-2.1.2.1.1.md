@@ -7,7 +7,7 @@ codigo: "2.1.2.1.1"
 grupo: "Grupo 2 – Obras de edificación (declaraciones juradas)"
 url_fuente: "https://www.minvu.gob.cl/wp-content/uploads/2019/07/2.1.2.1.1-DJ-de-Inicio-de-Obra-de-Edificacion_Obra-Nueva_FORMULARIO.pdf"
 pdf: "formularios/pdf/form-2.1.2.1.1.pdf"
-descargado: 2026-11-30
+fecha_descarga: 2026-11-30
 resumen: "Formulario obligatorio para habilitar por declaración jurada (sin permiso) las obras nuevas del inciso final del art. 5.1.6 OGUC: viviendas del subsidio rural DS 10 en sitio del residente y obras rurales de apoyo hasta 100 m². GENERADO, no es texto oficial."
 palabras_clave: [declaración jurada de inicio de obras, DJ inicio, obra nueva sin permiso, técnica habilitante, Ley 21.718, habitabilidad rural, formulario 2.1.2.1.1]
 relaciones:

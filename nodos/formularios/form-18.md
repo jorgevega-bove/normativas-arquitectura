@@ -7,7 +7,7 @@ codigo: "sin código; grupo 18"
 grupo: "Grupo 18 – Silencio administrativo negativo"
 url_fuente: "https://www.minvu.gob.cl/wp-content/uploads/2025/06/Presentacion-para-hacer-valer-Silencio-Administrativo-Negativo.pdf"
 pdf: "formularios/pdf/form-18.pdf"
-descargado: 2026-11-30
+fecha_descarga: 2026-11-30
 resumen: "Modelo para que el propietario, vencido el plazo de la DOM sin respuesta, declare su voluntad de tener la solicitud por rechazada y así poder reclamar ante la SEREMI. GENERADO, no es texto oficial."
 palabras_clave: [silencio administrativo negativo, DOM no responde, plazo vencido, reclamo SEREMI, art. 118]
 relaciones:

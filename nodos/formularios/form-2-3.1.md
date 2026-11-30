@@ -7,7 +7,7 @@ codigo: "2-3.1"
 grupo: "Grupo 2 – Obras de edificación"
 url_fuente: "https://www.minvu.gob.cl/wp-content/uploads/2019/07/FORMULARIO-2-3.1.f.pdf"
 pdf: "formularios/pdf/form-2-3.1.pdf"
-descargado: 2026-11-30
+fecha_descarga: 2026-11-30
 resumen: "Formulario único nacional con que el propietario y el arquitecto piden a la DOM el permiso de obra nueva; incluye la declaración de dominio, datos de profesionales y revisores, superficies, normas urbanísticas, lista de antecedentes y cálculo de derechos. GENERADO, no es texto oficial."
 palabras_clave: [formulario 2-3.1, solicitud permiso de edificación, S.P.ON., formulario único nacional, obra nueva, formulario DOM]
 relaciones:

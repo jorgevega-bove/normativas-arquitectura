@@ -7,7 +7,7 @@ codigo: "2-1.1"
 grupo: "Grupo 2 – Obras de edificación"
 url_fuente: "https://www.minvu.gob.cl/wp-content/uploads/2026/03/FORMULARIO-2-1.1.-version-2026.pdf"
 pdf: "formularios/pdf/form-2-1.1.pdf"
-descargado: 2026-11-30
+fecha_descarga: 2026-11-30
 resumen: "Formulario con que el propietario (o promitente comprador) y el arquitecto piden a la DOM aprobar un anteproyecto de obra nueva. GENERADO, no es texto oficial."
 palabras_clave: [formulario 2-1.1, anteproyecto, solicitud de anteproyecto, S.A.A.ON., obra nueva]
 relaciones:

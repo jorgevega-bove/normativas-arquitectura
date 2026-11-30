@@ -7,7 +7,7 @@ codigo: "2-7.1"
 grupo: "Grupo 2 – Obras de edificación"
 url_fuente: "https://www.minvu.gob.cl/wp-content/uploads/2019/07/FORMULARIO-2-7.1..pdf"
 pdf: "formularios/pdf/form-2-7.1.pdf"
-descargado: 2026-11-30
+fecha_descarga: 2026-11-30
 resumen: "Formulario con que propietario y arquitecto piden a la DOM la recepción definitiva parcial o total de una obra nueva; lista informes y certificados de instalaciones. GENERADO, no es texto oficial."
 palabras_clave: [formulario 2-7.1, recepción definitiva, recepción final, S.R.D.ON., certificado de recepción]
 relaciones:
