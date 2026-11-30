@@ -25,6 +25,7 @@ palabras_clave: ["recepción final", "documentos de recepción", "certificado de
 relaciones:
   cita: [oguc-5.8.3, oguc-5.9.2, oguc-5.9.3, ley-18168-7-quater, oguc-5.9.5, oguc-4.1.10, lguc-179, oguc-5.1.7, oguc-5.1.25, oguc-5.1.16, lguc-27, lguc-34, lguc-45, lguc-183, lguc-184]
   cita_externa: []
+  discrepa_con: [lguc-166]
 ---
 
 ## Texto literal
@@ -73,6 +74,10 @@ En el caso de proyectos que hayan aprobado un Estudio de Impacto Urbano, se debe
 
 Tratándose de la recepción definitiva de edificaciones que en todo o en parte consulten viviendas de interés público resultantes de la aplicación de las condiciones, exigencias, beneficios o incentivos referidos en los artículos 27, 34, 45, 183 y 184 de la Ley General de Urbanismo y Construcciones, o en otras leyes, tal circunstancia deberá indicarse en la solicitud, indicando su cantidad, emplazamiento y metros cuadrados construidos, de manera tal que puedan ser singularizadas en la respectiva recepción definitiva.
 
+## Discrepancias conocidas
+
+- (nota no oficial) Discrepa con [[lguc-166]]: Para la recepción de obras menores, el art. 5.2.6 OGUC pide informe "del arquitecto proyectista o supervisor"; el art. 166 LGUC atribuye la certificación al "profesional competente que suscriba la solicitud". Prevalece: prevalece la ley (art. 166 LGUC) por jerarquía.
+
 <!-- generado:inicio -->
 ## Referenciado por
 
@@ -82,6 +87,14 @@ Tratándose de la recepción definitiva de edificaciones que en todo o en parte 
 - [[oguc-5.1.16]] — Pagados los derechos, en 3 días hábiles se entrega al interesado el cartón del permiso, boleta y legajo; el cartón se exhibe en la obra, y el constructor mantiene en ella legajo, Libro de Obras y control de calidad.
 - [[oguc-5.2.5]] — Recepción definitiva total o parcial: la pide el propietario; con revisor independiente la DOM revisa solo lo urbanístico (obligatorio en edificios de uso público); deben acompañarse los certificados del art. 5.2.6.
 - [[oguc-6.1.11]] — Las ampliaciones de viviendas sociales, progresivas e infraestructura sanitaria solo cumplen uso de suelo, riesgo, utilidad pública y normas técnicas básicas; no pueden pasar de 140 m2 totales y tienen trámite simplificado.
+
+### Interpretado por
+- [[ddu-147]] — Aplicación artículos 5.1.4. y 5.2.6. de la OGUC para Obra Menor
+- [[ddu-326]] — Aplicación inciso quinto del artículo 5.2.6. de la Ordenanza General de Urbanismo y Construcciones (OGUC).
+- [[ddu-384]] — Aplicación del inciso quinto del artículo 5.2.6. de la Ordenanza General de Urbanismo y Construcciones (OGUC). Complementa Circular Ord. N°527, del 22.12.2016, DDU 326
+- [[ddu-508]] — Instruye respecto al procedimiento de recepción de obras conforme al artículo 5.2.6. de la OGUC y en el marco de la aplicación de la Ley 21.450
+- [[ddu-551]] — Artículos 129, 175 y 179 de la Ley General de Urbanismo y Construcciones. Artículos 2.2.5. Bis B, 2.2.5. Bis E y 5.2.6. de la Ordenanza General de Urbanismo y Construcciones.
+- [[ddu-esp-72-07]] — Artículo 5.2.6. de OGUC., numeral 7. Exigencias de ensayos de hormigones en una obra
 
 ### Es fundamento de
 - [[doc-acreditacion-mitigaciones-aportes]] — Documentación que acredita (o garantiza con boleta o póliza) la ejecución de las mitigaciones del IMIV, las condiciones del Estudio de Impacto Urbano y el pago o ejecución de los aportes al espacio público o cesiones de la Ley 20.958; requisito de la recepción definitiva y de la DJ de término. GENERADO, no es texto oficial.
@@ -117,6 +130,9 @@ Tratándose de la recepción definitiva de edificaciones que en todo o en parte 
 - [[tramite-recepcion-definitiva]] — Trámite final ante la DOM para que una obra con permiso pueda habitarse o usarse: cuándo pedirla (obra totalmente terminada o parte habilitable), informes del arquitecto, revisor independiente e ITO, legajo de certificados del art. 5.2.6 OGUC, plan de emergencia, plazos del art. 118 LGUC, 1 cuota CORVI, recepciones parciales, variaciones menores y régimen simplificado de obras menores. GENERADO, no es texto oficial.
 - [[tramite-recepcion-obras-urbanizacion]] — Cómo pedir a la DOM la recepción total o parcial de las obras de urbanización de un loteo, división afecta, predio afecto en copropiedad o urbanización voluntaria: certificados de ejecución de pavimentación (SERVIU), sanitarios, eléctricos, gas, ornato y otros; plano definitivo; efectos: calles y áreas verdes pasan a bien nacional de uso público y al plan regulador, terrenos de equipamiento al municipio, y la DOM autoriza transferir los lotes. GENERADO, no es texto oficial.
 - [[tramite-regularizacion-edificacion-anterior-1959]] — Cómo regularizar ante la DOM un edificio de cualquier uso construido antes del 31-07-1959: permiso de obra menor simplificado que solo exige uso de suelo, riesgo, protección y utilidad pública del plan regulador, más normas técnicas de habitabilidad, seguridad, estabilidad e instalaciones; prueba de antigüedad; plazo de obra menor; derechos con rebaja del 50 % según la LGUC. Incluye otras vías de regularización vigentes. GENERADO, no es texto oficial.
+
+### En discrepancia con
+- [[lguc-166]] — Ampliaciones de viviendas sociales, progresivas o hasta 520 UF solo deben cumplir riesgo, utilidad pública y uso de suelo del plan regulador y normas de habitabilidad, seguridad e instalaciones; trámite simplificado y derechos rebajados 50%.
 
 ### Mencionado en
 - [[oguc-titulo-5-cap-2]] — Capítulo sobre fiscalización de obras y recepciones (arts. 5.2.1 a 5.2.10): inspección de la DOM, recepción definitiva total o parcial, documentos exigidos, ocupación antes de recibir y plano para Bomberos.

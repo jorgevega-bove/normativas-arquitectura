@@ -29,6 +29,11 @@ Lo mismo podrá ordenarse tratándose de obras de infraestructura de transporte,
 <!-- generado:inicio -->
 ## Referenciado por
 
+### Interpretado por
+- [[ddu-335]] — Aplicación de las disposiciones que introdujo en los artículos 55°, 116 y 146 de la Ley General de Urbanismo y Construcciones, la Ley N°20.943.-
+- [[ddu-363]] — Aplicación de las disposiciones que introdujo en los artículos 55°, 116 y 146 de la Ley General de Urbanismo y Construcciones, la Ley N°20.943, en relación a complejos deportivos con actividades educativas
+- [[ddu-esp-19-07]] — Aplicación artículo 146° de la LGUC.
+
 ### Mencionado en
 - [[lguc-titulo-3-cap-2-parrafo-6]] — Paralización de obras: artículos 146 y 147.
 - [[tema-ley-del-mono-regularizaciones]] — Entrada para regularizar construcciones: Ley 20.898 (viviendas, microempresas y equipamiento social, plazo 31-12-2027), obras anteriores a 1959, recargo del art. 133 LGUC y leyes vencidas. GENERADO.

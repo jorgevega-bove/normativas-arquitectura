@@ -123,6 +123,9 @@ Para los destinos indicados en la TABLA 3, cuando no se presente un Estudio de C
 - [[oguc-4.3.24]] — Una edificación puede subdividirse en compartimentos con muros F-120 y puertas o registros F-60 con cierre automático, lo que reduce la superficie de cálculo para las tablas del art. 4.3.4.
 - [[oguc-4.12.8]] — Locales de forraje o materiales inflamables deben tener resistencia al fuego equivalente a los establecimientos de bodegaje de la Tabla 3 del art. 4.3.4.
 
+### Interpretado por
+- [[ddu-esp-40-09]] — Aplicación artículos 4.3.1., 4.3.3., 4.3.4. y 4.3.5. de la OGUC, en lo relativo a exigencias de protección contra incendio, en el caso de un proyecto destinado a estadio, el cual contempla una estructura de techumbre…
+
 ### Mencionado en
 - [[oguc-titulo-4-cap-3]] — Seguridad contra incendio: resistencia al fuego, clasificación de edificios, compartimentación, extintores, redes, detección y alarma (arts. 4.3.1 a 4.3.29).
 - [[tema-carga-ocupacion]] — Entrada para la carga de ocupación: tabla de m² por persona (art. 4.2.4 OGUC) y umbrales que gatillan exigencias de evacuación, incendio, plazos de la DOM, escalas de equipamiento y Bomberos. GENERADO.

@@ -15,6 +15,7 @@ relaciones:
   cita:
   - lguc-130
   cita_externa: []
+  discrepa_con: [oguc-5.1.4, oguc-5.2.6, oguc-6.1.11]
 ---
 
 ## Texto literal
@@ -33,12 +34,23 @@ Los permisos de edificación y la recepción definitiva de las obras a que se re
 
 Los derechos municipales serán los que se establecen en el artículo 130, rebajados en el 50%.
 
+## Discrepancias conocidas
+
+- (nota no oficial) Discrepa con [[oguc-5.1.4]]: El art. 166 LGUC extiende el régimen simplificado a ampliaciones de viviendas de hasta 520 UF, lo certifica el "profesional competente" y fija derechos del art. 130 rebajados 50 %, también para edificaciones anteriores al 31-07-1959; el art. 5.1.4 N° 2 OGUC solo menciona viviendas sociales, progresivas e infraestructuras sanitarias, exige "el arquitecto" y cobra el N° 2 del art. 130 sin rebaja. Prevalece: prevalece la ley (art. 166 LGUC) por jerarquía.
+- (nota no oficial) Discrepa con [[oguc-5.2.6]]: Para la recepción de obras menores, el art. 5.2.6 OGUC pide informe "del arquitecto proyectista o supervisor"; el art. 166 LGUC atribuye la certificación al "profesional competente que suscriba la solicitud". Prevalece: prevalece la ley (art. 166 LGUC) por jerarquía.
+- (nota no oficial) Discrepa con [[oguc-6.1.11]]: El art. 166 LGUC incluye las ampliaciones de viviendas de hasta 520 UF en el régimen simplificado; el art. 6.1.11 OGUC solo menciona ampliaciones de viviendas sociales, progresivas e infraestructuras sanitarias. Prevalece: prevalece la ley (art. 166 LGUC) por jerarquía.
+
 <!-- generado:inicio -->
 ## Referenciado por
 
 ### Citado por
 - [[ley-20898-11]] — El procedimiento para viviendas del terremoto no regulariza ampliaciones posteriores al certificado del SERVIU; para ellas se usa el Título I, el art. 166 LGUC u otras leyes.
 - [[lguc-133]] — Las construcciones sin permiso pagan, al regularizarse, recargo de 50% del derecho municipal; si no regularizan, el juez cobra derechos recargados en 100% más multa. Pagado, se emite certificado y queda regularizada si cumple el Plan Regulador.
+
+### Interpretado por
+- [[ddu-esp-12-09]] — Aplicación artículo 166 de la LGUC y artículo 5.1.4. N°2 letras A y B de la OGUC. Cumplimiento de normas de habitabilidad en ampliaciones, cumplimiento de normas en regularizaciones anteriores a 1959
+- [[ddu-esp-22-10]] — Aplicación del artículo 166 de la LGUC, reglamentada en los artículos 5.1.4. N°2 letra A y 6.1.11. de la OGUC sobre ampliaciones de viviendas sociales, viviendas progresivas e infraestructuras sanitarias, emplazadas en…
+- [[ddu-esp-61-09]] — Aplicación artículo 166 de la LGUC y artículo 5.1.4. N°2 letra B, sobre regularización de construcciones anteriores al 31 de Julio de 1959.
 
 ### Es fundamento de
 - [[doc-declaracion-arquitecto-obra-menor]] — Declaración simple del arquitecto (o del profesional competente) de que la obra menor cumple la LGUC y la OGUC; en la ampliación de vivienda social, informe que certifica cómo cumple las normas reducidas del art. 166 LGUC. GENERADO, no es texto oficial.
@@ -56,6 +68,9 @@ Los derechos municipales serán los que se establecen en el artículo 130, rebaj
 - [[tramite-regularizacion-vivienda-ley-20898]] — Cómo regularizar con la Ley del Mono una vivienda existente al 04-02-2016 sin recepción definitiva: modalidad 1 (hasta 90 m² y avalúo 1.000 UF, con rebajas o exención de derechos) y modalidad 2 (hasta 140 m² y 2.000 UF); un solo certificado de la DOM vale como permiso y recepción; solicitudes hasta el 31-12-2027. GENERADO, no es texto oficial.
 
 ### En discrepancia con
+- [[oguc-5.1.4]] — Antecedentes y trámite para obra menor (15 días), ampliación de vivienda social, regularización anterior a 1959, alteración, reparación, reconstrucción, cambio de destino, demolición e instalaciones de residuos; algunas con declaración jurada.
+- [[oguc-5.2.6]] — La recepción definitiva solo se pide con la obra terminada y la urbanización recibida; se acompañan el expediente completo y certificados de agua, electricidad, gas, ascensores, informe de control de calidad y otros.
+- [[oguc-6.1.11]] — Las ampliaciones de viviendas sociales, progresivas e infraestructura sanitaria solo cumplen uso de suelo, riesgo, utilidad pública y normas técnicas básicas; no pueden pasar de 140 m2 totales y tienen trámite simplificado.
 - [[tramite-regularizacion-edificacion-anterior-1959]] — Cómo regularizar ante la DOM un edificio de cualquier uso construido antes del 31-07-1959: permiso de obra menor simplificado que solo exige uso de suelo, riesgo, protección y utilidad pública del plan regulador, más normas técnicas de habitabilidad, seguridad, estabilidad e instalaciones; prueba de antigüedad; plazo de obra menor; derechos con rebaja del 50 % según la LGUC. Incluye otras vías de regularización vigentes. GENERADO, no es texto oficial.
 
 ### Mencionado en

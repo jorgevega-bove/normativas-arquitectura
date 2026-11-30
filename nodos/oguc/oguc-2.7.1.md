@@ -35,6 +35,9 @@ Tratándose de edificación continua, estos cuerpos salientes, excluidas las mar
 - [[ddu-497]] — Circular DDU 497
 - [[oguc-2.1.13]] — Enmiendas simplificadas al PRC (art. 45 LGUC) aprobadas por el Concejo: altura y densidad +-20% (50% con incentivos), constructibilidad, ocupación y predial 30% (50%), antejardín hasta 100%, cierros, rasantes, estacionamientos; sin imagen objetivo.
 
+### Interpretado por
+- [[ddu-esp-51-07]] — Aplicación artículo 2.7.1. OGUC
+
 ### Mencionado en
 - [[oguc-titulo-2-cap-7]] — Salientes y decoraciones de la edificación sobre la línea de edificación y espacios públicos (arts. 2.7.1 a 2.7.11).
 - [[tema-antejardin]] — Entrada para lo que se puede construir en el antejardín (caseta, pérgola, estacionamientos de visita), subterráneos y adosamientos bajo o en él, ochavos y cuerpos salientes (balcones, volados). GENERADO.

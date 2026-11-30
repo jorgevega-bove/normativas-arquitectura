@@ -36,6 +36,10 @@ Los destinos correspondientes a establecimientos de larga estadía para el adult
 ### Citado por
 - [[oguc-4.1.10]] — Acondicionamiento térmico de la envolvente en uso residencial y equipamiento de educación y salud: transmitancia U máxima por zona térmica A a I (NCh 1079) para techumbre, muros, piso y puertas; ventanas, condensación, infiltración y ventilación.
 
+### Interpretado por
+- [[ddu-333]] — Artículos 2.1.25. - 2.1.33. y 4.7.1. de la Ordenanza General de Urbanismo y Construcciones (OGUC)
+- [[ddu-esp-54-07]] — Aplicación artículo 2.1.25. de la OGUC
+
 ### Mencionado en
 - [[oguc-titulo-2-cap-1]] — Planificación urbana y sus instrumentos: planes intercomunales, comunales y seccionales, límite urbano, imagen objetivo, participación, clases de equipamiento, usos de suelo y normas urbanísticas (arts. 2.1.1 a 2.1.43).
 - [[tema-cambio-destino-usos-suelo]] — Tipos de uso de suelo, clases y escalas de equipamiento, actividades en una vivienda, usos congelados, patentes y autorización de cambio de destino. GENERADO, no es texto oficial.

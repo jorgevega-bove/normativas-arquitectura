@@ -7,8 +7,14 @@ actor-propietario	actor	Propietario (solicitante)	Dueño del predio: solicita el
 actor-revisor-independiente	actor	Revisor independiente	Profesional inscrito en el registro MINVU que revisa e informa a la DOM que el proyecto y la obra cumplen la normativa; obligatorio en edificios de uso público, voluntario en lo demás. Reduce plazos y derechos. GENERADO, no es texto oficial.	nodos/actores/actor-revisor-independiente.md
 ddu-007	circular	Circular DDU 7	Aclara que la zona vertical de seguridad (art. 4.3.7 OGUC) no puede contener instalaciones, como nichos o gabinetes de medidores de gas, salvo las de emergencia (presurización, ventilación, iluminación).	nodos/ddu/ddu-007.md
 ddu-032	circular	Circular DDU 32		nodos/ddu/ddu-032.md
+ddu-057	circular	Circular DDU 57	Dos o más permisos de edificación en un mismo predio.	nodos/ddu/ddu-057.md
 ddu-075	circular	Circular DDU 75		nodos/ddu/ddu-075.md
+ddu-076	circular	Circular DDU 76	Aplicación de la Ley Nº18.695, sobre atribuciones del Asesor Urbanista.	nodos/ddu/ddu-076.md
+ddu-082	circular	Circular DDU 82	Subdivisión de terrenos pertenecientes a sucesión hereditaria o a sociedad conyugal.	nodos/ddu/ddu-082.md
+ddu-087	circular	Circular DDU 87	Transcribe pronunciamiento de la División Jurídica MINVU relacionado con la desafectación de bienes nacionales de uso público.	nodos/ddu/ddu-087.md
 ddu-091	circular	Circular DDU 91	Para el límite de uso no habitacional en viviendas económicas (art. 165 LGUC: 20% o 30%), la superficie edificada se calcula sobre el terreno natural, excluyendo los pisos subterráneos del art. 6.1.7 OGUC.	nodos/ddu/ddu-091.md
+ddu-105	circular	Circular DDU 105	Subrogación del Director de Obras Municipales.	nodos/ddu/ddu-105.md
+ddu-107	circular	Circular DDU 107	Artículo 2.3.2. punto 5. letra k)	nodos/ddu/ddu-107.md
 ddu-109	circular	Circular DDU 109	Instruye aplicar rasantes (art. 2.6.3 OGUC) desde el suelo natural en deslindes y al medio del espacio público; con edificación continua sobre el máximo, desde su altura; no aplican si el ancho supera 100 m.	nodos/ddu/ddu-109.md
 ddu-109-fig-1	figura	Circular DDU 109, Figura 1)		nodos/ddu/ddu-109-fig-1.md
 ddu-109-fig-2a	figura	Circular DDU 109, Figura 2a)		nodos/ddu/ddu-109-fig-2a.md
@@ -23,41 +29,474 @@ ddu-109-fig-6b	figura	Circular DDU 109, Figura 6b)		nodos/ddu/ddu-109-fig-6b.md
 ddu-109-fig-7a	figura	Circular DDU 109, Figura 7a)		nodos/ddu/ddu-109-fig-7a.md
 ddu-109-fig-7b	figura	Circular DDU 109, Figura 7b)		nodos/ddu/ddu-109-fig-7b.md
 ddu-109-fig-7c	figura	Circular DDU 109, Figura 7c)		nodos/ddu/ddu-109-fig-7c.md
+ddu-110	circular	Circular DDU 110	Artículos 5.1.11. y 6.1.5. de la O.G.U.C..	nodos/ddu/ddu-110.md
+ddu-112	circular	Circular DDU 112	Artículo 1.4.11. de O.G.U.C.	nodos/ddu/ddu-112.md
+ddu-115	circular	Circular DDU 115	Instruye sobre cumplimiento de normas para acogida de personas con discapacidad, en edificio con afluencia de público según D.S. Nº32, que modifica al D.S. Nº201	nodos/ddu/ddu-115.md
+ddu-117	circular	Circular DDU 117	Artículo 4.3.3. de O.G.U.C.	nodos/ddu/ddu-117.md
+ddu-118	circular	Circular DDU 118	Artículo 43 de la L.G.U.C. y artículo 2.1.11 de su O.G.U.C.	nodos/ddu/ddu-118.md
+ddu-124	circular	Circular DDU 124	Artículo 63 de la LGUC.	nodos/ddu/ddu-124.md
 ddu-126	circular	Circular DDU 126	Aclara la Ley 19.749 de microempresas familiares en casas habitación: actividades inofensivas permitidas, quién las califica y requisitos municipales (registro, declaración jurada, informe sanitario).	nodos/ddu/ddu-126.md
+ddu-129	circular	Circular DDU 129	Ley Orgánica Constitucional Nº19.778. D.O. 10.12.01 del Ministerio del Interior. Sobre Gobierno y Administración Regional en materias de Planes Reguladores Comunales.	nodos/ddu/ddu-129.md
+ddu-130	circular	Circular DDU 130	Ley Nº19.537 (D.O. 16.12.97) sobre régimen de copropiedad inmobiliaria.	nodos/ddu/ddu-130.md
+ddu-133	circular	Circular DDU 133	Aplicación del artículo 6.3.3. de la O.G.U.C..	nodos/ddu/ddu-133.md
+ddu-135	circular	Circular DDU 135	Deroga Circular Ord Nº0075 de 30 Enero 1998, DDU 27, D.S. Nº75 de Vivienda y Urbanismo (D.O. 15.06.01) Cobro derechos municipales de fusiones de terrenos.	nodos/ddu/ddu-135.md
+ddu-137	circular	Circular DDU 137	Interpretación de artículos de la O.G.U.C. en relación al Diseño Accesibilidad y habilitación de edificios de uso público y colectivos existentes	nodos/ddu/ddu-137.md
+ddu-147	circular	Circular DDU 147	Aplicación artículos 5.1.4. y 5.2.6. de la OGUC para Obra Menor	nodos/ddu/ddu-147.md
+ddu-148	circular	Circular DDU 148	Aplicación artículo 2.6.2. de la OGUC	nodos/ddu/ddu-148.md
+ddu-149	circular	Circular DDU 149	Aplicación del artículo 60°, inciso 2° de la LGUC, para permisos con anteproyecto aprobado.	nodos/ddu/ddu-149.md
 ddu-155	circular	Circular DDU 155	Precisa la estructura de componentes del Plan Regional de Desarrollo Urbano (naturaleza indicativa, memoria, imagen objetivo, etc.) según el art. 2.1.5 OGUC; complementa la DDU 9.	nodos/ddu/ddu-155.md
 ddu-156	circular	Circular DDU 156		nodos/ddu/ddu-156.md
+ddu-158	circular	Circular DDU 158	Sobre aplicación de coeficientes de constructibilidad y uso del suelo por ampliaciones en condominios tipo B.	nodos/ddu/ddu-158.md
+ddu-160	circular	Circular DDU 160	Evaluación de circulares emanadas de la DDU.	nodos/ddu/ddu-160.md
+ddu-161	circular	Circular DDU 161	Improcedencia de acoger a Conjunto Armónico una obra que cuente con recepción definitiva	nodos/ddu/ddu-161.md
+ddu-163	circular	Circular DDU 163	Conexión física de dos o más edificaciones emplazadas en terrenos colindantes	nodos/ddu/ddu-163.md
+ddu-165	circular	Circular DDU 165	Distribuye formularios únicos para los trámites ante las Direcciones de Obras Municipales.	nodos/ddu/ddu-165.md
+ddu-166	circular	Circular DDU 166	Plazo para contar vigencia de anteproyectos	nodos/ddu/ddu-166.md
 ddu-168	circular	Circular DDU 168	Instruye aplicar los arts. 2.6.11 a 2.6.14 OGUC: la edificación aislada puede sobrepasar rasantes si su sombra y altura no superan las del volumen teórico, con distanciamientos desde 10,50 m. Modificada por DDU 456.	nodos/ddu/ddu-168.md
+ddu-169	circular	Circular DDU 169	Complementa Circular Ord. N°143 del 27 de Marzo del 2006, DDU 166	nodos/ddu/ddu-169.md
+ddu-170	circular	Circular DDU 170	Aplicación inciso noveno del artículo 162° de la LGUC	nodos/ddu/ddu-170.md
+ddu-171	circular	Circular DDU 171	Aplicación del artículo 2.7.10. de la OGUC.	nodos/ddu/ddu-171.md
+ddu-175	circular	Circular DDU 175	Artículos 117 de la LGUC y 1.4.18 de la OGUC	nodos/ddu/ddu-175.md
+ddu-178	circular	Circular DDU 178	Sobre localización de unidades de estacionamientos correspondientes a la "cuota mínima obligatoria" a que se refiere el inciso primero del artículo 8° de la Ley N°19.537	nodos/ddu/ddu-178.md
+ddu-180	circular	Circular DDU 180	Artículo 4° de la LGUC	nodos/ddu/ddu-180.md
+ddu-181	circular	Circular DDU 181	Socalzados, entibaciones o tensores, aplicación artículos 5.1.3., 5.8.3. y 5.8.11. de OGUC	nodos/ddu/ddu-181.md
+ddu-182	circular	Circular DDU 182	Aplicación artículo 116 y vigencia del artículo 133 de la LGUC	nodos/ddu/ddu-182.md
+ddu-184	circular	Circular DDU 184	Aplicación artículos 126 y 127 de la LGUC, y artículo 5.1.16. de la OGUC	nodos/ddu/ddu-184.md
+ddu-185	circular	Circular DDU 185	Complementa Circular Ord. N°0278 DDU 82, de 4 de Junio del 2001	nodos/ddu/ddu-185.md
+ddu-188	circular	Circular DDU 188	Complementa Circular Ord. N°249 DDU 181 en materia de autorizaciones para ejecución de obras de socalzados, entibaciones o tensores, en terrenos bajo propiedades vecinas.	nodos/ddu/ddu-188.md
+ddu-189	circular	Circular DDU 189	Modificaciones introducidas al artículo 2.6.3. de la OGUC por el D.S. 103 (V. y U.) sobre distanciamientos en construcciones en subterráneo	nodos/ddu/ddu-189.md
+ddu-192	circular	Circular DDU 192	Ley N°19.537, sobre Copropiedad Inmobiliaria.	nodos/ddu/ddu-192.md
+ddu-194	circular	Circular DDU 194	Aplicación artículo 62° de la LGUC. Deja sin efecto Circular Ord. N°215, DDU 48 de fecha 04.03.1999	nodos/ddu/ddu-194.md
+ddu-195	circular	Circular DDU 195	Aplicación artículo 1.4.17. de la OGUC	nodos/ddu/ddu-195.md
+ddu-197	circular	Circular DDU 197	Acceso de vehículos mediante rampas o sistema mecanizado (montacargas) a cualquier edificio.	nodos/ddu/ddu-197.md
+ddu-198	circular	Circular DDU 198	Aplicación artículo 2.3.1. de la OGUC: reclasificación de la red vial pública.	nodos/ddu/ddu-198.md
+ddu-204	circular	Circular DDU 204	Estacionamientos en condominios tipo A y tipo B regidos por la Ley sobre Copropiedad Inmobiliaria.	nodos/ddu/ddu-204.md
+ddu-205	circular	Circular DDU 205	Instruye sobre normas urbanísticas para favorecer la seguridad ciudadana	nodos/ddu/ddu-205.md
+ddu-208	circular	Circular DDU 208	Deja sin efecto el numeral 4 de Circular Ord. N°384, DDU 117, de fecha 29.11.2002. Declaraciones de instalaciones eléctricas de Edificios.	nodos/ddu/ddu-208.md
+ddu-212	circular	Circular DDU 212	Deja sin efecto Circular N°230 de fecha 18 de Junio del 2002, DDU 106.	nodos/ddu/ddu-212.md
+ddu-217	circular	Circular DDU 217	Aplicación artículo 58 respecto de otorgamiento de patente municipal para pequeños comercios, industrias artesanales o el ejercicio de una actividad profesional.	nodos/ddu/ddu-217.md
+ddu-218	circular	Circular DDU 218	Artículo 2.1.29. OGUC, modificado por D.S. N°8 (V. y U.) D.O. del 13.04.2009, deja sin efecto Circular Ord. N°0355 de fecha 30 de Junio del 2006, DDU 173.	nodos/ddu/ddu-218.md
+ddu-219	circular	Circular DDU 219	Ámbito de acción Plan Regulador Intercomunal en área urbana y área rural. Deroga instrucciones contenidas en Circulares Ord. N°45 del 20.01.98, DDU 26; N°0681 del 06.07.98, DDU 37; N°0138 del 15.04.05, DDU 146; N°0189…	nodos/ddu/ddu-219.md
+ddu-220	circular	Circular DDU 220	Modificaciones a la normativa de urbanismo y construcciones, en especial las incorporadas por el Decreto Supremo N°10 de fecha 09 de Febrero del 2009, D.O. de fecha 23 de Mayo del 2009, a la OGUC. Deroga instrucciones…	nodos/ddu/ddu-220.md
+ddu-221	circular	Circular DDU 221	Aplicación de artículos 2.1.35. y 2.1.36. de la OGUC, referidos a la escala o nivel de equipamiento, a la luz de lo dispuesto en D.S. N°10 (V. Y U.) del año 2009	nodos/ddu/ddu-221.md
+ddu-222	circular	Circular DDU 222	Publicidad de permisos de edificación en trámite en las Direcciones de Obras Municipales.	nodos/ddu/ddu-222.md
+ddu-223	circular	Circular DDU 223	Modificación del artículo 2.1.36. de la OGUC, D.S. N°10, D.O. 23.05.2009, sobre escalas de equipamientos, complementa Circular DDU 221	nodos/ddu/ddu-223.md
+ddu-225	circular	Circular DDU 225	Complementa Circular Ord. N°0386, DDU 222, de fecha 15.06.2009.	nodos/ddu/ddu-225.md
+ddu-226	circular	Circular DDU 226	Aplicación artículo 116, inciso cuarto, de la LGUC a los Centros Cerrados de Privación de Libertad y los Centros de Internación Provisoria contemplados en la Ley N°20.084	nodos/ddu/ddu-226.md
 ddu-227	circular	Circular DDU 227		nodos/ddu/ddu-227.md
+ddu-230	circular	Circular DDU 230	Aplicación artículo 2.1.18. de la OGUC. Precisa numeral 3.2.1.1 "Otros Componentes de la Memoria Explicativa" letra b. "Áreas de protección de recurso de valor natural", de la Circular Ord. 0935 de fecha 01.12.09, DDU…	nodos/ddu/ddu-230.md
+ddu-231	circular	Circular DDU 231	Aplicación de artículos 148 y 156 de la LGUC, referidos a la facultad de demolición de las municipalidades	nodos/ddu/ddu-231.md
+ddu-234	circular	Circular DDU 234	Dictamen N°47.762 de 2009 de la Contraloría General de la República sobre la solicitud de reconsideración del Dictamen N°3.234 de 2006, relativo a la aplicación de la prohibición contenida en el inciso cuarto del…	nodos/ddu/ddu-234.md
+ddu-235	circular	Circular DDU 235	Artículos 142 y 144 de la LGUC, modificados por Ley N°20.389 (D.O. del 24.10.2009)	nodos/ddu/ddu-235.md
+ddu-236	circular	Circular DDU 236	Dictamen N°027256 de fecha 20 Mayo 2010, de la Contraloría General de la República que reconsidera el Dictamen N°8.630 del 2007, por lo que se deja sin efecto Circular Ord. N°451 del 7 Julio 2009; DDU- Específica…	nodos/ddu/ddu-236.md
+ddu-239	circular	Circular DDU 239	Dictamen de la Contraloría General de la República respecto de la aplicación del artículo 55° en las concesiones mineras	nodos/ddu/ddu-239.md
+ddu-241	circular	Circular DDU 241	Artículo 134 de la LGUC, respecto de obligación de ejecutar obras de urbanización para ciclovías	nodos/ddu/ddu-241.md
+ddu-252	circular	Circular DDU 252	Aplicación artículos 4° y 5° transitorios de la Ley N°20.599 (D.O. 11.06.12) sobre régimen aplicable a determinadas torres soporte de antenas y sistemas radiantes de transmisión de telecomunicaciones instaladas con…	nodos/ddu/ddu-252.md
+ddu-254	circular	Circular DDU 254	Complementa Circular General DDU 252, de 26.06.2012, en materia de aplicación del artículo 4° transitorio de la Ley N°20.599, sobre régimen aplicable a determinadas torres soporte de antenas y sistemas radiantes de…	nodos/ddu/ddu-254.md
+ddu-255	circular	Circular DDU 255	Régimen aplicable a la instalación de antenas y torres soporte que cuenten con aviso de instalación ingresado antes de la publicación de la Ley N°20.599 y de las que se pretendan instalar asociadas a solicitudes de…	nodos/ddu/ddu-255.md
+ddu-256	circular	Circular DDU 256	Valor referencial del Catálogo de Diseños de Torres Soporte de Antenas y Sistemas Radiantes de Transmisión de Telecomunicaciones, respecto de los casos que se indican	nodos/ddu/ddu-256.md
+ddu-260	circular	Circular DDU 260	Aplicación del artículo 2.4.1. de la OGUC, modificado por Decreto Supremo N°25, del 21 de Noviembre del 2012.	nodos/ddu/ddu-260.md
 ddu-266	circular	Circular DDU 266		nodos/ddu/ddu-266.md
+ddu-267	circular	Circular DDU 267	Transcribe dictamen N°41.619 de 2013 de Contraloría General de la República sobre la subdivisión de predios ubicados en el área rural al interior de los límites de los Planes Reguladores Metropolitanos de Santiago…	nodos/ddu/ddu-267.md
+ddu-269	circular	Circular DDU 269	Definición de áreas de riesgo por amenaza de incendio en los Instrumentos de Planificación Territorial.	nodos/ddu/ddu-269.md
 ddu-270	circular	Circular DDU 270	Instruye sobre el distanciamiento a predios vecinos (1/6, 1/5 o 1/4 de la altura, desde 10,50 m) que el art. 2.6.12 OGUC exige a edificaciones aisladas acogidas al art. 2.6.11, incluso sobre edificación continua.	nodos/ddu/ddu-270.md
+ddu-271	circular	Circular DDU 271	Modificación al artículo 67 de la Ley General de Urbanismo y Construcciones por la Ley N°20.703 (D.O. 05.11.2013) que incorporó las autorizaciones de modificación y rectificación de deslindes. Deja sin efecto circulares.	nodos/ddu/ddu-271.md
+ddu-272	circular	Circular DDU 272	Instruye respecto de la formulación de planes reguladores y la compatibilidad con la actividad aeroportuaria.	nodos/ddu/ddu-272.md
+ddu-273	circular	Circular DDU 273	Ley N°20.703 (D.O. 05 - 11 - 2013) que Crea y Regula los Registros Nacionales de Inspectores Técnicos de Obra (ITO) y de Revisores de Proyectos de Cálculo Estructural, Modifica Normas Legales para Garantizar la Calidad…	nodos/ddu/ddu-273.md
+ddu-274	circular	Circular DDU 274	Modifica Circular Ord. N°0397, DDU 254, en cumplimiento de los dictámenes de la Contraloría General de la República N°54.027 de 2013 y N°68.987 de 2014.	nodos/ddu/ddu-274.md
+ddu-277	circular	Circular DDU 277	Informa sobre publicación de la Ley N°20.791 que modificó la Ley General de Urbanismo y Construcciones en materia de afectaciones de utilidad pública de los planes reguladores.	nodos/ddu/ddu-277.md
+ddu-278	circular	Circular DDU 278	Ley N°20.703 publicada en el D.O. del 05 noviembre 2013. Deja sin efecto Circular Ord. N°0234 del 01 abril 2010, DDU 233.	nodos/ddu/ddu-278.md
+ddu-279	circular	Circular DDU 279	Aplicación de las disposiciones contenidas en el Artículo 59 y Transitorio de la Ley General de Urbanismo y Construcciones en materia de afectaciones de utilidad pública de los planes reguladores y seccionales. Deja…	nodos/ddu/ddu-279.md
+ddu-280	circular	Circular DDU 280	Ley N°20.599. Silencio Positivo.	nodos/ddu/ddu-280.md
+ddu-282	circular	Circular DDU 282	Autorización de funcionamiento de una piscina de uso público restringido, otorgada por el Servicio de Salud competente, como requisito para la recepción final de un edificio que se acoge al régimen de copropiedad…	nodos/ddu/ddu-282.md
+ddu-283	circular	Circular DDU 283	Ley N°20.791 publicada en el D.O. del 29 de octubre de 2014. Aplicación artículo 28 Bis e inciso segundo artículo 59 LGUC en relación con planos de detalles.	nodos/ddu/ddu-283.md
+ddu-284	circular	Circular DDU 284	Plazos para el pronunciamiento de las Direcciones de Obras Municipales respecto de solicitudes ingresadas e imposibilidad de retrasar indebidamente su aprobación. Plazos en el procedimiento de reclamación ante las…	nodos/ddu/ddu-284.md
+ddu-286	circular	Circular DDU 286	Aplicación inciso segundo artículo 5.1.12. de la OGUC, concepto "destino residencial" para efectos de contabilizar la superficie útil en subterráneos, incluye destino hospedaje.	nodos/ddu/ddu-286.md
+ddu-287	circular	Circular DDU 287	Evaluación de Circulares conforme a modificaciones a la normativa de urbanismo y construcciones, en especial las incorporadas por las Leyes N°20.417, N°20.703, N°20.772, N°20.791, entre otras. Deja sin efecto…	nodos/ddu/ddu-287.md
+ddu-288	circular	Circular DDU 288	D.S. N°109 de V. y U. publicado en el D.O. del 04 de junio de 2015. Modifica Decreto Supremo N°47, de 1992, Ordenanza General de Urbanismo y Construcciones en materia de ciclovías y estacionamientos para bicicletas	nodos/ddu/ddu-288.md
+ddu-291	circular	Circular DDU 291	Aplicación del artículo 5.1.18. de la OGUC, cuando un proyecto tiene la calidad de conjunto armónico.	nodos/ddu/ddu-291.md
+ddu-292	circular	Circular DDU 292	Aplicación del artículo 2.1.18. de la OGUC, respecto de la incorporación de los Monumentos Arqueológicos en los IPTs.	nodos/ddu/ddu-292.md
+ddu-296	circular	Circular DDU 296	Artículo 50 de la LGUC y 6.1.12. de la OGUC	nodos/ddu/ddu-296.md
+ddu-297	circular	Circular DDU 297	Proyectos emplazados en predios que forman parte de dos comunas y que están afectos a dos o más zonas o subzonas, de uno o más Instrumentos de Planificación Territorial.	nodos/ddu/ddu-297.md
+ddu-298	circular	Circular DDU 298	Deja sin efecto Circular Ord. N°0254, de 8 de abril de 2011, DDU 247.	nodos/ddu/ddu-298.md
+ddu-299	circular	Circular DDU 299	Plazo para la entrega de permisos de subdivisiones, loteos y divisiones afectas, una vez pagados los derechos municipales.	nodos/ddu/ddu-299.md
+ddu-300	circular	Circular DDU 300	Modifica Circular Ord. N°0397, de 23.07.2014, DDU 271, referida a las autorizaciones de modificación y rectificación de deslindes. Complementa Circular Ord. N°1022, de 03.12.2007, DDU-Específica N°95/2007, en lo que…	nodos/ddu/ddu-300.md
+ddu-301	circular	Circular DDU 301	Ingreso en línea del formulario único de estadísticas de edificación.	nodos/ddu/ddu-301.md
+ddu-304	circular	Circular DDU 304	Imparte instrucciones sobre la aplicación del artículo 133 de la LGUC, a partir del dictamen N°4056, de 15 de enero de 2015, de Contraloría General de la República. Deja sin efecto la Circular Ordinario N°373, de 20 de…	nodos/ddu/ddu-304.md
+ddu-305	circular	Circular DDU 305	Artículo 50 de la LGUC y 6.1.12. de la OGUC. Dictamen N°012297 del 16.02.16. Complementa Circular DDU 296.	nodos/ddu/ddu-305.md
+ddu-306	circular	Circular DDU 306	Dos o más permisos de obra menor, simultáneos en galerías y centros comerciales abiertos.	nodos/ddu/ddu-306.md
+ddu-310	circular	Circular DDU 310	Se reemplaza Formulario 11.4 distribuido por la Circular Ord. N°0139, de fecha 24.02.2014, DDU 266.	nodos/ddu/ddu-310.md
 ddu-311	circular	Circular DDU 311		nodos/ddu/ddu-311.md
+ddu-312	circular	Circular DDU 312	Informa sobre publicación Ley N°20.917, que modifica art. 116 de la Ley General de Urbanismo y Construcciones. Deja sin efecto Circular Ord. N°371, de fecha 20.08.2015, DDU 293	nodos/ddu/ddu-312.md
+ddu-313	circular	Circular DDU 313	Aplicación artículos 1.1.2. y 2.6.1. de la OGUC. Cuando no se establecen normas para la edificación continua.	nodos/ddu/ddu-313.md
+ddu-315	circular	Circular DDU 315	Artículos 72° al 75° de la LGUC, 2.1.15., 2.1.39. y 2.1.40. de la OGUC.	nodos/ddu/ddu-315.md
+ddu-317	circular	Circular DDU 317	Complementa Circular Ord. N°205 de fecha 14.04.15, DDU 282, en relación con la aplicación del artículo 5.1.23. de la OGUC.	nodos/ddu/ddu-317.md
+ddu-318	circular	Circular DDU 318	Obligación de presentar acuerdos de colocalización conforme al inciso final del artículo 116 bis G de la LGUC.	nodos/ddu/ddu-318.md
+ddu-319	circular	Circular DDU 319	Aplicación del artículo 5.2.8. de la Ordenanza General de Urbanismo y Construcciones; Resolución aprobatoria de variaciones menores simultánea a la recepción definitiva.	nodos/ddu/ddu-319.md
+ddu-320	circular	Circular DDU 320	Aumento de coeficiente de constructibilidad por fusión de terrenos conforme aplicación artículo 634 de la LGUC. Deja sin efecto Circular Ord. N°0123 del 24.03.2016, DDU 308.	nodos/ddu/ddu-320.md
+ddu-322	circular	Circular DDU 322	Aplicación inciso vigésimo del artículo 2.6.3. de la OGUC, sobre elementos exteriores ubicados en la parte superior de los edificios, aplicable a edificios acogidos a artículo 6.1.8. de la OGUC.	nodos/ddu/ddu-322.md
+ddu-323	circular	Circular DDU 323	Artículo 2.1.29. de La Ordenanza General de Urbanismo y Construcciones. Complementa Circular Ord. N°295 DDU 218.	nodos/ddu/ddu-323.md
+ddu-324	circular	Circular DDU 324	Aplicación del artículo 2.1.33. de la Ordenanza General de Urbanismo y Construcciones (OGUC) para clasificación de equipamientos destinados a "agencias de turismo".	nodos/ddu/ddu-324.md
 ddu-325	circular	Circular DDU 325		nodos/ddu/ddu-325.md
+ddu-326	circular	Circular DDU 326	Aplicación inciso quinto del artículo 5.2.6. de la Ordenanza General de Urbanismo y Construcciones (OGUC).	nodos/ddu/ddu-326.md
+ddu-327	circular	Circular DDU 327	Obligación de obtener permiso de edificación para estación de servicio automotor emplazada en faja fiscal del MOP, en área urbana; artículo 116 de la LGUC, artículos 5.1.1. y 5.1.2. de la OGUC	nodos/ddu/ddu-327.md
+ddu-328	circular	Circular DDU 328	Aplicación inciso segundo artículo 5.1.18. de la OGUC.	nodos/ddu/ddu-328.md
+ddu-329	circular	Circular DDU 329	Artículos 4.3.7. y 4.2.12. de OGUC relativos a la zona vertical de seguridad y de los artículos 4.3.7. y 4.3.9. de OGUC y su relación con el Decreto N°50 del Ministerio de Obras Públicas, de 2002, RIDAA.	nodos/ddu/ddu-329.md
+ddu-331	circular	Circular DDU 331	Aplicación del artículo 116 de la Ley General de Urbanismo y Construcciones (LGUC), a permisos de edificación y anteproyectos de edificación en concesiones mineras.	nodos/ddu/ddu-331.md
+ddu-332	circular	Circular DDU 332	Aplicación de los artículos 2.1.29. y 2.1.30. de la Ordenanza General de Urbanismo y Construcciones (OGUC).	nodos/ddu/ddu-332.md
+ddu-333	circular	Circular DDU 333	Artículos 2.1.25. - 2.1.33. y 4.7.1. de la Ordenanza General de Urbanismo y Construcciones (OGUC)	nodos/ddu/ddu-333.md
+ddu-334	circular	Circular DDU 334	Aplicación de los artículos 4.5.5. y 4.5.7. de la Ordenanza General de Urbanismo y Construcciones (OGUC), para locales escolares.	nodos/ddu/ddu-334.md
+ddu-335	circular	Circular DDU 335	Aplicación de las disposiciones que introdujo en los artículos 55°, 116 y 146 de la Ley General de Urbanismo y Construcciones, la Ley N°20.943.-	nodos/ddu/ddu-335.md
+ddu-336	circular	Circular DDU 336	Artículos 4.2.12. - 4.2.17. - 4.3.7. y 4.3.27. de la Ordenanza General de Urbanismo y Construcciones. Complementa Circular Ord. N°013 DDU ESP. 02/2011 y Circular Ord. N°0783 DDU ESP. 51/2009	nodos/ddu/ddu-336.md
+ddu-337	circular	Circular DDU 337	Artículo 4.2.17. Ordenanza General de Urbanismo y Construcciones (OGUC),	nodos/ddu/ddu-337.md
+ddu-338	circular	Circular DDU 338	Instalación en vivienda de pequeños comercios, o industrias artesanales, o el ejercicio de una actividad profesional; proyecto de vivienda nueva; vivienda existente.	nodos/ddu/ddu-338.md
+ddu-340	circular	Circular DDU 340	Estacionamientos para bicicletas, descuento de estacionamiento de automóviles para su incentivo; artículo 2.4.1. bis y artículo transitorio del D.S. 109 de 2015. Complementa Circular DDU 288 de 09.07.15.	nodos/ddu/ddu-340.md
+ddu-342	circular	Circular DDU 342	Aplicación de los artículos 124° de la LGUC y 5.1.2. de la OGUC.	nodos/ddu/ddu-342.md
+ddu-343	circular	Circular DDU 343	Aplicación artículo 2.2.5. de la OGUC. Sobre improcedencia de cesión obligatoria dispuesta por artículo 70 LGUC, en predio distinto al que genera el loteo.	nodos/ddu/ddu-343.md
+ddu-344	circular	Circular DDU 344	Aplicación de Ley N°20.296 y Decreto Supremo N°37 (V. y U.) de 2015, D.O. 21.03.2016, que modifica Decreto Supremo N°47 (V. y U.), de 1992, Ordenanza General de Urbanismo y Construcciones, en materia de instalación…	nodos/ddu/ddu-344.md
+ddu-345	circular	Circular DDU 345	Artículos 4.3.3. y 4.3.5. de la Ordenanza General de Urbanismo y Construcciones. Complementa Circulares Ord. N°384 DDU 117/2002 y N°383 DDU ESP. 23/2010	nodos/ddu/ddu-345.md
+ddu-346	circular	Circular DDU 346	Aplicación inciso primero del artículo 2.6.15. de la Ordenanza General de Urbanismo y Construcciones (OGUC).	nodos/ddu/ddu-346.md
+ddu-348	circular	Circular DDU 348	Aplicación de los artículos 1.4.8., 2.1.21. y 2.1.22. de la OGUC para el caso de la norma de densidad máxima.	nodos/ddu/ddu-348.md
+ddu-350	circular	Circular DDU 350	Caducidad, invalidación o desistimiento de permisos de edificación	nodos/ddu/ddu-350.md
+ddu-351	circular	Circular DDU 351	Decreto N°50 (V. y U.) de 2015, D.O. 04.03.2016, que modifica Decreto Supremo N°47 (V. y U.), de 1992, Ordenanza General de Urbanismo y Construcciones, en materia de Accesibilidad Universal.	nodos/ddu/ddu-351.md
+ddu-352	circular	Circular DDU 352	Aplicación incisos sexto del artículo 2.6.2. y décimo noveno del artículo 2.6.3. de la OGUC.	nodos/ddu/ddu-352.md
+ddu-353	circular	Circular DDU 353	Sobre la posibilidad de construir uno o más condominios tipo A en los sitios resultantes de un condominio tipo B y sus efectos	nodos/ddu/ddu-353.md
 ddu-354	circular	Circular DDU 354		nodos/ddu/ddu-354.md
+ddu-355	circular	Circular DDU 355	Aplicación artículo 1.4.8. de la OGUC sobre coincidencia de levantamiento topográfico con plano de catastro.	nodos/ddu/ddu-355.md
+ddu-356	circular	Circular DDU 356	Aplicación del artículo 2.4.2. de la Ordenanza General de Urbanismo y Construcciones. Deja sin efecto Circular Ord. N°0528 del 30.06.2008, DDU-ESPECÍFICA N°19/2008.	nodos/ddu/ddu-356.md
+ddu-357	circular	Circular DDU 357	Clasificación de equipamiento cuyo destino es "Guardería Infantil" o "After School".	nodos/ddu/ddu-357.md
+ddu-358	circular	Circular DDU 358	Unidades funcionales independientes. Complementa Circular Ord. N°384 DDU 117 de fecha 29.11.2002.	nodos/ddu/ddu-358.md
+ddu-359	circular	Circular DDU 359	Artículos 2.1.24. 2.1.27. y 2.1.33. de la Ordenanza General de Urbanismo y Construcciones (OGUC).	nodos/ddu/ddu-359.md
+ddu-361	circular	Circular DDU 361	Ley N°21.014 de Vivienda y Urbanismo de 2017, D.O. 25.05.2017, que modifica D.F.L. N°458 (V. y U.), de 1975, Ley General de Urbanismo y Construcciones (LGUC).	nodos/ddu/ddu-361.md
+ddu-363	circular	Circular DDU 363	Aplicación de las disposiciones que introdujo en los artículos 55°, 116 y 146 de la Ley General de Urbanismo y Construcciones, la Ley N°20.943, en relación a complejos deportivos con actividades educativas	nodos/ddu/ddu-363.md
+ddu-364	circular	Circular DDU 364	Clasificación de las plantas de revisión técnica dentro del uso de suelo actividad productiva conforme a dictamen N°16.565 del 02.03.16. de la Contraloría General de la República.	nodos/ddu/ddu-364.md
+ddu-365	circular	Circular DDU 365	Aplicación de los artículos 2.6.3., 2.6.15. y 2.6.16. de la Ordenanza General de Urbanismo y Construcciones (OGUC), para permisos de edificación en dos o más predios. Deja sin efecto Circular Ord. N°262, DDU ESPECÍFICA…	nodos/ddu/ddu-365.md
+ddu-366	circular	Circular DDU 366	Aplicación artículo 1.4.7. de la Ordenanza General de Urbanismo y Construcciones (OGUC). Deja sin efecto Circular Ord. N°0847, del 20.10.2008, DDU-ESPECÍFICA 30/2008	nodos/ddu/ddu-366.md
+ddu-367	circular	Circular DDU 367	Trimestre a considerar para el cálculo de los derechos municipales por permiso de edificación	nodos/ddu/ddu-367.md
+ddu-368	circular	Circular DDU 368	Sobre fusión y subdivisión simultanea de predios	nodos/ddu/ddu-368.md
+ddu-369	circular	Circular DDU 369	Artículo 2.6.12., de la Ordenanza General de Urbanismo y Construcciones. Complementa Circular DDU 168 , Circular DDU 270 y Circular DDU ESPECÍFICA N°08/09	nodos/ddu/ddu-369.md
+ddu-370	circular	Circular DDU 370	Evaluación de Circulares vigentes conforme a la Vigencia de la normativa específica que fundamenta la elaboración de formularios únicos Para actuaciones ante la Direcciones de Obras Municipales por la Ley N°20.563, Ley…	nodos/ddu/ddu-370.md
+ddu-372	circular	Circular DDU 372	Artículo 4.3.7. de la Ordenanza General de Urbanismo y Construcciones	nodos/ddu/ddu-372.md
+ddu-373	circular	Circular DDU 373	Aplicación de los artículos 6.1.8. y 4.1.7. de la Ordenanza General de Urbanismo y Construcciones (OGUC).	nodos/ddu/ddu-373.md
+ddu-374	circular	Circular DDU 374	Aplicación artículo 165° de la LGUC, sobre locales factibles de emplazar en conjuntos de viviendas económicas. Deja sin efecto frase final de número 1 de la Circular DDU 91. Deja sin efecto párrafo primero del número 3…	nodos/ddu/ddu-374.md
+ddu-375	circular	Circular DDU 375	Cierre de balcones y terrazas en edificios acogidos a Ley N°19.537 sobre copropiedad inmobiliaria; artículo 5.1.11. Ordenanza General de Urbanismo y Construcciones.	nodos/ddu/ddu-375.md
+ddu-376	circular	Circular DDU 376	Usos o destinos complementarios. Pertinencia aplicación artículo 4.14.2. de la Ordenanza General de Urbanismo y Construcciones; para efectos de aprobar un supermercado que cuenta con una panadería.	nodos/ddu/ddu-376.md
+ddu-377	circular	Circular DDU 377	Aplicación del artículo 140° de la Ley General de Urbanismo y Construcciones (LGUC).	nodos/ddu/ddu-377.md
+ddu-378	circular	Circular DDU 378	Aplicación de artículo 4.1.1., 4.1.2 y 4.1.4. de la Ordenanza General de Urbanismo y Construcciones.	nodos/ddu/ddu-378.md
+ddu-380	circular	Circular DDU 380	Artículos 2.1.28. inciso segundo de la Ordenanza General de Urbanismo y Construcciones (OGUC).	nodos/ddu/ddu-380.md
+ddu-381	circular	Circular DDU 381	Inciso segundo de artículo 2.4.2., de la OGUC no aplica en caso de proyectos acogidos a Ley N°19.537. Aplica Circular DDU 178.	nodos/ddu/ddu-381.md
+ddu-382	circular	Circular DDU 382	Excepciones contempladas en el artículo 5.1.7. inciso final de la Ordenanza General de Urbanismo y Construcciones.	nodos/ddu/ddu-382.md
+ddu-383	circular	Circular DDU 383	Aplicación del artículo 2.1.30. de la Ordenanza General de Urbanismo y Construcciones (OGUC), respecto de construcciones en plazas, parques y áreas verdes públicas.	nodos/ddu/ddu-383.md
+ddu-384	circular	Circular DDU 384	Aplicación del inciso quinto del artículo 5.2.6. de la Ordenanza General de Urbanismo y Construcciones (OGUC). Complementa Circular Ord. N°527, del 22.12.2016, DDU 326	nodos/ddu/ddu-384.md
+ddu-385	circular	Circular DDU 385	Sobre la procedencia de realizar modificación de deslindes, como condición para emitir un certificado de informaciones previas.	nodos/ddu/ddu-385.md
+ddu-386	circular	Circular DDU 386	Artículo 4.3.1. y siguientes de la Ordenanza General de Urbanismo y Construcciones. Aplicabilidad de condiciones de seguridad contra incendios a Terminal Aeroportuario.	nodos/ddu/ddu-386.md
+ddu-388	circular	Circular DDU 388	Artículo 116 LGUC, 5.1.1. y 5.1.2. de la OGUC, sobre pertinencia de permiso del Director de Obras Municipales a las denominadas "lagunas cristalinas".	nodos/ddu/ddu-388.md
+ddu-389	circular	Circular DDU 389	Avalúo fiscal a considerar para el cálculo de derechos de subdivisión y loteo.	nodos/ddu/ddu-389.md
+ddu-390	circular	Circular DDU 390	Evaluación de Circulares. Deja sin efecto algunas materias contenidas en Circulares en la forma que indica.	nodos/ddu/ddu-390.md
+ddu-391	circular	Circular DDU 391	Aplicación artículos 1.1.2. y 2.6.1. de la OGUC respecto de características de la edificación continua. Deja sin efecto Circular DDU 360.	nodos/ddu/ddu-391.md
+ddu-395	circular	Circular DDU 395	Art. 4.1.7. Numeral 1 de OGUC. Complementa Circular Ord. N°167 DDU 351 del 08.05.2017.	nodos/ddu/ddu-395.md
+ddu-396	circular	Circular DDU 396	Modifica las Circulares DDU 279 y DDU - ESPECÍFICA N°02/2015. Reemplaza Circular DDU 393.	nodos/ddu/ddu-396.md
+ddu-398	circular	Circular DDU 398	Instruye respecto de la elaboración de Ordenanzas para los Planes Reguladores Intercomunales y Metropolitanos, y Ordenanzas Locales para los Planes Reguladores Comunales, Seccionales y Enmiendas mediante el "Manual…	nodos/ddu/ddu-398.md
+ddu-400	circular	Circular DDU 400	Declaración, reglamentación y reconocimiento, según corresponda, de las áreas de protección de recursos de valor patrimonial cultural, en PRC, referidos a Zonas y/o Inmuebles de Conservación Histórica y Monumentos…	nodos/ddu/ddu-400.md
+ddu-401	circular	Circular DDU 401	Complementa Circulares Ord. N°0310 de fecha 09.07.15, DDU 288 y Ord. N°015, de fecha 20.03.17, DDU 340, en relación a la exigencia de estacionamientos de bicicletas en condominios acogidos al régimen de copropiedad…	nodos/ddu/ddu-401.md
+ddu-402	circular	Circular DDU 402	Artículo 4.1.7. Ordenanza General de Urbanismo y Construcciones (OGUC). Rampas de acceso en edificios. Complementa Circular Ord. N°167 DDU 351 de fecha 08.05.2017.	nodos/ddu/ddu-402.md
+ddu-403	circular	Circular DDU 403	Artículo 2°, de la Ley N°19.537 sobre copropiedad Inmobiliaria. Bienes comunes Edificados.	nodos/ddu/ddu-403.md
+ddu-404	circular	Circular DDU 404	Circular DDU 400	nodos/ddu/ddu-404.md
+ddu-405	circular	Circular DDU 405	Informa sobre la publicación de la Ley N°21.078, sobre Transparencia del Mercado del suelo e Incrementos de Valor por Ampliaciones del Límite Urbano, en materia de planes reguladores o seccionales	nodos/ddu/ddu-405.md
+ddu-406	circular	Circular DDU 406	Deja sin efecto Circular Ord. N°0304, del 09.04.2008, DDU 203.	nodos/ddu/ddu-406.md
+ddu-407	circular	Circular DDU 407	Anteproyecto en predios que se pretenden fusionar y que cuentan con edificaciones con recepción definitiva o con permisos de edificación vigentes. Efectos de la fusión de terrenos y otorgamiento de permisos en el…	nodos/ddu/ddu-407.md
+ddu-411	circular	Circular DDU 411	Imparte instrucciones sobre los artículos 28 quinquies y 28 sexies incorporados a la Ley General de Urbanismo y Construcciones por medio de la Ley N°21.078, sobre Transparencia del Mercado del Suelo e Incrementos de…	nodos/ddu/ddu-411.md
+ddu-413	circular	Circular DDU 413	Validez de los incentivos y condiciones establecidos en los instrumentos de planificación territorial. Complementa Circular Ord. N°151 de fecha 09.03.18 DDU 405, relativa a Ley N°21.078, sobre Transparencia del Mercado…	nodos/ddu/ddu-413.md
+ddu-414	circular	Circular DDU 414	Artículo 2.6.2. de la Ordenanza General de Urbanismo y Construcciones (OGUC).	nodos/ddu/ddu-414.md
+ddu-417	circular	Circular DDU 417	Instruye sobre aplicación de ciertas disposiciones del artículo 55° de la Ley General de Urbanismo y Construcciones.	nodos/ddu/ddu-417.md
+ddu-419	circular	Circular DDU 419	Artículos 116° de Ley General de Urbanismo y Construcciones y Artículos 2.1.30. y 2.1.31. de Ordenanza General de Urbanismo y Construcciones	nodos/ddu/ddu-419.md
+ddu-420	circular	Circular DDU 420	Modifica la Circular Ord. N°0353, del 29.05.2009, DDU 219, sobre Ámbito de acción del Plan Regulador Intercomunal o Metropolitano en área urbana y área rural.	nodos/ddu/ddu-420.md
+ddu-421	circular	Circular DDU 421	Artículos 2.1.27., 2.1.32. y 2.1.33. de la Ordenanza General de Urbanismo y Construcciones (OGUC), actividades clase Servicios, tipo de uso de suelo Equipamiento.	nodos/ddu/ddu-421.md
+ddu-423	circular	Circular DDU 423	Artículo 2.1.31. de la Ordenanza General de Urbanismo y Construcciones	nodos/ddu/ddu-423.md
+ddu-424	circular	Circular DDU 424	Definición de Línea Oficial en artículo 1.1.2. de la Ordenanza General de Urbanismo y Construcciones.	nodos/ddu/ddu-424.md
+ddu-425	circular	Circular DDU 425	Aplicación artículos 58 y 165 de la LGUC, sobre procedencia de patente a locales factibles de emplazar en conjuntos de viviendas económicas. Complementa Circular DDU 374	nodos/ddu/ddu-425.md
+ddu-427	circular	Circular DDU 427	Modifica la Circular DDU N°279 del año 2014 y la Circular Específica N°02/2015, por las razones que se indican.	nodos/ddu/ddu-427.md
+ddu-429	circular	Circular DDU 429	Unifica criterios procedimientos Direcciones de Obra en el contexto del virus COVID-19.	nodos/ddu/ddu-429.md
+ddu-430	circular	Circular DDU 430	Instruye respecto de la incorporación y aplicación, en los procesos de formulación y modificaciones de los Instrumentos de Planificación, del procedimiento de Evaluación Ambiental Estratégica. Complementa Circulares…	nodos/ddu/ddu-430.md
+ddu-431	circular	Circular DDU 431	Permiso de Reconstrucción, aplicación de los numerales 3 y 6.1. del artículo 5.1.4. de la Ordenanza General de Urbanismo y Construcciones.	nodos/ddu/ddu-431.md
+ddu-432	circular	Circular DDU 432	Artículos 2.1.24. 2.1.27. y 2.1.33. de la Ordenanza General de Urbanismo y Construcciones (OGUC).	nodos/ddu/ddu-432.md
+ddu-433	circular	Circular DDU 433	Modifica la Circular Ord. N°0654 de fecha 19 de diciembre de 2014, DDU 279	nodos/ddu/ddu-433.md
+ddu-434	circular	Circular DDU 434	Artículos 2.1.24., 2.1.27. y 2.1.33. de la Ordenanza General de Urbanismo y Construcciones (OGUC)	nodos/ddu/ddu-434.md
+ddu-435	circular	Circular DDU 435	Pertinencia de exigir condiciones especiales de accesibilidad en las autorizaciones a que alude el artículo 55 de la LGUC y aplicación del artículo 2.2.4. bis de la OGUC.	nodos/ddu/ddu-435.md
+ddu-437	circular	Circular DDU 437	Instruye sobre artículo 117 de la Ley General de Urbanismo y Construcciones bajo la actual emergencia sanitaria.	nodos/ddu/ddu-437.md
+ddu-438	circular	Circular DDU 438	Dictamen N° 10.084 de fecha 17 de junio de 2020, de la Contraloría General de la República, Sobre la Posibilidad de Desarrollar en Forma Remota las Etapas de Participación Ciudadana en los Procedimientos de Aprobación…	nodos/ddu/ddu-438.md
+ddu-440	circular	Circular DDU 440	Modifica Circular DDU 398, según indica. Reemplaza numeral 3 del “MANUAL PARA LA CONFECCIÓN DE LAS ORDENANZAS LOCALES DE LOS PLANES REGULADORES COMUNALES (PRC)”.	nodos/ddu/ddu-440.md
+ddu-441	circular	Circular DDU 441	Complementa Circular Ord. N°296, de 20.07.2020. DDU 437 , que instruye sobre artículo 117° de la Ley General de Urbanismo y Construcciones bajo la actual emergencia sanitaria.	nodos/ddu/ddu-441.md
+ddu-442	circular	Circular DDU 442	Modifica Circulares DDU 407 y DDU 411 , y deja sin efecto Circular DDU 409 , por las razones que indica.	nodos/ddu/ddu-442.md
+ddu-443	circular	Circular DDU 443	Exigencia de informe de pertinencia del Servicio de Evaluación Ambiental (SEA) y de la Resolución de Calificación Ambiental (RCA), como requisito previo para el otorgamiento de permisos de construcción y/o urbanización.	nodos/ddu/ddu-443.md
+ddu-444	circular	Circular DDU 444	Instruye sobre la postergación de permisos de subdivisión, loteo o urbanización predial y de construcciones, de acuerdo a las disposiciones contenidas en el artículo 117 de la LGUC, en relación con lo señalado en el…	nodos/ddu/ddu-444.md
+ddu-446	circular	Circular DDU 446	Modifica Circular DDU 165, según indica. Reemplaza formularios grupo 2 "Formularios de permiso de edificación".	nodos/ddu/ddu-446.md
+ddu-447	circular	Circular DDU 447	Imparte instrucciones para la tramitación de permisos ante las DOM, conforme a las nuevas exigencias de la Ley N°2D.958 que Establece un Sistema de Aportes al Espacio Público. Modifica y deja sin efecto Circulares que…	nodos/ddu/ddu-447.md
+ddu-448	circular	Circular DDU 448	Marco reglamentario y metodológico para la confección de los Planes de Inversiones en Infraestructura de Movilidad y Espacio Público (PIlMEP).	nodos/ddu/ddu-448.md
+ddu-449	circular	Circular DDU 449	Informa modificaciones introducidas por el DS N° 16 (V. Y U.) de 2020 al DS 14 (V. Y U.) de 2017, que a su vez modifica la Ordenanza General de Urbanismo y Construcciones, para efectos de la implementación la Ley…	nodos/ddu/ddu-449.md
+ddu-450	circular	Circular DDU 450	Aplicación del artículo 2.1.29. de la OGUC, cuando se trata de aerogeneradores y centrales eólicas de generación de energía eléctrica o parques eólicos. Complementa Circular Ord. N° 0148 de fecha 18.02.2010…	nodos/ddu/ddu-450.md
+ddu-451	circular	Circular DDU 451	Reemplaza Formularios de solicitudes del grupo 2 que indica, distribuidos por la Circular DDU 446.	nodos/ddu/ddu-451.md
+ddu-452	circular	Circular DDU 452	Aplicación artículo 2.1.18. de la OGUC. Áreas de protección de recursos de valor natural definidas por un IPT con anterioridad al D.S. N°10 (V. Y U.) de 2009, deben ser consideradas como áreas colocadas bajo protección…	nodos/ddu/ddu-452.md
+ddu-453	circular	Circular DDU 453	Aplicación del artículo 2.6.4. y 2.6.18. de la Ordenanza General de Urbanismo y Construcciones (OGUC).	nodos/ddu/ddu-453.md
+ddu-455	circular	Circular DDU 455	Informa, recapitulativamente, sobre los pronunciamientos emitidos por la División de Desarrollo Urbano respecto del artículo 55 de la Ley General de Urbanismo y Construcciones y del Decreto Ley N° 3.516 de 1980, y…	nodos/ddu/ddu-455.md
 ddu-456	circular	Circular DDU 456		nodos/ddu/ddu-456.md
 ddu-456-fig-1	figura	Circular DDU 456, CORTE ESQUEMÁTICO / Sin Escala		nodos/ddu/ddu-456-fig-1.md
 ddu-456-fig-2	figura	Circular DDU 456, PLANTA AZOTEA / Sin Escala		nodos/ddu/ddu-456-fig-2.md
+ddu-457	circular	Circular DDU 457	Solicitudes de permisos, autorizaciones y recepciones no pueden ser suscritas por dos o más profesionales, en cada ámbito de actuación	nodos/ddu/ddu-457.md
+ddu-458	circular	Circular DDU 458	Reemplaza formularios grupo 1 "Formularios de permiso de obra menor" de la Circular. DDU 165, según indica. Deja sin efecto Circular DDU 210.	nodos/ddu/ddu-458.md
+ddu-459	circular	Circular DDU 459	Aplicación del artículo 2.1.29. de la OGUC, Clasificación de las edificaciones e instalaciones destinadas a Infraestructura Energética. Calefacción distrital.	nodos/ddu/ddu-459.md
+ddu-460	circular	Circular DDU 460	Concepto de aumento del volumen de construcción contenido en el Artículo 62 de la LGUC, y su aplicación a viviendas.	nodos/ddu/ddu-460.md
+ddu-461	circular	Circular DDU 461	Informa sobre la publicación en el Diario Oficial del D.S N° 12 (V. Y U.) de 2020, que modifica diversos cuerpos normativos, en materia de Estudios de Impacto sobre el Sistema de Transporte Urbano y transición hacia el…	nodos/ddu/ddu-461.md
+ddu-462	circular	Circular DDU 462	Modifica instrucciones impartidas a través de las Circulares Ord. N°174 de fecha 03 de abril de 2020, (DDU 429), Ord. N°280, de fecha 02 de julio de 2020, (DDU 436), y Circular Ord. N°0428 de fecha 28 de octubre de…	nodos/ddu/ddu-462.md
+ddu-463	circular	Circular DDU 463	Ingreso de solicitudes y tramitación de expedientes mediante soporte papel o digital.	nodos/ddu/ddu-463.md
+ddu-464	circular	Circular DDU 464	Modifica Circular Ord. N° 0491, de 15 junio de 2007, DDU Específica N°42/2007, referida a la aplicación del inciso tercero del artículo 136 de la Ley General de Urbanismo y Construcciones.	nodos/ddu/ddu-464.md
+ddu-465	circular	Circular DDU 465	Deja sin efecto instrucciones contenidas en Circular Ord. N00227, del 04 de abril de 2007, DDU Específica N°08/2007 y Circular Ord. N°0184, del 27 de marzo de 2009, DDU Específica N°OS/2009, por las razones que indica.	nodos/ddu/ddu-465.md
+ddu-466	circular	Circular DDU 466	Informa sobre la publicación en el Diario Oficial de la Ley Nº 21.450, que modificó la Ley General de Urbanismo y Construcciones (LGUC), la Ley Nº 16.391 que crea el Ministerio de la Vivienda y Urbanismo y el DL Nº…	nodos/ddu/ddu-466.md
+ddu-468	circular	Circular DDU 468	Establece categorización de uso de suelo para el destino consultado.	nodos/ddu/ddu-468.md
+ddu-469	circular	Circular DDU 469	Imparte instrucciones para la aplicación del Párrafo 2° del Capítulo I de la Ley Sobre Gestión de Suelo para la Integración Social y Urbana y Plan de Emergencia Habitacional, "Habilitación Normativa de Terrenos".	nodos/ddu/ddu-469.md
+ddu-470	circular	Circular DDU 470	Uso de suelo aplicable a edificaciones, instalaciones y redes asociadas a la generación de Hidrógeno.	nodos/ddu/ddu-470.md
+ddu-471	circular	Circular DDU 471	Modifica Circular Ord . Nº 0427, de fecha 28.10.2020, DDU Nº444/2020, que instruye sobre la postergación de permisos de subdivisión, loteo o urbanización predial y de construcciones, de acuerdo a las disposiciones…	nodos/ddu/ddu-471.md
+ddu-472	circular	Circular DDU 472	Recomendaciones metodológicas para la Evaluación Ambiental Estratégica en el caso de la Habilitación Normativa de Terrenos, de acuerdo a la Ley Nº 21.450, Sobre Integración Social en la Planificación Urbana, Gestión de…	nodos/ddu/ddu-472.md
+ddu-473	circular	Circular DDU 473	Imparte instrucciones para la adaptación de los procedimientos acogidos al artículo 50 de la Ley General de Urbanismo y Construcciones, con el objeto de que puedan continuar su tramitación acogiéndose al procedimiento…	nodos/ddu/ddu-473.md
+ddu-474	circular	Circular DDU 474	Decreto Supremo Nº 13 (V. y U.) del 03.06.2021, D.O. 28.02.2022, que modifica Decreto Supremo Nº 47 (V. y U.) de 1992, Ordenanza General de Urbanismo y Construcciones, respecto de obras exceptuadas de permiso.	nodos/ddu/ddu-474.md
+ddu-475	circular	Circular DDU 475	ANT.: Dictamen de la Contraloría General de la República Nº 2.745 de fecha, 15.01.2019. Dictamen de la Contraloría General de la República Nº E240671, de fecha 29.07.2022. MAT.: Modifica Circular Ord. Nº 0347, de fecha…	nodos/ddu/ddu-475.md
+ddu-477	circular	Circular DDU 477	Autorizaciones exigibles a redes de fibra óptica y los nodos de telecomunicaciones, y normas sobre usos de suelo aplicables.	nodos/ddu/ddu-477.md
+ddu-479	circular	Circular DDU 479	Instruye respecto de las obras que pueden ejecutarse en antejardín en relación a las exigencias de Decreto Nº 548 del Ministerio de Educación para y las disposiciones de la Ley General de Urbanismo y Construcciones…	nodos/ddu/ddu-479.md
+ddu-480	circular	Circular DDU 480	Modifica y complementa circular Ord. Nº 0230 de fecha 27 de mayo de 2022 (DDU 466); circular Ord. Nº 0458 de fecha 14 de octubre de 2022 (DDU 469); circular Ord. 0568 de fecha 16 de diciembre de 2022 (DDU 472) y…	nodos/ddu/ddu-480.md
+ddu-481	circular	Circular DDU 481	Informa cambios efectuados por el Decreto Supremo N° 57 (V. Y U.) de 2018, publicado en el D. O. el día 6 de abril de 2023, que ajusta la Ordenanza General de Urbanismo y Construcciones a las leyes 21.078 sobre…	nodos/ddu/ddu-481.md
+ddu-482	circular	Circular DDU 482	Aplicación artículo 60º de la Ley General de Urbanismo y Construcciones, artículos 2.1.17. de la Ordenanza Genera l de Urbanismo y Construcciones en relación a las "Zonas no edificables". Aplicación del Párrafo 2° del…	nodos/ddu/ddu-482.md
+ddu-483	circular	Circular DDU 483	Imparte instrucciones sobre la forma en que se deberá dar cumplimiento a la obligación consagrada en el inciso primero del artículo 9 de la Ley Sobre Gestión de Suelo para la Integración Social y Urbana y Plan de…	nodos/ddu/ddu-483.md
+ddu-484	circular	Circular DDU 484	Fecha de ingreso de un expediente cuando se realiza por medios electrónicos, Artículos 1.1.3 y 1.4.2. de la Ordenanza General de Urbanismo y Construcciones.	nodos/ddu/ddu-484.md
+ddu-485	circular	Circular DDU 485	Establece categorización de uso de suelo para destino ferretería.	nodos/ddu/ddu-485.md
+ddu-488	circular	Circular DDU 488	Recepción definitiva de obras. Artículo 25 Bis de la Ley N°19.300	nodos/ddu/ddu-488.md
+ddu-489	circular	Circular DDU 489	Modifica circular Ord. Nº 0245, de fecha 20 de junio de 2016 (DDU 315).	nodos/ddu/ddu-489.md
+ddu-491	circular	Circular DDU 491	Aplicación artículo 2.1.28. inciso final de la Ordenanza General de Urbanismo y Construcciones.	nodos/ddu/ddu-491.md
+ddu-492	circular	Circular DDU 492	Instruye sobre los contenidos, antecedentes y oportunidad para solicitar el "informe de procedencia de Consulta Indígena", en el marco de la elaboración y modificación de los instrumentos de planificación territorial…	nodos/ddu/ddu-492.md
+ddu-493	circular	Circular DDU 493	Instruye respecto a los procedimientos de consulta pública y aprobación de la Imagen Objetivo y Anteproyecto en instrumentos de planificación territorial. Ajusta y complementa Circular DDU 481.	nodos/ddu/ddu-493.md
+ddu-494	circular	Circular DDU 494	Distribuye Formularios Únicos para aplicación de la Ley N°20.234, cuyo procedimiento de saneamiento y regularización de loteos, fue modificado por la Ley N°21.477.	nodos/ddu/ddu-494.md
+ddu-495	circular	Circular DDU 495	Artículos 2.1.27., 2.1.32. y 2.1.33. de la Ordenanza General de Urbanismo y Construcciones, Uso de Suelo Equipamiento, Actividad "Preuniversitario".	nodos/ddu/ddu-495.md
+ddu-496	circular	Circular DDU 496	Deja sin efecto Circular Ord. Nº 474 de fecha 12.07.2007, DDU-ESPECÍFICA Nº35/2007 e instruye sobre la aplicación del artículo 2.6.4. de la Ordenanza General de Urbanismo y Construcciones (OGUC) en casos que indica.	nodos/ddu/ddu-496.md
 ddu-497	circular	Circular DDU 497		nodos/ddu/ddu-497.md
 ddu-497-fig-1	figura	Circular DDU 497, Esquema 1 (sin escala)		nodos/ddu/ddu-497-fig-1.md
 ddu-497-fig-2	figura	Circular DDU 497, Esquema 2, Regla General (sin escala)		nodos/ddu/ddu-497-fig-2.md
 ddu-497-fig-3	figura	Circular DDU 497, Esquema 3, Regla General (sin escala)		nodos/ddu/ddu-497-fig-3.md
 ddu-497-fig-4	figura	Circular DDU 497, Esquema 4, Excepción aplicable solo a edificios de planta ortogonal (sin escala)		nodos/ddu/ddu-497-fig-4.md
+ddu-498	circular	Circular DDU 498	Aplicación artículo 2.6.11. y siguientes de la OGUC. Altura del volumen teórico en un predio de forma irregular en zona sin límite de altura. Modifica punto 4 de Circular DDU-ESPECÍFICA Nº16/2008; Deja sin efecto…	nodos/ddu/ddu-498.md
+ddu-499	circular	Circular DDU 499	Posibilidad de que "viviendas de interés público" sean destinadas a beneficiarios del subsidio de arriendo. Aplicación de los artículos 27 y 184 bis de la LGUC.	nodos/ddu/ddu-499.md
+ddu-500	circular	Circular DDU 500	Aplicación de lo dispuesto en el artículo 184 del D.F.L. Nº 458 de 1975, Ley General de Urbanismo y Construcciones. Incentivos en las normas urbanísticas. Complementa apartado 6 de la Circular DDU 413 en el sentido que…	nodos/ddu/ddu-500.md
+ddu-501	circular	Circular DDU 501	Recepción definitiva de obras. Artículo 25 Bis de la Ley Nº 19.300. Complementa y modifica Circular Ord. Nº 400, de fecha 06.10.2023, DDU 488,	nodos/ddu/ddu-501.md
+ddu-502	circular	Circular DDU 502	Inciso tercero del artículo 129º de la Ley General de Urbanismo y Construcciones (LGUC). Carta de resguardo en urbanizaciones que ejecuten los Servicios de Vivienda y Urbanización (SERVIU).	nodos/ddu/ddu-502.md
+ddu-503	circular	Circular DDU 503	Proyectos de alteración y de ampliación en edificaciones colectivas de viviendas económicas destinadas a vivienda social.	nodos/ddu/ddu-503.md
+ddu-504	circular	Circular DDU 504	Recepción definitiva de edificaciones en loteos con construcción simultánea cuyas obras de urbanización se encuentran garantizadas. Deja sin efecto Circular Ord. N°00067 de fecha 11 de marzo de 2004 (DDU 132)	nodos/ddu/ddu-504.md
+ddu-505	circular	Circular DDU 505	Complementa Circular Ord. N°409, de 2022 ( DDU 468 )	nodos/ddu/ddu-505.md
+ddu-506	circular	Circular DDU 506	Artículo 124º de la Ley General de Urbanismo y Construcciones	nodos/ddu/ddu-506.md
+ddu-507	circular	Circular DDU 507	Instruye respecto a la aplicación de las disposiciones incorporadas por el DS 57, que modifica la OGUC para adecuarla a la Ley 21078 y a la Ley 21074, particularmente respecto al artículo 28 undecies letra c), sobre el…	nodos/ddu/ddu-507.md
+ddu-508	circular	Circular DDU 508	Instruye respecto al procedimiento de recepción de obras conforme al artículo 5.2.6. de la OGUC y en el marco de la aplicación de la Ley 21.450	nodos/ddu/ddu-508.md
+ddu-509	circular	Circular DDU 509	Procedimiento de saneamiento y regularización de leteos, instrucciones para la aplicación de la Ley Nº 20.234 y sus modificaciones por las leyes Nº21.477 y 21.585. Deja sin efecto la Circular Ord. 214 del 23.05.2016…	nodos/ddu/ddu-509.md
+ddu-510	circular	Circular DDU 510	Instruye respecto de la elaboración de los Estudios de Riesgo para los Planes Reguladores Intercomunales y Metropolitanos, Planes Reguladores Comunales y Seccionales, mediante la "Guía Metodológica para la Elaboración…	nodos/ddu/ddu-510.md
+ddu-511	circular	Circular DDU 511	Informa publicación de Ley. Deja sin efecto la Circular Ord. N°392 de fecha 03.10.2023, DDU 487.	nodos/ddu/ddu-511.md
+ddu-512	circular	Circular DDU 512	Artículo 2.1.30. de la Ordenanza General de Urbanismo y Construcciones.	nodos/ddu/ddu-512.md
+ddu-513	circular	Circular DDU 513	Informa entrada en vigencia de normas e imparte instrucciones sobre las mismas.	nodos/ddu/ddu-513.md
+ddu-514	circular	Circular DDU 514	Distribuye Formulario con formato tipo del Informe del revisor independiente para proyectos de obras de edificación, según lo dispuesto en la Ley N® 21.718 que modifica el artículo 116 bis de la Ley General de…	nodos/ddu/ddu-514.md
+ddu-516	circular	Circular DDU 516	Informa respecto a la elaboración y gestión de los Planes Reguladores Comunales mediante el documento "Recomendaciones para elaboración de bases de licitación o Términos de Referencia, Elaboración o modificación de…	nodos/ddu/ddu-516.md
+ddu-517	circular	Circular DDU 517	Instruye respecto al artículo 28 septies de la Ley General de Urbanismo y Construcciones (LGUC), y el artículo 2.1.4. de su Ordenanza General (OGUC), sobre acceso a la información, promulgación, entrada en vigencia y…	nodos/ddu/ddu-517.md
 ddu-518	circular	Circular DDU 518		nodos/ddu/ddu-518.md
+ddu-520	circular	Circular DDU 520	Reemplaza formularios que indica, distribuidos por la circular DDU 458, del Grupo 1 "FORMULARIOS DE PERMISO DE OBRA MENOR".	nodos/ddu/ddu-520.md
+ddu-521	circular	Circular DDU 521	Publicación de la Ley Nº 21.725 que "modifica la Ley Nº20.898 con el objeto de ampliar los plazos de vigencia del procedimiento simplificado para la regularización de viviendas de autoconstrucción". Deja sin efecto…	nodos/ddu/ddu-521.md
+ddu-522	circular	Circular DDU 522	Normativa urbanística aplicable a proyectos que contemplen sistemas de almacenamiento de energía puros o aislados, de tipo electroquímico, en particular en sistemas de baterías.	nodos/ddu/ddu-522.md
+ddu-523	circular	Circular DDU 523	Informa entrada en vigencia de la ley Nº 21. 741 que Modifica Diversos Cuerpos Legales Con el Objeto de Atender Fenómenos Urbanos Consolidados en el Territorio, Urgentes, que Afectan a la Población. Complementa…	nodos/ddu/ddu-523.md
+ddu-524	circular	Circular DDU 524	Inciso cuarto del artículo 116º de la Ley General de Urbanismo y Construcciones (LGUC). Infraestructura de Transporte ejecutada por el Estado. Caletas pesqueras artesanales.	nodos/ddu/ddu-524.md
+ddu-525	circular	Circular DDU 525	Informa de normas a las que se refiere el artículo segundo transitorio de la Ley 21.718 sobre Agilización de Permisos de Construcción con entrada en vigencia el 30 de mayo de 2025, e imparte instrucciones sobre las…	nodos/ddu/ddu-525.md
+ddu-526	circular	Circular DDU 526	Informa puesta en marcha del sistema de información de los procesos de elaboración y aprobación de los instrumentos de planificación territorial – “Portal IPT”, según lo dispuesto en el artículo 28 undecies, letra b)…	nodos/ddu/ddu-526.md
+ddu-527	circular	Circular DDU 527	Artículos 59, 59 bis, y 121 de la LGUC, y artículo 2.1.31. de la OGUC. Terrenos declarados de utilidad pública para parque comunal o intercomunal. Deja sin efecto circular Ord. Nº 0027 de fecha 23 de enero de 2020, DDU…	nodos/ddu/ddu-527.md
+ddu-528	circular	Circular DDU 528	Normativa aplicable al Tratamiento de Normativa aplicable al Tratamiento de espacio público.	nodos/ddu/ddu-528.md
+ddu-529	circular	Circular DDU 529	Normativa urbanística aplicable a proyectos que tengan por finalidad la desalinización de agua de mar.	nodos/ddu/ddu-529.md
+ddu-530	circular	Circular DDU 530	Informa publicación y entrada en vigencia de la ley Nº21.807 que modifica diversos cuerpos legales con el objeto de fortalecer y modernizar el sistema de planificación territorial del país.	nodos/ddu/ddu-530.md
+ddu-531	circular	Circular DDU 531	Artículos 5.1.17. y 5.1.18. de la Ordenanza General de Urbanismo y Construcciones. Modificación de proyecto. Complementa circular Ord. Nº 0535 de fecha 26 de diciembre de 2016. (DDU 328)	nodos/ddu/ddu-531.md
 ddu-532	circular	Circular DDU 532		nodos/ddu/ddu-532.md
+ddu-533	circular	Circular DDU 533	Prórroga extraordinaria por dieciocho (18) meses adicionales de permisos de construcción vigentes y sin inicio de obras a la fecha de entrada en vigencia del D.S. Nº33 (V. y U.) de 2024. Instruye criterios para su…	nodos/ddu/ddu-533.md
+ddu-534	circular	Circular DDU 534	Reglamentación aplicable en zonas declaradas afectadas por catástrofe para la solicitud y otorgamiento de permisos y recepciones, o la presentación de declaraciones juradas. Artículo 116 bis D) de la LGUC. Ley Nº…	nodos/ddu/ddu-534.md
+ddu-535	circular	Circular DDU 535	Evaluación de Circulares conforme a modificaciones a la normativa de urbanismo y construcciones. Deja sin efecto instrucciones contenidas en Circulares que indica.	nodos/ddu/ddu-535.md
+ddu-536	circular	Circular DDU 536	CAPÍTULO II De la ejecución de obras de urbanización, edificación e instalaciones complementarias, Párrafo 4° de las obligaciones del urbanizador de la LGUC. Artículo 15 de la ley Nº 20.234 que Establece un…	nodos/ddu/ddu-536.md
+ddu-537	circular	Circular DDU 537	Elaboración de los Estudios de Riesgo para los Instrumentos de Planificación Territorial, de acuerdo a lo dispuesto en la Ley Nº 21.364 y en el Decreto Nº 86 de 2023 de Ministerio del Interior y Seguridad Pública…	nodos/ddu/ddu-537.md
+ddu-538	circular	Circular DDU 538	Imparte instrucciones en relación con el artículo sexto transitorio de la ley N°21.807, que modifica diversos cuerpos legales con el objeto de fortalecer y modernizar el sistema de planificación territorial del país.	nodos/ddu/ddu-538.md
+ddu-539	circular	Circular DDU 539	Informa respecto a la elaboración y gestión de los Planes Reguladores Intercomunales y Planes Reguladores Metropolitanos, mediante el documento "Recomendaciones para elaboración de bases de licitación o Términos de…	nodos/ddu/ddu-539.md
+ddu-540	circular	Circular DDU 540	Imparte instrucciones para la aplicación de los artículos 183 y 184 de la Ley General de Urbanismo y Construcciones (LGUC). Condiciones e incentivos en las normas urbanísticas.	nodos/ddu/ddu-540.md
+ddu-541	circular	Circular DDU 541	Nuevas herramientas y alcances en materia de planificación y gestión urbana incorporadas por la Ley 21.807.	nodos/ddu/ddu-541.md
+ddu-542	circular	Circular DDU 542	Imparte instrucciones sobre Decreto Supremo Nº10, (V. y U.), de 2025, que modifica la Ordenanza General de Urbanismo y Construcciones en materia de técnicas habilitantes alternativas al permiso o autorización para la…	nodos/ddu/ddu-542.md
+ddu-543	circular	Circular DDU 543	Distribuye formularios únicos nacionales para Declaraciones Juradas, de acuerdo con el D.S. Nº10, (V. y U.), de 2025, que modifica la Ordenanza General de Urbanismo y Construcciones en materia de técnicas habilitantes…	nodos/ddu/ddu-543.md
+ddu-544	circular	Circular DDU 544	Ley Nº 21.807 que modifica diversos cuerpos legales con el objeto de fortalecer y modernizar el sistema de planificación territorial del país. Habilitación Normativa de Terrenos. Complementa Circular Ord. Nº087 de…	nodos/ddu/ddu-544.md
+ddu-545	circular	Circular DDU 545	Reemplaza formularios que indica, distribuidos por la Circular Ord. N°07, de fecha 10.01.2025, DDU 514, del Grupo 15 "Formato Tipo de Informe del Revisor Independiente"	nodos/ddu/ddu-545.md
+ddu-546	circular	Circular DDU 546	Aplicación del artículo 5.1.2. numeral 2 de la Ordenanza General de Urbanismo y Construcciones; pérgolas. Complementa Circular Ord. Nº 265, de fecha 24 de abril de 2026, DDU 542.	nodos/ddu/ddu-546.md
+ddu-547	circular	Circular DDU 547	Imparte instrucciones sobre Decreto Supremo N°5, (V. y U.), de 2025, que modifica la Ordenanza General de Urbanismo y Construcciones en materia de urbanizaciones voluntarias. Deja sin efecto y modifica circulares según…	nodos/ddu/ddu-547.md
+ddu-548	circular	Circular DDU 548	Distribuye formularios únicos nacionales para actuaciones relativas a obras de urbanización, subdivisiones y fusión predial, actualizados en el marco del Decreto Supremo Nº5 (V. y U.) de 2025, que introdujo…	nodos/ddu/ddu-548.md
+ddu-549	circular	Circular DDU 549	Modifica Circular Ord. 390 de fecha 03.05.2007, DDU - ESPECÍFICA N° 22/2007; Circular Ord. 371 de fecha 26.07.2024, DDU 504; y Circular Ord. 362 de fecha 25.06.2026, DDU 547.	nodos/ddu/ddu-549.md
+ddu-550	circular	Circular DDU 550	Informa sobre procedimiento de inicio de elaboración o modificación de Instrumentos de Planificación Territorial, referido al artículo 27 ter de la LGUC y vinculación con Consejo de Ministros para la Sustentabilidad y…	nodos/ddu/ddu-550.md
+ddu-551	circular	Circular DDU 551	Artículos 129, 175 y 179 de la Ley General de Urbanismo y Construcciones. Artículos 2.2.5. Bis B, 2.2.5. Bis E y 5.2.6. de la Ordenanza General de Urbanismo y Construcciones.	nodos/ddu/ddu-551.md
+ddu-552	circular	Circular DDU 552	Precisa las profesiones idóneas que deben poseer el o los profesionales especialistas que suscriben un estudio fundado de riesgo para un proyecto cuyo predio se encuentra emplazado en áreas de riesgo por falla geológica.	nodos/ddu/ddu-552.md
 ddu-553	circular	Circular DDU 553	Sobre condominios de densificación predial de hasta 4 viviendas (art. 6.2.9 OGUC) en zonas de catástrofe: se ejecutan con declaración jurada de inicio de obras, no permiso de edificación. Modifica DDU 534.	nodos/ddu/ddu-553.md
 ddu-esp-01-07	circular	Circular DDU-Específica N° 01/2007		nodos/ddu/ddu-esp-01-07.md
+ddu-esp-01-08	circular	Circular DDU-Específica N° 1/2008	Aplicación artículos 2.6.15 y 2.6.16, de la OGUC	nodos/ddu/ddu-esp-01-08.md
+ddu-esp-01-09	circular	Circular DDU-Específica N° 1/2009	Aplicación artículo 5.1.4. N°2 letra A de la OGUC. Cumplimiento de normas urbanísticas en ampliaciones de viviendas sociales, viviendas progresivas e infraestructuras sanitarias	nodos/ddu/ddu-esp-01-09.md
+ddu-esp-01-10	circular	Circular DDU-Específica N° 1/2010	Artículo 2.4.2. de OGUC, sobre dimensiones de los estacionamientos.	nodos/ddu/ddu-esp-01-10.md
+ddu-esp-01-11	circular	Circular DDU-Específica N° 1/2011	Aplicación del artículo 2.6.3. inciso 13 de la OGUC, sobre distanciamientos y adosamientos de construcciones subterráneas. Reemplaza Circular Ord. N°0155 del 19 Febrero 2010; DDU- Específica N°05/2010, en virtud de…	nodos/ddu/ddu-esp-01-11.md
+ddu-esp-01-14	circular	Circular DDU-Específica N° 1/2014	Aplicación artículo 5.1.11. de la O.G.U.C. Complementa Circular Ord. Nº300 de fecha 14.08.02, DDU 110.	nodos/ddu/ddu-esp-01-14.md
+ddu-esp-01-15	circular	Circular DDU-Específica N° 1/2015	Aplicación numeral 1 letra a) artículo 2.6.4. de la OGUC -condición de dimensión en proyecto que se acoge a conjunto armónico-, cuando el predio se encuentra en dos zonas del Plan Regulador Comunal con distinta…	nodos/ddu/ddu-esp-01-15.md
+ddu-esp-02-07	circular	Circular DDU-Específica N° 2/2007	Aplicación artículo 55º y 2.1.19. de la L.G.U.C. y O.G.U.C.	nodos/ddu/ddu-esp-02-07.md
+ddu-esp-02-09	circular	Circular DDU-Específica N° 2/2009	Aplicación artículo 1.4.9. y 1.4.10 de la OGUC	nodos/ddu/ddu-esp-02-09.md
+ddu-esp-02-11	circular	Circular DDU-Específica N° 2/2011	Artículo 4.3.7. de la OGUC en relación a la ubicación de la zona vertical de seguridad y la resistencia al fuego de sus elementos de construcción.	nodos/ddu/ddu-esp-02-11.md
 ddu-esp-03-08	circular	Circular DDU-Específica N° 03/2008	El beneficio de fusión predial del art. 63 LGUC (+30% de coeficiente de constructibilidad) no permite aumentar la densidad máxima fijada por el plan regulador; esta solo se aumenta por las vías que la circular indica.	nodos/ddu/ddu-esp-03-08.md
+ddu-esp-03-09	circular	Circular DDU-Específica N° 3/2009	Aplicación artículos 63 de la LGUC	nodos/ddu/ddu-esp-03-09.md
+ddu-esp-03-10	circular	Circular DDU-Específica N° 3/2010	Aplicación del artículo 55 de la LGUC y artículo 2.1.29. de la OGUC, sobre centrales de generación eléctrica eólica, a emplazar en el área rural	nodos/ddu/ddu-esp-03-10.md
+ddu-esp-03-11	circular	Circular DDU-Específica N° 3/2011	Aplicación del artículo 2.1.21. de la OGUC.	nodos/ddu/ddu-esp-03-11.md
 ddu-esp-03-14	circular	Circular DDU-Específica N° 03/2014		nodos/ddu/ddu-esp-03-14.md
+ddu-esp-03-15	circular	Circular DDU-Específica N° 3/2015	Aplicación del artículo 2.1.21. de la OGUC, cuando en un predio afecto a dos o más zonas del IPT, una o más edificaciones se emplazan en ambas zonas, una de las cuales no tiene limitación	nodos/ddu/ddu-esp-03-15.md
+ddu-esp-04-08	circular	Circular DDU-Específica N° 4/2008	Aplicación del inciso final del artículo 126 de la LGUC, consignada un monto no superior al 10% del valor del derecho municipal al ingreso de solicitud de anteproyecto o permiso.	nodos/ddu/ddu-esp-04-08.md
+ddu-esp-04-09	circular	Circular DDU-Específica N° 4/2009	Condiciones que debe cumplir un proyecto para acogerse a Conjunto Armónico	nodos/ddu/ddu-esp-04-09.md
+ddu-esp-04-11	circular	Circular DDU-Específica N° 4/2011	Complementa materias tratadas en Circular Ord. N°03 del 02 Febrero 2011, DDU-Específica N°03/2011, con ejemplo para dar aplicación al inciso primero del artículo 2.1.21. de la OGUC	nodos/ddu/ddu-esp-04-11.md
+ddu-esp-04-15	circular	Circular DDU-Específica N° 4/2015	Complementa Circular Ord. N°397, de 23 de Julio de 2014, DDU 271, en virtud del dictamen N°39.258, de 15 de Mayo de 2015 de Contraloría General de la República, en el sentido que indica.	nodos/ddu/ddu-esp-04-15.md
+ddu-esp-05-07	circular	Circular DDU-Específica N° 5/2007	Aplicación artículo 5.1.20. de la O.G.U.C.	nodos/ddu/ddu-esp-05-07.md
+ddu-esp-05-08	circular	Circular DDU-Específica N° 5/2008	Aplicación del artículo 2.6.9. de la OGUC, respecto de las alturas de edificación	nodos/ddu/ddu-esp-05-08.md
+ddu-esp-05-11	circular	Circular DDU-Específica N° 5/2011	Aplicación número 1 del artículo 2.3.3. de la OGUC, sobre pasajes en general. Deja sin efecto Circulares DDU-ESPECIFICA N°24/2009, N°06/2010 y N°07/2010	nodos/ddu/ddu-esp-05-11.md
+ddu-esp-05-15	circular	Circular DDU-Específica N° 5/2015	Aplicación de los incisos segundo y tercero del artículo transitorio de la Ley N°20.971, que modifica la Ley General de Urbanismo y Construcciones en materia de afectaciones de utilidad pública de los planes reguladores.	nodos/ddu/ddu-esp-05-15.md
+ddu-esp-06-07	circular	Circular DDU-Específica N° 6/2007	Procedimiento para el cálculo de derechos municipales por modificación de proyectos de edificación.	nodos/ddu/ddu-esp-06-07.md
+ddu-esp-06-08	circular	Circular DDU-Específica N° 6/2008	Aplicación artículos 131 de la LGUC y 5.1.14. N°2 de la OGUC. Rebaja de derechos municipales en conjuntos habitacionales con unidades repetidas	nodos/ddu/ddu-esp-06-08.md
+ddu-esp-07-07	circular	Circular DDU-Específica N° 7/2007	Aplicación artículos 2.6.2., 4.1.10. y 4.3.2.de la OGUC.	nodos/ddu/ddu-esp-07-07.md
+ddu-esp-07-08	circular	Circular DDU-Específica N° 7/2008	Aplicación del inciso primero del artículo 165° de la LGUC	nodos/ddu/ddu-esp-07-08.md
+ddu-esp-07-09	circular	Circular DDU-Específica N° 7/2009	Aplicación artículo 2.6.4. de la OGUC, requisitos para acogerse a la "condición de uso"	nodos/ddu/ddu-esp-07-09.md
+ddu-esp-08-08	circular	Circular DDU-Específica N° 8/2008	Aplicación art. 2.6.2. de la OGUC.	nodos/ddu/ddu-esp-08-08.md
+ddu-esp-08-10	circular	Circular DDU-Específica N° 8/2010	Aplicación de artículo 3.1.3 de la Ordenanza General de Urbanismo y Construcciones, en relación al alcance del concepto "propietario" en el caso de subdivisión y fusión simultánea de terrenos.	nodos/ddu/ddu-esp-08-10.md
+ddu-esp-08-15	circular	Circular DDU-Específica N° 8/2015	Aplicación inciso final artículo 126 y artículo 131 de la LGUC, monto no superior al 10% del valor del derecho municipal que se consigna al ingreso de solicitud de anteproyecto o permiso por unidades repetidas…	nodos/ddu/ddu-esp-08-15.md
+ddu-esp-09-08	circular	Circular DDU-Específica N° 9/2008	Improcedencia de permiso de edificación DOM en obras de infraestructura que ejecute el Estado, aplicación del Art. 116 OGUC	nodos/ddu/ddu-esp-09-08.md
+ddu-esp-09-10	circular	Circular DDU-Específica N° 9/2010	Aplicación de artículo 136 de la Ley General de Urbanismo y Construcciones, en relación a la prohibición que recae sobre el propietario, !oteador o urbanizador de terrenos no urbanizados, específicamente en relación a…	nodos/ddu/ddu-esp-09-10.md
+ddu-esp-10-09	circular	Circular DDU-Específica N° 10/2009	Aplicación artículo 2.1.29 OGUC a instalaciones o edificaciones de infraestructura en área rural normada por un Plan Regulador Intercomunal	nodos/ddu/ddu-esp-10-09.md
+ddu-esp-11-07	circular	Circular DDU-Específica N° 11/2007	Aplicación art. 2.6.2. de la OGUC.	nodos/ddu/ddu-esp-11-07.md
+ddu-esp-11-08	circular	Circular DDU-Específica N° 11/2008	Instruye sobre actividades de servicio automotor, art. 2.1.33. OGUC	nodos/ddu/ddu-esp-11-08.md
+ddu-esp-11-09	circular	Circular DDU-Específica N° 11/2009	Aplicación inciso segundo letra a) del artículo 2.6.4. de la OGUC, requisito que debe cumplir la vía que enfrenta un proyecto que se acoge a "conjunto armónico"	nodos/ddu/ddu-esp-11-09.md
+ddu-esp-11-10	circular	Circular DDU-Específica N° 11/2010	Aplicación artículo 2.3.2. de la OGUC, y Circular DDU 107 con relación a distancia máxima entre líneas oficiales y ancho de la calzada para una vía local.	nodos/ddu/ddu-esp-11-10.md
+ddu-esp-12-08	circular	Circular DDU-Específica N° 12/2008	Aplicación del numeral 1. del inciso 13°, del artículo 2.6.3. de la OGUC	nodos/ddu/ddu-esp-12-08.md
+ddu-esp-12-09	circular	Circular DDU-Específica N° 12/2009	Aplicación artículo 166 de la LGUC y artículo 5.1.4. N°2 letras A y B de la OGUC. Cumplimiento de normas de habitabilidad en ampliaciones, cumplimiento de normas en regularizaciones anteriores a 1959	nodos/ddu/ddu-esp-12-09.md
+ddu-esp-12-10	circular	Circular DDU-Específica N° 12/2010	Aplicación de los artículos 2.1.17. y 2.2.5. de la OGUC sobre cálculo de densidad bruta en un proyecto de loteo de viviendas con construcción simultánea, en los casos de predios afectados por áreas de riesgo.	nodos/ddu/ddu-esp-12-10.md
+ddu-esp-13-08	circular	Circular DDU-Específica N° 13/2008	Carga de ocupación en locales con destino educacional	nodos/ddu/ddu-esp-13-08.md
 ddu-esp-13-09	circular	Circular DDU-Específica N° 13/2009		nodos/ddu/ddu-esp-13-09.md
 ddu-esp-13-09-fig-1	figura	Circular DDU-Específica N° 13/2009, CASO 1		nodos/ddu/ddu-esp-13-09-fig-1.md
 ddu-esp-13-09-fig-2	figura	Circular DDU-Específica N° 13/2009, CASO 2		nodos/ddu/ddu-esp-13-09-fig-2.md
 ddu-esp-13-09-fig-3	figura	Circular DDU-Específica N° 13/2009, CASO 3		nodos/ddu/ddu-esp-13-09-fig-3.md
 ddu-esp-13-09-fig-4	figura	Circular DDU-Específica N° 13/2009, CASO 4		nodos/ddu/ddu-esp-13-09-fig-4.md
 ddu-esp-13-09-fig-5	figura	Circular DDU-Específica N° 13/2009, CASO 5		nodos/ddu/ddu-esp-13-09-fig-5.md
+ddu-esp-13-10	circular	Circular DDU-Específica N° 13/2010	Aplicación de artículos 4.3.1. y 4.3.3. de la OGUC	nodos/ddu/ddu-esp-13-10.md
+ddu-esp-14-07	circular	Circular DDU-Específica N° 14/2007	Aplicación artículo 2.6.4. de la OGUC, concepto de “manzana existente”	nodos/ddu/ddu-esp-14-07.md
+ddu-esp-14-10	circular	Circular DDU-Específica N° 14/2010	Aplicación de los artículos 6.1.8. y 6.2.5. de la OGUC, en relación a las normas aplicables a los proyectos de conjuntos de viviendas económicas y a los loteos DFL N°2	nodos/ddu/ddu-esp-14-10.md
+ddu-esp-15-10	circular	Circular DDU-Específica N° 15/2010	Aplicación inciso quinto de artículo 2.4.2. de la OGUC, que permite a equipamientos compartir exigencia de estacionamientos	nodos/ddu/ddu-esp-15-10.md
 ddu-esp-16-08	circular	Circular DDU-Específica N° 16/2008		nodos/ddu/ddu-esp-16-08.md
+ddu-esp-17-07	circular	Circular DDU-Específica N° 17/2007	Aplicación artículo 5.1.18. de la OGUC	nodos/ddu/ddu-esp-17-07.md
+ddu-esp-17-08	circular	Circular DDU-Específica N° 17/2008	Aplicación del artículo 88 de la Ley General de Urbanismo y Construcciones	nodos/ddu/ddu-esp-17-08.md
+ddu-esp-17-09	circular	Circular DDU-Específica N° 17/2009	Normas urbanísticas aplicables a los terrenos que son cedidos para equipamiento conforme artículo 70 de la LGUC y artículo 2.2.5. de la OGUC, emplazados en zona residencial exclusiva del PRC	nodos/ddu/ddu-esp-17-09.md
+ddu-esp-17-10	circular	Circular DDU-Específica N° 17/2010	Exigencia Plan de Evacuación, conforme a lo establecido en el inciso tercero del artículo 144 de la LGUC.	nodos/ddu/ddu-esp-17-10.md
+ddu-esp-18-10	circular	Circular DDU-Específica N° 18/2010	Clasificación de las Construcciones, y Material de Construcción adobe, contemplado en las Clases de Construcción E y F.	nodos/ddu/ddu-esp-18-10.md
+ddu-esp-19-07	circular	Circular DDU-Específica N° 19/2007	Aplicación artículo 146° de la LGUC.	nodos/ddu/ddu-esp-19-07.md
+ddu-esp-19-09	circular	Circular DDU-Específica N° 19/2009	Aplicación supletoria de ley n°19.880, respecto de plazo máximo para cancelar los derechos municipales por concepto de permiso de edificación	nodos/ddu/ddu-esp-19-09.md
+ddu-esp-19-10	circular	Circular DDU-Específica N° 19/2010	Factibilidad de aplicar lo dispuesto en el artículo 2.6.15. de la OGUC, para dar cumplimiento a la cuota de estacionamientos que exige el Plan Regulador a un proyecto que se acoge a la Ley 19.537 sobre Copropiedad…	nodos/ddu/ddu-esp-19-10.md
+ddu-esp-20-07	circular	Circular DDU-Específica N° 20/2007	Analiza definición de piso subterráneo	nodos/ddu/ddu-esp-20-07.md
+ddu-esp-20-08	circular	Circular DDU-Específica N° 20/2008	Improcedencia de acoger loteos con construcción simultánea, a los artículos 2.6.4., 2.6.15. y 2.6.16. de la OGUC	nodos/ddu/ddu-esp-20-08.md
+ddu-esp-20-10	circular	Circular DDU-Específica N° 20/2010	Factibilidad de desarrollar proyectos de loteos DFL N°2 en altura y procedencia de acoger loteos DFL N°2 a la Ley 19537 sobre Copropiedad Inmobiliaria	nodos/ddu/ddu-esp-20-10.md
+ddu-esp-21-07	circular	Circular DDU-Específica N° 21/2007	Aplicación artículos 5.1.17. y 5.1.18. de la OGUC.	nodos/ddu/ddu-esp-21-07.md
+ddu-esp-21-10	circular	Circular DDU-Específica N° 21/2010	Alcance de normas aplicables a un permiso en relación a un anteproyecto y a la modificación de proyecto	nodos/ddu/ddu-esp-21-10.md
+ddu-esp-22-07	circular	Circular DDU-Específica N° 22/2007	Aplicación artículo 2.2.4. N°3 de la OGUC.	nodos/ddu/ddu-esp-22-07.md
+ddu-esp-22-09	circular	Circular DDU-Específica N° 22/2009	Aplicación del artículo 1.2.1. de la OGUC, en relación a la acreditación de la calidad de revisor independiente de las obras de edificación y de proyectos de cálculo estructural en la tramitación de expedientes en las…	nodos/ddu/ddu-esp-22-09.md
+ddu-esp-22-10	circular	Circular DDU-Específica N° 22/2010	Aplicación del artículo 166 de la LGUC, reglamentada en los artículos 5.1.4. N°2 letra A y 6.1.11. de la OGUC sobre ampliaciones de viviendas sociales, viviendas progresivas e infraestructuras sanitarias, emplazadas en…	nodos/ddu/ddu-esp-22-10.md
+ddu-esp-23-07	circular	Circular DDU-Específica N° 23/2007	Vigencia de artículo 133° de la LGUC, procedimiento de regularización de construcciones.	nodos/ddu/ddu-esp-23-07.md
+ddu-esp-23-08	circular	Circular DDU-Específica N° 23/2008	Aplicación del artículo 2.1.21. de la OGUC, usos de suelo admitidos en terrenos afectados por dos o más zonas del PRC	nodos/ddu/ddu-esp-23-08.md
+ddu-esp-23-10	circular	Circular DDU-Específica N° 23/2010	Complementa Circular Ord. N°0628 del 18 Agosto 2009; Circular-Específica N°34/2009 sobre calificación de establecimientos industriales y de bodegaje	nodos/ddu/ddu-esp-23-10.md
+ddu-esp-24-07	circular	Circular DDU-Específica N° 24/2007	Cobro de derechos municipales en modificación de proyecto.	nodos/ddu/ddu-esp-24-07.md
+ddu-esp-24-10	circular	Circular DDU-Específica N° 24/2010	Aplicación de los artículos 2.1.33. y 2.4.2. de la OGUC, en los casos de clasificar la actividad destinada a estacionamientos.	nodos/ddu/ddu-esp-24-10.md
+ddu-esp-25-07	circular	Circular DDU-Específica N° 25/2007	Ampliaciones de unidades acogidas al DFL N°2, en condominios, aplicación artículos 6.1.5., 6.1.8. y 4.1.15. OGUC.	nodos/ddu/ddu-esp-25-07.md
+ddu-esp-26-09	circular	Circular DDU-Específica N° 26/2009	Aplicación del artículo 4.3.7. de la OGUC, sobre la factibilidad de establecer conexiones adicionales a la red seca y húmeda y sus exigencias	nodos/ddu/ddu-esp-26-09.md
+ddu-esp-26-10	circular	Circular DDU-Específica N° 26/2010	Aplicación artículos 4.3.1. y 4.3.20. de la OGUC Complementa DDU ESPECIFICA N°66 de 2007	nodos/ddu/ddu-esp-26-10.md
+ddu-esp-27-07	circular	Circular DDU-Específica N° 27/2007	Aplicación artículo 126° y 130° de la LGUC, para anteproyecto.	nodos/ddu/ddu-esp-27-07.md
+ddu-esp-27-10	circular	Circular DDU-Específica N° 27/2010	Complementa Circular Ord. N°0695, DDU 208, de fecha 28.08.2010, en relación con instalaciones domiciliarias de agua potable y desagüe en edificios de oficinas y locales comerciales de "plantas libres"	nodos/ddu/ddu-esp-27-10.md
+ddu-esp-28-07	circular	Circular DDU-Específica N° 28/2007	Aplicación artículos 2.7.10. de la OGUC, instalaciones de publicidad en la vía pública que no utiliza soportes.	nodos/ddu/ddu-esp-28-07.md
+ddu-esp-28-08	circular	Circular DDU-Específica N° 28/2008	Procedencia de requerir pronunciamiento en etapa de observaciones conforme al artículo 1.4.9. de OGUC, y facultades SEREMI MINVU conferidas en los artículos 4°, 12 y 118 de la LGUC	nodos/ddu/ddu-esp-28-08.md
+ddu-esp-28-10	circular	Circular DDU-Específica N° 28/2010	Obras de infraestructura energética consistente en electrodos de puesta a tierra, asociados a una subestación eléctrica	nodos/ddu/ddu-esp-28-10.md
+ddu-esp-29-07	circular	Circular DDU-Específica N° 29/2007	Artículo 2.1.28. OGUC Tipo de uso de suelo actividades productivas	nodos/ddu/ddu-esp-29-07.md
+ddu-esp-30-09	circular	Circular DDU-Específica N° 30/2009	Aplicación del artículo 5.1.11. de la OGUC, en el cálculo de superficie abiertas, cuya cubierta esté en volado por dos o más lados convergentes	nodos/ddu/ddu-esp-30-09.md
+ddu-esp-30-10	circular	Circular DDU-Específica N° 30/2010	Ámbito de aplicación de lo dispuesto en el artículo 2.1.24. de la OGUC, en relación al emplazamiento de los destinos de sala cuna y jardines infantiles en las zonas de uso residencial y/o en las zonas que permita…	nodos/ddu/ddu-esp-30-10.md
+ddu-esp-31-08	circular	Circular DDU-Específica N° 31/2008	Aplicación artículo 116 de LGUC y artículos 4.1.8. y 4.1.9. de OGUC en relación a aplicación Art. 23 de Resolución N°7328/1976 de Ministerio de Salud	nodos/ddu/ddu-esp-31-08.md
+ddu-esp-31-09	circular	Circular DDU-Específica N° 31/2009	Aplicación artículo 4.13.7. de la OGUC, respecto de emplazamiento y acceso a Terminales de Locomoción Colectiva Urbana conforme a usos de suelo admitidos por el IPT	nodos/ddu/ddu-esp-31-09.md
+ddu-esp-31-10	circular	Circular DDU-Específica N° 31/2010	Instruye sobre loteos DFL N°2 en que se pretende generar lotes sin edificación, para equipamiento y reserva del propietario. Deroga Circular Ord. N°0407, DDU-ESPECIFICA N°15, de fecha 17.06.2009 y Circular Ord. N°0212…	nodos/ddu/ddu-esp-31-10.md
+ddu-esp-32-10	circular	Circular DDU-Específica N° 32/2010	Aplicación del artículo 6.1.8. de la OGUC, en relación a las normas aplicables a los proyectos de conjuntos de viviendas económicas	nodos/ddu/ddu-esp-32-10.md
+ddu-esp-33-07	circular	Circular DDU-Específica N° 33/2007	Aplicación artículos 121 LGUC y 2.2.4. N°2 de la OGUC. Construcción en terrenos afectos a declaratoria de utilidad pública por el instrumento de planificación territorial, que se acojan a la Ley N°19.537.	nodos/ddu/ddu-esp-33-07.md
+ddu-esp-33-09	circular	Circular DDU-Específica N° 33/2009	Facultades de los planes reguladores comunales para regular destinos del uso de suelo residencial	nodos/ddu/ddu-esp-33-09.md
+ddu-esp-33-10	circular	Circular DDU-Específica N° 33/2010	Aplicación de Artículo 4.2.10. de la OGUC. Complementa Circular Ord. N°0948 de 07.12.2009., DDU-Específica N°60/2009.	nodos/ddu/ddu-esp-33-10.md
+ddu-esp-34-09	circular	Circular DDU-Específica N° 34/2009	Oportunidad en la que debe efectuarse la calificación a que se refiere el artículo 4.14.2. de la OGUC	nodos/ddu/ddu-esp-34-09.md
+ddu-esp-35-09	circular	Circular DDU-Específica N° 35/2009	Aplicación de los artículos 5.1.17., 5.2.2. y 5.2.8. de la OGUC, en relación a los procedimientos a seguir para aprobar una modificación de proyecto cuando una obra ha sido aprobada como "obra gruesa habitable"	nodos/ddu/ddu-esp-35-09.md
+ddu-esp-36-07	circular	Circular DDU-Específica N° 36/2007	Aplicación artículo 2.4.2. de la OGUC	nodos/ddu/ddu-esp-36-07.md
+ddu-esp-36-09	circular	Circular DDU-Específica N° 36/2009	Aplicación artículo 4.3.26. de la OGUC, edificaciones de un piso destinadas a equipamiento que no requieren protección contra el fuego.	nodos/ddu/ddu-esp-36-09.md
+ddu-esp-37-09	circular	Circular DDU-Específica N° 37/2009	Procedencia de autorizar cambios de destino estando vigente una postergación de permisos conforme a artículo 117 de la LGUC	nodos/ddu/ddu-esp-37-09.md
+ddu-esp-38-07	circular	Circular DDU-Específica N° 38/2007	Vigencia de artículo 133° de la LGUC, procedimiento de regularización de construcciones.	nodos/ddu/ddu-esp-38-07.md
+ddu-esp-39-09	circular	Circular DDU-Específica N° 39/2009	Aplicación del artículo 2.1.22. de la OGUC modificado por el DS. N°10 (D.O. del 23.05.2009) en relación con la forma de aplicar la densidad en aquellos instrumentos que no la establecieron conforme a dicha disposición.	nodos/ddu/ddu-esp-39-09.md
+ddu-esp-40-09	circular	Circular DDU-Específica N° 40/2009	Aplicación artículos 4.3.1., 4.3.3., 4.3.4. y 4.3.5. de la OGUC, en lo relativo a exigencias de protección contra incendio, en el caso de un proyecto destinado a estadio, el cual contempla una estructura de techumbre…	nodos/ddu/ddu-esp-40-09.md
+ddu-esp-41-07	circular	Circular DDU-Específica N° 41/2007	Informa factibilidad de ceder gratuitamente terrenos de Loteo DFL 2 correspondientes a franjas de protección de Tendidos de Redes Eléctricas de Alta Tensión	nodos/ddu/ddu-esp-41-07.md
+ddu-esp-41-09	circular	Circular DDU-Específica N° 41/2009	Aplicación del párrafo quinto del inciso primero del artículo 5.3.2. de la OGUC en relación a preservación de elementos de construcción de madera	nodos/ddu/ddu-esp-41-09.md
+ddu-esp-42-07	circular	Circular DDU-Específica N° 42/2007	Aplicación inciso tercero de artículo 136 LGUC	nodos/ddu/ddu-esp-42-07.md
+ddu-esp-42-09	circular	Circular DDU-Específica N° 42/2009	Aplicación del artículo 2.1.3. de la OGUC, sobre facultad de los planes reguladores intercomunales y comunales, de establecer en los territorios no planificados disposiciones transitorias con carácter de supletoria de…	nodos/ddu/ddu-esp-42-09.md
+ddu-esp-43-07	circular	Circular DDU-Específica N° 43/2007	Aplicación artículo 2.6.15. y 2.6.16. de OGUC en caso que indica	nodos/ddu/ddu-esp-43-07.md
+ddu-esp-43-09	circular	Circular DDU-Específica N° 43/2009	Aplicación artículo 2.2.5., 6.2.2. y 6.2.5. de la OGUC en lo relativo a cesiones de terrenos para equipamiento en loteos con construcción simultánea y loteos DFL-2.	nodos/ddu/ddu-esp-43-09.md
+ddu-esp-45-09	circular	Circular DDU-Específica N° 45/2009	Aplicación del inciso tercero del artículo 4.1.5. de la OGUC, referido a localización de locales clasificados como ruidosos.	nodos/ddu/ddu-esp-45-09.md
+ddu-esp-46-07	circular	Circular DDU-Específica N° 46/2007	Artículo 4.3.14. OGUC. Muro Cortafuego. Artículo 116 LGUC	nodos/ddu/ddu-esp-46-07.md
+ddu-esp-47-07	circular	Circular DDU-Específica N° 47/2007	Distanciamiento entre balcones y terrazas de edificio colectivo	nodos/ddu/ddu-esp-47-07.md
+ddu-esp-47-09	circular	Circular DDU-Específica N° 47/2009	Aplicación de los artículos 2.4.1., 2.4.2. y 6.1.8. de la OGUC, en relación con las exigencia de cumplir con la dotación de estacionamientos establecida en el instrumento de planificación territorial y condiciones a…	nodos/ddu/ddu-esp-47-09.md
+ddu-esp-48-09	circular	Circular DDU-Específica N° 48/2009	Aplicación artículo 70 de la LGUC y 2.2.5. de su Ordenanza General, obligación de ceder gratuitamente superficie de terreno en toda urbanización y loteo de terreno.	nodos/ddu/ddu-esp-48-09.md
 ddu-esp-49-07	circular	Circular DDU-Específica N° 49/2007		nodos/ddu/ddu-esp-49-07.md
+ddu-esp-49-09	circular	Circular DDU-Específica N° 49/2009	Normas aplicables a construcciones en subterráneos.	nodos/ddu/ddu-esp-49-09.md
+ddu-esp-50-07	circular	Circular DDU-Específica N° 50/2007	Aplicación de artículo 2.6.2. de la OGUC para obras exteriores como piscinas, terrazas, pérgolas y otros.	nodos/ddu/ddu-esp-50-07.md
+ddu-esp-50-09	circular	Circular DDU-Específica N° 50/2009	Aplicación de los artículos 57 de la LGUC; 2.1.28. y 4.14.2. de la OGUC, en los casos de proyectos de ampliación de establecimientos industriales y de bodegajes.	nodos/ddu/ddu-esp-50-09.md
+ddu-esp-51-07	circular	Circular DDU-Específica N° 51/2007	Aplicación artículo 2.7.1. OGUC	nodos/ddu/ddu-esp-51-07.md
+ddu-esp-51-09	circular	Circular DDU-Específica N° 51/2009	Aplicación artículos 4.2.17. y 4.3.27. de OGUC	nodos/ddu/ddu-esp-51-09.md
+ddu-esp-52-09	circular	Circular DDU-Específica N° 52/2009	Aplicación del artículo 2.1.33. de la OGUC en los casos de clasificar el uso de suelo de un autódromo	nodos/ddu/ddu-esp-52-09.md
+ddu-esp-53-07	circular	Circular DDU-Específica N° 53/2007	Aplicación artículo 1.4.7. de la OGUC	nodos/ddu/ddu-esp-53-07.md
+ddu-esp-54-07	circular	Circular DDU-Específica N° 54/2007	Aplicación artículo 2.1.25. de la OGUC	nodos/ddu/ddu-esp-54-07.md
+ddu-esp-54-09	circular	Circular DDU-Específica N° 54/2009	Aplicación de artículo 6.2.4. de la OGUC, en relación al proceso de subdivisión de un predio.	nodos/ddu/ddu-esp-54-09.md
+ddu-esp-55-07	circular	Circular DDU-Específica N° 55/2007	Clasificación de equipamiento destinados a albergar jóvenes en procesos con la justicia	nodos/ddu/ddu-esp-55-07.md
+ddu-esp-55-09	circular	Circular DDU-Específica N° 55/2009	Aplicación artículos 2.2.4. y 3.2.11. de la OGUC, obligación de ejecutar plantaciones y obras de ornato como parte de las obligaciones del urbanizador	nodos/ddu/ddu-esp-55-09.md
+ddu-esp-56-09	circular	Circular DDU-Específica N° 56/2009	Aplicación de inciso segundo de Artículo 1.2.4. de OGUC, y procedencia de revisión de normas urbanísticas en solicitudes de permisos y aprobaciones, conforme a Artículo 116 de la LGUC.	nodos/ddu/ddu-esp-56-09.md
+ddu-esp-57-07	circular	Circular DDU-Específica N° 57/2007	Aplicación de artículo 6.2.4. de la OGUC	nodos/ddu/ddu-esp-57-07.md
+ddu-esp-57-09	circular	Circular DDU-Específica N° 57/2009	Complementa Circular Ord. N°0655 de fecha 27 de Agosto de 2009, DDU Específica N°40/2009	nodos/ddu/ddu-esp-57-09.md
+ddu-esp-59-07	circular	Circular DDU-Específica N° 59/2007	Facultades de las Direcciones de Obras Municipales para otorgar permisos y recepción de obras que indica, dentro de un predio privado.	nodos/ddu/ddu-esp-59-07.md
+ddu-esp-59-09	circular	Circular DDU-Específica N° 59/2009	Normativa aplicable a las subdivisiones en los casos que el predio cuente con edificaciones	nodos/ddu/ddu-esp-59-09.md
+ddu-esp-60-07	circular	Circular DDU-Específica N° 60/2007	Aplicación del artículo 2.6.3. de la OGUC en subterráneos.	nodos/ddu/ddu-esp-60-07.md
+ddu-esp-60-09	circular	Circular DDU-Específica N° 60/2009	Aplicación artículos 4.2.10. y 4.2.15. de la OGUC	nodos/ddu/ddu-esp-60-09.md
+ddu-esp-61-07	circular	Circular DDU-Específica N° 61/2007	Sobre beneficios tributarios a terrenos de "viviendas económicas".	nodos/ddu/ddu-esp-61-07.md
+ddu-esp-61-09	circular	Circular DDU-Específica N° 61/2009	Aplicación artículo 166 de la LGUC y artículo 5.1.4. N°2 letra B, sobre regularización de construcciones anteriores al 31 de Julio de 1959.	nodos/ddu/ddu-esp-61-09.md
+ddu-esp-62-09	circular	Circular DDU-Específica N° 62/2009	Aplicación artículo 55 de la LGUC sobre alcances relativos a viviendas de hasta un valor de 1.000 UF a construir fuera de los límites urbanos	nodos/ddu/ddu-esp-62-09.md
+ddu-esp-63-07	circular	Circular DDU-Específica N° 63/2007	Aplicación art. 4.5.6. de OGUC.	nodos/ddu/ddu-esp-63-07.md
+ddu-esp-63-09	circular	Circular DDU-Específica N° 63/2009	Exigencias de protección contra incendio, en el caso de un proyecto que contempla la construcción de una estructura de techumbre tipo marquesina, en un edificio destinado a Estadio. Complementa Circular Ord. N°0665, de…	nodos/ddu/ddu-esp-63-09.md
+ddu-esp-65-07	circular	Circular DDU-Específica N° 65/2007	Normativa de seguridad exigida a unidades acogidas al régimen de copropiedad inmobiliaria que requieren cambio de destino.	nodos/ddu/ddu-esp-65-07.md
+ddu-esp-66-07	circular	Circular DDU-Específica N° 66/2007	Aplicación art. 4.3.20. de la OGUC.	nodos/ddu/ddu-esp-66-07.md
+ddu-esp-68-07	circular	Circular DDU-Específica N° 68/2007	Reglamentación de artículo 58 bis de la Ley N°20.033	nodos/ddu/ddu-esp-68-07.md
+ddu-esp-69-07	circular	Circular DDU-Específica N° 69/2007	Aplicación artículo 2.1.3. de la OGUC, normas supletorias del instrumento de planificación territorial para territorios no planificados	nodos/ddu/ddu-esp-69-07.md
+ddu-esp-70-07	circular	Circular DDU-Específica N° 70/2007	Vigencia de materias en Anteproyecto	nodos/ddu/ddu-esp-70-07.md
 ddu-esp-71-07	circular	Circular DDU-Específica N° 71/2007		nodos/ddu/ddu-esp-71-07.md
+ddu-esp-72-07	circular	Circular DDU-Específica N° 72/2007	Artículo 5.2.6. de OGUC., numeral 7. Exigencias de ensayos de hormigones en una obra	nodos/ddu/ddu-esp-72-07.md
+ddu-esp-73-07	circular	Circular DDU-Específica N° 73/2007	Aplicación artículos 1.4.9., 1.4.10. 1.4.11. OGUC, Plazos de otorgamiento de permisos y vigencia de anteproyectos	nodos/ddu/ddu-esp-73-07.md
+ddu-esp-75-07	circular	Circular DDU-Específica N° 75/2007	Aplicación artículo 5.1.11. de la OGUC	nodos/ddu/ddu-esp-75-07.md
+ddu-esp-76-07	circular	Circular DDU-Específica N° 76/2007	Aplicación artículo 2.1.24. de la OGUC	nodos/ddu/ddu-esp-76-07.md
+ddu-esp-77-07	circular	Circular DDU-Específica N° 77/2007	Adecuación a los cambios de la normativa vigente por parte de los instrumentos de planificación territorial, durante el proceso de aprobación	nodos/ddu/ddu-esp-77-07.md
+ddu-esp-79-07	circular	Circular DDU-Específica N° 79/2007	Emplazamiento de áreas verdes - cedidas en virtud del Art. 2.2.5. OGUC-, en las franjas de servidumbre de redes de infraestructura	nodos/ddu/ddu-esp-79-07.md
+ddu-esp-80-07	circular	Circular DDU-Específica N° 80/2007	Aplicación de los artículos 2.6.11. y 2.6.3. de la OGUC.	nodos/ddu/ddu-esp-80-07.md
+ddu-esp-82-07	circular	Circular DDU-Específica N° 82/2007	Responde consulta sobre aplicación de artículo 5.1.2. N°2 OGUC	nodos/ddu/ddu-esp-82-07.md
+ddu-esp-83-07	circular	Circular DDU-Específica N° 83/2007	Aplicación del artículo 2.1.28. de la OGUC, homologación de actividad "Custodia de Enseres Domésticos" a actividad productiva y normativa sobre estacionamientos aplicables	nodos/ddu/ddu-esp-83-07.md
+ddu-esp-84-07	circular	Circular DDU-Específica N° 84/2007	Normativa aplicable a los cambios de destino de una vivienda, artículo 145 LGUC	nodos/ddu/ddu-esp-84-07.md
 ddu-esp-85-07	circular	Circular DDU-Específica N° 85/2007	Para aplicar rasantes en terrenos intervenidos, el suelo natural se determina con la topografía anterior o, si no existe, con la topografía circundante en un plano de profesional competente (art. 5.1.13 OGUC).	nodos/ddu/ddu-esp-85-07.md
+ddu-esp-86-07	circular	Circular DDU-Específica N° 86/2007	Aplicación del artículo 2.6.2. numeral 3. de la OGUC, altura del adosamiento en predios con nivel inclinado	nodos/ddu/ddu-esp-86-07.md
+ddu-esp-87-07	circular	Circular DDU-Específica N° 87/2007	Responde consulta sobre interpretación de normativa aplicable a los Certificados de Informaciones Previas	nodos/ddu/ddu-esp-87-07.md
+ddu-esp-88-07	circular	Circular DDU-Específica N° 88/2007	Señala aplicación artículos 1.2.2. y 3.1.3. OGUC, para el caso de aprobar anteproyecto en predio que requiere ser fusionado y subdividido	nodos/ddu/ddu-esp-88-07.md
+ddu-esp-89-07	circular	Circular DDU-Específica N° 89/2007	Aplicación artículos 2.6.4. y 2.6.15. de la OGUC. Conjunto armónico, división en partes de un predio con proyecto de conjunto armónico	nodos/ddu/ddu-esp-89-07.md
+ddu-esp-91-07	circular	Circular DDU-Específica N° 91/2007	Aplicación artículos 5.1.17, 5.1.20. OGUC, Modificación de proyecto aprobado y cambio de profesional responsable, para obras menores	nodos/ddu/ddu-esp-91-07.md
 ddu-esp-95-07	circular	Circular DDU-Específica N° 95/2007		nodos/ddu/ddu-esp-95-07.md
+ddu-esp-96-07	circular	Circular DDU-Específica N° 96/2007	Interconexión de edificaciones contiguas. Deja sin efecto Circular DDU Específica Nº 64/2007	nodos/ddu/ddu-esp-96-07.md
+ddu-esp-97-07	circular	Circular DDU-Específica N° 97/2007	Emplazamiento de contenedores en antejardín de inmueble. Aplicación arts 2.5.8 y 5.1.2 OGUC	nodos/ddu/ddu-esp-97-07.md
+ddu-esp-98-07	circular	Circular DDU-Específica N° 98/2007	Aplicación arts. 1.4.2 y 1.4.9 OGUC	nodos/ddu/ddu-esp-98-07.md
 def-oguc-accesibilidad-universal	definicion	Accesibilidad universal	Condición que deben cumplir entornos, bienes, productos y servicios para ser comprensibles, utilizables y practicables por todas las personas, de forma segura, cómoda, autónoma y natural.	nodos/definiciones/def-oguc-accesibilidad-universal.md
 def-oguc-acera	definicion	Acera	Parte de una vía destinada principalmente a la circulación de peatones, separada de la circulación de vehículos.	nodos/definiciones/def-oguc-acera.md
 def-oguc-actualizacion-de-un-instrumento-de-planificacion-territorial	definicion	Actualización de un Instrumento de Planificación Territorial	Modificación, integral o no, de un IPT que resulta directamente de aplicar el artículo 28 sexies de la LGUC, según el procedimiento del artículo 2.1.4 bis de la OGUC.	nodos/definiciones/def-oguc-actualizacion-de-un-instrumento-de-planificacion-territorial.md

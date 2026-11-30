@@ -147,8 +147,16 @@ Los Planes Reguladores Comunales, según sean las características ambientales, 
 
 ### Interpretado por
 - [[ddu-109]] — Instruye aplicar rasantes (art. 2.6.3 OGUC) desde el suelo natural en deslindes y al medio del espacio público; con edificación continua sobre el máximo, desde su altura; no aplican si el ancho supera 100 m.
+- [[ddu-189]] — Modificaciones introducidas al artículo 2.6.3. de la OGUC por el D.S. 103 (V. y U.) sobre distanciamientos en construcciones en subterráneo
+- [[ddu-322]] — Aplicación inciso vigésimo del artículo 2.6.3. de la OGUC, sobre elementos exteriores ubicados en la parte superior de los edificios, aplicable a edificios acogidos a artículo 6.1.8. de la OGUC.
+- [[ddu-352]] — Aplicación incisos sexto del artículo 2.6.2. y décimo noveno del artículo 2.6.3. de la OGUC.
 - [[ddu-354]] — Circular DDU 354
+- [[ddu-365]] — Aplicación de los artículos 2.6.3., 2.6.15. y 2.6.16. de la Ordenanza General de Urbanismo y Construcciones (OGUC), para permisos de edificación en dos o más predios. Deja sin efecto Circular Ord. N°262, DDU ESPECÍFICA…
 - [[ddu-456]] — Circular DDU 456
+- [[ddu-esp-01-11]] — Aplicación del artículo 2.6.3. inciso 13 de la OGUC, sobre distanciamientos y adosamientos de construcciones subterráneas. Reemplaza Circular Ord. N°0155 del 19 Febrero 2010; DDU- Específica N°05/2010, en virtud de…
+- [[ddu-esp-12-08]] — Aplicación del numeral 1. del inciso 13°, del artículo 2.6.3. de la OGUC
+- [[ddu-esp-60-07]] — Aplicación del artículo 2.6.3. de la OGUC en subterráneos.
+- [[ddu-esp-80-07]] — Aplicación de los artículos 2.6.11. y 2.6.3. de la OGUC.
 
 ### Ilustrado por
 - [[ddu-109-fig-1]] — Circular DDU 109, Figura 1)

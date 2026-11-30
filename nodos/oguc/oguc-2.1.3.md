@@ -32,6 +32,10 @@ Para efectos de lo dispuesto en el artículo 28 quinquies de la Ley General de U
 ### Citado por
 - [[oguc-2.1.10-bis]] — Materias del Plan Regulador Comunal: límite urbano, vialidad, utilidad pública, conservación histórica, zonificación (usos, constructibilidad, alturas, rasantes, densidad), integración social, cierros e incentivos (no en zonas típicas).
 
+### Interpretado por
+- [[ddu-esp-42-09]] — Aplicación del artículo 2.1.3. de la OGUC, sobre facultad de los planes reguladores intercomunales y comunales, de establecer en los territorios no planificados disposiciones transitorias con carácter de supletoria de…
+- [[ddu-esp-69-07]] — Aplicación artículo 2.1.3. de la OGUC, normas supletorias del instrumento de planificación territorial para territorios no planificados
+
 ### Mencionado en
 - [[oguc-titulo-2-cap-1]] — Planificación urbana y sus instrumentos: planes intercomunales, comunales y seccionales, límite urbano, imagen objetivo, participación, clases de equipamiento, usos de suelo y normas urbanísticas (arts. 2.1.1 a 2.1.43).
 <!-- generado:fin -->

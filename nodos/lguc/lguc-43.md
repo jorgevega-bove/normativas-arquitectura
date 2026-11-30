@@ -62,6 +62,9 @@ La Ordenanza General contemplará normas relativas a los "conjuntos armónicos d
 - [[oguc-2.1.15]] — Sin PRC vigente se pueden aprobar Planes Seccionales (con vivienda de interés público si son residenciales) y Planes Seccionales de Zona de Remodelación; fija contenido de memoria, ordenanza y planos, exentos de imagen objetivo.
 - [[oguc-anexo-ds-29-2026]] — Transitorio D.S. 29/2026: la exigencia de normas para vivienda de interés público se aplica a planes en trámite sin proceso de aprobación iniciado; otras nuevas exigencias no rigen para procedimientos con acto de inicio previo.
 
+### Interpretado por
+- [[ddu-118]] — Artículo 43 de la L.G.U.C. y artículo 2.1.11 de su O.G.U.C.
+
 ### Mencionado en
 - [[lguc-titulo-2-cap-2-parrafo-4]] — Planificación urbana comunal: artículos 41 a 51, incluidos 43 bis y 43 ter.
 <!-- generado:fin -->

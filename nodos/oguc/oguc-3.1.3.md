@@ -33,6 +33,11 @@ Los derechos municipales a cobrar por la revisión del plano de fusión de que t
 <!-- generado:inicio -->
 ## Referenciado por
 
+### Interpretado por
+- [[ddu-407]] — Anteproyecto en predios que se pretenden fusionar y que cuentan con edificaciones con recepción definitiva o con permisos de edificación vigentes. Efectos de la fusión de terrenos y otorgamiento de permisos en el…
+- [[ddu-esp-08-10]] — Aplicación de artículo 3.1.3 de la Ordenanza General de Urbanismo y Construcciones, en relación al alcance del concepto "propietario" en el caso de subdivisión y fusión simultánea de terrenos.
+- [[ddu-esp-88-07]] — Señala aplicación artículos 1.2.2. y 3.1.3. OGUC, para el caso de aprobar anteproyecto en predio que requiere ser fusionado y subdividido
+
 ### Es fundamento de
 - [[doc-plano-fusion]] — Plano firmado por propietario y arquitecto con la situación anterior y la propuesta de los lotes que se fusionan: roles, medidas perimetrales, ubicación y cuadro de superficies (art. 3.1.3 OGUC). GENERADO, no es texto oficial.
 - [[form-3.1.0.1]] — Formulario único nacional para pedir a la DOM la aprobación del anteproyecto de loteo (art. 3.1.4 OGUC); trae datos del predio y afectaciones, lotes resultantes, cuadro de cesiones obligatorias y voluntarias, trámites previos, consignación sobre el 2 % del avalúo fiscal y lista de antecedentes. GENERADO, no es texto oficial.

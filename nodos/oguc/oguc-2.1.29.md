@@ -44,6 +44,15 @@ Las instalaciones o edificaciones de este tipo de uso que contemplen un proceso 
 <!-- generado:inicio -->
 ## Referenciado por
 
+### Interpretado por
+- [[ddu-218]] — Artículo 2.1.29. OGUC, modificado por D.S. N°8 (V. y U.) D.O. del 13.04.2009, deja sin efecto Circular Ord. N°0355 de fecha 30 de Junio del 2006, DDU 173.
+- [[ddu-323]] — Artículo 2.1.29. de La Ordenanza General de Urbanismo y Construcciones. Complementa Circular Ord. N°295 DDU 218.
+- [[ddu-332]] — Aplicación de los artículos 2.1.29. y 2.1.30. de la Ordenanza General de Urbanismo y Construcciones (OGUC).
+- [[ddu-450]] — Aplicación del artículo 2.1.29. de la OGUC, cuando se trata de aerogeneradores y centrales eólicas de generación de energía eléctrica o parques eólicos. Complementa Circular Ord. N° 0148 de fecha 18.02.2010…
+- [[ddu-459]] — Aplicación del artículo 2.1.29. de la OGUC, Clasificación de las edificaciones e instalaciones destinadas a Infraestructura Energética. Calefacción distrital.
+- [[ddu-esp-03-10]] — Aplicación del artículo 55 de la LGUC y artículo 2.1.29. de la OGUC, sobre centrales de generación eléctrica eólica, a emplazar en el área rural
+- [[ddu-esp-10-09]] — Aplicación artículo 2.1.29 OGUC a instalaciones o edificaciones de infraestructura en área rural normada por un Plan Regulador Intercomunal
+
 ### Mencionado en
 - [[oguc-titulo-2-cap-1]] — Planificación urbana y sus instrumentos: planes intercomunales, comunales y seccionales, límite urbano, imagen objetivo, participación, clases de equipamiento, usos de suelo y normas urbanísticas (arts. 2.1.1 a 2.1.43).
 - [[tema-cambio-destino-usos-suelo]] — Tipos de uso de suelo, clases y escalas de equipamiento, actividades en una vivienda, usos congelados, patentes y autorización de cambio de destino. GENERADO, no es texto oficial.

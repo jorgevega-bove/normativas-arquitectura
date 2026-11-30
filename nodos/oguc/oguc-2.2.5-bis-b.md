@@ -28,6 +28,9 @@ relaciones:
 - [[oguc-2.2.5-bis-d]] — El aporte en dinero por densificación se paga al municipio antes de la recepción definitiva (proporcional si es parcial) y, en cambios de destino o ampliaciones de patente, antes de la autorización respectiva.
 - [[oguc-5.1.4]] — Antecedentes y trámite para obra menor (15 días), ampliación de vivienda social, regularización anterior a 1959, alteración, reparación, reconstrucción, cambio de destino, demolición e instalaciones de residuos; algunas con declaración jurada.
 
+### Interpretado por
+- [[ddu-551]] — Artículos 129, 175 y 179 de la Ley General de Urbanismo y Construcciones. Artículos 2.2.5. Bis B, 2.2.5. Bis E y 5.2.6. de la Ordenanza General de Urbanismo y Construcciones.
+
 ### Mencionado en
 - [[oguc-titulo-2-cap-2]] — Normas de urbanización, estándares de obras fuera del terreno propio, cesiones y aportes al espacio público (incluido su cumplimiento alternativo y pago en dinero) (arts. 2.2.1 a 2.2.10).
 - [[tema-aportes-espacio-publico-imiv]] — Aporte al espacio público por densificación (densidad × 11 / 2.000, tope 44%, pago antes de la recepción), IMIV y planes de inversiones (Ley 20.958). GENERADO, no es texto oficial.

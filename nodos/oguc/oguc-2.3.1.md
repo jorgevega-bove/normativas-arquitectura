@@ -38,6 +38,9 @@ De conformidad al artículo 59 de la Ley General de Urbanismo y Construcciones, 
 - [[oguc-2.1.7]] — Planificación intercomunal: el plan regulador intercomunal rige unidades urbanas de varias comunas (metropolitana si supera 500.000 habitantes) y define límites de extensión urbana, vialidad, parques, densidades, riesgos, artículo 55 rural, etc.
 - [[oguc-2.1.10-bis]] — Materias del Plan Regulador Comunal: límite urbano, vialidad, utilidad pública, conservación histórica, zonificación (usos, constructibilidad, alturas, rasantes, densidad), integración social, cierros e incentivos (no en zonas típicas).
 
+### Interpretado por
+- [[ddu-198]] — Aplicación artículo 2.3.1. de la OGUC: reclasificación de la red vial pública.
+
 ### Mencionado en
 - [[oguc-titulo-2-cap-3]] — Trazados viales urbanos: clasificación y características de las vías (arts. 2.3.1 a 2.3.10).
 <!-- generado:fin -->

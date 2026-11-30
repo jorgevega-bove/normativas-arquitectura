@@ -31,6 +31,12 @@ Las modificaciones de los proyectos a que se refiere el inciso primero de este a
 - [[ddu-esp-95-07]] — Circular DDU-Específica N° 95/2007
 - [[oguc-2.6.4]] — Conjunto Armónico: terreno de 2.500 m2 o más, manzana o fusión predial, o junto a Monumentos o inmuebles de conservación histórica; exige frente de 20 m a vía de 20 m (calzada 14 m desde 5.000 m2) y mejorar el espacio público.
 
+### Interpretado por
+- [[ddu-365]] — Aplicación de los artículos 2.6.3., 2.6.15. y 2.6.16. de la Ordenanza General de Urbanismo y Construcciones (OGUC), para permisos de edificación en dos o más predios. Deja sin efecto Circular Ord. N°262, DDU ESPECÍFICA…
+- [[ddu-esp-01-08]] — Aplicación artículos 2.6.15 y 2.6.16, de la OGUC
+- [[ddu-esp-20-08]] — Improcedencia de acoger loteos con construcción simultánea, a los artículos 2.6.4., 2.6.15. y 2.6.16. de la OGUC
+- [[ddu-esp-43-07]] — Aplicación artículo 2.6.15. y 2.6.16. de OGUC en caso que indica
+
 ### Mencionado en
 - [[oguc-titulo-2-cap-6]] — Agrupamiento de los edificios y su relación con el suelo: sistemas de agrupamiento, rasantes, distanciamientos, alturas, coeficientes, subdivisión, conjuntos armónicos y densidad (arts. 2.6.1 a 2.6.19).
 - [[tema-conjunto-armonico-fusion]] — Entrada para el conjunto armónico (condiciones de dimensión y localización, aumentos de constructibilidad y altura, proyectos en varios predios) y el +30% de constructibilidad por fusión (art. 63 LGUC). GENERADO.

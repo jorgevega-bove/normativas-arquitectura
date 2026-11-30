@@ -40,6 +40,9 @@ Asimismo, después de recepcionadas las obras, las Direcciones de Obras Municipa
 ### Citado por
 - [[ley-21442-articulo-segundo]] — Modifica la LGUC: añade al plan de emergencia y a la seguridad en los arts. 18, 105, 142 y 144, reemplazando "plan de evacuación" por "plan de emergencia" y "señalética" por "señalización".
 
+### Interpretado por
+- [[ddu-235]] — Artículos 142 y 144 de la LGUC, modificados por Ley N°20.389 (D.O. del 24.10.2009)
+
 ### Es fundamento de
 - [[actor-dom]] — Unidad municipal que emite certificados de informaciones previas, aprueba anteproyectos, otorga permisos, recibe obras, archiva declaraciones juradas y fiscaliza. GENERADO, no es texto oficial.
 - [[tramite-regularizacion-vivienda-ley-20898]] — Cómo regularizar con la Ley del Mono una vivienda existente al 04-02-2016 sin recepción definitiva: modalidad 1 (hasta 90 m² y avalúo 1.000 UF, con rebajas o exención de derechos) y modalidad 2 (hasta 140 m² y 2.000 UF); un solo certificado de la DOM vale como permiso y recepción; solicitudes hasta el 31-12-2027. GENERADO, no es texto oficial.

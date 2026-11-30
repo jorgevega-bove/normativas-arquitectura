@@ -38,6 +38,11 @@ Tratándose de áreas de protección de recursos de valor patrimonial cultural, 
 - [[oguc-2.1.10-bis]] — Materias del Plan Regulador Comunal: límite urbano, vialidad, utilidad pública, conservación histórica, zonificación (usos, constructibilidad, alturas, rasantes, densidad), integración social, cierros e incentivos (no en zonas típicas).
 - [[oguc-2.1.13]] — Enmiendas simplificadas al PRC (art. 45 LGUC) aprobadas por el Concejo: altura y densidad +-20% (50% con incentivos), constructibilidad, ocupación y predial 30% (50%), antejardín hasta 100%, cierros, rasantes, estacionamientos; sin imagen objetivo.
 
+### Interpretado por
+- [[ddu-230]] — Aplicación artículo 2.1.18. de la OGUC. Precisa numeral 3.2.1.1 "Otros Componentes de la Memoria Explicativa" letra b. "Áreas de protección de recurso de valor natural", de la Circular Ord. 0935 de fecha 01.12.09, DDU…
+- [[ddu-292]] — Aplicación del artículo 2.1.18. de la OGUC, respecto de la incorporación de los Monumentos Arqueológicos en los IPTs.
+- [[ddu-452]] — Aplicación artículo 2.1.18. de la OGUC. Áreas de protección de recursos de valor natural definidas por un IPT con anterioridad al D.S. N°10 (V. Y U.) de 2009, deben ser consideradas como áreas colocadas bajo protección…
+
 ### Es fundamento de
 - [[doc-autorizacion-seremi-conservacion-historica]] — Autorización previa de la SEREMI MINVU para demoler o refaccionar edificios en inmuebles o zonas de conservación histórica fijados por el plan regulador (art. 60 bis LGUC); se presenta a la DOM con el permiso de alteración o demolición. GENERADO, no es texto oficial.
 - [[tramite-intervencion-monumento-nacional]] — Cómo obtener la autorización previa del CMN para obras en un monumento histórico (arts. 11-12 Ley 17.288) o en una zona típica (art. 30 y D.S. 223/2016): expediente técnico con carta, memoria, CIP, planimetría con demoliciones en amarillo y obra nueva en rojo, fotomontaje y especificaciones; vigencia de 3 años; luego el permiso de la DOM, que exige la autorización. Aclara que el art. 26 bis (intervenciones menores sin autorización) se refiere al patrimonio arqueológico y paleontológico. GENERADO, no es texto oficial.

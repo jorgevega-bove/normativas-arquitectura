@@ -37,6 +37,9 @@ b) Que se emplacen en predios que enfrenten vías expresas o troncales en al men
 - [[oguc-2.6.16]] — En conjuntos armónicos en varios predios no rigen rasantes ni distanciamientos entre predios del proyecto y se puede redistribuir la capacidad de edificación; modificar exige aceptación de los demás propietarios.
 - [[oguc-2.6.19]] — Los planes reguladores comunales pueden reducir hasta en 25% los incrementos de altura y constructibilidad del conjunto armónico (arts. 2.6.5, 2.6.7 y 2.6.9) si se ubican en zona de conservación histórica.
 
+### Interpretado por
+- [[ddu-esp-05-08]] — Aplicación del artículo 2.6.9. de la OGUC, respecto de las alturas de edificación
+
 ### Mencionado en
 - [[oguc-titulo-2-cap-6]] — Agrupamiento de los edificios y su relación con el suelo: sistemas de agrupamiento, rasantes, distanciamientos, alturas, coeficientes, subdivisión, conjuntos armónicos y densidad (arts. 2.6.1 a 2.6.19).
 - [[tema-altura-edificacion]] — Entrada para la altura máxima: cómo se expresa y mide (metros, 3,50 m por piso), mansardas, elementos sobre la azotea, aumentos por conjunto armónico, límites por material y altura sin plan regulador. GENERADO.

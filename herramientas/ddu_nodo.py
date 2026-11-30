@@ -277,6 +277,8 @@ def previos(ruta: Path) -> dict:
         cab = yaml.safe_load(m.group(1)) if m else {}
     except yaml.YAMLError:
         return {}
+    if ((cab or {}).get("transcripcion") or {}).get("estado") == "pendiente":
+        return {}  # esqueleto (ddu_esqueletos.py): su resumen y palabras clave salen de la materia, no se conservan
     return {k: cab[k] for k in ("resumen", "palabras_clave") if cab.get(k)}
 
 

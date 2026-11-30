@@ -63,6 +63,10 @@ Las interpretaciones emitidas por la División de Desarrollo Urbano y las Secret
 - [[ddu-esp-95-07]] — Circular DDU-Específica N° 95/2007
 - [[lguc-116]] — Exige permiso de la DOM, a solicitud del propietario, para construir, ampliar, alterar, reparar o demoler edificios y urbanizar (urbano o rural); fija excepciones y condiciones de otorgamiento y rechazo.
 
+### Interpretado por
+- [[ddu-180]] — Artículo 4° de la LGUC
+- [[ddu-esp-28-08]] — Procedencia de requerir pronunciamiento en etapa de observaciones conforme al artículo 1.4.9. de OGUC, y facultades SEREMI MINVU conferidas en los artículos 4°, 12 y 118 de la LGUC
+
 ### Mencionado en
 - [[lguc-titulo-1-cap-1]] — Normas de competencia de la LGUC, en los artículos 1 a 7 (incluido el 2 bis).
 <!-- generado:fin -->

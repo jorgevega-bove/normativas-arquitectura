@@ -144,6 +144,9 @@ Los depósitos de vehículos deberán contar con una cantidad mínima de servici
 <!-- generado:inicio -->
 ## Referenciado por
 
+### Interpretado por
+- [[ddu-esp-31-09]] — Aplicación artículo 4.13.7. de la OGUC, respecto de emplazamiento y acceso a Terminales de Locomoción Colectiva Urbana conforme a usos de suelo admitidos por el IPT
+
 ### Mencionado en
 - [[oguc-titulo-4-cap-13]] — Terminales de locomoción colectiva urbana: terminales de vehículos y depósitos, terminales externos y estaciones de intercambio modal (arts. 4.13.1 a 4.13.12).
 - [[tema-antejardin]] — Entrada para lo que se puede construir en el antejardín (caseta, pérgola, estacionamientos de visita), subterráneos y adosamientos bajo o en él, ochavos y cuerpos salientes (balcones, volados). GENERADO.

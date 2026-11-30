@@ -38,6 +38,12 @@ En el evento que el interesado no subsane o aclare las observaciones en un plazo
 - [[oguc-5.1.5]] — Antecedentes para pedir a la DOM aprobar un anteproyecto de edificación: solicitud, CIP, planos, sombras, cuadro de superficies; en loteo con construcción simultánea suma los numerales 1, 2, 4 a 8 del 3.1.4. Revisor independiente voluntario.
 - [[oguc-transitorio-2]] — Transitorio D.S. 12/2021: el EISTU como antecedente del permiso rige hasta que entre en vigencia el SEIM; regula la transición de solicitudes pendientes ante Seremitt y DOM hacia el IMIV.
 
+### Interpretado por
+- [[ddu-esp-02-09]] — Aplicación artículo 1.4.9. y 1.4.10 de la OGUC
+- [[ddu-esp-28-08]] — Procedencia de requerir pronunciamiento en etapa de observaciones conforme al artículo 1.4.9. de OGUC, y facultades SEREMI MINVU conferidas en los artículos 4°, 12 y 118 de la LGUC
+- [[ddu-esp-73-07]] — Aplicación artículos 1.4.9., 1.4.10. 1.4.11. OGUC, Plazos de otorgamiento de permisos y vigencia de anteproyectos
+- [[ddu-esp-98-07]] — Aplicación arts. 1.4.2 y 1.4.9 OGUC
+
 ### Es fundamento de
 - [[actor-dom]] — Unidad municipal que emite certificados de informaciones previas, aprueba anteproyectos, otorga permisos, recibe obras, archiva declaraciones juradas y fiscaliza. GENERADO, no es texto oficial.
 - [[actor-revisor-independiente]] — Profesional inscrito en el registro MINVU que revisa e informa a la DOM que el proyecto y la obra cumplen la normativa; obligatorio en edificios de uso público, voluntario en lo demás. Reduce plazos y derechos. GENERADO, no es texto oficial.

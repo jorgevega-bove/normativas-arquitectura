@@ -952,6 +952,9 @@ Las definiciones de los vocablos contenidos en este artículo prevalecerán sobr
 - [[oguc-anexo-ds-75-2001]] — Transitorio del D.S. 75/2001: equipamiento admitido según art. 2.1.36 en predios con equipamiento del plan regulador; densidad bruta o neta según art. 1.1.2 (neta si no se indica); rige a los 60 días.
 
 ### Interpretado por
+- [[ddu-313]] — Aplicación artículos 1.1.2. y 2.6.1. de la OGUC. Cuando no se establecen normas para la edificación continua.
+- [[ddu-391]] — Aplicación artículos 1.1.2. y 2.6.1. de la OGUC respecto de características de la edificación continua. Deja sin efecto Circular DDU 360.
+- [[ddu-424]] — Definición de Línea Oficial en artículo 1.1.2. de la Ordenanza General de Urbanismo y Construcciones.
 - [[ddu-esp-95-07]] — Circular DDU-Específica N° 95/2007
 
 ### Mencionado en

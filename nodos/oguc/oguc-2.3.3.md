@@ -58,6 +58,9 @@ Donde se requiere encauzar aguas lluvias se deberá consultar badenes longitudin
 - [[oguc-6.2.9]] — Condominios de densificación predial (ley 21.442): hasta 3 viviendas nuevas más la existente, o 4 en predio vacío (hasta 12 con programa Minvu), en predios de 100 m2 o más, con normas propias de altura, adosamiento, distanciamientos y patio.
 - [[oguc-anexo-ds-10-2009]] — Transitorio del D.S. 10/2009: los cambios al art. 2.3.3 rigen 180 días tras su publicación. Contraloría entiende "áreas de riesgo" del art. 2.1.10 como "áreas restringidas al desarrollo urbano".
 
+### Interpretado por
+- [[ddu-esp-05-11]] — Aplicación número 1 del artículo 2.3.3. de la OGUC, sobre pasajes en general. Deja sin efecto Circulares DDU-ESPECIFICA N°24/2009, N°06/2010 y N°07/2010
+
 ### Mencionado en
 - [[oguc-titulo-2-cap-3]] — Trazados viales urbanos: clasificación y características de las vías (arts. 2.3.1 a 2.3.10).
 - [[tema-subdivision-loteo-urbanizacion]] — Entrada para dividir predios y urbanizar: subdivisión, loteo con urbanización, divisiones afectas, copropiedad en predio afecto, urbanizaciones voluntarias (D.S. 5/2025), cesiones obligatorias y voluntarias del art. 70 LGUC, urbanizador, garantías, recepción de urbanización y subdivisión rural. GENERADO.

@@ -64,7 +64,15 @@ En los predios de superficie superior a 500 m2 de uso habitacional, como asimism
 - [[oguc-7.2.3]] — Permisos simplificados en zonas de catástrofe para reconstruir viviendas o edificaciones dañadas, edificar nuevas dentro de un plan y reponer (aumento máx. 20%); solo normas urbanísticas básicas; declaración jurada de inicio si no hay restricciones.
 
 ### Interpretado por
+- [[ddu-148]] — Aplicación artículo 2.6.2. de la OGUC
+- [[ddu-352]] — Aplicación incisos sexto del artículo 2.6.2. y décimo noveno del artículo 2.6.3. de la OGUC.
+- [[ddu-414]] — Artículo 2.6.2. de la Ordenanza General de Urbanismo y Construcciones (OGUC).
 - [[ddu-esp-03-14]] — Circular DDU-Específica N° 03/2014
+- [[ddu-esp-07-07]] — Aplicación artículos 2.6.2., 4.1.10. y 4.3.2.de la OGUC.
+- [[ddu-esp-08-08]] — Aplicación art. 2.6.2. de la OGUC.
+- [[ddu-esp-11-07]] — Aplicación art. 2.6.2. de la OGUC.
+- [[ddu-esp-50-07]] — Aplicación de artículo 2.6.2. de la OGUC para obras exteriores como piscinas, terrazas, pérgolas y otros.
+- [[ddu-esp-86-07]] — Aplicación del artículo 2.6.2. numeral 3. de la OGUC, altura del adosamiento en predios con nivel inclinado
 
 ### Mencionado en
 - [[oguc-titulo-2-cap-6]] — Agrupamiento de los edificios y su relación con el suelo: sistemas de agrupamiento, rasantes, distanciamientos, alturas, coeficientes, subdivisión, conjuntos armónicos y densidad (arts. 2.6.1 a 2.6.19).

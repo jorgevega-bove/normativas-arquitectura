@@ -32,6 +32,12 @@ En aquellos casos en que el instrumento de planificación territorial permita la
 ### Citado por
 - [[oguc-5.1.4]] — Antecedentes y trámite para obra menor (15 días), ampliación de vivienda social, regularización anterior a 1959, alteración, reparación, reconstrucción, cambio de destino, demolición e instalaciones de residuos; algunas con declaración jurada.
 
+### Interpretado por
+- [[ddu-380]] — Artículos 2.1.28. inciso segundo de la Ordenanza General de Urbanismo y Construcciones (OGUC).
+- [[ddu-491]] — Aplicación artículo 2.1.28. inciso final de la Ordenanza General de Urbanismo y Construcciones.
+- [[ddu-esp-29-07]] — Artículo 2.1.28. OGUC Tipo de uso de suelo actividades productivas
+- [[ddu-esp-83-07]] — Aplicación del artículo 2.1.28. de la OGUC, homologación de actividad "Custodia de Enseres Domésticos" a actividad productiva y normativa sobre estacionamientos aplicables
+
 ### Mencionado en
 - [[oguc-titulo-2-cap-1]] — Planificación urbana y sus instrumentos: planes intercomunales, comunales y seccionales, límite urbano, imagen objetivo, participación, clases de equipamiento, usos de suelo y normas urbanísticas (arts. 2.1.1 a 2.1.43).
 - [[tema-cambio-destino-usos-suelo]] — Tipos de uso de suelo, clases y escalas de equipamiento, actividades en una vivienda, usos congelados, patentes y autorización de cambio de destino. GENERADO, no es texto oficial.

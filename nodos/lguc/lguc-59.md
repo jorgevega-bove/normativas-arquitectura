@@ -38,6 +38,9 @@ Los propietarios de terrenos afectos a declaratoria de utilidad pública podrán
 - [[oguc-2.1.15]] — Sin PRC vigente se pueden aprobar Planes Seccionales (con vivienda de interés público si son residenciales) y Planes Seccionales de Zona de Remodelación; fija contenido de memoria, ordenanza y planos, exentos de imagen objetivo.
 - [[oguc-2.3.1]] — La red vial pública la define el instrumento de planificación (trazado y ancho entre líneas oficiales); permite asimilar vías existentes y fija criterios supletorios. Solo son franjas afectas las vías graficadas en el plan.
 
+### Interpretado por
+- [[ddu-283]] — Ley N°20.791 publicada en el D.O. del 29 de octubre de 2014. Aplicación artículo 28 Bis e inciso segundo artículo 59 LGUC en relación con planos de detalles.
+
 ### Es fundamento de
 - [[form-5.2]] — Formato oficial del Certificado de Informaciones Previas que emite y firma el Director de Obras; lo llena la DOM, no el solicitante. Trae número, IPT, normas urbanísticas, líneas oficiales, utilidad pública y urbanización del predio. GENERADO, no es texto oficial.
 - [[form-5.3]] — Formulario de una página con que cualquier interesado pide a la DOM el certificado de afectación a utilidad pública o el certificado de número de un predio; trae croquis de ubicación y comprobante de ingreso. GENERADO, no es texto oficial.

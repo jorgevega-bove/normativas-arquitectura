@@ -21,6 +21,7 @@ relaciones:
   - lguc-12
   - lguc-118-bis
   cita_externa: []
+  discrepa_con: [oguc-1.4.10, oguc-3.1.8, oguc-5.1.4, dfl-2-1959-6]
 ---
 
 ## Texto literal
@@ -43,6 +44,13 @@ La Dirección de Obras Municipales no podrá omitir la resolución de la solicit
 
 La conclusión del procedimiento por silencio administrativo negativo es sin perjuicio de la responsabilidad administrativa que sea procedente.
 
+## Discrepancias conocidas
+
+- (nota no oficial) Discrepa con [[oguc-1.4.10]]: El art. 118 LGUC da 25 días hábiles (15 con revisor independiente; 15 en obras menores) para pronunciarse sobre permisos de construcción; el art. 1.4.10 OGUC aún dice 30 días (15 con revisor independiente o arquitecto proyectista), y en la OGUC los días sin calificar son corridos (oguc-1.1.1). Prevalece: prevalece la ley (LGUC) por jerarquía; la OGUC no se ha adecuado a la Ley 21.718.
+- (nota no oficial) Discrepa con [[oguc-3.1.8]]: El art. 118 LGUC fija 25 días hábiles (15 con revisor) para los permisos de construcción; el art. 3.1.8 OGUC fija 30 días (15 con revisor independiente) para los permisos del Capítulo 1 del Título 3 (subdivisión, loteo, urbanizaciones). Prevalece: no es del todo claro que el art. 118 alcance a estos permisos (habla de "permisos de construcción"); si se entiende aplicable, prevalece la ley por jerarquía.
+- (nota no oficial) Discrepa con [[oguc-5.1.4]]: El art. 5.1.4 OGUC da "un plazo máximo de 15 días" para obras menores, que por oguc-1.1.1 son corridos; el art. 118 LGUC fija 15 días hábiles para esos permisos. Prevalece: prevalece la ley (15 días hábiles) por jerarquía.
+- (nota no oficial) Discrepa con [[dfl-2-1959-6]]: El D.F.L. 2 de 1959 fija 30 días para que la DOM se pronuncie sobre el permiso, con recurso a la Dirección de Arquitectura del MOP (60 días); el art. 118 LGUC fija 25 días hábiles y el art. 12 LGUC el reclamo ante la SEREMI. Prevalece: no es claro por texto; la práctica aplica los plazos y recursos de la LGUC (lguc-164 somete estas viviendas a la LGUC y su Ordenanza). Ninguna circular leída lo resuelve.
+
 <!-- generado:inicio -->
 ## Referenciado por
 
@@ -56,6 +64,9 @@ La conclusión del procedimiento por silencio administrativo negativo es sin per
 - [[oguc-2.1.19]] — Predios rústicos: subdivisión libre en lotes de 0,5 ha o más (DL 3.516, con certificado SAG); lotes menores y construcciones del art. 55 LGUC requieren informe Seremi Minvu y autorización Agricultura; vivienda hasta 1.000 UF (presupuesto +30%).
 - [[oguc-3.4.1]] — Recepción definitiva total o parcial de obras de urbanización: solicitud, certificados de pavimento, sanitarias, electricidad, gas, telecomunicaciones, ornato, mitigación vial y plano definitivo. Rige para loteos, divisiones afectas y voluntarias.
 - [[oguc-7.4.1]] — La Seremi Minvu puede otorgar permisos y recepciones de zona de catástrofe si la DOM no responde en plazo, hace observaciones improcedentes o la obra está a más de 30 km de la DOM; pide informe a la DOM, que responde en 5 días hábiles.
+
+### Interpretado por
+- [[ddu-esp-28-08]] — Procedencia de requerir pronunciamiento en etapa de observaciones conforme al artículo 1.4.9. de OGUC, y facultades SEREMI MINVU conferidas en los artículos 4°, 12 y 118 de la LGUC
 
 ### Es fundamento de
 - [[actor-dom]] — Unidad municipal que emite certificados de informaciones previas, aprueba anteproyectos, otorga permisos, recibe obras, archiva declaraciones juradas y fiscaliza. GENERADO, no es texto oficial.
@@ -80,6 +91,10 @@ La conclusión del procedimiento por silencio administrativo negativo es sin per
 - [[tramite-vivienda-economica-dfl2]] — Qué es una vivienda económica o 'DFL 2' (hasta 140 m² edificados por vivienda), cómo se acoge el proyecto al pedir el permiso, qué normas especiales tiene en la OGUC (art. 6.1.5 superficies comunes, 6.1.8 conjuntos hasta 4 pisos, 6.2.5 loteo DFL 2) y qué beneficios tributarios da (contribuciones, rentas de arriendo, herencias), solo para personas naturales y hasta dos viviendas, desde la recepción definitiva. GENERADO, no es texto oficial.
 
 ### En discrepancia con
+- [[dfl-2-1959-6]] — La DOM debe pronunciarse sobre los permisos en 30 días; si no lo hace o los deniega, el interesado recurre a la Dirección de Arquitectura, que resuelve en 60 días.
+- [[oguc-1.4.10]] — La DOM resuelve permisos en 30 días y anteproyectos en 15; con informe favorable de revisor independiente o arquitecto el plazo de permiso baja a 15 días. Permisos múltiples van en un solo expediente.
+- [[oguc-3.1.8]] — La DOM otorga el permiso de loteo, urbanización o división si cumple normas y antecedentes; resuelve en 30 días (15 con revisor independiente). Con observaciones, acta única y 60 días para subsanar, o rechazo. Derechos rebajados 30% con revisor.
+- [[oguc-5.1.4]] — Antecedentes y trámite para obra menor (15 días), ampliación de vivienda social, regularización anterior a 1959, alteración, reparación, reconstrucción, cambio de destino, demolición e instalaciones de residuos; algunas con declaración jurada.
 - [[tramite-loteo]] — Cómo aprobar ante la DOM la división de un terreno con apertura de calles: anteproyecto opcional (art. 3.1.4), permiso de loteo y urbanización (art. 3.1.5), cesiones obligatorias del art. 70 LGUC y 2.2.5 OGUC más cesiones voluntarias con autorización municipal (D.S. 5/2025), verificación de la DOM con acta de observaciones y 60 días para subsanar, derechos del 2 % del avalúo fiscal, prohibición de vender lotes antes de recibir o garantizar la urbanización; variantes con construcción simultánea y loteo D.F.L. 2. GENERADO, no es texto oficial.
 - [[tramite-subdivision-predial]] — Cómo dividir un predio urbano en lotes sin abrir calles: permiso de subdivisión de la DOM (art. 3.1.2 OGUC), lotes con acceso a espacio público y superficie predial mínima, derechos del 2 % del avalúo fiscal, acta de observaciones con 60 días para subsanar; si el predio está afecto a utilidad pública es 'división afecta' (permiso con el legajo del art. 3.1.5) y obliga a urbanizar y ceder la franja afecta hasta 30 %, más cesiones voluntarias con autorización municipal; casos rurales, lotes de 2 ha y vivienda económica. GENERADO, no es texto oficial.
 - [[tramite-vivienda-economica-dfl2]] — Qué es una vivienda económica o 'DFL 2' (hasta 140 m² edificados por vivienda), cómo se acoge el proyecto al pedir el permiso, qué normas especiales tiene en la OGUC (art. 6.1.5 superficies comunes, 6.1.8 conjuntos hasta 4 pisos, 6.2.5 loteo DFL 2) y qué beneficios tributarios da (contribuciones, rentas de arriendo, herencias), solo para personas naturales y hasta dos viviendas, desde la recepción definitiva. GENERADO, no es texto oficial.

@@ -34,6 +34,10 @@ En las urbanizaciones que ejecuten los Servicios Regionales o Metropolitano del 
 - [[lguc-136]] — Mientras no estén ejecutadas las obras de urbanización no se puede enajenar ni prometer en venta lotes ni constituir comunidades; el DOM puede autorizar con garantía del art. 129, y el CBR exige certificado de urbanización.
 - [[lguc-140]] — El DOM puede autorizar, solo en zona urbana, subdividir y vender lotes de al menos 2 hectáreas frente a calles existentes sin urbanizar, si se ceden los espacios públicos y se rinde garantía; cada lote solo se enajena a una persona.
 
+### Interpretado por
+- [[ddu-502]] — Inciso tercero del artículo 129º de la Ley General de Urbanismo y Construcciones (LGUC). Carta de resguardo en urbanizaciones que ejecuten los Servicios de Vivienda y Urbanización (SERVIU).
+- [[ddu-551]] — Artículos 129, 175 y 179 de la Ley General de Urbanismo y Construcciones. Artículos 2.2.5. Bis B, 2.2.5. Bis E y 5.2.6. de la Ordenanza General de Urbanismo y Construcciones.
+
 ### Es fundamento de
 - [[doc-garantia-urbanizacion]] — Documento de garantía por el monto total de las obras de urbanización pendientes (boleta bancaria, póliza de seguro o valores hipotecarios reajustables) que permite a la DOM autorizar ventas de lotes antes de la recepción; también la garantía por el total de las obras que exige la urbanización voluntaria en el espacio público (art. 2.2.4 Bis), que no da certificado de urbanización garantizada. GENERADO, no es texto oficial.
 - [[form-3.1.4.1]] — Formulario para pedir a la DOM que acepte garantizar (total o parcialmente) las obras de urbanización pendientes de un loteo y así autorizar la venta de lotes o la recepción de edificaciones; trae lotes a enajenar, presupuestos por partida y datos del instrumento de garantía y su reemplazo. Es el antiguo formulario 3.8, que se mantiene vigente. GENERADO, no es texto oficial.

@@ -36,6 +36,10 @@ relaciones:
 - [[oguc-2.1.28]] — El uso Actividades Productivas abarca industrias e instalaciones de impacto similar; la Seremi de Salud las califica (inofensiva a peligrosa) y las inofensivas se asimilan a equipamiento comercio o servicios.
 - [[oguc-2.1.29]] — El uso Infraestructura abarca instalaciones y redes de transporte, sanitarias y energéticas; las redes y trazados siempre se admiten; en área rural intercomunal las instalaciones también. Con transformación las califica la Seremi de Salud.
 
+### Interpretado por
+- [[ddu-376]] — Usos o destinos complementarios. Pertinencia aplicación artículo 4.14.2. de la Ordenanza General de Urbanismo y Construcciones; para efectos de aprobar un supermercado que cuenta con una panadería.
+- [[ddu-esp-34-09]] — Oportunidad en la que debe efectuarse la calificación a que se refiere el artículo 4.14.2. de la OGUC
+
 ### Mencionado en
 - [[oguc-titulo-4-cap-14]] — Establecimientos industriales o de bodegaje (arts. 4.14.1 a 4.14.16).
 - [[tema-cambio-destino-usos-suelo]] — Tipos de uso de suelo, clases y escalas de equipamiento, actividades en una vivienda, usos congelados, patentes y autorización de cambio de destino. GENERADO, no es texto oficial.

@@ -47,6 +47,9 @@ Asimismo, la Ordenanza General de Urbanismo y Construcciones establecerá las si
 - [[oguc-3.2.11]] — El urbanizador ejecuta a su costa plantaciones y obras de ornato (mobiliario urbano, iluminación, pavimentos peatonales, vegetación con riego) de las urbanizaciones de los arts. 2.2.4 y 2.2.4 Bis; requiere proyecto aprobado y recibido por la DOM.
 - [[oguc-6.3.2]] — Las sanitarias y demás empresas de servicios no pueden exigir más que las normas mínimas de urbanización del título 6; el urbanizador mantiene las obligaciones de los arts. 134 a 136 LGUC.
 
+### Interpretado por
+- [[ddu-241]] — Artículo 134 de la LGUC, respecto de obligación de ejecutar obras de urbanización para ciclovías
+
 ### Es fundamento de
 - [[doc-proyectos-urbanizacion]] — Planos y especificaciones de las obras de urbanización firmados por los profesionales competentes: agua potable, alcantarillado, aguas lluvias y grises, electricidad, alumbrado, gas, pavimentación, plantaciones y ornato y defensas del terreno, aprobados por cada servicio; se exigen en loteos y divisiones afectas (art. 3.1.5) y en la urbanización de predios afectos en copropiedad y urbanizaciones voluntarias (art. 3.1.6). GENERADO, no es texto oficial.
 - [[form-5.2]] — Formato oficial del Certificado de Informaciones Previas que emite y firma el Director de Obras; lo llena la DOM, no el solicitante. Trae número, IPT, normas urbanísticas, líneas oficiales, utilidad pública y urbanización del predio. GENERADO, no es texto oficial.

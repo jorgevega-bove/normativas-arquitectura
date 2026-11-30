@@ -33,6 +33,9 @@ En ambos casos, será necesaria la presentación de un proyecto que señale las 
 ### Citado por
 - [[oguc-5.1.2]] — Lista las obras que no requieren permiso: no estructurales interiores o de fachada, cierros, mantención, piscinas a más de 1,5 m del deslinde, antenas, paneles solares, jardinería; algunas exigen archivar expediente.
 
+### Interpretado por
+- [[ddu-esp-55-09]] — Aplicación artículos 2.2.4. y 3.2.11. de la OGUC, obligación de ejecutar plantaciones y obras de ornato como parte de las obligaciones del urbanizador
+
 ### Es fundamento de
 - [[doc-proyectos-urbanizacion]] — Planos y especificaciones de las obras de urbanización firmados por los profesionales competentes: agua potable, alcantarillado, aguas lluvias y grises, electricidad, alumbrado, gas, pavimentación, plantaciones y ornato y defensas del terreno, aprobados por cada servicio; se exigen en loteos y divisiones afectas (art. 3.1.5) y en la urbanización de predios afectos en copropiedad y urbanizaciones voluntarias (art. 3.1.6). GENERADO, no es texto oficial.
 - [[tramite-loteo]] — Cómo aprobar ante la DOM la división de un terreno con apertura de calles: anteproyecto opcional (art. 3.1.4), permiso de loteo y urbanización (art. 3.1.5), cesiones obligatorias del art. 70 LGUC y 2.2.5 OGUC más cesiones voluntarias con autorización municipal (D.S. 5/2025), verificación de la DOM con acta de observaciones y 60 días para subsanar, derechos del 2 % del avalúo fiscal, prohibición de vender lotes antes de recibir o garantizar la urbanización; variantes con construcción simultánea y loteo D.F.L. 2. GENERADO, no es texto oficial.

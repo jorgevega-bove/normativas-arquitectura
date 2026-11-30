@@ -37,6 +37,9 @@ En todos los casos que en una misma construcción se empleen dos o más clases, 
 <!-- generado:inicio -->
 ## Referenciado por
 
+### Interpretado por
+- [[ddu-esp-41-09]] — Aplicación del párrafo quinto del inciso primero del artículo 5.3.2. de la OGUC en relación a preservación de elementos de construcción de madera
+
 ### Mencionado en
 - [[oguc-titulo-5-cap-3]] — Capítulo sobre clasificación de las construcciones (arts. 5.3.1 y 5.3.2).
 - [[tema-altura-edificacion]] — Entrada para la altura máxima: cómo se expresa y mide (metros, 3,50 m por piso), mansardas, elementos sobre la azotea, aumentos por conjunto armónico, límites por material y altura sin plan regulador. GENERADO.

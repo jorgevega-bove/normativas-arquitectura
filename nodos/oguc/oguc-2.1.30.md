@@ -56,6 +56,12 @@ En caso de edificaciones que ocupen íntegramente el porcentaje señalado, la su
 - [[oguc-5.1.2]] — Lista las obras que no requieren permiso: no estructurales interiores o de fachada, cierros, mantención, piscinas a más de 1,5 m del deslinde, antenas, paneles solares, jardinería; algunas exigen archivar expediente.
 - [[oguc-5.1.4]] — Antecedentes y trámite para obra menor (15 días), ampliación de vivienda social, regularización anterior a 1959, alteración, reparación, reconstrucción, cambio de destino, demolición e instalaciones de residuos; algunas con declaración jurada.
 
+### Interpretado por
+- [[ddu-332]] — Aplicación de los artículos 2.1.29. y 2.1.30. de la Ordenanza General de Urbanismo y Construcciones (OGUC).
+- [[ddu-383]] — Aplicación del artículo 2.1.30. de la Ordenanza General de Urbanismo y Construcciones (OGUC), respecto de construcciones en plazas, parques y áreas verdes públicas.
+- [[ddu-419]] — Artículos 116° de Ley General de Urbanismo y Construcciones y Artículos 2.1.30. y 2.1.31. de Ordenanza General de Urbanismo y Construcciones
+- [[ddu-512]] — Artículo 2.1.30. de la Ordenanza General de Urbanismo y Construcciones.
+
 ### Es fundamento de
 - [[form-5.1.2.1.2]] — Declaración jurada de inicio para edificaciones complementarias al área verde (sombreaderos, pérgolas, servicios higiénicos, pañoles), con cumplimiento de normas urbanísticas y cálculo de derechos. GENERADO, no es texto oficial.
 - [[form-5.1.2.3.2]] — Declaración jurada de término de ejecución de edificaciones complementarias al área verde, con nómina de profesionales, modificaciones menores y antecedentes. GENERADO, no es texto oficial.

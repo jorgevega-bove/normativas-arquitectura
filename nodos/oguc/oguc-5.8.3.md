@@ -72,6 +72,9 @@ Estas exigencias serán registradas en el informe de las medidas de gestión y d
 - [[oguc-5.2.6]] — La recepción definitiva solo se pide con la obra terminada y la urbanización recibida; se acompañan el expediente completo y certificados de agua, electricidad, gas, ascensores, informe de control de calidad y otros.
 - [[oguc-anexo-ds-89-1998]] — Transitorio del D.S. 89/1998: las modificaciones rigen 180 días tras su publicación, salvo el nuevo art. 5.8.3 que rige de inmediato.
 
+### Interpretado por
+- [[ddu-181]] — Socalzados, entibaciones o tensores, aplicación artículos 5.1.3., 5.8.3. y 5.8.11. de OGUC
+
 ### Mencionado en
 - [[oguc-titulo-5-cap-8]] — Capítulo sobre faenas constructivas: cierros provisionales, andamios, excavaciones para subterráneos y demoliciones (arts. 5.8.1 a 5.8.12).
 - [[tema-subterraneos]] — Entrada para subterráneos: definición, adosamiento a deslindes y bajo antejardín, ocupación del 70%, constructibilidad, excavaciones y socalzados, evacuación y seguridad. GENERADO.

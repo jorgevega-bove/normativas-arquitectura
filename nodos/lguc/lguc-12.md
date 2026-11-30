@@ -31,6 +31,9 @@ relaciones:
 - [[lguc-144]] — Terminada la obra, propietario y arquitecto piden la recepción definitiva (parcial o total) a la DOM, con informes del arquitecto, revisor e ITO y plan de emergencia desde 100 personas; plazos del art. 118.
 - [[oguc-1.4.12]] — Si en una reclamación la SEREMI estima ilegal o arbitrario el acto u omisión del DOM, debe solicitar sumario a la Contraloría General de la República.
 
+### Interpretado por
+- [[ddu-esp-28-08]] — Procedencia de requerir pronunciamiento en etapa de observaciones conforme al artículo 1.4.9. de OGUC, y facultades SEREMI MINVU conferidas en los artículos 4°, 12 y 118 de la LGUC
+
 ### Es fundamento de
 - [[form-18]] — Modelo para que el propietario, vencido el plazo de la DOM sin respuesta, declare su voluntad de tener la solicitud por rechazada y así poder reclamar ante la SEREMI. GENERADO, no es texto oficial.
 - [[tramite-anteproyecto-edificacion-obra-nueva]] — Trámite opcional previo al permiso: la DOM aprueba los aspectos urbanísticos esenciales de un proyecto y congela las normas con que se aprobó por 180 días (1 año si supera 10.000 m² o requiere pronunciamiento de otro servicio), contados desde la aprobación. Antecedentes del art. 5.1.5 OGUC, plazo de 15 días, consignación de hasta 10 % de los derechos, y regla de ajuste del permiso al anteproyecto (destinos y volumetría, +20 % de constructibilidad). GENERADO, no es texto oficial.

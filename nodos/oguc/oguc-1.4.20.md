@@ -14,6 +14,7 @@ palabras_clave: ["publicidad del permiso", "letrero de obra", "carta certificada
 relaciones:
   cita: [lguc-116-bis-c]
   cita_externa: []
+  discrepa_con: [lguc-116-bis-c]
 ---
 
 ## Texto literal
@@ -52,11 +53,18 @@ Transcurridos treinta días desde la publicación en el Diario Oficial, la Munic
 
 El propietario al momento de la solicitud del certificado, deberá acompañar copia de las publicaciones realizadas en los números 4 y 5, cuando este último corresponda.
 
+## Discrepancias conocidas
+
+- (nota no oficial) Discrepa con [[lguc-116-bis-c]]: El art. 1.4.20 OGUC regula el antiguo procedimiento optativo de publicidad (carta certificada a vecinos, letrero de 6 m2, aviso en el Diario Oficial y en un diario) por remisión al art. 116 Bis C); el texto vigente de ese artículo exige la publicación mensual de los permisos en el sitio web municipal, desde la cual se presumen conocidos (art. 118 bis). Prevalece: prevalece la ley (art. 116 bis C) LGUC) por jerarquía; importa para el plazo de reclamo de terceros.
+
 <!-- generado:inicio -->
 ## Referenciado por
 
 ### Es fundamento de
 - [[tramite-permiso-edificacion-obra-nueva]] — Cómo obtener de la DOM el permiso para construir un edificio nuevo: documentos (art. 5.1.6 OGUC), plazos (art. 118 LGUC), derechos (1,5 % del presupuesto), revisor independiente, anteproyecto opcional y casos en que se usa declaración jurada en vez de permiso. GENERADO, no es texto oficial.
+
+### En discrepancia con
+- [[lguc-116-bis-c]] — Obliga a la municipalidad a publicar en su sitio web, antes del quinto día hábil de cada mes, la resolución con los permisos otorgados el mes anterior; desde entonces se presumen conocidos para reclamar.
 
 ### Mencionado en
 - [[oguc-titulo-1-cap-4]] — Disposiciones comunes a los permisos de urbanización y edificación (arts. 1.4.1 a 1.4.22): solicitudes, antecedentes, certificados, plazos, vigencia y sistema de información.

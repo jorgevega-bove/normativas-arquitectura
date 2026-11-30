@@ -48,5 +48,6 @@ Abre solo los nodos que necesites. No leas `fuentes/` salvo para verificar un pr
 
 - Los nodos literales se generan con `herramientas/dividir_*.py` desde `fuentes/`. Corrige en la fuente o el script, nunca a mano en el nodo.
 - Los resúmenes viven en `datos/resumenes.tsv` y se aplican con `python3 herramientas/capa_resumenes.py aplicar` (después de cada regeneración).
+- Las discrepancias entre nodos literales viven en `datos/discrepancias.tsv` y se aplican con `python3 herramientas/capa_discrepancias.py aplicar` (agrega `discrepa_con` y la sección `## Discrepancias conocidas` a ambos nodos; después de `capa_resumenes.py aplicar`).
 - Después de cualquier cambio: `python3 herramientas/validar.py` y `python3 herramientas/generar.py` (relaciones inversas, `INDICE.md`, `nodos/indice-ids.tsv`).
 - Circulares DDU: se transcriben desde imagen con doble pasada; ver `herramientas/instrucciones-transcripcion-ddu.md` y `pruebas/piloto-ddu.md`.

@@ -71,6 +71,10 @@ Excepcionalmente en el caso de techumbre no se requerirá proteger su estructura
 <!-- generado:inicio -->
 ## Referenciado por
 
+### Interpretado por
+- [[ddu-345]] — Artículos 4.3.3. y 4.3.5. de la Ordenanza General de Urbanismo y Construcciones. Complementa Circulares Ord. N°384 DDU 117/2002 y N°383 DDU ESP. 23/2010
+- [[ddu-esp-40-09]] — Aplicación artículos 4.3.1., 4.3.3., 4.3.4. y 4.3.5. de la OGUC, en lo relativo a exigencias de protección contra incendio, en el caso de un proyecto destinado a estadio, el cual contempla una estructura de techumbre…
+
 ### Mencionado en
 - [[oguc-titulo-4-cap-3]] — Seguridad contra incendio: resistencia al fuego, clasificación de edificios, compartimentación, extintores, redes, detección y alarma (arts. 4.3.1 a 4.3.29).
 - [[tema-altura-edificacion]] — Entrada para la altura máxima: cómo se expresa y mide (metros, 3,50 m por piso), mansardas, elementos sobre la azotea, aumentos por conjunto armónico, límites por material y altura sin plan regulador. GENERADO.

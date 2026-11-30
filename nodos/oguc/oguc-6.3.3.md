@@ -46,6 +46,9 @@ Previa autorización de la Secretaría Regional Ministerial de Vivienda y Urbani
 - [[oguc-6.2.8]] — Conjuntos de viviendas económicas en área rural (art. 55 LGUC) requieren infraestructura y servicios mínimos informados por la SEREMI, y se tramitan como loteo con construcción simultánea.
 - [[oguc-7.2.3]] — Permisos simplificados en zonas de catástrofe para reconstruir viviendas o edificaciones dañadas, edificar nuevas dentro de un plan y reponer (aumento máx. 20%); solo normas urbanísticas básicas; declaración jurada de inicio si no hay restricciones.
 
+### Interpretado por
+- [[ddu-133]] — Aplicación del artículo 6.3.3. de la O.G.U.C..
+
 ### Mencionado en
 - [[oguc-titulo-6-cap-3]] — Ejecución de las obras de urbanización de viviendas económicas (arts. 6.3.1 a 6.3.4).
 <!-- generado:fin -->

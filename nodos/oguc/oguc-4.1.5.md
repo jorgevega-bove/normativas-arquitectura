@@ -34,6 +34,9 @@ Los edificios del cuarto grupo no podrán construirse en sectores habitacionales
 <!-- generado:inicio -->
 ## Referenciado por
 
+### Interpretado por
+- [[ddu-esp-45-09]] — Aplicación del inciso tercero del artículo 4.1.5. de la OGUC, referido a localización de locales clasificados como ruidosos.
+
 ### Mencionado en
 - [[oguc-titulo-4-cap-1]] — Condiciones de habitabilidad: requisitos de diseño, accesibilidad, iluminación, ventilación y dimensiones de las edificaciones (arts. 4.1.1 a 4.1.17).
 - [[tema-habitabilidad]] — Entrada para habitabilidad (Cap. 4.1 OGUC): locales habitables, altura mínima 2,30 m, ventanas, ductos, acústica, distancias entre edificios de un proyecto, mansarda y exigencias por destino. GENERADO.

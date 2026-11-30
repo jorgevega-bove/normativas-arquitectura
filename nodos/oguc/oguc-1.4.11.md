@@ -36,6 +36,9 @@ Las postergaciones de permisos a que se refiere el artículo 117 de la Ley Gener
 ### Citado por
 - [[oguc-3.1.4]] — Antecedentes para aprobar anteproyectos de loteo ante la DOM: solicitud con declaración jurada, avalúo, CIP, planos (1:1.000; lotes, vías, cesiones, accesibilidad), cuadro de superficies y autorización municipal de cesiones voluntarias.
 
+### Interpretado por
+- [[ddu-112]] — Artículo 1.4.11. de O.G.U.C.
+
 ### Es fundamento de
 - [[doc-resolucion-anteproyecto]] — Resolución de la DOM que aprueba un anteproyecto; su fotocopia se acompaña al permiso para que este se rija por las normas con que se aprobó. GENERADO, no es texto oficial.
 - [[form-2-1.1]] — Formulario con que el propietario (o promitente comprador) y el arquitecto piden a la DOM aprobar un anteproyecto de obra nueva. GENERADO, no es texto oficial.

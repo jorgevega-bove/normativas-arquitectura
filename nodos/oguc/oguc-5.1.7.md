@@ -68,6 +68,9 @@ Se exceptúan de la obligación de contar con proyecto de cálculo estructural, 
 - [[oguc-7.2.5]] — Modificación de permisos de reconstrucción antes de la recepción: remite a los arts. 5.1.17, 3.1.9 y 1.6.8; solo dentro del plazo de 2 años, y vencido éste, hasta 5% más de superficie y 20% de lotes con las mismas normas.
 - [[oguc-anexo-ds-2-2011]] — Transitorio D.S. 2/2011: por 4 años, permiso y recepción simplificados (DOM en 15 días) para viviendas unifamiliares de damnificados del terremoto de 2010, con solo normas esenciales; exentas de derechos las sociales o de hasta 520 UF.
 
+### Interpretado por
+- [[ddu-382]] — Excepciones contempladas en el artículo 5.1.7. inciso final de la Ordenanza General de Urbanismo y Construcciones.
+
 ### Es fundamento de
 - [[actor-dom]] — Unidad municipal que emite certificados de informaciones previas, aprueba anteproyectos, otorga permisos, recibe obras, archiva declaraciones juradas y fiscaliza. GENERADO, no es texto oficial.
 - [[actor-revisor-independiente]] — Profesional inscrito en el registro MINVU que revisa e informa a la DOM que el proyecto y la obra cumplen la normativa; obligatorio en edificios de uso público, voluntario en lo demás. Reduce plazos y derechos. GENERADO, no es texto oficial.

@@ -28,6 +28,9 @@ relaciones:
 - [[lguc-176]] — Cada municipio elabora un plan comunal de inversiones en infraestructura de movilidad y espacio público con cartera priorizada de proyectos, aprobado por el concejo y promulgado por el alcalde; se puede financiar con otros recursos del Estado.
 - [[lguc-177]] — En áreas metropolitanas o con plan regulador intercomunal, las Seremi de Vivienda y Transportes elaboran un plan intercomunal de inversiones en movilidad y espacio público, aprobado por mayoría de alcaldes y el consejo regional.
 
+### Interpretado por
+- [[ddu-551]] — Artículos 129, 175 y 179 de la Ley General de Urbanismo y Construcciones. Artículos 2.2.5. Bis B, 2.2.5. Bis E y 5.2.6. de la Ordenanza General de Urbanismo y Construcciones.
+
 ### Mencionado en
 - [[lguc-titulo-5-cap-3]] — Aportes al espacio público: artículos 175 a 182.
 - [[tema-aportes-espacio-publico-imiv]] — Aporte al espacio público por densificación (densidad × 11 / 2.000, tope 44%, pago antes de la recepción), IMIV y planes de inversiones (Ley 20.958). GENERADO, no es texto oficial.

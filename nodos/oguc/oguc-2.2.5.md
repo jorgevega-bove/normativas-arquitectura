@@ -82,6 +82,13 @@ De las cesiones gratuitas y obligatorias de los proyectos que generen crecimient
 - [[oguc-6.2.1]] — Los proyectos del título 6 cumplen las cesiones del art. 2.2.5, salvo predios con una vivienda que se densifican con otra y viviendas en Zonas de Remodelación o de Construcción Obligatoria.
 - [[oguc-6.2.2]] — En conjuntos de viviendas sociales, progresivas e infraestructura sanitaria se construye el equipamiento comunitario mínimo del MINVU en los terrenos cedidos, salvo densificaciones de una vivienda más y zonas de remodelación.
 
+### Interpretado por
+- [[ddu-343]] — Aplicación artículo 2.2.5. de la OGUC. Sobre improcedencia de cesión obligatoria dispuesta por artículo 70 LGUC, en predio distinto al que genera el loteo.
+- [[ddu-esp-12-10]] — Aplicación de los artículos 2.1.17. y 2.2.5. de la OGUC sobre cálculo de densidad bruta en un proyecto de loteo de viviendas con construcción simultánea, en los casos de predios afectados por áreas de riesgo.
+- [[ddu-esp-17-09]] — Normas urbanísticas aplicables a los terrenos que son cedidos para equipamiento conforme artículo 70 de la LGUC y artículo 2.2.5. de la OGUC, emplazados en zona residencial exclusiva del PRC
+- [[ddu-esp-43-09]] — Aplicación artículo 2.2.5., 6.2.2. y 6.2.5. de la OGUC en lo relativo a cesiones de terrenos para equipamiento en loteos con construcción simultánea y loteos DFL-2.
+- [[ddu-esp-79-07]] — Emplazamiento de áreas verdes - cedidas en virtud del Art. 2.2.5. OGUC-, en las franjas de servidumbre de redes de infraestructura
+
 ### Es fundamento de
 - [[doc-plano-loteo]] — Plano del loteo o de la división afecta a escala no menor de 1:1.000 con curvas de nivel, lotes, trazados y perfiles de vías nuevas, accesibilidad, cesiones, riesgos y cuadro de superficies con porcentajes de cesiones obligatorias y voluntarias (art. 3.1.4 N° 5 OGUC); al recibir las obras se entrega el plano definitivo. GENERADO, no es texto oficial.
 - [[form-3.1.0.1]] — Formulario único nacional para pedir a la DOM la aprobación del anteproyecto de loteo (art. 3.1.4 OGUC); trae datos del predio y afectaciones, lotes resultantes, cuadro de cesiones obligatorias y voluntarias, trámites previos, consignación sobre el 2 % del avalúo fiscal y lista de antecedentes. GENERADO, no es texto oficial.

@@ -61,6 +61,10 @@ La propaganda y publicidad electoral se regirá por la Ley Nº 18.700, Orgánica
 <!-- generado:inicio -->
 ## Referenciado por
 
+### Interpretado por
+- [[ddu-171]] — Aplicación del artículo 2.7.10. de la OGUC.
+- [[ddu-esp-28-07]] — Aplicación artículos 2.7.10. de la OGUC, instalaciones de publicidad en la vía pública que no utiliza soportes.
+
 ### Mencionado en
 - [[oguc-titulo-2-cap-7]] — Salientes y decoraciones de la edificación sobre la línea de edificación y espacios públicos (arts. 2.7.1 a 2.7.11).
 - [[tema-cierros-obras-exteriores]] — Cierros, piscinas, pérgolas, quinchos, elementos en azotea, cuerpos salientes, ochavos, antenas y publicidad: si requieren permiso y qué normas cumplen. GENERADO, no es texto oficial.

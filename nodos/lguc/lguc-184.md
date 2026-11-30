@@ -46,6 +46,9 @@ En aquellos sectores protegidos bajo la categoría de Zona Típica, Zona de Cons
 - [[oguc-5.2.5]] — Recepción definitiva total o parcial: la pide el propietario; con revisor independiente la DOM revisa solo lo urbanístico (obligatorio en edificios de uso público); deben acompañarse los certificados del art. 5.2.6.
 - [[oguc-5.2.6]] — La recepción definitiva solo se pide con la obra terminada y la urbanización recibida; se acompañan el expediente completo y certificados de agua, electricidad, gas, ascensores, informe de control de calidad y otros.
 
+### Interpretado por
+- [[ddu-540]] — Imparte instrucciones para la aplicación de los artículos 183 y 184 de la Ley General de Urbanismo y Construcciones (LGUC). Condiciones e incentivos en las normas urbanísticas.
+
 ### Es fundamento de
 - [[tramite-certificado-informaciones-previas]] — Cómo pedir a la DOM el certificado con las normas urbanísticas que rigen un predio: quién puede pedirlo (cualquier interesado), formulario 5.1 con croquis, plazo de 7 días (15 sin catastro), contenido, vigencia mientras no cambien las normas, y reclamo ante la SEREMI si no se ajusta a derecho. Sirve también como certificado de número y de afectación a utilidad pública. GENERADO, no es texto oficial.
 

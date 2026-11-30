@@ -29,6 +29,14 @@ En caso necesario, el citado plazo de tres meses podrá ser prorrogado hasta com
 - [[oguc-1.4.11]] — Regula la aprobación de anteproyectos de loteo o edificación, que mantiene las condiciones urbanísticas por 180 días (1 año si loteo >5 ha, edificación >10.000 m2 o requiere otra repartición).
 - [[oguc-1.4.18]] — Procedimiento de postergación de permisos de subdivisión, loteo y edificación por estudios de modificación del plan regulador: resolución fundada, vigente desde publicación en Diario Oficial, máximo 12 meses por predio.
 
+### Interpretado por
+- [[ddu-175]] — Artículos 117 de la LGUC y 1.4.18 de la OGUC
+- [[ddu-437]] — Instruye sobre artículo 117 de la Ley General de Urbanismo y Construcciones bajo la actual emergencia sanitaria.
+- [[ddu-441]] — Complementa Circular Ord. N°296, de 20.07.2020. DDU 437 , que instruye sobre artículo 117° de la Ley General de Urbanismo y Construcciones bajo la actual emergencia sanitaria.
+- [[ddu-444]] — Instruye sobre la postergación de permisos de subdivisión, loteo o urbanización predial y de construcciones, de acuerdo a las disposiciones contenidas en el artículo 117 de la LGUC, en relación con lo señalado en el…
+- [[ddu-471]] — Modifica Circular Ord . Nº 0427, de fecha 28.10.2020, DDU Nº444/2020, que instruye sobre la postergación de permisos de subdivisión, loteo o urbanización predial y de construcciones, de acuerdo a las disposiciones…
+- [[ddu-esp-37-09]] — Procedencia de autorizar cambios de destino estando vigente una postergación de permisos conforme a artículo 117 de la LGUC
+
 ### Es fundamento de
 - [[form-5.2]] — Formato oficial del Certificado de Informaciones Previas que emite y firma el Director de Obras; lo llena la DOM, no el solicitante. Trae número, IPT, normas urbanísticas, líneas oficiales, utilidad pública y urbanización del predio. GENERADO, no es texto oficial.
 - [[tramite-anteproyecto-edificacion-obra-nueva]] — Trámite opcional previo al permiso: la DOM aprueba los aspectos urbanísticos esenciales de un proyecto y congela las normas con que se aprobó por 180 días (1 año si supera 10.000 m² o requiere pronunciamiento de otro servicio), contados desde la aprobación. Antecedentes del art. 5.1.5 OGUC, plazo de 15 días, consignación de hasta 10 % de los derechos, y regla de ajuste del permiso al anteproyecto (destinos y volumetría, +20 % de constructibilidad). GENERADO, no es texto oficial.

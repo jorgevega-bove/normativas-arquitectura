@@ -45,6 +45,11 @@ La exigencia establecida en el inciso anterior será aplicada proporcionalmente 
 - [[oguc-3.4.3]] — Un loteo se entiende recibido al emitir la DOM el certificado de recepción definitiva de la urbanización (igual en casos de 2.2.4 y 2.2.4 Bis); fija contenido, recepciones parciales y urbanización garantizada, y autoriza enajenar.
 - [[oguc-anexo-ds-99-2008]] — Transitorio del D.S. 99/2008: terrenos cedidos para equipamiento antes de la ley 20.218 pueden inscribirse a nombre de la Municipalidad en el Conservador con plano de loteo y recepción definitiva.
 
+### Interpretado por
+- [[ddu-343]] — Aplicación artículo 2.2.5. de la OGUC. Sobre improcedencia de cesión obligatoria dispuesta por artículo 70 LGUC, en predio distinto al que genera el loteo.
+- [[ddu-esp-17-09]] — Normas urbanísticas aplicables a los terrenos que son cedidos para equipamiento conforme artículo 70 de la LGUC y artículo 2.2.5. de la OGUC, emplazados en zona residencial exclusiva del PRC
+- [[ddu-esp-48-09]] — Aplicación artículo 70 de la LGUC y 2.2.5. de su Ordenanza General, obligación de ceder gratuitamente superficie de terreno en toda urbanización y loteo de terreno.
+
 ### Es fundamento de
 - [[doc-autorizacion-municipal-urbanizacion-voluntaria]] — Aprobación previa de la municipalidad que exigen el art. 65 letra d) y el art. 70 LGUC para las urbanizaciones voluntarias desvinculadas de la división del suelo (art. 2.2.4 Bis OGUC) y para urbanizar y ceder más de lo obligatorio en loteos, divisiones afectas y copropiedad afecta (art. 2.2.4 inciso final); se pide con plano de perfil y memoria explicativa y se presenta luego a la DOM (arts. 3.1.4 N° 8 y 3.1.6 N° 3). GENERADO, no es texto oficial.
 - [[doc-plano-loteo]] — Plano del loteo o de la división afecta a escala no menor de 1:1.000 con curvas de nivel, lotes, trazados y perfiles de vías nuevas, accesibilidad, cesiones, riesgos y cuadro de superficies con porcentajes de cesiones obligatorias y voluntarias (art. 3.1.4 N° 5 OGUC); al recibir las obras se entrega el plano definitivo. GENERADO, no es texto oficial.

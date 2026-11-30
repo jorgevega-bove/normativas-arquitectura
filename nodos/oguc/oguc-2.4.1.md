@@ -38,6 +38,10 @@ Tratándose de instalaciones para la recepción y almacenamiento de residuos de 
 ### Citado por
 - [[oguc-5.1.4]] — Antecedentes y trámite para obra menor (15 días), ampliación de vivienda social, regularización anterior a 1959, alteración, reparación, reconstrucción, cambio de destino, demolición e instalaciones de residuos; algunas con declaración jurada.
 
+### Interpretado por
+- [[ddu-260]] — Aplicación del artículo 2.4.1. de la OGUC, modificado por Decreto Supremo N°25, del 21 de Noviembre del 2012.
+- [[ddu-esp-47-09]] — Aplicación de los artículos 2.4.1., 2.4.2. y 6.1.8. de la OGUC, en relación con las exigencia de cumplir con la dotación de estacionamientos establecida en el instrumento de planificación territorial y condiciones a…
+
 ### Mencionado en
 - [[oguc-titulo-2-cap-4]] — Estacionamientos, accesos y salidas vehiculares (arts. 2.4.1 a 2.4.6), incluidos los de bicicletas.
 - [[tema-estacionamientos]] — Entrada para estacionamientos: dotación del plan regulador, rebajas, otro predio, medidas 2,5 x 5 m, cuota para discapacidad, bicicletas, accesos y rampas, edificios de estacionamiento. GENERADO.

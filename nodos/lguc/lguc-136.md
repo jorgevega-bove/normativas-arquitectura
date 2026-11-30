@@ -38,6 +38,11 @@ No podrá inscribirse en el Conservador de Bienes Raíces ninguna transferencia 
 - [[oguc-3.3.1]] — Garantía de obras de urbanización pendientes: la DOM fija plazo de ejecución y exige garantía por el monto total; se puede reemplazar o ampliar plazo por fuerza mayor. No procede urbanización garantizada para urbanizaciones voluntarias (2.2.4 Bis).
 - [[oguc-6.3.2]] — Las sanitarias y demás empresas de servicios no pueden exigir más que las normas mínimas de urbanización del título 6; el urbanizador mantiene las obligaciones de los arts. 134 a 136 LGUC.
 
+### Interpretado por
+- [[ddu-464]] — Modifica Circular Ord. N° 0491, de 15 junio de 2007, DDU Específica N°42/2007, referida a la aplicación del inciso tercero del artículo 136 de la Ley General de Urbanismo y Construcciones.
+- [[ddu-esp-09-10]] — Aplicación de artículo 136 de la Ley General de Urbanismo y Construcciones, en relación a la prohibición que recae sobre el propietario, !oteador o urbanizador de terrenos no urbanizados, específicamente en relación a…
+- [[ddu-esp-42-07]] — Aplicación inciso tercero de artículo 136 LGUC
+
 ### Es fundamento de
 - [[doc-garantia-urbanizacion]] — Documento de garantía por el monto total de las obras de urbanización pendientes (boleta bancaria, póliza de seguro o valores hipotecarios reajustables) que permite a la DOM autorizar ventas de lotes antes de la recepción; también la garantía por el total de las obras que exige la urbanización voluntaria en el espacio público (art. 2.2.4 Bis), que no da certificado de urbanización garantizada. GENERADO, no es texto oficial.
 - [[form-3.1.4.1]] — Formulario para pedir a la DOM que acepte garantizar (total o parcialmente) las obras de urbanización pendientes de un loteo y así autorizar la venta de lotes o la recepción de edificaciones; trae lotes a enajenar, presupuestos por partida y datos del instrumento de garantía y su reemplazo. Es el antiguo formulario 3.8, que se mantiene vigente. GENERADO, no es texto oficial.

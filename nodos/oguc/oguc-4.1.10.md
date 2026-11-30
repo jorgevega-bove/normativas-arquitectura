@@ -774,6 +774,9 @@ Las edificaciones de la clase salud estarán eximidas del cumplimiento de las ex
 - [[oguc-anexo-ds-115-1999]] — Transitorio del D.S. 115/1999: el art. 4.1.10 rige 180 días corridos después de la publicación del decreto.
 - [[oguc-anexo-ds-192-2006]] — Transitorio del D.S. 192/2006: el art. 4.1.10 en su nuevo texto rige un año después de publicado el decreto.
 
+### Interpretado por
+- [[ddu-esp-07-07]] — Aplicación artículos 2.6.2., 4.1.10. y 4.3.2.de la OGUC.
+
 ### Es fundamento de
 - [[doc-ensayes-hormigon-acondicionamiento-termico]] — Certificados de ensaye de los hormigones de la obra según normas oficiales y, según el destino, informe de precalificación energética, informe de ensayo, memoria de cálculo o descripción de las soluciones constructivas que acreditan el acondicionamiento térmico del art. 4.1.10. GENERADO, no es texto oficial.
 - [[doc-especificaciones-tecnicas]] — Especificaciones de las partidas del proyecto, en especial seguridad contra incendio y acondicionamiento térmico; en vivienda, educación y salud se agregan informes o soluciones del Listado Oficial, o precalificación energética en vivienda. GENERADO, no es texto oficial.

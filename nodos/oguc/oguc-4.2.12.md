@@ -25,6 +25,10 @@ La distancia máxima desde la primera grada de la escalera hasta dicho espacio e
 <!-- generado:inicio -->
 ## Referenciado por
 
+### Interpretado por
+- [[ddu-329]] — Artículos 4.3.7. y 4.2.12. de OGUC relativos a la zona vertical de seguridad y de los artículos 4.3.7. y 4.3.9. de OGUC y su relación con el Decreto N°50 del Ministerio de Obras Públicas, de 2002, RIDAA.
+- [[ddu-336]] — Artículos 4.2.12. - 4.2.17. - 4.3.7. y 4.3.27. de la Ordenanza General de Urbanismo y Construcciones. Complementa Circular Ord. N°013 DDU ESP. 02/2011 y Circular Ord. N°0783 DDU ESP. 51/2009
+
 ### Mencionado en
 - [[oguc-titulo-4-cap-2]] — Condiciones generales de seguridad: carga de ocupación, alturas mínimas, barandas, vías de evacuación, escaleras, pasillos, rampas, puertas de escape y señalización (arts. 4.2.1 a 4.2.29).
 - [[tema-escaleras-rampas-evacuacion]] — Entrada para vías de evacuación (Cap. 4.2 OGUC): número y ancho de escaleras, huella y contrahuella, distancias máximas, pasillos, rampas, puertas de escape, barandas y reglas por destino. GENERADO.

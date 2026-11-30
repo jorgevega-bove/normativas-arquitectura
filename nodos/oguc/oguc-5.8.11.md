@@ -31,6 +31,9 @@ Todo reclamo de cualquier persona deberá interponerse con el procedimiento esta
 <!-- generado:inicio -->
 ## Referenciado por
 
+### Interpretado por
+- [[ddu-181]] — Socalzados, entibaciones o tensores, aplicación artículos 5.1.3., 5.8.3. y 5.8.11. de OGUC
+
 ### Mencionado en
 - [[oguc-titulo-5-cap-8]] — Capítulo sobre faenas constructivas: cierros provisionales, andamios, excavaciones para subterráneos y demoliciones (arts. 5.8.1 a 5.8.12).
 - [[tema-subterraneos]] — Entrada para subterráneos: definición, adosamiento a deslindes y bajo antejardín, ocupación del 70%, constructibilidad, excavaciones y socalzados, evacuación y seguridad. GENERADO.

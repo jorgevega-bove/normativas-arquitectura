@@ -26,6 +26,9 @@ Con todo, cuando en los subterráneos se contemplen unidades con destino residen
 <!-- generado:inicio -->
 ## Referenciado por
 
+### Interpretado por
+- [[ddu-286]] — Aplicación inciso segundo artículo 5.1.12. de la OGUC, concepto "destino residencial" para efectos de contabilizar la superficie útil en subterráneos, incluye destino hospedaje.
+
 ### Es fundamento de
 - [[doc-cuadro-superficies]] — Cuadro con superficies parciales del proyecto y la carga de ocupación según destinos; base para normas urbanísticas, derechos y plazos. GENERADO, no es texto oficial.
 

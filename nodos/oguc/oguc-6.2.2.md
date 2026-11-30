@@ -25,6 +25,9 @@ Se exceptuarán de esta obligación los predios existentes con una vivienda y qu
 <!-- generado:inicio -->
 ## Referenciado por
 
+### Interpretado por
+- [[ddu-esp-43-09]] — Aplicación artículo 2.2.5., 6.2.2. y 6.2.5. de la OGUC en lo relativo a cesiones de terrenos para equipamiento en loteos con construcción simultánea y loteos DFL-2.
+
 ### Mencionado en
 - [[oguc-titulo-6-cap-2]] — Normas de urbanización aplicables a las viviendas económicas (arts. 6.2.1 a 6.2.9).
 - [[tema-vivienda-economica-dfl2]] — Entrada para viviendas económicas hasta 140 m² (DFL 2 y Título 6 OGUC): beneficios, conjuntos del art. 6.1.8, loteos DFL 2, vivienda social y progresiva, densificación e integradas. GENERADO.

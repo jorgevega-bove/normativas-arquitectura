@@ -101,6 +101,11 @@ En todos los casos previstos en este artículo, la ejecución de las obras que n
 - [[oguc-1.3.2]] — Infracciones sancionables con multa, entre otras: obra sin permiso o disconforme con él, adulterar planos, faltar profesionales, revisor, ITO o Libro de Obras, cambiar destino sin autorización, negar acceso. Las aplica el Juzgado de Policía Local.
 - [[oguc-5.1.19]] — No puede iniciarse obra alguna sin el permiso o autorización de la DOM, salvo las exentas del art. 5.1.2 o que la ley no sujeta a permiso.
 
+### Interpretado por
+- [[ddu-327]] — Obligación de obtener permiso de edificación para estación de servicio automotor emplazada en faja fiscal del MOP, en área urbana; artículo 116 de la LGUC, artículos 5.1.1. y 5.1.2. de la OGUC
+- [[ddu-546]] — Aplicación del artículo 5.1.2. numeral 2 de la Ordenanza General de Urbanismo y Construcciones; pérgolas. Complementa Circular Ord. Nº 265, de fecha 24 de abril de 2026, DDU 542.
+- [[ddu-esp-82-07]] — Responde consulta sobre aplicación de artículo 5.1.2. N°2 OGUC
+
 ### Es fundamento de
 - [[doc-certificados-instalaciones]] — Certificados y declaraciones de las instalaciones interiores ejecutadas, emitidos por la empresa sanitaria o autoridad, la SEC o los instaladores; se exigen para la recepción definitiva, la DJ de término y el expediente de obras sin permiso del art. 5.1.2. GENERADO, no es texto oficial.
 - [[doc-declaracion-arquitecto-obra-menor]] — Declaración simple del arquitecto (o del profesional competente) de que la obra menor cumple la LGUC y la OGUC; en la ampliación de vivienda social, informe que certifica cómo cumple las normas reducidas del art. 166 LGUC. GENERADO, no es texto oficial.

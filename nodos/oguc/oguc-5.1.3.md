@@ -48,6 +48,9 @@ Una vez emitido el comprobante de archivo de la declaración jurada:
 ### Citado por
 - [[oguc-1.6.2]] — Define la declaración jurada suscrita por propietario, arquitecto y profesionales (tipos: inicio y término de obras, obras auxiliares), los documentos que la acompañan y su aplicación fuera del límite urbano (art. 55 LGUC).
 
+### Interpretado por
+- [[ddu-181]] — Socalzados, entibaciones o tensores, aplicación artículos 5.1.3., 5.8.3. y 5.8.11. de OGUC
+
 ### Es fundamento de
 - [[doc-comprobante-archivo-declaracion-jurada]] — Comprobante timbrado y fechado que emite la DOM al archivar una declaración jurada de inicio de obras (tras el pago de derechos) o de término de ejecución; con el primero se puede construir y con el segundo habitar. GENERADO, no es texto oficial.
 - [[doc-declaracion-dominio]] — Declaración jurada (o simple, según el artículo) en que el propietario afirma ser dueño del predio, con rol y datos de inscripción en el Conservador. GENERADO, no es texto oficial.

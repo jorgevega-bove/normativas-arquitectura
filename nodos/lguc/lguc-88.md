@@ -36,6 +36,9 @@ Para que el Plan Maestro de Regeneración produzca cualquiera de los efectos se�
 <!-- generado:inicio -->
 ## Referenciado por
 
+### Interpretado por
+- [[ddu-esp-17-08]] — Aplicación del artículo 88 de la Ley General de Urbanismo y Construcciones
+
 ### Mencionado en
 - [[lguc-titulo-2-cap-8]] — Regeneración de barrios o conjuntos habitacionales de vivienda de interés público altamente segregados o deteriorados: artículos 87 a 91.
 <!-- generado:fin -->

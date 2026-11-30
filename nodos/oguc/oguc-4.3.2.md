@@ -85,6 +85,9 @@ Para los efectos del presente Capítulo, se entenderá por componente, aquel pro
 - [[oguc-4.10.10]] — Centros comerciales cerrados de más de 500 personas: 2 m libres frente a locales, quioscos a 3 m, señales de salida a menos de 30 m, iluminación de emergencia con grupo electrógeno y señalización de prohibición de almacenar.
 - [[oguc-articulo-tercero]] — La OGUC rige 120 días después de su publicación; los incisos tercero y cuarto del art. 4.3.2 rigen desde el 17-06-1993.
 
+### Interpretado por
+- [[ddu-esp-07-07]] — Aplicación artículos 2.6.2., 4.1.10. y 4.3.2.de la OGUC.
+
 ### Mencionado en
 - [[oguc-titulo-4-cap-3]] — Seguridad contra incendio: resistencia al fuego, clasificación de edificios, compartimentación, extintores, redes, detección y alarma (arts. 4.3.1 a 4.3.29).
 - [[tema-seguridad-incendio]] — Entrada para seguridad contra incendio (Cap. 4.3 OGUC): tipos a–d y resistencia F, muros cortafuego, zona vertical de seguridad, detección, alumbrado, redes, compartimentación y Bomberos. GENERADO.

@@ -26,6 +26,10 @@ En aquellos casos que un Instrumento de Planificación Territorial asigne a un p
 <!-- generado:inicio -->
 ## Referenciado por
 
+### Interpretado por
+- [[ddu-421]] — Artículos 2.1.27., 2.1.32. y 2.1.33. de la Ordenanza General de Urbanismo y Construcciones (OGUC), actividades clase Servicios, tipo de uso de suelo Equipamiento.
+- [[ddu-495]] — Artículos 2.1.27., 2.1.32. y 2.1.33. de la Ordenanza General de Urbanismo y Construcciones, Uso de Suelo Equipamiento, Actividad "Preuniversitario".
+
 ### Mencionado en
 - [[oguc-titulo-2-cap-1]] — Planificación urbana y sus instrumentos: planes intercomunales, comunales y seccionales, límite urbano, imagen objetivo, participación, clases de equipamiento, usos de suelo y normas urbanísticas (arts. 2.1.1 a 2.1.43).
 - [[tema-cambio-destino-usos-suelo]] — Tipos de uso de suelo, clases y escalas de equipamiento, actividades en una vivienda, usos congelados, patentes y autorización de cambio de destino. GENERADO, no es texto oficial.

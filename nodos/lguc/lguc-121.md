@@ -32,6 +32,9 @@ En caso de incumplimiento del interesado, la Municipalidad podrá desalojar el e
 - [[lguc-125]] — El DOM no da curso a permisos de edificación de los arts. 121, 122 y 123 en terrenos que la municipalidad haya resuelto expropiar según el art. 85.
 - [[lguc-148]] — El alcalde, a petición del DOM, puede ordenar demoler a costa del propietario obras disconformes con la ley o OGUC, fuera de la línea de cierro o en bien nacional de uso público, insalubres, ruinosas, o provisorias no demolidas a tiempo.
 
+### Interpretado por
+- [[ddu-esp-33-07]] — Aplicación artículos 121 LGUC y 2.2.4. N°2 de la OGUC. Construcción en terrenos afectos a declaratoria de utilidad pública por el instrumento de planificación territorial, que se acojan a la Ley N°19.537.
+
 ### Mencionado en
 - [[lguc-titulo-3-cap-2-parrafo-2]] — Autorizaciones especiales para edificación: artículos 121 a 125.
 <!-- generado:fin -->

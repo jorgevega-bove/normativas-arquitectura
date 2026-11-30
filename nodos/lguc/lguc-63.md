@@ -30,7 +30,9 @@ relaciones:
 - [[oguc-2.6.8]] — En caso de fusión de terrenos, los incrementos de constructibilidad de los Conjuntos Armónicos ya incluyen el 30% de aumento que otorga el art. 63 del DFL 458 (LGUC).
 
 ### Interpretado por
+- [[ddu-124]] — Artículo 63 de la LGUC.
 - [[ddu-esp-03-08]] — El beneficio de fusión predial del art. 63 LGUC (+30% de coeficiente de constructibilidad) no permite aumentar la densidad máxima fijada por el plan regulador; esta solo se aumenta por las vías que la circular indica.
+- [[ddu-esp-03-09]] — Aplicación artículos 63 de la LGUC
 
 ### Es fundamento de
 - [[form-4.1.2]] — Formulario único nacional para pedir a la DOM la fusión de dos o más predios (art. 3.1.3 OGUC); trae declaración de dominio de cada predio, tabla de predios y del predio resultante, derecho de 1 cuota de ahorro CORVI y lista de planos. GENERADO, no es texto oficial.

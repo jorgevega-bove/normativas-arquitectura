@@ -86,6 +86,9 @@ Las modificaciones a los Planes Reguladores Comunales se sujetarán al mismo pro
 - [[oguc-anexo-ds-29-2026]] — Transitorio D.S. 29/2026: la exigencia de normas para vivienda de interés público se aplica a planes en trámite sin proceso de aprobación iniciado; otras nuevas exigencias no rigen para procedimientos con acto de inicio previo.
 - [[oguc-anexo-ds-33-2002]] — Transitorio del D.S. 33/2002: el nuevo procedimiento de aprobación de planes reguladores comunales rige para los que inicien su tramitación desde su publicación; régimen especial para los ya iniciados.
 
+### Interpretado por
+- [[ddu-118]] — Artículo 43 de la L.G.U.C. y artículo 2.1.11 de su O.G.U.C.
+
 ### Mencionado en
 - [[oguc-titulo-2-cap-1]] — Planificación urbana y sus instrumentos: planes intercomunales, comunales y seccionales, límite urbano, imagen objetivo, participación, clases de equipamiento, usos de suelo y normas urbanísticas (arts. 2.1.1 a 2.1.43).
 <!-- generado:fin -->

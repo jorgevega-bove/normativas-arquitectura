@@ -59,6 +59,13 @@ Autoconsumo, o aquel que lo reemplace. Sin perjuicio de lo dispuesto en el artí
 ### Citado por
 - [[oguc-4.5.3]] — La DOM solo tramita permisos de locales escolares si el plan regulador permite equipamiento educacional (jardines infantiles siempre admitidos). Hogares estudiantiles como vivienda. No se usan sin recepción definitiva.
 
+### Interpretado por
+- [[ddu-359]] — Artículos 2.1.24. 2.1.27. y 2.1.33. de la Ordenanza General de Urbanismo y Construcciones (OGUC).
+- [[ddu-432]] — Artículos 2.1.24. 2.1.27. y 2.1.33. de la Ordenanza General de Urbanismo y Construcciones (OGUC).
+- [[ddu-434]] — Artículos 2.1.24., 2.1.27. y 2.1.33. de la Ordenanza General de Urbanismo y Construcciones (OGUC)
+- [[ddu-esp-30-10]] — Ámbito de aplicación de lo dispuesto en el artículo 2.1.24. de la OGUC, en relación al emplazamiento de los destinos de sala cuna y jardines infantiles en las zonas de uso residencial y/o en las zonas que permita…
+- [[ddu-esp-76-07]] — Aplicación artículo 2.1.24. de la OGUC
+
 ### Mencionado en
 - [[oguc-titulo-2-cap-1]] — Planificación urbana y sus instrumentos: planes intercomunales, comunales y seccionales, límite urbano, imagen objetivo, participación, clases de equipamiento, usos de suelo y normas urbanísticas (arts. 2.1.1 a 2.1.43).
 - [[tema-altura-edificacion]] — Entrada para la altura máxima: cómo se expresa y mide (metros, 3,50 m por piso), mansardas, elementos sobre la azotea, aumentos por conjunto armónico, límites por material y altura sin plan regulador. GENERADO.

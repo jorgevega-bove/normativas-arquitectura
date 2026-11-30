@@ -32,6 +32,9 @@ Las alteraciones, reparaciones, obras menores y provisorias, y demoliciones, pag
 - [[oguc-5.1.24]] — Define las viviendas de autoconstrucción (sin constructor remunerado, con trabajo manual del propietario) y quién puede vender planos tipo; exige declaración de no tener otra vivienda y renta no superior a 15 UF.
 - [[oguc-6.1.4]] — El Director de Obras certifica el carácter de vivienda social y la tasa sumando el avalúo fiscal del terreno y el valor de construcción según la tabla de costos unitarios del MINVU.
 
+### Interpretado por
+- [[ddu-184]] — Aplicación artículos 126 y 127 de la LGUC, y artículo 5.1.16. de la OGUC
+
 ### Es fundamento de
 - [[doc-presupuesto-obras]] — Presupuesto de las obras que se exige en obras menores, alteraciones, reparaciones, demoliciones, modificaciones con obras complementarias, obras auxiliares y declaraciones juradas; base del cálculo de derechos municipales. GENERADO, no es texto oficial.
 - [[tramite-permiso-edificacion-obra-nueva]] — Cómo obtener de la DOM el permiso para construir un edificio nuevo: documentos (art. 5.1.6 OGUC), plazos (art. 118 LGUC), derechos (1,5 % del presupuesto), revisor independiente, anteproyecto opcional y casos en que se usa declaración jurada en vez de permiso. GENERADO, no es texto oficial.

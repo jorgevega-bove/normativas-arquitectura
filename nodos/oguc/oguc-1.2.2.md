@@ -36,6 +36,9 @@ No corresponderá al Director de Obras Municipales ni al Revisor Independiente n
 - [[oguc-3.1.6]] — Antecedentes para el permiso de urbanización en copropiedad con predio afecto a utilidad pública y en urbanizaciones voluntarias: solicitud con declaración jurada, CIP, autorización municipal, planos, memoria y accesibilidad.
 - [[oguc-5.1.8]] — Anteproyectos y proyectos se firman según el art. 1.2.2; cada profesional responde por lo que suscribe. El constructor debe mantener el Libro de Obras y el control de calidad y presentarlos en la recepción.
 
+### Interpretado por
+- [[ddu-esp-88-07]] — Señala aplicación artículos 1.2.2. y 3.1.3. OGUC, para el caso de aprobar anteproyecto en predio que requiere ser fusionado y subdividido
+
 ### Es fundamento de
 - [[actor-arquitecto-proyectista]] — Arquitecto autor del proyecto: firma la solicitud y los planos, responde por superficies y niveles declarados, y en una sola vivienda puede informar bajo declaración jurada o actuar como revisor. GENERADO, no es texto oficial.
 - [[actor-dom]] — Unidad municipal que emite certificados de informaciones previas, aprueba anteproyectos, otorga permisos, recibe obras, archiva declaraciones juradas y fiscaliza. GENERADO, no es texto oficial.

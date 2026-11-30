@@ -21,6 +21,7 @@ palabras_clave: ["permiso de loteo", "plazo 30 días", "revisor independiente", 
 relaciones:
   cita: [lguc-68, oguc-2.2.4-bis, oguc-5.1.14]
   cita_externa: []
+  discrepa_con: [lguc-118]
 ---
 
 ## Texto literal
@@ -49,6 +50,10 @@ Si el Director de Obras Municipales verifica que no se cumple con lo indicado en
 
 Para la determinación de los derechos municipales se estará al procedimiento indicado en el artículo 5.1.14.. En caso que el proyecto cuente con informe de revisor independiente los derechos municipales se rebajarán en un 30%.
 
+## Discrepancias conocidas
+
+- (nota no oficial) Discrepa con [[lguc-118]]: El art. 118 LGUC fija 25 días hábiles (15 con revisor) para los permisos de construcción; el art. 3.1.8 OGUC fija 30 días (15 con revisor independiente) para los permisos del Capítulo 1 del Título 3 (subdivisión, loteo, urbanizaciones). Prevalece: no es del todo claro que el art. 118 alcance a estos permisos (habla de "permisos de construcción"); si se entiende aplicable, prevalece la ley por jerarquía.
+
 <!-- generado:inicio -->
 ## Referenciado por
 
@@ -63,6 +68,7 @@ Para la determinación de los derechos municipales se estará al procedimiento i
 - [[tramite-urbanizacion-voluntaria]] — Cómo ejecutar obras de urbanización por iniciativa propia sin dividir el suelo (D.S. 5/2025): en el espacio público existente (cualquier interesado, con garantía por el total de las obras) o al interior del propio predio (propietario, con cesión gratuita de lo urbanizado); casos permitidos del art. 2.2.4 Bis, autorización previa de la municipalidad, permiso de la DOM con los antecedentes del art. 3.1.6, recepción definitiva y sin certificado de urbanización garantizada. GENERADO, no es texto oficial.
 
 ### En discrepancia con
+- [[lguc-118]] — La DOM tiene 25 días hábiles para pronunciarse sobre permisos de construcción (15 con revisor independiente; 50 o 30 si carga de ocupación sobre 1.000; 15 obras menores); vencido, rige silencio negativo.
 - [[tramite-loteo]] — Cómo aprobar ante la DOM la división de un terreno con apertura de calles: anteproyecto opcional (art. 3.1.4), permiso de loteo y urbanización (art. 3.1.5), cesiones obligatorias del art. 70 LGUC y 2.2.5 OGUC más cesiones voluntarias con autorización municipal (D.S. 5/2025), verificación de la DOM con acta de observaciones y 60 días para subsanar, derechos del 2 % del avalúo fiscal, prohibición de vender lotes antes de recibir o garantizar la urbanización; variantes con construcción simultánea y loteo D.F.L. 2. GENERADO, no es texto oficial.
 - [[tramite-subdivision-predial]] — Cómo dividir un predio urbano en lotes sin abrir calles: permiso de subdivisión de la DOM (art. 3.1.2 OGUC), lotes con acceso a espacio público y superficie predial mínima, derechos del 2 % del avalúo fiscal, acta de observaciones con 60 días para subsanar; si el predio está afecto a utilidad pública es 'división afecta' (permiso con el legajo del art. 3.1.5) y obliga a urbanizar y ceder la franja afecta hasta 30 %, más cesiones voluntarias con autorización municipal; casos rurales, lotes de 2 ha y vivienda económica. GENERADO, no es texto oficial.
 

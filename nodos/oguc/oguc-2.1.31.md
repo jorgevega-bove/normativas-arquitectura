@@ -47,6 +47,11 @@ Las áreas verdes públicas o privadas señaladas como tales en los Instrumentos
 - [[oguc-2.2.8]] — Accesibilidad en espacios públicos nuevos o remodelados: ruta accesible (vereda mín. 1,20 m; parques 2,00 m), rampas (12% hasta 1,5 m), huella podotáctil, mobiliario, baños en parques de 2 ha o más y 1% de estacionamientos accesibles.
 - [[oguc-5.1.4]] — Antecedentes y trámite para obra menor (15 días), ampliación de vivienda social, regularización anterior a 1959, alteración, reparación, reconstrucción, cambio de destino, demolición e instalaciones de residuos; algunas con declaración jurada.
 
+### Interpretado por
+- [[ddu-419]] — Artículos 116° de Ley General de Urbanismo y Construcciones y Artículos 2.1.30. y 2.1.31. de Ordenanza General de Urbanismo y Construcciones
+- [[ddu-423]] — Artículo 2.1.31. de la Ordenanza General de Urbanismo y Construcciones
+- [[ddu-527]] — Artículos 59, 59 bis, y 121 de la LGUC, y artículo 2.1.31. de la OGUC. Terrenos declarados de utilidad pública para parque comunal o intercomunal. Deja sin efecto circular Ord. Nº 0027 de fecha 23 de enero de 2020, DDU…
+
 ### Es fundamento de
 - [[form-5.1.2.1.2]] — Declaración jurada de inicio para edificaciones complementarias al área verde (sombreaderos, pérgolas, servicios higiénicos, pañoles), con cumplimiento de normas urbanísticas y cálculo de derechos. GENERADO, no es texto oficial.
 - [[form-5.1.2.3.2]] — Declaración jurada de término de ejecución de edificaciones complementarias al área verde, con nómina de profesionales, modificaciones menores y antecedentes. GENERADO, no es texto oficial.

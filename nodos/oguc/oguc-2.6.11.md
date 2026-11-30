@@ -42,8 +42,10 @@ No corresponderá a las Direcciones de Obras Municipales, ni al Revisor Independ
 - [[ddu-168]] — Instruye aplicar los arts. 2.6.11 a 2.6.14 OGUC: la edificación aislada puede sobrepasar rasantes si su sombra y altura no superan las del volumen teórico, con distanciamientos desde 10,50 m. Modificada por DDU 456.
 - [[ddu-270]] — Instruye sobre el distanciamiento a predios vecinos (1/6, 1/5 o 1/4 de la altura, desde 10,50 m) que el art. 2.6.12 OGUC exige a edificaciones aisladas acogidas al art. 2.6.11, incluso sobre edificación continua.
 - [[ddu-354]] — Circular DDU 354
+- [[ddu-498]] — Aplicación artículo 2.6.11. y siguientes de la OGUC. Altura del volumen teórico en un predio de forma irregular en zona sin límite de altura. Modifica punto 4 de Circular DDU-ESPECÍFICA Nº16/2008; Deja sin efecto…
 - [[ddu-esp-16-08]] — Circular DDU-Específica N° 16/2008
 - [[ddu-esp-71-07]] — Circular DDU-Específica N° 71/2007
+- [[ddu-esp-80-07]] — Aplicación de los artículos 2.6.11. y 2.6.3. de la OGUC.
 
 ### Es fundamento de
 - [[doc-plano-comparativo-sombras]] — Plano exigido solo si el proyecto se acoge al art. 2.6.11 OGUC (alternativa a rasantes por sombras). GENERADO, no es texto oficial.

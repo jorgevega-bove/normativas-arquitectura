@@ -29,6 +29,9 @@ Una obra se entenderá iniciada una vez realizados los trazados y comenzadas las
 ### Citado por
 - [[oguc-6.1.9]] — En viviendas de 1 y 2 pisos de proyectos del art. 6.1.8 se puede proyectar la envolvente y estructura de una ampliación futura, pagando su derecho municipal con el permiso y dando aviso de inicio de obras a la DOM.
 
+### Interpretado por
+- [[ddu-195]] — Aplicación artículo 1.4.17. de la OGUC
+
 ### Es fundamento de
 - [[doc-permiso-edificacion]] — Resolución de la DOM que autoriza la obra, entregada como cartón identificatorio, boleta y legajo de antecedentes timbrado dentro de 3 días hábiles desde el pago; su fotocopia se pide para modificar el proyecto. GENERADO, no es texto oficial.
 - [[tramite-loteo]] — Cómo aprobar ante la DOM la división de un terreno con apertura de calles: anteproyecto opcional (art. 3.1.4), permiso de loteo y urbanización (art. 3.1.5), cesiones obligatorias del art. 70 LGUC y 2.2.5 OGUC más cesiones voluntarias con autorización municipal (D.S. 5/2025), verificación de la DOM con acta de observaciones y 60 días para subsanar, derechos del 2 % del avalúo fiscal, prohibición de vender lotes antes de recibir o garantizar la urbanización; variantes con construcción simultánea y loteo D.F.L. 2. GENERADO, no es texto oficial.

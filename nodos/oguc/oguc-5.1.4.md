@@ -32,6 +32,7 @@ palabras_clave: ["obra menor", "permiso de ampliación", "regularización", "cam
 relaciones:
   cita: [lguc-130, oguc-1.6.3, oguc-6.1.11, oguc-5.2.6, oguc-4.1.11, oguc-5.9.5, oguc-5.1.6, oguc-2.2.5-bis-b, oguc-2.1.30, oguc-2.1.31, oguc-2.1.28, oguc-2.1.33, lguc-55, oguc-2.4.1, oguc-5.1.7, oguc-5.1.25, oguc-5.1.11, oguc-1.4.9, oguc-5.1.14, lguc-27, lguc-34, lguc-45, lguc-183, lguc-184]
   cita_externa: []
+  discrepa_con: [lguc-118, lguc-166]
 ---
 
 ## Texto literal
@@ -236,6 +237,11 @@ Si dicha resolución fuere favorable, el propietario deberá solicitar la autori
 
 Tratándose de viviendas de interés público que sean resultado de la aplicación de las condiciones, exigencias, beneficios o incentivos referidos en los artículos 27, 34, 45, 183 y 184 de la Ley General de Urbanismo y Construcciones, tal circunstancia deberá declararse en la respectiva solicitud, identificando tanto la cantidad de dichas viviendas, como su emplazamiento y metros cuadrados construidos, de manera tal que puedan ser singularizadas en el respectivo permiso.
 
+## Discrepancias conocidas
+
+- (nota no oficial) Discrepa con [[lguc-118]]: El art. 5.1.4 OGUC da "un plazo máximo de 15 días" para obras menores, que por oguc-1.1.1 son corridos; el art. 118 LGUC fija 15 días hábiles para esos permisos. Prevalece: prevalece la ley (15 días hábiles) por jerarquía.
+- (nota no oficial) Discrepa con [[lguc-166]]: El art. 166 LGUC extiende el régimen simplificado a ampliaciones de viviendas de hasta 520 UF, lo certifica el "profesional competente" y fija derechos del art. 130 rebajados 50 %, también para edificaciones anteriores al 31-07-1959; el art. 5.1.4 N° 2 OGUC solo menciona viviendas sociales, progresivas e infraestructuras sanitarias, exige "el arquitecto" y cobra el N° 2 del art. 130 sin rebaja. Prevalece: prevalece la ley (art. 166 LGUC) por jerarquía.
+
 <!-- generado:inicio -->
 ## Referenciado por
 
@@ -251,6 +257,14 @@ Tratándose de viviendas de interés público que sean resultado de la aplicaci�
 - [[oguc-6.2.9]] — Condominios de densificación predial (ley 21.442): hasta 3 viviendas nuevas más la existente, o 4 en predio vacío (hasta 12 con programa Minvu), en predios de 100 m2 o más, con normas propias de altura, adosamiento, distanciamientos y patio.
 - [[oguc-7.2.4]] — Las reparaciones de edificaciones dañadas por catástrofe no cubiertas por el artículo anterior se tramitan con permiso de reparación o declaración jurada de inicio de obra, según el numeral 3 del artículo 5.1.4.
 - [[oguc-anexo-ds-2-2011]] — Transitorio D.S. 2/2011: por 4 años, permiso y recepción simplificados (DOM en 15 días) para viviendas unifamiliares de damnificados del terremoto de 2010, con solo normas esenciales; exentas de derechos las sociales o de hasta 520 UF.
+
+### Interpretado por
+- [[ddu-147]] — Aplicación artículos 5.1.4. y 5.2.6. de la OGUC para Obra Menor
+- [[ddu-431]] — Permiso de Reconstrucción, aplicación de los numerales 3 y 6.1. del artículo 5.1.4. de la Ordenanza General de Urbanismo y Construcciones.
+- [[ddu-esp-01-09]] — Aplicación artículo 5.1.4. N°2 letra A de la OGUC. Cumplimiento de normas urbanísticas en ampliaciones de viviendas sociales, viviendas progresivas e infraestructuras sanitarias
+- [[ddu-esp-12-09]] — Aplicación artículo 166 de la LGUC y artículo 5.1.4. N°2 letras A y B de la OGUC. Cumplimiento de normas de habitabilidad en ampliaciones, cumplimiento de normas en regularizaciones anteriores a 1959
+- [[ddu-esp-22-10]] — Aplicación del artículo 166 de la LGUC, reglamentada en los artículos 5.1.4. N°2 letra A y 6.1.11. de la OGUC sobre ampliaciones de viviendas sociales, viviendas progresivas e infraestructuras sanitarias, emplazadas en…
+- [[ddu-esp-61-09]] — Aplicación artículo 166 de la LGUC y artículo 5.1.4. N°2 letra B, sobre regularización de construcciones anteriores al 31 de Julio de 1959.
 
 ### Es fundamento de
 - [[actor-consejo-monumentos-nacionales]] — Organismo técnico del Ministerio de las Culturas que ejerce la tuición de los monumentos nacionales y autoriza previamente toda intervención en monumentos históricos y zonas típicas; su autorización se presenta a la DOM con el permiso. GENERADO, no es texto oficial.
@@ -325,6 +339,8 @@ Tratándose de viviendas de interés público que sean resultado de la aplicaci�
 - [[tramite-regularizacion-edificacion-anterior-1959]] — Cómo regularizar ante la DOM un edificio de cualquier uso construido antes del 31-07-1959: permiso de obra menor simplificado que solo exige uso de suelo, riesgo, protección y utilidad pública del plan regulador, más normas técnicas de habitabilidad, seguridad, estabilidad e instalaciones; prueba de antigüedad; plazo de obra menor; derechos con rebaja del 50 % según la LGUC. Incluye otras vías de regularización vigentes. GENERADO, no es texto oficial.
 
 ### En discrepancia con
+- [[lguc-118]] — La DOM tiene 25 días hábiles para pronunciarse sobre permisos de construcción (15 con revisor independiente; 50 o 30 si carga de ocupación sobre 1.000; 15 obras menores); vencido, rige silencio negativo.
+- [[lguc-166]] — Ampliaciones de viviendas sociales, progresivas o hasta 520 UF solo deben cumplir riesgo, utilidad pública y uso de suelo del plan regulador y normas de habitabilidad, seguridad e instalaciones; trámite simplificado y derechos rebajados 50%.
 - [[tramite-permiso-obra-menor]] — Cómo ampliar una edificación con recepción definitiva hasta 100 m², modificarla sin tocar la estructura o ampliar una vivienda social con el permiso simplificado del art. 5.1.4 OGUC: antecedentes, plazo de 15 días, derechos, casos que deben ir por declaración jurada y obras del art. 5.1.2 que no necesitan permiso. GENERADO, no es texto oficial.
 - [[tramite-regularizacion-edificacion-anterior-1959]] — Cómo regularizar ante la DOM un edificio de cualquier uso construido antes del 31-07-1959: permiso de obra menor simplificado que solo exige uso de suelo, riesgo, protección y utilidad pública del plan regulador, más normas técnicas de habitabilidad, seguridad, estabilidad e instalaciones; prueba de antigüedad; plazo de obra menor; derechos con rebaja del 50 % según la LGUC. Incluye otras vías de regularización vigentes. GENERADO, no es texto oficial.
 

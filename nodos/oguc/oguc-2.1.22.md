@@ -43,6 +43,10 @@ En los planes reguladores comunales que establezcan la norma urbanística de den
 - [[oguc-2.6.5]] — Los Conjuntos Armónicos por dimensión pueden exceder la constructibilidad del plan regulador hasta 50% (terreno o manzana) o 30% (fusión predial); hasta 75% si son viviendas de hasta 90 m2 en los casos del art. 2.1.22.
 - [[oguc-2.6.7]] — Conjuntos Armónicos por localización y ampliación (monumentos o inmuebles de conservación histórica) pueden aumentar la constructibilidad hasta 50%, y hasta 75% si son viviendas de hasta 90 m2 en situaciones del art. 2.1.22.
 
+### Interpretado por
+- [[ddu-348]] — Aplicación de los artículos 1.4.8., 2.1.21. y 2.1.22. de la OGUC para el caso de la norma de densidad máxima.
+- [[ddu-esp-39-09]] — Aplicación del artículo 2.1.22. de la OGUC modificado por el DS. N°10 (D.O. del 23.05.2009) en relación con la forma de aplicar la densidad en aquellos instrumentos que no la establecieron conforme a dicha disposición.
+
 ### Mencionado en
 - [[oguc-titulo-2-cap-1]] — Planificación urbana y sus instrumentos: planes intercomunales, comunales y seccionales, límite urbano, imagen objetivo, participación, clases de equipamiento, usos de suelo y normas urbanísticas (arts. 2.1.1 a 2.1.43).
 - [[tema-constructibilidad-ocupacion-densidad]] — Entrada para coeficientes de constructibilidad y ocupación de suelo, densidad (hab/ha, 2,8 y 1,4 hab/vivienda), cómo se calcula la superficie edificada (100%/50%, subterráneos) y predios en dos zonas. GENERADO.

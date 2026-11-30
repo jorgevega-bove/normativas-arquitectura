@@ -59,6 +59,10 @@ El estudio fundado a que se refiere el inciso quinto determinará la magnitud y 
 - [[oguc-6.2.9]] — Condominios de densificación predial (ley 21.442): hasta 3 viviendas nuevas más la existente, o 4 en predio vacío (hasta 12 con programa Minvu), en predios de 100 m2 o más, con normas propias de altura, adosamiento, distanciamientos y patio.
 - [[oguc-anexo-ds-10-2009]] — Transitorio del D.S. 10/2009: los cambios al art. 2.3.3 rigen 180 días tras su publicación. Contraloría entiende "áreas de riesgo" del art. 2.1.10 como "áreas restringidas al desarrollo urbano".
 
+### Interpretado por
+- [[ddu-482]] — Aplicación artículo 60º de la Ley General de Urbanismo y Construcciones, artículos 2.1.17. de la Ordenanza Genera l de Urbanismo y Construcciones en relación a las "Zonas no edificables". Aplicación del Párrafo 2° del…
+- [[ddu-esp-12-10]] — Aplicación de los artículos 2.1.17. y 2.2.5. de la OGUC sobre cálculo de densidad bruta en un proyecto de loteo de viviendas con construcción simultánea, en los casos de predios afectados por áreas de riesgo.
+
 ### Mencionado en
 - [[oguc-titulo-2-cap-1]] — Planificación urbana y sus instrumentos: planes intercomunales, comunales y seccionales, límite urbano, imagen objetivo, participación, clases de equipamiento, usos de suelo y normas urbanísticas (arts. 2.1.1 a 2.1.43).
 - [[tema-areas-riesgo]] — Entrada para predios en áreas de riesgo (inundación, remoción, falla geológica, volcán) o zonas no edificables: art. 60 LGUC, 2.1.17 OGUC, estudio fundado de riesgo, protección costera. GENERADO.

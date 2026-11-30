@@ -17,6 +17,7 @@ relaciones:
   - lguc-144-bis
   - lguc-20
   cita_externa: []
+  discrepa_con: [oguc-5.2.7]
 ---
 
 ## Texto literal
@@ -29,8 +30,15 @@ No se considerará alteración del destino de un inmueble la instalación en él
 
 Sin perjuicio de las multas que se contemplan en el artículo 20, la infracción a lo dispuesto en el inciso primero de este artículo podrá sancionarse, además, con la inhabilidad de la obra, hasta que se obtenga su recepción, y el desalojo de los ocupantes, con el auxilio de la fuerza pública, que decretará el Alcalde, a petición del Director de Obras Municipales.
 
+## Discrepancias conocidas
+
+- (nota no oficial) Discrepa con [[oguc-5.2.7]]: El art. 145 LGUC prohíbe habitar o destinar a uso una obra antes de su recepción definitiva, parcial o total; el art. 5.2.7 OGUC permite que la DOM autorice habitar parte de un edificio o conjunto habitacional antes de la recepción definitiva. Prevalece: prevalece la ley por jerarquía; la vía legal es la recepción definitiva parcial.
+
 <!-- generado:inicio -->
 ## Referenciado por
+
+### Interpretado por
+- [[ddu-esp-84-07]] — Normativa aplicable a los cambios de destino de una vivienda, artículo 145 LGUC
 
 ### Es fundamento de
 - [[doc-certificado-recepcion-definitiva]] — Certificado que emite la DOM al recibir una obra (total o parcial); habilita su uso, consigna mitigaciones y condiciones garantizadas y viviendas de interés público, y paga 1 cuota de ahorro CORVI. GENERADO, no es texto oficial.
@@ -39,6 +47,9 @@ Sin perjuicio de las multas que se contemplan en el artículo 20, la infracción
 - [[tramite-permiso-demolicion]] — Demoler total o parcialmente un edificio: desde el 25-04-2026, fuera de inmuebles o áreas de protección patrimonial se hace con declaración jurada de inicio (0,75 %); el permiso (0,5 %) queda para inmuebles protegidos, con informe previo de arquitecto y autorización del CMN o la SEREMI en conservación histórica. Antecedentes del art. 5.1.4 N° 5 OGUC, certificado de desratización en demolición completa. GENERADO, no es texto oficial.
 - [[tramite-permiso-obra-menor]] — Cómo ampliar una edificación con recepción definitiva hasta 100 m², modificarla sin tocar la estructura o ampliar una vivienda social con el permiso simplificado del art. 5.1.4 OGUC: antecedentes, plazo de 15 días, derechos, casos que deben ir por declaración jurada y obras del art. 5.1.2 que no necesitan permiso. GENERADO, no es texto oficial.
 - [[tramite-recepcion-definitiva]] — Trámite final ante la DOM para que una obra con permiso pueda habitarse o usarse: cuándo pedirla (obra totalmente terminada o parte habilitable), informes del arquitecto, revisor independiente e ITO, legajo de certificados del art. 5.2.6 OGUC, plan de emergencia, plazos del art. 118 LGUC, 1 cuota CORVI, recepciones parciales, variaciones menores y régimen simplificado de obras menores. GENERADO, no es texto oficial.
+
+### En discrepancia con
+- [[oguc-5.2.7]] — Ningún edificio puede habitarse antes de la recepción definitiva; la DOM puede autorizar habitar una parte si no hay inconvenientes ni contravenciones a las normas.
 
 ### Mencionado en
 - [[lguc-titulo-3-cap-2-parrafo-5]] — Inspecciones y recepciones de obras: artículos 142 a 145 bis (incluidos 144 bis y 145 bis).

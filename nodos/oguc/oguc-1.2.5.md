@@ -14,6 +14,7 @@ palabras_clave: ["revisor independiente", "responsabilidad subsidiaria", "incomp
 relaciones:
   cita: [lguc-116-bis-a, oguc-3.1.9, oguc-5.1.17, oguc-1.2.9]
   cita_externa: []
+  discrepa_con: [lguc-116-bis-a, lguc-116-bis]
 ---
 
 ## Texto literal
@@ -28,6 +29,11 @@ Los Revisores Independientes no podrán actuar en tal calidad respecto del mismo
 
 Cuando para las recepciones de obras sean contratados los servicios de un Revisor Independiente, a éstos les corresponderá informar que las obras se ejecutaron conforme al proyecto aprobado por la Dirección de Obras Municipales o a sus respectivas modificaciones, conforme a los artículos 3.1.9. o 5.1.17. de esta Ordenanza, sin perjuicio de las responsabilidades que les compete en estas mismas materias al constructor a cargo de la obra, a los supervisores, a los profesionales que adoptan y certifican las medidas de gestión y control de calidad a que se refiere el artículo 1.2.9. de esta Ordenanza y a los inspectores técnicos en caso que la obra se refiera a edificios de uso público.
 
+## Discrepancias conocidas
+
+- (nota no oficial) Discrepa con [[lguc-116-bis-a]]: El art. 1.2.5 OGUC remite al "artículo 116 Bis A)" LGUC para proyectos de una vivienda o viviendas progresivas e infraestructuras sanitarias; hoy el 116 bis A) regula al revisor del proyecto de cálculo estructural. Remisión desfasada. Prevalece: la remisión debe leerse según la ley vigente; prevalece la ley por jerarquía.
+- (nota no oficial) Discrepa con [[lguc-116-bis]]: La ley dice que el revisor independiente es solidariamente responsable con el arquitecto proyectista; el art. 1.2.5 OGUC dice que es subsidiariamente responsable con los proyectistas. Prevalece: prevalece la ley (responsabilidad solidaria) por jerarquía.
+
 <!-- generado:inicio -->
 ## Referenciado por
 
@@ -37,6 +43,10 @@ Cuando para las recepciones de obras sean contratados los servicios de un Reviso
 - [[doc-informe-arquitecto-proyectista]] — En permisos de una sola vivienda, viviendas progresivas o infraestructuras sanitarias, el arquitecto puede presentar un informe bajo declaración jurada en lugar del informe del revisor independiente. GENERADO, no es texto oficial.
 - [[tramite-permiso-edificacion-obra-nueva]] — Cómo obtener de la DOM el permiso para construir un edificio nuevo: documentos (art. 5.1.6 OGUC), plazos (art. 118 LGUC), derechos (1,5 % del presupuesto), revisor independiente, anteproyecto opcional y casos en que se usa declaración jurada en vez de permiso. GENERADO, no es texto oficial.
 - [[tramite-recepcion-definitiva]] — Trámite final ante la DOM para que una obra con permiso pueda habitarse o usarse: cuándo pedirla (obra totalmente terminada o parte habilitable), informes del arquitecto, revisor independiente e ITO, legajo de certificados del art. 5.2.6 OGUC, plan de emergencia, plazos del art. 118 LGUC, 1 cuota CORVI, recepciones parciales, variaciones menores y régimen simplificado de obras menores. GENERADO, no es texto oficial.
+
+### En discrepancia con
+- [[lguc-116-bis]] — Permite contratar revisor independiente (obligatorio en edificios de uso público y otros casos de la OGUC); responde solidariamente con el arquitecto y rebaja 30% los derechos municipales.
+- [[lguc-116-bis-a]] — Obliga a revisar el cálculo estructural por un tercero independiente inscrito, en edificios de uso público y otros casos de la OGUC; el revisor responde solidariamente con el proyectista.
 
 ### Mencionado en
 - [[oguc-titulo-1-cap-2]] — Responsabilidades de los distintos actores de la construcción (arts. 1.2.1 a 1.2.17): propietario, arquitecto, constructor, revisores, DOM y otros profesionales.

@@ -28,6 +28,9 @@ En caso de existir modificaciones al proyecto aprobado, a sus especificaciones o
 ### Citado por
 - [[oguc-7.3.1]] — Las normas de los arts. 5.2.1 a 5.2.4 sobre construcción se aplican a obras ejecutadas conforme a los arts. 7.2.2 y 7.2.3 y a las del Capítulo 6 del Título 1.
 
+### Interpretado por
+- [[ddu-esp-35-09]] — Aplicación de los artículos 5.1.17., 5.2.2. y 5.2.8. de la OGUC, en relación a los procedimientos a seguir para aprobar una modificación de proyecto cuando una obra ha sido aprobada como "obra gruesa habitable"
+
 ### Es fundamento de
 - [[tramite-modificacion-proyecto]] — Cómo aprobar cambios a un proyecto con permiso vigente antes de la recepción definitiva (art. 5.1.17 OGUC), o a una obra con DJ de inicio archivada (art. 1.6.8): antecedentes, derechos de 0,75 % proporcional más 1,5 % por superficie nueva, regla del 5 % si cambió la norma (art. 5.1.18) y variaciones menores que se aprueban junto con la recepción (art. 5.2.8). GENERADO, no es texto oficial.
 - [[tramite-recepcion-definitiva]] — Trámite final ante la DOM para que una obra con permiso pueda habitarse o usarse: cuándo pedirla (obra totalmente terminada o parte habilitable), informes del arquitecto, revisor independiente e ITO, legajo de certificados del art. 5.2.6 OGUC, plan de emergencia, plazos del art. 118 LGUC, 1 cuota CORVI, recepciones parciales, variaciones menores y régimen simplificado de obras menores. GENERADO, no es texto oficial.

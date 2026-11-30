@@ -14,6 +14,7 @@ palabras_clave: ["plazo de permiso", "plazo DOM", "30 días", "15 días", "antep
 relaciones:
   cita: []
   cita_externa: []
+  discrepa_con: [lguc-118]
 ---
 
 ## Texto literal
@@ -30,8 +31,16 @@ Los plazos anteriormente señalados se aplicarán tanto para la revisión inicia
 
 En el caso de proyectos que requieran dos o más de las aprobaciones o permisos que contempla esta Ordenanza, éstos se aprobarán en un solo expediente y en una misma oportunidad, dentro de los plazos máximos antes consignados.
 
+## Discrepancias conocidas
+
+- (nota no oficial) Discrepa con [[lguc-118]]: El art. 118 LGUC da 25 días hábiles (15 con revisor independiente; 15 en obras menores) para pronunciarse sobre permisos de construcción; el art. 1.4.10 OGUC aún dice 30 días (15 con revisor independiente o arquitecto proyectista), y en la OGUC los días sin calificar son corridos (oguc-1.1.1). Prevalece: prevalece la ley (LGUC) por jerarquía; la OGUC no se ha adecuado a la Ley 21.718.
+
 <!-- generado:inicio -->
 ## Referenciado por
+
+### Interpretado por
+- [[ddu-esp-02-09]] — Aplicación artículo 1.4.9. y 1.4.10 de la OGUC
+- [[ddu-esp-73-07]] — Aplicación artículos 1.4.9., 1.4.10. 1.4.11. OGUC, Plazos de otorgamiento de permisos y vigencia de anteproyectos
 
 ### Es fundamento de
 - [[doc-informe-arquitecto-proyectista]] — En permisos de una sola vivienda, viviendas progresivas o infraestructuras sanitarias, el arquitecto puede presentar un informe bajo declaración jurada en lugar del informe del revisor independiente. GENERADO, no es texto oficial.
@@ -43,6 +52,7 @@ En el caso de proyectos que requieran dos o más de las aprobaciones o permisos 
 - [[tramite-permiso-edificacion-obra-nueva]] — Cómo obtener de la DOM el permiso para construir un edificio nuevo: documentos (art. 5.1.6 OGUC), plazos (art. 118 LGUC), derechos (1,5 % del presupuesto), revisor independiente, anteproyecto opcional y casos en que se usa declaración jurada en vez de permiso. GENERADO, no es texto oficial.
 
 ### En discrepancia con
+- [[lguc-118]] — La DOM tiene 25 días hábiles para pronunciarse sobre permisos de construcción (15 con revisor independiente; 50 o 30 si carga de ocupación sobre 1.000; 15 obras menores); vencido, rige silencio negativo.
 - [[tramite-modificacion-proyecto]] — Cómo aprobar cambios a un proyecto con permiso vigente antes de la recepción definitiva (art. 5.1.17 OGUC), o a una obra con DJ de inicio archivada (art. 1.6.8): antecedentes, derechos de 0,75 % proporcional más 1,5 % por superficie nueva, regla del 5 % si cambió la norma (art. 5.1.18) y variaciones menores que se aprueban junto con la recepción (art. 5.2.8). GENERADO, no es texto oficial.
 - [[tramite-permiso-alteracion-reparacion-reconstruccion]] — Permiso del art. 5.1.4 N° 3 OGUC para alterar (incluye restauración, rehabilitación y remodelación), reparar o reconstruir un edificio existente: antecedentes de las partes que cambian, derechos del 1 %, y regla clave desde el 25-04-2026: fuera de inmuebles o áreas de protección patrimonial estas obras deben ir por declaración jurada, no por permiso. GENERADO, no es texto oficial.
 - [[tramite-permiso-ampliacion-mayor-100-m2]] — Ampliar una edificación con recepción definitiva en más de 100 m² requiere permiso de edificación con los mismos antecedentes, plazos y derechos (1,5 %) que una obra nueva (art. 5.1.6 OGUC), sobre la parte ampliada. GENERADO, no es texto oficial.

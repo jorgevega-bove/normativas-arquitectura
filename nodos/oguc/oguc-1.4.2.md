@@ -30,6 +30,10 @@ No podrá rechazarse el ingreso de una solicitud, si ésta cuenta con informe fa
 <!-- generado:inicio -->
 ## Referenciado por
 
+### Interpretado por
+- [[ddu-484]] — Fecha de ingreso de un expediente cuando se realiza por medios electrónicos, Artículos 1.1.3 y 1.4.2. de la Ordenanza General de Urbanismo y Construcciones.
+- [[ddu-esp-98-07]] — Aplicación arts. 1.4.2 y 1.4.9 OGUC
+
 ### Es fundamento de
 - [[actor-dom]] — Unidad municipal que emite certificados de informaciones previas, aprueba anteproyectos, otorga permisos, recibe obras, archiva declaraciones juradas y fiscaliza. GENERADO, no es texto oficial.
 - [[actor-revisor-independiente]] — Profesional inscrito en el registro MINVU que revisa e informa a la DOM que el proyecto y la obra cumplen la normativa; obligatorio en edificios de uso público, voluntario en lo demás. Reduce plazos y derechos. GENERADO, no es texto oficial.

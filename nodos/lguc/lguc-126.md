@@ -35,6 +35,11 @@ Las Direcciones de Obras Municipales podrán disponer que, al momento de ingresa
 ### Citado por
 - [[lguc-20]] — Infracciones a la ley, OGUC e IPT se multan entre 0,5% y 20% del presupuesto de obra (o 1 a 100 UTM sin presupuesto), sin perjuicio de paralización o demolición. Denuncia ante Juzgado de Policía Local; prescribe a la recepción de la obra.
 
+### Interpretado por
+- [[ddu-184]] — Aplicación artículos 126 y 127 de la LGUC, y artículo 5.1.16. de la OGUC
+- [[ddu-esp-04-08]] — Aplicación del inciso final del artículo 126 de la LGUC, consignada un monto no superior al 10% del valor del derecho municipal al ingreso de solicitud de anteproyecto o permiso.
+- [[ddu-esp-27-07]] — Aplicación artículo 126° y 130° de la LGUC, para anteproyecto.
+
 ### Es fundamento de
 - [[doc-presupuesto-obras]] — Presupuesto de las obras que se exige en obras menores, alteraciones, reparaciones, demoliciones, modificaciones con obras complementarias, obras auxiliares y declaraciones juradas; base del cálculo de derechos municipales. GENERADO, no es texto oficial.
 - [[form-1-1.1]] — Formulario con que propietario y arquitecto piden a la DOM el permiso de obra menor para ampliar hasta 100 m² (art. 5.1.4 N° 1 letra A); trae superficies, normas urbanísticas, cesión o aporte, lista de antecedentes y cálculo de derechos (1,5 %). GENERADO, no es texto oficial.

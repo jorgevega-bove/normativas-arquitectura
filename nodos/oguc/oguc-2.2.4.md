@@ -73,6 +73,10 @@ En todos los casos señalados en este artículo, el propietario podrá voluntari
 - [[oguc-3.4.3]] — Un loteo se entiende recibido al emitir la DOM el certificado de recepción definitiva de la urbanización (igual en casos de 2.2.4 y 2.2.4 Bis); fija contenido, recepciones parciales y urbanización garantizada, y autoriza enajenar.
 - [[oguc-6.2.9]] — Condominios de densificación predial (ley 21.442): hasta 3 viviendas nuevas más la existente, o 4 en predio vacío (hasta 12 con programa Minvu), en predios de 100 m2 o más, con normas propias de altura, adosamiento, distanciamientos y patio.
 
+### Interpretado por
+- [[ddu-esp-22-07]] — Aplicación artículo 2.2.4. N°3 de la OGUC.
+- [[ddu-esp-55-09]] — Aplicación artículos 2.2.4. y 3.2.11. de la OGUC, obligación de ejecutar plantaciones y obras de ornato como parte de las obligaciones del urbanizador
+
 ### Es fundamento de
 - [[doc-autorizacion-municipal-urbanizacion-voluntaria]] — Aprobación previa de la municipalidad que exigen el art. 65 letra d) y el art. 70 LGUC para las urbanizaciones voluntarias desvinculadas de la división del suelo (art. 2.2.4 Bis OGUC) y para urbanizar y ceder más de lo obligatorio en loteos, divisiones afectas y copropiedad afecta (art. 2.2.4 inciso final); se pide con plano de perfil y memoria explicativa y se presenta luego a la DOM (arts. 3.1.4 N° 8 y 3.1.6 N° 3). GENERADO, no es texto oficial.
 - [[doc-plano-loteo]] — Plano del loteo o de la división afecta a escala no menor de 1:1.000 con curvas de nivel, lotes, trazados y perfiles de vías nuevas, accesibilidad, cesiones, riesgos y cuadro de superficies con porcentajes de cesiones obligatorias y voluntarias (art. 3.1.4 N° 5 OGUC); al recibir las obras se entrega el plano definitivo. GENERADO, no es texto oficial.

@@ -35,6 +35,10 @@ Las industrias mal ubicadas, que causen molestias o daños al vecindario, deber�
 - [[lguc-59-bis]] — Mientras no se expropie la parte afecta a utilidad pública, no puede aumentarse el volumen existente; se permite reconstruir tras fuerza mayor y una vivienda de hasta dos pisos en lotes sin construcciones; excepciones por el art. 121.
 - [[oguc-2.1.14]] — Los Planos Seccionales precisan trazados, zonificación o usos de un PRC: exposición mínima de 30 días, observaciones 15 días, acuerdo del Concejo y Diario Oficial. Trámite simplificado para predios de hasta 5 ha en zonas industriales exclusivas.
 
+### Interpretado por
+- [[ddu-194]] — Aplicación artículo 62° de la LGUC. Deja sin efecto Circular Ord. N°215, DDU 48 de fecha 04.03.1999
+- [[ddu-460]] — Concepto de aumento del volumen de construcción contenido en el Artículo 62 de la LGUC, y su aplicación a viviendas.
+
 ### Mencionado en
 - [[lguc-titulo-2-cap-4]] — Uso del suelo urbano: artículos 57 a 64 (incluidos 59 bis y 60 bis).
 - [[tema-cambio-destino-usos-suelo]] — Tipos de uso de suelo, clases y escalas de equipamiento, actividades en una vivienda, usos congelados, patentes y autorización de cambio de destino. GENERADO, no es texto oficial.

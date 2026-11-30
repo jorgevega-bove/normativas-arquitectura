@@ -39,6 +39,13 @@ Lo dispuesto en este artículo es sin desmedro de la aplicación, cuando corresp
 ### Citado por
 - [[oguc-2.6.15]] — Un conjunto armónico puede dividirse en partes (predios de al menos 2.500 m2) o emplazarse en 2 o más predios colindantes con solicitud firmada por todos los dueños, plano de emplazamiento, servidumbres y registro especial de la DOM.
 
+### Interpretado por
+- [[ddu-348]] — Aplicación de los artículos 1.4.8., 2.1.21. y 2.1.22. de la OGUC para el caso de la norma de densidad máxima.
+- [[ddu-esp-03-11]] — Aplicación del artículo 2.1.21. de la OGUC.
+- [[ddu-esp-03-15]] — Aplicación del artículo 2.1.21. de la OGUC, cuando en un predio afecto a dos o más zonas del IPT, una o más edificaciones se emplazan en ambas zonas, una de las cuales no tiene limitación
+- [[ddu-esp-04-11]] — Complementa materias tratadas en Circular Ord. N°03 del 02 Febrero 2011, DDU-Específica N°03/2011, con ejemplo para dar aplicación al inciso primero del artículo 2.1.21. de la OGUC
+- [[ddu-esp-23-08]] — Aplicación del artículo 2.1.21. de la OGUC, usos de suelo admitidos en terrenos afectados por dos o más zonas del PRC
+
 ### Mencionado en
 - [[oguc-titulo-2-cap-1]] — Planificación urbana y sus instrumentos: planes intercomunales, comunales y seccionales, límite urbano, imagen objetivo, participación, clases de equipamiento, usos de suelo y normas urbanísticas (arts. 2.1.1 a 2.1.43).
 - [[tema-cambio-destino-usos-suelo]] — Tipos de uso de suelo, clases y escalas de equipamiento, actividades en una vivienda, usos congelados, patentes y autorización de cambio de destino. GENERADO, no es texto oficial.

@@ -34,6 +34,9 @@ Tratándose de proyectos estatales de reconstrucción de viviendas afectadas, de
 <!-- generado:inicio -->
 ## Referenciado por
 
+### Interpretado por
+- [[ddu-327]] — Obligación de obtener permiso de edificación para estación de servicio automotor emplazada en faja fiscal del MOP, en área urbana; artículo 116 de la LGUC, artículos 5.1.1. y 5.1.2. de la OGUC
+
 ### Es fundamento de
 - [[form-1-6.4]] — Formato del certificado que emite la DOM al regularizar una edificación construida antes del 31-07-1959 (art. 5.1.4 N° 2 B OGUC); vale como permiso y recepción definitiva. Lo llena y firma la DOM. GENERADO, no es texto oficial.
 - [[tramite-declaracion-jurada-inicio-obras]] — Procedimiento obligatorio, en vez del permiso, para las obras que la OGUC enumera (alteraciones, reparaciones, reconstrucciones y demoliciones fuera de áreas patrimoniales, ampliaciones de vivienda social, ciertas obras nuevas y obras menores, piscinas a ≤1,5 m del deslinde, edificaciones complementarias al área verde, edificación, ampliación, reconstrucción y reposición de viviendas en zonas de catástrofe): formulario, antecedentes, 0,75 % de derechos, archivo sin revisión previa y vigencia de 3 años. GENERADO, no es texto oficial.

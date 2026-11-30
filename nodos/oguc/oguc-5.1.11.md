@@ -42,6 +42,13 @@ En el caso de cuerpos salientes, se computará la superficie horizontal de ellos
 - [[oguc-5.1.10]] — El coeficiente de ocupación de suelo se calcula con la superficie edificada del primer piso, determinada según el art. 5.1.11.
 - [[oguc-6.1.5]] — Para la superficie edificada de una vivienda no cuenta la parte de bienes comunes si es inferior al 20% de la vivienda; el excedente se prorratea y suma. Para derechos municipales se usa la superficie total sin la exención.
 
+### Interpretado por
+- [[ddu-110]] — Artículos 5.1.11. y 6.1.5. de la O.G.U.C..
+- [[ddu-375]] — Cierre de balcones y terrazas en edificios acogidos a Ley N°19.537 sobre copropiedad inmobiliaria; artículo 5.1.11. Ordenanza General de Urbanismo y Construcciones.
+- [[ddu-esp-01-14]] — Aplicación artículo 5.1.11. de la O.G.U.C. Complementa Circular Ord. Nº300 de fecha 14.08.02, DDU 110.
+- [[ddu-esp-30-09]] — Aplicación del artículo 5.1.11. de la OGUC, en el cálculo de superficie abiertas, cuya cubierta esté en volado por dos o más lados convergentes
+- [[ddu-esp-75-07]] — Aplicación artículo 5.1.11. de la OGUC
+
 ### Es fundamento de
 - [[doc-cuadro-superficies]] — Cuadro con superficies parciales del proyecto y la carga de ocupación según destinos; base para normas urbanísticas, derechos y plazos. GENERADO, no es texto oficial.
 - [[tramite-vivienda-economica-dfl2]] — Qué es una vivienda económica o 'DFL 2' (hasta 140 m² edificados por vivienda), cómo se acoge el proyecto al pedir el permiso, qué normas especiales tiene en la OGUC (art. 6.1.5 superficies comunes, 6.1.8 conjuntos hasta 4 pisos, 6.2.5 loteo DFL 2) y qué beneficios tributarios da (contribuciones, rentas de arriendo, herencias), solo para personas naturales y hasta dos viviendas, desde la recepción definitiva. GENERADO, no es texto oficial.

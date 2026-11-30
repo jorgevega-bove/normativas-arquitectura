@@ -29,6 +29,10 @@ La resolución aprobatoria de las modificaciones al proyecto se podrá emitir en
 - [[oguc-5.2.2]] — Las obras deben ejecutarse según los planos y antecedentes aprobados; las modificaciones se tramitan por el art. 5.1.17, o las menores por el art. 5.2.8.
 - [[oguc-7.2.5]] — Modificación de permisos de reconstrucción antes de la recepción: remite a los arts. 5.1.17, 3.1.9 y 1.6.8; solo dentro del plazo de 2 años, y vencido éste, hasta 5% más de superficie y 20% de lotes con las mismas normas.
 
+### Interpretado por
+- [[ddu-319]] — Aplicación del artículo 5.2.8. de la Ordenanza General de Urbanismo y Construcciones; Resolución aprobatoria de variaciones menores simultánea a la recepción definitiva.
+- [[ddu-esp-35-09]] — Aplicación de los artículos 5.1.17., 5.2.2. y 5.2.8. de la OGUC, en relación a los procedimientos a seguir para aprobar una modificación de proyecto cuando una obra ha sido aprobada como "obra gruesa habitable"
+
 ### Es fundamento de
 - [[doc-certificado-recepcion-definitiva]] — Certificado que emite la DOM al recibir una obra (total o parcial); habilita su uso, consigna mitigaciones y condiciones garantizadas y viviendas de interés público, y paga 1 cuota de ahorro CORVI. GENERADO, no es texto oficial.
 - [[doc-declaracion-cambios-proyecto]] — Declaración que acompaña la solicitud de recepción definitiva indicando si hubo o no cambios respecto del proyecto aprobado, con los documentos actualizados y, si cambió la estructura, el cálculo modificado y visado. GENERADO, no es texto oficial.

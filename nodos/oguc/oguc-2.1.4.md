@@ -46,6 +46,9 @@ La autoridad facultada para promulgar los Instrumentos de Planificación Territo
 ### Citado por
 - [[oguc-anexo-ds-57-2023]] — Transitorio D.S. 57/2023: las nuevas exigencias no rigen para planes iniciados antes de su publicación; regula el envío mensual de información de las DOM, y la actualización a 10 años de planes (2 años; 5 si es modificación integral).
 
+### Interpretado por
+- [[ddu-517]] — Instruye respecto al artículo 28 septies de la Ley General de Urbanismo y Construcciones (LGUC), y el artículo 2.1.4. de su Ordenanza General (OGUC), sobre acceso a la información, promulgación, entrada en vigencia y…
+
 ### Mencionado en
 - [[oguc-titulo-2-cap-1]] — Planificación urbana y sus instrumentos: planes intercomunales, comunales y seccionales, límite urbano, imagen objetivo, participación, clases de equipamiento, usos de suelo y normas urbanísticas (arts. 2.1.1 a 2.1.43).
 <!-- generado:fin -->

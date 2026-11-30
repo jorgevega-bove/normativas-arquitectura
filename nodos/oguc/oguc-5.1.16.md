@@ -31,6 +31,9 @@ Será responsabilidad del constructor mantener en el lugar de la obra, durante t
 - [[oguc-5.1.21]] — Lista los casos en que el DOM puede ordenar la paralización de obras: sin permiso, sin constructor a cargo, sin documentos en obra, sin aviso de cambios de profesionales, riesgo a terceros o desvío del proyecto.
 - [[oguc-5.2.6]] — La recepción definitiva solo se pide con la obra terminada y la urbanización recibida; se acompañan el expediente completo y certificados de agua, electricidad, gas, ascensores, informe de control de calidad y otros.
 
+### Interpretado por
+- [[ddu-184]] — Aplicación artículos 126 y 127 de la LGUC, y artículo 5.1.16. de la OGUC
+
 ### Es fundamento de
 - [[actor-constructor]] — Profesional competente (o empresa que actúa por uno) a cargo de ejecutar la obra: mantiene en obra el Libro de Obras, el legajo y las medidas de gestión y control de calidad, informa y declara su cumplimiento al terminar y responde por fallas de construcción. GENERADO, no es texto oficial.
 - [[actor-dom]] — Unidad municipal que emite certificados de informaciones previas, aprueba anteproyectos, otorga permisos, recibe obras, archiva declaraciones juradas y fiscaliza. GENERADO, no es texto oficial.

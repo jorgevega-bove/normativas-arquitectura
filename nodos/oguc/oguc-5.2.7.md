@@ -14,6 +14,7 @@ palabras_clave: ["habitar sin recepción", "ocupación anticipada", "recepción 
 relaciones:
   cita: []
   cita_externa: []
+  discrepa_con: [lguc-145]
 ---
 
 ## Texto literal
@@ -22,6 +23,10 @@ relaciones:
 
 Sin embargo, la Dirección de Obras Municipales podrá autorizar que se habite parte de un edificio o conjunto habitacional, siempre que no existan inconvenientes, habida consideración a la naturaleza de las construcciones, las condiciones climáticas locales, la estación del año y otras circunstancias influyentes desde el punto de vista higiénico. Con todo, dicha autorización no podrá otorgarse si se toma conocimiento de que la construcción adolece de alguna contravención a las normas pertinentes.
 
+## Discrepancias conocidas
+
+- (nota no oficial) Discrepa con [[lguc-145]]: El art. 145 LGUC prohíbe habitar o destinar a uso una obra antes de su recepción definitiva, parcial o total; el art. 5.2.7 OGUC permite que la DOM autorice habitar parte de un edificio o conjunto habitacional antes de la recepción definitiva. Prevalece: prevalece la ley por jerarquía; la vía legal es la recepción definitiva parcial.
+
 <!-- generado:inicio -->
 ## Referenciado por
 
@@ -29,6 +34,7 @@ Sin embargo, la Dirección de Obras Municipales podrá autorizar que se habite p
 - [[tramite-recepcion-definitiva]] — Trámite final ante la DOM para que una obra con permiso pueda habitarse o usarse: cuándo pedirla (obra totalmente terminada o parte habilitable), informes del arquitecto, revisor independiente e ITO, legajo de certificados del art. 5.2.6 OGUC, plan de emergencia, plazos del art. 118 LGUC, 1 cuota CORVI, recepciones parciales, variaciones menores y régimen simplificado de obras menores. GENERADO, no es texto oficial.
 
 ### En discrepancia con
+- [[lguc-145]] — Prohíbe habitar u ocupar una obra antes de su recepción definitiva o archivo de la declaración jurada de término; el cambio de destino de viviendas requiere autorización; la infracción puede acarrear desalojo.
 - [[tramite-recepcion-definitiva]] — Trámite final ante la DOM para que una obra con permiso pueda habitarse o usarse: cuándo pedirla (obra totalmente terminada o parte habilitable), informes del arquitecto, revisor independiente e ITO, legajo de certificados del art. 5.2.6 OGUC, plan de emergencia, plazos del art. 118 LGUC, 1 cuota CORVI, recepciones parciales, variaciones menores y régimen simplificado de obras menores. GENERADO, no es texto oficial.
 
 ### Mencionado en

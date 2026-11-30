@@ -45,6 +45,9 @@ En salas cunas, ubicadas en pisos superiores al del terreno natural, las ventana
 <!-- generado:inicio -->
 ## Referenciado por
 
+### Interpretado por
+- [[ddu-334]] — Aplicación de los artículos 4.5.5. y 4.5.7. de la Ordenanza General de Urbanismo y Construcciones (OGUC), para locales escolares.
+
 ### Mencionado en
 - [[oguc-titulo-4-cap-5]] — Locales escolares y hogares estudiantiles (arts. 4.5.1 a 4.5.14).
 - [[tema-habitabilidad]] — Entrada para habitabilidad (Cap. 4.1 OGUC): locales habitables, altura mínima 2,30 m, ventanas, ductos, acústica, distancias entre edificios de un proyecto, mansarda y exigencias por destino. GENERADO.

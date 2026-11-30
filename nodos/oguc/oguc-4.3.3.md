@@ -66,6 +66,12 @@ Elementos horizontales:
 - [[oguc-4.3.7]] — Edificios de 7 o más pisos requieren zona vertical de seguridad (más de un subterráneo, una inferior): máx. 40 m de recorrido, puertas F-60 de cierre automático, presurización, sin instalaciones; desde 10 pisos, vestíbulo con red seca y húmeda.
 - [[oguc-4.3.14]] — Muros cortafuego: sobresalen 0,50 m sobre la cubierta y 0,20 m de aleros combustibles; solo admiten vanos de circulación horizontal con cierre automático F-60; ductos que los atraviesan, con cierre automático.
 
+### Interpretado por
+- [[ddu-117]] — Artículo 4.3.3. de O.G.U.C.
+- [[ddu-345]] — Artículos 4.3.3. y 4.3.5. de la Ordenanza General de Urbanismo y Construcciones. Complementa Circulares Ord. N°384 DDU 117/2002 y N°383 DDU ESP. 23/2010
+- [[ddu-esp-13-10]] — Aplicación de artículos 4.3.1. y 4.3.3. de la OGUC
+- [[ddu-esp-40-09]] — Aplicación artículos 4.3.1., 4.3.3., 4.3.4. y 4.3.5. de la OGUC, en lo relativo a exigencias de protección contra incendio, en el caso de un proyecto destinado a estadio, el cual contempla una estructura de techumbre…
+
 ### Mencionado en
 - [[oguc-titulo-4-cap-3]] — Seguridad contra incendio: resistencia al fuego, clasificación de edificios, compartimentación, extintores, redes, detección y alarma (arts. 4.3.1 a 4.3.29).
 - [[tema-distanciamientos-adosamiento]] — Entrada para distanciamientos a deslindes (tabla del art. 2.6.3), adosamiento (40%, 3,5 m, 45°, muro F-60; art. 2.6.2), vanos hacia el vecino y distancias entre edificios de un mismo proyecto. GENERADO.

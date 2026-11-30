@@ -82,6 +82,17 @@ La Dirección de Obras Municipales deberá exhibir, en el acceso principal a sus
 - [[oguc-5.9.5]] — Instalación, mantención mensual y certificación (cada 1 o 2 años según destino) de ascensores, montacargas y escaleras mecánicas: normas NCh, registro Ley 20.296, plano general con número único, documentos de recepción y carpeta de ascensores.
 - [[oguc-anexo-ds-37-2016]] — Transitorio D.S. 37/2016: ascensores y escaleras mecánicas existentes o en trámite quedan sujetos a mantención y certificación (art. 5.9.5), en el mes según último dígito del número municipal; fija primera certificación, carpeta y defectos graves.
 
+### Interpretado por
+- [[ddu-312]] — Informa sobre publicación Ley N°20.917, que modifica art. 116 de la Ley General de Urbanismo y Construcciones. Deja sin efecto Circular Ord. N°371, de fecha 20.08.2015, DDU 293
+- [[ddu-327]] — Obligación de obtener permiso de edificación para estación de servicio automotor emplazada en faja fiscal del MOP, en área urbana; artículo 116 de la LGUC, artículos 5.1.1. y 5.1.2. de la OGUC
+- [[ddu-331]] — Aplicación del artículo 116 de la Ley General de Urbanismo y Construcciones (LGUC), a permisos de edificación y anteproyectos de edificación en concesiones mineras.
+- [[ddu-335]] — Aplicación de las disposiciones que introdujo en los artículos 55°, 116 y 146 de la Ley General de Urbanismo y Construcciones, la Ley N°20.943.-
+- [[ddu-363]] — Aplicación de las disposiciones que introdujo en los artículos 55°, 116 y 146 de la Ley General de Urbanismo y Construcciones, la Ley N°20.943, en relación a complejos deportivos con actividades educativas
+- [[ddu-388]] — Artículo 116 LGUC, 5.1.1. y 5.1.2. de la OGUC, sobre pertinencia de permiso del Director de Obras Municipales a las denominadas "lagunas cristalinas".
+- [[ddu-524]] — Inciso cuarto del artículo 116º de la Ley General de Urbanismo y Construcciones (LGUC). Infraestructura de Transporte ejecutada por el Estado. Caletas pesqueras artesanales.
+- [[ddu-esp-46-07]] — Artículo 4.3.14. OGUC. Muro Cortafuego. Artículo 116 LGUC
+- [[ddu-esp-56-09]] — Aplicación de inciso segundo de Artículo 1.2.4. de OGUC, y procedencia de revisión de normas urbanísticas en solicitudes de permisos y aprobaciones, conforme a Artículo 116 de la LGUC.
+
 ### Es fundamento de
 - [[actor-arquitecto-proyectista]] — Arquitecto autor del proyecto: firma la solicitud y los planos, responde por superficies y niveles declarados, y en una sola vivienda puede informar bajo declaración jurada o actuar como revisor. GENERADO, no es texto oficial.
 - [[actor-dom]] — Unidad municipal que emite certificados de informaciones previas, aprueba anteproyectos, otorga permisos, recibe obras, archiva declaraciones juradas y fiscaliza. GENERADO, no es texto oficial.

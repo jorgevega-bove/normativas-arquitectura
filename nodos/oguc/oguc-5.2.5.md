@@ -16,6 +16,7 @@ palabras_clave: ["recepción definitiva", "recepción final", "certificado de re
 relaciones:
   cita: [oguc-5.2.6, oguc-3.4.1, lguc-116-bis-a, lguc-179, lguc-27, lguc-34, lguc-45, lguc-183, lguc-184]
   cita_externa: []
+  discrepa_con: [lguc-144, lguc-116-bis-a]
 ---
 
 ## Texto literal
@@ -46,6 +47,11 @@ En el caso de proyectos que hayan aprobado un Estudio de Impacto Urbano, se debe
 
 Tratándose de viviendas de interés público resultantes de la aplicación de las condiciones, exigencias, beneficios o incentivos referidos en los artículos 27, 34, 45, 183 y 184 de la Ley General de Urbanismo y Construcciones, o en otras leyes, éstas deberán quedar singularizadas en la recepción definitiva, indicando su cantidad, emplazamiento, y metros cuadrados construidos.
 
+## Discrepancias conocidas
+
+- (nota no oficial) Discrepa con [[lguc-144]]: La recepción definitiva la solicitan "el propietario y el arquitecto" (art. 144 LGUC), no "el propietario o el supervisor" (art. 5.2.5 OGUC); el art. 144 hace revisar a la DOM solo las normas urbanísticas, mientras el 5.2.5 le hace verificar la concordancia con el permiso salvo informe de revisor independiente. Prevalece: prevalece la ley (art. 144 LGUC) por jerarquía.
+- (nota no oficial) Discrepa con [[lguc-116-bis-a]]: El art. 5.2.5 OGUC remite al "artículo 116 Bis A)" LGUC para el informe favorable del revisor independiente o del arquitecto proyectista; hoy el 116 bis A) regula al revisor del proyecto de cálculo estructural, y el revisor independiente está en el 116 bis. Remisión desfasada. Prevalece: la remisión debe leerse según la ley vigente (revisor independiente: lguc-116-bis); prevalece la ley por jerarquía.
+
 <!-- generado:inicio -->
 ## Referenciado por
 
@@ -73,6 +79,8 @@ Tratándose de viviendas de interés público resultantes de la aplicación de l
 - [[tramite-recepcion-definitiva]] — Trámite final ante la DOM para que una obra con permiso pueda habitarse o usarse: cuándo pedirla (obra totalmente terminada o parte habilitable), informes del arquitecto, revisor independiente e ITO, legajo de certificados del art. 5.2.6 OGUC, plan de emergencia, plazos del art. 118 LGUC, 1 cuota CORVI, recepciones parciales, variaciones menores y régimen simplificado de obras menores. GENERADO, no es texto oficial.
 
 ### En discrepancia con
+- [[lguc-116-bis-a]] — Obliga a revisar el cálculo estructural por un tercero independiente inscrito, en edificios de uso público y otros casos de la OGUC; el revisor responde solidariamente con el proyectista.
+- [[lguc-144]] — Terminada la obra, propietario y arquitecto piden la recepción definitiva (parcial o total) a la DOM, con informes del arquitecto, revisor e ITO y plan de emergencia desde 100 personas; plazos del art. 118.
 - [[tramite-recepcion-definitiva]] — Trámite final ante la DOM para que una obra con permiso pueda habitarse o usarse: cuándo pedirla (obra totalmente terminada o parte habilitable), informes del arquitecto, revisor independiente e ITO, legajo de certificados del art. 5.2.6 OGUC, plan de emergencia, plazos del art. 118 LGUC, 1 cuota CORVI, recepciones parciales, variaciones menores y régimen simplificado de obras menores. GENERADO, no es texto oficial.
 
 ### Mencionado en

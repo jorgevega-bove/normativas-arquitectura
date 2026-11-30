@@ -104,6 +104,9 @@ OFJ / MEB / MSB.
 <!-- generado:inicio -->
 ## Referenciado por
 
+### Modificado por
+- [[ddu-498]] — Aplicación artículo 2.6.11. y siguientes de la OGUC. Altura del volumen teórico en un predio de forma irregular en zona sin límite de altura. Modifica punto 4 de Circular DDU-ESPECÍFICA Nº16/2008; Deja sin efecto…
+
 ### Mencionado en
 - [[tema-rasantes]] — Entrada para rasantes (80°, 70°, 60° por región), su punto y nivel de aplicación, el volumen teórico y la opción de superarlas por sombra proyectada (arts. 2.6.11 a 2.6.14 OGUC). GENERADO, no es texto oficial.
 <!-- generado:fin -->

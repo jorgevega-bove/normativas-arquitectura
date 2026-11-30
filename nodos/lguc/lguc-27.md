@@ -48,6 +48,9 @@ La Ordenanza General podrá establecer mecanismos de reporte y seguimiento peri�
 - [[oguc-5.2.6]] — La recepción definitiva solo se pide con la obra terminada y la urbanización recibida; se acompañan el expediente completo y certificados de agua, electricidad, gas, ascensores, informe de control de calidad y otros.
 - [[oguc-7.5.2]] — Proyecto de interés público es el que considera viviendas de interés público o bienes públicos urbanos relevantes, según el art. 27 de la LGUC.
 
+### Interpretado por
+- [[ddu-499]] — Posibilidad de que "viviendas de interés público" sean destinadas a beneficiarios del subsidio de arriendo. Aplicación de los artículos 27 y 184 bis de la LGUC.
+
 ### Mencionado en
 - [[lguc-titulo-2-cap-1]] — Definiciones de planificación urbana en la LGUC: artículos 27, 27 bis y 27 ter.
 <!-- generado:fin -->

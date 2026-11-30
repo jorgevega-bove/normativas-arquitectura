@@ -15,6 +15,7 @@ palabras_clave: ["ampliación", "vivienda social", "vivienda progresiva", "140 m
 relaciones:
   cita: [oguc-4.1.1, oguc-5.1.4, oguc-5.2.6]
   cita_externa: []
+  discrepa_con: [lguc-166]
 ---
 
 ## Texto literal
@@ -28,6 +29,10 @@ Las ampliaciones de las unidades correspondientes a edificaciones colectivas des
 No podrán acogerse a esta disposición las ampliaciones de aquellas viviendas sociales que producto de la sumatoria de la superficie original de la vivienda, más la o las ampliaciones, superen los 140 m2.
 
 Los permisos y recepciones de estas obras se tramitarán conforme al procedimiento simplificado establecido en la letra A del numeral 2. del artículo 5.1.4. y en el último inciso del artículo 5.2.6. de esta Ordenanza, respectivamente.
+
+## Discrepancias conocidas
+
+- (nota no oficial) Discrepa con [[lguc-166]]: El art. 166 LGUC incluye las ampliaciones de viviendas de hasta 520 UF en el régimen simplificado; el art. 6.1.11 OGUC solo menciona ampliaciones de viviendas sociales, progresivas e infraestructuras sanitarias. Prevalece: prevalece la ley (art. 166 LGUC) por jerarquía.
 
 <!-- generado:inicio -->
 ## Referenciado por
@@ -45,6 +50,7 @@ Los permisos y recepciones de estas obras se tramitarán conforme al procedimien
 - [[tramite-vivienda-economica-dfl2]] — Qué es una vivienda económica o 'DFL 2' (hasta 140 m² edificados por vivienda), cómo se acoge el proyecto al pedir el permiso, qué normas especiales tiene en la OGUC (art. 6.1.5 superficies comunes, 6.1.8 conjuntos hasta 4 pisos, 6.2.5 loteo DFL 2) y qué beneficios tributarios da (contribuciones, rentas de arriendo, herencias), solo para personas naturales y hasta dos viviendas, desde la recepción definitiva. GENERADO, no es texto oficial.
 
 ### En discrepancia con
+- [[lguc-166]] — Ampliaciones de viviendas sociales, progresivas o hasta 520 UF solo deben cumplir riesgo, utilidad pública y uso de suelo del plan regulador y normas de habitabilidad, seguridad e instalaciones; trámite simplificado y derechos rebajados 50%.
 - [[tramite-permiso-obra-menor]] — Cómo ampliar una edificación con recepción definitiva hasta 100 m², modificarla sin tocar la estructura o ampliar una vivienda social con el permiso simplificado del art. 5.1.4 OGUC: antecedentes, plazo de 15 días, derechos, casos que deben ir por declaración jurada y obras del art. 5.1.2 que no necesitan permiso. GENERADO, no es texto oficial.
 
 ### Mencionado en

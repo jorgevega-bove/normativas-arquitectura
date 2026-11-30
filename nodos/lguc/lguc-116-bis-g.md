@@ -45,6 +45,7 @@ Sin perjuicio de lo antes señalado, las torres soporte de antenas y sistemas ra
 
 ### Interpretado por
 - [[ddu-266]] — Circular DDU 266
+- [[ddu-318]] — Obligación de presentar acuerdos de colocalización conforme al inciso final del artículo 116 bis G de la LGUC.
 
 ### Mencionado en
 - [[lguc-titulo-3-cap-2-parrafo-1]] — Permisos: artículos 116 a 120, incluidos los 116 bis A a I, 118 bis, ter y quáter, y 119 bis.

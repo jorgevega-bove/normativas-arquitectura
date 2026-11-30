@@ -44,6 +44,10 @@ Si el o los propietarios no dieren cumplimiento a las obligaciones establecidas 
 - [[oguc-1.6.10]] — El propietario informa de inmediato a la DOM el cese o desistimiento de los profesionales que firmaron la declaración jurada y el cambio de propietario, conforme al art. 5.1.20.
 - [[oguc-5.1.21]] — Lista los casos en que el DOM puede ordenar la paralización de obras: sin permiso, sin constructor a cargo, sin documentos en obra, sin aviso de cambios de profesionales, riesgo a terceros o desvío del proyecto.
 
+### Interpretado por
+- [[ddu-esp-05-07]] — Aplicación artículo 5.1.20. de la O.G.U.C.
+- [[ddu-esp-91-07]] — Aplicación artículos 5.1.17, 5.1.20. OGUC, Modificación de proyecto aprobado y cambio de profesional responsable, para obras menores
+
 ### Es fundamento de
 - [[actor-constructor]] — Profesional competente (o empresa que actúa por uno) a cargo de ejecutar la obra: mantiene en obra el Libro de Obras, el legajo y las medidas de gestión y control de calidad, informa y declara su cumplimiento al terminar y responde por fallas de construcción. GENERADO, no es texto oficial.
 - [[actor-propietario]] — Dueño del predio: solicita el permiso, firma la solicitud y los planos, declara el dominio, paga derechos, informa cambios de profesionales y pide la recepción. GENERADO, no es texto oficial.

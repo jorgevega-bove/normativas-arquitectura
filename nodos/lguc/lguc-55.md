@@ -62,6 +62,16 @@ Igualmente, las construcciones industriales, de infraestructura, de equipamiento
 - [[oguc-7.2.3]] — Permisos simplificados en zonas de catástrofe para reconstruir viviendas o edificaciones dañadas, edificar nuevas dentro de un plan y reponer (aumento máx. 20%); solo normas urbanísticas básicas; declaración jurada de inicio si no hay restricciones.
 - [[oguc-anexo-ds-2-2011]] — Transitorio D.S. 2/2011: por 4 años, permiso y recepción simplificados (DOM en 15 días) para viviendas unifamiliares de damnificados del terremoto de 2010, con solo normas esenciales; exentas de derechos las sociales o de hasta 520 UF.
 
+### Interpretado por
+- [[ddu-335]] — Aplicación de las disposiciones que introdujo en los artículos 55°, 116 y 146 de la Ley General de Urbanismo y Construcciones, la Ley N°20.943.-
+- [[ddu-363]] — Aplicación de las disposiciones que introdujo en los artículos 55°, 116 y 146 de la Ley General de Urbanismo y Construcciones, la Ley N°20.943, en relación a complejos deportivos con actividades educativas
+- [[ddu-417]] — Instruye sobre aplicación de ciertas disposiciones del artículo 55° de la Ley General de Urbanismo y Construcciones.
+- [[ddu-435]] — Pertinencia de exigir condiciones especiales de accesibilidad en las autorizaciones a que alude el artículo 55 de la LGUC y aplicación del artículo 2.2.4. bis de la OGUC.
+- [[ddu-455]] — Informa, recapitulativamente, sobre los pronunciamientos emitidos por la División de Desarrollo Urbano respecto del artículo 55 de la Ley General de Urbanismo y Construcciones y del Decreto Ley N° 3.516 de 1980, y…
+- [[ddu-esp-02-07]] — Aplicación artículo 55º y 2.1.19. de la L.G.U.C. y O.G.U.C.
+- [[ddu-esp-03-10]] — Aplicación del artículo 55 de la LGUC y artículo 2.1.29. de la OGUC, sobre centrales de generación eléctrica eólica, a emplazar en el área rural
+- [[ddu-esp-62-09]] — Aplicación artículo 55 de la LGUC sobre alcances relativos a viviendas de hasta un valor de 1.000 UF a construir fuera de los límites urbanos
+
 ### Es fundamento de
 - [[form-4.1.1]] — Formulario único nacional para pedir a la DOM la aprobación de una subdivisión sin obras de urbanización (art. 3.1.2 OGUC); trae predio y afectaciones, edificaciones existentes, predios resultantes vs. mínimos del IPT, consignación sobre el 2 % del avalúo fiscal y lista de antecedentes y planos. GENERADO, no es texto oficial.
 - [[form-4.1.3]] — Formulario único nacional para subdividir un predio y fusionar el retazo con otro en un mismo acto (art. 3.1.3 incisos 3° a 5° OGUC); trae situación existente, intermedia y final, predios resultantes vs. mínimos del IPT, derechos de subdivisión (2 % del avalúo) más 1 cuota CORVI y lista de planos. GENERADO, no es texto oficial.

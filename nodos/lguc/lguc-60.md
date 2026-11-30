@@ -43,6 +43,10 @@ El análisis de pertinencia deberá considerar, a lo menos, la existencia de ame
 - [[oguc-2.1.43]] — Fija los requisitos para declarar zonas o inmuebles de conservación histórica (valor cultural, relevancia urbanística, hito arquitectónico, relación con monumentos nacionales); pueden regirse por normas especiales del art. 2.1.10.
 - [[oguc-5.1.1]] — Exige permiso del DOM para construir, reconstruir, reparar, alterar, ampliar, demoler y obras menores, salvo excepciones o técnicas habilitantes alternativas; regula regularización anterior a 1959 y reconstrucción tras catástrofe.
 
+### Interpretado por
+- [[ddu-400]] — Declaración, reglamentación y reconocimiento, según corresponda, de las áreas de protección de recursos de valor patrimonial cultural, en PRC, referidos a Zonas y/o Inmuebles de Conservación Histórica y Monumentos…
+- [[ddu-482]] — Aplicación artículo 60º de la Ley General de Urbanismo y Construcciones, artículos 2.1.17. de la Ordenanza Genera l de Urbanismo y Construcciones en relación a las "Zonas no edificables". Aplicación del Párrafo 2° del…
+
 ### Es fundamento de
 - [[form-3.1.1.2]] — Formulario único nacional para subdividir un predio afecto a utilidad pública por el IPT, que obliga a urbanizar y ceder la franja afecta (máx. 30 %); trae cuadro de cesiones por circulación, plaza y parque, obras de urbanización, cálculo de derechos (2 % del avalúo fiscal) y lista de antecedentes. GENERADO, no es texto oficial.
 

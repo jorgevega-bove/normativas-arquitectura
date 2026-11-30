@@ -23,6 +23,7 @@ relaciones:
   - lguc-12
   - lguc-118-bis
   cita_externa: []
+  discrepa_con: [oguc-5.2.5, dfl-2-1959-7]
 ---
 
 ## Texto literal
@@ -39,6 +40,11 @@ El Director de Obras Municipales deberá revisar únicamente el cumplimiento de 
 
 Lo dispuesto en los artículos 12 y 118 bis será aplicable al caso de las resoluciones que resuelvan las solicitudes de recepciones definitivas parciales o totales.
 
+## Discrepancias conocidas
+
+- (nota no oficial) Discrepa con [[oguc-5.2.5]]: La recepción definitiva la solicitan "el propietario y el arquitecto" (art. 144 LGUC), no "el propietario o el supervisor" (art. 5.2.5 OGUC); el art. 144 hace revisar a la DOM solo las normas urbanísticas, mientras el 5.2.5 le hace verificar la concordancia con el permiso salvo informe de revisor independiente. Prevalece: prevalece la ley (art. 144 LGUC) por jerarquía.
+- (nota no oficial) Discrepa con [[dfl-2-1959-7]]: El D.F.L. 2 de 1959 fija 60 días para recibir las viviendas económicas, con recurso a la Dirección de Arquitectura del MOP; el art. 144 LGUC, con el art. 118, fija 25 días hábiles para la recepción. Prevalece: no es claro por texto; la práctica aplica los plazos de la LGUC (lguc-164). Ninguna circular leída lo resuelve.
+
 <!-- generado:inicio -->
 ## Referenciado por
 
@@ -48,6 +54,10 @@ Lo dispuesto en los artículos 12 y 118 bis será aplicable al caso de las resol
 - [[oguc-1.4.7]] — Cuando la DOM omite verificar antecedentes (art. 116 bis A LGUC), la responsabilidad recae en el revisor independiente o arquitecto. Define "sin más trámite" (15 días) y ajuste al anteproyecto (constructibilidad hasta +20%).
 - [[oguc-2.2.5-bis-d]] — El aporte en dinero por densificación se paga al municipio antes de la recepción definitiva (proporcional si es parcial) y, en cambios de destino o ampliaciones de patente, antes de la autorización respectiva.
 - [[oguc-3.3.1]] — Garantía de obras de urbanización pendientes: la DOM fija plazo de ejecución y exige garantía por el monto total; se puede reemplazar o ampliar plazo por fuerza mayor. No procede urbanización garantizada para urbanizaciones voluntarias (2.2.4 Bis).
+
+### Interpretado por
+- [[ddu-235]] — Artículos 142 y 144 de la LGUC, modificados por Ley N°20.389 (D.O. del 24.10.2009)
+- [[ddu-esp-17-10]] — Exigencia Plan de Evacuación, conforme a lo establecido en el inciso tercero del artículo 144 de la LGUC.
 
 ### Es fundamento de
 - [[actor-arquitecto-proyectista]] — Arquitecto autor del proyecto: firma la solicitud y los planos, responde por superficies y niveles declarados, y en una sola vivienda puede informar bajo declaración jurada o actuar como revisor. GENERADO, no es texto oficial.
@@ -87,6 +97,10 @@ Lo dispuesto en los artículos 12 y 118 bis será aplicable al caso de las resol
 - [[tramite-recepcion-definitiva]] — Trámite final ante la DOM para que una obra con permiso pueda habitarse o usarse: cuándo pedirla (obra totalmente terminada o parte habilitable), informes del arquitecto, revisor independiente e ITO, legajo de certificados del art. 5.2.6 OGUC, plan de emergencia, plazos del art. 118 LGUC, 1 cuota CORVI, recepciones parciales, variaciones menores y régimen simplificado de obras menores. GENERADO, no es texto oficial.
 - [[tramite-recepcion-obras-urbanizacion]] — Cómo pedir a la DOM la recepción total o parcial de las obras de urbanización de un loteo, división afecta, predio afecto en copropiedad o urbanización voluntaria: certificados de ejecución de pavimentación (SERVIU), sanitarios, eléctricos, gas, ornato y otros; plano definitivo; efectos: calles y áreas verdes pasan a bien nacional de uso público y al plan regulador, terrenos de equipamiento al municipio, y la DOM autoriza transferir los lotes. GENERADO, no es texto oficial.
 - [[tramite-vivienda-economica-dfl2]] — Qué es una vivienda económica o 'DFL 2' (hasta 140 m² edificados por vivienda), cómo se acoge el proyecto al pedir el permiso, qué normas especiales tiene en la OGUC (art. 6.1.5 superficies comunes, 6.1.8 conjuntos hasta 4 pisos, 6.2.5 loteo DFL 2) y qué beneficios tributarios da (contribuciones, rentas de arriendo, herencias), solo para personas naturales y hasta dos viviendas, desde la recepción definitiva. GENERADO, no es texto oficial.
+
+### En discrepancia con
+- [[dfl-2-1959-7]] — Las municipalidades deben recibir las viviendas económicas y sus urbanizaciones en 60 días desde la solicitud. Vencido el plazo, el interesado puede acudir a la Dirección de Arquitectura del MOP, cuya recepción reemplaza a la municipal.
+- [[oguc-5.2.5]] — Recepción definitiva total o parcial: la pide el propietario; con revisor independiente la DOM revisa solo lo urbanístico (obligatorio en edificios de uso público); deben acompañarse los certificados del art. 5.2.6.
 
 ### Mencionado en
 - [[lguc-titulo-3-cap-2-parrafo-5]] — Inspecciones y recepciones de obras: artículos 142 a 145 bis (incluidos 144 bis y 145 bis).

@@ -74,6 +74,15 @@ Los estacionamientos requeridos podrán disponerse como estacionamientos dobles,
 - [[oguc-4.8.3]] — Estacionamientos de instalaciones deportivas según el IPT; los de discapacidad son el 50% de los espacios para espectadores en silla de ruedas, mínimo 2, conectados por ruta accesible.
 - [[oguc-6.2.9]] — Condominios de densificación predial (ley 21.442): hasta 3 viviendas nuevas más la existente, o 4 en predio vacío (hasta 12 con programa Minvu), en predios de 100 m2 o más, con normas propias de altura, adosamiento, distanciamientos y patio.
 
+### Interpretado por
+- [[ddu-356]] — Aplicación del artículo 2.4.2. de la Ordenanza General de Urbanismo y Construcciones. Deja sin efecto Circular Ord. N°0528 del 30.06.2008, DDU-ESPECÍFICA N°19/2008.
+- [[ddu-381]] — Inciso segundo de artículo 2.4.2., de la OGUC no aplica en caso de proyectos acogidos a Ley N°19.537. Aplica Circular DDU 178.
+- [[ddu-esp-01-10]] — Artículo 2.4.2. de OGUC, sobre dimensiones de los estacionamientos.
+- [[ddu-esp-15-10]] — Aplicación inciso quinto de artículo 2.4.2. de la OGUC, que permite a equipamientos compartir exigencia de estacionamientos
+- [[ddu-esp-24-10]] — Aplicación de los artículos 2.1.33. y 2.4.2. de la OGUC, en los casos de clasificar la actividad destinada a estacionamientos.
+- [[ddu-esp-36-07]] — Aplicación artículo 2.4.2. de la OGUC
+- [[ddu-esp-47-09]] — Aplicación de los artículos 2.4.1., 2.4.2. y 6.1.8. de la OGUC, en relación con las exigencia de cumplir con la dotación de estacionamientos establecida en el instrumento de planificación territorial y condiciones a…
+
 ### Mencionado en
 - [[oguc-titulo-2-cap-4]] — Estacionamientos, accesos y salidas vehiculares (arts. 2.4.1 a 2.4.6), incluidos los de bicicletas.
 - [[tema-accesibilidad-universal]] — Entrada para accesibilidad universal: art. 4.1.7 OGUC (ruta accesible, rampas, puertas, ascensores, baño accesible), espacio público (2.2.8), Ley 20.422 y plazos para edificios existentes. GENERADO.

@@ -62,6 +62,15 @@ Cuando un proyecto contemple actividades de dos o más tipos de equipamiento, se
 - [[oguc-anexo-ds-177-2003]] — Transitorio del D.S. 177/2003: por seis meses los municipios pueden aplicar las clases de equipamiento de sus planes aunque difieran del art. 2.1.33; luego rige ese artículo.
 - [[oguc-anexo-ds-259-2004]] — Transitorio D.S. 259/2004: por un año, se aceptan denominaciones antiguas de escalas y clases de equipamiento, y cuerpos salientes sobre antejardín hasta 2 m (antejardín de 5 m o más) o 1,20 m (menor) si el plan no los regula.
 
+### Interpretado por
+- [[ddu-324]] — Aplicación del artículo 2.1.33. de la Ordenanza General de Urbanismo y Construcciones (OGUC) para clasificación de equipamientos destinados a "agencias de turismo".
+- [[ddu-421]] — Artículos 2.1.27., 2.1.32. y 2.1.33. de la Ordenanza General de Urbanismo y Construcciones (OGUC), actividades clase Servicios, tipo de uso de suelo Equipamiento.
+- [[ddu-434]] — Artículos 2.1.24., 2.1.27. y 2.1.33. de la Ordenanza General de Urbanismo y Construcciones (OGUC)
+- [[ddu-495]] — Artículos 2.1.27., 2.1.32. y 2.1.33. de la Ordenanza General de Urbanismo y Construcciones, Uso de Suelo Equipamiento, Actividad "Preuniversitario".
+- [[ddu-esp-11-08]] — Instruye sobre actividades de servicio automotor, art. 2.1.33. OGUC
+- [[ddu-esp-24-10]] — Aplicación de los artículos 2.1.33. y 2.4.2. de la OGUC, en los casos de clasificar la actividad destinada a estacionamientos.
+- [[ddu-esp-52-09]] — Aplicación del artículo 2.1.33. de la OGUC en los casos de clasificar el uso de suelo de un autódromo
+
 ### Mencionado en
 - [[oguc-titulo-2-cap-1]] — Planificación urbana y sus instrumentos: planes intercomunales, comunales y seccionales, límite urbano, imagen objetivo, participación, clases de equipamiento, usos de suelo y normas urbanísticas (arts. 2.1.1 a 2.1.43).
 - [[tema-cambio-destino-usos-suelo]] — Tipos de uso de suelo, clases y escalas de equipamiento, actividades en una vivienda, usos congelados, patentes y autorización de cambio de destino. GENERADO, no es texto oficial.

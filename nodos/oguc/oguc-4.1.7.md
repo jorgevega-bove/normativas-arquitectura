@@ -159,6 +159,11 @@ Los edificios a los que se refiere este artículo, no contarán con la obligaci�
 - [[oguc-anexo-ds-50-2016]] — Transitorio del D.S. 50/2016: edificios existentes de uso público o que presten servicio a la comunidad deben adecuar su accesibilidad (art. 4.1.7) en 3 años; permiso a la DOM 180 días antes del vencimiento.
 - [[oguc-anexo-ds-201-1999]] — D.S. 201/1999: hasta el 31-12-2003 los edificios existentes de concurrencia de público (salud, educación) debían cumplir el art. 4.1.7 (accesibilidad); permiso antes del 31-12-2002; multas de 10 y 20 UTM.
 
+### Interpretado por
+- [[ddu-373]] — Aplicación de los artículos 6.1.8. y 4.1.7. de la Ordenanza General de Urbanismo y Construcciones (OGUC).
+- [[ddu-395]] — Art. 4.1.7. Numeral 1 de OGUC. Complementa Circular Ord. N°167 DDU 351 del 08.05.2017.
+- [[ddu-402]] — Artículo 4.1.7. Ordenanza General de Urbanismo y Construcciones (OGUC). Rampas de acceso en edificios. Complementa Circular Ord. N°167 DDU 351 de fecha 08.05.2017.
+
 ### Es fundamento de
 - [[doc-plano-memoria-accesibilidad]] — Plano que grafica la ruta accesible, rampas y recintos, y memoria del arquitecto que demuestra el cumplimiento de accesibilidad universal; para los edificios del art. 4.1.7 OGUC. GENERADO, no es texto oficial.
 
