@@ -59,6 +59,7 @@ Las obras a las que se refiere el numeral 3. son aquellas consignadas en el art�
 ## Referenciado por
 
 ### Citado por
+- [[ddu-528]] — Circular DDU 528
 - [[oguc-3.1.1]] — Requieren permiso de la DOM la subdivisión, la división afecta, el loteo, la urbanización de predios afectos a utilidad pública en copropiedad y la urbanización voluntaria. Las obras en espacio público (numeral 2 del 2.2.1) no lo requieren.
 
 ### Es fundamento de

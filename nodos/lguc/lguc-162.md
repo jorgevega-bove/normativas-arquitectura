@@ -53,6 +53,7 @@ Sin perjuicio de lo señalado en los incisos anteriores, en las viviendas econó
 ## Referenciado por
 
 ### Citado por
+- [[ddu-527]] — Circular DDU 527
 - [[lguc-59-bis]] — Mientras no se expropie la parte afecta a utilidad pública, no puede aumentarse el volumen existente; se permite reconstruir tras fuerza mayor y una vivienda de hasta dos pisos en lotes sin construcciones; excepciones por el art. 121.
 
 ### Interpretado por

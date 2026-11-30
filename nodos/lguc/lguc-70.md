@@ -27,6 +27,7 @@ La exigencia establecida en el inciso anterior será aplicada proporcionalmente 
 ## Referenciado por
 
 ### Citado por
+- [[ddu-528]] — Circular DDU 528
 - [[def-oguc-aportes-al-espacio-publico]] — Monto equivalente al avalúo fiscal del terreno a ceder, pagado en dinero o en estudios, proyectos y obras, que reemplaza las cesiones del artículo 70 LGUC (artículo 179).
 - [[ley-20898-2]] — Solicitud de regularización de viviendas ante la DOM con declaración, planos, informe profesional y avalúo del SII; la DOM resuelve en 90 días hábiles. Derechos rebajados 75% o 50%; 100% si hay propietario de 65 años o más o discapacidad.
 - [[ley-20958-1]] — Modifica la LGUC: planos de detalle (art. 28 ter) y Título V (arts. 168-186) con mitigaciones viales (informe IMIV, plazo de 60 días), aportes al espacio público en dinero u obras, planes de inversión y aportes reembolsables.

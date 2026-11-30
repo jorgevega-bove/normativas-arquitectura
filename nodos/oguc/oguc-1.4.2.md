@@ -32,6 +32,7 @@ No podrá rechazarse el ingreso de una solicitud, si ésta cuenta con informe fa
 
 ### Interpretado por
 - [[ddu-484]] — Fecha de ingreso de un expediente cuando se realiza por medios electrónicos, Artículos 1.1.3 y 1.4.2. de la Ordenanza General de Urbanismo y Construcciones.
+- [[ddu-528]] — Circular DDU 528
 - [[ddu-esp-98-07]] — Aplicación arts. 1.4.2 y 1.4.9 OGUC
 
 ### Es fundamento de

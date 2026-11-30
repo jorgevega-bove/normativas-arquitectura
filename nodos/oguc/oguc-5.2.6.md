@@ -93,6 +93,7 @@ Tratándose de la recepción definitiva de edificaciones que en todo o en parte 
 - [[ddu-326]] — Aplicación inciso quinto del artículo 5.2.6. de la Ordenanza General de Urbanismo y Construcciones (OGUC).
 - [[ddu-384]] — Aplicación del inciso quinto del artículo 5.2.6. de la Ordenanza General de Urbanismo y Construcciones (OGUC). Complementa Circular Ord. N°527, del 22.12.2016, DDU 326
 - [[ddu-508]] — Instruye respecto al procedimiento de recepción de obras conforme al artículo 5.2.6. de la OGUC y en el marco de la aplicación de la Ley 21.450
+- [[ddu-528]] — Circular DDU 528
 - [[ddu-551]] — Artículos 129, 175 y 179 de la Ley General de Urbanismo y Construcciones. Artículos 2.2.5. Bis B, 2.2.5. Bis E y 5.2.6. de la Ordenanza General de Urbanismo y Construcciones.
 - [[ddu-esp-72-07]] — Artículo 5.2.6. de OGUC., numeral 7. Exigencias de ensayos de hormigones en una obra
 

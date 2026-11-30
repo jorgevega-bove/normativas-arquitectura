@@ -65,6 +65,7 @@ La subsanación de los errores de copia, de referencia, de cálculos numéricos 
 ## Referenciado por
 
 ### Citado por
+- [[ddu-526]] — Circular DDU 526
 - [[lguc-60]] — El plan regulador señala terrenos con riesgo (algunos no edificables ni subdivisibles) y franjas de restricción por infraestructura (aeropuertos, alta tensión, ductos) o actividades peligrosas; si se desafectan, rige la zona adyacente predominante.
 - [[lguc-184-bis]] — Las viviendas de interés público originadas en incentivos o condiciones se singularizan en permisos y recepciones; las pagadas solo con apoyo estatal solo se revenden a beneficiarios, y antes de la prohibición exigen autorización del Serviu.
 - [[oguc-1.4.1]] — Toda construcción, reconstrucción, reparación, alteración, ampliación o demolición, urbana o rural, requiere permiso de la DOM, que lo otorga si cumple IPT, LGUC y OGUC. Aprueba el uso o destino y singulariza viviendas de interés público.

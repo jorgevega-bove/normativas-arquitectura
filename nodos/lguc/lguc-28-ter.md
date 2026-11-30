@@ -33,6 +33,7 @@ c) Antes de su aprobación, se expondrán a la comunidad por un plazo de treinta
 ## Referenciado por
 
 ### Citado por
+- [[ddu-526]] — Circular DDU 526
 - [[ley-20958-1]] — Modifica la LGUC: planos de detalle (art. 28 ter) y Título V (arts. 168-186) con mitigaciones viales (informe IMIV, plazo de 60 días), aportes al espacio público en dinero u obras, planes de inversión y aportes reembolsables.
 
 ### Mencionado en

@@ -59,6 +59,7 @@ En todos los casos señalados en este artículo, el propietario podrá voluntari
 ## Referenciado por
 
 ### Citado por
+- [[ddu-528]] — Circular DDU 528
 - [[oguc-1.4.4]] — La DOM emite el Certificado de Informaciones Previas (CIP) en 7 días (15 sin catastro) con las normas urbanísticas del predio; vale mientras no cambie la normativa. Detalla su contenido y el reclamo ante la Seremi.
 - [[oguc-2.2.1]] — La urbanización solo en área urbana (rural excepcional, art. 55 LGUC) y tiene tres gestiones: obras del propietario en su predio ligadas a la división, obras públicas y urbanización voluntaria. Fija la contribución de pavimentación (Ley 8.946).
 - [[oguc-2.2.4-bis]] — Regula las urbanizaciones voluntarias desvinculadas de la división del suelo, en espacio público o dentro de un predio: requieren aprobación municipal previa y permiso DOM, con requisitos de trazado, conexión, garantía, cesión y plano con memoria.

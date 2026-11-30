@@ -24,6 +24,9 @@ ARTÍCULO TRANSITORIO.- Se entenderán prorrogados por treinta meses adicionales
 <!-- generado:inicio -->
 ## Referenciado por
 
+### Interpretado por
+- [[ddu-533]] — Circular DDU 533
+
 ### Mencionado en
 - [[oguc-transitorios]] — Artículos transitorios de la OGUC: accesibilidad en edificios existentes (D.S. 50/2016), transición EISTU a IMIV (D.S. 12/2021), prórroga de permisos (D.S. 33/2024) y modificación de permisos (D.S. 68/2026).
 - [[tema-permisos-recepcion]] — Qué requiere permiso, tipos de permiso, CIP, anteproyecto, acta de observaciones, derechos, modificación de proyecto (5.1.17, 5.1.18, D.S. 68), caducidad y recepción definitiva. GENERADO, no es texto oficial.

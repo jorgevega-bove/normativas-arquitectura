@@ -70,6 +70,7 @@ La imagen objetivo aprobada en estos términos podrá utilizarse para tramitar l
 ## Referenciado por
 
 ### Citado por
+- [[ddu-526]] — Circular DDU 526
 - [[lguc-28-undecies]] — El Minvu mantiene un Portal Único con un observatorio de precios del suelo (datos del SII), un sistema sobre la elaboración de los IPT y otro sobre el estado de tramitación de permisos. Su incumplimiento es grave falta de probidad.
 - [[lguc-36]] — La Seremi Minvu elabora el anteproyecto de plan intercomunal o metropolitano con imagen objetivo, informe ambiental y consulta pública; las municipalidades opinan en 30 días (silencio es aprobación) y luego pasa al gobierno regional.
 - [[lguc-43]] — El municipio elabora el anteproyecto de plan comunal; opinan el gobierno regional (30 días) y la Seremi (20 días hábiles); luego audiencias (máx. 60 días), exposición de 30 días mínimo y aprobación del concejo en 60 días (silencio aprueba).

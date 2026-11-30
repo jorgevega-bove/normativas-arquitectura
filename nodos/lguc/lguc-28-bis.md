@@ -27,6 +27,9 @@ Con el mérito de todos estos antecedentes, y un informe que justifique la propu
 <!-- generado:inicio -->
 ## Referenciado por
 
+### Citado por
+- [[ddu-526]] — Circular DDU 526
+
 ### Mencionado en
 - [[lguc-titulo-2-cap-2-parrafo-preliminar]] — Ámbitos de competencia y medidas de transparencia en la planificación urbana: artículos 28 a 28 undecies.
 <!-- generado:fin -->

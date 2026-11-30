@@ -31,6 +31,7 @@ Una obra se entenderá iniciada una vez realizados los trazados y comenzadas las
 
 ### Interpretado por
 - [[ddu-195]] — Aplicación artículo 1.4.17. de la OGUC
+- [[ddu-533]] — Circular DDU 533
 
 ### Es fundamento de
 - [[doc-permiso-edificacion]] — Resolución de la DOM que autoriza la obra, entregada como cartón identificatorio, boleta y legajo de antecedentes timbrado dentro de 3 días hábiles desde el pago; su fotocopia se pide para modificar el proyecto. GENERADO, no es texto oficial.

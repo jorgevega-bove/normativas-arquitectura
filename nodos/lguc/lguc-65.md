@@ -35,6 +35,7 @@ El proceso de transferencia de los terrenos estará sujeto a que el propietario 
 ## Referenciado por
 
 ### Citado por
+- [[ddu-528]] — Circular DDU 528
 - [[lguc-134]] — Para urbanizar un terreno el propietario ejecuta a su costa pavimentos, plantaciones, instalaciones sanitarias y energéticas, aguas lluvias y obras de defensa; la OGUC fija estándares de obras fuera del predio y casos de urbanizaciones especiales.
 - [[lguc-135]] — Al recibir el DOM las obras de urbanización o edificación, calles, áreas verdes y espacios públicos pasan al dominio nacional de uso público, y los terrenos cedidos para equipamiento al dominio municipal, inscritos en el CBR.
 - [[oguc-1.4.4]] — La DOM emite el Certificado de Informaciones Previas (CIP) en 7 días (15 sin catastro) con las normas urbanísticas del predio; vale mientras no cambie la normativa. Detalla su contenido y el reclamo ante la Seremi.

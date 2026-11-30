@@ -27,6 +27,7 @@ Los propietarios de terrenos afectos a declaratoria de utilidad pública podrán
 ## Referenciado por
 
 ### Citado por
+- [[ddu-526]] — Circular DDU 526
 - [[ley-20958-transitorio-2]] — Si no hay plan comunal de inversiones al exigirse los aportes, el municipio cobra pero solo puede usar hasta un tercio en elaborar el plan; tras otros dos años puede pagar expropiaciones o usar el plan intercomunal.
 - [[lguc-51]] — Los trazados del plan comunal se materializan por expropiación, compra por licitación o directa (precio máximo la tasación de la DOM) o cesión de terrenos al urbanizar.
 - [[lguc-86]] — Mientras no se expropie, la parte de un inmueble declarada de utilidad pública está exenta de contribuciones; se acredita ante el SII con certificado de informaciones previas.
@@ -40,6 +41,7 @@ Los propietarios de terrenos afectos a declaratoria de utilidad pública podrán
 
 ### Interpretado por
 - [[ddu-283]] — Ley N°20.791 publicada en el D.O. del 29 de octubre de 2014. Aplicación artículo 28 Bis e inciso segundo artículo 59 LGUC en relación con planos de detalles.
+- [[ddu-527]] — Circular DDU 527
 
 ### Es fundamento de
 - [[form-5.2]] — Formato oficial del Certificado de Informaciones Previas que emite y firma el Director de Obras; lo llena la DOM, no el solicitante. Trae número, IPT, normas urbanísticas, líneas oficiales, utilidad pública y urbanización del predio. GENERADO, no es texto oficial.

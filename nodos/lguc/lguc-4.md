@@ -50,7 +50,13 @@ Las interpretaciones emitidas por la División de Desarrollo Urbano y las Secret
 - [[ddu-456]] — Circular DDU 456
 - [[ddu-497]] — Circular DDU 497
 - [[ddu-518]] — Circular DDU 518
+- [[ddu-526]] — Circular DDU 526
+- [[ddu-527]] — Circular DDU 527
+- [[ddu-528]] — Circular DDU 528
+- [[ddu-531]] — Circular DDU 531
 - [[ddu-532]] — Circular DDU 532
+- [[ddu-533]] — Circular DDU 533
+- [[ddu-537]] — Circular DDU 537
 - [[ddu-553]] — Sobre condominios de densificación predial de hasta 4 viviendas (art. 6.2.9 OGUC) en zonas de catástrofe: se ejecutan con declaración jurada de inicio de obras, no permiso de edificación. Modifica DDU 534.
 - [[ddu-esp-01-07]] — Circular DDU-Específica N° 01/2007
 - [[ddu-esp-03-08]] — El beneficio de fusión predial del art. 63 LGUC (+30% de coeficiente de constructibilidad) no permite aumentar la densidad máxima fijada por el plan regulador; esta solo se aumenta por las vías que la circular indica.

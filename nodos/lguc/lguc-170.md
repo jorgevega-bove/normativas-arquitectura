@@ -34,6 +34,7 @@ La estimación de los flujos vehiculares y peatonales inducidos por el proyecto,
 ## Referenciado por
 
 ### Citado por
+- [[ddu-528]] — Circular DDU 528
 - [[def-oguc-mitigaciones-directas]] — Medidas u obras que, según el artículo 170 de la LGUC, deben ejecutar proyectos con crecimiento urbano por extensión o densificación que impacten la movilidad local, definidas en el IMIV.
 - [[ley-20958-1]] — Modifica la LGUC: planos de detalle (art. 28 ter) y Título V (arts. 168-186) con mitigaciones viales (informe IMIV, plazo de 60 días), aportes al espacio público en dinero u obras, planes de inversión y aportes reembolsables.
 - [[lguc-119-bis]] — Permite ejecutar ciertas obras con declaración jurada de inicio de obras firmada por arquitecto, archivada por la DOM con comprobante, sin permiso; la OGUC fija qué obras; cambios menores se informan al término.

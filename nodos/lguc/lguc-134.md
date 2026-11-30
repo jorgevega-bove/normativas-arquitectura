@@ -49,6 +49,7 @@ Asimismo, la Ordenanza General de Urbanismo y Construcciones establecerá las si
 
 ### Interpretado por
 - [[ddu-241]] — Artículo 134 de la LGUC, respecto de obligación de ejecutar obras de urbanización para ciclovías
+- [[ddu-528]] — Circular DDU 528
 
 ### Es fundamento de
 - [[doc-proyectos-urbanizacion]] — Planos y especificaciones de las obras de urbanización firmados por los profesionales competentes: agua potable, alcantarillado, aguas lluvias y grises, electricidad, alumbrado, gas, pavimentación, plantaciones y ornato y defensas del terreno, aprobados por cada servicio; se exigen en loteos y divisiones afectas (art. 3.1.5) y en la urbanización de predios afectos en copropiedad y urbanizaciones voluntarias (art. 3.1.6). GENERADO, no es texto oficial.

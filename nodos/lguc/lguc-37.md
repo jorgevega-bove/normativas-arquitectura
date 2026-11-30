@@ -23,6 +23,9 @@ relaciones:
 <!-- generado:inicio -->
 ## Referenciado por
 
+### Citado por
+- [[ddu-526]] — Circular DDU 526
+
 ### Mencionado en
 - [[lguc-titulo-2-cap-2-parrafo-3]] — Planificación urbana intercomunal: artículos 34 a 40 (incluido el 37 bis).
 <!-- generado:fin -->

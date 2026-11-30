@@ -26,6 +26,9 @@ Contra las resoluciones del Alcalde que ordenaren la demolición de obras ejecut
 <!-- generado:inicio -->
 ## Referenciado por
 
+### Citado por
+- [[ddu-533]] — Circular DDU 533
+
 ### Es fundamento de
 - [[tramite-permiso-alteracion-reparacion-reconstruccion]] — Permiso del art. 5.1.4 N° 3 OGUC para alterar (incluye restauración, rehabilitación y remodelación), reparar o reconstruir un edificio existente: antecedentes de las partes que cambian, derechos del 1 %, y regla clave desde el 25-04-2026: fuera de inmuebles o áreas de protección patrimonial estas obras deben ir por declaración jurada, no por permiso. GENERADO, no es texto oficial.
 - [[tramite-permiso-edificacion-obra-nueva]] — Cómo obtener de la DOM el permiso para construir un edificio nuevo: documentos (art. 5.1.6 OGUC), plazos (art. 118 LGUC), derechos (1,5 % del presupuesto), revisor independiente, anteproyecto opcional y casos en que se usa declaración jurada en vez de permiso. GENERADO, no es texto oficial.

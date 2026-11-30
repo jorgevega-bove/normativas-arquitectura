@@ -29,6 +29,7 @@ c) Predictibilidad: las mitigaciones y aportes se calcularán según métodos ob
 ## Referenciado por
 
 ### Citado por
+- [[ddu-528]] — Circular DDU 528
 - [[ley-20958-1]] — Modifica la LGUC: planos de detalle (art. 28 ter) y Título V (arts. 168-186) con mitigaciones viales (informe IMIV, plazo de 60 días), aportes al espacio público en dinero u obras, planes de inversión y aportes reembolsables.
 - [[oguc-articulo-primero]] — Decreto 47 de 1992 del MINVU, que fija el nuevo texto de la Ordenanza General de Urbanismo y Construcciones y reemplaza la Ordenanza General de Construcciones y Urbanización.
 

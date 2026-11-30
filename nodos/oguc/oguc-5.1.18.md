@@ -33,7 +33,7 @@ En el mismo período señalado en el inciso anterior, el propietario podrá modi
 ### Interpretado por
 - [[ddu-291]] — Aplicación del artículo 5.1.18. de la OGUC, cuando un proyecto tiene la calidad de conjunto armónico.
 - [[ddu-328]] — Aplicación inciso segundo artículo 5.1.18. de la OGUC.
-- [[ddu-531]] — Artículos 5.1.17. y 5.1.18. de la Ordenanza General de Urbanismo y Construcciones. Modificación de proyecto. Complementa circular Ord. Nº 0535 de fecha 26 de diciembre de 2016. (DDU 328)
+- [[ddu-531]] — Circular DDU 531
 - [[ddu-esp-17-07]] — Aplicación artículo 5.1.18. de la OGUC
 - [[ddu-esp-21-07]] — Aplicación artículos 5.1.17. y 5.1.18. de la OGUC.
 

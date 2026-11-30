@@ -23,6 +23,7 @@ relaciones:
 ## Referenciado por
 
 ### Citado por
+- [[ddu-526]] — Circular DDU 526
 - [[lguc-116-bis-d]] — Zonas afectadas por catástrofe: la OGUC puede fijar procedimientos simplificados de permiso y recepción; la SEREMI puede otorgarlos si la DOM no responde u obra a más de 30 km; vigencia de 2 años.
 - [[oguc-6.1.12]] — Define como proyectos Serviu del art. 50 LGUC los dirigidos a la marginalidad habitacional, y su procedimiento para modificar planes reguladores: solicitud a la Seremi, consulta al municipio (30 días), decreto supremo del Minvu y Diario Oficial.
 

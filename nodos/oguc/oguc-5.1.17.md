@@ -76,7 +76,7 @@ Una vez aprobados y para todos los efectos legales, los nuevos antecedentes reem
 - [[oguc-anexo-ds-68-2026]] — Permisos de edificación sin recepción definitiva pueden acogerse al D.S. 68/2026 mediante modificación de proyecto con aumento de hasta 20% de superficie, sin nuevos destinos, dentro de 2 años.
 
 ### Interpretado por
-- [[ddu-531]] — Artículos 5.1.17. y 5.1.18. de la Ordenanza General de Urbanismo y Construcciones. Modificación de proyecto. Complementa circular Ord. Nº 0535 de fecha 26 de diciembre de 2016. (DDU 328)
+- [[ddu-531]] — Circular DDU 531
 - [[ddu-esp-21-07]] — Aplicación artículos 5.1.17. y 5.1.18. de la OGUC.
 - [[ddu-esp-35-09]] — Aplicación de los artículos 5.1.17., 5.2.2. y 5.2.8. de la OGUC, en relación a los procedimientos a seguir para aprobar una modificación de proyecto cuando una obra ha sido aprobada como "obra gruesa habitable"
 - [[ddu-esp-91-07]] — Aplicación artículos 5.1.17, 5.1.20. OGUC, Modificación de proyecto aprobado y cambio de profesional responsable, para obras menores

@@ -42,6 +42,7 @@ Si vencidos los plazos señalados en los incisos precedentes no se pide la recep
 ## Referenciado por
 
 ### Citado por
+- [[ddu-528]] — Circular DDU 528
 - [[ley-20958-1]] — Modifica la LGUC: planos de detalle (art. 28 ter) y Título V (arts. 168-186) con mitigaciones viales (informe IMIV, plazo de 60 días), aportes al espacio público en dinero u obras, planes de inversión y aportes reembolsables.
 - [[ley-20958-2]] — Incorpora a la ley 18.696 el registro de consultores de informes de mitigación de impacto vial: requisitos, inhabilidades, infracciones, multas de 10 a 100 UTM, procedimiento sancionatorio de la Seremi y prescripción.
 - [[lguc-171]] — Los proyectos se registran en un sistema electrónico y la Seremi de Transportes indica si requieren informe de mitigación; el reglamento fija categorías e informes conjuntos. Sin las obras del plan de inversiones no hay recepción.

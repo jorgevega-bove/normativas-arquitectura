@@ -50,7 +50,7 @@ Las áreas verdes públicas o privadas señaladas como tales en los Instrumentos
 ### Interpretado por
 - [[ddu-419]] — Artículos 116° de Ley General de Urbanismo y Construcciones y Artículos 2.1.30. y 2.1.31. de Ordenanza General de Urbanismo y Construcciones
 - [[ddu-423]] — Artículo 2.1.31. de la Ordenanza General de Urbanismo y Construcciones
-- [[ddu-527]] — Artículos 59, 59 bis, y 121 de la LGUC, y artículo 2.1.31. de la OGUC. Terrenos declarados de utilidad pública para parque comunal o intercomunal. Deja sin efecto circular Ord. Nº 0027 de fecha 23 de enero de 2020, DDU…
+- [[ddu-527]] — Circular DDU 527
 
 ### Es fundamento de
 - [[form-5.1.2.1.2]] — Declaración jurada de inicio para edificaciones complementarias al área verde (sombreaderos, pérgolas, servicios higiénicos, pañoles), con cumplimiento de normas urbanísticas y cálculo de derechos. GENERADO, no es texto oficial.

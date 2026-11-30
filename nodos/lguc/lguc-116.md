@@ -70,6 +70,7 @@ La Dirección de Obras Municipales deberá exhibir, en el acceso principal a sus
 ## Referenciado por
 
 ### Citado por
+- [[ddu-527]] — Circular DDU 527
 - [[ddu-esp-03-14]] — Circular DDU-Específica N° 03/2014
 - [[lguc-62]] — Los usos no conformes con el plan quedan congelados: no puede aumentarse el volumen construido, salvo para mitigar impactos, mejorar arquitectura o ampliar cárceles hasta 50%. Industrias mal ubicadas deben trasladarse, con plazo mínimo de un año.
 - [[lguc-118-bis]] — Regula el reclamo ante la SEREMI contra resoluciones de la DOM: plazo de 30 días, contenido del escrito, admisibilidad y plazo de 40 días hábiles para resolver; permite también reposición ante la DOM.

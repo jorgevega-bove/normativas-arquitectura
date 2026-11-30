@@ -71,6 +71,7 @@ Tratándose de la recepción definitiva de proyectos de loteo o de proyectos de 
 ## Referenciado por
 
 ### Citado por
+- [[ddu-528]] — Circular DDU 528
 - [[oguc-3.4.1-bis]] — Si la recepción incluye terrenos cedidos para equipamiento (art. 70 LGUC), se exige certificado del Conservador de Bienes Raíces sin gravámenes y certificados de SII y servicios básicos sin deudas.
 - [[oguc-5.2.5]] — Recepción definitiva total o parcial: la pide el propietario; con revisor independiente la DOM revisa solo lo urbanístico (obligatorio en edificios de uso público); deben acompañarse los certificados del art. 5.2.6.
 

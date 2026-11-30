@@ -48,6 +48,7 @@ La Ordenanza General contemplará normas relativas a los "conjuntos armónicos d
 ## Referenciado por
 
 ### Citado por
+- [[ddu-526]] — Circular DDU 526
 - [[ley-20958-1]] — Modifica la LGUC: planos de detalle (art. 28 ter) y Título V (arts. 168-186) con mitigaciones viales (informe IMIV, plazo de 60 días), aportes al espacio público en dinero u obras, planes de inversión y aportes reembolsables.
 - [[lguc-27-ter]] — El proceso de un IPT parte con acto de inicio y tiene tres etapas (preparación, diseño, aprobación). Termina automáticamente a los 3 años sin acuerdo para consulta pública; prórroga única de hasta la mitad, pedida 30 días antes.
 - [[lguc-28-ter]] — Los planos de detalle también fijan diseño de espacios públicos, límites de zonas, agrupamiento y arquitectura en sectores con monumentos, conservación histórica o estilo exigido. Exigen audiencias y exposición de 30 días.

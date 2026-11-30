@@ -85,6 +85,7 @@ Para efectos de solicitar la autorización previa de la municipalidad, el intere
 
 ### Interpretado por
 - [[ddu-435]] — Pertinencia de exigir condiciones especiales de accesibilidad en las autorizaciones a que alude el artículo 55 de la LGUC y aplicación del artículo 2.2.4. bis de la OGUC.
+- [[ddu-528]] — Circular DDU 528
 
 ### Es fundamento de
 - [[doc-autorizacion-municipal-urbanizacion-voluntaria]] — Aprobación previa de la municipalidad que exigen el art. 65 letra d) y el art. 70 LGUC para las urbanizaciones voluntarias desvinculadas de la división del suelo (art. 2.2.4 Bis OGUC) y para urbanizar y ceder más de lo obligatorio en loteos, divisiones afectas y copropiedad afecta (art. 2.2.4 inciso final); se pide con plano de perfil y memoria explicativa y se presenta luego a la DOM (arts. 3.1.4 N° 8 y 3.1.6 N° 3). GENERADO, no es texto oficial.

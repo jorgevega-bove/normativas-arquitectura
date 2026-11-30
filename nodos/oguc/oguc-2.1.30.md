@@ -61,6 +61,7 @@ En caso de edificaciones que ocupen íntegramente el porcentaje señalado, la su
 - [[ddu-383]] — Aplicación del artículo 2.1.30. de la Ordenanza General de Urbanismo y Construcciones (OGUC), respecto de construcciones en plazas, parques y áreas verdes públicas.
 - [[ddu-419]] — Artículos 116° de Ley General de Urbanismo y Construcciones y Artículos 2.1.30. y 2.1.31. de Ordenanza General de Urbanismo y Construcciones
 - [[ddu-512]] — Artículo 2.1.30. de la Ordenanza General de Urbanismo y Construcciones.
+- [[ddu-527]] — Circular DDU 527
 
 ### Es fundamento de
 - [[form-5.1.2.1.2]] — Declaración jurada de inicio para edificaciones complementarias al área verde (sombreaderos, pérgolas, servicios higiénicos, pañoles), con cumplimiento de normas urbanísticas y cálculo de derechos. GENERADO, no es texto oficial.

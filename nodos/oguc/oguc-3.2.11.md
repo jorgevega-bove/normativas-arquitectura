@@ -34,6 +34,7 @@ En ambos casos, será necesaria la presentación de un proyecto que señale las 
 - [[oguc-5.1.2]] — Lista las obras que no requieren permiso: no estructurales interiores o de fachada, cierros, mantención, piscinas a más de 1,5 m del deslinde, antenas, paneles solares, jardinería; algunas exigen archivar expediente.
 
 ### Interpretado por
+- [[ddu-528]] — Circular DDU 528
 - [[ddu-esp-55-09]] — Aplicación artículos 2.2.4. y 3.2.11. de la OGUC, obligación de ejecutar plantaciones y obras de ornato como parte de las obligaciones del urbanizador
 
 ### Es fundamento de

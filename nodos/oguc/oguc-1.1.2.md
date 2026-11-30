@@ -940,6 +940,8 @@ Las definiciones de los vocablos contenidos en este artículo prevalecerán sobr
 - [[ddu-354]] — Circular DDU 354
 - [[ddu-456]] — Circular DDU 456
 - [[ddu-497]] — Circular DDU 497
+- [[ddu-527]] — Circular DDU 527
+- [[ddu-528]] — Circular DDU 528
 - [[ddu-esp-03-08]] — El beneficio de fusión predial del art. 63 LGUC (+30% de coeficiente de constructibilidad) no permite aumentar la densidad máxima fijada por el plan regulador; esta solo se aumenta por las vías que la circular indica.
 - [[ddu-esp-03-14]] — Circular DDU-Específica N° 03/2014
 - [[ddu-esp-13-09]] — Circular DDU-Específica N° 13/2009

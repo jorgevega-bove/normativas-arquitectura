@@ -56,6 +56,7 @@ En caso de loteos que cuenten con recepciones parciales de las obras de urbaniza
 ## Referenciado por
 
 ### Citado por
+- [[ddu-531]] — Circular DDU 531
 - [[oguc-1.2.5]] — Los revisores independientes responden subsidiariamente con el proyectista si su informe favorable acompaña la solicitud. No pueden actuar donde tengan otro rol (salvo vivienda única) y en recepciones informan la conformidad con el proyecto.
 - [[oguc-1.4.16]] — Las modificaciones al proyecto después del permiso se tramitan según arts. 3.1.9 y 5.1.17. En edificios de uso público exigen informe favorable de revisor independiente y de revisor de cálculo estructural.
 - [[oguc-7.2.5]] — Modificación de permisos de reconstrucción antes de la recepción: remite a los arts. 5.1.17, 3.1.9 y 1.6.8; solo dentro del plazo de 2 años, y vencido éste, hasta 5% más de superficie y 20% de lotes con las mismas normas.

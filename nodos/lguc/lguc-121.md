@@ -33,6 +33,7 @@ En caso de incumplimiento del interesado, la Municipalidad podrá desalojar el e
 - [[lguc-148]] — El alcalde, a petición del DOM, puede ordenar demoler a costa del propietario obras disconformes con la ley o OGUC, fuera de la línea de cierro o en bien nacional de uso público, insalubres, ruinosas, o provisorias no demolidas a tiempo.
 
 ### Interpretado por
+- [[ddu-527]] — Circular DDU 527
 - [[ddu-esp-33-07]] — Aplicación artículos 121 LGUC y 2.2.4. N°2 de la OGUC. Construcción en terrenos afectos a declaratoria de utilidad pública por el instrumento de planificación territorial, que se acojan a la Ley N°19.537.
 
 ### Mencionado en

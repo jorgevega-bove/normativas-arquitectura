@@ -34,6 +34,7 @@ Terminadas las consultas anteriores, la secretaría regional ministerial de Vivi
 ## Referenciado por
 
 ### Citado por
+- [[ddu-526]] — Circular DDU 526
 - [[lguc-27-ter]] — El proceso de un IPT parte con acto de inicio y tiene tres etapas (preparación, diseño, aprobación). Termina automáticamente a los 3 años sin acuerdo para consulta pública; prórroga única de hasta la mitad, pedida 30 días antes.
 - [[lguc-60-bis]] — El plan regulador debe señalar inmuebles y zonas de conservación histórica (no se demuelen ni refaccionan sin autorización de la SEREMI) e incluir los humedales urbanos como áreas de protección de valor natural.
 - [[oguc-2.1.6]] — Municipios, gobiernos regionales y servicios informan a la Seremi nueve hitos de elaboración y aprobación de planes reguladores (inicio, imagen objetivo, acuerdo, consulta, aprobación, promulgación, publicación), por lo general en 15 días.

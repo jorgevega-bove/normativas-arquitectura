@@ -48,6 +48,13 @@ La infracción de los deberes señalados en el inciso anterior será considerada
 - [[oguc-2.1.11]] — Tramitación del PRC: imagen objetivo, anteproyecto con informe ambiental, participación (exposición 30 días), concejo en 60 días, informe Seremi en 60 días y aprobación del Gobierno Regional; promulga alcalde o gobernador. Rige para modificaciones.
 - [[oguc-7.1.6]] — El decreto supremo que aprueba planes o modificaciones por catástrofe se publica en el Diario Oficial con la ordenanza y los documentos se archivan en varios organismos; si cambia el límite urbano se informa al SII en 5 días.
 
+### Interpretado por
+- [[ddu-526]] — Circular DDU 526
+
+### Ilustrado por
+- [[ddu-526-fig-1]] — Circular DDU 526, Estructura general de un IPT
+- [[ddu-526-fig-2]] — Circular DDU 526, Rótulos literales: FECHA INICIO VIGENCIA · EN DESARROLLO · IPT en proceso de diseño y tramitación, sin haber alcanzado su aprobación final y entrada en vigencia. · VIGENTE · IPT formalmente aprobado y publicado, siendo legalmente exigible en los permisos de construcción y otras decisiones de carácter territorial. · DEROGADO · IPT o modificación dejados sin efecto, ya sea por una modificación que entró en vigencia y que los reemplaza, o por otro acto que declara su nulidad. · DESISTIDO · IPT cuyo proceso de diseño y/o tramitación fue interrumpido, sin haber alcanzado su entrada en vigencia.
+
 ### Mencionado en
 - [[lguc-titulo-2-cap-2-parrafo-preliminar]] — Ámbitos de competencia y medidas de transparencia en la planificación urbana: artículos 28 a 28 undecies.
 <!-- generado:fin -->

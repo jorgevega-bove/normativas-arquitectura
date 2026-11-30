@@ -29,6 +29,7 @@ Tratándose de normas técnicas de instalaciones o de urbanización, deberán se
 ## Referenciado por
 
 ### Citado por
+- [[ddu-531]] — Circular DDU 531
 - [[oguc-5.9.3]] — Las instalaciones interiores de gas deben cumplir la normativa y se acreditan ante la DOM al pedir la recepción definitiva, con la declaración inscrita y acusada por la SEC.
 
 ### Interpretado por

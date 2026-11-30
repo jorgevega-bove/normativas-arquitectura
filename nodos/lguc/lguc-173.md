@@ -29,6 +29,7 @@ Las garantías caucionarán la correcta ejecución de las medidas de mitigación
 ## Referenciado por
 
 ### Citado por
+- [[ddu-528]] — Circular DDU 528
 - [[ley-20958-1]] — Modifica la LGUC: planos de detalle (art. 28 ter) y Título V (arts. 168-186) con mitigaciones viales (informe IMIV, plazo de 60 días), aportes al espacio público en dinero u obras, planes de inversión y aportes reembolsables.
 - [[ley-20958-3]] — Modifica la ley orgánica de Municipalidades: el municipio elabora y ejecuta el plan de inversiones en movilidad, recauda los aportes en cuenta especial, se pronuncia sobre informes viales y rinde cuenta de ellos.
 - [[lguc-179]] — Los aportes en dinero se pagan antes de la recepción municipal; alternativamente pueden materializarse en estudios, proyectos u obras del plan de inversiones, con presupuesto aprobado por el municipio, ejecutados antes de la recepción.
