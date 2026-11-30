@@ -14,8 +14,8 @@ modificaciones:
 - Modificado por D.S. 10 - D.O. 23.05.09, reemplaza párrafo; por D.S. 21 – D.O. 24.11.17, reemplaza expresión.
 - Modificado por D.S. 217 - D.O. 20.02.02, reemplaza letra a).
 - Modificado por D.S. 75 - D.O. 25.06.01, reemplaza artículo.
-resumen: "Casos en que el propietario debe urbanizar: loteos, copropiedad con predio afecto a utilidad pública y subdivisiones afectas. Regula cesiones gratuitas, recepciones parciales, loteos con construcción simultánea y el trámite en el CIP."
-palabras_clave: ["loteo", "urbanizar", "cesiones gratuitas", "construcción simultánea", "recepción de obras de urbanización", "certificado de informaciones previas", "CIP", "utilidad pública", "condominio", "DOM"]
+resumen: "Obligación de urbanizar: en loteos (pavimentos, redes, cesiones del art. 70), en copropiedad con predio afecto a utilidad pública y en subdivisiones afectas (cesión máx. 30%). Rige también loteo con construcción simultánea."
+palabras_clave: ["obras de urbanización", "loteo", "subdivisión afecta", "utilidad pública", "cesiones gratuitas", "copropiedad inmobiliaria", "30%", "recepción parcial", "construcción simultánea", "pavimento"]
 relaciones:
   cita: [oguc-2.2.5, oguc-3.3.1, oguc-3.4.3, oguc-5.2.5]
   cita_externa: []

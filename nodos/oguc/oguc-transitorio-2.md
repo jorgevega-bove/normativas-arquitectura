@@ -9,8 +9,8 @@ version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: 548-550
 modificaciones:
 - Disposición Transitoria agregada a esta Ordenanza por el numeral 2 del Artículo 1° del D.S. 12 – D.O. 14.09.2021.
-resumen: "Transitorio D.S. 12/2021: el EISTU como antecedente del permiso rige hasta la entrada en vigencia del SEIM; fija transición de solicitudes pendientes ante SEREMITT y DOM hacia el IMIV."
-palabras_clave: ["EISTU", "SEIM", "IMIV", "impacto vial", "SEREMITT", "transición", "estudio de transporte", "mitigación vial", "DS 30 2017"]
+resumen: "Transitorio D.S. 12/2021: el EISTU como antecedente del permiso rige hasta que entre en vigencia el SEIM; regula la transición de solicitudes pendientes ante Seremitt y DOM hacia el IMIV."
+palabras_clave: ["EISTU", "estudio de impacto sobre el transporte urbano", "SEIM", "IMIV", "transitorio", "Seremitt", "permiso en trámite", "10 años", "mitigación vial"]
 relaciones:
   cita: [oguc-1.4.9]
   cita_externa: []

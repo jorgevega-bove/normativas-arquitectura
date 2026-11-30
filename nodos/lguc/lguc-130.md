@@ -13,8 +13,8 @@ modificaciones:
 - Agrega numeral 12 por número 18) del artículo 1 de la Ley N°21.718 – D.O. 29.11.24. (vigente desde el 14.01.25)
 - Inciso intercalado por letra b) del numeral 7) del artículo segundo de la Ley N°20.703 – D.O. 05.11.13.
 - Inciso agregado por el artículo 67 del D.L. Nº 3.063 - D.O. 29.12.79.
-resumen: "Fija la tabla de derechos municipales: 2% del avalúo fiscal en subdivisiones y loteos, 1,5% del presupuesto en obra nueva y ampliación, 1% en reparaciones, reconstrucción y obras menores, 0,75% modificaciones, 0,5% demoliciones, y otros casos."
-palabras_clave: ["derechos municipales", "tarifa del permiso", "1,5% del presupuesto", "obra nueva", "ampliación", "demolición", "subdivisión", "torre de antenas", "modificación de proyecto", "costo del permiso"]
+resumen: "Derechos municipales: 2% del avalúo fiscal (subdivisión, loteo); 1,5% del presupuesto (obra nueva, ampliación); 1% (obras menores, reparación, reconstrucción); 0,75% (modificación); 0,5% (demolición); antenas 5%. Aplica a obras fiscales."
+palabras_clave: ["derechos municipales", "tarifa del permiso", "1,5% del presupuesto", "obra nueva", "ampliación", "demolición", "subdivisión", "torre de antenas", "modificación de proyecto", "venta por pisos"]
 relaciones:
   cita: []
   cita_externa: []

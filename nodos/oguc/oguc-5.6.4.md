@@ -8,8 +8,8 @@ vigencia: vigente
 version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: 441-442
 modificaciones: []
-resumen: "Cadenas de hormigón armado a nivel de suelos y techumbre ligadas a pilares: armaduras mínimas, ancho y alto, empalmes de 40 diámetros, distancia máxima de 5 m; dinteles con apoyo mínimo de 0,30 m y hormigón de 255 kg/m3."
-palabras_clave: ["cadenas", "dinteles", "hormigón armado", "albañilería confinada", "armadura", "viga de amarre", "vanos de puertas y ventanas"]
+resumen: "Cadenas de hormigón armado a nivel de suelos y techumbre en albañilería: armaduras mínimas (2,8 a 4,5 cm2), altura de 0,20 o 0,30 m, empalmes de 40 diámetros, separación vertical máx. 5 m; dinteles con apoyo de 0,30 m y 255 kg de cemento por m3."
+palabras_clave: ["cadena de hormigón armado", "albañilería", "dintel", "armadura", "pilares", "piñón", "muro de albañilería", "viga de cadena", "255 kg de cemento", "techumbre"]
 relaciones:
   cita: []
   cita_externa: []

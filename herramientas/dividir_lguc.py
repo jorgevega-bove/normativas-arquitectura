@@ -21,6 +21,11 @@ PAG_TEXTO = 11          # primera página con texto de la ley
 PAG_TRANSITORIOS = 147  # primera página de los artículos transitorios
 SUFIJOS = r'(?:bis|ter|qu[aá]ter|quinquies|sexies|septies|octies|nonies|decies|undecies|duodecies)'
 ROMANOS = {'I': 1, 'II': 2, 'III': 3, 'IV': 4, 'V': 5, 'VI': 6, 'VII': 7, 'VIII': 8, 'IX': 9, 'X': 10}
+# Números de transitorio que ya no corresponden a un nodo y se reservan para no renumerar los
+# siguientes (los ids son correlativos nuestros y otros nodos los citan).
+# 34: era el "Artículo 1°" citado que la Ley 20.772 pone en lugar del art. 1° de la Ley 20.671;
+#     ese texto es parte del art. 1° de la Ley 20.772 (lguc-transitorio-33).
+TRANSITORIOS_RESERVADOS = {34}
 ORDINALES = ['primero', 'segundo', 'tercero', 'cuarto', 'quinto', 'sexto', 'séptimo', 'octavo', 'noveno', 'décimo']
 
 # erratas evidentes del original (se marcan, no se corrigen): fragmento exacto -> mensaje
@@ -281,9 +286,17 @@ def segmentar():
                     m = RE_ART_TXT.match(s)
                     if m:
                         hdr = ('T', 'Artículo ' + m.group(2).lower(), None, m.group(1), m.group(3))
+        if hdr and hdr[0] == 'T' and actual is not None and actual.id.startswith('lguc-transitorio-'):
+            # texto de reemplazo citado: "Reemplázase el artículo 1° de la Ley N°20.671 … por el siguiente:"
+            # seguido de "**Artículo 1°.-** …" (el artículo nuevo es parte del mismo artículo modificatorio)
+            previa = next((x[0] for x in reversed(actual.lineas) if x[0].strip()), '')
+            if re.search(r'\bpor (?:el|los) siguientes?\s*:\s*$', previa):
+                hdr = None
         if hdr:
             if hdr[0] == 'T':
                 n_trans += 1
+                while n_trans in TRANSITORIOS_RESERVADOS:
+                    n_trans += 1
                 n = Nodo(id=f'lguc-transitorio-{n_trans}', tipo='articulo', titulo=f'Artículo transitorio {n_trans}',
                          pag=pag, padre='lguc-transitorios', lineas=[], mods=[], origen=None, clave=None)
                 if grupo_listo:
@@ -292,7 +305,8 @@ def segmentar():
                     n.mods += grupo_listo.mods
                     grupo_listo = None
                 elif n_trans > 1:
-                    n.origen = nodos[f'lguc-transitorio-{n_trans-1}'].origen
+                    previo = next(i for i in reversed(orden) if i.startswith('lguc-transitorio-'))
+                    n.origen = nodos[previo].origen
                 n.sub = hdr[1]
             else:
                 n = Nodo(id=hdr[0], tipo='articulo', titulo=hdr[1], clave=hdr[2], pag=pag, padre=estado['par'] or estado['cap'] or estado['tit'], lineas=[], mods=[])
@@ -535,8 +549,30 @@ def rotulo_bonito(n):
     nombre = re.sub(r'\s+', ' ', ' '.join(n.nombre)).strip(' -.')
     return f'{base} {r}' + (f'. {nombre}' if nombre else '')
 
+# Artículos derogados que no aparecen en la fuente (ni siquiera como "Derogado."): se crean con
+# cuerpo "Derogado." para que las citas no queden rotas (ESQUEMA §4). La nota sale del resumen de
+# modificaciones de la propia LGUC (pág. 1: Ley 19.939 "deroga art. 84 al 87, 89, 91 al 98, 100 al 104").
+DEROGADOS_SIN_TEXTO = {
+    n: dict(despues_de='lguc-99' if n == 100 else f'lguc-{n - 1}', padre='lguc-titulo-2', pag=1,
+            nota='Derogado por la Ley N°19.939 – D.O. 13.02.04 (resumen de modificaciones de la LGUC: '
+                 '«deroga art. 84 al 87, 89, 91 al 98, 100 al 104»). La fuente no trae el artículo.')
+    for n in range(100, 105)
+}
+
+
+def agregar_derogados_sin_texto(nodos, orden):
+    for num, d in DEROGADOS_SIN_TEXTO.items():
+        i = f'lguc-{num}'
+        if i in nodos:
+            continue
+        nodos[i] = Nodo(id=i, tipo='articulo', titulo=f'Artículo {num}', clave=clave_orden(str(num), ''),
+                        pag=d['pag'], padre=d['padre'], lineas=[('Derogado.', d['pag'], True)], mods=[d['nota']])
+        orden.insert(orden.index(d['despues_de']) + 1, i)
+
+
 def generar():
     nodos, orden, avisos = segmentar()
+    agregar_derogados_sin_texto(nodos, orden)
     trans = Nodo(id='lguc-transitorios', tipo='estructura', nivel='transitorios', nombre=[], raw=[], padre='lguc', pag=PAG_TRANSITORIOS, mods=[])
     nodos[trans.id] = trans
     hijos = collections.defaultdict(list)
@@ -663,7 +699,8 @@ def verificar():
         p = SALIDA / f'{i}.md'
         if not p.exists():
             return
-        if i != 'lguc-resumen-modificaciones':
+        # los derogados sin texto en la fuente ("Derogado." agregado por nosotros) no cuentan
+        if i != 'lguc-resumen-modificaciones' and i not in {f'lguc-{n}' for n in DEROGADOS_SIN_TEXTO}:
             secuencia.extend(palabras(texto_literal_nodo(p)))
         meta = yaml.safe_load(p.read_text(encoding='utf-8').split('---\n')[1])
         for h in meta.get('hijos') or []:

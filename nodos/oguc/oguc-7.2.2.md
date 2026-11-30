@@ -9,8 +9,8 @@ version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: 524-526
 modificaciones:
 - Modificado por D.S. 10 – D.O. 23.02.26, reemplaza frase.
-resumen: "Regulariza construcciones sin permiso o sin recepción en zona de catástrofe, dañadas y parte de un plan de reconstrucción: solo normas básicas (uso de suelo, riesgo, habitabilidad, estructura, instalaciones); DOM resuelve en 30 días."
-palabras_clave: ["regularización", "catástrofe", "reconstrucción", "construcción sin permiso", "recepción definitiva", "permiso de reparación", "ley del mono", "derechos municipales", "vivienda social", "planos 1:50"]
+resumen: "Regulariza construcciones sin permiso o sin recepción, dañadas en zona de catástrofe y parte de un plan de reconstrucción: solo normas de uso de suelo, riesgo, habitabilidad, estructura e instalaciones; planos 1:50; la DOM resuelve en 30 días."
+palabras_clave: ["regularización", "catástrofe", "construcción sin recepción", "plan de reconstrucción", "permiso de reparación", "vivienda social", "derechos municipales", "planos 1:50", "antigüedad de la construcción"]
 relaciones:
   cita: [oguc-5.1.7, oguc-5.9.1, oguc-5.9.2, oguc-5.9.3, oguc-5.9.5, lguc-130, lguc-116-bis-d]
   cita_externa: []

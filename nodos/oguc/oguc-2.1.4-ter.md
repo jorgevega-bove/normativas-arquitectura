@@ -9,8 +9,8 @@ version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: 86-87
 modificaciones:
 - Modificado por D.S. 29 – D.O. 14.02.26, agrega nuevo artículo 2.1.4. ter.
-resumen: "Los particulares pueden proponer por escrito a municipios o Seremi Minvu nuevos IPT o modificaciones, con contenido mínimo (identificación, instrumento, descripción y fundamentos); la autoridad debe responder y mencionarlas en la memoria."
-palabras_clave: ["propuesta de particulares", "modificación plan regulador", "solicitud escrita", "art. 28 nonies", "seremi minvu", "municipalidad", "probidad administrativa"]
+resumen: "Los particulares pueden proponer por escrito a municipios o Seremi nuevos IPT o modificaciones, con contenido mínimo (identificación, instrumento, descripción y fundamentos); la autoridad responde fundadamente y la menciona en la memoria."
+palabras_clave: ["propuesta de particulares", "modificación del plan regulador", "solicitud al municipio", "28 nonies", "antecedentes técnicos", "incentivos", "probidad", "límite urbano"]
 relaciones:
   cita: [lguc-28-nonies, lguc-55, lguc-183, lguc-28-octies]
   cita_externa: []

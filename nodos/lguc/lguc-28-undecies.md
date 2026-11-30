@@ -10,8 +10,8 @@ pagina_pdf: 38
 modificaciones:
 - Artículo 5 número 13 de la Ley N°21.807 – D.O. 16.02.26, reemplaza la letra b)
 - Artículo agregado por el número 4. del Artículo primero de la Ley N°21.078 – D.O. 15.02.18.
-resumen: "El MINVU mantiene en un Portal Único de Información un observatorio de precios del suelo, un sistema sobre la elaboración de los instrumentos de planificación y otro sobre la tramitación de permisos en cada municipalidad."
-palabras_clave: ["observatorio del suelo", "precio del suelo", "portal único", "estado de permisos", "tramitación electrónica", "transparencia", "SII"]
+resumen: "El Minvu mantiene un Portal Único con un observatorio de precios del suelo (datos del SII), un sistema sobre la elaboración de los IPT y otro sobre el estado de tramitación de permisos. Su incumplimiento es grave falta de probidad."
+palabras_clave: ["observatorio del suelo", "precio del suelo", "portal único", "estado de permisos", "tramitación electrónica", "transparencia", "SII", "probidad"]
 relaciones:
   cita:
   - lguc-28-septies

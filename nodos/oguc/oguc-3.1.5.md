@@ -15,8 +15,8 @@ modificaciones:
 - Modificado por D.S. 14 – D.O. 22.02.18, agrega numeral 6 (a partir del 18.11.2021, según D.S. 16 – D.O. 18.11.2020).
 - Modificado por D.S. 29 – D.O. 14.02.26, agrega nuevo numeral 7.
 - Modificado por D.S. 112 – D.O. 05.01.93; por D.S. 4 – D.O. 07.03.94; por D.S. 173 – D.O. 12.03.97; por D.S. 14 – D.O. 22.02.18, reemplaza inciso (a partir del 18.11.2021, según D.S. 16 – D.O. 18.11.2020).
-resumen: "Documentos para el permiso de loteo y obras de urbanización: antecedentes del anteproyecto, plano de loteo, proyectos de urbanización, factibilidad sanitaria, memoria, Informe de Mitigación de Impacto Vial y estudio de impacto urbano si corresponde."
-palabras_clave: ["permiso de loteo", "urbanización", "proyectos de urbanización", "factibilidad sanitaria", "agua potable", "alcantarillado", "IMIV", "impacto vial", "estudio de impacto urbano", "telecomunicaciones"]
+resumen: "Antecedentes del permiso de loteo y urbanización: los del anteproyecto, planos de loteo y de urbanización (agua, alcantarillado, electricidad, gas, pavimento), factibilidad sanitaria, memoria, IMIV o certificado y estudio de impacto urbano."
+palabras_clave: ["permiso de loteo", "proyecto de urbanización", "factibilidad sanitaria", "memoria explicativa", "IMIV", "estudio de impacto urbano", "telecomunicaciones", "aguas grises", "expediente de loteo", "urbanización"]
 relaciones:
   cita: [oguc-3.1.4, lguc-183, oguc-2.1.7-bis, ley-19880-64]
   cita_externa: []

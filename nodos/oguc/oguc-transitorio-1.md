@@ -9,8 +9,8 @@ version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: 545-547
 modificaciones:
 - Incorporado por Artículo Segundo de D.S. 50 – D.O. 04.03.16.
-resumen: "Transitorio D.S. 50/2016: edificios anteriores al 14-01-1994 y colectivos de vivienda con permiso pedido hasta 10-02-2010 deben cumplir exigencias mínimas de accesibilidad en alteraciones o ampliaciones (puerta de 0,90 m, rampas de 12%, etc.)."
-palabras_clave: ["accesibilidad universal", "silla de ruedas", "edificios existentes", "rampa", "ancho de puerta 0,90", "ley 20.422", "ley 19.284", "alteración", "ampliación", "patrimonio"]
+resumen: "Transitorio D.S. 50/2016: edificios anteriores al 14-01-1994 y colectivos de vivienda con permiso pedido hasta 10-02-2010 cumplen exigencias mínimas de accesibilidad en alteraciones o ampliaciones (puerta de 0,90 m, rampas 12%, pasillos 1,40 m)."
+palabras_clave: ["accesibilidad", "edificios existentes", "ley 20.422", "ley 19.284", "rampa 12%", "ascensor", "baño para discapacitados", "alteración", "ampliación", "transitorio"]
 relaciones:
   cita: [ley-20422-28, oguc-4.1.11]
   cita_externa: [NCh 440/1, NCh 440/2]

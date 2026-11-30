@@ -8,8 +8,8 @@ vigencia: vigente
 version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: 1-5
 modificaciones: []
-resumen: "Tabla cronológica de los decretos que han modificado o rectificado la OGUC desde el D.S. 47 de 1992 hasta 2026, con fecha de Diario Oficial, vigencia y materia."
-palabras_clave: ["historial de modificaciones", "decretos modificatorios", "rectificaciones", "Diario Oficial", "vigencia", "cronología", "actualizaciones OGUC"]
+resumen: "Tabla cronológica de decretos que han modificado o rectificado la OGUC desde el D.S. 47 de 1992 hasta el D.S. 68 de 2026, con fecha de Diario Oficial, vigencia y materia."
+palabras_clave: ["historial de modificaciones", "decretos", "D.S. 47 de 1992", "actualizaciones de la OGUC", "rectificaciones", "vigencia de modificaciones", "cronología", "D.S. 68"]
 relaciones:
   cita: []
   cita_externa: []

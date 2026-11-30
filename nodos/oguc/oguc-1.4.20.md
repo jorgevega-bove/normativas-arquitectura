@@ -9,8 +9,8 @@ version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: 65-66
 modificaciones:
 - Modificado por D.S. 142 – D.O. 08.10.03, agrega nuevo artículo.
-resumen: "Procedimiento de publicidad (art. 116 bis C LGUC) tras obtener permiso o anteproyecto: aviso a vecinos, letrero de 6 m2, publicaciones en Diario Oficial y diario local, y certificado de no reclamos a 30 días. Hay excepciones para obras menores."
-palabras_clave: ["publicidad del permiso", "letrero de obra", "116 bis C", "aviso a vecinos", "Diario Oficial", "reclamos de vecinos", "certificado sin reclamos", "impugnación"]
+resumen: "Publicidad del permiso (art. 116 bis C LGUC): carta a vecinos, letrero de 6 m2 por 60 días, avisos en Diario Oficial y diario local, y certificado de no reclamos a los 30 días. Se simplifica en edificios de hasta 14 m o menos de 5.000 m2."
+palabras_clave: ["publicidad del permiso", "letrero de obra", "carta certificada a vecinos", "Diario Oficial", "certificado de no reclamos", "116 bis C", "14 metros", "5.000 m2", "reclamos", "vecinos"]
 relaciones:
   cita: [lguc-116-bis-c]
   cita_externa: []

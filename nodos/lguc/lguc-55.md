@@ -12,8 +12,8 @@ modificaciones:
 - Expresión reemplazada por el número 6) del Artículo 2° de la Ley N°21.074 – D.O. 15.02.18.
 - Inciso modificado como aparece en el texto, por los números 2., 3. y 4 del artículo único de la Ley Nº19.859 – D.O. 31.01.03.
 - Incorpora frases por la letra a) y b) del número 1. del artículo único de la Ley N°20.943 – D.O. 19.08.16.
-resumen: "Fuera del límite urbano no se puede abrir calles, subdividir para poblaciones ni construir, salvo obras agrícolas, viviendas del dueño y trabajadores, o conjuntos de vivienda social o de hasta 1.000 UF; otros casos requieren informes de SEREMI y SAG."
-palabras_clave: ["área rural", "subdivisión predial rural", "ley del mono", "DL 3516", "parcelas de agrado", "construcción en zona rural", "1.000 UF", "vivienda social", "SAG", "SEREMI Agricultura", "cambio de uso de suelo"]
+resumen: "Fuera del límite urbano no se puede abrir calles, subdividir para poblaciones ni construir, salvo obras agrícolas, viviendas del dueño y trabajadores, o vivienda social o hasta 1.000 UF con subsidio. Otros casos exigen informe Seremi Minvu y SAG."
+palabras_clave: ["área rural", "subdivisión predial rural", "DL 3516", "parcelas de agrado", "construcción en zona rural", "1.000 UF", "vivienda social", "SAG", "Seremi Agricultura", "cambio de uso de suelo"]
 relaciones:
   cita: []
   cita_externa: []

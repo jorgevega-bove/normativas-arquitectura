@@ -8,8 +8,8 @@ vigencia: vigente
 version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '539'
 modificaciones: []
-resumen: "La SEREMI de Vivienda puede otorgar permisos y recepciones en zonas de catástrofe si la DOM no responde en plazo, hace observaciones improcedentes u obra a más de 30 km de la DOM."
-palabras_clave: ["SEREMI", "permiso", "recepción", "DOM no responde", "silencio", "30 kilómetros", "catástrofe", "plazo"]
+resumen: "La Seremi Minvu puede otorgar permisos y recepciones de zona de catástrofe si la DOM no responde en plazo, hace observaciones improcedentes o la obra está a más de 30 km de la DOM; pide informe a la DOM, que responde en 5 días hábiles."
+palabras_clave: ["Seremi", "catástrofe", "DOM no responde", "30 kilómetros", "permiso alternativo", "recepción definitiva", "observaciones improcedentes", "silencio de la DOM", "reconstrucción"]
 relaciones:
   cita: [oguc-7.2.2, oguc-7.2.3, oguc-7.3.1, oguc-7.3.2, oguc-7.3.3, lguc-118, lguc-130]
   cita_externa: []

@@ -8,8 +8,8 @@ vigencia: vigente
 version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: 448-451
 modificaciones: []
-resumen: "Diafragmas o tabiques de madera: pies derechos a 0,50 m, travesaños a 0,65 m, altura máxima 3 m por piso, diafragmas en dos direcciones a 3,6 m, longitud para sismo y viento y aumento de escuadrías con vientos de 100 a 140 km/h."
-palabras_clave: ["tabiquería de madera", "pies derechos", "diafragmas", "arriostramiento", "viento", "sismo", "muros de madera", "entramado vertical"]
+resumen: "Tabiques estructurales de madera: pies derechos a 0,50 m, travesaños a 0,65 m, altura máx. 3 m por piso, diafragmas en dos direcciones a 3,6 m, longitud por coeficientes sísmico y de viento y escuadrías mínimas por especie y altura."
+palabras_clave: ["diafragma", "tabique de madera", "entramado vertical", "pies derechos", "escuadría", "sismo", "viento 100 km/h", "coeficiente sísmico", "vivienda de madera", "riostras"]
 relaciones:
   cita: []
   cita_externa: []

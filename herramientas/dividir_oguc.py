@@ -1028,8 +1028,10 @@ def extraer_definiciones(u, primer_bloque_idx=1):
             if actual is not None:
                 actual['bloques'].append(b)
             continue
-        m = (DEF_RE.match(b.lineas[0].strip()) or DEF_SIN_APERTURA_RE.match(b.lineas[0].strip())
-             or DEF_LISTA_RE.match(b.lineas[0].strip()))
+        # el término puede ocupar más de una línea ('“Patrón nacional … de Planificación\nTerritorial”:'):
+        # se busca sobre el párrafo completo unido, no solo sobre su primera línea
+        cab = ' '.join(l.strip() for l in b.lineas[:3]).strip()
+        m = (DEF_RE.match(cab) or DEF_SIN_APERTURA_RE.match(cab) or DEF_LISTA_RE.match(cab))
         if b.lineas[0].startswith('Las definiciones de los vocablos'):
             actual = None  # inciso final del artículo: no pertenece a ninguna definición
             continue

@@ -16,8 +16,8 @@ modificaciones:
 - Modificado por D.S. 10 – D.O. 23.02.26, reemplaza frase.
 - 'Modificado por D.S. 68 – D.O. 02.10.2026, numeral 3: agrega frase sobre exención de distanciamientos y rasantes para la vivienda singular.'
 - Modificado por D.S. 10 – D.O. 23.02.26, agrega párrafo final.
-resumen: "Permisos simplificados de nuevas construcciones en zonas de catástrofe: obra nueva o ampliación y loteos de planes de reconstrucción, reconstrucción de edificaciones dañadas y reposición, con normas y antecedentes específicos por tipo."
-palabras_clave: ["catástrofe", "reconstrucción", "reposición", "obra nueva", "permiso de edificación", "condominio de densificación predial", "declaración jurada", "revisor independiente", "derechos municipales", "loteo con construcción simultánea"]
+resumen: "Permisos simplificados de construcciones nuevas en zonas de catástrofe: obra nueva, ampliación y loteos de planes de reconstrucción, reconstrucción de lo dañado y reposición, con normas urbanísticas reducidas y antecedentes específicos por tipo."
+palabras_clave: ["reconstrucción", "reposición", "obra nueva en catástrofe", "loteo", "proyecto tipo", "condominio de densificación", "derechos municipales", "declaración jurada de inicio de obras", "Seremi excepciones", "vivienda social"]
 relaciones:
   cita: [oguc-1.6.3, oguc-6.2.9, oguc-2.1.36, oguc-5.1.7, oguc-5.9.1, oguc-5.9.2, oguc-5.9.3, oguc-5.9.5, oguc-5.9.7, oguc-2.6.2, oguc-2.6.3, oguc-6.1.10, oguc-5.1.25, oguc-3.1.5, lguc-116-bis-d, oguc-5.1.28, lguc-55, oguc-2.2.4-bis, oguc-6.3.3, oguc-6.3.4, lguc-130, lguc-161-bis, lguc-59-bis, oguc-7.2.1]
   cita_externa: []

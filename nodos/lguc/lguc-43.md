@@ -9,8 +9,8 @@ version: LGUC MINVU act. 21-10-2026 (incorpora Ley 21.826, D.O. 24.06.2026)
 pagina_pdf: 44
 modificaciones:
 - Artículo 5 número 20 de la Ley N°21.807 D. O. 16.02.26, sustituye artículo.
-resumen: "El municipio elabora el anteproyecto de plan comunal con imagen objetivo e informe ambiental; opinan el gobierno regional (30 días) y la SEREMI (20 días hábiles); sigue participación ciudadana, exposición de 30 días y aprobación del concejo."
-palabras_clave: ["tramitación PRC", "anteproyecto", "participación ciudadana", "exposición a la comunidad", "concejo municipal", "informe SEREMI", "conjuntos armónicos", "audiencias públicas"]
+resumen: "El municipio elabora el anteproyecto de plan comunal; opinan el gobierno regional (30 días) y la Seremi (20 días hábiles); luego audiencias (máx. 60 días), exposición de 30 días mínimo y aprobación del concejo en 60 días (silencio aprueba)."
+palabras_clave: ["tramitación PRC", "plan regulador comunal", "anteproyecto", "participación ciudadana", "exposición a la comunidad", "concejo municipal", "informe Seremi", "conjuntos armónicos", "audiencias públicas"]
 relaciones:
   cita:
   - lguc-28-octies

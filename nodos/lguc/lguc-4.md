@@ -10,8 +10,8 @@ pagina_pdf: 12
 modificaciones:
 - Reemplaza artículo por el número 1) del Artículo 5 de la Ley N°21.807 - D.O. 16.02.26.
 - Inciso agregado por el número 1) del artículo único de la Ley Nº19.878, D.O. 31.05.03.
-resumen: "La DDU del MINVU interpreta la LGUC y la OGUC y emite circulares; las SEREMI interpretan los instrumentos de planificación territorial por resolución. Las interpretaciones son obligatorias y rigen hacia futuro."
-palabras_clave: ["DDU", "circulares", "interpretación", "SEREMI", "instrumentos de planificación territorial", "criterio vinculante"]
+resumen: "La DDU del Minvu interpreta la LGUC y la OGUC y emite circulares (aviso mensual en el Diario Oficial); las Seremi interpretan los IPT por resolución. Las interpretaciones son obligatorias y rigen solo hacia futuro."
+palabras_clave: ["DDU", "circulares", "interpretación", "Seremi", "instrumentos de planificación territorial", "criterio vinculante", "consulta a la Seremi"]
 relaciones:
   cita: []
   cita_externa:

@@ -159,6 +159,10 @@ def id_articulo(p, slug):
     nombre = re.sub(r"(?i)\s+transitorios?$", "", p["nombre"].strip())
     if not nombre and p["trans"]:
         return f"{slug}-transitorio-unico", "Artículo transitorio"
+    if not slug_txt(nombre):
+        # articulo sin numero en la fuente (BCN lo rotula "Artículo..."; p. ej. el agregado al final del DFL 2)
+        pref = f"{slug}-transitorio-" if p["trans"] else f"{slug}-"
+        return f"{pref}articulo-sin-numero", "Artículo sin número" + (" transitorio" if p["trans"] else "")
     n = None if re.match(r"^\d", nombre) else ordinal_a_numero(nombre.split(" ")[0] if " " not in nombre else nombre)
     if p["trans"]:
         pref = f"{slug}-transitorio-"

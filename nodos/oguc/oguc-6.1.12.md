@@ -11,8 +11,8 @@ modificaciones:
 - Modificado por D.S. 57 – D.O. 06.04.23, reemplaza frase.
 - Modificado por D.S. 23 - D.O. 30.06.09, agrega artículo.
 - Modificado por D.S. 57 – D.O. 06.04.23, agrega inciso final.
-resumen: "Define como proyectos de los SERVIU aquellos que enfrentan la marginalidad habitacional, y fija el procedimiento para que propongan modificar planes reguladores: SEREMI, consulta municipal de 30 días, decreto supremo y publicación."
-palabras_clave: ["SERVIU", "marginalidad habitacional", "modificación plan regulador", "SEREMI MINVU", "decreto supremo", "art. 50 LGUC", "PRC"]
+resumen: "Define como proyectos Serviu del art. 50 LGUC los dirigidos a la marginalidad habitacional, y su procedimiento para modificar planes reguladores: solicitud a la Seremi, consulta al municipio (30 días), decreto supremo del Minvu y Diario Oficial."
+palabras_clave: ["proyectos Serviu", "marginalidad habitacional", "modificación del plan regulador", "artículo 50", "Seremi", "decreto supremo", "sin imagen objetivo", "programas habitacionales", "campamentos"]
 relaciones:
   cita: [lguc-50, lguc-42, lguc-38, lguc-35, lguc-28-octies, lguc-28-septies]
   cita_externa: []

@@ -13,8 +13,8 @@ modificaciones:
 - Modificado por D.S. 29 – D.O. 14.02.26, intercala frase.
 - Modificado por D.S 4 – D.O. 06.02.26, reemplaza expresión.
 - Modificado por D.S. 57 – D.O. 06.04.23, reemplaza artículo.
-resumen: "Procedimiento de elaboración y aprobación del PRC: imagen objetivo, anteproyecto con evaluación ambiental, participación ciudadana, aprobación del Concejo, informe de la Seremi y promulgación. Rige también para sus modificaciones."
-palabras_clave: ["tramitación plan regulador", "PRC", "imagen objetivo", "participación ciudadana", "concejo municipal", "seremi minvu", "promulgación", "modificación plan regulador"]
+resumen: "Tramitación del PRC: imagen objetivo, anteproyecto con informe ambiental, participación (exposición 30 días), concejo en 60 días, informe Seremi en 60 días y aprobación del Gobierno Regional; promulga alcalde o gobernador. Rige para modificaciones."
+palabras_clave: ["tramitación PRC", "plan regulador comunal", "participación ciudadana", "concejo municipal", "informe Seremi", "consejo regional", "decreto alcaldicio", "modificación del plan", "audiencias públicas", "nuevos gravámenes"]
 relaciones:
   cita: [oguc-2.1.5, ley-19300-7-bis, oguc-2.1.10, lguc-28-octies, lguc-59, lguc-28-undecies, lguc-28-septies]
   cita_externa: []

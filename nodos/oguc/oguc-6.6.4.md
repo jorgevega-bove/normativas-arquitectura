@@ -8,8 +8,8 @@ vigencia: vigente
 version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: 512-514
 modificaciones: []
-resumen: "Las SEREMI (o la División de Desarrollo Urbano) proponen los beneficios al MINVU, de oficio o a solicitud de municipios o gobiernos regionales (respuesta en 20 días hábiles), con informe de potencial urbano y su diagnóstico."
-palabras_clave: ["informe de potencial urbano", "propuesta", "SEREMI", "División de Desarrollo Urbano", "viviendas integradas", "densidad bruta", "20 días hábiles", "beneficios urbanísticos"]
+resumen: "Las Seremi (o la DDU) proponen al Minvu los beneficios de normas urbanísticas, de oficio o a solicitud de municipios o gobiernos regionales (respuesta en 20 días hábiles), con informe de potencial urbano y tope de densidad de 800, 600 o 400 hab/ha."
+palabras_clave: ["viviendas integradas", "informe de potencial urbano", "densidad bruta", "800 hab/ha", "600 hab/ha", "400 hab/ha", "Seremi", "beneficios normativos", "polígono", "porcentaje de viviendas subsidiadas"]
 relaciones:
   cita: [oguc-6.6.2, lguc-28-quinquies, ley-19880-37, ley-19880-37-bis, ley-19880-38, oguc-6.6.1]
   cita_externa: []

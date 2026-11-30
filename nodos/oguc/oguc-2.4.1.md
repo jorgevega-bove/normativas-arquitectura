@@ -12,8 +12,8 @@ modificaciones:
 - Modificado por D.S. 68 – D.O. 02.10.2026, sustituye el inciso tercero.
 - Modificado por D.S. 25 – D.O. 21.11.12, agrega incisos 3° y 4°.
 - Modificado por D.S. 22 – D.O. 16.04.24, agrega nuevo inciso final.
-resumen: "Los edificios deben proyectarse con la dotación mínima de estacionamientos que fije el IPT; regula excepciones en zonas patrimoniales, rebaja a la mitad en ciertos proyectos, ampliaciones, reconstrucción y puntos de residuos Ley 20.920."
-palabras_clave: ["estacionamientos", "dotación de estacionamientos", "cuota de estacionamientos", "plan regulador", "ampliación", "zona típica", "monumento nacional", "reciclaje", "vivienda de interés público", "excepciones DOM"]
+resumen: "Todo edificio debe tener la dotación de estacionamientos que fije el IPT; excepciones en zonas patrimoniales; se puede rebajar a la mitad en ciertos proyectos; ampliaciones solo por la superficie ampliada; regula instalaciones de residuos (REP)."
+palabras_clave: ["estacionamientos", "dotación mínima", "exigencia de estacionamientos", "ampliación", "zona típica", "rebaja de estacionamientos", "ley REP", "residuos", "monumentos nacionales", "reconstrucción"]
 relaciones:
   cita: [oguc-2.1.22, ley-21442-60]
   cita_externa: []

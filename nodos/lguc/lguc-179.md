@@ -9,8 +9,8 @@ version: LGUC MINVU act. 21-10-2026 (incorpora Ley 21.826, D.O. 24.06.2026)
 pagina_pdf: 136
 modificaciones:
 - Inciso reemplazado por número 25 del artículo 1 de la Ley N°21.718 – D.O. 29.11.24. (vigente desde el 14.01.25)
-resumen: "Los aportes en dinero se pagan antes de la recepción municipal; alternativamente pueden materializarse en estudios, proyectos u obras del plan de inversiones, con presupuesto aprobado y ejecutados antes de la recepción, con garantía."
-palabras_clave: ["pago del aporte", "aporte en obras", "recepción municipal", "plan de inversiones", "cambio de destino", "presupuesto detallado", "garantía"]
+resumen: "Los aportes en dinero se pagan antes de la recepción municipal; alternativamente pueden materializarse en estudios, proyectos u obras del plan de inversiones, con presupuesto aprobado por el municipio, ejecutados antes de la recepción."
+palabras_clave: ["pago del aporte", "aporte en obras", "recepción municipal", "plan de inversiones", "cambio de destino", "presupuesto detallado", "garantía", "aporte al espacio público", "patente comercial"]
 relaciones:
   cita:
   - lguc-144-bis

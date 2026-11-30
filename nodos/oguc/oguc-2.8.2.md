@@ -8,8 +8,8 @@ vigencia: vigente
 version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: 210-211
 modificaciones: []
-resumen: "En áreas metropolitanas o con plan intercomunal, las Seremis de Vivienda y Transportes elaboran el plan intercomunal de inversiones en movilidad y espacio público; al menos 40% de los aportes se destina a sus obras; actualización cada 10 años."
-palabras_clave: ["plan intercomunal de inversiones", "movilidad", "espacio público", "aportes al espacio público", "seremi", "40%", "área metropolitana", "cartera priorizada"]
+resumen: "En áreas metropolitanas o con plan intercomunal, las Seremis Minvu y Transportes elaboran el plan intercomunal de inversiones en movilidad y espacio público; al menos 40% de los aportes se destina a sus obras; se actualiza cada 10 años."
+palabras_clave: ["plan de inversiones", "movilidad", "espacio público", "aportes al espacio público", "40%", "cartera de proyectos", "plan intercomunal", "ciclovías", "actualización 10 años", "consejo regional"]
 relaciones:
   cita: [lguc-180]
   cita_externa: []

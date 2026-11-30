@@ -12,8 +12,8 @@ modificaciones:
 - Modificado por D.S. 94 - D.O. 18.06.08; por D.S. 57 – D.O. 06.04.23, reemplaza frase.
 - Modificado por D.S. 193 – D.O. 13.01.06, agrega oración.
 - Modificado por D.S. 30 – D.O. 12.04.01, agrega incisos.
-resumen: "Superficies mínimas de patio por nivel (sala cuna, jardín, básica y media, especial, hogar estudiantil), parte cubierta según región, multicancha de 18 x 30 m desde 135 alumnos y rebaja excepcional hasta 50% en jornada escolar completa."
-palabras_clave: ["patio", "patio cubierto", "multicancha", "jornada escolar completa", "colegio", "jardín infantil", "recreo", "superficie de patio"]
+resumen: "Superficies mínimas de patio por nivel (sala cuna, jardín, básica y media, especial, hogar estudiantil), parte cubierta según región, multicancha de 18 x 30 m desde 135 alumnos; rebaja hasta 50% en casos de jornada escolar completa."
+palabras_clave: ["patio escolar", "colegio", "jardín infantil", "sala cuna", "multicancha 18 x 30", "135 alumnos", "patio cubierto", "hogar estudiantil", "jornada escolar completa", "superficie de patio"]
 relaciones:
   cita: []
   cita_externa: []

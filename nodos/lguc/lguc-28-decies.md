@@ -9,8 +9,8 @@ version: LGUC MINVU act. 21-10-2026 (incorpora Ley 21.826, D.O. 24.06.2026)
 pagina_pdf: 36
 modificaciones:
 - Artículo agregado por el número 4. del Artículo primero de la Ley N°21.078 – D.O. 15.02.18.; Artículo 5 número 12 de la Ley N°21.807 – D.O. 16.02.26, sustituye el artículo 28 decies.
-resumen: "La planificación urbana debe ser transparente y fundada, usar información territorial pública suficiente, ser económica y sustentable, evitar la especulación, ser consistente con estudios técnicos y coherente entre niveles."
-palabras_clave: ["principios de planificación", "transparencia", "potestad planificadora", "sustentabilidad", "participación", "información territorial", "especulación"]
+resumen: "La planificación urbana debe ser transparente y fundada, usar información territorial pública gratuita, ser económica y sustentable, evitar la especulación, ser consistente con estudios técnicos y coherente entre niveles."
+palabras_clave: ["principios de planificación", "transparencia", "potestad planificadora", "sustentabilidad", "participación", "información territorial", "especulación", "eficiencia energética"]
 relaciones:
   cita: []
   cita_externa: []

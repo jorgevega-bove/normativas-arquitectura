@@ -14,8 +14,8 @@ modificaciones:
 - Modificado por D.S. 29 – D.O. 14.02.26, agrega frase.
 - Modificado por D.S. 14 – D.O. 30.09.19, D.S. 29 – D.O. 14.02.26, reemplaza inciso.
 - Modificado por D.S. 29 – D.O. 14.02.26, agrega nuevo inciso final.
-resumen: "Fija los aspectos urbanísticos que regula el Plan Regulador Comunal: límite urbano, red vial, espacios públicos, zonas de conservación histórica, zonificación, usos, densidad, áreas de riesgo e incentivos normativos."
-palabras_clave: ["plan regulador comunal", "PRC", "zonificación", "límite urbano", "vialidad", "conservación histórica", "incentivos normativos", "vivienda de interés público"]
+resumen: "Materias del Plan Regulador Comunal: límite urbano, vialidad, utilidad pública, conservación histórica, zonificación (usos, constructibilidad, alturas, antejardines, rasantes, densidad, estacionamientos), riesgos e incentivos (no en zonas típicas)."
+palabras_clave: ["plan regulador comunal", "zonificación", "normas urbanísticas", "incentivos normativos", "zona típica", "zona de conservación histórica", "densidad", "estacionamientos", "integración social", "cuota de vivienda"]
 relaciones:
   cita: [oguc-2.3.2, oguc-2.3.3, oguc-2.3.1, lguc-28, oguc-2.1.3, lguc-59, oguc-2.1.17, oguc-2.1.18, oguc-2.1.7, lguc-184, lguc-173, lguc-63, lguc-107, lguc-108, lguc-109]
   cita_externa: []

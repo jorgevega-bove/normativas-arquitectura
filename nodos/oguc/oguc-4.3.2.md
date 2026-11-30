@@ -12,8 +12,8 @@ modificaciones:
 - Modificado por D.S. 177 – D.O. 25.01.03, agrega normas chilenas.
 - Modificado por D.S. 112 – D.O. 05.01.93.
 - Modificado por D.S. 75 – D.O. 25.06.01, reemplaza artículo.
-resumen: "El comportamiento al fuego se determina según normas NCh (933, 935, 1914, 1916, 1993, 2111, 1429, etc.). Materiales o elementos no normados se asimilan a un tipo del art. 4.3.3 con certificación o ensaye de laboratorio."
-palabras_clave: ["normas NCh", "resistencia al fuego", "ensayo de fuego", "carga combustible", "componentes", "certificación", "NCh 935", "extintores", "materiales extranjeros"]
+resumen: "El comportamiento al fuego se determina según normas NCh (933, 935, 1914, 1916, 1993, 2111, 1429, 2095). Existe un Listado Oficial de Comportamiento al Fuego; lo no listado requiere ensaye de laboratorio o certificación de especialista."
+palabras_clave: ["comportamiento al fuego", "normas NCh", "resistencia al fuego", "listado oficial de comportamiento al fuego", "ensaye", "certificado de ensaye", "rociadores", "extintores", "carga combustible", "materiales de construcción"]
 relaciones:
   cita: [oguc-4.3.3]
   cita_externa: [NCh 933, NCh 934, NCh 935/1, NCh 935/2, NCh 2209, NCh 1914/1, NCh 1914/2, NCh 1916, NCh 1993, NCh 1974, NCh 1977, NCh 1979, NCh 2111, NCh 2189, NCh 1429, NCh 1430, NCh 1433, NCh 1646, NCh 2095/1, NCh 2095/2, NCh 2095/3, NCh 2095/4, NCh 2095/5, NCh 2095/6]

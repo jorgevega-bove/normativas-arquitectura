@@ -10,7 +10,7 @@ pagina_pdf: 25
 modificaciones:
 - Palabra reemplazada por la letra a) del número 1) del Artículo tercero de la Ley N°21.450 – D.O. 27.05.22. Artículo 5°, numeral 3 letra a) de la Ley N°21.807 – D.O. 16.02.26, reemplaza inciso tercero. 3 Artículo 5°, numeral 3 letra b) de la Ley N°21.807 – D.O. 16.02.26, reemplaza inciso cuarto. 4 Artículo 5°, numeral 3 letra c) de la Ley N°21.807 – D.O. 16.02.26, incorpora expresión.
 - Agrega incisos por letra b) del número 1 del Artículo tercero de la Ley N°21.450 – D.O. 27.05.22.; artículo 5 numeral 3 letra d) de la Ley N°21.807 – D.O. 16.02.26, elimina frase.
-resumen: "Define la planificación urbana como proceso que orienta el desarrollo de centros urbanos con integración social; los nuevos IPT deben resguardar o incentivar viviendas de interés público, con acceso a bienes públicos, participación y seguimiento."
+resumen: "Define la planificación urbana; los nuevos IPT y sus actualizaciones deben resguardar o incentivar viviendas de interés público (definidas aquí), con acceso a bienes públicos, participación comunitaria y reporte de seguimiento."
 palabras_clave: ["planificación urbana", "viviendas de interés público", "integración social", "plan regulador", "segregación urbana", "déficit habitacional", "IPT"]
 relaciones:
   cita:

@@ -10,8 +10,8 @@ pagina_pdf: 131
 modificaciones:
 - Artículo 1° numeral 11 letra a) de la Ley N°21.826 – D.O. 24.06.24, reemplaza inciso sexto.
 - Artículo 1° numeral 11 letra b) de la Ley N°21.826 – D.O. 24.06.24, agrega los incisos séptimo y octavo.
-resumen: "La Seremi de Transportes o la Dirección municipal de Tránsito tiene 60 días para pronunciarse sobre el informe de mitigación; el titular corrige en 30 días. La aprobación vale 3 años (10 años si es básico o intermedio) y es requisito del permiso."
-palabras_clave: ["plazos informe de mitigación", "60 días", "resolución de mitigación", "vigencia 3 años", "vigencia 10 años", "permiso de edificación", "recepción", "observaciones"]
+resumen: "La Seremi de Transportes o la Dirección de Tránsito municipal tiene 60 días para resolver el informe de mitigación; el titular corrige en 30 días; el silencio aprueba. Vale 3 años (10 si es básico o intermedio) y es requisito del permiso."
+palabras_clave: ["plazos informe de mitigación", "60 días", "resolución de mitigación", "vigencia 3 años", "vigencia 10 años", "permiso de edificación", "recepción", "silencio positivo", "IMIV"]
 relaciones:
   cita: []
   cita_externa:

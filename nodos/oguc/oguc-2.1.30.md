@@ -14,8 +14,8 @@ modificaciones:
 - Modificado por D.S. 10 – D.O. 17.12.20, reemplaza signo gramatical y elimina conjunción.
 - Modificado por D.S. 10 – D.O. 17.12.20, agrega nuevo párrafo (vigente desde el 05.05.2025).
 - 'Modificado por número 3. del D.S. 1 – D.O. 12.12.13, reemplaza inciso; D.S. 1 de 2013 derogado por D.S. 33 - D.O. 08.04.14: por D.S. 3 – D.O. 15.05.23, sustituye expresión.'
-resumen: "El uso Espacio Público comprende vialidad, plazas, parques y áreas verdes públicas. El municipio puede autorizar construcciones complementarias en parques hasta 5% (10% si no están materializados, con área verde 10 veces mayor)."
-palabras_clave: ["espacio público", "plaza", "parque", "área verde pública", "bien nacional de uso público", "construcción en parque 5%", "10%", "obras paisajísticas", "municipalidad"]
+resumen: "El uso Espacio Público comprende vialidad, plazas, parques y áreas verdes públicas; se autorizan construcciones complementarias o de equipamiento hasta 5% del área (10% si no está materializada, con área verde 10 veces mayor)."
+palabras_clave: ["espacio público", "áreas verdes", "plazas", "parques", "5%", "10%", "construcciones en parques", "bien nacional de uso público", "paisajismo", "vialidad"]
 relaciones:
   cita: []
   cita_externa: []

@@ -9,8 +9,8 @@ version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: 346-348
 modificaciones:
 - Modificado por D.S. 48 – D.O. 16.03.18, reemplaza artículo.
-resumen: "Cabinas o plataformas de proyección en cines: cabina opto-mecánica (20 m3 por proyector, puerta hermética, ventilación aislada) y digital (12 m3, 100 lux, extractor, detector de humo); cálculo estructural."
-palabras_clave: ["cabina de proyección", "sala de cine", "proyector digital", "proyector opto-mecánico", "extractor de aire", "detector de humo", "plataforma de proyección"]
+resumen: "Cabinas o plataformas de proyección en cines: cabina opto-mecánica (20 m3 por proyector, puerta hermética, ventilación aislada) y digital (12 m3, 100 lux, extractor, detector de humo); la estructura se considera en el cálculo."
+palabras_clave: ["sala de cine", "cabina de proyección", "proyector digital", "plataforma de proyección", "12 m3", "20 m3", "extractor de aire", "detector de humo", "baranda", "cine"]
 relaciones:
   cita: []
   cita_externa: []

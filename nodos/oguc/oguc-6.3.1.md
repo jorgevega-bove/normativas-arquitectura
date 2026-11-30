@@ -9,7 +9,7 @@ version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: 499-500
 modificaciones: []
 resumen: "Urbanización mínima de viviendas sociales en área urbana y de expansión: agua potable, alcantarillado, aguas lluvia, pavimentación y electricidad, con soluciones simplificadas (arranques y uniones comunes para 2 viviendas, postes de madera)."
-palabras_clave: ["urbanización mínima", "vivienda social", "agua potable", "alcantarillado", "aguas lluvia", "pavimentación", "electricidad", "empalmes", "área urbana"]
+palabras_clave: ["vivienda social", "urbanización mínima", "agua potable", "alcantarillado", "fosa séptica", "pavimentación", "electrificación", "postes de madera", "empalme común", "aguas lluvia"]
 relaciones:
   cita: [oguc-3.2.6, oguc-3.2.7, oguc-3.2.8]
   cita_externa: []

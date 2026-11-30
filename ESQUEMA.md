@@ -73,7 +73,7 @@ Campos extra por tipo:
 - `estructura`: `nombre`, `hijos` (lista ordenada de ids), `pagina_pdf`, `modificaciones`.
 - `articulo`: `pagina_pdf`, `modificaciones` (lista de notas al pie del tipo "Modificado por D.S. 14 – D.O. 22.02.18, agrega inciso", en orden y completas). Las marcas de actualización hechas por nosotros sobre el texto oficial (p. ej. `*[Modificado por D.S. 68 …]*`) se conservan en el texto y se copian a `modificaciones`.
 - `definicion`: `termino`, `definido_en` (id del artículo), `pagina_pdf`, `modificaciones`.
-- `circular`: `numero`, `fecha` (AAAA-MM-DD), `ord`, `materia` (copiada del índice), `descriptores` (del índice), `url_fuente`, `paginas`, `transcripcion` (método, fecha, `revisada: true|false`, `discrepancias_resueltas: n`).
+- `circular`: `numero`, `fecha` (AAAA-MM-DD), `ord`, `materia` (copiada del índice), `descriptores` (del índice), `url_fuente`, `paginas`, `transcripcion` (método, fecha, `revisada: true|false`, `discrepancias_resueltas: n`). Circular transcrita en parte (compilaciones de formularios, manuales de IPT): `paginas` es el total del PDF y `transcripcion` agrega `alcance: parcial` y `paginas_transcritas: "1-3"`; en el texto, lo omitido se resume en una línea `> [Contenido no transcrito: …]`.
 - `figura`: `circular`, `pagina`, `imagen` (ruta).
 - `tramite`: `ante` (actor). Documentos y formularios van solo en `relaciones` (`requiere`, `usa_formulario`), no en listas aparte.
 - `formulario`: `codigo` (oficial; si no tiene, se usa uno descriptivo como `form-ine-edificacion`), `url_fuente`, `pdf` (ruta en `formularios/pdf/`), `fecha_descarga`.

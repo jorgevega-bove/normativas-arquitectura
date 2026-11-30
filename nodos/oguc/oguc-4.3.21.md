@@ -12,8 +12,8 @@ modificaciones:
 - Modificado por D.S. 75 – D.O. 25.06.01, reemplaza expresión inciso 2º.
 - Modificado por D.S. 75 – D.O. 25.06.01, reemplaza expresión en el número 1.
 - Modificado por D.S. 75 – D.O. 25.06.01, reemplaza expresión inciso 6º.
-resumen: "Industrias peligrosas a 4 m mínimos de deslindes laterales y posteriores; las no peligrosas por rasantes, y si quedan a menos de 3 m, muros F-180. Regula construcciones complementarias."
-palabras_clave: ["industria peligrosa", "establecimiento industrial", "deslindes", "distanciamiento", "rasante", "muro F-180", "construcciones complementarias", "galpón"]
+resumen: "Industrias peligrosas deben quedar a 4 m mínimo de los deslindes laterales y posteriores; las no peligrosas, según rasantes y distanciamientos, y los muros a menos de 3 m del deslinde, F-180. Regula construcciones complementarias."
+palabras_clave: ["edificio industrial", "industria peligrosa", "distancia a deslindes", "4 metros", "muro F-180", "resistencia al fuego", "industria inofensiva", "rasantes", "construcciones complementarias", "galpón"]
 relaciones:
   cita: [oguc-2.6.3]
   cita_externa: []

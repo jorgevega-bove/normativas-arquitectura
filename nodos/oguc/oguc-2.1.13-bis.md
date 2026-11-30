@@ -9,8 +9,8 @@ version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: 115-117
 modificaciones:
 - Modificado por D.S. 29 – D.O. 14.02.26, agrega nuevo artículo 2.1.13. bis.
-resumen: "Permite al Concejo, por enmienda del PRC, exigir cuotas de viviendas de interés público o fijar incentivos normativos en zonas residenciales, delimitando sectores según déficit de bienes públicos o potencial de densificación."
-palabras_clave: ["enmienda plan regulador", "viviendas de interés público", "incentivos normativos", "capacidad máxima de edificación", "densificación", "integración social", "cuota de vivienda"]
+resumen: "Enmiendas del PRC (art. 45 LGUC): cuota de vivienda de interés público como condición de la capacidad máxima, o incentivos en sectores definidos por cercanía a transporte (700 m), dos equipamientos (500 m) y área verde de 5.000 m2 (500 m)."
+palabras_clave: ["enmienda", "vivienda de interés público", "incentivos normativos", "capacidad máxima de edificación", "700 metros", "500 metros", "área verde 5.000 m2", "densificación", "transporte público", "equipamiento"]
 relaciones:
   cita: [lguc-45, oguc-1.1.2]
   cita_externa: []

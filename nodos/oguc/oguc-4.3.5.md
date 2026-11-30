@@ -13,8 +13,8 @@ modificaciones:
 - Modificado por D.S. 29 – D.O. 30.04.96, agrega inciso 2º.
 - Modificado por D.S. 26 – D.O. 23.03.93, reemplaza número 14.
 - Modificado por D.S. 75 – D.O. 25.06.01, agrega número 16.
-resumen: "Reglas para aplicar las exigencias de resistencia al fuego de los arts. 4.3.3 y 4.3.4: cómputo de pisos, usos mixtos, cielos falsos, excepciones por elemento, viviendas de hasta 2 pisos y 140 m2 con F-15."
-palabras_clave: ["resistencia al fuego", "cómputo de pisos", "uso mixto", "cielo falso", "vivienda 140 m2", "F-15", "estanco al fuego", "muro divisorio", "seguridad contra incendio"]
+resumen: "Reglas para aplicar las resistencias al fuego (4.3.3 y 4.3.4): cómputo de pisos de hasta 3,5 m, usos mixtos, cielos falsos, excepciones por elemento; viviendas de hasta 2 pisos y 140 m2 con F-15 si el muro divisorio cumple."
+palabras_clave: ["resistencia al fuego", "cómputo de pisos", "3,5 m", "uso mixto", "vivienda F-15", "140 m2", "cielo falso", "muros perimetrales", "caja de escalera", "ampliación de vivienda"]
 relaciones:
   cita: [oguc-4.3.3, oguc-4.3.4]
   cita_externa: []

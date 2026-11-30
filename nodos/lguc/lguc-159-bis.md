@@ -10,7 +10,7 @@ pagina_pdf: 120
 modificaciones:
 - Artículo introducido por el Artículo 1°. - de la Ley N°20.296 - D.O. 23.10.08. Ver Ley 20.296 completa en www.minvu.cl; Reglamento del Registro Nacional de Instaladores, Mantenedores y Certificadores de Ascensores D.S. 22 – D.O. 09.06.10.
 resumen: "Ascensores, montacargas y escaleras o rampas mecánicas deben instalarse y mantenerse por inscritos en registro Minvu, con certificación periódica visible e ingresada a la DOM. Multa de hasta 150 UF al propietario."
-palabras_clave: ["ascensor", "montacargas", "escalera mecánica", "mantención", "certificación", "registro de mantenedores", "multa 150 UF", "certificado de ascensor", "funicular"]
+palabras_clave: ["ascensor", "montacargas", "escalera mecánica", "mantención", "certificación", "registro de mantenedores", "multa 150 UF", "certificado de ascensor", "funicular", "elevador"]
 relaciones:
   cita:
   - lguc-20

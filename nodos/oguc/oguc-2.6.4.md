@@ -9,18 +9,19 @@ version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: 193-195
 modificaciones:
 - Modificado por D.S. 75 – D.O. 25.06.01, reemplaza expresión.
+- Modificado por D.S. 68 – D.O. 02.10.2026, sustituye el literal a) del número 1 del inciso primero.
 - Modificado por D.S. 183 – D.O. 22.03.05, reemplaza guarismo; por D.S. 103 – D.O. 11.07.07, elimina párrafo.
-- Numeral 2 "Condición de uso" eliminado por D.S. 68 – D.O. 02.10.2026.
 - Modificado por D.S. 103 – D.O. 11.07.07, reemplaza párrafo primero.
+- Modificado por D.S. 68 – D.O. 02.10.2026, elimina el número 2 "Condición de uso" del inciso primero, incluido su párrafo final sobre distanciamiento de 10 m a los deslindes.
 - Modificado por D.S. 128 – D.O. 02.11.96, reemplaza artículo.
 - Modificado por D.S. 103 – D.O. 11.07.07, reemplaza numeral 3.
-- 'Modificado por D.S. 68 – D.O. 02.10.2026, artículo 2.6.4: sustituye la condición de dimensión del literal a) del número 1 (2.500 m2), elimina el número 2 e inciso segundo letra a) sobre vía y calzada.'
+- Modificado por D.S. 68 – D.O. 02.10.2026, sustituye el primer párrafo del literal a) del inciso segundo.
 - Modificado por D.S. 103 – D.O. 11.07.07; por D.S. 143 - D.O. 18.08.07, reemplaza locución.
 - Modificado por D.S. 143 – D.O. 18.08.07, intercala inciso.
 - Modificado por D.S. 103 – D.O. 11.07.07, reemplaza artículo.
 - Modificado por D.S. 10 – D.O. 23.05.09, reemplaza inciso.
-resumen: "Define cuándo un proyecto es Conjunto Armónico: por dimensión (terreno ≥2.500 m2, manzana completa o fusión predial) o por localización junto a Monumentos Nacionales o inmuebles de conservación histórica. Exige 10 m a deslindes."
-palabras_clave: ["conjunto armónico", "condiciones", "terreno 2.500 m2", "manzana", "fusión predial", "monumento nacional", "inmueble de conservación histórica", "distanciamiento"]
+resumen: "Un proyecto es Conjunto Armónico si está en terreno de 2.500 m2 o más, en una manzana completa o fusión predial, o junto a Monumentos Nacionales o inmuebles de conservación histórica; exige vía de 20 m y mejoramiento del espacio público."
+palabras_clave: ["conjunto armónico", "artículos 107 108 109", "2.500 m2", "manzana", "fusión predial", "monumento nacional", "inmueble de conservación histórica", "mejoramiento del espacio público", "incentivo de constructibilidad"]
 relaciones:
   cita: [lguc-107, lguc-108, lguc-109, oguc-2.6.15, oguc-2.6.16, lguc-63]
   cita_externa: []
@@ -34,13 +35,13 @@ relaciones:
 
 a) Estar emplazado en un terreno cuya superficie total sea igual o superior a 2.500 m2.;
 
+*[Modificado por D.S. 68 – D.O. 02.10.2026, sustituye el literal a) del número 1 del inciso primero.]*
+
 b) Estar emplazado en un terreno que constituya en sí una manzana existente, resultante o no de una fusión predial, cualquiera sea la superficie total de ésta;
 
 c) Estar emplazado en un terreno resultante de una fusión predial, conforme al artículo 63 del D.F.L. Nº 458, de Vivienda y Urbanismo, de 1975, siempre que su superficie no sea inferior a 2.500 m2.
 
-*[Numeral 2 "Condición de uso" eliminado por D.S. 68 – D.O. 02.10.2026.]*
-
-El distanciamiento entre los edificios que contempla el proyecto y los deslindes con los predios vecinos, no podrá ser inferior a 10 m., aunque se emplace en áreas de construcción continua obligatoria.
+*[Modificado por D.S. 68 – D.O. 02.10.2026, elimina el número 2 "Condición de uso" del inciso primero, incluido su párrafo final sobre distanciamiento de 10 m a los deslindes.]*
 
 <!-- pág. 194 -->
 
@@ -58,7 +59,7 @@ Los proyectos que cumplan con alguna de las condiciones señaladas en el inciso 
 
 a) Que el terreno enfrente en al menos 20 metros a una vía existente o proyectada en el Plan Regulador respectivo, de un ancho mínimo de 20 m entre líneas oficiales. Cuando el conjunto armónico se emplace en uno o más terrenos que, en conjunto, tengan una superficie total igual o superior a 5.000 m2, la vía deberá contar, además, con una calzada de al menos 14 metros de ancho.
 
-*[Modificado por D.S. 68 – D.O. 02.10.2026, artículo 2.6.4: sustituye la condición de dimensión del literal a) del número 1 (2.500 m2), elimina el número 2 e inciso segundo letra a) sobre vía y calzada.]*
+*[Modificado por D.S. 68 – D.O. 02.10.2026, sustituye el primer párrafo del literal a) del inciso segundo.]*
 
 En el caso que la calzada no se encuentre materializada con las características señaladas, deberá ser ensanchada por el proyecto, hasta encontrarse o empalmarse con una calzada existente de al menos el mismo ancho.
 

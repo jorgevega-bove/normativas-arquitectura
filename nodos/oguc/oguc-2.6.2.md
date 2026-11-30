@@ -18,8 +18,8 @@ modificaciones:
 - Modificado por D.S. 25 – D.O. 21.11.12; por D.S. 14 – D.O. 22.02.18, elimina frase (a partir del 18.11.2021 según D.S. 16 – D.O. 18.11.2020).
 - Modificado por D.S. 217 – D.O. 20.02.02, agrega oración final al inciso 6º.
 - Modificado por D.S. 112 – D.O. 05.01.93; por D.S. 75 – D.O. 25.06.01; por D.S. 217 – D.O. 20.02.02, elimina inciso 7º.
-resumen: "Adosamiento a los deslindes: hasta 40% del deslinde común, altura máx. 3,5 m, envolvente de 45°, muro de adosamiento mín. 2 m con F-60; no en antejardín. Se excede con autorización notarial del vecino; estacionamientos cubiertos hasta 2,5 m."
-palabras_clave: ["adosamiento", "deslinde", "medianero", "muro de adosamiento", "40% del deslinde", "altura de adosamiento", "F-60", "vecino", "estacionamiento cubierto", "autorización notarial", "ampliación"]
+resumen: "Adosamiento al deslinde: hasta 40% del deslinde común, altura máx. 3,5 m, envolvente de 45°, muro de 2 m mín. con F-60; no en antejardín. Se excede con autorización notarial del vecino; estacionamientos cubiertos hasta 2,5 m."
+palabras_clave: ["adosamiento", "deslinde", "40% del deslinde", "altura 3,5 m", "muro cortafuego F-60", "antejardín", "autorización del vecino", "estacionamiento cubierto", "edificación pareada", "muro medianero"]
 relaciones:
   cita: [oguc-2.6.3, oguc-2.6.1]
   cita_externa: []

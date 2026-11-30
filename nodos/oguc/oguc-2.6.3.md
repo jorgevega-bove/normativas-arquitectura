@@ -27,8 +27,8 @@ modificaciones:
 - Modificado por D.S. 58 – D.O. 28.02.19, agrega inciso vigésimo segundo.
 - Modificado por D.S. 58 – D.O. 28.02.19, agrega inciso vigésimo tercero.
 - Modificado por D.S. 112 – D.O. 05.01.93; por D.S. 75 – D.O. 25.06.01; por D.S. 217 – D.O. 20.02.02; por D.S. 19.03.02; por D.S. 94 - D.O. 18.06.08; por D.S. 57 – D.O. 06.04.23, reemplaza expresión.
-resumen: "Edificación aislada: distanciamientos a deslindes (3 a 4 m con vano; 1,4 a 4 m sin vano) y rasantes de 80°, 70° o 60° según región; reglas para subterráneos (70% de ocupación), antenas, azoteas y equipos sobre la altura máxima."
-palabras_clave: ["rasante", "distanciamiento", "edificación aislada", "deslinde", "subterráneo", "antenas", "fachada con vano", "fachada sin vano", "azotea", "sala de máquinas", "ángulo de rasante", "altura máxima"]
+resumen: "Edificación aislada: distanciamientos a deslindes (3 a 4 m con vano; 1,4 a 4 m sin vano) y rasantes de 80°, 70° o 60° según región; reglas para subterráneos (70% de ocupación), antenas, azoteas, piso mecánico y equipos sobre la altura."
+palabras_clave: ["distanciamiento", "rasante", "edificación aislada", "deslindes", "subterráneo", "70% primer subterráneo", "antenas", "azotea", "piso mecánico", "ángulo de rasante 70 grados"]
 relaciones:
   cita: [oguc-2.6.11]
   cita_externa: []

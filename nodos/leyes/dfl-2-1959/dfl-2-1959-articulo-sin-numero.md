@@ -1,8 +1,8 @@
 ---
-id: dfl-2-1959-
+id: dfl-2-1959-articulo-sin-numero
 tipo: articulo
 fuente: "DFL 2 de 1959"
-titulo: "Artículo ..."
+titulo: "Artículo sin número"
 padre: dfl-2-1959
 vigencia: vigente
 version: "BCN versión consolidada al 2020-02-24 (descargada 2026-11-30)"

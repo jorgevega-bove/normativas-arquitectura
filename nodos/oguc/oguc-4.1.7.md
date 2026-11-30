@@ -13,8 +13,8 @@ modificaciones:
 - Modificado por D.S. 10 - D.O. 23.05.09; por D.S. 50 - D.O. 04.03.16, reemplaza artículo.
 - Modificado por D.S. 37 - D.O. 21.03.16, que inserta numeral.
 - Modificado por D.S. 30 - D.O. 15.05.23, incorpora inciso final.
-resumen: "Edificios de uso público, de servicio a la comunidad y colectivos deben ser accesibles a personas con discapacidad: ruta accesible (mín. 1,10 m x 2,10 m), rampas, puertas, mesones, baño preferencial, salas con más de 50 personas y ascensores."
-palabras_clave: ["accesibilidad universal", "discapacidad", "ruta accesible", "rampa", "movilidad reducida", "baño accesible", "ascensor", "puertas", "edificio público"]
+resumen: "Edificios de uso público, de servicio a la comunidad y colectivos deben ser accesibles: ruta accesible (mín. 1,10 x 2,10 m), rampas (8% hasta 9 m), puertas de 0,90 m, mesones, baño preferencial, ascensores y baño en salas de más de 50 personas."
+palabras_clave: ["accesibilidad universal", "ruta accesible", "rampa 8%", "discapacidad", "baño para discapacitados", "ancho de puerta 0,90 m", "ascensor accesible", "edificio colectivo", "plataforma elevadora", "mesón de atención"]
 relaciones:
   cita: [oguc-4.1.11, oguc-4.5.1, oguc-6.4.2, oguc-2.2.8]
   cita_externa: [NCh 440/1, NCh 440/2]

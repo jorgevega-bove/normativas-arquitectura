@@ -14,8 +14,8 @@ modificaciones:
 - Modificado por D.S. 13 – D.O. 28.02.22, agrega inciso final.
 - Modificado por D.S. 7 – D.O. 28.09.23, agrega inciso.
 - Modificado por D.S. 7 – D.O. 28.09.23, agrega inciso final.
-resumen: "Los IPT definen los usos de suelo por zona, agrupados en seis tipos: residencial, equipamiento, actividades productivas, infraestructura, espacio público y área verde. Regula antenas, salas cuna, jardines infantiles y paneles fotovoltaicos."
-palabras_clave: ["usos de suelo", "tipos de uso", "residencial", "equipamiento", "actividades productivas", "infraestructura", "antenas", "sala cuna", "jardín infantil", "patente comercial"]
+resumen: "Los IPT definen los usos de suelo de cada zona entre seis tipos: residencial, equipamiento, actividades productivas, infraestructura, espacio público y área verde. Salas cuna y jardines infantiles siempre admitidos; regula antenas y paneles solares."
+palabras_clave: ["usos de suelo", "residencial", "equipamiento", "actividades productivas", "infraestructura", "área verde", "jardín infantil", "sala cuna", "paneles solares fotovoltaicos", "patente comercial"]
 relaciones:
   cita: [lguc-58, oguc-2.6.3, oguc-2.1.30, oguc-2.1.31]
   cita_externa: []

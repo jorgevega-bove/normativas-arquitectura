@@ -10,8 +10,8 @@ pagina_pdf: 47
 modificaciones:
 - Artículo 5 número 23 de la Ley N°21.807 – D.O. 16.02.26, reemplaza artículo
 - Inciso eliminado por la letra c) del número 11. del Artículo primero de la Ley N°21.078 – D.O. 15.02.18.
-resumen: "Las modificaciones al plan comunal siguen los arts. 43, 43 bis y 43 ter; ciertas enmiendas (equipamiento vecinal, vialidad local, condiciones de edificación, incentivos, áreas de protección) se simplifican y se promulgan por decreto alcaldicio."
-palabras_clave: ["enmienda", "modificación del plan regulador", "procedimiento simplificado", "equipamiento vecinal", "incentivos normativos", "vivienda de interés público", "vialidad local", "decreto alcaldicio"]
+resumen: "Las modificaciones al plan comunal siguen los arts. 43, 43 bis y 43 ter; once tipos de enmienda (equipamiento vecinal, vialidad local, incentivos, áreas de protección) se simplifican sin informe Seremi y se promulgan por decreto alcaldicio."
+palabras_clave: ["enmienda", "modificación del plan regulador", "procedimiento simplificado", "equipamiento vecinal", "incentivos normativos", "vivienda de interés público", "vialidad local", "decreto alcaldicio", "error material"]
 relaciones:
   cita:
   - lguc-43

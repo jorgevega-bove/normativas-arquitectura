@@ -9,8 +9,8 @@ version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: 94-97
 modificaciones:
 - Modificado por D.S. 29 – D.O. 14.02.26, agrega nuevo artículo 2.1.7. bis.
-resumen: "Los planes reguladores intercomunales pueden exigir condiciones adicionales de urbanización o equipamiento y obras ambientales (obras fuera del terreno, movilidad, vivienda, áreas verdes), con caducidad si se incumplen."
-palabras_clave: ["plan regulador intercomunal", "PRMS", "condiciones adicionales", "obras de urbanización", "movilidad urbana", "art. 183 LGUC", "cambio climático", "caducidad", "área de extensión urbana"]
+resumen: "El plan intercomunal puede exigir condiciones adicionales (obras fuera del terreno, movilidad, equipamiento, vivienda) previo estudio de impacto urbano aprobado por la Seremi en 15 días; son requisito de recepción, con garantía y caducidad."
+palabras_clave: ["estudio de impacto urbano", "plan regulador intercomunal", "condiciones adicionales", "artículo 183", "garantía", "recepción definitiva", "caducidad", "Seremi Minvu", "mitigación", "cambio climático"]
 relaciones:
   cita: [lguc-183, lguc-55, lguc-173]
   cita_externa: []

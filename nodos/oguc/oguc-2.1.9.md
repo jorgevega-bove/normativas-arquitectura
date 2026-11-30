@@ -8,8 +8,8 @@ vigencia: vigente
 version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: 100-101
 modificaciones: []
-resumen: "Procedimiento de elaboración del PRI o Metropolitano por la Seremi Minvu: imagen objetivo, consulta pública, plazo de 30 días a municipios, aprobación del Consejo Regional; sus normas se incorporan a los planes comunales."
-palabras_clave: ["plan regulador intercomunal", "seremi", "consejo regional", "imagen objetivo", "consulta pública", "tramitación", "PRMS", "participación ciudadana", "aprobación plan regulador"]
+resumen: "La Seremi Minvu elabora el plan intercomunal o metropolitano: imagen objetivo, consulta pública, municipios opinan en 30 días (silencio es aprobación) y aprueba el Gobierno Regional; sus disposiciones se incorporan a los planes comunales."
+palabras_clave: ["elaboración del PRI", "plan regulador metropolitano", "Seremi", "consejo regional", "consulta pública", "gobierno regional", "límite urbano", "SII", "tramitación"]
 relaciones:
   cita: [oguc-2.1.5, ley-19300-7-bis, lguc-28-octies, lguc-28-undecies]
   cita_externa: []

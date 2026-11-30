@@ -10,8 +10,8 @@ pagina_pdf: 340-341
 modificaciones:
 - Modificado por D.S. 50 – D.O. 04.03.16, reemplaza inciso.
 - Modificado por D.S. 50 – D.O. 04.03.2016, agrega inciso.
-resumen: "Teatros y locales de reunión: normas de este capítulo prevalecen; clase A o B si superan 1.000 personas o más de un piso de aposentadurías. Espacios libres de 1,20 x 0,90 m para sillas de ruedas según tabla de asientos."
-palabras_clave: ["teatro", "sala de espectáculos", "silla de ruedas", "espacios reservados", "discapacidad", "clase de construcción A o B", "aposentadurías", "graderías", "SIA"]
+resumen: "Teatros y locales de reunión: prevalecen las normas de su capítulo; clase A o B si superan 1.000 personas o tienen más de un piso de aposentadurías; espacios para sillas de ruedas de 1,20 x 0,90 m según número de asientos (1 hasta 50, 5 hasta 500)."
+palabras_clave: ["teatro", "cine", "auditorio", "sala de espectáculos", "sillas de ruedas", "asientos fijos", "espacios para discapacidad", "aposentaduría", "1.000 personas", "clase A"]
 relaciones:
   cita: [oguc-5.3.1, oguc-4.7.7]
   cita_externa: []

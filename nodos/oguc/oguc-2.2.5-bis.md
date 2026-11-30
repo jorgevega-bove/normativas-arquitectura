@@ -8,8 +8,8 @@ vigencia: vigente
 version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: 146-148
 modificaciones: []
-resumen: "Cesiones por crecimiento urbano por densificación: % = (densidad de ocupación x 11)/2.000 hasta 8.000 pers/há y 44% sobre ese valor; solo se cuenta el incremento de carga de ocupación. Define cómo materializar y perfeccionar la cesión."
-palabras_clave: ["densificación", "cesión", "aporte al espacio público", "carga de ocupación", "densidad de ocupación", "44%", "ampliación", "condominio tipo B", "artículo 70 LGUC", "terreno a ceder", "ley de integración social"]
+resumen: "Cesiones por densificación: % = (densidad de ocupación x 11)/2.000 hasta 8.000 personas/ha y 44% sobre ese valor; solo cuenta el incremento de carga de ocupación; el equipamiento no menor a 200 m2; se perfecciona en la recepción."
+palabras_clave: ["cesión por densificación", "densidad de ocupación", "carga de ocupación", "44%", "artículo 70", "edificación en altura", "condominio tipo B", "8.000 personas por hectárea", "aporte de terreno"]
 relaciones:
   cita: [lguc-70, oguc-4.2.4, oguc-2.2.5, lguc-55]
   cita_externa: []

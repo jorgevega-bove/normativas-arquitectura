@@ -10,8 +10,8 @@ pagina_pdf: 139
 modificaciones:
 - Inciso reemplazado por el número 9) del Artículo Tercero de la Ley N°21.558 – D.O. 25.04.23; Reemplaza frase por el número 37 de la Ley N°21.807 – D.O. 16-02-2026
 - Inciso sustituido por el número 37 del Artículo quinto de la Ley N°21.807 – D.0. 16.02.26.
-resumen: "Los planes reguladores intercomunales o metropolitanos pueden condicionar normas urbanísticas a obras adicionales de urbanización, equipamiento o sustentabilidad, según estudio de impacto urbano; su cumplimiento es requisito de recepción."
-palabras_clave: ["condiciones urbanísticas", "plan regulador intercomunal", "estudio de impacto urbano", "obras adicionales", "cambio climático", "recepción", "integración social", "PRMS"]
+resumen: "Los planes intercomunales o metropolitanos pueden condicionar normas urbanísticas a obras adicionales de urbanización, equipamiento o sustentabilidad, según estudio de impacto urbano; es requisito de recepción y puede garantizarse."
+palabras_clave: ["condiciones urbanísticas", "plan regulador intercomunal", "estudio de impacto urbano", "obras adicionales", "cambio climático", "recepción", "integración social", "garantía", "recepción parcial"]
 relaciones:
   cita:
   - lguc-55

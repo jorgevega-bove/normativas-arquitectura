@@ -9,8 +9,8 @@ version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '176'
 modificaciones:
 - Modificado por D.S. 58 – D.O. 16.01.10; por D.S. 109 – D.O. 04.06.15, reemplaza artículo.
-resumen: "Dotación mínima de estacionamientos para bicicletas según el Plan Regulador Comunal: medidas mín. 0,5 x 1,5 m, con sujeción, a menos de 50 m de un acceso peatonal; no se exige a vivienda unifamiliar."
-palabras_clave: ["bicicletero", "estacionamiento de bicicletas", "bicicletas", "ciclista", "plan regulador comunal", "descuento de estacionamientos autos", "vivienda unifamiliar", "espacio público"]
+resumen: "Todo edificio debe tener estacionamientos de bicicletas según el plan comunal (pueden descontarse de los de autos): ancho 0,5 m y largo 1,5 m, a menos de 50 m del acceso; no se exige a vivienda unifamiliar."
+palabras_clave: ["estacionamiento de bicicletas", "bicicletero", "ciclo estacionamiento", "dotación de bicicletas", "50 metros", "vivienda unifamiliar", "medidas 0,5 x 1,5", "descontar estacionamientos", "ciclista"]
 relaciones:
   cita: []
   cita_externa: []

@@ -8,8 +8,8 @@ vigencia: vigente
 version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '71'
 modificaciones: []
-resumen: "Garantías de las mitigaciones directas del IMIV: boleta o póliza con presupuesto aprobado (DOM puede subir hasta 50%), que caucionan la ejecución en 1 año prorrogable una vez; si no se ejecutan, la Municipalidad las cobra."
-palabras_clave: ["garantía", "boleta bancaria", "póliza de seguro", "mitigación directa", "IMIV", "50%", "caución", "recepción definitiva"]
+resumen: "Garantías de mitigaciones directas del IMIV: boleta o póliza con presupuestos aprobados (la DOM puede subir el valor hasta 50%), por 1 año desde la recepción, prorrogable una vez; si no se ejecutan, se cobran. Rige también para aportes en obras."
+palabras_clave: ["garantía de mitigación", "boleta bancaria", "póliza de seguro", "mitigaciones directas", "IMIV", "recepción definitiva", "aportes al espacio público", "50%", "caución"]
 relaciones:
   cita: [lguc-179]
   cita_externa: []

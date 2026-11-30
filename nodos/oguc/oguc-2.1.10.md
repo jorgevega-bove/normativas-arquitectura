@@ -15,8 +15,8 @@ modificaciones:
 - Modificado por D.S. 10 – D.O. 17.12.20, agrega nuevo texto (vigente desde el 05.05.2025).
 - Modificado por D.S. 14 – D.O. 30.09.19, sustituye numeral.
 - Modificado por D.S. 57 – D.O. 06.04.23, elimina expresión.
-resumen: "El PRC lo elabora la Municipalidad como función privativa y consta de memoria explicativa, estudios de factibilidad, ordenanza local y planos, con contenidos mínimos y firmas del Alcalde, Asesor Urbanista y arquitecto director."
-palabras_clave: ["plan regulador comunal", "PRC", "memoria explicativa", "ordenanza local", "planos", "asesor urbanista", "déficit habitacional", "estudios complementarios"]
+resumen: "El PRC lo elabora la Municipalidad y consta de memoria explicativa (diagnóstico, estudios técnicos), estudio de factibilidad sanitaria, ordenanza local y planos (1:20.000 a 1:2.500), con firma del Alcalde, Asesor Urbanista y arquitecto director."
+palabras_clave: ["plan regulador comunal", "PRC", "memoria explicativa", "ordenanza local", "estudio de factibilidad", "planos", "estudios técnicos", "asesor urbanista", "escala de planos", "fichas de valoración"]
 relaciones:
   cita: [lguc-28-decies, oguc-2.1.5, oguc-2.1.10-bis, oguc-2.1.17, oguc-2.1.18, lguc-184, oguc-2.1.11, lguc-27, oguc-2.1.9]
   cita_externa: []

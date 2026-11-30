@@ -9,8 +9,8 @@ version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: 280-282
 modificaciones:
 - Modificado por D.S. 10 – D.O. 17-12-2020; agrega nuevo artículo 4.1.17. (vigente desde el 05.05.2025)
-resumen: "Regula los sistemas de reutilización de aguas grises (ley 21.075): tipos, obligatoriedad según superficie (5.000 m2), destino, carga de ocupación y región, y ubicación de plantas de tratamiento."
-palabras_clave: ["aguas grises", "reutilización de aguas", "ley 21.075", "planta de tratamiento", "antejardín", "sustentabilidad", "5.000 m2", "carga de ocupación"]
+resumen: "Obliga a reutilizar aguas grises (ley 21.075) en edificaciones de 5.000 m2 o más (excepto vivienda, optativo) y en hospedaje, servicios, educación, comercio y terminales según carga de ocupación y región; regula ubicación de plantas de tratamiento."
+palabras_clave: ["aguas grises", "reutilización", "ley 21.075", "5.000 m2", "planta de tratamiento", "carga de ocupación", "sustentabilidad", "antejardín", "hospedaje", "terminal de transporte"]
 relaciones:
   cita: [ley-21075-3]
   cita_externa: []

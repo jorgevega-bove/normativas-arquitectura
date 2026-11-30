@@ -30,8 +30,8 @@ modificaciones:
 - Modificado por D.S. 109 – D.O. 04.06.15; por D.S. 3 – D.O. 15.05.23, sustituye inciso segundo.
 - Modificado por D.S. 109 – D.O. 04.06.15; por D.S. 3 – D.O. 15.05.23, elimina inciso tercero.
 - Modificado por D.S. 284 – D.O. 20.12.06; por D.S. 3 – D.O. 15.05.23, elimina inciso cuarto.
-resumen: "Clasifica las vías vehiculares en expresa, troncal, colectora, de servicio y local, con criterios de función, velocidad, distancia mínima entre líneas oficiales (50, 30, 20, 15, 11 m) y ancho mínimo de calzada."
-palabras_clave: ["clasificación vial", "vía expresa", "vía troncal", "colectora", "vía de servicio", "vía local", "ancho de calzada", "líneas oficiales", "calle", "velocidad de diseño", "ancho de vía"]
+resumen: "Clasifica las vías vehiculares (expresa, troncal, colectora, de servicio, local) con estándares mínimos: líneas oficiales 50/30/20/15/11 m, calzadas 21/14/14/7/7 m, aceras 4 a 2 m. Fija mínimos en obras de adecuación de vías existentes."
+palabras_clave: ["clasificación vial", "vía expresa", "troncal", "colectora", "vía de servicio", "vía local", "ancho entre líneas oficiales", "ancho de calzada", "aceras", "velocidad de diseño"]
 relaciones:
   cita: [oguc-2.2.8, oguc-2.3.2-bis]
   cita_externa: []

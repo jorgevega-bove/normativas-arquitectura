@@ -17,8 +17,8 @@ modificaciones:
 - Modificado por D.S. 75 - D.O. 25.06.01, agrega numeral.
 - Modificado por D.S. 10 - D.O. 23.05.09, reemplaza numeral.
 - Modificado por D.S. 75 – D.O. 25.06.01; por D.S. 217 – D.O. 20.02.02, sustituye Nº8 y agrega Nº9.
-resumen: "Edificios de 7 o más pisos requieren zona vertical de seguridad; con más de un subterráneo, una inferior. Fija distancia máxima de 40 m, resistencia al fuego, presurización, iluminación de emergencia y antecámara."
-palabras_clave: ["zona vertical de seguridad", "escalera presurizada", "escalera de emergencia", "evacuación", "edificio de 7 pisos", "subterráneo", "antecámara", "bomberos"]
+resumen: "Edificios de 7 o más pisos requieren zona vertical de seguridad (más de un subterráneo, una inferior): máx. 40 m de recorrido, puertas F-60 de cierre automático, presurización, sin instalaciones; desde 10 pisos, vestíbulo con red seca y húmeda."
+palabras_clave: ["zona vertical de seguridad", "escalera de evacuación", "presurización", "edificio de 7 pisos", "puerta F-60", "40 metros", "red seca", "red húmeda", "10 pisos", "salida de emergencia"]
 relaciones:
   cita: [oguc-4.3.3]
   cita_externa: []

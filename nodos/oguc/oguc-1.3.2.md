@@ -19,8 +19,8 @@ modificaciones:
 - Modificado por D.S. 10 – D.O. 28.11.18, agrega nuevo numeral.
 - Modificado por D.S. 13 – D.O. 28.02.22, agrega nuevo numeral.
 - Modificado por D.S. 112 – D.O. 05.01.93; por D.S. 173 – D.O. 12.03.97, reemplaza artículo.
-resumen: "Lista de infracciones sancionables con multa: obra sin permiso o disconforme con él, adulterar planos, no tener profesionales, revisor o Libro de Obras, cambiar destino sin autorización, impedir acceso. Las aplica el Juzgado de Policía Local."
-palabras_clave: ["infracciones", "multas", "obra sin permiso", "juez de policía local", "libro de obras", "cambio de destino", "obra clandestina", "sanciones"]
+resumen: "Infracciones sancionables con multa, entre otras: obra sin permiso o disconforme con él, adulterar planos, faltar profesionales, revisor, ITO o Libro de Obras, cambiar destino sin autorización, negar acceso. Las aplica el Juzgado de Policía Local."
+palabras_clave: ["infracciones", "multas", "obra sin permiso", "juzgado de policía local", "libro de obras", "cambio de destino", "revisor independiente", "sanciones", "adulteración de planos"]
 relaciones:
   cita: [oguc-5.1.2]
   cita_externa: []

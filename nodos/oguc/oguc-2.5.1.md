@@ -9,8 +9,8 @@ version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: 181-182
 modificaciones:
 - Modificado por D.S. 75 – D.O. 25.06.01, por D.S. 193 – D.O. 13.01.06, reemplaza artículo.
-resumen: "Sitios eriazos y propiedades abandonadas urbanas deben tener cierros al frente, y el alcalde puede notificar y declarar el abandono (DL 3.063); el municipio puede intervenir a costo del dueño, con cierros de al menos 60% de transparencia."
-palabras_clave: ["sitio eriazo", "propiedad abandonada", "cierro", "terreno baldío", "transparencia 60%", "alcalde", "decreto alcaldicio", "demolición", "ruina", "mantención"]
+resumen: "Los sitios eriazos y propiedades abandonadas deben tener cierro al espacio público; el alcalde puede notificar y declarar la propiedad abandonada y el municipio intervenir con cierro (60% transparencia), limpieza y pintura."
+palabras_clave: ["sitio eriazo", "propiedad abandonada", "cierro", "transparencia 60%", "decreto alcaldicio", "mantención", "demolición", "propiedad en ruina", "terreno baldío"]
 relaciones:
   cita: []
   cita_externa: []

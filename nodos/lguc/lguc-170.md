@@ -8,8 +8,8 @@ vigencia: vigente
 version: LGUC MINVU act. 21-10-2026 (incorpora Ley 21.826, D.O. 24.06.2026)
 pagina_pdf: 129
 modificaciones: []
-resumen: "Proyectos con crecimiento por extensión o densificación y impacto relevante en movilidad deben mitigarlo con obras de transporte y vialidad; el área de influencia llega hasta la octava intersección (excepcionalmente la duodécima)."
-palabras_clave: ["mitigación vial", "impacto en movilidad", "área de influencia", "octava intersección", "ciclovías", "paraderos", "semaforización", "informe de mitigación", "flujos vehiculares"]
+resumen: "Proyectos de extensión o densificación con impacto relevante en movilidad deben mitigarlo con obras de transporte y vialidad; área de influencia hasta la 8.ª intersección (12.ª en casos de gran flujo o proyectos conjuntos; 20.ª en loteos)."
+palabras_clave: ["mitigación vial", "impacto en movilidad", "área de influencia", "octava intersección", "ciclovías", "paraderos", "semaforización", "informe de mitigación", "flujos vehiculares", "loteos"]
 relaciones:
   cita:
   - lguc-171

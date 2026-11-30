@@ -10,8 +10,8 @@ pagina_pdf: 470-472
 modificaciones:
 - Modificado por D.S. 112 – D.O. 05.01.93; por D.S. 10 - D.O. 23.05.09, reemplaza párrafo 1°.
 - Modificado por D.S. 10 - D.O. 23.05.09, elimina párrafos 2° y 3°.
-resumen: "Exigencias para edificios con calefacción central o agua caliente central: carboneras, estanques de petróleo, conductos de humo, salas de calderas (resistencia al fuego, salidas, ventilación) y dispositivos de seguridad de calderas."
-palabras_clave: ["calefacción central", "caldera", "sala de calderas", "carbonera", "petróleo", "chimenea", "conducto de humo", "agua caliente", "cortafuego"]
+resumen: "Edificios con calefacción central o agua caliente central: carboneras con muro F-60, estanques de petróleo, conductos de humo, salas de calderas (resistencia al fuego, una salida por 30 m2, ventilación) y dispositivos de seguridad."
+palabras_clave: ["caldera", "calefacción central", "sala de calderas", "carbonera", "estanque de petróleo", "conducto de humo", "F-60", "agua caliente", "extinguidores", "seguridad de calderas"]
 relaciones:
   cita: []
   cita_externa: []

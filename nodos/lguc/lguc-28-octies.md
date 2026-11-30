@@ -9,8 +9,8 @@ version: LGUC MINVU act. 21-10-2026 (incorpora Ley 21.826, D.O. 24.06.2026)
 pagina_pdf: 33
 modificaciones:
 - Artículo agregado por el número 4. del Artículo primero de la Ley N°21.078 – D.O. 15.02.18.; Artículo 5 número 10 de la Ley N°21.807 – D.O. 16.02.26, sustituye el artículo 28 octies.
-resumen: "Exige formular una imagen objetivo, con consulta pública, antes del anteproyecto de planes intercomunales, comunales y seccionales, y de modificaciones integrales, de límite urbano o que afecten el 50% o más del territorio."
-palabras_clave: ["imagen objetivo", "consulta pública", "audiencias públicas", "anteproyecto", "límite urbano", "modificación del plan regulador", "participación ciudadana", "50% del territorio"]
+resumen: "Exige imagen objetivo con consulta pública (observaciones 30 días, 2 audiencias; concejo responde en 30 días, silencio vale) antes del anteproyecto de planes intercomunales, comunales y modificaciones integrales, de límite urbano o del 50%."
+palabras_clave: ["imagen objetivo", "consulta pública", "audiencias públicas", "anteproyecto", "límite urbano", "modificación del plan regulador", "participación ciudadana", "50% del territorio", "resumen ejecutivo"]
 relaciones:
   cita:
   - lguc-43-bis

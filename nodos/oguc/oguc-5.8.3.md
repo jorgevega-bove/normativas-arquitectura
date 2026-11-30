@@ -13,7 +13,7 @@ modificaciones:
 - Modificado por D.S. 259 – D.O. 16.03.04, agrega nuevo número 6.
 - Modificado por D.S. 89 – D.O. 29.07.98; por D.S. 75 – D.O. 25.06.01, reemplaza inciso final.
 resumen: "Medidas obligatorias del responsable de obras de construcción o demolición: control de polvo, aseo del espacio público, programa de horarios y herramientas ruidosas, autorización de explosivos y aviso al vecino por adosamientos subterráneos."
-palabras_clave: ["polvo", "material particulado", "ruido", "faenas", "escombros", "demolición", "explosivos", "aseo de obra", "riego", "tela fachada", "constructor"]
+palabras_clave: ["faena de construcción", "polvo", "ruido", "riego", "escombros", "espacio público", "programa de trabajo", "explosivos", "adosamiento subterráneo", "mitigación en obra"]
 relaciones:
   cita: [oguc-3.2.6]
   cita_externa: []

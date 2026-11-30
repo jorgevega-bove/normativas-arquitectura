@@ -43,7 +43,6 @@ hijos:
 - lguc-transitorio-31
 - lguc-transitorio-32
 - lguc-transitorio-33
-- lguc-transitorio-34
 - lguc-transitorio-35
 - lguc-transitorio-36
 - lguc-transitorio-37
@@ -99,7 +98,6 @@ relaciones: {}
 - [[lguc-transitorio-31]] Artículo transitorio 31 (Ley 20.671)
 - [[lguc-transitorio-32]] Artículo transitorio 32 (Decreto 67)
 - [[lguc-transitorio-33]] Artículo transitorio 33 (Ley 20.772)
-- [[lguc-transitorio-34]] Artículo transitorio 34 (Ley 20.772)
 - [[lguc-transitorio-35]] Artículo transitorio 35 (Ley 20.772)
 - [[lguc-transitorio-36]] Artículo transitorio 36 (Ley 20.772)
 - [[lguc-transitorio-37]] Artículo transitorio 37 (Ley 20.772)

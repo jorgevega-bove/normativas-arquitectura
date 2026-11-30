@@ -2,7 +2,7 @@
 
 Parte 9 de 9 · Marzo de 2026 · Páginas PDF 543–572.
 
-> Actualizada el 2026-11-07 con el D.S. N° 68, de 2026 (D.O. 02.10.2026, CVE 2882089), que modifica la OGUC, sobre la versión de marzo de 2026. Cambios en esta parte: disposición transitoria del D.S. 68 agregada al final de los transitorios. Cada cambio está marcado con una línea *[Modificado por D.S. 68 – D.O. 02.10.2026, …]*. El nombre del archivo conserva «marzo-2026» por la versión base. La versión anterior (sin D.S. 68) está en la carpeta `_respaldo_OGUC_marzo-2026`.
+> Actualizada el 2026-11-07 con el D.S. N° 68, de 2026 (D.O. 02.10.2026, CVE 2882089), que modifica la OGUC, sobre la versión de marzo de 2026. Cambios en esta parte: disposición transitoria del D.S. 68 agregada al final del anexo de disposiciones transitorias de decretos modificatorios (corregido el 2026-11-30; antes estaba, con encabezado no literal, entre los artículos transitorios de la OGUC). Cada cambio está marcado con una línea *[Modificado por D.S. 68 – D.O. 02.10.2026, …]*. El nombre del archivo conserva «marzo-2026» por la versión base. La versión anterior (sin D.S. 68) está en la carpeta `_respaldo_OGUC_marzo-2026`.
 
 Fuente: `OGUC-completa-marzo-2026.md`. Las referencias de página corresponden al PDF original.
 
@@ -317,28 +317,6 @@ antes de la entrada en vigencia del SEIM.1
 ARTÍCULO TRANSITORIO.- Se entenderán prorrogados por treinta meses adicionales,  
 aquellos permisos de construcción que, encontrándose vigentes a la fecha de entrada en vigencia  
 de esta norma, no han iniciado las obras correspondientes. 2 3
-
-ARTÍCULO TRANSITORIO (D.S. 68 – D.O. 02.10.2026).- Los propietarios de proyectos que cuenten  
-con permiso de edificación otorgado con anterioridad a la fecha de entrada en vigencia del  
-presente decreto, y que a esa fecha no hayan obtenido la recepción definitiva de las obras  
-respectivas, podrán acogerse a las disposiciones del presente decreto, para cuyo efecto deberán  
-solicitar la correspondiente solicitud de modificación de proyecto según lo dispuesto en el  
-artículo 5.1.17.  
-
-Para estos efectos, se entenderá que el propietario se acoge a las nuevas normas cuando la  
-modificación solicitada contemple un aumento de la superficie edificada autorizada en el  
-permiso original, el cual, no obstante lo dispuesto en el inciso segundo del artículo 5.1.18.,  
-en ningún caso podrá ser superior al 20% de dicha superficie, y siempre que no se incorporen  
-nuevos destinos no admitidos por las normas vigentes al momento de solicitar la modificación.  
-
-En lo demás, y en cuanto resulte compatible con la naturaleza de esta disposición transitoria,  
-se aplicarán las reglas contenidas en el artículo 5.1.18. de la presente Ordenanza.  
-
-La facultad establecida en este artículo podrá ejercerse dentro del plazo de dos años contado  
-desde la entrada en vigencia del presente decreto, transcurrido el cual los permisos deberán  
-ajustarse íntegramente a las normas vigentes al momento de su otorgamiento.  
-
-*[Agregado por D.S. 68 – D.O. 02.10.2026, «Artículo único transitorio» del decreto.]*
 
 1 Disposición Transitoria agregada a esta Ordenanza por el numeral 2 del Artículo 1° del D.S. 12 – D.O. 14.09.2021.  
 2 Disposición Transitoria agregada a esta Ordenanza por el Artículo primero del D.S. 33 – D.O. 30.09.2024  
@@ -1491,5 +1469,30 @@ que obtengan el acuerdo del concejo municipal para someter el anteproyecto al pr
 participación ciudadana, conforme con lo establecido en el inciso cuarto del artículo 2.1.11. de  
 la mencionada Ordenanza, con posterioridad a la fecha de publicación de este acto  
 administrativo en el Diario Oficial.
+
+Disposición transitoria del D.S. Nº68 - D.O. 02.10.26
+
+DISPOSICIÓN TRANSITORIA
+
+Artículo único transitorio: Los propietarios de proyectos que cuenten con permiso de  
+edificación otorgado con anterioridad a la fecha de entrada en vigencia del presente decreto, y  
+que a esa fecha no hayan obtenido la recepción definitiva de las obras respectivas, podrán  
+acogerse a las disposiciones del presente decreto, para cuyo efecto deberán solicitar la  
+correspondiente solicitud de modificación de proyecto según lo dispuesto en el artículo 5.1.17.
+
+Para estos efectos, se entenderá que el propietario se acoge a las nuevas normas cuando la  
+modificación solicitada contemple un aumento de la superficie edificada autorizada en el  
+permiso original, el cual, no obstante lo dispuesto en el inciso segundo del artículo 5.1.18., en  
+ningún caso podrá ser superior al 20% de dicha superficie, y siempre que no se incorporen  
+nuevos destinos no admitidos por las normas vigentes al momento de solicitar la modificación.
+
+En lo demás, y en cuanto resulte compatible con la naturaleza de esta disposición transitoria,  
+se aplicarán las reglas contenidas en el artículo 5.1.18. de la presente Ordenanza.
+
+La facultad establecida en este artículo podrá ejercerse dentro del plazo de dos años contado  
+desde la entrada en vigencia del presente decreto, transcurrido el cual los permisos deberán  
+ajustarse íntegramente a las normas vigentes al momento de su otorgamiento.
+
+*[Agregado por D.S. 68 – D.O. 02.10.2026: disposición transitoria del decreto (no se incorpora al texto de la OGUC); texto tomado del Diario Oficial N° 44.564-B, CVE 2882089.]*
 
 ANEXO 1-22 FEBRERO 2026

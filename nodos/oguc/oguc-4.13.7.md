@@ -8,8 +8,8 @@ vigencia: vigente
 version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: 369-374
 modificaciones: []
-resumen: "Terminales y depósitos de vehículos van en zonas de infraestructura y actividades productivas; las categorías A1-A4 y B1-B3 también en comercio y servicios (a 1.000 m entre sí si hay uso residencial). Regula pasajeros y servicios higiénicos."
-palabras_clave: ["terminal de buses", "depósito de vehículos", "uso de suelo", "1.000 m", "áreas verdes", "servicios higiénicos", "movimiento de pasajeros", "cierros", "zonificación"]
+resumen: "Terminales y depósitos de buses y taxis colectivos van en infraestructura y actividades productivas; las categorías A1-A4 y B1-B3 también en comercio y servicios (a 1.000 m entre sí si hay residencial); fija vía de acceso, franja verde y cierros."
+palabras_clave: ["terminal de buses", "depósito de vehículos", "locomoción colectiva", "taxis colectivos", "categorías A1 B1", "vía de acceso", "franja arborizada", "cierro", "área de lavado", "servicios higiénicos de conductores"]
 relaciones:
   cita: [oguc-4.13.2]
   cita_externa: []

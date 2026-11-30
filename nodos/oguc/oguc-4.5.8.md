@@ -12,8 +12,8 @@ modificaciones:
 - Modificado por D.S. 50 – D.O. 04.03.16, agrega frase.
 - Modificado por D.S. 50 – D.O. 04.03.16, agrega frase.
 - Modificado por D.S. 40 – D.O. 20.06.95, por D.S. 259 – D.O. 16.03.04, eliminado inciso 13º.
-resumen: "Servicios higiénicos en locales escolares y hogares estudiantiles: separados para alumnos y personal, con baño de discapacidad, y dotación de artefactos por nivel y alumnos. Excepción rural sin agua potable (letrinas)."
-palabras_clave: ["baños", "servicios higiénicos", "artefactos sanitarios", "colegio", "discapacidad", "letrinas", "ducha", "dotación de baños"]
+resumen: "Servicios higiénicos en locales escolares y hogares estudiantiles: separados para alumnos y personal, con baño para discapacitados, y dotación de artefactos por nivel y número de alumnos; excepción rural sin agua potable (letrinas)."
+palabras_clave: ["baños de colegio", "servicios higiénicos", "artefactos sanitarios", "sala cuna", "jardín infantil", "duchas", "lavamanos", "inodoros", "urinario", "letrinas"]
 relaciones:
   cita: [oguc-4.1.7]
   cita_externa: []

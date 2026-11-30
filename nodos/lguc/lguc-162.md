@@ -17,8 +17,8 @@ modificaciones:
 - Inciso reemplazado por la letra b) del artículo 27 de la Ley Nº 18.101-D.O. 29.01.82 y modificaciones como aparece en el texto por la letra b) del artículo 1º de la Ley Nº 19.021 - D.O. 03.01.91.
 - Inciso reemplazado por el que aparece en el texto por la letra b) del artículo 27 de la Ley Nº 18.101 - D.O. 29.01.82.
 - Inciso agregado por el que aparece en el texto, por artículo 3 de la Ley Nº19.864 – D.O. 08.04.03
-resumen: "Viviendas económicas: hasta 140 m2 edificados por unidad, que cumplen el DFL 2 de 1959 y gozan de sus beneficios. Se admite pequeño comercio o jardín infantil sin perder franquicias y se regula el cambio de destino."
-palabras_clave: ["vivienda económica", "DFL 2", "140 m2", "beneficios tributarios", "pequeño comercio", "jardín infantil", "cambio de destino", "franquicias"]
+resumen: "Viviendas económicas: hasta 140 m2 edificados por unidad, con los beneficios del DFL 2 de 1959. Admiten pequeño comercio, taller, actividad profesional o jardín infantil sin perder franquicias; cambio de destino solo tras 5 años de la recepción."
+palabras_clave: ["vivienda económica", "DFL 2", "140 m2", "beneficios tributarios", "pequeño comercio", "jardín infantil", "cambio de destino", "franquicias", "taller artesanal"]
 relaciones:
   cita: []
   cita_externa:

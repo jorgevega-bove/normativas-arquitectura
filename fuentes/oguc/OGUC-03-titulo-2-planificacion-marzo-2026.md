@@ -6109,6 +6109,8 @@ artículos 2.6.15. y 2.6.16. de este mismo Capítulo: 2
 
 a) Estar emplazado en un terreno cuya superficie total sea igual o superior a 2.500 m2.;  
 
+*[Modificado por D.S. 68 – D.O. 02.10.2026, sustituye el literal a) del número 1 del inciso primero.]*
+
 b) Estar emplazado en un terreno que constituya en sí una manzana existente,  
 resultante o no de una fusión predial, cualquiera sea la superficie total de ésta;
 
@@ -6118,11 +6120,7 @@ no sea inferior a 2.500 m2.
 
 3
 
-*[Numeral 2 "Condición de uso" eliminado por D.S. 68 – D.O. 02.10.2026.]*  
-
-El distanciamiento entre los edificios que contempla el proyecto y los deslindes con  
-los predios vecinos, no podrá ser inferior a 10 m., aunque se emplace en áreas de  
-construcción continua obligatoria.
+*[Modificado por D.S. 68 – D.O. 02.10.2026, elimina el número 2 "Condición de uso" del inciso primero, incluido su párrafo final sobre distanciamiento de 10 m a los deslindes.]*
 
 1 Modificado por D.S. 112 – D.O. 05.01.93; por D.S. 75 – D.O. 25.06.01; por D.S. 217 – D.O. 20.02.02; por D.S. 19.03.02; por  
 D.S. 94 - D.O. 18.06.08; por D.S. 57 – D.O. 06.04.23, reemplaza expresión.  
@@ -6172,7 +6170,7 @@ a) Que el terreno enfrente en al menos 20 metros a una vía existente o proyecta
    igual o superior a 5.000 m2, la vía deberá contar, además, con una calzada de al menos 14  
    metros de ancho.  
 
-*[Modificado por D.S. 68 – D.O. 02.10.2026, artículo 2.6.4: sustituye la condición de dimensión del literal a) del número 1 (2.500 m2), elimina el número 2 e inciso segundo letra a) sobre vía y calzada.]*
+*[Modificado por D.S. 68 – D.O. 02.10.2026, sustituye el primer párrafo del literal a) del inciso segundo.]*
 
 En el caso que la calzada no se encuentre materializada con las características  
 señaladas, deberá ser ensanchada por el proyecto, hasta encontrarse o empalmarse  

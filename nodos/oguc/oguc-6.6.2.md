@@ -8,8 +8,8 @@ vigencia: vigente
 version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: 510-512
 modificaciones: []
-resumen: "Los polígonos de beneficios para viviendas integradas se definen por cercanía a estaciones de transporte mayor (hasta 700 m), ejes de transporte público (hasta 500 m) o sectores con equipamientos, parques y paraderos."
-palabras_clave: ["polígono", "viviendas integradas", "metro", "estación", "transporte público", "distancia peatonal", "700 m", "500 m", "eje estructurante", "equipamiento"]
+resumen: "Los polígonos de beneficios para viviendas integradas se definen por cercanía a estaciones de transporte mayor (hasta 700 m), ejes de transporte (hasta 500 m) o sectores con cuatro equipamientos o parques y paraderos a 500 m."
+palabras_clave: ["viviendas integradas", "polígono de beneficios", "700 metros", "500 metros", "metro", "eje estructurante", "equipamiento", "área verde 5.000 m2", "paradero", "incentivo normativo"]
 relaciones:
   cita: [oguc-6.6.4]
   cita_externa: []
