@@ -12,8 +12,8 @@ modificaciones:
 - 'Modificado por D.S. 10 – D.O. 23.02.2026, agrega frase al final del inciso primero (vigente desde el 25.04.2026). Corregido el 2026-11-30 según el texto del Diario Oficial (CVE 2768519) y LeyChile: la versión MINVU de marzo de 2026 no la incluía.'
 - Modificado por D.S. 10 - D.O. 23.05.09, agrega inciso.
 - Modificado por D.S. 68 – D.O. 02.10.2026, agrega inciso final.
-resumen: "Exige permiso del Director de Obras Municipales para construir, reconstruir, reparar, alterar, ampliar o demoler y para obras menores; fija reglas de regularización anterior a 1959 y de reconstrucción tras catástrofe."
-palabras_clave: ["permiso de edificación", "permiso de obra menor", "DOM", "demolición", "regularización anterior a 1959", "reconstrucción", "catástrofe", "ampliación"]
+resumen: "Exige permiso del DOM para construir, reconstruir, reparar, alterar, ampliar, demoler y obras menores, salvo excepciones o técnicas habilitantes alternativas; regula regularización anterior a 1959 y reconstrucción tras catástrofe."
+palabras_clave: ["permiso de edificación", "permiso de obra menor", "DOM", "demolición", "regularización anterior a 1959", "reconstrucción", "catástrofe", "ampliación", "técnicas habilitantes alternativas", "declaración jurada"]
 relaciones:
   cita: [oguc-5.1.4, lguc-60]
   cita_externa: []

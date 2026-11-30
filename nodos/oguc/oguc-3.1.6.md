@@ -10,8 +10,8 @@ pagina_pdf: 217-218
 modificaciones:
 - Modificado por D.S. 112 - D.O. 05.01.93; por D.S. 4 - D.O. 07.03.94; por D.S. 75 - D.O. 25.06.01; por D.S. 99 - D.O. 06.09.08; por D.S. 14 – D.O. 22.02.18, reemplaza inciso.
 - Modificado por D.S. 5 – D.O. 22.05.2026, reemplaza el artículo (vigente desde el 22.06.2026).
-resumen: "Antecedentes para aprobar permiso de urbanización de terrenos afectos a utilidad pública y la división de predios afectos, según los numerales 2 y 3 del art. 2.2.4."
-palabras_clave: ["terrenos afectos a utilidad pública", "urbanización", "división de predio", "art. 2.2.4", "planos de urbanización", "DOM"]
+resumen: "Antecedentes para el permiso de urbanización en copropiedad con predio afecto a utilidad pública y en urbanizaciones voluntarias: solicitud con declaración jurada, CIP, autorización municipal, planos, memoria y accesibilidad."
+palabras_clave: ["permiso de urbanización", "urbanización voluntaria", "copropiedad", "predio afecto a utilidad pública", "autorización municipal", "plano de accesibilidad", "proyectos de urbanización", "memoria explicativa", "CIP"]
 relaciones:
   cita: [oguc-2.2.4, oguc-2.2.4-bis, oguc-1.2.2, oguc-2.2.8]
   cita_externa: []

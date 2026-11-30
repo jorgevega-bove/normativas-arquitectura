@@ -18,8 +18,8 @@ modificaciones:
 - Modificado por D.S. 10 – D.O. 23.02.26. Agrega frase.
 - Modificado por D.S. 68 – D.O. 02.10.2026, agrega inciso final.
 - Modificado por D.S. 5 – D.O. 22.05.2026, elimina la palabra "existentes" en el epígrafe que antecede al artículo 7.2.2. (vigente desde el 22.06.2026).
-resumen: "En zonas de catástrofe, permisos y recepciones simplificados para obra nueva, reparación y regularización ligados a la reconstrucción; se piden dentro de 2 años del decreto (prorrogable), la DOM resuelve en 30 días; la reposición permite hasta +20%."
-palabras_clave: ["zona de catástrofe", "reconstrucción", "terremoto", "permiso simplificado", "reposición", "plazo de 2 años", "20% de ampliación", "declaración jurada de inicio de obras", "inhabitabilidad", "excepciones de urbanización"]
+resumen: "En zonas de catástrofe, permisos y recepciones simplificados para reconstruir, reponer o regularizar; solicitud dentro de 2 años del decreto (prórroga igual), DOM resuelve en 30 días; reposición con aumento máximo de 20%."
+palabras_clave: ["catástrofe", "reconstrucción", "reposición", "terremoto", "zona afectada", "permiso simplificado", "plazo de dos años", "30 días", "declaración jurada de inicio de obras", "excepciones de urbanización"]
 relaciones:
   cita: [oguc-1.6.3, oguc-1.6.11, lguc-116-bis-d, lguc-161-bis, oguc-2.3.8, oguc-3.2.9, ley-16282-27]
   cita_externa: []

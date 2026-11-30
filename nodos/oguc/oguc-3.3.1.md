@@ -11,8 +11,8 @@ modificaciones:
 - Modificado por D.S. 183 – D.O. 22.03.05, agrega inciso 6º.
 - Modificado por D.S. 14 – D.O. 22.02.18, agrega inciso final (vigente a partir del 18.11.2021, según D.S. 16 – D.O. 18.11.2020).
 - Modificado por D.S. 5 – D.O. 22.05.2026, agrega inciso final (vigente desde el 22.06.2026).
-resumen: "La DOM puede aceptar garantizar obras de urbanización pendientes, fijando plazo y garantía por el monto total; se puede reemplazar la garantía según avance y pedir nuevo plazo por fuerza mayor. Las garantías del IMIV se rigen por el art. 1.5.4."
-palabras_clave: ["garantía de urbanización", "obras pendientes", "boleta de garantía", "urbanización garantizada", "recepción parcial", "certificado de urbanización", "plazo de ejecución", "fuerza mayor", "loteo DFL 2"]
+resumen: "Garantía de obras de urbanización pendientes: la DOM fija plazo de ejecución y exige garantía por el monto total; se puede reemplazar o ampliar plazo por fuerza mayor. No procede urbanización garantizada para urbanizaciones voluntarias (2.2.4 Bis)."
+palabras_clave: ["garantía de urbanización", "urbanización garantizada", "obras pendientes", "boleta de garantía", "plazo de ejecución", "artículo 136 LGUC", "certificado de urbanización", "urbanización voluntaria", "loteo con construcción simultánea", "fuerza mayor"]
 relaciones:
   cita: [lguc-136, lguc-144, oguc-1.5.4, oguc-2.2.4-bis]
   cita_externa: []

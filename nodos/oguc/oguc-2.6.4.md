@@ -23,8 +23,8 @@ modificaciones:
 - Modificado por D.S. 103 – D.O. 11.07.07, reemplaza artículo.
 - Modificado por D.S. 10 – D.O. 23.05.09, reemplaza inciso.
 - Modificado por D.S. 5 – D.O. 22.05.2026, reemplaza los incisos tercero y cuarto (vigente desde el 22.06.2026).
-resumen: "Un proyecto es Conjunto Armónico si está en terreno de 2.500 m2 o más, en una manzana completa o fusión predial, o junto a Monumentos Nacionales o inmuebles de conservación histórica; exige vía de 20 m y mejoramiento del espacio público."
-palabras_clave: ["conjunto armónico", "artículos 107 108 109", "2.500 m2", "manzana", "fusión predial", "monumento nacional", "inmueble de conservación histórica", "mejoramiento del espacio público", "incentivo de constructibilidad"]
+resumen: "Conjunto Armónico: terreno de 2.500 m2 o más, manzana o fusión predial, o junto a Monumentos o inmuebles de conservación histórica; exige frente de 20 m a vía de 20 m (calzada 14 m desde 5.000 m2) y mejorar el espacio público."
+palabras_clave: ["conjunto armónico", "artículos 107 108 109", "2.500 m2", "manzana", "fusión predial", "monumento nacional", "inmueble de conservación histórica", "mejoramiento del espacio público", "plano de detalle", "5.000 m2"]
 relaciones:
   cita: [lguc-107, lguc-108, lguc-109, oguc-2.6.15, oguc-2.6.16, lguc-63, oguc-3.1.6]
   cita_externa: []

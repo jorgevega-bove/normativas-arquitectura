@@ -10,8 +10,8 @@ pagina_pdf: '144'
 modificaciones:
 - Modificado por D.S. 14 – D.O. 22.02.18, agrega artículo (vigente desde el 18.11.2020).
 - Modificado por D.S. 5 – D.O. 22.05.2026, el artículo 2.2.4. Bis pasa a ser 2.2.4. Bis A; agrega en el inciso tercero, después de "del artículo 2.2.4.", la frase "y la letra a) del numeral 2 del artículo 2.2.4. Bis" (vigente desde el 22.06.2026).
-resumen: "Estándares mínimos de conexión vial para proyectos desvinculados de la vialidad: en área rural, vía en tierra estabilizada con evacuación de aguas lluvia (puede ser servidumbre); en área urbana, pavimento frente al predio hasta 7 m de calzada."
-palabras_clave: ["conexión vial", "servidumbre de tránsito", "área rural", "predio interior", "pavimento", "calzada", "aguas lluvia", "mitigación vial", "IMIV", "acceso a vía pública"]
+resumen: "Proyectos aprobados en área rural (art. 55 LGUC) sin conexión vial deben unirse a una vía pública con tierra estabilizada y aguas lluvia; en área urbana desvinculada, pavimentar frente al predio hasta el eje (máx. 7 m). Exige mitigaciones IMIV."
+palabras_clave: ["conexión vial", "vía pública", "área rural", "artículo 55 LGUC", "estándares de urbanización", "pavimento en tierra estabilizado", "servidumbre de tránsito", "IMIV", "predio desvinculado de la vialidad", "urbanización fuera del terreno propio"]
 relaciones:
   cita: [lguc-55, oguc-1.5.1, oguc-2.2.4, oguc-2.2.4-bis]
   cita_externa: []

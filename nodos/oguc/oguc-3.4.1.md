@@ -20,8 +20,8 @@ modificaciones:
 - Modificado por D.S. 99 - D.O. 06.09.08, agrega inciso.
 - Modificado por D.S. 5 – D.O. 22.05.2026, reemplaza en el inciso quinto "acogido a las disposiciones de la Ley Nº 19.537" por "que se acogerá al régimen de copropiedad inmobiliaria" (vigente desde el 22.06.2026).
 - Modificado por D.S. 10 – D.O. 28.11.18, agrega nuevo inciso.
-resumen: "Recepción definitiva total o parcial de obras de urbanización: solicitud con certificados de pavimentación (Serviu), sanitarias, electricidad, gas, plantaciones y telecomunicaciones, medidas del IMIV y plano definitivo; se levanta acta."
-palabras_clave: ["recepción de urbanización", "certificados de ejecución", "Serviu", "empresa sanitaria", "alumbrado público", "plano de loteo definitivo", "telecomunicaciones", "IMIV", "recepción parcial", "acta de recepción"]
+resumen: "Recepción definitiva total o parcial de obras de urbanización: solicitud, certificados de pavimento, sanitarias, electricidad, gas, telecomunicaciones, ornato, mitigación vial y plano definitivo. Rige para loteos, divisiones afectas y voluntarias."
+palabras_clave: ["recepción de obras de urbanización", "recepción definitiva parcial", "certificados de ejecución", "SERVIU", "plano definitivo de loteo", "urbanización voluntaria", "división afecta", "copropiedad", "IMIV", "telecomunicaciones"]
 relaciones:
   cita: [oguc-2.2.4, oguc-2.2.4-bis, ley-18168-7-quater, lguc-118]
   cita_externa: []

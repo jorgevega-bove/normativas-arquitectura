@@ -16,8 +16,8 @@ modificaciones:
 - Modificado por D.S. 75 - D.O. 25.06.01, agrega inciso.
 - 'Modificado por D.S. 5 – D.O. 22.05.2026, elimina el inciso cuarto, que decía: "Si se hubiere aprobado previamente un anteproyecto y el revisor independiente declara en el informe favorable que el proyecto se ajusta íntegramente al anteproyecto, el Director de Obras Municipales omitirá la verificación de los antecedentes y otorgará el permiso sin más trámite, sin perjuicio de lo dispuesto en el inciso cuarto del artículo 116 Bis A) de la Ley General de Urbanismo y Construcciones." (vigente desde el 22.06.2026).'
 - Modificado por D.S. 75 – D.O. 25.06.01, agrega inciso.
-resumen: "El DOM otorga el permiso si los antecedentes cumplen la normativa, previo pago de derechos. Plazo de 30 días, o 15 con revisor independiente favorable (que además rebaja los derechos en 30%)."
-palabras_clave: ["plazo del permiso", "revisor independiente", "derechos municipales", "DOM", "30 días", "15 días", "observaciones", "permiso de loteo", "permiso de subdivisión"]
+resumen: "La DOM otorga el permiso de loteo, urbanización o división si cumple normas y antecedentes; resuelve en 30 días (15 con revisor independiente). Con observaciones, acta única y 60 días para subsanar, o rechazo. Derechos rebajados 30% con revisor."
+palabras_clave: ["permiso de loteo", "plazo 30 días", "revisor independiente", "acta de observaciones", "60 días", "rechazo de solicitud", "derechos municipales", "división afecta", "urbanización voluntaria", "DOM"]
 relaciones:
   cita: [lguc-68, oguc-2.2.4-bis, oguc-5.1.14]
   cita_externa: []

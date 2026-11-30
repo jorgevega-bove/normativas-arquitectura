@@ -18,8 +18,8 @@ modificaciones:
 - Modificado por D.S. 217 - D.O. 20.02.02, reemplaza letra a).
 - Modificado por D.S. 75 - D.O. 25.06.01, reemplaza artículo.
 - Modificado por D.S. 5 – D.O. 22.05.2026, reemplaza el inciso segundo y final (vigente desde el 22.06.2026).
-resumen: "Obligación de urbanizar: en loteos (pavimentos, redes, cesiones del art. 70), en copropiedad con predio afecto a utilidad pública y en subdivisiones afectas (cesión máx. 30%). Rige también loteo con construcción simultánea."
-palabras_clave: ["obras de urbanización", "loteo", "subdivisión afecta", "utilidad pública", "cesiones gratuitas", "copropiedad inmobiliaria", "30%", "recepción parcial", "construcción simultánea", "pavimento"]
+resumen: "El propietario debe urbanizar y ceder en loteos, en copropiedad con predio afecto a utilidad pública (máx. 44% del predio) y en divisiones afectas (máx. 30%). Puede urbanizar y ceder más, con aprobación municipal y un solo permiso."
+palabras_clave: ["obras de urbanización", "loteo", "división afecta", "utilidad pública", "cesiones gratuitas", "cesión voluntaria", "copropiedad inmobiliaria", "44%", "30%", "recepción parcial"]
 relaciones:
   cita: [oguc-2.2.5, oguc-3.3.1, oguc-3.4.3, oguc-5.2.5]
   cita_externa: []

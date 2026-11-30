@@ -10,8 +10,8 @@ pagina_pdf: 227-228
 modificaciones:
 - Modificado por D.S. 5 – D.O. 22.05.2026, reemplaza en el inciso primero "en el artículo 2.2.4. de esta Ordenanza" por "en los artículos 2.2.4. y 2.2.4. Bis de esta Ordenanza" (vigente desde el 22.06.2026).
 - Modificado por D.S. 75 – D.O. 25.06.01; por D.S. 217 – D.O. 20.02.02; por D.S. 10 - D.O. 23.05.09, reemplaza artículo.
-resumen: "El urbanizador debe ejecutar a su costa plantaciones y obras de ornato (mobiliario, iluminación, pavimentos peatonales, vegetación con riego) mediante un proyecto aprobado y recibido por la DOM."
-palabras_clave: ["áreas verdes", "plantaciones", "obras de ornato", "mobiliario urbano", "paisajismo", "riego", "urbanizador", "iluminación"]
+resumen: "El urbanizador ejecuta a su costa plantaciones y obras de ornato (mobiliario urbano, iluminación, pavimentos peatonales, vegetación con riego) de las urbanizaciones de los arts. 2.2.4 y 2.2.4 Bis; requiere proyecto aprobado y recibido por la DOM."
+palabras_clave: ["plantaciones", "obras de ornato", "áreas verdes", "mobiliario urbano", "iluminación", "riego", "urbanizador", "urbanización voluntaria", "recepción DOM", "artículo 134 LGUC"]
 relaciones:
   cita: [oguc-2.2.4, oguc-2.2.4-bis, lguc-134]
   cita_externa: []

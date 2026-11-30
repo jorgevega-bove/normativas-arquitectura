@@ -14,8 +14,8 @@ modificaciones:
 - Modificado por D.S. 14 – D.O. 22.02.18, agrega inciso (vigente a partir del 18.11.2021, según D.S. 16 – D.O. 18.11.2020).
 - Modificado por D.S. 14 – D.O. 22.02.18, agrega inciso (vigente a partir del 18.11.2021, según D.S. 16 – D.O. 18.11.2020).
 - Modificado por D.S. 5 – D.O. 22.05.2026, agrega "A." después de "2.2.4. Bis" en el inciso final (vigente desde el 22.06.2026).
-resumen: "Subdivisión o urbanización fuera del límite urbano (art. 55 LGUC): se presenta a Seremi Agricultura (45 días, con SAG), luego informe Seremi Minvu (30 días) que fija el grado de urbanización, y finalmente permiso de la DOM."
-palabras_clave: ["subdivisión rural", "fuera del límite urbano", "artículo 55", "Seremi de Agricultura", "SAG", "informe Seremi Minvu", "45 días", "30 días", "urbanización rural", "parcelación"]
+resumen: "Subdivisión y urbanización fuera del límite urbano: trámite ante la Seremi de Agricultura (45 días, informe SAG) y la Seremi Minvu (30 días), luego la DOM. Exige IMIV si genera crecimiento urbano y conexión con una vía pública (2.2.4 Bis A)."
+palabras_clave: ["subdivisión rural", "fuera del límite urbano", "Seremi de Agricultura", "SAG", "Seremi Minvu", "plazo 45 días", "plazo 30 días", "área rural", "IMIV", "artículo 55 LGUC", "parcelación"]
 relaciones:
   cita: [oguc-2.1.19, oguc-2.2.10, oguc-6.3.3, oguc-2.2.4-bis-a]
   cita_externa: []

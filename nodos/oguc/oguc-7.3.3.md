@@ -9,8 +9,8 @@ version: OGUC marzo 2026 + D.S. 5/2025 (D.O. 22.05.2026) + D.S. 68 (D.O. 02.10.2
 pagina_pdf: '537'
 modificaciones:
 - Modificado por D.S. 5 – D.O. 22.05.2026, elimina el vocablo "existente" en el inciso final (vigente desde el 22.06.2026).
-resumen: "Terminada una obra emplazada en zona de catástrofe, se pide recepción definitiva (parcial o total) a la DOM o SEREMI, con certificados de instalaciones e informe del arquitecto y del revisor independiente."
-palabras_clave: ["recepción definitiva", "recepción parcial", "catástrofe", "certificados instalaciones", "informe arquitecto", "revisor independiente", "DOM"]
+resumen: "Recepción definitiva, total o parcial, de obras de reconstrucción o regularización en zonas de catástrofe (7.2.2 y 7.2.3): se pide a la DOM o Seremi con certificados de instalaciones e informe del arquitecto; debe haber una recepción total."
+palabras_clave: ["recepción definitiva", "catástrofe", "recepción parcial", "reconstrucción", "regularización", "certificados de instalaciones", "informe del arquitecto", "revisor independiente", "Seremi"]
 relaciones:
   cita: [oguc-7.2.2, oguc-7.2.3]
   cita_externa: []

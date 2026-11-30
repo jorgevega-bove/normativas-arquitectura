@@ -13,8 +13,8 @@ modificaciones:
 - Modificado por D.S. 50 – D.O. 04.03.16, reemplaza y agrega expresiones.
 - Modificado por D.S. 50 – D.O. 04.03.16, agrega frase.
 - Modificado por D.S. 75 – D.O. 25.06.01; por D.S. 50 – D.O. 04.03.16, reemplaza expresión.
-resumen: "La pavimentación de vías y obras complementarias es de cargo del urbanizador; anchos mínimos de calzada (21 a 7 m) y vereda (2 a 1,2 m), calzada de hormigón de 0,12 m o asfalto, veredas con pendiente transversal 2% y soluciones de pavimento."
-palabras_clave: ["pavimentación", "calzada", "vereda", "hormigón 12 cm", "ancho de vereda", "SERVIU", "pavimento de pasajes", "solera", "pendiente transversal 2%", "loteo"]
+resumen: "La pavimentación de vías y obras complementarias es de cargo del urbanizador (arts. 2.2.4 y 2.2.4 Bis); fija anchos mínimos de calzada y vereda por tipo de vía, pavimento definitivo (hormigón 0,12 m) y soluciones para veredas."
+palabras_clave: ["pavimentación", "calzada", "vereda", "ancho mínimo de calzada", "SERVIU", "hormigón", "adoquines", "ruta accesible", "rampas", "urbanizador", "pasajes"]
 relaciones:
   cita: [oguc-2.2.4, oguc-2.2.4-bis, oguc-2.2.8]
   cita_externa: []

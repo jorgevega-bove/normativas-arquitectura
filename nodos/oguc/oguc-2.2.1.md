@@ -14,8 +14,8 @@ modificaciones:
 - Modificado por D.S. 75 – D.O. 25.06.01, reemplaza artículo.
 - Modificado por D.S. 5 – D.O. 22.05.2026, reemplaza "las letras anteriores" por "el inciso anterior" (vigente desde el 22.06.2026).
 - Modificado por D.S. 5 – D.O. 22.05.2026, agrega inciso final (vigente desde el 22.06.2026).
-resumen: "Define urbanización y sus dos gestiones (obras dentro del predio por el propietario; obras en espacio público por municipios). Fija la contribución de pavimentación del propietario (acera 3 m, calzada 5 m) según Ley 8.946."
-palabras_clave: ["urbanización", "obras de urbanización", "pavimentación", "contribución de pavimentación", "loteo", "espacio público", "ensanche", "calzada", "acera"]
+resumen: "La urbanización solo en área urbana (rural excepcional, art. 55 LGUC) y tiene tres gestiones: obras del propietario en su predio ligadas a la división, obras públicas y urbanización voluntaria. Fija la contribución de pavimentación (Ley 8.946)."
+palabras_clave: ["urbanización", "obras de urbanización", "urbanización voluntaria", "contribución de pavimentación", "loteo", "espacio público", "ensanche", "calzada", "acera", "tipos de gestión"]
 relaciones:
   cita: [lguc-55, oguc-2.2.4, oguc-2.2.4-bis]
   cita_externa: []

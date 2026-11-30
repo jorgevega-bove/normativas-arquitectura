@@ -11,8 +11,8 @@ modificaciones:
 - Modificado por D.S. 112 – D.O. 05.01.93; por D.S. 173 – D.O. 12.03.97, reemplaza artículo.
 - Modificado por D.S. 5 – D.O. 22.05.2026, reemplaza el inciso primero (vigente desde el 22.06.2026).
 - Modificado por D.S. 5 – D.O. 22.05.2026, agrega inciso segundo (vigente desde el 22.06.2026).
-resumen: "La subdivisión, el loteo y la urbanización de loteos existentes requieren permiso de la Dirección de Obras Municipales."
-palabras_clave: ["subdivisión", "loteo", "urbanización", "permiso", "DOM", "dividir terreno", "parcelación"]
+resumen: "Requieren permiso de la DOM la subdivisión, la división afecta, el loteo, la urbanización de predios afectos a utilidad pública en copropiedad y la urbanización voluntaria. Las obras en espacio público (numeral 2 del 2.2.1) no lo requieren."
+palabras_clave: ["permiso de loteo", "permiso de subdivisión", "división afecta", "urbanización voluntaria", "copropiedad", "permiso DOM", "obras de urbanización", "utilidad pública"]
 relaciones:
   cita: [oguc-2.2.1]
   cita_externa: []

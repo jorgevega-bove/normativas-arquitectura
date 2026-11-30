@@ -21,8 +21,8 @@ modificaciones:
 - Modificado por D.S. 75 – D.O. 25.06.01, reemplaza inciso 4º.
 - Modificado por D.S. 112 – D.O. 05.01.93; por D.S. 85 – D.O. 28.08.93; por D.S. 4 – D.O. 07.03.94; por D.S. 173 – D.O. 12.03.97; por D.S. 10 – D.O. 28.11.18, elimina término.
 - Modificado por D.S. 75 – D.O. 25.06.01, reemplaza inciso 5º.
-resumen: "Documentos para aprobar anteproyecto de loteo: solicitud, avalúo fiscal, CIP, plano de situación actual y plano del anteproyecto (esc. mín. 1:1.000, curvas de nivel, vías, lotes, cesiones), plano de accesibilidad y medidas contra riesgos."
-palabras_clave: ["anteproyecto de loteo", "requisitos del loteo", "plano de loteo", "curvas de nivel", "cesiones", "avalúo fiscal", "CIP", "plano de accesibilidad", "escala 1:1.000", "rutas accesibles"]
+resumen: "Antecedentes para aprobar anteproyectos de loteo ante la DOM: solicitud con declaración jurada, avalúo, CIP, planos (1:1.000; lotes, vías, cesiones, accesibilidad), cuadro de superficies y autorización municipal de cesiones voluntarias."
+palabras_clave: ["anteproyecto de loteo", "plano de loteo", "cesiones", "cesión voluntaria", "accesibilidad", "curvas de nivel", "certificado de informaciones previas", "declaración jurada", "cuadro de superficies", "DOM"]
 relaciones:
   cita: [oguc-1.2.2, oguc-2.2.8, lguc-70, oguc-2.2.5, oguc-2.2.4, oguc-6.2.5, oguc-1.4.9, oguc-1.4.11]
   cita_externa: []

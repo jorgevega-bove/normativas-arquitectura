@@ -21,8 +21,8 @@ modificaciones:
 - Modificado por D.S. 5 – D.O. 22.05.2026, reemplaza "2.2.4. Bis" por "2.2.4. Bis A" en el numeral 3 (antepenúltimo párrafo, según el alcance de la Contraloría, Of. N° OF92596/2026) (vigente desde el 22.06.2026).
 - Modificado por D.S. 10 – D.O. 23.02.26, agrega párrafo final.
 - 'Corregido el 2026-11-30: "áreas, zonas" y "áreas de protección", como dice el número 12.4.2 del D.S. 10 – D.O. 23.02.2026 (CVE 2768519) y LeyChile; la versión MINVU de marzo de 2026 decía "áreas zonas" y "áreas de proyección".'
-resumen: "Permisos simplificados de construcciones nuevas en zonas de catástrofe: obra nueva, ampliación y loteos de planes de reconstrucción, reconstrucción de lo dañado y reposición, con normas urbanísticas reducidas y antecedentes específicos por tipo."
-palabras_clave: ["reconstrucción", "reposición", "obra nueva en catástrofe", "loteo", "proyecto tipo", "condominio de densificación", "derechos municipales", "declaración jurada de inicio de obras", "Seremi excepciones", "vivienda social"]
+resumen: "Permisos simplificados en zonas de catástrofe para reconstruir viviendas o edificaciones dañadas, edificar nuevas dentro de un plan y reponer (aumento máx. 20%); solo normas urbanísticas básicas; declaración jurada de inicio si no hay restricciones."
+palabras_clave: ["reconstrucción", "reposición de viviendas", "catástrofe", "permiso de edificación", "proyecto tipo", "declaración jurada de inicio de obras", "derechos municipales", "área rural", "zona afectada", "2.2.4 Bis A"]
 relaciones:
   cita: [oguc-1.6.3, oguc-6.2.9, oguc-2.1.36, oguc-5.1.7, oguc-5.9.1, oguc-5.9.2, oguc-5.9.3, oguc-5.9.5, oguc-5.9.7, oguc-2.6.2, oguc-2.6.3, oguc-6.1.10, oguc-5.1.25, oguc-3.1.5, lguc-116-bis-d, oguc-5.1.28, lguc-55, oguc-2.2.4-bis-a, oguc-6.3.3, oguc-6.3.4, lguc-130, lguc-161-bis, lguc-59-bis, oguc-7.2.1]
   cita_externa: []

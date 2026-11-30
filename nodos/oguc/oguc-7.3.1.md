@@ -10,8 +10,8 @@ pagina_pdf: '537'
 modificaciones:
 - Modificado por D.S. 10 – D.O. 23.02.26, agrega párrafo final.
 - 'Corregido el 2026-11-30: "de acuerdo al Capítulo 6", como dice el número 15 del D.S. 10 – D.O. 23.02.2026 (CVE 2768519) y LeyChile; la versión MINVU de marzo de 2026 omitía "al".'
-resumen: "Las normas de los arts. 5.2.1 a 5.2.4 (recepción de obras) se aplican a las obras ejecutadas en zonas de catástrofe según los arts. 7.2.2 y 7.2.3 y el Capítulo 6 del Título 1."
-palabras_clave: ["recepción de obras", "catástrofe", "recepción definitiva", "normas aplicables", "procedimiento simplificado"]
+resumen: "Las normas de los arts. 5.2.1 a 5.2.4 sobre construcción se aplican a obras ejecutadas conforme a los arts. 7.2.2 y 7.2.3 y a las del Capítulo 6 del Título 1."
+palabras_clave: ["catástrofe", "ejecución de obras", "construcción", "normas de edificación", "reconstrucción", "obras de reparación"]
 relaciones:
   cita: [oguc-5.2.1, oguc-5.2.2, oguc-5.2.3, oguc-5.2.4, oguc-7.2.2, oguc-7.2.3]
   cita_externa: []

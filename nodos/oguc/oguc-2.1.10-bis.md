@@ -15,8 +15,8 @@ modificaciones:
 - Modificado por D.S. 29 – D.O. 14.02.26, agrega frase.
 - Modificado por D.S. 14 – D.O. 30.09.19, D.S. 29 – D.O. 14.02.26, reemplaza inciso.
 - Modificado por D.S. 29 – D.O. 14.02.26, agrega nuevo inciso final.
-resumen: "Materias del Plan Regulador Comunal: límite urbano, vialidad, utilidad pública, conservación histórica, zonificación (usos, constructibilidad, alturas, antejardines, rasantes, densidad, estacionamientos), riesgos e incentivos (no en zonas típicas)."
-palabras_clave: ["plan regulador comunal", "zonificación", "normas urbanísticas", "incentivos normativos", "zona típica", "zona de conservación histórica", "densidad", "estacionamientos", "integración social", "cuota de vivienda"]
+resumen: "Materias del Plan Regulador Comunal: límite urbano, vialidad, utilidad pública, conservación histórica, zonificación (usos, constructibilidad, alturas, rasantes, densidad), integración social, cierros e incentivos (no en zonas típicas)."
+palabras_clave: ["plan regulador comunal", "zonificación", "normas urbanísticas", "incentivos normativos", "zona típica", "zona de conservación histórica", "densidad", "estacionamientos", "integración social", "cierros"]
 relaciones:
   cita: [oguc-2.3.2, oguc-2.3.3, oguc-2.3.1, lguc-28, oguc-2.1.3, lguc-59, oguc-2.1.17, oguc-2.1.18, oguc-2.1.7, lguc-184, lguc-173, lguc-63, lguc-107, lguc-108, lguc-109]
   cita_externa: []

@@ -10,8 +10,8 @@ pagina_pdf: 524-526
 modificaciones:
 - Modificado por D.S. 10 – D.O. 23.02.26, reemplaza frase.
 - Modificado por D.S. 5 – D.O. 22.05.2026, elimina el vocablo "existente" en la letra b) del inciso cuarto (vigente desde el 22.06.2026).
-resumen: "Regulariza construcciones sin permiso o sin recepción, dañadas en zona de catástrofe y parte de un plan de reconstrucción: solo normas de uso de suelo, riesgo, habitabilidad, estructura e instalaciones; planos 1:50; la DOM resuelve en 30 días."
-palabras_clave: ["regularización", "catástrofe", "construcción sin recepción", "plan de reconstrucción", "permiso de reparación", "vivienda social", "derechos municipales", "planos 1:50", "antigüedad de la construcción"]
+resumen: "Regularización simplificada de construcciones sin permiso ni recepción en zona de catástrofe, dañadas y parte de un plan de reconstrucción: solo normas urbanísticas básicas, habitabilidad, estructura e instalaciones; la DOM resuelve en 30 días."
+palabras_clave: ["regularización", "catástrofe", "construcción sin permiso", "plan de reconstrucción", "reparación", "zona afectada", "normas de habitabilidad", "derechos municipales", "vivienda social", "recepción"]
 relaciones:
   cita: [oguc-5.1.7, oguc-5.9.1, oguc-5.9.2, oguc-5.9.3, oguc-5.9.5, lguc-130, lguc-116-bis-d]
   cita_externa: []

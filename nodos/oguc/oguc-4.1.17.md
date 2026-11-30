@@ -10,7 +10,7 @@ pagina_pdf: 280-282
 modificaciones:
 - Modificado por D.S. 10 – D.O. 17-12-2020; agrega nuevo artículo 4.1.17. (vigente desde el 05.05.2025)
 resumen: "Obliga a reutilizar aguas grises (ley 21.075) en edificaciones de 5.000 m2 o más (excepto vivienda, optativo) y en hospedaje, servicios, educación, comercio y terminales según carga de ocupación y región; regula ubicación de plantas de tratamiento."
-palabras_clave: ["aguas grises", "reutilización", "ley 21.075", "5.000 m2", "planta de tratamiento", "carga de ocupación", "sustentabilidad", "antejardín", "hospedaje", "terminal de transporte"]
+palabras_clave: ["aguas grises", "reutilización", "ley 21.075", "5.000 m2", "planta de tratamiento", "carga de ocupación", "sustentabilidad", "antejardín", "hospedaje"]
 relaciones:
   cita: [ley-21075-3]
   cita_externa: []

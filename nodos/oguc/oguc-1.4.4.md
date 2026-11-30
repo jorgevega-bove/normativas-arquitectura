@@ -21,7 +21,7 @@ modificaciones:
 - Modificado por D.S. 57 – D.O. 06.04.23, agrega numeral 6. D.S. 4 – D.O. 06.02.26, reemplaza número 6 por 7.
 - Modificado por D.S. 57 – D.O. 06.04.23, reemplaza inciso noveno por dos incisos.
 resumen: "La DOM emite el Certificado de Informaciones Previas (CIP) en 7 días (15 sin catastro) con las normas urbanísticas del predio; vale mientras no cambie la normativa. Detalla su contenido y el reclamo ante la Seremi."
-palabras_clave: ["certificado de informaciones previas", "CIP", "normas urbanísticas", "zona", "línea oficial", "utilidad pública", "certificado de número", "plazo 7 días", "informaciones previas", "riesgo"]
+palabras_clave: ["certificado de informaciones previas", "CIP", "normas urbanísticas", "zona", "línea oficial", "utilidad pública", "certificado de número", "plazo 7 días", "división afecta", "riesgo"]
 relaciones:
   cita: [lguc-116, oguc-2.3.2, oguc-2.2.4, lguc-65, lguc-184, lguc-183, oguc-5.1.15, lguc-28-quinquies, oguc-2.1.2]
   cita_externa: []

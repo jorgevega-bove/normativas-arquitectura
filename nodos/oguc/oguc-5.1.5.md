@@ -13,8 +13,8 @@ modificaciones:
 - Modificado por D.S. 5 – D.O. 22.05.2026, reemplaza en el inciso cuarto la expresión "5. y 6." por "5., 6., 7. y 8." (vigente desde el 22.06.2026).
 - Modificado por D.S. 7 – D.O. 28.09.23, intercala inciso quinto.
 - Modificado por D.S. 112 – D.O. 05.01.93; por D.S. 173 – D.O. 12.03.97; por D.S. 75 – D.O. 25.06.01, reemplaza artículo.
-resumen: "Antecedentes para pedir la aprobación de un anteproyecto de edificación a la DOM: solicitud, CIP, plano de ubicación y emplazamiento y otros; el revisor independiente es siempre voluntario en esta etapa."
-palabras_clave: ["anteproyecto", "aprobación de anteproyecto", "solicitud de anteproyecto", "certificado de informaciones previas", "plano de emplazamiento", "revisor independiente", "DOM"]
+resumen: "Antecedentes para pedir a la DOM aprobar un anteproyecto de edificación: solicitud, CIP, planos, sombras, cuadro de superficies; en loteo con construcción simultánea suma los numerales 1, 2, 4 a 8 del 3.1.4. Revisor independiente voluntario."
+palabras_clave: ["anteproyecto", "aprobación de anteproyecto", "solicitud de anteproyecto", "certificado de informaciones previas", "plano de emplazamiento", "revisor independiente", "loteo con construcción simultánea", "DOM"]
 relaciones:
   cita: [lguc-27, lguc-34, lguc-45, lguc-183, lguc-184, oguc-2.6.11, oguc-1.4.9, oguc-3.1.4, lguc-55]
   cita_externa: []

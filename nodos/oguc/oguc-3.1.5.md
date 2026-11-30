@@ -17,8 +17,8 @@ modificaciones:
 - Modificado por D.S. 5 – D.O. 22.05.2026, modifica los numerales 4, 5 y 6 del inciso primero (vigente desde el 22.06.2026).
 - Modificado por D.S. 29 – D.O. 14.02.26, agrega nuevo numeral 7.
 - Modificado por D.S. 112 – D.O. 05.01.93; por D.S. 4 – D.O. 07.03.94; por D.S. 173 – D.O. 12.03.97; por D.S. 14 – D.O. 22.02.18, reemplaza inciso (a partir del 18.11.2021, según D.S. 16 – D.O. 18.11.2020).
-resumen: "Antecedentes del permiso de loteo y urbanización: los del anteproyecto, planos de loteo y de urbanización (agua, alcantarillado, electricidad, gas, pavimento), factibilidad sanitaria, memoria, IMIV o certificado y estudio de impacto urbano."
-palabras_clave: ["permiso de loteo", "proyecto de urbanización", "factibilidad sanitaria", "memoria explicativa", "IMIV", "estudio de impacto urbano", "telecomunicaciones", "aguas grises", "expediente de loteo", "urbanización"]
+resumen: "Legajo para permiso de loteo o división afecta y sus obras de urbanización: anteproyecto, plano, proyectos de urbanización, factibilidad sanitaria, memoria, mitigación vial (IMIV) y estudio de impacto urbano si corresponde."
+palabras_clave: ["permiso de loteo", "división afecta", "proyectos de urbanización", "factibilidad sanitaria", "aguas grises", "IMIV", "mitigación vial", "estudio de impacto urbano", "telecomunicaciones", "memoria explicativa"]
 relaciones:
   cita: [oguc-3.1.4, lguc-183, oguc-2.1.7-bis, ley-19880-64]
   cita_externa: []

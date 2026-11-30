@@ -27,8 +27,8 @@ modificaciones:
 - Modificado por D.S. 141 – D.O. 08.01.11; por D.S. 28 – D.O. 23.01.26, elimina inciso segundo.
 - Modificado por D.S. 112 – D.O. 05.01.93; por D.S. 75-D.O. 25.06.01, reemplaza artículo.
 - Modificado por D.S. 29 – D.O. 14.02.26, agrega inciso final.
-resumen: "Procedimientos y antecedentes para obra menor (15 días), ampliación de vivienda social, regularización anterior a 1959, alteración, reparación, reconstrucción, cambio de destino, demolición e instalaciones de residuos."
-palabras_clave: ["obra menor", "permiso de ampliación", "regularización", "cambio de destino", "demolición", "permiso de alteración", "vivienda social", "certificado de informaciones previas"]
+resumen: "Antecedentes y trámite para obra menor (15 días), ampliación de vivienda social, regularización anterior a 1959, alteración, reparación, reconstrucción, cambio de destino, demolición e instalaciones de residuos; algunas con declaración jurada."
+palabras_clave: ["obra menor", "permiso de ampliación", "regularización", "cambio de destino", "demolición", "permiso de alteración", "vivienda social", "declaración jurada de inicio de obras", "certificado de informaciones previas"]
 relaciones:
   cita: [lguc-130, oguc-1.6.3, oguc-6.1.11, oguc-5.2.6, oguc-4.1.11, oguc-5.9.5, oguc-5.1.6, oguc-2.2.5-bis-b, oguc-2.1.30, oguc-2.1.31, oguc-2.1.28, oguc-2.1.33, lguc-55, oguc-2.4.1, oguc-5.1.7, oguc-5.1.25, oguc-5.1.11, oguc-1.4.9, oguc-5.1.14, lguc-27, lguc-34, lguc-45, lguc-183, lguc-184]
   cita_externa: []

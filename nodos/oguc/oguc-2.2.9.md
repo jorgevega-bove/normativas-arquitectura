@@ -12,8 +12,8 @@ modificaciones:
 - Modificado por D.S. 5 – D.O. 22.05.2026, reemplaza en el inciso primero "y demás casos contemplados en el artículo 2.2.4." (vigente desde el 22.06.2026).
 - Modificado por D.S. 171 - D.O. 09.01.97; por D.S. 75 – D.O. 25.06.01; por D.S. 217 – D.O. 20.02.02; por D.S. 259 – D.O. 16.03.04; por D.S. 99 - D.O. 06.09.08, sustituye expresión.
 - Modificado por D.S. 5 – D.O. 22.05.2026, reemplaza en el inciso tercero "subdivisión y los que correspondan a los demás casos contemplados en el artículo 2.2.4." (vigente desde el 22.06.2026).
-resumen: "Las vías y áreas verdes de loteos pasan a formar parte del Plan Regulador Comunal al recibirse las obras de urbanización; regula el archivo de los planos en la DOM y el Conservador."
-palabras_clave: ["plano de loteo", "recepción de urbanización", "plan regulador comunal", "espacios públicos", "archivo de planos", "conservador de bienes raíces", "bien nacional de uso público", "DOM"]
+resumen: "Las vías y áreas verdes de loteos, divisiones afectas, copropiedad con utilidad pública y urbanizaciones voluntarias en predio pasan al Plan Regulador Comunal al recibirse las obras; regula el archivo de planos en la DOM y el Conservador."
+palabras_clave: ["plano de loteo", "recepción de urbanización", "plan regulador comunal", "espacios públicos", "archivo de planos", "conservador de bienes raíces", "bien nacional de uso público", "división afecta", "DOM"]
 relaciones:
   cita: [oguc-2.2.4, oguc-2.2.4-bis, lguc-69]
   cita_externa: []

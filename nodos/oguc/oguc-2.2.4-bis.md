@@ -9,8 +9,8 @@ version: OGUC marzo 2026 + D.S. 5/2025 (D.O. 22.05.2026) + D.S. 68 (D.O. 02.10.2
 pagina_pdf: '144'
 modificaciones:
 - Modificado por D.S. 5 – D.O. 22.05.2026, agrega el artículo 2.2.4. Bis y su epígrafe; el anterior artículo 2.2.4. Bis, con su epígrafe, pasa a ser 2.2.4. Bis A (vigente desde el 22.06.2026).
-resumen: ''
-palabras_clave: []
+resumen: "Regula las urbanizaciones voluntarias desvinculadas de la división del suelo, en espacio público o dentro de un predio: requieren aprobación municipal previa y permiso DOM, con requisitos de trazado, conexión, garantía, cesión y plano con memoria."
+palabras_clave: ["urbanización voluntaria", "obras de urbanización", "cesión gratuita", "espacio público", "predio afecto a utilidad pública", "garantía", "permiso de urbanización", "superficie predial mínima", "30 m entre líneas oficiales", "aprobación municipal"]
 relaciones:
   cita: [oguc-2.2.4, oguc-2.2.4-bis-a, lguc-134, oguc-2.2.5-bis, oguc-2.3.2]
   cita_externa: []
