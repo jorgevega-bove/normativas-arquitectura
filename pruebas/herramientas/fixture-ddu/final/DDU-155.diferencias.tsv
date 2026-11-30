@@ -1,0 +1,17 @@
+id	n	pagina	linea_a	linea_b	pista	a	b	contexto	ocr	clase	final	tipo_error	nota
+DDU-155	1	1	22	22	formato	**	∅	PLAN REGIONAL DE DESARROLLO URBANO**:⏎⏎ ‹…› A. NATURALEZA DEL PLAN:**⏎⏎	⏎|	formato	A		Los subtítulos A.–D. están en negrita en la imagen; B no marcó la negrita.
+DDU-155	2	1	22	22	formato	**	∅	⏎⏎ **A. NATURALEZA DEL PLAN: ‹…› ⏎⏎ El Plan Regional de Desarrollo Urbano es	⏎E	formato	A		Los subtítulos A.–D. están en negrita en la imagen; B no marcó la negrita.
+DDU-155	3	1	28	28	formato	**	∅	estableciendo las disposiciones obligatorias que corresponda.⏎⏎ ‹…› B. COMPONENTES DEL PLAN :**⏎⏎	⏎⏎-	formato	A		Los subtítulos A.–D. están en negrita en la imagen; B no marcó la negrita.
+DDU-155	4	1	28	28	formato	**	∅	⏎⏎ **B. COMPONENTES DEL PLAN : ‹…› ⏎⏎ A partir de lo que establece el	⏎Y	formato	A		Los subtítulos A.–D. están en negrita en la imagen; B no marcó la negrita.
+DDU-155	5	2	32	32	formato	,**	**,	⏎<!-- pág. 2 -->⏎ 1. **Memoria explicativa ‹…› que deberá contener:⏎⏎ a) Aspectos	,	formato	A		Posición de la coma respecto de la negrita.
+DDU-155	6	2	50	50	comentario	proferente <!-- errata en el original -->	preferente	identificando los territorios según su aptitud, uso ‹…› o potencial para acoger actividades.⏎⏎ b	profe- rente	contenido-A-correcto	A	palabra	La imagen dice 'profe-rente' (errata del original); B la corrigió en silencio a 'preferente'. A la conservó y marcó la errata.
+DDU-155	7	3	71	71	formato	**	∅	interés (ej: turístico).⏎⏎ ‹…› C. APROBACIÓN DEL PLAN:**⏎⏎	⏎	formato	A		Los subtítulos A.–D. están en negrita en la imagen; B no marcó la negrita.
+DDU-155	8	3	71	71	formato	**	∅	⏎⏎ **C. APROBACIÓN DEL PLAN: ‹…› ⏎⏎ No obstante que el procedimiento de aprobación	⏎...	formato	A		Los subtítulos A.–D. están en negrita en la imagen; B no marcó la negrita.
+DDU-155	9	4	79	79	formato	**	∅	de Urbanismo y Construcciones.⏎<!-- pág. 4 -->⏎ ‹…› D. CONTENIDOS DEL PLAN SUJETOS A PUBLICACIÓN	⏎⏎|⏎⏎[ilegible / imagen - ver PDF]⏎⏎| | * Roo⏎| .⏎i | Wu⏎. ] e. -⏎| Do⏎⏎	formato	A		Los subtítulos A.–D. están en negrita en la imagen; B no marcó la negrita.
+DDU-155	10	4	79	79	formato	**	∅	. CONTENIDOS DEL PLAN SUJETOS A PUBLICACIÓN: ‹…› ⏎⏎ El artículo 2.1.6	⏎	formato	A		Los subtítulos A.–D. están en negrita en la imagen; B no marcó la negrita.
+DDU-155	11	4	89	89	omisión	∅	: LUIS EDUARDO BRESCIANI LECANNELIER, Jefe División de Desarrollo Urbano	atentamente a Ud.,⏎⏎[firma ‹…› ]⏎[timbre: MINISTERIO DE VIVIENDA	ilegible / imagen - ver PDF	formato	A		Firma manuscrita con nombre impreso: [firma] sin repetir el nombre (B lo repitió).
+DDU-155	12	4	90	90	puntuación	· JEFE ·	- JEFE -	[timbre: MINISTERIO DE VIVIENDA Y URBANISMO ‹…› DIV. DESARROLLO URBANO]⏎LUIS EDUARDO	"⏎⏎15 Z É ""o"	formato	A		Separador de timbre ' · '.
+DDU-155	13	4	90	90	formato	⏎	⏎⏎	· JEFE · DIV. DESARROLLO URBANO] ‹…› LUIS EDUARDO BRESCIANI LECANNELIER⏎Jefe División de	"A⏎Emi E AMA ly CESA, El |⏎* ""27815 ED JARDO"	formato	A		Saltos de línea.
+DDU-155	14	4	94	95	palabras	sobre	junto a	Desarrollo Urbano⏎⏎[firma: rúbrica manuscrita ‹…› las iniciales]⏎OFJ/MEBP.	ilegible / imagen - ver PDF	formato	A		Descripción de la rúbrica de las iniciales.
+DDU-155	15	4	97	98	formato	⏎	⏎⏎	⏎OFJ/MEBP.⏎⏎DISTRIBUCIÓN. ‹…› 1. Sra. Ministra de Vivienda y	|⏎	formato	A		Saltos de línea.
+DDU-155	16	4	118	120	puntuación	.	∅	.⏎21. Oficina de Partes MINVU ‹…› ⏎	(sin alinear)	contenido-A-correcto	A	puntuación	'21. Oficina de Partes MINVU.' lleva punto final; B lo omitió.

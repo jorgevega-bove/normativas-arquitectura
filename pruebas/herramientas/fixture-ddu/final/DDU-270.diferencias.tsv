@@ -1,0 +1,38 @@
+id	n	pagina	linea_a	linea_b	pista	a	b	contexto	ocr	clase	final	tipo_error	nota
+DDU-270	1	1	2	2	omisión	∅	logotipo	<!-- pág. 1 -->⏎[timbre: ‹…› Ministerio de Vivienda y Urbanismo · Gobierno de	⏎⏎	formato	A		Logo institucional; B agrega 'logotipo' y usa '-'
+DDU-270	2	1	2	2	puntuación	·	-	[timbre: Ministerio de Vivienda y Urbanismo ‹…› Gobierno de Chile]⏎⏎DDU 270⏎⏎	⏎⏎	formato	A		Logo institucional; B agrega 'logotipo' y usa '-'
+DDU-270	3	1	20	20	puntuación	"*""…"	"""..."	12. de la OGUC determina que, ‹…› .adicionalmente, sin perjuicio de los distanciamientos	"⏎""."	formato	"=*""..."		Imagen: cuatro puntos '....'; A los escribió como '…' + '.' (A conserva la cursiva)
+DDU-270	4	1	20	20	palabras	* ***<u>edificaciones aisladas</u>*** *	edificaciones aisladas	el respectivo instrumento de planificación territorial, las ‹…› que se acojan al artículo 2.6	edificaciones aisladas	formato	A		Subrayados, negritas y cursivas visibles en la imagen ('Los subrayados y destacados son nuestros'); B omitió todo el marcado
+DDU-270	5	1	20	20	palabras	<u>además</u>	además	"2.6.11., "" ‹…› "" deberán cumplir a partir de los 10"	además	formato	A		Subrayados, negritas y cursivas visibles en la imagen ('Los subrayados y destacados son nuestros'); B omitió todo el marcado
+DDU-270	6	1	20	20	formato	*	∅	".3. de la OGUC"". ‹…› Indica además que para *<u>"	(nada)	formato	A		Subrayados, negritas y cursivas visibles en la imagen ('Los subrayados y destacados son nuestros'); B omitió todo el marcado
+DDU-270	7	1	20	20	omisión	"*<u>""…"	"""..."	"OGUC"".* Indica además que para ‹…› .el caso de</u>"	"""""..."	formato	"=*<u>""..."		Cuatro puntos en la imagen; se conserva cursiva+subrayado de A
+DDU-270	8	1	20	20	omisión	</u>* ***<u>	∅	"u>""….el caso de ‹…› edificación aislada por sobre la edificación continua<"	(nada)	formato	A		Subrayados, negritas y cursivas visibles en la imagen ('Los subrayados y destacados son nuestros'); B omitió todo el marcado
+DDU-270	9	1	20	20	omisión	</u>****	∅	>edificación aislada por sobre la edificación continua ‹…› , la altura total de la edificación para	(nada)	formato	A		Subrayados, negritas y cursivas visibles en la imagen ('Los subrayados y destacados son nuestros'); B omitió todo el marcado
+DDU-270	10	1	20	20	omisión	<u>	∅	de la edificación para aplicar dicho distanciamiento, ‹…› se medirá a partir de la altura máxima	(nada)	formato	A		Subrayados, negritas y cursivas visibles en la imagen ('Los subrayados y destacados son nuestros'); B omitió todo el marcado
+DDU-270	11	1	20	20	omisión	</u>* *	∅	"máxima permitida para la edificación continua."" ‹…› (Los subrayados y destacados son nuestros)"	(nada)	formato	A		Subrayados, negritas y cursivas visibles en la imagen ('Los subrayados y destacados son nuestros'); B omitió todo el marcado
+DDU-270	12	1	20	20	formato	*	∅	Los subrayados y destacados son nuestros). ‹…› ⏎⏎3. De lo anterior es posible	⏎⏎	formato	A		Subrayados, negritas y cursivas visibles en la imagen ('Los subrayados y destacados son nuestros'); B omitió todo el marcado
+DDU-270	13	1	24	24	formato	**edificación aislada**	edificación aislada	de la siguiente manera:⏎⏎ - La ‹…› , deberá cumplir con el distanciamiento de *	edificación aislada	formato	A		Negrita/cursiva/subrayado visibles en la imagen; B omitió el marcado
+DDU-270	14	1	24	24	formato	*	∅	**, deberá cumplir con el distanciamiento de ‹…› 1/6, 1/5 o	(nada)	formato	A		Negrita/cursiva/subrayado visibles en la imagen; B omitió el marcado
+DDU-270	15	1	24	24	formato	*	∅	o 1/4, según corresponda, ‹…› a partir de los 10,50 m	(nada)	formato	A		Negrita/cursiva/subrayado visibles en la imagen; B omitió el marcado
+DDU-270	16	1	28	28	formato	∅	⏎	Urbanismo - Alameda 924 - Santiago - Chile ‹…› Página 1 de 2⏎<!-- pág. 2 -->⏎ -	(nada)	formato	A		
+DDU-270	17	2	30	31	formato	**	∅	1 de 2⏎<!-- pág. 2 -->⏎ - La ‹…› Edificación aislada por sobre la edificación continua,	(nada)	formato	A		Negrita/cursiva/subrayado visibles en la imagen; B omitió el marcado
+DDU-270	18	2	30	31	formato	**	∅	Edificación aislada por sobre la edificación continua, ‹…› a diferencia del caso anterior, deberá cumplir	(nada)	formato	A		Negrita/cursiva/subrayado visibles en la imagen; B omitió el marcado
+DDU-270	19	2	30	31	formato	*	∅	anterior, deberá cumplir con el distanciamiento de ‹…› 1/6, 1/5 o	(nada)	formato	A		Negrita/cursiva/subrayado visibles en la imagen; B omitió el marcado
+DDU-270	20	2	30	31	formato	*	∅	/5 o 1/4 de la ‹…› altura total de la edificación, a partir	(nada)	formato	A		Negrita/cursiva/subrayado visibles en la imagen; B omitió el marcado
+DDU-270	21	2	30	31	omisión	<u>	∅	la edificación continua, por lo tanto, ‹…› solo es aplicable en el caso de edificaciones	(nada)	formato	A		Negrita/cursiva/subrayado visibles en la imagen; B omitió el marcado
+DDU-270	22	2	30	31	omisión	</u>	∅	sistema de agrupamiento aislado por sobre la continua ‹…› , no resultando aplicable dicha forma de cálculo	(nada)	formato	A		Negrita/cursiva/subrayado visibles en la imagen; B omitió el marcado
+DDU-270	23	2	36	37	omisión	∅	: PABLO CONTRUCCI LIRA, Jefe División De Desarrollo Urbano	atentamente a Ud.,⏎⏎[firma ‹…› ]⏎[timbre: MINISTERIO DE VIVIENDA	ilegible / imagen - ver PDF	formato	A		Firma manuscrita con nombre impreso debajo: [firma] sin repetir el nombre (B lo duplicó)
+DDU-270	24	2	37	38	puntuación	· JEFE ·	- JEFE -	[timbre: MINISTERIO DE VIVIENDA Y URBANISMO ‹…› DIV. DESARROLLO URBANO]⏎PABLO CONTRUCCI	ilegible / imagen - ver PDF	formato	A		
+DDU-270	25	2	37	38	formato	⏎	⏎⏎	· JEFE · DIV. DESARROLLO URBANO] ‹…› PABLO CONTRUCCI LIRA⏎Jefe División De Desarrollo	⏎⏎Circu ntes	formato	A		
+DDU-270	26	2	43	45	número	7 | 9(\*) | 18 | 22 | 23(\*) | 32 | 33 | 35 | 54 | 57	| | | | | | | | |	⏎⏎Circulares vigentes de esta serie⏎⏎| ‹…› |⏎|---|---|---	⏎- 7 | 2 | 18 | 2 | 23 | 2 | 33 | 3 | % | 57]⏎-8 | e | 26 |] 7% | 76 |) 7 ) 2 | e | e | e |⏎- 91 | 9 | 9 |	formato	B		La tabla no tiene fila de encabezado: B usa encabezado vacío; A convirtió la 1.a fila de datos en encabezado
+DDU-270	27	2	45	47-48	número	∅	7 | 9(*) | 18 | 22 | 23(*) | 32 | 33 | 35 | 54 | 57 |⏎|	---|---|---|⏎| ‹…› 59 | 61 | 72(\*	| 9 |	formato	B		La tabla no tiene fila de encabezado: B usa encabezado vacío; A convirtió la 1.a fila de datos en encabezado
+DDU-270	28	2	45	48	puntuación	\	∅	⏎| 59 | 61 | 72( ‹…› *) | 75 | 76 | 77	| 9 |	formato	B		Escape \* innecesario (A); '(*)' literal
+DDU-270	29	2	46	49	puntuación	\	∅	87 |⏎| 91 | 95( ‹…› *) | 96 | 105 | 107	| 9 |	formato	B		Escape \* innecesario (A); '(*)' literal
+DDU-270	30	2	50	53	puntuación	\	∅	174 | 175 | 176 | 178( ‹…› *) | 179 | 180 |⏎	⏎⏎-	formato	B		Escape \* innecesario (A); '(*)' literal
+DDU-270	31	2	51	54	puntuación	\	∅	179 | 180 |⏎| 181( ‹…› *) | 182 | 184 | 185	⏎⏎-	formato	B		Escape \* innecesario (A); '(*)' literal
+DDU-270	32	2	60	63	puntuación	\	∅	| | | | | |⏎⏎( ‹…› *): Ver Circular **DDU 160	*	formato	B		Escape \* innecesario (A); '(*)' literal
+DDU-270	33	2	60	63	formato	**DDU 160** y Circular **	DDU 160 y Circular	⏎⏎(\*): Ver Circular ‹…› DDU 220.**⏎⏎[firma:	DDU 160 y Circular	formato	A		DDU 160 y DDU 220 en negrita en la imagen
+DDU-270	34	2	60	63	formato	**	∅	160** y Circular **DDU 220. ‹…› ⏎⏎[firma: rúbricas manuscritas sobre las	⏎⏎	formato	A		DDU 160 y DDU 220 en negrita en la imagen
+DDU-270	35	2	62	65	palabras	sobre	junto a	.**⏎⏎[firma: rúbricas manuscritas ‹…› las iniciales]⏎APC/ JAV/	ilegible / imagen - ver PDF	formato	A		Las rúbricas están dibujadas encima de las iniciales
+DDU-270	36	2	65	68	formato	⏎	⏎⏎	JAV/ MLC/ MSB⏎⏎DISTRIBUCIÓN. ‹…› 1. Sra. Ministra de Vivienda y	] LCFMSÉ⏎⏎	formato	A		
+DDU-270	37	2	92	96	formato	∅	⏎	Urbanismo - Alameda 924 - Santiago - Chile ‹…› Página 2 de 2⏎	(nada)	formato	A		

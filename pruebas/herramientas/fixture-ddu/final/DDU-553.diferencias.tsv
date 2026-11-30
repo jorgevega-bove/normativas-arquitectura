@@ -1,0 +1,28 @@
+id	n	pagina	linea_a	linea_b	pista	a	b	contexto	ocr	clase	final	tipo_error	nota
+DDU-553	1	1	2	2	omisión	∅	logotipo	<!-- pág. 1 -->⏎[timbre: ‹…› Ministerio de Vivienda y Urbanismo · Gobierno de	⏎⏎	formato	A		Logo institucional; B agrega 'logotipo' y usa '-' como separador
+DDU-553	2	1	2	2	puntuación	·	-	[timbre: Ministerio de Vivienda y Urbanismo ‹…› Gobierno de Chile · TRABAJANDO PARA USTED]	⏎⏎[ilegible / imagen - ver PDF]⏎⏎TRABAJANDO⏎PARA USTED⏎⏎	formato	A		Logo institucional; B agrega 'logotipo' y usa '-' como separador
+DDU-553	3	1	2	2	puntuación	·	-	de Vivienda y Urbanismo · Gobierno de Chile ‹…› TRABAJANDO PARA USTED]⏎⏎DDU 553⏎⏎	⏎	formato	A		Logo institucional; B agrega 'logotipo' y usa '-' como separador
+DDU-553	4	1	8	8	formato	⏎⏎	⏎	predial en zonas declaradas afectadas por catástrofe. ‹…› Modifica Circular Ord. N°129,	⏎	formato	A		
+DDU-553	5	1	10	9	formato	**DDU 534**	DDU 534	de fecha 05 de marzo de 2026, ‹…› .⏎⏎PERMISOS, APROBACIONES Y RECEPCIONES;	DDU 534	formato	A		DDU 534 va en negrita en la imagen; B omitió el marcado
+DDU-553	6	1	22	21	formato	*	∅	"Afectadas por Catástrofe""- se dispone que ‹…› ""Los proyectos de edificación o de regularización"	(nada)	formato	A		Citas en cursiva y destacados en negrita cursiva en la imagen; B omitió el marcado
+DDU-553	7	1	22	21	formato	* ***	∅	, debiendo indicarse aquello, en la respectiva ‹…› solicitud de permiso*** *de edificación	(nada)	formato	A		Citas en cursiva y destacados en negrita cursiva en la imagen; B omitió el marcado
+DDU-553	8	1	22	21	formato	*** *	∅	la respectiva* ***solicitud de permiso ‹…› de edificación o reparación,* ***	(nada)	formato	A		Citas en cursiva y destacados en negrita cursiva en la imagen; B omitió el marcado
+DDU-553	9	1	22	21	formato	* ***	∅	*** *de edificación o reparación, ‹…› o en la declaración jurada de inicio de	(nada)	formato	A		Citas en cursiva y destacados en negrita cursiva en la imagen; B omitió el marcado
+DDU-553	10	1	22	21	formato	****	∅	en la declaración jurada de inicio de obras ‹…› , y cumpliendo en cada proyecto con las	(nada)	formato	A		Citas en cursiva y destacados en negrita cursiva en la imagen; B omitió el marcado
+DDU-553	11	1	22	21	formato	*	∅	"las normas que corresponda para dicho fin"" ‹…› (lo destacado es propio).⏎⏎"	(nada)	formato	A		Citas en cursiva y destacados en negrita cursiva en la imagen; B omitió el marcado
+DDU-553	12	1	24	23	formato	*	∅	"mismo Capítulo antes señalado- se indica que ‹…› ""Los proyectos de edificación señalados en este"	(nada)	formato	A		Citas en cursiva y destacados en negrita cursiva en la imagen; B omitió el marcado
+DDU-553	13	1	24-26	23	omisión	*⏎⏎GOBIERNO DE CHILE⏎	⏎⏎	"9. de esta Ordenanza."". ‹…› Ministerio de Vivienda y Urbanismo - Alameda 924"	⏎⏎- CODIERNO DE CHILE⏎	formato	A		Pie institucional 'GOBIERNO DE CHILE' (repetido); B lo omitió parcialmente; se quita en el nodo
+DDU-553	14	1	27	25	formato	∅	⏎	Urbanismo - Alameda 924 - Santiago - Chile ‹…› Página 1 de 3⏎<!-- pág. 2 -->⏎4	(nada)	formato	A		
+DDU-553	15	2	29	28	formato	*	∅	"9. de la OGUC se señala que ‹…› ""La tramitación del permiso para los condominios"	(nada)	formato	A		Citas en cursiva y destacados en negrita cursiva en la imagen; B omitió el marcado
+DDU-553	16	2	29	28	formato	*	∅	". de la presente Ordenanza."". ‹…› ⏎⏎5. Finalmente, se debe tener"	⏎⏎[ilegible / imagen - ver PDF]⏎⏎	formato	A		Citas en cursiva y destacados en negrita cursiva en la imagen; B omitió el marcado
+DDU-553	17	2	31	30	formato	*	∅	", en su párrafo final, señala que ‹…› ""Sin perjuicio de lo anterior, las"	(nada)	formato	A		Citas en cursiva y destacados en negrita cursiva en la imagen; B omitió el marcado
+DDU-553	18	2	31	30	formato	*	∅	"lo indicado en este párrafo."". ‹…› ⏎⏎6. En ese contexto, se"	⏎⏎	formato	A		Citas en cursiva y destacados en negrita cursiva en la imagen; B omitió el marcado
+DDU-553	19	2	39	38	formato	**DDU 534**	DDU 534	de fecha 05 de marzo de 2026, ‹…› , en el sentido de incorporar el siguiente	DDU 534	formato	A		DDU 534 va en negrita en la imagen; B omitió el marcado
+DDU-553	20	2	43	42	omisión	GOBIERNO DE CHILE⏎	∅	de Obras Municipales de acuerdo con el⏎⏎ ‹…› Ministerio de Vivienda y Urbanismo - Alameda 924	⏎⏎o 3--- CODIERNO DE CHILE⏎	formato	A		Pie institucional 'GOBIERNO DE CHILE' (repetido); B lo omitió parcialmente; se quita en el nodo
+DDU-553	21	2	44	42	formato	∅	⏎	Urbanismo - Alameda 924 - Santiago - Chile ‹…› Página 2 de 3⏎<!-- pág. 3 -->⏎ artículo	(nada)	formato	A		
+DDU-553	22	3	50	49	omisión	∅	: Juan Diego Izquierdo Hevia, Jefe División de Desarrollo Urbano	Saluda atentamente a Ud.⏎⏎[firma ‹…› ]⏎[timbre: MINISTERIO DE VIVIENDA	ilegible / imagen - ver PDF	formato	A		Hay firma manuscrita con el nombre impreso debajo: [firma] sin repetir nombre (B lo duplicó)
+DDU-553	23	3	51	50	puntuación	· JEFE ·	- JEFE -	[timbre: MINISTERIO DE VIVIENDA Y URBANISMO ‹…› DIV. DESARROLLO URBANO]⏎JUAN DIEGO	⏎⏎== REN JAN	formato	A		
+DDU-553	24	3	51	50	formato	⏎	⏎⏎	· JEFE · DIV. DESARROLLO URBANO] ‹…› JUAN DIEGO IZQUIERDO HEVIA⏎JEFE DIVISIÓN DE	⏎⏎== REN JAN	formato	A		
+DDU-553	25	3	56	56	formato	⏎	⏎⏎	MINISTERIO DE VIVIENDA Y URBANISMO⏎⏎DISTRIBUCIÓN: ‹…› 1. Sr. Ministro de Vivienda y	⏎	formato	A		
+DDU-553	26	3	92	93	omisión	GOBIERNO DE CHILE⏎	∅	Partes MINVU Ley 20.285.⏎⏎ ‹…› Ministerio de Vivienda y Urbanismo - Alameda 924	⏎⏎ZOumazóz GCOBIERNO DE CHILE == ==⏎	formato	A		Pie institucional 'GOBIERNO DE CHILE' (repetido); B lo omitió parcialmente; se quita en el nodo
+DDU-553	27	3	93	93	formato	∅	⏎	Urbanismo - Alameda 924 - Santiago - Chile ‹…› Página 3 de 3⏎	(nada)	formato	A		

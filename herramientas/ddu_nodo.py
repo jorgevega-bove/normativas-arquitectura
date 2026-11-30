@@ -8,6 +8,7 @@ Entradas (por circular <ID>, p. ej. DDU-109 o DDU-ESP-03-08):
   fuentes/indices/indice-circulares-ddu.md fecha, ord, materia, descriptores
   ~/import/ddu-urls.txt                    url_fuente
   ~/import/ddu-pdf/<ID>.pdf                para recortar figuras (--recortar)
+  _trabajo/ddu/parciales.tsv               circulares parciales: agrega `> [Contenido no transcrito: …]`
 
 Formato de <ID>.meta.yaml (todo opcional salvo vigencia):
   vigencia: vigente | modificado-parcialmente | derogado
@@ -16,8 +17,11 @@ Formato de <ID>.meta.yaml (todo opcional salvo vigencia):
   quitar_lineas: ["regex", ...]      # pies/encabezados institucionales repetidos (ESQUEMA §6)
   notas: |                           # observaciones no oficiales -> sección ## Notas
   figuras:
-    "2a": {descripcion: |, caja: [x0, y0, x1, y1], ilustra: [oguc-2.6.3]}
+    "2a": {descripcion: |, caja: [x0, y0, x1, y1], ilustra: [oguc-2.6.3], fuente: pdfimages|render, num: 3}
           # caja en píxeles de la página a 200 dpi; si falta, se usa la del bloque [FIGURA]
+          # fuente: de dónde sale el PNG. Por defecto (con --recortar) se usa la imagen incrustada
+          #   del PDF (pdfimages, resolución nativa) si una calza con la caja; si no, se recorta
+          #   la página renderizada. `num` fuerza la imagen (n.º de `ddu_lote.py imagenes`).
 
 Salida: nodos/ddu/<id>.md, nodos/ddu/<id>-fig-<n>.md y (con --recortar) nodos/ddu/img/<id>-fig-<n>.png
 
@@ -44,11 +48,24 @@ URLS = Path.home() / "import/ddu-urls.txt"
 DIR_PDF = Path.home() / "import/ddu-pdf"
 DPI_PNG = 200
 
-RE_FIG = re.compile(r"\[FIGURA pág\.\s*(\d+),\s*caja=\((\d+),\s*(\d+),\s*(\d+),\s*(\d+)\)\]\n(.*?)\n\[/FIGURA\]", re.S)
+RE_FIG = re.compile(r"\[FIGURA pág\.\s*(\d+)(?:,\s*caja=\((\d+),\s*(\d+),\s*(\d+),\s*(\d+)\))?\]\n(.*?)\n\[/FIGURA\]", re.S)
+PARCIALES = RAIZ / "_trabajo/ddu/parciales.tsv"
+RE_PIE = re.compile(r"^[ \t]*<!--\s*(?:pie|encabezado)\b.*?-->[ \t]*\n?", re.M | re.S | re.I)
 RE_PAG = re.compile(r"<!--\s*pág\.\s*(\d+)\s*-->")
 
 
 # ---------------------------------------------------------------------------
+def comprimir(pags: list) -> str:
+    out, i = [], 0
+    while i < len(pags):
+        j = i
+        while j + 1 < len(pags) and pags[j + 1] == pags[j] + 1:
+            j += 1
+        out.append(str(pags[i]) if i == j else f"{pags[i]}-{pags[j]}")
+        i = j + 1
+    return ",".join(out)
+
+
 def id_nodo(cid: str) -> str:
     """DDU-7 / DDU-007 -> ddu-007 ; DDU-ESP-3-08 -> ddu-esp-03-08."""
     m = re.fullmatch(r"DDU-ESP-(\d+)-(\d+)", cid, re.I)
@@ -96,17 +113,68 @@ def url(cid: str) -> str:
     return ""
 
 
-def contar_tsv(cid: str) -> int:
+def leer_filas_tsv(cid: str) -> list:
     ruta = DIR_FINAL / f"{cid}.diferencias.tsv"
     if not ruta.exists():
-        return 0
+        return []
     with ruta.open(encoding="utf-8", newline="") as f:
-        return sum(1 for r in csv.DictReader(f, delimiter="\t") if not r["n"].startswith("R"))
+        return list(csv.DictReader(f, delimiter="\t"))
+
+
+def contar_tsv(cid: str) -> int:
+    """Diferencias que decidió el resolvedor (las autorresueltas no cuentan; las R sí).
+    TSV del piloto (v1, sin columna vs): todas las filas no R, como entonces."""
+    filas = leer_filas_tsv(cid)
+    if filas and "vs" not in filas[0]:
+        return sum(1 for r in filas if not r["n"].startswith("R"))
+    return sum(1 for r in filas if not r.get("nota", "").startswith("auto:"))
+
+
+def metodo(cid: str) -> str:
+    filas = leer_filas_tsv(cid)
+    vs = {r.get("vs", "B") for r in filas} if filas else {"B"}
+    if vs == {"capa"}:
+        return "imagen (pasada A) + cotejo con la capa de texto del PDF + resolución"
+    if vs == {"B", "capa"}:
+        return ("imagen; págs. escaneadas doble pasada A/B, págs. nativas pasada A + cotejo con la capa "
+                "de texto del PDF; + resolución")
+    return "imagen, doble pasada A/B + resolución"
+
+
+def parcial(cid: str):
+    if not PARCIALES.exists():
+        return None
+    with PARCIALES.open(encoding="utf-8", newline="") as f:
+        for r in csv.DictReader(f, delimiter="\t"):
+            if r["id"] == cid and r.get("no_transcrito", "").strip():
+                return r
+    return None
+
+
+def marcar_no_transcrito(texto: str, nota: str, total: int) -> str:
+    """Inserta `> [Contenido no transcrito: …]` en el primer hueco de páginas (o al final)."""
+    linea = f"> [Contenido no transcrito: {nota.strip()}]"
+    if "[Contenido no transcrito:" in texto:
+        return texto
+    marcas = list(RE_PAG.finditer(texto))
+    for m0, m1 in zip(marcas, marcas[1:]):
+        if int(m1.group(1)) > int(m0.group(1)) + 1:
+            return texto[:m1.start()].rstrip("\n") + f"\n\n{linea}\n\n" + texto[m1.start():]
+    return texto.rstrip("\n") + f"\n\n{linea}\n"
+
+
+def paginas_pdf(cid: str) -> int:
+    pdf = DIR_PDF / f"{cid}.pdf"
+    if not pdf.exists():
+        return 0
+    m = re.search(r"Pages:\s+(\d+)", subprocess.run(["pdfinfo", str(pdf)], capture_output=True, text=True).stdout)
+    return int(m.group(1)) if m else 0
 
 
 # ---------------------------------------------------------------------------
 def limpiar(texto: str, quitar: list) -> str:
     """Quita números de página sueltos junto a un cambio de página y las líneas de `quitar`."""
+    texto = RE_PIE.sub("", texto)  # pies y encabezados institucionales marcados por el transcriptor
     lineas = texto.split("\n")
     regs = [re.compile(r) for r in quitar]
     fuera = set()
@@ -157,6 +225,61 @@ def recortar(pdf: Path, pag: int, caja, destino: Path, dpi: int, margen: int = 1
     return im.size
 
 
+def imagen_incrustada(pdf: Path, pag: int, caja, destino: Path, num=None):
+    """Guarda la imagen incrustada del PDF que corresponde a la caja (o la `num`); None si no hay."""
+    from PIL import Image
+    info = subprocess.run(["pdfinfo", "-f", str(pag), "-l", str(pag), str(pdf)], capture_output=True, text=True).stdout
+    m = re.search(rf"Page\s+{pag} size:\s+([\d.]+) x ([\d.]+)", info)
+    pw, ph = (float(m.group(1)), float(m.group(2))) if m else (612.0, 792.0)
+    cands = []
+    lista = subprocess.run(["pdfimages", "-list", "-f", str(pag), "-l", str(pag), str(pdf)],
+                           capture_output=True, text=True).stdout.splitlines()[2:]
+    for l in lista:
+        p = l.split()
+        if len(p) < 14 or p[2] != "image":
+            continue
+        try:
+            n, w, h, xp, yp = int(p[1]), int(p[3]), int(p[4]), float(p[12]), float(p[13])
+        except ValueError:
+            continue
+        dw, dh = w / xp * 72, h / yp * 72
+        if dw * dh >= 0.8 * pw * ph:
+            continue  # página escaneada completa: no es la figura
+        if num is not None:
+            err = 0 if n == int(num) else 9
+        elif caja:
+            cw, ch = (caja[2] - caja[0]) * 72 / DPI_PNG, (caja[3] - caja[1]) * 72 / DPI_PNG
+            err = max(abs(dw - cw) / max(cw, 1), abs(dh - ch) / max(ch, 1))
+        else:
+            continue
+        cands.append((err, n))
+    if not cands or min(cands)[0] > 0.2:
+        return None
+    n = min(cands)[1]
+    tmp = Path("/tmp/ddu_pdfimages") / f"{pdf.stem}-p{pag}"
+    tmp.mkdir(parents=True, exist_ok=True)
+    subprocess.run(["pdfimages", "-png", "-f", str(pag), "-l", str(pag), str(pdf), str(tmp / "img")], check=True)
+    im = Image.open(tmp / f"img-{n:03d}.png")
+    im = im.convert("L" if im.mode in ("1", "L", "LA") else "RGB")
+    if im.width > 1600:
+        im = im.resize((1600, round(im.height * 1600 / im.width)), Image.LANCZOS)
+    destino.parent.mkdir(parents=True, exist_ok=True)
+    im.save(destino, optimize=True)
+    return im.size
+
+
+def previos(ruta: Path) -> dict:
+    """resumen y palabras_clave de un nodo ya existente (los llena otra fase; no se pierden al regenerar)."""
+    if not ruta.exists():
+        return {}
+    m = re.match(r"---\n(.*?)\n---", ruta.read_text(encoding="utf-8"), re.S)
+    try:
+        cab = yaml.safe_load(m.group(1)) if m else {}
+    except yaml.YAMLError:
+        return {}
+    return {k: cab[k] for k in ("resumen", "palabras_clave") if cab.get(k)}
+
+
 def yaml_dump(d: dict) -> str:
     return yaml.safe_dump(d, allow_unicode=True, sort_keys=False, width=1000, default_flow_style=None)
 
@@ -169,7 +292,7 @@ def procesar_figuras(texto: str, nid: str, cid: str, meta: dict, base: dict, arg
     def reemplazo(m):
         cont[0] += 1
         pag = int(m.group(1))
-        caja = [int(m.group(i)) for i in range(2, 6)]
+        caja = [int(m.group(i)) for i in range(2, 6)] if m.group(2) else None
         cuerpo = m.group(6)
         tit = re.search(r"^Título o leyenda:\s*(.*)$", cuerpo, re.M)
         titulo = tit.group(1).strip() if tit else ""
@@ -185,8 +308,19 @@ def procesar_figuras(texto: str, nid: str, cid: str, meta: dict, base: dict, arg
         caja = fm.get("caja", caja)
         img_rel = f"img/{fid}.png"
         if args.recortar:
-            tam = recortar(DIR_PDF / f"{cid}.pdf", pag, caja, DIR_NODOS / img_rel, args.dpi)
-            print(f"  {fid}: {tam[0]}x{tam[1]} px")
+            pdf, dest = DIR_PDF / f"{cid}.pdf", DIR_NODOS / img_rel
+            tam = None
+            if fm.get("fuente", "auto") in ("auto", "pdfimages"):
+                tam = imagen_incrustada(pdf, pag, caja, dest, fm.get("num"))
+                if tam is None and fm.get("fuente") == "pdfimages":
+                    raise SystemExit(f"{fid}: no hay imagen incrustada que calce (usa num: o fuente: render)")
+            if tam is None:
+                if not caja:
+                    raise SystemExit(f"{fid}: falta la caja (en el bloque FIGURA o en meta.figuras)")
+                tam = recortar(pdf, pag, caja, dest, args.dpi)
+                print(f"  {fid}: {tam[0]}x{tam[1]} px (recorte de la página)")
+            else:
+                print(f"  {fid}: {tam[0]}x{tam[1]} px (imagen incrustada del PDF)")
         cab = {
             "id": fid, "tipo": "figura", "fuente": "DDU",
             "titulo": f"{base['titulo']}, {titulo or 'figura ' + etiqueta}",
@@ -194,6 +328,7 @@ def procesar_figuras(texto: str, nid: str, cid: str, meta: dict, base: dict, arg
             "resumen": "", "palabras_clave": [],
             "relaciones": {"ilustra": [nid] + list(fm.get("ilustra", []))},
         }
+        cab.update(previos(DIR_NODOS / f"{fid}.md"))
         desc = (fm.get("descripcion") or "PENDIENTE").strip()
         # en código para que rótulos como "> a 100 mts" o "X = …" no se interpreten como Markdown
         rot_md = "\n".join(f"- `{r}`" for r in rotulos) or "(sin rótulos)"
@@ -230,6 +365,11 @@ def main(argv=None):
         texto = (DIR_FINAL / f"{cid}.md").read_text(encoding="utf-8")
         texto = limpiar(texto, meta.get("quitar_lineas") or [])
         paginas = len(RE_PAG.findall(texto))
+        transcritas = sorted({int(x) for x in RE_PAG.findall(texto)})
+        par = parcial(cid)
+        if par:
+            paginas = paginas_pdf(cid) or paginas
+            texto = marcar_no_transcrito(texto, par["no_transcrito"], paginas)
         base = {"titulo": titulo}
         texto = procesar_figuras(texto, nid, cid, meta, base, args)
         rel = {k: v for k, v in (meta.get("relaciones") or {}).items() if v}
@@ -240,14 +380,16 @@ def main(argv=None):
             "vigencia": meta.get("vigencia", "vigente"),
             "url_fuente": url(cid), "paginas": paginas,
             "transcripcion": {
-                "metodo": "imagen, doble pasada A/B + resolución",
+                "metodo": metodo(cid),
                 "fecha": str(meta.get("fecha_transcripcion", date.today().isoformat())),
                 "revisada": True,
                 "discrepancias_resueltas": contar_tsv(cid),
+                **({"alcance": "parcial", "paginas_transcritas": comprimir(transcritas)} if par else {}),
             },
             "resumen": "", "palabras_clave": [],
             "relaciones": rel,
         }
+        cab.update(previos(DIR_NODOS / f"{nid}.md"))
         cuerpo = f"## Texto literal\n\n{texto}"
         if meta.get("notas"):
             cuerpo += f"\n## Notas\n\n{meta['notas'].strip()}\n"

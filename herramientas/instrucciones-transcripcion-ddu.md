@@ -1,28 +1,39 @@
 # Instrucciones de transcripción de circulares DDU desde imagen
 
-Transcribe cada página **mirando la imagen** (herramienta Read sobre el PNG). Está prohibido usar OCR (tesseract, pdftotext, pdfplumber u otros) y está prohibido leer transcripciones existentes: la transcripción debe salir solo de tu lectura de la imagen.
+Transcribe cada página **mirando la imagen** (herramienta Read sobre el PNG). Está prohibido usar OCR o la capa de texto del PDF (tesseract, pdftotext, pdfplumber u otros) y leer transcripciones existentes: la transcripción sale solo de tu lectura de la imagen. (La capa de texto se usa después, en el cotejo automático; si la lees, el cotejo deja de servir.)
 
-Imágenes: `~/import/ddu-png/<ID>/p-<n>.png` (200 dpi, una por página). Si un trozo se lee mal (letra chica, tabla densa, nota al margen), recórtalo y amplíalo con Python/PIL a un archivo en `/tmp/` y léelo de nuevo.
+Imágenes: `~/import/ddu-png/<ID>/p-<n>.png` (200 dpi, una por página; `n` es el número de página del PDF). Si un trozo se lee mal (letra chica, tabla densa, timbre, nota al margen), recórtalo y amplíalo con Python/PIL a un archivo en `/tmp/` y léelo de nuevo. Para figuras que son imágenes incrustadas, lee el raster nativo: `python3 herramientas/ddu_lote.py imagenes <ID> <pág>`.
+
+Transcribe **solo las páginas que te asigna la lista de tareas** (`ddu_lote.py tareas`). En circulares parciales no escribas nada sobre lo omitido (lo agrega `ddu_nodo.py`).
 
 ## Formato de salida (`<ID>.md`)
-- Sin cabecera YAML. Primera línea: `<!-- pág. 1 -->`; cada página empieza con `<!-- pág. N -->`.
-- Texto exacto: misma redacción, puntuación, mayúsculas, numeración y erratas (no corrijas nada; una errata evidente se marca con `<!-- errata en el original -->` justo después).
+- Sin cabecera YAML. Cada página empieza con `<!-- pág. N -->` (N = número de página del PDF, aunque no empiece en 1).
+- **Texto exacto**: misma redacción, puntuación, mayúsculas, numeración y ortografía, **incluidas las tildes que faltan o sobran** ("si" por "sí", "traves", "segun", "Linea"). No corrijas nunca. Una errata evidente se marca con `<!-- errata en el original -->` justo después, sin corregirla.
 - Une las líneas de un mismo párrafo; respeta párrafos, numerales y sangrías de listas.
-- Encabezado del oficio (ORD. N°, ANT., MAT., lugar y fecha, DE:, A:) transcrito tal como aparece, cada elemento en su línea.
-- Tablas en Markdown. Encabezados de varios niveles: combínalos en cada columna (`Superficie / Edificada`). Celdas combinadas: repite el valor en cada fila que abarca.
-- Texto tachado: `~~texto~~`.
-- Notas al margen o recuadros agregados (p. ej. de una DDU posterior que modifica el texto): `> [Nota al margen: texto exacto]` en el punto del texto donde la flecha o la posición indican que aplica.
-- Ilegible: `[ilegible]` (no adivines; si dudas entre dos lecturas, escribe `[¿lectura1 | lectura2?]`).
-- Firmas, timbres, sellos: `[firma: nombre/cargo si se lee]`, `[timbre: texto si se lee]`. Lista de distribución: transcríbela.
-- Fórmulas: LaTeX.
-- **Figuras** (dibujos, esquemas, gráficos, planos; no tablas de texto): en el punto donde aparecen escribe
-  ```
-  [FIGURA pág. N, caja=(x0,y0,x1,y1)]
-  Título o leyenda: …
-  Rótulos literales: rótulo 1 · rótulo 2 · cota "3,5 m" · …
-  [/FIGURA]
-  ```
-  donde la caja son coordenadas aproximadas en píxeles de la imagen original de la página (ten en cuenta el factor de escala si la imagen se muestra reducida). Transcribe TODO texto que haya dentro del dibujo.
-- Ignora marcas de escáner, manchas y números de página sueltos del borde (pero transcribe la numeración de página si es parte del documento, como "-2-").
+- Encabezado del oficio (ORD. N°, ANT., MAT., lugar y fecha, DE:, A:) tal como aparece, cada elemento en su línea.
+- **Énfasis**: marca negrita (`**…**`) y subrayado (`<u>…</u>`); no marques cursiva. Un `*` literal al inicio de línea se escapa: `\*`.
+- `º` y `°` no se distinguen en la imagen: escribe siempre `°`.
+- **Pies y encabezados institucionales repetidos** (dirección, teléfono, "GOBIERNO DE CHILE", "Página N de M", encabezados de libros de dictámenes): como comentario, `<!-- pie: texto -->` o `<!-- encabezado: texto -->`, no como texto. La numeración propia del documento ("-2-") sí se transcribe como texto.
+- **Tablas** en Markdown. Encabezados de varios niveles: combínalos por columna (`Superficie / Edificada`). Celdas combinadas: repite el valor en cada fila. Si el original no tiene fila de encabezado, deja una vacía (`| | |`). Listas por columnas dentro de un cuadro: un ítem por fila en cada columna, sin `<br>`. Una celda tapada (por un timbre) que se lee al ampliar se transcribe sin duda.
+- **Tachado**: `~~…~~` una vez por párrafo, no por línea. Si un recuadro tapa parte de lo tachado: `~~fragmento [ilegible] fragmento~~`.
+- **Notas al margen y recuadros agregados** (p. ej. de una DDU posterior): `> [Nota al margen: texto exacto]` donde apunta la flecha (si tacha un párrafo, inmediatamente antes de lo tachado). Si tiene varios párrafos, cada línea empieza con `>`. Las erratas de la nota también se marcan.
+- **Firmas**: `[firma]` solo si hay trazo manuscrito, sin repetir el nombre impreso que va debajo (ese se transcribe como texto). `[firma: nombre]` solo si el nombre se lee únicamente en la rúbrica. Sin trazo manuscrito, no hay `[firma]`.
+- **Timbres y sellos**: `[timbre: …]` con **solo lo legible**, partes separadas por ` · ` y `[ilegible]` en lo demás. **Nunca completes con el texto habitual del timbre** ("División de Desarrollo Urbano", "Ministerio de…") ni agregues tildes que no se ven. Membretes y logotipos: `[logo: texto]`.
+- **Dudas**: `[ilegible]` si no se lee; `[¿lectura1 | lectura2?]` solo si, ampliado, sigue sin poder decidirse. Un artefacto del escaneo (una "e" que parece "o") no es duda: amplía y decide.
+- Lista de distribución: transcríbela. Fórmulas: LaTeX.
+- Página girada: `<!-- página girada 90° -->` al inicio de la página. Anexo fotocopiado (dictamen, oficio adjunto): `<!-- anexo: qué es -->` al inicio.
+- Ignora marcas de escáner, manchas y números de página sueltos del borde.
 
-Al terminar cada circular, revisa una vez la imagen completa de cada página contra tu texto (números, fechas, artículos citados, celdas de tablas).
+## Figuras
+Dibujos, esquemas, gráficos, planos, fotos (no tablas de texto). La leyenda impresa **fuera** del dibujo ("Figura 1)", "Esquema N°2") es texto: va en su propia línea antes del bloque. En el punto donde aparece la figura:
+```
+[FIGURA pág. N, caja=(x0,y0,x1,y1)]
+Título o leyenda: Figura 1)
+Rótulos literales: rótulo 1 · rótulo 2 · cota "3,5 m" · …
+[/FIGURA]
+```
+- `caja` = coordenadas aproximadas en píxeles del PNG de 200 dpi (corrige el factor de escala si la imagen se te muestra reducida).
+- Transcribe **todo** texto del dibujo, tal cual (sin agregar tildes) y **tantas veces como aparece** (si "X°" está 5 veces, escríbelo 5 veces), incluidas las marcas pequeñas. Lee con el raster nativo o ampliado; no deduzcas rótulos por el contexto.
+
+## Revisión final
+Al terminar cada circular, revisa una vez cada página completa contra tu texto: números, fechas, artículos citados, celdas de tablas, tildes, rótulos de figuras, firmas y timbres.

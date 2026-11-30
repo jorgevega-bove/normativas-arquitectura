@@ -7,10 +7,14 @@
   python3 herramientas/ddu_resolver.py poner DDU-109 20 ambos-errados "=texto correcto" --tipo palabra
   # error que A y B cometieron igual (revisión extra): reemplazo exacto dentro de la página
   python3 herramientas/ddu_resolver.py extra DDU-109 3 "texto común errado" "texto correcto" --tipo número --nota "…"
-  # ver qué falta
+  # ver qué falta (una circular o un lote) y leer las filas pendientes
   python3 herramientas/ddu_resolver.py estado DDU-109
+  python3 herramientas/ddu_resolver.py estado --lote L07
+  python3 herramientas/ddu_resolver.py ver DDU-109 [--todas]
 
 En `extra`, la clase es `ambos-errados` por defecto; ⏎ o \\n representan saltos de línea.
+En filas con vs=capa, `B` = lo que dice la capa de texto del PDF.
+Las filas autorresueltas por ddu_comparar.py (nota "auto: …") se pueden corregir con `poner`.
 """
 from __future__ import annotations
 
@@ -19,7 +23,8 @@ import sys
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from ddu_comparar import CLASES, RAIZ, TSV_COLUMNAS, escribir_tsv, leer_tsv  # noqa: E402
+from ddu_comparar import (CLASES, RAIZ, TSV_COLUMNAS, TSV_COLUMNAS_V1, escribir_tsv, ids_lote,  # noqa: E402
+                          imprimir_fila, leer_tsv)
 
 DIR_FINAL = RAIZ / "_trabajo/ddu/final"
 
@@ -54,17 +59,36 @@ def main(argv=None):
     e.add_argument("--tipo", default="")
     e.add_argument("--nota", default="")
     s = sub.add_parser("estado")
-    s.add_argument("id")
+    s.add_argument("id", nargs="?")
+    s.add_argument("--lote")
+    v = sub.add_parser("ver")
+    v.add_argument("id")
+    v.add_argument("--todas", action="store_true", help="incluye las ya resueltas")
     a = ap.parse_args(argv)
 
+    if a.cmd == "estado":
+        ids = ([a.id] if a.id else []) + (ids_lote(a.lote) if a.lote else [])
+        for cid in ids:
+            ruta = DIR_FINAL / f"{cid}.diferencias.tsv"
+            if not ruta.exists():
+                print(f"{cid}: sin TSV (falta correr ddu_comparar.py)")
+                continue
+            filas = leer_tsv(ruta)
+            pend = [f["n"] for f in filas if not f["clase"]]
+            auto = sum(1 for f in filas if f.get("nota", "").startswith("auto:"))
+            print(f"{cid}: {len(filas)} filas ({auto} autorresueltas), {len(pend)} pendientes"
+                  f"{': ' + ','.join(pend) if pend else ''}")
+        return
     ruta = DIR_FINAL / f"{a.id}.diferencias.tsv"
     filas = leer_tsv(ruta)
+    columnas = TSV_COLUMNAS if (not filas or "vs" in filas[0]) else TSV_COLUMNAS_V1
     for f in filas:
-        for c in TSV_COLUMNAS:
+        for c in columnas:
             f.setdefault(c, "")
-    if a.cmd == "estado":
-        pend = [f["n"] for f in filas if not f["clase"]]
-        print(f"{a.id}: {len(filas)} filas, {len(pend)} pendientes: {','.join(pend)}")
+    if a.cmd == "ver":
+        for f in filas:
+            if a.todas or not f["clase"]:
+                imprimir_fila(f)
         return
     if a.cmd == "poner":
         if not (a.final in ("A", "B") or a.final.startswith("=")):
@@ -83,10 +107,10 @@ def main(argv=None):
             ap.error(f"filas inexistentes: {objetivo - {f['n'] for f in filas}}")
     else:
         n = 1 + sum(1 for f in filas if f["n"].startswith("R"))
-        filas.append({"id": a.id, "n": f"R{n}", "pagina": a.pagina, "linea_a": "", "linea_b": "",
+        filas.append({"id": a.id, "n": f"R{n}", "vs": "", "detalle": "", "pagina": a.pagina, "linea_a": "", "linea_b": "",
                       "pista": "revisión-extra", "a": a.errado, "b": a.errado, "contexto": "", "ocr": "",
                       "clase": a.clase, "final": "=" + a.correcto, "tipo_error": a.tipo, "nota": a.nota})
-    escribir_tsv(ruta, filas)
+    escribir_tsv(ruta, filas, columnas)
 
 
 if __name__ == "__main__":
