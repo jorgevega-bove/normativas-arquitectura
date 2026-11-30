@@ -9,8 +9,8 @@ version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: 213-214
 modificaciones:
 - Modificado por D.S. 112 – D.O. 05.01.93; por D.S. 75 – D.O. 25.06.01; por D.S. 10 - D.O. 23.05.09, reemplaza incisos 2° y 3° por incisos 2° al 5°.
-resumen: ''
-palabras_clave: []
+resumen: "Regula la fusión de terrenos: solicitud con declaración de dominio y plano firmado; el DOM la aprueba sin más trámite. Fija reglas para anteproyectos con varios predios y para subdivisión y fusión simultánea (retazos)."
+palabras_clave: ["fusión predial", "fusión de terrenos", "unir lotes", "retazo", "subdivisión y fusión simultánea", "anteproyecto", "derechos municipales", "plano de fusión"]
 relaciones:
   cita: [lguc-130]
   cita_externa: []

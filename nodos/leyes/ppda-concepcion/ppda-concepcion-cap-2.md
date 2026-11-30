@@ -10,8 +10,8 @@ version: BCN, versión única 17-DIC-2019
 modificaciones: []
 hijos:
 - ppda-concepcion-3
-resumen: ''
-palabras_clave: []
+resumen: "Capítulo de definiciones del Plan; contiene el artículo 3."
+palabras_clave: ["definiciones", "glosario", "PPDA Concepción"]
 relaciones: {}
 ---
 

@@ -11,8 +11,8 @@ version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '25'
 modificaciones:
 - Modificado por D.S. 112 – D.O. 05.01.93, sustituye definición.
-resumen: ''
-palabras_clave: []
+resumen: "Edificio en que se fabrican o elaboran productos industriales."
+palabras_clave: ["industria", "fábrica", "edificio industrial", "bodega", "taller", "destino industrial"]
 relaciones:
   cita: []
   cita_externa: []

@@ -14,8 +14,8 @@ hijos:
 - lguc-80
 - lguc-81
 - lguc-82
-resumen: ''
-palabras_clave: []
+resumen: "Saneamiento de poblaciones: artículos 79 a 82."
+palabras_clave: ["saneamiento de poblaciones", "poblaciones", "regularización", "renovación urbana", "mejoramiento de barrios"]
 relaciones: {}
 ---
 

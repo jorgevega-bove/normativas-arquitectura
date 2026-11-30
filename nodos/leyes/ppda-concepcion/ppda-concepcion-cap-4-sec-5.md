@@ -23,8 +23,8 @@ hijos:
 - ppda-concepcion-44
 - ppda-concepcion-45
 - ppda-concepcion-46
-resumen: ''
-palabras_clave: []
+resumen: "Disposiciones generales para fuentes estacionarias (artículos 33 a 46): acreditación y medición de emisiones, monitoreo continuo, registros, reportes, cambio de combustible y evaluación del cumplimiento."
+palabras_clave: ["acreditación de emisiones", "medición", "monitoreo continuo", "reporte", "fuentes estacionarias", "disposiciones generales"]
 relaciones: {}
 ---
 

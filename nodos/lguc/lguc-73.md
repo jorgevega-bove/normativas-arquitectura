@@ -9,8 +9,8 @@ version: LGUC MINVU act. 21-10-2026 (incorpora Ley 21.826, D.O. 24.06.2026)
 pagina_pdf: 61
 modificaciones:
 - Artículo 5 número 30 de la Ley N°21.807 – D.O. 16.02.26, sustituye artículo.
-resumen: ''
-palabras_clave: []
+resumen: "La zona de remodelación se declara por decreto supremo del MINVU (si la fija la SEREMI) o decreto alcaldicio con informe favorable de la SEREMI (si la fija el municipio), con plazo para que los propietarios edifiquen."
+palabras_clave: ["declaración de zona de remodelación", "decreto supremo", "decreto alcaldicio", "plazo para edificar", "SEREMI"]
 relaciones:
   cita: []
   cita_externa: []

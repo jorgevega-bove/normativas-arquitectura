@@ -10,8 +10,8 @@ vigencia: vigente
 version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '485'
 modificaciones: []
-resumen: ''
-palabras_clave: []
+resumen: "Vivienda económica de carácter definitivo con valor de tasación hasta 400 UF (hasta un 30% más en condominios de viviendas sociales), con características técnicas del título."
+palabras_clave: ["vivienda social", "400 UF", "condominio de viviendas sociales", "subsidio", "vivienda económica", "Minvu"]
 relaciones:
   cita: []
   cita_externa: []

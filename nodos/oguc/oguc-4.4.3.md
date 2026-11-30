@@ -8,8 +8,8 @@ vigencia: vigente
 version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: 318-319
 modificaciones: []
-resumen: ''
-palabras_clave: []
+resumen: "Hospedaje de enfermos: 8 m2 por enfermo en sala común y 12 m2 en pieza individual, orientación NE-SW, un baño por cada 5 enfermos, calefacción a 16 °C, sala mortuoria, aislamiento infeccioso, lavandería y accesos separados."
+palabras_clave: ["clínica", "casa de salud", "sala de enfermos", "8 m2 por enfermo", "baños", "calefacción 16 °C", "sala mortuoria", "hospitalización"]
 relaciones:
   cita: [oguc-4.4.1]
   cita_externa: []

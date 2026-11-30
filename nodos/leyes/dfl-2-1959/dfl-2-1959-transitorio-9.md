@@ -6,8 +6,8 @@ titulo: "Artículo 9 transitorio"
 padre: dfl-2-1959-transitorios
 vigencia: vigente
 version: "BCN versión consolidada al 2020-02-24 (descargada 2026-11-30)"
-resumen: ""
-palabras_clave: []
+resumen: "Impuestos Internos debe dividir, a requerimiento de la Corporación, los roles de avalúo de mejoreros o compradores de sitio de las leyes 5.579, 6.754 y 8.422; su transferencia queda exenta del impuesto del DFL 371."
+palabras_clave: ["división de rol", "avalúo", "mejoreros", "exención de impuesto", "Impuestos Internos", "transitorio"]
 relaciones:
   cita: []
   cita_externa: ["DFL 371, art. 7"]

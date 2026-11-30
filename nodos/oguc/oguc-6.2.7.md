@@ -9,8 +9,8 @@ version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '492'
 modificaciones:
 - Modificado por D.S. 259 – D.O. 16.03.04, reemplaza guarismo.
-resumen: ''
-palabras_clave: []
+resumen: "En una vivienda interior por densificación de un predio con vivienda, si no cabe el pasaje de 2,50 m, el ancho puede reducirse a 0,80 m libres siempre que no haya entradas vehiculares."
+palabras_clave: ["vivienda interior", "vivienda de fondo", "pasaje", "2,50 m", "0,80 m", "densificación predial", "acceso peatonal", "sin acceso vehicular"]
 relaciones:
   cita: []
   cita_externa: []

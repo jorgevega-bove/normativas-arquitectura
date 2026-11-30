@@ -10,8 +10,8 @@ pagina_pdf: 151
 origen: Disposición transitoria de la Ley Nº19.939, D.O. 13.02.04.
 articulo_origen: Artículo transitorio
 modificaciones: []
-resumen: ''
-palabras_clave: []
+resumen: "Las declaratorias de utilidad pública del artículo 59 vigentes caducan en los plazos de ese artículo, con mínimo de cinco años desde la Ley 19.939; las de áreas rurales caducan de inmediato."
+palabras_clave: ["declaratoria de utilidad pública", "caducidad", "artículo 59", "afectación", "Ley 19.939", "área rural", "cinco años"]
 relaciones:
   cita: []
   cita_externa:

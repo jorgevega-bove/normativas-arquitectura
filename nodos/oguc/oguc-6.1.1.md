@@ -8,8 +8,8 @@ vigencia: vigente
 version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '485'
 modificaciones: []
-resumen: ''
-palabras_clave: []
+resumen: "Fija el Reglamento Especial de Viviendas Económicas: condiciones para ser vivienda económica, normas de urbanización y aprobación de proyectos. En lo no regulado rigen la LGUC, la OGUC y los instrumentos de planificación."
+palabras_clave: ["vivienda económica", "DFL 2", "reglamento especial", "vivienda social", "ámbito de aplicación", "título 6"]
 relaciones:
   cita: [dfl-2-1959-1]
   cita_externa: []

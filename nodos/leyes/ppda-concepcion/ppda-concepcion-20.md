@@ -7,8 +7,8 @@ padre: ppda-concepcion-cap-3-sec-2
 vigencia: vigente
 version: BCN, versión única 17-DIC-2019
 modificaciones: []
-resumen: ''
-palabras_clave: []
+resumen: "La SEREMI del Medio Ambiente apoya a los municipios en elaborar una ordenanza para controlar el comercio y la calidad de la leña y el uso de calefactores a leña, pellets y derivados."
+palabras_clave: ["ordenanza municipal", "comercio de leña", "calidad de la leña", "fiscalización", "municipios"]
 relaciones:
   cita: []
   cita_externa: []

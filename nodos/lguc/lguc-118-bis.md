@@ -13,8 +13,8 @@ modificaciones:
 - Artículo 1° numeral 7 letra c) de la Ley N°21.826 – D.O. 24.06.26, elimina frase.
 - Incorpora nuevo artículo 118 bis por el número 13 del Artículo 1 de la Ley N°21.718 – D.O. 24.11.24. (vigente desde el 30.05.25)
 - Artículo 1° numeral 7 letra d) de la Ley N°21.826 – D. O. 24.06.26, añade los incisos segundo, tercero y cuarto.
-resumen: ''
-palabras_clave: []
+resumen: "Regula el reclamo ante la SEREMI contra resoluciones de la DOM: plazo de 30 días, contenido del escrito, admisibilidad y plazo de 40 días hábiles para resolver; permite también reposición ante la DOM."
+palabras_clave: ["reclamo ante SEREMI", "reclamo de permiso", "plazo de 30 días", "vecino reclamante", "reposición", "ilegalidad", "impugnar permiso"]
 relaciones:
   cita:
   - lguc-12

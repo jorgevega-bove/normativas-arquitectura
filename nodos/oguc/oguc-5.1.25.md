@@ -9,8 +9,8 @@ version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '415'
 modificaciones:
 - Modificado por D.S. 115 – D.O. 03.08.02, agrega artículo.
-resumen: ''
-palabras_clave: []
+resumen: "Exige contratar un revisor de cálculo estructural en edificios de uso público, conjuntos de 3 o más pisos, oficinas de 3 o más pisos, edificios de emergencia como hospitales y cálculo con normas extranjeras."
+palabras_clave: ["revisor de cálculo estructural", "revisión estructural", "edificio de uso público", "hospital", "bomberos", "3 pisos", "normas extranjeras", "ingeniero revisor"]
 relaciones:
   cita: []
   cita_externa: []

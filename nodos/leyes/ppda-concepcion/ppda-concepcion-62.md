@@ -7,8 +7,8 @@ padre: ppda-concepcion-cap-5
 vigencia: vigente
 version: BCN, versión única 17-DIC-2019
 modificaciones: []
-resumen: ''
-palabras_clave: []
+resumen: "Se prohíbe todo el año en la zona del Plan quemar neumáticos, hojas secas y cualquier residuo al aire libre, en la vía pública o recintos privados."
+palabras_clave: ["prohibición de quemas", "quema de residuos", "neumáticos", "hojas secas", "fuego al aire libre"]
 relaciones:
   cita: []
   cita_externa: []

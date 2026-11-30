@@ -8,8 +8,8 @@ vigencia: vigente
 version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '458'
 modificaciones: []
-resumen: ''
-palabras_clave: []
+resumen: "El pilotaje requiere ensayo de carga en casos de fórmulas inaceptables, carga admisible excesiva o clavadura dudosa; empotramiento de 0,30 m en cabezal, disposición con resultante coincidente y se recomienda inclinar pilotes por sismo."
+palabras_clave: ["pilotes", "ensayo de carga", "cabezal", "sismo", "pilotes inclinados", "fundaciones profundas", "clavadura", "martinete"]
 relaciones:
   cita: []
   cita_externa: []

@@ -8,8 +8,8 @@ vigencia: vigente
 version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '361'
 modificaciones: []
-resumen: ''
-palabras_clave: []
+resumen: "El combustible se almacena en estanques subterráneos, se suministra con bombas directo al estanque del vehículo, y el aceite se guarda en local separado."
+palabras_clave: ["combustible", "estanque subterráneo", "bencina", "surtidor", "aceite", "estación de servicio", "estacionamiento"]
 relaciones:
   cita: []
   cita_externa: []

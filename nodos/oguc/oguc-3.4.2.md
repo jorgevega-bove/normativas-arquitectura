@@ -8,8 +8,8 @@ vigencia: vigente
 version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '233'
 modificaciones: []
-resumen: ''
-palabras_clave: []
+resumen: "El urbanizador debe tramitar y obtener ante los servicios y empresas competentes las aprobaciones y certificaciones de ejecución de las obras, antes de solicitar la recepción."
+palabras_clave: ["urbanizador", "certificaciones", "recepción de obras", "servicios competentes", "aprobaciones previas", "responsabilidad del urbanizador"]
 relaciones:
   cita: []
   cita_externa: []

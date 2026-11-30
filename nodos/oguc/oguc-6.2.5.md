@@ -9,8 +9,8 @@ version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '492'
 modificaciones:
 - Modificado por D.S. 45 – D.O. 05.04.01, reemplaza artículo 7.2.6.
-resumen: ''
-palabras_clave: []
+resumen: "Loteos con construcción simultánea de viviendas en terrenos de 1 ha o más (Loteos DFL 2) pueden alterar normas del IPT; sitios mínimos de 60 m2 (2 pisos o más) o 100 m2 (1 piso), con reglas para pendientes sobre 20% y 25%."
+palabras_clave: ["loteo DFL 2", "construcción simultánea", "sitio mínimo", "60 m2", "100 m2", "pendiente", "obras de defensa", "loteo", "1 hectárea"]
 relaciones:
   cita: [oguc-6.1.8]
   cita_externa: []

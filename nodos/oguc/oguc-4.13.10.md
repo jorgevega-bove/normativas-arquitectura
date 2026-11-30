@@ -8,8 +8,8 @@ vigencia: vigente
 version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: 374-375
 modificaciones: []
-resumen: ''
-palabras_clave: []
+resumen: "Terminales externos en zonas de infraestructura, actividades productivas y equipamiento; superficie de operación máxima 300 m2 buses y 150 m2 autos en vialidad, 450 y 250 m2 en plazas o predios privados. Pasajeros según informe del MTT."
+palabras_clave: ["terminal externo", "superficie de operación", "300 m2", "450 m2", "plaza", "bien nacional de uso público", "predio privado", "paradero", "MTT"]
 relaciones:
   cita: []
   cita_externa: []

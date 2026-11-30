@@ -11,8 +11,8 @@ version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '28'
 modificaciones:
 - Modificado por D.S. 193 – D.O. 13.01.06, agrega definición.
-resumen: ''
-palabras_clave: []
+resumen: "Todo elemento publicitario ubicado en la vía pública o visible u audible desde ella."
+palabras_clave: ["publicidad", "letrero", "aviso", "cartel", "propaganda", "publicidad exterior", "vía pública"]
 relaciones:
   cita: []
   cita_externa: []

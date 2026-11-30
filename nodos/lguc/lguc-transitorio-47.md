@@ -10,8 +10,8 @@ pagina_pdf: 168
 origen: Disposiciones transitorias de la Ley N°20.958 – D.O. 15.10.2016. Aportes al Espacio Público.
 articulo_origen: Artículo cuarto
 modificaciones: []
-resumen: ''
-palabras_clave: []
+resumen: "Los primeros planes comunales e intercomunales de inversiones en movilidad y espacio público se someten a consulta pública de 30 días antes de su aprobación."
+palabras_clave: ["plan de inversiones", "consulta pública", "30 días", "movilidad", "espacio público", "Ley 20.958", "plan intercomunal"]
 relaciones:
   cita: []
   cita_externa: []

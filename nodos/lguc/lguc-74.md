@@ -9,8 +9,8 @@ version: LGUC MINVU act. 21-10-2026 (incorpora Ley 21.826, D.O. 24.06.2026)
 pagina_pdf: 62
 modificaciones:
 - Artículo 5 número 31 letra a) y letra b) de la Ley N°21.807 – D.O. 16.02.26, elimina palabra en el inciso primero y reemplaza frase en el inciso tercero, respectivamente.
-resumen: ''
-palabras_clave: []
+resumen: "El decreto de zona de remodelación fija rebajas de derechos y otros incentivos; puede cobrar recargo transitorio a las contribuciones (hasta 200%) si no se construye o se paraliza más de 6 meses, y reavalúo de áreas beneficiadas."
+palabras_clave: ["incentivos", "rebaja de derechos municipales", "recargo contribuciones", "200%", "contribuciones de bienes raíces", "remodelación", "reavalúo", "seis meses"]
 relaciones:
   cita: []
   cita_externa: []

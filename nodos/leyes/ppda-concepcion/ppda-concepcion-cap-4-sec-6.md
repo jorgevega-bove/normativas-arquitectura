@@ -11,8 +11,8 @@ modificaciones: []
 hijos:
 - ppda-concepcion-cap-4-sec-6-1
 - ppda-concepcion-cap-4-sec-6-2
-resumen: ''
-palabras_clave: []
+resumen: "Control de emisiones de grandes establecimientos industriales y compensación de emisiones, en dos subsecciones (artículos 47 a 58)."
+palabras_clave: ["grandes establecimientos", "compensación de emisiones", "reducción de emisiones", "industria"]
 relaciones: {}
 ---
 

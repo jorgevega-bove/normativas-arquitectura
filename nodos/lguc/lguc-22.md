@@ -8,8 +8,8 @@ vigencia: vigente
 version: LGUC MINVU act. 21-10-2026 (incorpora Ley 21.826, D.O. 24.06.2026)
 pagina_pdf: 23
 modificaciones: []
-resumen: ''
-palabras_clave: []
+resumen: "Los funcionarios fiscales y municipales responden civil, criminal y administrativamente por actos, resoluciones u omisiones ilegales en la aplicación de la ley."
+palabras_clave: ["responsabilidad funcionaria", "funcionarios municipales", "responsabilidad civil y penal", "actos ilegales", "DOM"]
 relaciones:
   cita: []
   cita_externa: []

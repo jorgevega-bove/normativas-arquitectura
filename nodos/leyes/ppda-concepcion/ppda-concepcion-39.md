@@ -7,8 +7,8 @@ padre: ppda-concepcion-cap-4-sec-5
 vigencia: vigente
 version: BCN, versión única 17-DIC-2019
 modificaciones: []
-resumen: ''
-palabras_clave: []
+resumen: "Los datos de monitoreo continuo deben estar en línea con la SMA según protocolos que ella fije en 6 meses; las fuentes con CEMS existente tienen 18 meses desde su vigencia para conectarse."
+palabras_clave: ["CEMS", "monitoreo en línea", "protocolos SMA", "calderas", "hornos", "emisiones"]
 relaciones:
   cita:
   - ppda-concepcion-38

@@ -11,8 +11,8 @@ version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '30'
 modificaciones:
 - Modificado por D.S. 14 – D.O. 22,02,18, agrega definición (vigente desde el 18.11.2020).
-resumen: ''
-palabras_clave: []
+resumen: "Medidas u obras que, según el artículo 170 de la LGUC, deben ejecutar proyectos con crecimiento urbano por extensión o densificación que impacten la movilidad local, definidas en el IMIV."
+palabras_clave: ["mitigaciones directas", "IMIV", "impacto vial", "artículo 170 LGUC", "movilidad", "densificación", "crecimiento urbano"]
 relaciones:
   cita: [lguc-170]
   cita_externa: []

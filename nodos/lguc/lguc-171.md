@@ -9,8 +9,8 @@ version: LGUC MINVU act. 21-10-2026 (incorpora Ley 21.826, D.O. 24.06.2026)
 pagina_pdf: 130
 modificaciones:
 - Inciso agregado por el número 6) del Artículo Tercero de la Ley N°21.558 – D.O. 25.04.23.
-resumen: ''
-palabras_clave: []
+resumen: "Los proyectos deben registrarse en un sistema electrónico y la Seremi de Transportes indica si requieren informe de mitigación; el reglamento fija categorías, informes conjuntos y quién lo elabora. Sin las obras ejecutadas no hay recepción."
+palabras_clave: ["informe de mitigación", "IMIV", "sistema electrónico", "SEREMI Transportes", "categorías", "informe conjunto", "recepción", "mitigación de impacto vial"]
 relaciones:
   cita:
   - lguc-170

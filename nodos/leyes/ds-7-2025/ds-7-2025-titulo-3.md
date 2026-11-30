@@ -6,8 +6,8 @@ titulo: "TÍTULO III De la administración de las copropiedades"
 padre: ds-7-2025
 vigencia: vigente
 version: "BCN versión consolidada al 2025-01-09 (descargada 2026-11-30)"
-resumen: ""
-palabras_clave: []
+resumen: "Trata la administración de las copropiedades en dos párrafos: asambleas de copropietarios y otros órganos de administración (comité, administrador, subadministración)."
+palabras_clave: ["administración de condominios", "asamblea de copropietarios", "comité de administración", "administrador", "subadministración"]
 relaciones:
   cita: []
   cita_externa: []

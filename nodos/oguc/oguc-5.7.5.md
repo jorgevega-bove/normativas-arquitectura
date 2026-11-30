@@ -9,8 +9,8 @@ version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: 453-454
 modificaciones:
 - Modificado por D.S. 75 – D.O. 25.06.01, sustituye inciso 3º.
-resumen: ''
-palabras_clave: []
+resumen: "La excavación para cimientos, salvo en roca, llega a un nivel protegido de aguas superficiales y heladas; profundidad mínima de 0,60 m y 0,20 m en terreno no removido, con excepciones bajo responsabilidad del proyectista."
+palabras_clave: ["profundidad de cimientos", "excavación", "0,60 m", "heladas", "fundaciones", "libro de obras", "terreno no removido"]
 relaciones:
   cita: []
   cita_externa: []

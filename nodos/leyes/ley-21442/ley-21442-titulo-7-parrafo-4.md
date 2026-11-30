@@ -6,8 +6,8 @@ titulo: "Párrafo 4° De las medidas adicionales de seguridad destinadas a preve
 padre: ley-21442-titulo-7
 vigencia: vigente
 version: "BCN versión consolidada al 2026-09-23 (descargada 2026-11-30)"
-resumen: ""
-palabras_clave: []
+resumen: "Medidas adicionales de seguridad para prevenir caídas accidentales (artículo 43 bis)."
+palabras_clave: ["caídas accidentales", "barandas", "seguridad", "ventanas", "balcones", "prevención de caídas"]
 relaciones:
   cita: []
   cita_externa: []

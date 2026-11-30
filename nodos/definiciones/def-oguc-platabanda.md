@@ -11,8 +11,8 @@ version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '34'
 modificaciones:
 - Modificado por D.S. 30 – D.O. 15.05.23, incorporar nuevo vocablo.
-resumen: ''
-palabras_clave: []
+resumen: "Espacio de la acera reservado a áreas verdes y arbolado, y a equipamiento, redes, iluminación, señales, mobiliario, estacionamiento de ciclos y quioscos, complementario al tránsito peatonal."
+palabras_clave: ["platabanda", "acera", "vereda", "arbolado urbano", "mobiliario urbano", "franja verde"]
 relaciones:
   cita: []
   cita_externa: []

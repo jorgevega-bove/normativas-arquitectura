@@ -13,8 +13,8 @@ hijos:
 - ppda-concepcion-63
 - ppda-concepcion-64
 - ppda-concepcion-65
-resumen: ''
-palabras_clave: []
+resumen: "Control de emisiones por quemas agrícolas, forestales y domiciliarias (artículos 62 a 65): prohibiciones de quema, excepciones y difusión."
+palabras_clave: ["quemas agrícolas", "quema de rastrojos", "quema de residuos", "prohibición del fuego", "CONAF"]
 relaciones: {}
 ---
 

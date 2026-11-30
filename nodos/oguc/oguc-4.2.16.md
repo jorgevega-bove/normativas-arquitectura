@@ -9,8 +9,8 @@ version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '291'
 modificaciones:
 - Modificado por D.S. 75 – D.O. 25.06.01, agrega artículo.
-resumen: ''
-palabras_clave: []
+resumen: "En rehabilitación de inmuebles, el DOM puede autorizar escaleras auxiliares exteriores de evacuación (ancho mínimo 0,90 m, huella 0,21 m, contrahuella 0,20 m), que pueden ser metálicas sin protección contra incendio."
+palabras_clave: ["escalera auxiliar", "escalera exterior", "rehabilitación", "escalera de emergencia", "edificio patrimonial", "DOM", "evacuación"]
 relaciones:
   cita: []
   cita_externa: []

@@ -7,8 +7,8 @@ padre: ppda-concepcion-cap-4-sec-5
 vigencia: vigente
 version: BCN, versión única 17-DIC-2019
 modificaciones: []
-resumen: ''
-palabras_clave: []
+resumen: "En 18 meses la SEREMI de Medio Ambiente implementa mejoras de información industrial: reporte anual en mayo para fuentes con más de 1 t/año de MP, datos de calderas de Salud y catastro de fuentes."
+palabras_clave: ["reporte anual de emisiones", "catastro de fuentes", "1 ton/año MP", "calderas", "autoclaves", "inventario de emisiones"]
 relaciones:
   cita: []
   cita_externa:

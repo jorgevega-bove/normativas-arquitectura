@@ -9,8 +9,8 @@ version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '142'
 modificaciones:
 - Modificado por D.S. 75 – D.O. 25.06.01, reemplaza artículo.
-resumen: ''
-palabras_clave: []
+resumen: "Define subdivisión del suelo: dividir un predio sin obligación de urbanizar, cuando no hay apertura, ensanche o prolongación de vías ni afectación a utilidad pública."
+palabras_clave: ["subdivisión", "subdividir predio", "división de terreno", "subdivisión predial", "sin urbanización", "utilidad pública", "apertura de vías"]
 relaciones:
   cita: []
   cita_externa: []

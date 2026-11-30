@@ -8,8 +8,8 @@ vigencia: vigente
 version: LGUC MINVU act. 21-10-2026 (incorpora Ley 21.826, D.O. 24.06.2026)
 pagina_pdf: 119
 modificaciones: []
-resumen: ''
-palabras_clave: []
+resumen: "El propietario puede reclamar la demolición ante la justicia ordinaria en 10 días hábiles desde la notificación; sin orden de no innovar el alcalde demuele; con ella se suspende hasta fallo. Rige sin perjuicio del art. 156."
+palabras_clave: ["reclamo de demolición", "10 días hábiles", "orden de no innovar", "justicia ordinaria", "notificación", "suspensión de demolición"]
 relaciones:
   cita:
   - lguc-151

@@ -10,8 +10,8 @@ pagina_pdf: 85
 modificaciones:
 - Artículo 1° numeral 4 letra a) de la Ley N°21.826 – D.O. 24.06.2026, suprime inciso tercero.
 - 'Artículo agregado por el número 4) del artículo único de la Ley 19.878 – D.O. 31.05.03; Artículo sustituido por el número 10 de la Ley 21.718 – D.O. 29.11.24. (vigente desde el 30.05.25). Artículo 1° numeral 4 letra b) en el inciso cuarto que pasa a ser tercero: i. reemplaza expresión; ii. intercala expresión; iii. reemplaza frase y iv. suprime frase, Ley N°21.826 – D.O. 24.06.2026,'
-resumen: ''
-palabras_clave: []
+resumen: "Obliga a la municipalidad a publicar en su sitio web, antes del quinto día hábil de cada mes, la resolución con los permisos otorgados el mes anterior; desde entonces se presumen conocidos para reclamar."
+palabras_clave: ["publicación de permisos", "transparencia activa", "resolución mensual de permisos", "reclamo", "letrero de obra", "plazo de reclamo", "DOM"]
 relaciones:
   cita:
   - lguc-118-bis

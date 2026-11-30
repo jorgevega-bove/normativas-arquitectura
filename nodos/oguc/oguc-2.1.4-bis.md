@@ -13,8 +13,8 @@ modificaciones:
 - Modificada por D.S. 4 – D.O. 06.02.26, reemplaza expresión.
 - Modificada por D.S. 4 – D.O. 06.02.26, reemplaza expresión.
 - Modificada por D.S. 57 – D.O. 06.04.23, agrega nuevo Artículo 2.1.4. bis.
-resumen: ''
-palabras_clave: []
+resumen: "Municipalidades y Seremi Minvu deben actualizar los IPT al menos cada diez años; la Seremi supervigila y el artículo regula la revisión, el plazo de 180 días para iniciar la actualización y la actuación de oficio de la Seremi."
+palabras_clave: ["actualización plan regulador", "diez años", "art. 28 sexies", "seremi minvu", "revisión del IPT", "necesidad de actualización", "plazo 180 días"]
 relaciones:
   cita: [lguc-28-sexies]
   cita_externa: []

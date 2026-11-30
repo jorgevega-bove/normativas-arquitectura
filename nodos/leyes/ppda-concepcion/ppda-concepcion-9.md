@@ -7,8 +7,8 @@ padre: ppda-concepcion-cap-3-sec-1
 vigencia: vigente
 version: BCN, versión única 17-DIC-2019
 modificaciones: []
-resumen: ''
-palabras_clave: []
+resumen: "En 12 meses las SEREMI de Agricultura y Economía (CONAF, INDAP, CORFO, SERCOTEC) diseñan programas anuales de fomento para formalizar y mejorar infraestructura y producción de productores y comerciantes de leña."
+palabras_clave: ["fomento leñero", "formalización", "INDAP", "CORFO", "SERCOTEC", "productores de leña", "FNDR"]
 relaciones:
   cita: []
   cita_externa: []

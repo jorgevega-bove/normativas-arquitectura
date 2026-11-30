@@ -8,8 +8,8 @@ vigencia: vigente
 version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '379'
 modificaciones: []
-resumen: ''
-palabras_clave: []
+resumen: "Locales de trabajo: al menos 10 m3 por trabajador salvo ventilación mecánica; ventanas con renovación de 8 m3 por hora; atmósfera libre de vapores, polvo y gases nocivos."
+palabras_clave: ["ventilación", "volumen por trabajador", "10 m3", "renovación de aire", "8 m3 por hora", "lugar de trabajo", "ventilación mecánica", "industria"]
 relaciones:
   cita: []
   cita_externa: []

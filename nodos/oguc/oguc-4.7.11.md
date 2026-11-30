@@ -8,8 +8,8 @@ vigencia: vigente
 version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '342'
 modificaciones: []
-resumen: ''
-palabras_clave: []
+resumen: "Techumbre del escenario con claraboyas herméticas que se abran o rompan en incendio, de superficie igual a 1/10 del área del escenario."
+palabras_clave: ["escenario", "claraboya", "ventilación de humos", "incendio", "teatro", "techumbre"]
 relaciones:
   cita: []
   cita_externa: []

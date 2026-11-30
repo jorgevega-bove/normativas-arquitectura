@@ -10,8 +10,8 @@ pagina_pdf: 153
 origen: Disposición de artículos transitorios de la Ley N°20.251, D.O. 04.03.08.
 articulo_origen: Artículo 4
 modificaciones: []
-resumen: ''
-palabras_clave: []
+resumen: "Mientras no rijan las normas del 116 bis D, en zonas de catástrofe regulariza construcciones habitacionales y exime de normas urbanísticas (salvo riesgo y utilidad pública) los permisos habitacionales; DOM resuelve en 90 días."
+palabras_clave: ["zona afectada por catástrofe", "reconstrucción", "regularización", "Ley 20.251", "vivienda", "116 bis D", "derechos rebajados 50%", "520 UF"]
 relaciones:
   cita: []
   cita_externa: []

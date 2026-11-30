@@ -7,8 +7,8 @@ padre: ppda-concepcion-cap-7
 vigencia: vigente
 version: BCN, versión única 17-DIC-2019
 modificaciones: []
-resumen: ''
-palabras_clave: []
+resumen: "La zona del Plan puede subdividirse en polígonos de gestión de episodios, definidos cada año por resolución de la SEREMI antes de que parta el plan operacional e informados a la ciudadanía."
+palabras_clave: ["polígonos de gestión de episodios", "zonificación", "resolución SEREMI", "episodios críticos"]
 relaciones:
   cita: []
   cita_externa: []

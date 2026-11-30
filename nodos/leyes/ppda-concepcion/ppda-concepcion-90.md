@@ -7,8 +7,8 @@ padre: ppda-concepcion-cap-9
 vigencia: vigente
 version: BCN, versión única 17-DIC-2019
 modificaciones: []
-resumen: ''
-palabras_clave: []
+resumen: "Medio Ambiente, SEREMI de Vivienda y municipios propiciarán dictar o modificar instrumentos que exijan a nuevos proyectos inmobiliarios porcentajes de áreas verdes según el índice del artículo 89."
+palabras_clave: ["áreas verdes", "proyectos inmobiliarios", "instrumentos de planificación", "exigencia", "SEREMI MINVU", "plan regulador"]
 relaciones:
   cita: []
   cita_externa: []

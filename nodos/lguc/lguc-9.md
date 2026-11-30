@@ -8,8 +8,8 @@ vigencia: vigente
 version: LGUC MINVU act. 21-10-2026 (incorpora Ley 21.826, D.O. 24.06.2026)
 pagina_pdf: 15
 modificaciones: []
-resumen: ''
-palabras_clave: []
+resumen: "El Director de Obras estudia antecedentes, otorga permisos de obra, conoce reclamos durante las faenas y da la recepción final; además dirige y supervigila las construcciones municipales."
+palabras_clave: ["DOM", "funciones del director de obras", "permiso de edificación", "recepción final", "reclamos", "obras municipales"]
 relaciones:
   cita: []
   cita_externa: []

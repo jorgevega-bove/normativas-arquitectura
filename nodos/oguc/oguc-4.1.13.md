@@ -11,8 +11,8 @@ modificaciones:
 - Modificado por D.S. 75 – D.O. 25.06.01; por D.S. 157 – D.O. 17.10.02; por D.S. 94 - D.O. 18.06.08, sustituye expresión.
 - Modificado por D.S. 75 – D.O. 25.06.01; por D.S. 157 – D.O. 17.10.02, sustituye inciso 3º.
 - Modificado por D.S. 75 – D.O. 25.06.01; por D.S. 157 – D.O. 17.10.02, agrega oración.
-resumen: ''
-palabras_clave: []
+resumen: "Edificios colectivos no contiguos de un mismo proyecto: distancia libre frente a vanos habitables de 1/4, 1/3 o 1/2 de la altura según zona, con mínimos de 4, 6 u 8 m según altura del vano. Contiguos: unidos en 1/3 de su altura."
+palabras_clave: ["distanciamiento", "edificios colectivos", "vanos", "recintos habitables", "rasante", "distancia entre edificios", "torres", "proyecto único"]
 relaciones:
   cita: [oguc-2.6.3, oguc-4.1.14]
   cita_externa: []

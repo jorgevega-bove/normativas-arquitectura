@@ -9,8 +9,8 @@ version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '171'
 modificaciones:
 - Modificado por D.S. 75 – D.O. 25.06.01, reemplaza artículo.
-resumen: ''
-palabras_clave: []
+resumen: "En zonas de protección costera, las vías expresas y de servicio se ubican a más de 1.000 m y 80 m de la línea de más alta marea; faja no edificable peatonal de 20 m mínimo."
+palabras_clave: ["zona costera", "protección costera", "línea de más alta marea", "faja no edificable", "borde costero", "vía expresa", "playa", "estacionamiento playa", "circulación peatonal"]
 relaciones:
   cita: []
   cita_externa: []

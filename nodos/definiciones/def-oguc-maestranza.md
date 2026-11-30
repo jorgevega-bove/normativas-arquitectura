@@ -10,8 +10,8 @@ vigencia: vigente
 version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '29'
 modificaciones: []
-resumen: ''
-palabras_clave: []
+resumen: "Local industrial destinado a mantener, transformar, rehacer o construir maquinaria móvil, semifija o estacionaria, para transporte u otro fin."
+palabras_clave: ["maestranza", "taller industrial", "maquinaria", "industria", "actividad productiva", "clasificación industrial"]
 relaciones:
   cita: []
   cita_externa: []

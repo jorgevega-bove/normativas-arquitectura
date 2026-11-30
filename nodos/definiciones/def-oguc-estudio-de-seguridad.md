@@ -11,8 +11,8 @@ version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '27'
 modificaciones:
 - Modificado por D.S. 75 – D.O. 25.06.01, por D.S. 87 – D.O. 09.09.04, sustituye definición.
-resumen: ''
-palabras_clave: []
+resumen: "Evaluación de las condiciones de seguridad que una construcción o proyecto ofrece a sus ocupantes, suscrita por un profesional competente."
+palabras_clave: ["estudio de seguridad", "seguridad contra incendio", "evacuación", "profesional competente", "carga de ocupación"]
 relaciones:
   cita: []
   cita_externa: []

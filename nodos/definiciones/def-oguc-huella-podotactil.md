@@ -11,8 +11,8 @@ version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '27'
 modificaciones:
 - Modificado por D.S. 50 – D.O. 04.03.16; por D.S. 30 – D.O. 15.05.23; reemplaza definición.
-resumen: ''
-palabras_clave: []
+resumen: "Recorrido de pavimentos con textura y contraste cromático diferenciados que guía o alerta en cambios de dirección o nivel, peligro u otras situaciones de la ruta accesible."
+palabras_clave: ["huella podotáctil", "baldosa podotáctil", "accesibilidad universal", "ruta accesible", "discapacidad visual", "pavimento táctil"]
 relaciones:
   cita: []
   cita_externa: []

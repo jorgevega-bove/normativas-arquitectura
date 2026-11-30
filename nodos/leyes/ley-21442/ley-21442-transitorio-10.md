@@ -6,8 +6,8 @@ titulo: "Artículo 10 transitorio"
 padre: ley-21442-transitorios
 vigencia: vigente
 version: "BCN versión consolidada al 2026-09-23 (descargada 2026-11-30)"
-resumen: ""
-palabras_clave: []
+resumen: "Los condominios con unidades habitacionales existentes a la fecha de publicación de la ley deben incorporarse al registro del art. 98 en el plazo de dos años desde esa publicación."
+palabras_clave: ["registro de condominios habitacionales", "condominios existentes", "dos años", "Secretaría Ejecutiva de Condominios", "transitorio"]
 relaciones:
   cita: [ley-21442-98]
   cita_externa: []

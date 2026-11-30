@@ -8,8 +8,8 @@ vigencia: vigente
 version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '343'
 modificaciones: []
-resumen: ''
-palabras_clave: []
+resumen: "Ancho de pasillos, puertas, escaleras y salidas de teatros: 1 m por cada 125 personas según cabida. Puertas exteriores del frente y de acceso a salas, mínimo 2 m."
+palabras_clave: ["ancho de salidas", "125 personas", "evacuación", "puertas de teatro", "pasillos", "cabida"]
 relaciones:
   cita: []
   cita_externa: []

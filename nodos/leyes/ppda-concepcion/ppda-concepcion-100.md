@@ -7,8 +7,8 @@ padre: ppda-concepcion-cap-10-sec-2
 vigencia: vigente
 version: BCN, versión única 17-DIC-2019
 modificaciones: []
-resumen: ''
-palabras_clave: []
+resumen: "La SEREMI del Medio Ambiente actualiza cada cinco años el inventario de emisiones de MP10, MP2,5, SO2, NOx, CO, COV y NH3 de la zona sujeta al Plan."
+palabras_clave: ["inventario de emisiones", "actualización", "cinco años", "SEREMI del Medio Ambiente"]
 relaciones:
   cita: []
   cita_externa: []

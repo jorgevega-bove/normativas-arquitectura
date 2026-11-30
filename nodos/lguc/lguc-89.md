@@ -8,8 +8,8 @@ vigencia: vigente
 version: LGUC MINVU act. 21-10-2026 (incorpora Ley 21.826, D.O. 24.06.2026)
 pagina_pdf: 68
 modificaciones: []
-resumen: ''
-palabras_clave: []
+resumen: "En zonas típicas y zonas de conservación histórica no pueden implementarse planes maestros de regeneración, para resguardar los valores protegidos."
+palabras_clave: ["zona típica", "zona de conservación histórica", "patrimonio", "plan maestro de regeneración", "prohibición"]
 relaciones:
   cita: []
   cita_externa: []

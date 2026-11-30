@@ -11,8 +11,8 @@ pagina_pdf: 38
 modificaciones: []
 hijos:
 - lguc-29
-resumen: ''
-palabras_clave: []
+resumen: "Planificación urbana nacional (artículo 29)."
+palabras_clave: ["planificación nacional", "política nacional de desarrollo urbano", "MINVU", "artículo 29"]
 relaciones: {}
 ---
 

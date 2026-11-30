@@ -11,8 +11,8 @@ modificaciones:
 - Inciso modificado como aparece en el texto, por los números 1) y 2) del artículo único de la Ley Nº20.007 – D.O. 11.04.05.
 - Artículo incorporado por el artículo 1º de la Ley Nº19.932 – D.O. 03.02.04.
 - Inciso agregado por el número 3) del artículo único de la Ley Nº20.007 – D.O. 11.04.05.
-resumen: ''
-palabras_clave: []
+resumen: "Quien tenga giro inmobiliario y prometa vender viviendas, locales u oficinas sin recepción definitiva, recibiendo parte del precio, debe usar instrumento notarial y caucionar con póliza o boleta bancaria; los notarios no autorizan sin garantía."
+palabras_clave: ["promesa de compraventa", "venta en verde", "garantía", "boleta bancaria", "póliza de seguro", "inmobiliaria", "sin recepción definitiva", "notario", "pie"]
 relaciones:
   cita: []
   cita_externa:

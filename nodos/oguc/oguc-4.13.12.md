@@ -8,8 +8,8 @@ vigencia: vigente
 version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '375'
 modificaciones: []
-resumen: ''
-palabras_clave: []
+resumen: "Estaciones de intercambio modal en zonas de equipamiento comercio o servicios, resolviendo dentro del predio circulaciones y estacionamientos; no admiten aseo, combustible, mantención ni terminales o depósitos de vehículos."
+palabras_clave: ["estación de intercambio modal", "intermodal", "equipamiento comercio y servicios", "REDEVU", "combustible", "mantención", "locomoción colectiva"]
 relaciones:
   cita: []
   cita_externa: []

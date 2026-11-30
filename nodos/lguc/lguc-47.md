@@ -10,8 +10,8 @@ pagina_pdf: 49
 modificaciones:
 - Expresión sustituida por el número 5) del Artículo 2° de la Ley N°21.074 – D.O. 15.02.18.
 - Letra sustituida por la que aparece en el texto, por el número 8) del artículo único de la Ley Nº 18.738 - D.O. 14.09.88. Artículo 5 número 24 letra a) y letra b) de la Ley N°21.807 – D.O. 16.02.26, sustituye vocablo del encabezamiento y reemplaza frase de la letra d), respectivamente
-resumen: ''
-palabras_clave: []
+resumen: "Deben tener y mantener actualizado el plan comunal las comunas sujetas a planificación intercomunal, los centros poblados de 7.000 hab. o más, los afectados por destrucción y los que la SEREMI disponga por resolución."
+palabras_clave: ["obligación de plan regulador", "7.000 habitantes", "catástrofe", "reconstrucción", "centro poblado", "SEREMI", "plan regulador comunal"]
 relaciones:
   cita:
   - lguc-43

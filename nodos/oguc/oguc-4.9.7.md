@@ -8,8 +8,8 @@ vigencia: vigente
 version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '354'
 modificaciones: []
-resumen: ''
-palabras_clave: []
+resumen: "Si cada habitación de hospedaje tiene baño independiente, debe contar con ducha, lavamanos e inodoro."
+palabras_clave: ["baño privado", "hotel", "habitación", "ducha", "inodoro", "lavamanos"]
 relaciones:
   cita: []
   cita_externa: []

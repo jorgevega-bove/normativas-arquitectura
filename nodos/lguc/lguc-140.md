@@ -10,8 +10,8 @@ pagina_pdf: 112
 modificaciones:
 - Palabra sustituida por el número 6) del Artículo Primero de la Ley N°20.958 – D.O. 15.10.16.
 - De acuerdo al alcance Nº25.028, de 08.04.76, de Contraloría General de la República, D.O. 13.04.76, Cita del artículo 139º debe referirse al artículo 138º.
-resumen: ''
-palabras_clave: []
+resumen: "El DOM puede autorizar, solo en zona urbana, subdividir y vender lotes de al menos 2 hectáreas frente a calles existentes sin urbanizar, si se ceden los espacios públicos y se rinde garantía; cada lote solo se enajena a una persona."
+palabras_clave: ["subdivisión", "lotes de 2 hectáreas", "excepción de urbanización", "cesión gratuita", "garantía de urbanización", "zona urbana", "loteo"]
 relaciones:
   cita:
   - lguc-129

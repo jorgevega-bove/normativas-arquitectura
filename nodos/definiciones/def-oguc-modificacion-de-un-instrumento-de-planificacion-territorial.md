@@ -11,8 +11,8 @@ version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '30'
 modificaciones:
 - Modificado por D.S. 29 – D.O. 14.02.26, agrega definición.
-resumen: ''
-palabras_clave: []
+resumen: "Cambios a un IPT que dejan subsistentes disposiciones del instrumento modificado, por lo que no lo derogan."
+palabras_clave: ["modificación de plan regulador", "enmienda de IPT", "modificación parcial", "PRC", "cambio de zonificación"]
 relaciones:
   cita: []
   cita_externa: []

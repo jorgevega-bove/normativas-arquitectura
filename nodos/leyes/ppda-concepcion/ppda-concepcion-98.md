@@ -7,8 +7,8 @@ padre: ppda-concepcion-cap-10-sec-1
 vigencia: vigente
 version: BCN, versión única 17-DIC-2019
 modificaciones: []
-resumen: ''
-palabras_clave: []
+resumen: "En 12 meses la SEREMI implementa una plataforma ciudadana con monitoreo en línea de calidad del aire y de emisiones, y datos meteorológicos y de ventilación; los emisores con monitoreo continuo entregan datos horarios."
+palabras_clave: ["plataforma de información", "monitoreo en línea", "transparencia", "promedios horarios", "calidad del aire", "emisiones", "CEMS"]
 relaciones:
   cita: []
   cita_externa: []

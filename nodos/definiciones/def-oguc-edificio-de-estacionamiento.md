@@ -11,8 +11,8 @@ version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '25'
 modificaciones:
 - Modificado por D.S. 109 – D.O. 04.06.15, reemplaza definición.
-resumen: ''
-palabras_clave: []
+resumen: "Edificio destinado a guardar vehículos motorizados y/o no motorizados."
+palabras_clave: ["edificio de estacionamientos", "parking", "garaje", "bicicletero", "estacionamiento en altura"]
 relaciones:
   cita: []
   cita_externa: []

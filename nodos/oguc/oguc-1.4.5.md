@@ -9,8 +9,8 @@ version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '59'
 modificaciones:
 - Modificado por D.S. 217 – D.O. 20.02.02, reemplaza artículo.
-resumen: ''
-palabras_clave: []
+resumen: "El interesado debe presentar los certificados de factibilidad de dación de servicios que correspondan en cada caso según la Ordenanza."
+palabras_clave: ["factibilidad de servicios", "agua potable", "alcantarillado", "electricidad", "certificado de factibilidad", "empresa sanitaria"]
 relaciones:
   cita: []
   cita_externa: []

@@ -9,8 +9,8 @@ version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '51'
 modificaciones:
 - Modificado por D.S. 115 – D.O. 03.08.02, agrega artículo.
-resumen: ''
-palabras_clave: []
+resumen: "Los revisores de proyecto de cálculo estructural responden según las normas generales de servicios profesionales y no pueden actuar en un proyecto donde intervengan en otra calidad."
+palabras_clave: ["revisor de cálculo estructural", "incompatibilidad", "responsabilidad", "ingeniero revisor", "RPCE"]
 relaciones:
   cita: []
   cita_externa: []

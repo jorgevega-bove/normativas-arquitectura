@@ -11,8 +11,8 @@ modificaciones:
 - Modificado por D.S. 217 - D.O. 20.02.02, reemplaza encabezamiento inciso 1º.
 - Modificado por D.S. 10 - D.O. 23.05.09, agrega párrafo.
 - Modificado por D.S. 75 - D.O. 25.06.01, reemplaza artículo.
-resumen: ''
-palabras_clave: []
+resumen: "Restricciones por clase: C hasta 4 pisos y 5 m; D, G, H, I hasta 2 pisos y 2,60 m; F un piso y 3,5 m; E y H madera cumplen art. 5.6.8; uniones entre clases con resguardos sísmicos y térmicos."
+palabras_clave: ["clases de construcción", "altura de pisos", "número de pisos", "albañilería", "madera", "adobe", "prefabricado", "límite de pisos"]
 relaciones:
   cita: [oguc-5.6.8, oguc-5.6.6]
   cita_externa: []

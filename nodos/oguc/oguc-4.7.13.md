@@ -8,8 +8,8 @@ vigencia: vigente
 version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '343'
 modificaciones: []
-resumen: ''
-palabras_clave: []
+resumen: "Prohíbe en salas de espectáculos instalaciones con líquidos inflamables y generadores de gas, electricidad, vapor o agua caliente en recintos de público; se permite calefacción a petróleo con el generador fuera de la sala."
+palabras_clave: ["calefacción", "inflamables", "sala de calderas", "generadores", "teatro", "sala de espectáculos", "combustibles"]
 relaciones:
   cita: []
   cita_externa: []

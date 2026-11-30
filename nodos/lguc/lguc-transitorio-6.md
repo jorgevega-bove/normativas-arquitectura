@@ -10,8 +10,8 @@ pagina_pdf: 148
 origen: DFL 458 de 1975, artículos transitorios originales
 articulo_origen: Artículo 6
 modificaciones: []
-resumen: ''
-palabras_clave: []
+resumen: "Aplica el artículo 137 a cooperativas de vivienda con terrenos o permisos anteriores a la ley; permite recepciones en dos etapas y cancelación de oficio de prohibiciones e hipotecas de garantía."
+palabras_clave: ["cooperativas de vivienda", "artículo 137", "recepción en etapas", "urbanización", "Conservador de Bienes Raíces", "hipotecas", "transitorio"]
 relaciones:
   cita: []
   cita_externa: []

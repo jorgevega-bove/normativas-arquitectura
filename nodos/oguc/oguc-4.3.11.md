@@ -8,8 +8,8 @@ vigencia: vigente
 version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '308'
 modificaciones: []
-resumen: ''
-palabras_clave: []
+resumen: "Edificios de 16 o más pisos requieren red eléctrica sin tensión para uso exclusivo de Bomberos, con nicho en fachada del piso de acceso, salida a menos de 40 m en cada piso y canalizaciones F-120."
+palabras_clave: ["bomberos", "red eléctrica sin tensión", "16 pisos", "edificio en altura", "nicho", "canalización F-120", "instalación eléctrica"]
 relaciones:
   cita: []
   cita_externa: []

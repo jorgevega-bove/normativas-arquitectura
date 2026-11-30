@@ -9,8 +9,8 @@ version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: 443-444
 modificaciones:
 - Modificado por D.S. 14 – D.O. 30.03.94, reemplaza inciso 1º.
-resumen: ''
-palabras_clave: []
+resumen: "Entramados de entrepiso: madera según normas NCh, apoyos sobre cadena o solera y cuidado de la humedad; entramados de acero con perfiles laminados y de hormigón armado justificados por cálculo."
+palabras_clave: ["entramado de madera", "envigado", "entrepiso", "viguetas", "perfiles de acero", "cadena", "humedad", "NCh 1989"]
 relaciones:
   cita: []
   cita_externa: []

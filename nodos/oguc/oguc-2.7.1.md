@@ -9,8 +9,8 @@ version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '203'
 modificaciones:
 - Modificado por D.S. 112 – D.O. 05.01.93, reemplaza número 2.
-resumen: ''
-palabras_clave: []
+resumen: "Regula cuerpos salientes sobre la línea oficial: ninguno hasta 3 m de altura (salvo ménsulas desde 2,50 m); sobre 3 m el plan regulador puede permitir hasta 1,80 m. En edificación continua, 1 m al medianero."
+palabras_clave: ["cuerpos salientes", "balcón", "marquesina", "toldo", "línea oficial", "volado", "cornisa", "saliente", "vuelo"]
 relaciones:
   cita: []
   cita_externa: []

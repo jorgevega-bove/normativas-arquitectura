@@ -7,8 +7,8 @@ padre: ppda-concepcion-cap-7
 vigencia: vigente
 version: BCN, versión única 17-DIC-2019
 modificaciones: []
-resumen: ''
-palabras_clave: []
+resumen: "La SEREMI de Medio Ambiente elabora un Plan Operacional de Gestión de Episodios Críticos por MP2,5 y MP10, vigente del 1 de abril al 30 de septiembre: monitoreo, pronóstico, comunicación, declaración y medidas."
+palabras_clave: ["episodios críticos", "gestión de episodios", "alerta ambiental", "preemergencia", "MP2,5", "MP10", "1 de abril"]
 relaciones:
   cita: []
   cita_externa: []

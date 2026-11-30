@@ -6,8 +6,8 @@ titulo: "TÍTULO V De la constitución de la copropiedad inmobiliaria"
 padre: ds-7-2025
 vigencia: vigente
 version: "BCN versión consolidada al 2025-01-09 (descargada 2026-11-30)"
-resumen: ""
-palabras_clave: []
+resumen: "Regula la constitución y el término de la copropiedad inmobiliaria (arts. 41 y 42): antecedentes ante la DOM, certificado y archivo en el Conservador de Bienes Raíces."
+palabras_clave: ["constitución de copropiedad", "acoger a copropiedad", "término de copropiedad", "DOM", "Conservador de Bienes Raíces"]
 relaciones:
   cita: []
   cita_externa: []

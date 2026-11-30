@@ -15,8 +15,8 @@ hijos:
 - lguc-172
 - lguc-173
 - lguc-174
-resumen: ''
-palabras_clave: []
+resumen: "Mitigaciones directas: artículos 170 a 174."
+palabras_clave: ["mitigaciones directas", "impacto vial", "sistema de movilidad local", "EISTU", "obras de mitigación", "proyecto inmobiliario"]
 relaciones: {}
 ---
 

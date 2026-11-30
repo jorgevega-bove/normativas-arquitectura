@@ -9,8 +9,8 @@ version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '491'
 modificaciones:
 - Modificado por D.S. 237 – D.O. 08.02.07, agrega inciso 2º.
-resumen: ''
-palabras_clave: []
+resumen: "En área urbana un predio con vivienda económica puede subdividirse en dos o sumar otra vivienda una sola vez sin aplicar el IPT; en vivienda social, otras viviendas, con sitios mínimos y respetando rasantes y distanciamientos."
+palabras_clave: ["subdivisión predial", "segunda vivienda", "vivienda económica", "vivienda social", "densificación", "sitio mínimo", "rasantes", "distanciamientos", "vivienda de fondo"]
 relaciones:
   cita: [oguc-6.2.5]
   cita_externa: []

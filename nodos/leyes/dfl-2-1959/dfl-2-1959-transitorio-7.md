@@ -6,8 +6,8 @@ titulo: "Artículo 7 transitorio"
 padre: dfl-2-1959-transitorios
 vigencia: vigente
 version: "BCN versión consolidada al 2020-02-24 (descargada 2026-11-30)"
-resumen: ""
-palabras_clave: []
+resumen: "El DFL no se aplica a operaciones hipotecarias en trámite en las instituciones de previsión (aprobadas por sus Consejos) ni a compras de terrenos ya aprobadas; precisa el caso de la Caja de la Marina Mercante."
+palabras_clave: ["operaciones en trámite", "hipotecas", "Caja de Previsión de la Marina Mercante", "terrenos aprobados", "transitorio"]
 relaciones:
   cita: [dfl-2-1959-48]
   cita_externa: []

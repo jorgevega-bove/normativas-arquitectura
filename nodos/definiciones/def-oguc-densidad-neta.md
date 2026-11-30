@@ -11,8 +11,8 @@ version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '23'
 modificaciones:
 - Modificado por D.S. 75 – D.O. 25.06.01, sustituye definición.
-resumen: ''
-palabras_clave: []
+resumen: "Número de unidades por unidad de superficie del predio del proyecto, descontada la parte afecta a declaración de utilidad pública del instrumento de planificación territorial."
+palabras_clave: ["densidad neta", "densidad", "viviendas por hectárea", "hab/ha", "utilidad pública", "superficie del predio"]
 relaciones:
   cita: []
   cita_externa: []

@@ -9,8 +9,8 @@ version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '377'
 modificaciones:
 - Modificado por D.S. 193 – D.O. 13.01.06, sustituye expresión.
-resumen: ''
-palabras_clave: []
+resumen: "La Seremi de Salud califica caso a caso los establecimientos industriales o de bodegaje como peligrosos, insalubres o contaminantes, molestos o inofensivos, según el riesgo para trabajadores, vecinos y comunidad."
+palabras_clave: ["calificación industrial", "peligroso", "insalubre", "contaminante", "molesto", "inofensivo", "Seremi de Salud", "industria", "bodega"]
 relaciones:
   cita: []
   cita_externa: []

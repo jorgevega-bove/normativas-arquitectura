@@ -6,8 +6,8 @@ titulo: "TITULO IV De los Monumentos Públicos"
 padre: ley-17288
 vigencia: vigente
 version: "BCN versión consolidada al 2026-10-17 (descargada 2026-11-30)"
-resumen: ""
-palabras_clave: []
+resumen: "Regula los Monumentos Públicos (arts. 17 a 20): definición, aprobación de monumentos conmemorativos, traslado y mantención por municipios."
+palabras_clave: ["monumento público", "estatuas", "conmemorativos", "traslado", "municipalidades"]
 relaciones:
   cita: []
   cita_externa: []

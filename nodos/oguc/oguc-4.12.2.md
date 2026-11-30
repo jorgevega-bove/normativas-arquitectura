@@ -8,8 +8,8 @@ vigencia: vigente
 version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '363'
 modificaciones: []
-resumen: ''
-palabras_clave: []
+resumen: "Caballerizas y establos se separan de predios vecinos con muros cortafuego y de las viviendas con espacios libres o patios de 3 m de ancho mínimo."
+palabras_clave: ["caballeriza", "establo", "muro cortafuego", "3 m", "viviendas", "distanciamiento", "animales"]
 relaciones:
   cita: []
   cita_externa: []

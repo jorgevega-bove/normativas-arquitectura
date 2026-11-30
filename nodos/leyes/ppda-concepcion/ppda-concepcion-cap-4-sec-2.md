@@ -10,8 +10,8 @@ version: BCN, versión única 17-DIC-2019
 modificaciones: []
 hijos:
 - ppda-concepcion-30
-resumen: ''
-palabras_clave: []
+resumen: "Control de emisiones de dióxido de azufre, SO2 (artículo 30)."
+palabras_clave: ["dióxido de azufre", "SO2", "límites de emisión", "fuentes estacionarias"]
 relaciones: {}
 ---
 

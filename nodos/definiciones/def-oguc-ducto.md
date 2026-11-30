@@ -11,8 +11,8 @@ version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '24'
 modificaciones:
 - Modificado por D.S. 75 – D.O. 25.06.01, agrega definición.
-resumen: ''
-palabras_clave: []
+resumen: "Conducto técnico (shaft) generalmente destinado a contener las instalaciones de un edificio."
+palabras_clave: ["ducto", "shaft", "instalaciones", "conducto técnico", "shaft de instalaciones"]
 relaciones:
   cita: []
   cita_externa: []

@@ -6,8 +6,8 @@ titulo: Promulgación
 padre: ley-20898
 vigencia: vigente
 version: BCN, versión vigente 01-MAR-2025 (última modificación Ley 21.725)
-resumen: ''
-palabras_clave: []
+resumen: "Promulgación de la ley el 27 de enero de 2016, con las firmas del Vicepresidente y los ministros de Vivienda, Interior y Hacienda."
+palabras_clave: ["promulgación", "27 de enero de 2016", "ley del mono", "firmas"]
 relaciones:
   cita: []
   cita_externa:

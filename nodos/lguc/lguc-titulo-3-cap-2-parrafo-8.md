@@ -16,8 +16,8 @@ hijos:
 - lguc-160
 - lguc-161
 - lguc-161-bis
-resumen: ''
-palabras_clave: []
+resumen: "Seguridad, conservación y reparación de edificios: artículos 158 a 161 bis (incluidos 159 bis y 161 bis)."
+palabras_clave: ["seguridad de edificios", "conservación", "reparación", "mantención", "ascensores", "edificios en mal estado", "inspección periódica"]
 relaciones: {}
 ---
 

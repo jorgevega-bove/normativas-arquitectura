@@ -6,8 +6,8 @@ titulo: "DISPOSICIONES TRANSITORIAS"
 padre: ley-21442-articulo-primero
 vigencia: vigente
 version: "BCN versión consolidada al 2026-09-23 (descargada 2026-11-30)"
-resumen: ""
-palabras_clave: []
+resumen: "Disposiciones transitorias (artículos 1° a 11): reglamento de condominios antiguos, administradores en ejercicio, programas de viviendas sociales, plan de emergencia, seguros, plazos de reglamentos, estacionamientos y registro."
+palabras_clave: ["disposiciones transitorias", "plazos de implementación", "condominios antiguos", "reglamento de la ley", "registro de administradores", "seguro de incendio"]
 relaciones:
   cita: []
   cita_externa: []

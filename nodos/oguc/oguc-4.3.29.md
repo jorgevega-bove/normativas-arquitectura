@@ -9,8 +9,8 @@ version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: 314-315
 modificaciones:
 - Modificado por D.S. 75 – D.O. 25.06.01, agrega artículo.
-resumen: ''
-palabras_clave: []
+resumen: "La DOM puede inspeccionar periódicamente edificios y locales de uso público ya recepcionados, con Bomberos, para verificar seguridad general e incendio; el entorpecimiento o infracciones con riesgo se sancionan según el art. 1.3.1."
+palabras_clave: ["inspección", "DOM", "recepción definitiva", "bomberos", "edificio público", "fiscalización", "multa", "seguridad contra incendio"]
 relaciones:
   cita: [oguc-1.3.1]
   cita_externa: []

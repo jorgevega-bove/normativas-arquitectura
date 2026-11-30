@@ -7,8 +7,8 @@ padre: ppda-concepcion-cap-4-sec-6-1
 vigencia: vigente
 version: BCN, versión única 17-DIC-2019
 modificaciones: []
-resumen: ''
-palabras_clave: []
+resumen: "Los grandes establecimientos existentes deben reducir en 5 años al menos 30% su MP respecto de la emisión autorizada, calculada por la SEREMI en 18 meses; puede cumplirse con compensación y equivalencias de la Tabla 26."
+palabras_clave: ["reducción de emisiones", "30% MP", "emisión autorizada", "grandes establecimientos", "compensación", "Tabla 26"]
 relaciones:
   cita: []
   cita_externa: []

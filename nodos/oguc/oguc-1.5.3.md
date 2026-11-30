@@ -8,8 +8,8 @@ vigencia: vigente
 version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: 70-71
 modificaciones: []
-resumen: ''
-palabras_clave: []
+resumen: "La DOM no cursa la recepción definitiva de proyectos con IMIV si no se acredita la ejecución de las medidas o su garantía; aplica por etapas y a aportes al espacio público. El certificado consigna las medidas garantizadas."
+palabras_clave: ["recepción definitiva", "IMIV", "mitigación directa", "garantía", "etapas", "aportes al espacio público", "certificado de recepción"]
 relaciones:
   cita: [oguc-1.5.4, lguc-179]
   cita_externa: []

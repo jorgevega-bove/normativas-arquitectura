@@ -9,8 +9,8 @@ version: LGUC MINVU act. 21-10-2026 (incorpora Ley 21.826, D.O. 24.06.2026)
 pagina_pdf: 120
 modificaciones:
 - Inciso modificado por número 11) del artículo segundo de la Ley N°20.703 – D.O. 05.11.13.
-resumen: ''
-palabras_clave: []
+resumen: "El DOM puede exigir terminar obras paralizadas que den mal aspecto o riesgo a terceros, y reparar edificios con daños de estabilidad o vetustez que deterioren la vía pública o impliquen riesgo."
+palabras_clave: ["obra paralizada", "obra abandonada", "mal estado", "reparación de edificios", "vetustez", "estabilidad", "riesgo a terceros", "ornato"]
 relaciones:
   cita: []
   cita_externa: []

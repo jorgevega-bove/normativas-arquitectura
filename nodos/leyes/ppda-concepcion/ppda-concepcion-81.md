@@ -7,8 +7,8 @@ padre: ppda-concepcion-cap-7
 vigencia: vigente
 version: BCN, versión única 17-DIC-2019
 modificaciones: []
-resumen: ''
-palabras_clave: []
+resumen: "La SEREMI de Educación comunica a los colegios de la zona el inicio del plan de episodios críticos y sus medidas; cada establecimiento debe informarse a diario de la calidad del aire."
+palabras_clave: ["establecimientos educacionales", "colegios", "episodios críticos", "SEREMI de Educación", "calidad del aire"]
 relaciones:
   cita: []
   cita_externa: []

@@ -10,8 +10,8 @@ pagina_pdf: 155
 origen: Disposiciones transitorias de la ley N°20.296, D.O. 23.10.08.
 articulo_origen: Artículo 1
 modificaciones: []
-resumen: ''
-palabras_clave: []
+resumen: "Las modificaciones de la Ley 20.296 se aplican también a la mantención y certificación de instalaciones existentes y rigen al funcionar el Registro o, como máximo, a los dos años."
+palabras_clave: ["ascensores", "Ley 20.296", "certificación", "mantención", "registro nacional", "instalaciones existentes", "dos años", "transitorio"]
 relaciones:
   cita: []
   cita_externa:

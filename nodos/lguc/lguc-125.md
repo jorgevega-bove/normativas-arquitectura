@@ -8,8 +8,8 @@ vigencia: vigente
 version: LGUC MINVU act. 21-10-2026 (incorpora Ley 21.826, D.O. 24.06.2026)
 pagina_pdf: 104
 modificaciones: []
-resumen: ''
-palabras_clave: []
+resumen: "El DOM no da curso a permisos de edificación de los arts. 121, 122 y 123 en terrenos que la municipalidad haya resuelto expropiar según el art. 85."
+palabras_clave: ["expropiación", "permiso de edificación", "terreno afectado", "declaratoria de utilidad pública", "DOM no da curso"]
 relaciones:
   cita:
   - lguc-121

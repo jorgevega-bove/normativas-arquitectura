@@ -7,8 +7,8 @@ padre: ppda-concepcion-cap-3-sec-2
 vigencia: vigente
 version: BCN, versión única 17-DIC-2019
 modificaciones: []
-resumen: ''
-palabras_clave: []
+resumen: "La SEREMI del Medio Ambiente implementa en seis meses un registro público de calefactores y cocinas a leña, derivados de madera o carbón; estar inscrito es requisito para acceder al programa de recambio."
+palabras_clave: ["registro de calefactores", "recambio", "inscripción", "cocinas a leña", "leña", "carbón"]
 relaciones:
   cita: []
   cita_externa: []

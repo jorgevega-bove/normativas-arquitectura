@@ -13,8 +13,8 @@ modificaciones:
 - Modificado por D.S. 57 – D.O. 06.04.23, reemplaza numeral 1 del inciso primero.
 - Modificado por D.S. 29 – D.O. 14.02.26, agrega nuevas letras j) y k).
 - Modificado por D.S. 6 – D.O. 30.03.01.
-resumen: ''
-palabras_clave: []
+resumen: "Fija los documentos del Plan Regulador Intercomunal: Memoria Explicativa (objetivos, diagnóstico, estudios técnicos, EAE, participación), Ordenanza y Planos."
+palabras_clave: ["PRI", "memoria explicativa", "planos", "ordenanza", "estudios técnicos", "plan regulador intercomunal", "contenido del plan", "evaluación ambiental estratégica", "EAE"]
 relaciones:
   cita: [lguc-28-decies, oguc-2.1.5, oguc-2.1.7, oguc-2.1.17, oguc-2.1.18, lguc-183, oguc-2.1.9, lguc-34]
   cita_externa: []

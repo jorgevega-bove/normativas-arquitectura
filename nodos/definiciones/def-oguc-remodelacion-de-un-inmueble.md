@@ -11,8 +11,8 @@ version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '37'
 modificaciones:
 - Modificado por D.S. 75 – D.O. 25.06.01, agrega definición.
-resumen: ''
-palabras_clave: []
+resumen: "Modificación interior o exterior de una construcción para adecuarla a nuevos usos, con transformación, sustracción o adición de elementos, conservando aspectos sustanciales o fachadas."
+palabras_clave: ["remodelación", "reforma", "refacción", "cambio de uso", "adecuación", "fachada conservada"]
 relaciones:
   cita: []
   cita_externa: []

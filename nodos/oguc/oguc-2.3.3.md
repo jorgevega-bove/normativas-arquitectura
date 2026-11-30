@@ -12,8 +12,8 @@ modificaciones:
 - Modificado por D.S. 25 – D.O. 26.11.24, intercala frase y reemplaza frase.
 - Modificado por D.S. 217 - D.O. 20.02.02; por D.S. 183 – D.O. 22.03.05; por D.S. 10 – D.O. 23.05.09, reemplaza numeral 1.
 - Modificado por D.S. 75 – D.O. 25.06.01; reemplaza artículo.
-resumen: ''
-palabras_clave: []
+resumen: "Define los pasajes: ancho 8 a 11 m entre líneas oficiales, calzada 3,5 a 4,5 m, largo máximo 50 m sin salida y 100 m con salida; restringe sus usos. Regula pasajes peatonales en pendiente elevada."
+palabras_clave: ["pasaje", "pasaje sin salida", "pasaje peatonal", "ancho de pasaje", "retorno 180°", "pendiente elevada", "escalera", "acceso a vivienda", "calle sin salida"]
 relaciones:
   cita: []
   cita_externa: []

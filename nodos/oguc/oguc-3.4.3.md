@@ -12,8 +12,8 @@ modificaciones:
 - Modificado por D.S. 99 – D.O. 06.09.08, agrega inciso
 - Modificado por D.S. 99 - D.O. 06.09.08, reemplaza inciso.
 - Modificado por D.S. 75 - D.O. 25.06.01, reemplaza artículo.
-resumen: ''
-palabras_clave: []
+resumen: "Un loteo se entiende recibido cuando el DOM emite el certificado de recepción definitiva de las obras de urbanización; regula su contenido, la recepción parcial, la urbanización garantizada y la autorización para transferir lotes."
+palabras_clave: ["recepción de loteo", "certificado de recepción definitiva", "recepción parcial", "urbanización garantizada", "autorización para transferir lotes", "terreno de equipamiento", "DOM"]
 relaciones:
   cita: [oguc-2.2.4, lguc-70]
   cita_externa: []

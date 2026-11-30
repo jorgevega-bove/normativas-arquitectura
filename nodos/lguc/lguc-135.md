@@ -10,8 +10,8 @@ pagina_pdf: 109
 modificaciones:
 - Artículo reemplazado por el que aparece en el texto, por el artículo único de la Ley N°20.218 - D.O. 29.09.07.
 - Inciso agregado por el número 5) del Artículo Tercero de la Ley N°21.558 – D.O. 25.94.23.
-resumen: ''
-palabras_clave: []
+resumen: "Al recibir el DOM las obras de urbanización o edificación, calles, áreas verdes y espacios públicos pasan al dominio nacional de uso público, y los terrenos cedidos para equipamiento al dominio municipal, inscritos en el CBR."
+palabras_clave: ["recepción definitiva", "cesión de terrenos", "bien nacional de uso público", "áreas verdes", "equipamiento", "inscripción CBR", "recepción de urbanización"]
 relaciones:
   cita:
   - lguc-70

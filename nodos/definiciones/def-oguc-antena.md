@@ -11,8 +11,8 @@ version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '18'
 modificaciones:
 - Modificado por D.S. 75 – D.O. 25.06.01, agrega definición.
-resumen: ''
-palabras_clave: []
+resumen: "Conjunto de elementos para emitir o recibir señales de radio, televisión, telefonía celular o personal u otra señal débil."
+palabras_clave: ["antena", "telecomunicaciones", "torre de antena", "telefonía celular", "radio"]
 relaciones:
   cita: []
   cita_externa: []

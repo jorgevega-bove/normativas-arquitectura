@@ -16,8 +16,8 @@ modificaciones:
 - Modificado por D.S. 8 – D.O. 06.09.17, agrega nuevo inciso 7°.
 - Modificado por D.S. 8 – D.O. 06.09.17, agrega nuevo artículo 4°.
 - Modificado por D.S. 8 – D.O. 06.09.17, agrega nuevo artículo 5°.
-resumen: ''
-palabras_clave: []
+resumen: "Transitorio del D.S. 37/2016: ascensores y escaleras mecánicas existentes o en trámite quedan sujetos a mantención y certificación (art. 5.9.5), en el mes según último dígito del número municipal; fija plazos y carpeta de ascensores."
+palabras_clave: ["ascensores", "montacargas", "escaleras mecánicas", "certificación", "mantención", "carpeta de ascensores", "edificios existentes", "5.9.5", "plazo primera certificación", "DS 37 2016"]
 relaciones:
   cita: [oguc-5.9.5, lguc-116, oguc-4.1.11]
   cita_externa: []

@@ -8,8 +8,8 @@ vigencia: vigente
 version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '368'
 modificaciones: []
-resumen: ''
-palabras_clave: []
+resumen: "Las características operacionales de los terminales de locomoción colectiva y de los servicios de transporte público que los usan las define el Ministerio de Transportes y Telecomunicaciones."
+palabras_clave: ["Ministerio de Transportes", "MTT", "características operacionales", "terminal de buses", "transporte público", "locomoción colectiva"]
 relaciones:
   cita: []
   cita_externa: []

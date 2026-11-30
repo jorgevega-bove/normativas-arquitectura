@@ -9,8 +9,8 @@ version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '44'
 modificaciones:
 - Modificado por D.S. 75 – D.O. 25.06.01, agrega artículo.
-resumen: ''
-palabras_clave: []
+resumen: "Las SEREMI de Vivienda y Urbanismo deben interpretar los instrumentos de planificación territorial conforme a las reglas generales de interpretación."
+palabras_clave: ["interpretación", "SEREMI", "plan regulador", "IPT", "instrumentos de planificación territorial"]
 relaciones:
   cita: []
   cita_externa: []

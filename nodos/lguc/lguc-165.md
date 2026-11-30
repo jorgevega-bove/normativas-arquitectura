@@ -11,8 +11,8 @@ modificaciones:
 - Frase eliminada por el que aparece en el texto por i) de la letra a) del artículo 4°. - de la Ley N°20.741 – D.O. 01.04.14.
 - Reemplaza inciso como aparece en el texto, por ii) de la letra a) del artículo 4°.- de la Ley N°20.741 – D.0. 01.04.14.
 - Agrega inciso por el número 8 del artículo tercero de la Ley N°21.450 – D.O. 27.05.2022.
-resumen: ''
-palabras_clave: []
+resumen: "Los grupos de viviendas económicas pueden incluir comercio, estacionamientos, bodegas y servicios hasta 20% de la superficie construida (30% en conjuntos solo de edificios de 3 o más pisos); sin límite donde el plan regulador lo admita."
+palabras_clave: ["vivienda económica", "comercio en conjunto habitacional", "20%", "30%", "locales", "estacionamientos", "bodegas", "patentes", "conjunto habitacional"]
 relaciones:
   cita: []
   cita_externa: []

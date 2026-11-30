@@ -8,8 +8,8 @@ vigencia: vigente
 version: LGUC MINVU act. 21-10-2026 (incorpora Ley 21.826, D.O. 24.06.2026)
 pagina_pdf: 74
 modificaciones: []
-resumen: ''
-palabras_clave: []
+resumen: "La propuesta de normas especiales solo va a evaluación ambiental estratégica (simplificada) si permite más de 160 viviendas o equipamiento de escala mayor; los proyectos posteriores cumplen la normativa y el SEIA si corresponde."
+palabras_clave: ["evaluación ambiental estratégica", "EAE", "160 viviendas", "SEIA", "equipamiento mayor", "normas urbanísticas especiales", "habilitación normativa"]
 relaciones:
   cita: []
   cita_externa:

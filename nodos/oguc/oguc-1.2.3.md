@@ -8,8 +8,8 @@ vigencia: vigente
 version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '47'
 modificaciones: []
-resumen: ''
-palabras_clave: []
+resumen: "El propietario primer vendedor responde por daños derivados de fallas de diseño o construcción, durante la obra o después, sin perjuicio de repetir contra los responsables."
+palabras_clave: ["responsabilidad civil", "propietario primer vendedor", "vicios de construcción", "fallas", "daños y perjuicios", "inmobiliaria"]
 relaciones:
   cita: []
   cita_externa: []

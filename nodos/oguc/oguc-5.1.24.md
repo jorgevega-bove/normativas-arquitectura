@@ -9,8 +9,8 @@ version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: 413-415
 modificaciones:
 - Modificado por D.S. 75 – D.O. 25.06.01, sustituye artículo.
-resumen: ''
-palabras_clave: []
+resumen: "Define las viviendas de autoconstrucción (sin constructor remunerado, con trabajo manual del propietario) y quién puede vender planos tipo; exige declaración de no tener otra vivienda y renta no superior a 15 UF."
+palabras_clave: ["autoconstrucción", "vivienda de autoconstrucción", "planos tipo", "15 UF", "sin constructor", "trabajo manual", "vivienda social", "Colegio de Arquitectos"]
 relaciones:
   cita: [lguc-127]
   cita_externa: []

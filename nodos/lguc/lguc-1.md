@@ -8,8 +8,8 @@ vigencia: vigente
 version: LGUC MINVU act. 21-10-2026 (incorpora Ley 21.826, D.O. 24.06.2026)
 pagina_pdf: 11
 modificaciones: []
-resumen: ''
-palabras_clave: []
+resumen: "Las normas de la ley sobre planificación urbana, urbanización y construcción, y las de su Ordenanza, rigen en todo el territorio nacional."
+palabras_clave: ["ámbito de aplicación", "vigencia territorial", "LGUC", "OGUC", "todo el país"]
 relaciones:
   cita: []
   cita_externa: []

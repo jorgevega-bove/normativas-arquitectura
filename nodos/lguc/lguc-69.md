@@ -8,8 +8,8 @@ vigencia: vigente
 version: LGUC MINVU act. 21-10-2026 (incorpora Ley 21.826, D.O. 24.06.2026)
 pagina_pdf: 60
 modificaciones: []
-resumen: ''
-palabras_clave: []
+resumen: "Todo plano aprobado de subdivisión, loteo o urbanización pasa automáticamente a formar parte del plan regulador de la comuna."
+palabras_clave: ["plano de loteo", "plano de subdivisión", "plan regulador", "incorporación automática", "urbanización"]
 relaciones:
   cita: []
   cita_externa: []

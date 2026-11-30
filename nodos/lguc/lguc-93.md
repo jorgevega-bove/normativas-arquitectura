@@ -8,8 +8,8 @@ vigencia: vigente
 version: LGUC MINVU act. 21-10-2026 (incorpora Ley 21.826, D.O. 24.06.2026)
 pagina_pdf: 71
 modificaciones: []
-resumen: ''
-palabras_clave: []
+resumen: "Las normas urbanísticas especiales no modifican el plan comunal ni pueden alterar límite urbano, utilidad pública, riesgos o áreas de protección, ni aplicarse en suelos de valor natural o regidos por plan intercomunal (salvo supletorio)."
+palabras_clave: ["normas urbanísticas especiales", "límites", "áreas de riesgo", "área de protección", "valor natural", "patrimonio", "plan intercomunal", "habilitación normativa"]
 relaciones:
   cita:
   - lguc-59

@@ -11,8 +11,8 @@ version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '40'
 modificaciones:
 - Modificado por D.S. 75 – D.O. 25.06.01, agrega definición.
-resumen: ''
-palabras_clave: []
+resumen: "Suma de la superficie edificada de las unidades de un edificio, calculada hasta el eje de muros o líneas divisorias entre ellas, y la superficie común."
+palabras_clave: ["superficie útil", "m2 útiles", "cálculo de superficie", "unidades", "eje de muros", "superficie edificada"]
 relaciones:
   cita: []
   cita_externa: []

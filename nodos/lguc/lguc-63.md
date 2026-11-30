@@ -8,8 +8,8 @@ vigencia: vigente
 version: LGUC MINVU act. 21-10-2026 (incorpora Ley 21.826, D.O. 24.06.2026)
 pagina_pdf: 58
 modificaciones: []
-resumen: ''
-palabras_clave: []
+resumen: "La fusión de terrenos da un beneficio de mayor densidad: aumenta el coeficiente de constructibilidad en 30%; si resultan terrenos de 2.500 m2 o más, pueden acogerse a conjunto armónico."
+palabras_clave: ["fusión de predios", "bono de constructibilidad", "30%", "conjunto armónico", "2.500 m2", "densidad", "coeficiente de constructibilidad"]
 relaciones:
   cita: []
   cita_externa: []

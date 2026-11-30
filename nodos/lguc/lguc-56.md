@@ -8,8 +8,8 @@ vigencia: vigente
 version: LGUC MINVU act. 21-10-2026 (incorpora Ley 21.826, D.O. 24.06.2026)
 pagina_pdf: 53
 modificaciones: []
-resumen: ''
-palabras_clave: []
+resumen: "En áreas rurales se prohíbe construir en franjas de 35 m a cada lado de los cierros de caminos públicos nacionales; abrir caminos que desemboquen en rutas nacionales o regionales requiere autorización de Vialidad."
+palabras_clave: ["faja de camino", "35 metros", "caminos nacionales", "Vialidad", "cierros", "ensanche", "área rural", "acceso a ruta"]
 relaciones:
   cita: []
   cita_externa: []

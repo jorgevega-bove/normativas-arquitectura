@@ -13,8 +13,8 @@ hijos:
 - lguc-27
 - lguc-27-bis
 - lguc-27-ter
-resumen: ''
-palabras_clave: []
+resumen: "Definiciones de planificación urbana en la LGUC: artículos 27, 27 bis y 27 ter."
+palabras_clave: ["definiciones", "planificación urbana", "vivienda de interés público", "normas de resguardo", "artículo 27", "conceptos urbanísticos"]
 relaciones: {}
 ---
 

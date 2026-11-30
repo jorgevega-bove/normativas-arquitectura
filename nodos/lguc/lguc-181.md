@@ -8,8 +8,8 @@ vigencia: vigente
 version: LGUC MINVU act. 21-10-2026 (incorpora Ley 21.826, D.O. 24.06.2026)
 pagina_pdf: 138
 modificaciones: []
-resumen: ''
-palabras_clave: []
+resumen: "Las municipalidades deben informar y publicar en su rendición de cuentas anual el uso de los aportes, las mitigaciones, obras y garantías vinculadas, conforme a la Ley de Transparencia."
+palabras_clave: ["rendición de cuentas", "transparencia", "aportes", "garantías", "municipalidad", "mitigaciones"]
 relaciones:
   cita:
   - lguc-7

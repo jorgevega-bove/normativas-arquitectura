@@ -7,8 +7,8 @@ padre: ppda-concepcion-cap-8
 vigencia: vigente
 version: BCN, versión única 17-DIC-2019
 modificaciones: []
-resumen: ''
-palabras_clave: []
+resumen: "Las SEREMI de Energía, Medio Ambiente y Educación y los municipios elaboran en conjunto un programa específico de educación no formal para las comunas de la zona del Plan."
+palabras_clave: ["educación no formal", "programa educativo", "SEREMI de Energía", "municipios"]
 relaciones:
   cita: []
   cita_externa: []

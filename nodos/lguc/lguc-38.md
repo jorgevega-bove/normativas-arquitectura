@@ -8,8 +8,8 @@ vigencia: vigente
 version: LGUC MINVU act. 21-10-2026 (incorpora Ley 21.826, D.O. 24.06.2026)
 pagina_pdf: 42
 modificaciones: []
-resumen: ''
-palabras_clave: []
+resumen: "Las disposiciones del plan intercomunal que alteren planes comunales se incorporan automáticamente como modificaciones; en comunas sin plan comunal, el intercomunal hace sus veces."
+palabras_clave: ["PRI", "prevalencia del plan intercomunal", "incorporación automática", "comuna sin plan regulador", "modificación del PRC"]
 relaciones:
   cita:
   - lguc-47

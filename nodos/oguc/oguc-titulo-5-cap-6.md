@@ -10,8 +10,8 @@ version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: 439-452
 modificaciones:
 - (epígrafe «Entramados de pisos.») Modificado por D.S. 14 – D.O. 30.03.94, reemplaza subtítulo.
-resumen: ''
-palabras_clave: []
+resumen: "Capítulo sobre condiciones mínimas de elementos sin cálculo de estabilidad: albañilería, pilares, cadenas, dinteles, tabiques, entramados de piso y madera (arts. 5.6.1 a 5.6.13)."
+palabras_clave: ["albañilería", "muros de albañilería", "pilares", "cadenas", "dinteles", "tabiques", "entramado de piso", "casa de madera"]
 hijos: [oguc-5.6.1, oguc-5.6.2, oguc-5.6.3, oguc-5.6.4, oguc-5.6.5, oguc-5.6.6, oguc-5.6.7, oguc-5.6.8, oguc-5.6.9, oguc-5.6.10, oguc-5.6.11, oguc-5.6.12, oguc-5.6.13]
 ---
 

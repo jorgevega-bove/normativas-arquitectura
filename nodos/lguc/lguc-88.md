@@ -9,8 +9,8 @@ version: LGUC MINVU act. 21-10-2026 (incorpora Ley 21.826, D.O. 24.06.2026)
 pagina_pdf: 67
 modificaciones:
 - Artículo 5 número 34 de la Ley N°21.807- D.O. 16.02.26, sustituye artículo.
-resumen: ''
-palabras_clave: []
+resumen: "El Plan Maestro de Regeneración lo impulsa el MINVU o la municipalidad con la comunidad; puede desafectar espacios públicos, modificar normas urbanísticas sin imagen objetivo y se publica en el Diario Oficial, previa aprobación del concejo."
+palabras_clave: ["plan maestro de regeneración", "desafectación", "modificación de normas urbanísticas", "cuadro normativo", "concejo municipal", "decreto alcaldicio", "SERVIU"]
 relaciones:
   cita:
   - lguc-135

@@ -9,8 +9,8 @@ version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '278'
 modificaciones:
 - Modificado por D.S. 75 – D.O. 25.06.01, agrega nuevo artículo.
-resumen: ''
-palabras_clave: []
+resumen: "Las instalaciones mecánicas que puedan producir ruidos o vibraciones molestas a los moradores deben contar con aislación acústica y dispositivos antivibratorios."
+palabras_clave: ["instalaciones mecánicas", "ruido", "vibraciones", "aislación acústica", "sala de máquinas", "molestias"]
 relaciones:
   cita: []
   cita_externa: []

@@ -10,8 +10,8 @@ pagina_pdf: 149
 origen: Disposición transitoria de la ley Nº19.472, D.O. 16.09.96
 articulo_origen: Artículo transitorio
 modificaciones: []
-resumen: ''
-palabras_clave: []
+resumen: "La Ley 19.472 rige 90 días después de su publicación y sus modificaciones a la LGUC solo se aplican a los permisos otorgados desde su vigencia."
+palabras_clave: ["transitorio", "Ley 19.472", "calidad de la construcción", "90 días", "vigencia", "permisos"]
 relaciones:
   cita: []
   cita_externa:

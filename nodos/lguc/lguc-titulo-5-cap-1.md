@@ -12,8 +12,8 @@ modificaciones: []
 hijos:
 - lguc-168
 - lguc-169
-resumen: ''
-palabras_clave: []
+resumen: "Principios aplicables a las mitigaciones y aportes: artículos 168 y 169."
+palabras_clave: ["principios", "mitigaciones", "aportes", "espacio público", "proporcionalidad", "Ley 20.958"]
 relaciones: {}
 ---
 

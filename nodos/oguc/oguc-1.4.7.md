@@ -10,8 +10,8 @@ pagina_pdf: '60'
 modificaciones:
 - Modificado por D.S. 217 – D.O. 20.02.02, reemplaza expresión.
 - Modificado por D.S. 217 – D.O. 20.02.02, agrega inciso 7º.
-resumen: ''
-palabras_clave: []
+resumen: "Cuando la DOM omite verificar antecedentes (art. 116 bis A LGUC), la responsabilidad recae en el revisor independiente o arquitecto. Define \"sin más trámite\" (15 días) y ajuste al anteproyecto (constructibilidad hasta +20%)."
+palabras_clave: ["revisor independiente", "sin más trámite", "anteproyecto", "elementos sustantivos", "constructibilidad 20%", "responsabilidad solidaria", "116 bis A", "loteo"]
 relaciones:
   cita: [lguc-116-bis-a, lguc-144]
   cita_externa: []

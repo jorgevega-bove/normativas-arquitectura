@@ -10,8 +10,8 @@ pagina_pdf: 405-406
 modificaciones:
 - Modificado por D.S. 108 – D.O. 04.08.98, sustituye oración inicial inciso primero.
 - Modificado por D.S. 112 – D.O. 05.01.93; por D.S. 22 – D.O. 18.03.93; por D.S. 7 – D.O. 12.02.94; por D.S. 173 – D.O. 12.03.97; por D.S. 108 – D.O. 04.08.98; por D.S. 75 – D.O. 25.06.01, sustituye artículo.
-resumen: ''
-palabras_clave: []
+resumen: "Define cómo se suma la superficie edificada: 100% de lo techado y cerrado, 50% de lo techado y abierto (si su profundidad no supera el frente abierto); excluye vacíos, ductos y jardineras; plano inclinado a 1,60 m."
+palabras_clave: ["superficie edificada", "cálculo de m²", "terraza cubierta", "quincho", "superficie techada abierta", "cuerpo saliente", "vacíos", "metros cuadrados construidos"]
 relaciones:
   cita: []
   cita_externa: []

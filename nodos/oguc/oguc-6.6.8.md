@@ -8,8 +8,8 @@ vigencia: vigente
 version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '516'
 modificaciones: []
-resumen: ''
-palabras_clave: []
+resumen: "Se calcula la cantidad de viviendas para beneficiarios de programas del Estado sobre el total del proyecto (fracciones según art. 1.4.8); se singularizan en permiso y recepción, y la primera compraventa debe constar en escritura."
+palabras_clave: ["viviendas para subsidio", "porcentaje de viviendas", "fracciones", "singularización", "art. 184 bis LGUC", "escritura", "viviendas integradas", "recepción"]
 relaciones:
   cita: [oguc-1.4.8, lguc-184-bis]
   cita_externa: []

@@ -8,8 +8,8 @@ nombre: NORMAS ESPECIALES Y PROCEDIMIENTOS SIMPLIFICADOS PARA EL OTORGAMIENTO DE
 vigencia: vigente
 version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: 523-536
-resumen: ''
-palabras_clave: []
+resumen: "Normas especiales y procedimientos simplificados para permisos de obras en zonas de catástrofe: disposiciones comunes, regularización de construcciones existentes, reparaciones y modificaciones (arts. 7.2.1 a 7.2.5)."
+palabras_clave: ["permiso simplificado", "regularización", "reconstrucción", "catástrofe", "reparación", "ley del mono", "modificación de permiso"]
 hijos: [oguc-7.2.1, oguc-7.2.2, oguc-7.2.3, oguc-7.2.4, oguc-7.2.5]
 ---
 

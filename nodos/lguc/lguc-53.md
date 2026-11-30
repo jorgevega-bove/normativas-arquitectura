@@ -9,8 +9,8 @@ version: LGUC MINVU act. 21-10-2026 (incorpora Ley 21.826, D.O. 24.06.2026)
 pagina_pdf: 51
 modificaciones:
 - Artículo rectificado en el DO. 30.04.76 y posteriormente sustituido por el que aparece en el texto por el número 10) del artículo único de la Ley Nº 18.738 - D.O. 14.09.88. Artículo 5 número 25 de la Ley N°21.807 – D.O. 16.02.26, reemplaza artículo.
-resumen: ''
-palabras_clave: []
+resumen: "Fija el trámite para el límite urbano de centros sin plan regulador: imagen objetivo, informe SEREMI de Agricultura (15 días), exposición, aprobación del concejo y promulgación; rige también para comunas de hasta 20.000 habitantes."
+palabras_clave: ["fijación de límite urbano", "sin plan regulador", "informe agricultura", "concejo comunal", "20.000 habitantes", "modificación límite urbano", "EAE simplificada"]
 relaciones:
   cita:
   - lguc-27-ter

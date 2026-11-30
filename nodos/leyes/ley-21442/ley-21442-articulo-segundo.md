@@ -6,8 +6,8 @@ titulo: "Artículo segundo"
 padre: ley-21442
 vigencia: vigente
 version: "BCN versión consolidada al 2026-09-23 (descargada 2026-11-30)"
-resumen: ""
-palabras_clave: []
+resumen: "Modifica la LGUC: añade al plan de emergencia y a la seguridad en los arts. 18, 105, 142 y 144, reemplazando \"plan de evacuación\" por \"plan de emergencia\" y \"señalética\" por \"señalización\"."
+palabras_clave: ["modificación LGUC", "plan de emergencia", "plan de evacuación", "señalización", "DFL 458", "artículo 144"]
 relaciones:
   cita: [lguc-18, lguc-105, lguc-142, lguc-144]
   cita_externa: []

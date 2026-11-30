@@ -8,8 +8,8 @@ vigencia: vigente
 version: LGUC MINVU act. 21-10-2026 (incorpora Ley 21.826, D.O. 24.06.2026)
 pagina_pdf: 105
 modificaciones: []
-resumen: ''
-palabras_clave: []
+resumen: "El DOM puede compensar derechos de edificación con el valor de la expropiación y dar facilidades de pago en cuotas bimestrales o trimestrales reajustables, pagadas íntegramente antes de la recepción definitiva."
+palabras_clave: ["pago en cuotas", "derechos de edificación", "compensación expropiación", "facilidades de pago", "recepción definitiva", "IPC"]
 relaciones:
   cita: []
   cita_externa: []

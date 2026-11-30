@@ -11,8 +11,8 @@ modificaciones:
 - Modificado por D.S. 14 – D.O. 30.03.94, reemplaza enunciado.
 - Modificado por D.S. 14 – D.O. 30.03.94; reemplaza número.
 - Modificado por D.S. 14 – D.O. 30.03.94, reemplaza Nº3
-resumen: ''
-palabras_clave: []
+resumen: "Madera estructural: aceptada según NCh 1989, humedad dentro de rangos por zona climático-habitacional (NCh 1079) y durabilidad en las cuatro primeras categorías de NCh 789/1, o la quinta preservada según NCh 819."
+palabras_clave: ["madera estructural", "humedad de la madera", "durabilidad", "preservación", "NCh 1989", "NCh 789", "especies de madera", "zona climática"]
 relaciones:
   cita: []
   cita_externa: [NCh 1989, NCh 789/1, NCh 819]

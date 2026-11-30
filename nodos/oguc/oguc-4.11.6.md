@@ -8,8 +8,8 @@ vigencia: vigente
 version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '361'
 modificaciones: []
-resumen: ''
-palabras_clave: []
+resumen: "Los centros de reparación automotor deben tener servicios higiénicos y duchas para el personal."
+palabras_clave: ["taller automotriz", "servicios higiénicos", "duchas", "personal", "baños", "reparación automotor"]
 relaciones:
   cita: []
   cita_externa: []

@@ -8,8 +8,8 @@ vigencia: vigente
 version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '439'
 modificaciones: []
-resumen: ''
-palabras_clave: []
+resumen: "El capítulo de construcciones de albañilería y madera no aplica a obras con cargas extraordinarias, repetidas o vibratorias (los sismos no cuentan) y solo rige para construcciones de uno y dos pisos."
+palabras_clave: ["albañilería", "construcciones de 1 y 2 pisos", "vivienda pequeña", "cargas vibratorias", "alcance", "cálculo estructural"]
 relaciones:
   cita: []
   cita_externa: []

@@ -8,8 +8,8 @@ vigencia: vigente
 version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '63'
 modificaciones: []
-resumen: ''
-palabras_clave: []
+resumen: "En denegación presuntiva (silencio de la DOM) la SEREMI resuelve el reclamo con los antecedentes del reclamante si faltan los del DOM, pudiendo ordenar el permiso inmediato."
+palabras_clave: ["denegación presunta", "silencio administrativo", "reclamo SEREMI", "permiso denegado", "artículo 118 LGUC"]
 relaciones:
   cita: [lguc-118]
   cita_externa: []

@@ -14,8 +14,8 @@ modificaciones:
 - Modificado por D.S. 1 – D.O. 29.05.20, agrega texto.
 - Modificado por D.S. 1 – D.O. 29.05.20, reemplaza el numeral 3.
 - Modificado por D.S. 112 – D.O. 05.01.93, por D.S. 217 – D.O. 20.02.02; por D.S. 57 – D.O. 06.04.23, agrega frase.
-resumen: ''
-palabras_clave: []
+resumen: "Permite Planes Seccionales donde no hay PRC vigente (memoria, ordenanza local con normas urbanísticas y planos) y regula el Plan Seccional de Zona de Remodelación; deben contemplar vivienda de interés público en zonas residenciales."
+palabras_clave: ["plan seccional", "zona de remodelación", "sin plan regulador", "ordenanza local", "normas urbanísticas", "vivienda de interés público", "memoria explicativa"]
 relaciones:
   cita: [lguc-46, lguc-28-octies, lguc-43, lguc-59, lguc-72, oguc-2.1.39, oguc-2.1.40, lguc-28-septies]
   cita_externa: []

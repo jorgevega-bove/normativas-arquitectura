@@ -9,8 +9,8 @@ version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '463'
 modificaciones:
 - Modificado por D.S. 89 – D.O. 29.07.98; por D.S. 75 – D.O. 25.06.01, reemplaza artículo.
-resumen: ''
-palabras_clave: []
+resumen: "En casos fundados la DOM puede ordenar que las faenas ruidosas se hagan en recinto cerrado con mitigación de ruido, y fijar horarios y señalización para la carga y descarga en el espacio público."
+palabras_clave: ["ruido", "faenas ruidosas", "horario carga y descarga", "mitigación", "espacio público", "DOM", "obra"]
 relaciones:
   cita: []
   cita_externa: []

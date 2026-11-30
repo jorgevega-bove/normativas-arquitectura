@@ -11,8 +11,8 @@ version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '24'
 modificaciones:
 - Modificado por D.S. 75 – D.O. 25.06.01, agrega definición.
-resumen: ''
-palabras_clave: []
+resumen: "La constituida por unidades funcionales independientes como departamentos, oficinas y locales comerciales, esté o no acogida a la ley de copropiedad inmobiliaria u otras leyes especiales."
+palabras_clave: ["edificación colectiva", "edificio de departamentos", "oficinas", "locales comerciales", "copropiedad", "condominio", "unidades funcionales"]
 relaciones:
   cita: []
   cita_externa: []

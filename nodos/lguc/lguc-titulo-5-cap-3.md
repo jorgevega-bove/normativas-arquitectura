@@ -18,8 +18,8 @@ hijos:
 - lguc-180
 - lguc-181
 - lguc-182
-resumen: ''
-palabras_clave: []
+resumen: "Aportes al espacio público: artículos 175 a 182."
+palabras_clave: ["aportes al espacio público", "pago en dinero", "avalúo fiscal", "densificación", "cesiones", "proyectos de edificación", "artículo 179"]
 relaciones: {}
 ---
 

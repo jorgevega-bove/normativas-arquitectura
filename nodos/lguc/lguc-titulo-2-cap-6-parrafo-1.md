@@ -14,8 +14,8 @@ hijos:
 - lguc-73
 - lguc-74
 - lguc-75
-resumen: ''
-palabras_clave: []
+resumen: "Zonas de remodelación: artículos 72 a 75."
+palabras_clave: ["zonas de remodelación", "renovación urbana", "remodelación", "expropiación", "plan de remodelación"]
 relaciones: {}
 ---
 

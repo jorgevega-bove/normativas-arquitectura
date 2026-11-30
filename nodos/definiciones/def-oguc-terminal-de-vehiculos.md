@@ -11,8 +11,8 @@ version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '41'
 modificaciones:
 - Modificado por D.S. 270 – D.O. 06.03.04, agrega definición.
-resumen: ''
-palabras_clave: []
+resumen: "Inmueble para el estacionamiento temporal de vehículos de locomoción colectiva urbana al concluir un recorrido y antes de salir de nuevo."
+palabras_clave: ["terminal de vehículos", "cochera", "patio de buses", "estacionamiento de buses", "locomoción colectiva"]
 relaciones:
   cita: []
   cita_externa: []

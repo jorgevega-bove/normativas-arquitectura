@@ -11,8 +11,8 @@ version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '37'
 modificaciones:
 - Modificado por D.S. 75 – D.O. 25.06.01, agrega definición.
-resumen: ''
-palabras_clave: []
+resumen: "Recuperación o puesta en valor de una construcción mediante obras que, sin desvirtuar sus condiciones originales, mejoran su funcionalidad, estética, estructura, habitabilidad o confort."
+palabras_clave: ["rehabilitación", "puesta en valor", "recuperación de edificio", "reciclaje", "patrimonio", "mejoramiento"]
 relaciones:
   cita: []
   cita_externa: []

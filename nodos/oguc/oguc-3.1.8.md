@@ -12,8 +12,8 @@ modificaciones:
 - Modificado por D.S. 75 – D.O. 25.06.01, agrega inciso.
 - Modificado por D.S. 75 - D.O. 25.06.01, agrega inciso.
 - Modificado por D.S. 75 – D.O. 25.06.01, agrega inciso.
-resumen: ''
-palabras_clave: []
+resumen: "El DOM otorga el permiso si los antecedentes cumplen la normativa, previo pago de derechos. Plazo de 30 días, o 15 con revisor independiente favorable (que además rebaja los derechos en 30%)."
+palabras_clave: ["plazo del permiso", "revisor independiente", "derechos municipales", "DOM", "30 días", "15 días", "observaciones", "permiso de loteo", "permiso de subdivisión"]
 relaciones:
   cita: [oguc-1.4.9, lguc-116-bis-a, oguc-5.1.14]
   cita_externa: []

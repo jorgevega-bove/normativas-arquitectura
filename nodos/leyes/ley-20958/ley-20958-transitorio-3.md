@@ -6,8 +6,8 @@ titulo: "Artículo 3° transitorio"
 padre: ley-20958-transitorios
 vigencia: vigente
 version: "BCN versión consolidada al 2020-11-12 (descargada 2026-11-30)"
-resumen: ""
-palabras_clave: []
+resumen: "Municipios sin plan regulador pueden incluir en su plan de inversiones obras coherentes con el plan comunal de desarrollo y, hasta aprobarlo, solo destinar los aportes a elaborarlo o a proyectos propuestos por el alcalde."
+palabras_clave: ["sin plan regulador", "plan comunal de desarrollo", "PLADECO", "aportes", "plan de inversiones", "municipio"]
 relaciones:
   cita: [lguc-179]
   cita_externa: []

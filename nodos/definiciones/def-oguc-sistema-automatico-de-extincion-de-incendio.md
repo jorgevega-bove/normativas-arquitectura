@@ -11,8 +11,8 @@ version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '39'
 modificaciones:
 - Modificado por D.S. 75 – D.O. 25.06.01, agrega definición.
-resumen: ''
-palabras_clave: []
+resumen: "Conjunto de dispositivos y equipos que detectan y descargan automáticamente un agente extintor en un área de incendio."
+palabras_clave: ["sprinklers", "rociadores", "extinción automática", "red húmeda", "seguridad contra incendio", "detección", "agente extintor"]
 relaciones:
   cita: []
   cita_externa: []

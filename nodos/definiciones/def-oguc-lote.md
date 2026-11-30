@@ -11,8 +11,8 @@ version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '29'
 modificaciones:
 - Modificado por D.S. 29 – D.O. 30.04.96; por D.S. 75 – D.O. 25.06.01; por D.S. 217 – D.O. 20.02.02, sustituye definición.
-resumen: ''
-palabras_clave: []
+resumen: "Superficie continua de terreno resultante de división y urbanización del suelo o de modificaciones, anexiones o sustracciones de ella."
+palabras_clave: ["lote", "predio", "sitio", "terreno", "subdivisión", "fusión"]
 relaciones:
   cita: []
   cita_externa: []

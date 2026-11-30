@@ -8,8 +8,8 @@ vigencia: vigente
 version: LGUC MINVU act. 21-10-2026 (incorpora Ley 21.826, D.O. 24.06.2026)
 pagina_pdf: 63
 modificaciones: []
-resumen: ''
-palabras_clave: []
+resumen: "La municipalidad puede obligar a adoptar la línea de edificación del plan regulador si el 60% de la superficie lineal de las construcciones de la acera ya está en línea; plazo mínimo 3 años, ampliable por 2."
+palabras_clave: ["línea de edificación", "línea oficial", "60%", "acera", "ajuste a la línea", "plazo de tres años", "terreno inapropiado"]
 relaciones:
   cita: []
   cita_externa: []

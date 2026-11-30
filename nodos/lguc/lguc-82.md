@@ -8,8 +8,8 @@ vigencia: vigente
 version: LGUC MINVU act. 21-10-2026 (incorpora Ley 21.826, D.O. 24.06.2026)
 pagina_pdf: 64
 modificaciones: []
-resumen: ''
-palabras_clave: []
+resumen: "La municipalidad debe promover y organizar la participación de la comunidad en conservación de árboles y aceras, planes anuales de obras vecinales, casetas telefónicas y refugios en paraderos."
+palabras_clave: ["participación comunitaria", "junta de vecinos", "conservación de aceras", "arborización", "unidad vecinal", "paraderos"]
 relaciones:
   cita: []
   cita_externa:

@@ -9,8 +9,8 @@ version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '287'
 modificaciones:
 - Modificado por D.S. 75 – D.O. 25.06.01; por D.S. 217 – D.O. 20.02.02; por D.S 50 – D.O. 04.03.16, reemplaza guarismo.
-resumen: ''
-palabras_clave: []
+resumen: "Altura libre mínima de vías de evacuación: 2,10 m (puertas 2 m); en escaleras se mide con un arco de 1,80 m de radio desde la nariz de las gradas."
+palabras_clave: ["altura libre", "vía de evacuación", "escalera", "puerta", "2,10 m", "altura mínima", "cielo", "vigas"]
 relaciones:
   cita: []
   cita_externa: []

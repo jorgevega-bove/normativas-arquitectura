@@ -6,8 +6,8 @@ titulo: "Párrafo 6° Del administrador"
 padre: ley-21442-titulo-4
 vigencia: vigente
 version: "BCN versión consolidada al 2026-09-23 (descargada 2026-11-30)"
-resumen: ""
-palabras_clave: []
+resumen: "Administrador del condominio (artículos 18 a 22)."
+palabras_clave: ["administrador de condominio", "administración", "mandato", "funciones del administrador"]
 relaciones:
   cita: []
   cita_externa: []

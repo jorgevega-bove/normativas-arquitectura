@@ -11,8 +11,8 @@ version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '23'
 modificaciones:
 - Modificado por D.S. 14 – D.O. 22.02.18, reemplaza vocablo (vigente desde el 18.11.2020).
-resumen: ''
-palabras_clave: []
+resumen: "Proceso que incorpora nuevo suelo urbanizado a consecuencia de un loteo, dentro o fuera de los límites urbanos, en los casos autorizados por la LGUC."
+palabras_clave: ["extensión urbana", "crecimiento urbano", "loteo", "nuevo suelo urbanizado", "expansión urbana"]
 relaciones:
   cita: []
   cita_externa: []

@@ -9,8 +9,8 @@ version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: 426-427
 modificaciones:
 - Modificado por D.S. 22 – D.O. 16.04.24; por D.S. 28 – D.O. 23.01.26, pasa a ser bis y reemplaza guarismo.
-resumen: ''
-palabras_clave: []
+resumen: "Recepción definitiva de instalaciones de residuos de productos prioritarios (Ley 20.920) con permiso simplificado: certificados de instalaciones, informe del arquitecto y permisos de modificaciones."
+palabras_clave: ["recepción definitiva", "residuos prioritarios", "ley REP", "ley 20.920", "reciclaje", "instalaciones de residuos", "informe del arquitecto"]
 relaciones:
   cita: [oguc-5.1.4, oguc-5.1.7, oguc-5.1.25]
   cita_externa: []

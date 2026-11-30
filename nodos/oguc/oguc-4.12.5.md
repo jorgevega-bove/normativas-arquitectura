@@ -8,8 +8,8 @@ vigencia: vigente
 version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '364'
 modificaciones: []
-resumen: ''
-palabras_clave: []
+resumen: "Locales de animales a 10 m o más de la línea de edificación de calles o espacios públicos; habitaciones de empleados a 5 m o más de ellos y totalmente separadas."
+palabras_clave: ["caballeriza", "establo", "10 m", "línea de edificación", "habitación de empleados", "5 m", "distanciamiento"]
 relaciones:
   cita: []
   cita_externa: []

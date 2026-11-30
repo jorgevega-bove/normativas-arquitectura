@@ -11,8 +11,8 @@ version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '30'
 modificaciones:
 - Modificado por D.S. 75 – D.O. 25.06.01, agrega definición; por D.S. 10 – D.O. 23.02.26. reemplaza definición.(vigente desde 25.04.26.)
-resumen: ''
-palabras_clave: []
+resumen: "Variantes o cambios al proyecto u obra entre el permiso y la recepción definitiva (o entre declaraciones juradas de inicio y término), con o sin aumento de superficie o cambio de destino."
+palabras_clave: ["modificación de proyecto", "cambio de proyecto", "modificación de permiso", "aumento de superficie", "cambio de destino", "permiso de edificación"]
 relaciones:
   cita: []
   cita_externa: []

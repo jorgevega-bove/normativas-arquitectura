@@ -8,8 +8,8 @@ nombre: DE LA RECEPCIÓN DE LAS OBRAS, Y SUS TRANSFERENCIAS E INSCRIPCIONES
 vigencia: vigente
 version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: 231-235
-resumen: ''
-palabras_clave: []
+resumen: "Recepción de obras de urbanización, sus transferencias e inscripciones (arts. 3.4.1 a 3.4.7)."
+palabras_clave: ["recepción de urbanización", "transferencia de terrenos", "inscripción", "cesiones", "Conservador de Bienes Raíces", "recepción definitiva"]
 hijos: [oguc-3.4.1, oguc-3.4.1-bis, oguc-3.4.2, oguc-3.4.3, oguc-3.4.4, oguc-3.4.5, oguc-3.4.6, oguc-3.4.7]
 ---
 

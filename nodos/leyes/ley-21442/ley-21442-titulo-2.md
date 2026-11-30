@@ -6,8 +6,8 @@ titulo: "TÍTULO II DERECHOS Y OBLIGACIONES DE LOS COPROPIETARIOS"
 padre: ley-21442-articulo-primero
 vigencia: vigente
 version: "BCN versión consolidada al 2026-09-23 (descargada 2026-11-30)"
-resumen: ""
-palabras_clave: []
+resumen: "Derechos y obligaciones de los copropietarios."
+palabras_clave: ["copropietarios", "derechos", "obligaciones", "condominio", "convivencia"]
 relaciones:
   cita: []
   cita_externa: []

@@ -10,8 +10,8 @@ pagina_pdf: 147
 origen: DFL 458 de 1975, artículos transitorios originales
 articulo_origen: Artículo 2
 modificaciones: []
-resumen: ''
-palabras_clave: []
+resumen: "La antigua Ordenanza General de Construcciones y Urbanización sigue rigiendo hasta que se dicte la nueva Ordenanza, en lo que no se oponga a la ley."
+palabras_clave: ["transitorio", "ordenanza antigua", "OGUC", "ordenanza general", "vigencia"]
 relaciones:
   cita: []
   cita_externa: []

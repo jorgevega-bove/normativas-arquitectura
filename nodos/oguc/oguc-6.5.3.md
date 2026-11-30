@@ -8,8 +8,8 @@ vigencia: vigente
 version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '507'
 modificaciones: []
-resumen: ''
-palabras_clave: []
+resumen: "Los métodos de cálculo de estructuras son los de las normas del INN o los que fije el MINVU; los métodos especiales exigen control de calidad por laboratorio responsable y constancia en la memoria explicativa."
+palabras_clave: ["cálculo estructural", "normas INN", "método especial", "laboratorio de ensayes", "memoria explicativa", "vivienda económica"]
 relaciones:
   cita: []
   cita_externa: []

@@ -11,8 +11,8 @@ version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '36'
 modificaciones:
 - Modificado por D.S. 112 – D.O. 05.01.93; por D.S. 75 – D.O. 25.06.01, sustituye definición.
-resumen: ''
-palabras_clave: []
+resumen: "Recta imaginaria con un ángulo de inclinación que define la envolvente teórica dentro de la cual puede desarrollarse un proyecto de edificación."
+palabras_clave: ["rasantes", "envolvente teórica", "ángulo de rasante", "sombra", "altura de edificación", "distanciamiento"]
 relaciones:
   cita: []
   cita_externa: []

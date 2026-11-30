@@ -9,8 +9,8 @@ version: LGUC MINVU act. 21-10-2026 (incorpora Ley 21.826, D.O. 24.06.2026)
 pagina_pdf: 23
 modificaciones:
 - Artículo reemplazado por el número 7) del artículo único de la Ley Nº19.472 - D.O. 16.09.96. e inciso tercero reemplazado por el que aparece en el texto, por el número 3) del artículo único de la Ley Nº20.016 – D.O. 27-05-05.; texto agregado al inciso final por el que aparece, por el número 4 del artículo 1 de la Ley N°21.718 – D.O. 29.11.24. (vigente desde el 14.01.25)
-resumen: ''
-palabras_clave: []
+resumen: "Infracciones a la ley, OGUC e IPT se multan entre 0,5% y 20% del presupuesto de obra (o 1 a 100 UTM sin presupuesto), sin perjuicio de paralización o demolición. Denuncia ante Juzgado de Policía Local; prescribe a la recepción de la obra."
+palabras_clave: ["multa", "infracción", "sanción", "Juzgado de Policía Local", "demolición", "paralización", "presupuesto de obra", "denuncia", "prescripción"]
 relaciones:
   cita:
   - lguc-126

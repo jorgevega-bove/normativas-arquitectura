@@ -8,8 +8,8 @@ vigencia: vigente
 version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: 343-344
 modificaciones: []
-resumen: ''
-palabras_clave: []
+resumen: "Escaleras de teatros: ancho libre 1,20 m, tramos rectos de máximo 16 gradas (alto 0,16 m, ancho 0,30 m), doble pasamanos central sobre 3 m, dos escaleras si superan 500 personas y sin comunicación con subterráneos."
+palabras_clave: ["escalera", "teatro", "pasamanos", "gradas", "500 personas", "descanso", "vestíbulo", "subterráneo"]
 relaciones:
   cita: []
   cita_externa: []

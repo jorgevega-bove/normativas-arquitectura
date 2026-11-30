@@ -9,8 +9,8 @@ version: LGUC MINVU act. 21-10-2026 (incorpora Ley 21.826, D.O. 24.06.2026)
 pagina_pdf: 16
 modificaciones:
 - Artículo modificado por el número 2) del artículo único de la Ley Nº 19.472 - D.O. 16.09.96; Artículo reemplazado por el número 2 del artículo 1 de la Ley N° 21.718- D.O. 29.11.24. (vigente desde el 14.01.25). Artículo 1° de la Ley N°21.826, D.O. 24.06.26, sustituye expresión.
-resumen: ''
-palabras_clave: []
+resumen: "La Seremi Minvu resuelve los reclamos de particulares contra resoluciones del Director de Obras y ciertos rechazos del art. 118, por infringir la normativa de construcción, urbanización, IPT o normas técnicas."
+palabras_clave: ["reclamo contra DOM", "reclamación", "SEREMI", "apelar resolución DOM", "rechazo de permiso", "recurso administrativo"]
 relaciones:
   cita:
   - lguc-118

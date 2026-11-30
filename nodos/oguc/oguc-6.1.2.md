@@ -10,8 +10,8 @@ pagina_pdf: 485-486
 modificaciones:
 - Modificado por D.S. 56 – D.O. 10-07-2019, incorpora definición.
 - Modificado por D.S. 56 – D.O. 10-07-2019, incorpora definición.
-resumen: ''
-palabras_clave: []
+resumen: "Define vivienda económica (hasta 140 m2), vivienda social (tasación hasta 400 UF, +30% en condominios), vivienda progresiva, infraestructura sanitaria, informe de potencial urbano y proyecto de viviendas integradas."
+palabras_clave: ["vivienda económica", "vivienda social", "vivienda progresiva", "infraestructura sanitaria", "400 UF", "140 m2", "viviendas integradas", "informe de potencial urbano", "DFL 2"]
 relaciones:
   cita: [oguc-6.6.4, oguc-6.6.1]
   cita_externa: []

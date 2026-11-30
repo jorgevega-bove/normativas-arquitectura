@@ -10,8 +10,8 @@ vigencia: vigente
 version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '32'
 modificaciones: []
-resumen: ''
-palabras_clave: []
+resumen: "Obras para conservar terminaciones e instalaciones de edificios existentes, como cambio de puertas y ventanas, estucos, pavimentos, cielos, cubiertas, canales, pintura y cañerías."
+palabras_clave: ["mantención", "mantenimiento", "reparación", "pintura", "sin permiso", "terminaciones", "conservación"]
 relaciones:
   cita: []
   cita_externa: []

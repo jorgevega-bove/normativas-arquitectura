@@ -9,8 +9,8 @@ version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: 323-326
 modificaciones:
 - Modificado por D.S. 94 - D.O. 18.06.08; por D.S. 57 – D.O. 06.04.23, reemplaza tabla.
-resumen: ''
-palabras_clave: []
+resumen: "Superficies mínimas de vanos de iluminación y ventilación de recintos docentes y hogares, como % del recinto, según zona del país (iluminación 14%, 17% o 20% en docentes). Antepechos de 0,95 m y protección de 1,40 m en sala cuna."
+palabras_clave: ["iluminación natural", "ventilación natural", "ventanas", "sala de clases", "antepecho", "sala cuna", "dormitorio estudiantil", "zonas climáticas"]
 relaciones:
   cita: []
   cita_externa: []

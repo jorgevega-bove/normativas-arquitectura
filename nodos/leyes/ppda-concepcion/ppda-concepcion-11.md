@@ -7,8 +7,8 @@ padre: ppda-concepcion-cap-3-sec-1
 vigencia: vigente
 version: BCN, versión única 17-DIC-2019
 modificaciones: []
-resumen: ''
-palabras_clave: []
+resumen: "En doce meses, la SEREMI de Economía con CORFO y SERCOTEC fomenta y prioriza proyectos de inversión regional de energía para calefacción con energías renovables no convencionales."
+palabras_clave: ["ERNC", "energías renovables", "calefacción", "fomento", "inversión", "CORFO"]
 relaciones:
   cita: []
   cita_externa: []

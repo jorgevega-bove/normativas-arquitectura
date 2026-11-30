@@ -6,8 +6,8 @@ titulo: "Párrafo 1° Del objeto del reglamento"
 padre: ley-21442-titulo-3
 vigencia: vigente
 version: "BCN versión consolidada al 2026-09-23 (descargada 2026-11-30)"
-resumen: ""
-palabras_clave: []
+resumen: "Objeto del reglamento de copropiedad (artículo 8°)."
+palabras_clave: ["objeto del reglamento", "contenido del reglamento de copropiedad", "menciones"]
 relaciones:
   cita: []
   cita_externa: []

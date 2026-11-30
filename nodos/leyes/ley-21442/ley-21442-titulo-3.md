@@ -6,8 +6,8 @@ titulo: "TÍTULO III DEL REGLAMENTO DE COPROPIEDAD"
 padre: ley-21442-articulo-primero
 vigencia: vigente
 version: "BCN versión consolidada al 2026-09-23 (descargada 2026-11-30)"
-resumen: ""
-palabras_clave: []
+resumen: "Reglamento de copropiedad: su objeto, el primer reglamento, la acción de impugnación y la aplicación supletoria del reglamento de la ley."
+palabras_clave: ["reglamento de copropiedad", "primer reglamento", "impugnación", "reglamento tipo", "condominio"]
 relaciones:
   cita: []
   cita_externa: []

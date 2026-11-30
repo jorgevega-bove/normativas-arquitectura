@@ -12,8 +12,8 @@ modificaciones:
 - D.S. 61, (V. y U.), de 2011, D.O. 13.12.2011, “APRUEBA REGLAMENTO QUE FIJA EL DISEÑO SÍSMICO DE EDIFICIOS Y DEROGA DECRETO N°117, DE 2010”. Su art. 1° señala el diseño sísmico de edificios deberá realizarse de conformidad a las exigencias establecidas en el D.S. 61, y en lo que no se contraponga con éstas, supletoriamente, por lo establecido en la NCh 433, OF. 1996, mod. 2009.
 - (continuación de nota de la página anterior) Su art. 3° señala toda referencia a clausulas, simbología, figuras o tablas que se contenga en el D.S. 61, deberá entenderse realizada a las contenidas en la NCh 433. OF. 1996, mod. 2009. Su art. 18.- deroga el D.S. N°117 (V. y U.), de 2010 a contar del 13.12.2011. El D.S. 61 se aplicará hasta que el INN confeccione la norma técnica correspondiente y ésta sea declarada norma oficial por D.S. del MINVU.
 - Modificado por D.S. 115 – D.O. 03.08.02, agrega artículo.
-resumen: ''
-palabras_clave: []
+resumen: "Fija las normas técnicas NCh (hormigón, acero, albañilería, sismo, viento, etc.) con que el revisor de cálculo estructural revisa el proyecto, y su procedimiento de observaciones al proyectista."
+palabras_clave: ["revisor de cálculo estructural", "normas NCh", "NCh 433", "diseño sísmico", "hormigón armado", "observaciones al proyectista", "normas extranjeras", "revisión estructural"]
 relaciones:
   cita: []
   cita_externa: [NCh 169, NCh 181, NCh 203, NCh 204, NCh 211, NCh 218, NCh 219, NCh 427, NCh 429, NCh 430, NCh 431, NCh 432, NCh 433, NCh 434, NCh 1159, NCh 1173, NCh 1174, NCh 1198, NCh 1537, NCh 1928, NCh 1990, NCh 2123, NCh 2151, NCh 2165, NCh 2369, NCh 2577]

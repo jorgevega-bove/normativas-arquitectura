@@ -8,8 +8,8 @@ vigencia: vigente
 version: LGUC MINVU act. 21-10-2026 (incorpora Ley 21.826, D.O. 24.06.2026)
 pagina_pdf: 59
 modificaciones: []
-resumen: ''
-palabras_clave: []
+resumen: "La formación de nuevas poblaciones, barrios o conjuntos habitacionales debe respetar la ley, la OGUC, el plan regulador y la ordenanza local en uso de suelo, vialidad, densidad, subdivisión predial mínima y constructibilidad."
+palabras_clave: ["nuevas poblaciones", "conjunto habitacional", "densidad", "superficie predial mínima", "coeficiente de constructibilidad", "trazados viales", "loteo"]
 relaciones:
   cita: []
   cita_externa: []

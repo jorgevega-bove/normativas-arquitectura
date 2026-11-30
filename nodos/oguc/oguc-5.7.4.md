@@ -8,8 +8,8 @@ vigencia: vigente
 version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '453'
 modificaciones: []
-resumen: ''
-palabras_clave: []
+resumen: "Los cimientos se proyectan para que los asentamientos sean lo más uniformes posible; en terreno compresible o de distinta compresibilidad se consideran sus efectos en fundación y estructura."
+palabras_clave: ["asentamiento", "suelo compresible", "fundaciones", "asentamientos diferenciales", "mecánica de suelos", "cimientos"]
 relaciones:
   cita: []
   cita_externa: []

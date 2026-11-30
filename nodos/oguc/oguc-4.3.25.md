@@ -9,8 +9,8 @@ version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '313'
 modificaciones:
 - Modificado por D.S. 75 – D.O. 25.06.01, agrega artículo.
-resumen: ''
-palabras_clave: []
+resumen: "Las tapas de registro de cámaras o ductos de instalaciones que puedan originar o transmitir incendio deben resistir al fuego al menos la mitad de lo exigido al elemento que delimitan."
+palabras_clave: ["tapa de registro", "ducto de instalaciones", "shaft", "resistencia al fuego", "cámara", "registro", "incendio"]
 relaciones:
   cita: []
   cita_externa: []

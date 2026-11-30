@@ -9,8 +9,8 @@ version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '362'
 modificaciones:
 - Modificado por D.S. 40 – D.O. 20.06.95; por D.S. 217 – D.O. 20.02.02 elimina art. 4.11.9, pasando el 4.11.10 a ser 4.11.9., por D.S. 50 – D.O. 04.03.16, reemplaza artículo.
-resumen: ''
-palabras_clave: []
+resumen: "Estaciones de servicio con recintos de atención de público deben tener ruta accesible que los conecte con las instalaciones para personas con discapacidad, desde el espacio público y la zona de estacionamientos."
+palabras_clave: ["estación de servicio", "bencinera", "ruta accesible", "discapacidad", "accesibilidad", "atención de público", "estacionamientos"]
 relaciones:
   cita: []
   cita_externa: []

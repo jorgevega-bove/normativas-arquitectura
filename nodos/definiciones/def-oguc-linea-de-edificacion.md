@@ -10,8 +10,8 @@ vigencia: vigente
 version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '29'
 modificaciones: []
-resumen: ''
-palabras_clave: []
+resumen: "Línea señalada en el IPT desde la cual se puede levantar la edificación en un predio."
+palabras_clave: ["línea de edificación", "antejardín", "retiro", "cierro", "IPT", "ochavo"]
 relaciones:
   cita: []
   cita_externa: []

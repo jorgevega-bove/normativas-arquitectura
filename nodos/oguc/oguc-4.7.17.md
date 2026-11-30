@@ -8,8 +8,8 @@ vigencia: vigente
 version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '343'
 modificaciones: []
-resumen: ''
-palabras_clave: []
+resumen: "Aposentadurías superiores o inferiores (balcones o galerías) tienen escaleras o rampas independientes de la sala misma."
+palabras_clave: ["balcón", "galería", "escalera independiente", "teatro", "rampa", "aposentaduría"]
 relaciones:
   cita: []
   cita_externa: []

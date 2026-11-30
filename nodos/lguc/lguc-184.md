@@ -9,8 +9,8 @@ version: LGUC MINVU act. 21-10-2026 (incorpora Ley 21.826, D.O. 24.06.2026)
 pagina_pdf: 139
 modificaciones:
 - Sustituye Artículo por el número 9 del artículo tercero de la Ley N°21.450 – D.O. 27.05.22.; Reemplaza el Artículo por el número 38 del Artículo quinto de la Ley N°21.807 – D.O. 16.02.26.
-resumen: ''
-palabras_clave: []
+resumen: "Los planes reguladores comunales pueden dar incentivos normativos condicionados a viviendas de interés público, espacios públicos, equipamiento u obras de arte; su cumplimiento condiciona la recepción y se protege el patrimonio en zonas típicas."
+palabras_clave: ["incentivos normativos", "plan regulador comunal", "vivienda de interés público", "espacio público", "zona típica", "zona de conservación histórica", "condiciones", "bonificación"]
 relaciones:
   cita:
   - lguc-63

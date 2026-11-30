@@ -8,8 +8,8 @@ vigencia: vigente
 version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '50'
 modificaciones: []
-resumen: ''
-palabras_clave: []
+resumen: "Solo quienes estén legalmente autorizados pueden ser proyectistas y constructores de urbanización, instalaciones domiciliarias y demás especialidades; responden de sus proyectos y deben registrarlos o recepcionarlos ante los servicios."
+palabras_clave: ["proyectista de especialidades", "instalaciones domiciliarias", "urbanización", "instaladores autorizados", "SEC", "sanitarias", "responsabilidad"]
 relaciones:
   cita: []
   cita_externa: []

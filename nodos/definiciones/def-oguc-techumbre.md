@@ -11,8 +11,8 @@ version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '40'
 modificaciones:
 - Modificado por D.S. 75 – D.O. 25.06.01, agrega definición.
-resumen: ''
-palabras_clave: []
+resumen: "Parte de la edificación desde el cielo del recinto más elevado hasta la cubierta."
+palabras_clave: ["techumbre", "techo", "cubierta", "entretecho", "cielo", "cercha"]
 relaciones:
   cita: []
   cita_externa: []

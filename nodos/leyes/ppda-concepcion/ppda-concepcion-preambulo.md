@@ -6,8 +6,8 @@ titulo: Preámbulo (vistos, considerandos y decreto)
 padre: ppda-concepcion
 vigencia: vigente
 version: BCN, versión única 17-DIC-2019
-resumen: ''
-palabras_clave: []
+resumen: "Vistos, considerandos y decreto del PPDA de Concepción Metropolitano (DS 6, 25 enero 2018): antecedentes de zona latente por MP10 y saturada por MP2,5 en diez comunas del Gran Concepción."
+palabras_clave: ["zona saturada", "zona latente", "MP2,5", "MP10", "Gran Concepción", "Lota", "Coronel", "Talcahuano", "vistos y considerandos"]
 relaciones:
   cita:
   - ppda-concepcion-19

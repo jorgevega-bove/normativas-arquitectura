@@ -9,8 +9,8 @@ version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '312'
 modificaciones:
 - Modificado por D.S. 75 – D.O. 25.06.01, reemplaza artículo.
-resumen: ''
-palabras_clave: []
+resumen: "Obliga protección activa en edificaciones de 3 o más pisos donde no se garantice la evacuación autónoma (hospitales, salud mental, reclusión), salvo carga de ocupación menor a 50 personas."
+palabras_clave: ["protección activa", "rociadores", "sprinklers", "hospital", "cárcel", "evacuación", "3 pisos", "50 personas", "detección"]
 relaciones:
   cita: []
   cita_externa: []

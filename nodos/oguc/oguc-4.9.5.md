@@ -9,8 +9,8 @@ version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '353'
 modificaciones:
 - Modificado por D.S. 75 – D.O. 25.06.01, reemplaza artículo.
-resumen: ''
-palabras_clave: []
+resumen: "Duchas, tinas y lavamanos de los establecimientos de hospedaje deben tener agua caliente."
+palabras_clave: ["agua caliente", "hotel", "ducha", "lavamanos", "hospedaje"]
 relaciones:
   cita: []
   cita_externa: []

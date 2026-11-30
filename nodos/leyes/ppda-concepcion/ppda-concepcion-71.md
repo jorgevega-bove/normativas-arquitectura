@@ -7,8 +7,8 @@ padre: ppda-concepcion-cap-6
 vigencia: vigente
 version: BCN, versión única 17-DIC-2019
 modificaciones: []
-resumen: ''
-palabras_clave: []
+resumen: "En 12 meses la SEREMI de Transportes diseña e implementa un Plan de Gestión Integral del Transporte Urbano para mejorar velocidades y bajar MP y NOx en vialidad, transporte público y de carga."
+palabras_clave: ["gestión del transporte urbano", "velocidad de circulación", "infraestructura vial", "transporte de carga", "emisiones", "SEREMI de Transportes"]
 relaciones:
   cita: []
   cita_externa: []

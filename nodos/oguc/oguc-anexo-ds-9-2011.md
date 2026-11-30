@@ -8,8 +8,8 @@ vigencia: vigente
 version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '559'
 modificaciones: []
-resumen: ''
-palabras_clave: []
+resumen: "Toma de razón con alcance del D.S. 9/2011 (densidades y riesgo): Contraloría exige fundar la urgencia que reduce a cinco días el plazo de toma de razón."
+palabras_clave: ["densidades", "riesgo", "Contraloría", "toma de razón", "urgencia", "DS 9 2011"]
 relaciones:
   cita: [ley-16391-21]
   cita_externa: []

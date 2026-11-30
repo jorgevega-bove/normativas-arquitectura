@@ -8,8 +8,8 @@ vigencia: vigente
 version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '491'
 modificaciones: []
-resumen: ''
-palabras_clave: []
+resumen: "Los proyectos del título 6 cumplen las cesiones del art. 2.2.5, salvo predios con una vivienda que se densifican con otra y viviendas en Zonas de Remodelación o de Construcción Obligatoria."
+palabras_clave: ["cesiones", "áreas verdes", "vivienda económica", "densificación", "zona de remodelación", "construcción obligatoria", "terrenos cedidos"]
 relaciones:
   cita: [oguc-2.2.5]
   cita_externa: []

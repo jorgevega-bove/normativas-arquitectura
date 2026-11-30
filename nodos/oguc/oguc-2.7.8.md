@@ -9,8 +9,8 @@ version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '204'
 modificaciones:
 - Modificado por D.S. 75 – D.O. 25.06.01; por D.S. 217 – D.O. 20.02.02; por D.S. 177 – D.O. 25.01.03, reemplaza artículo.
-resumen: ''
-palabras_clave: []
+resumen: "Las municipalidades pueden fijar mediante planos seccionales características arquitectónicas para proyectos en sectores ligados a Monumentos Nacionales o zonas e inmuebles de conservación histórica, dentro de las normas urbanísticas de la zona."
+palabras_clave: ["plano seccional", "monumento nacional", "zona de conservación histórica", "inmueble de conservación histórica", "características arquitectónicas", "patrimonio", "zona típica"]
 relaciones:
   cita: []
   cita_externa: []

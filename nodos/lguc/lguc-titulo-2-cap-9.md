@@ -18,8 +18,8 @@ hijos:
 - lguc-97
 - lguc-98
 - lguc-99
-resumen: ''
-palabras_clave: []
+resumen: "Habilitación normativa de terrenos para proyectos de vivienda de interés público u obras que promuevan el acceso equitativo a bienes públicos urbanos relevantes: artículos 92 a 99."
+palabras_clave: ["habilitación normativa", "normas urbanísticas especiales", "vivienda de interés público", "bienes públicos urbanos", "integración social", "Ley 21.450"]
 relaciones: {}
 ---
 

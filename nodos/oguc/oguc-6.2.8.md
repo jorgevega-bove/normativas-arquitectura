@@ -9,8 +9,8 @@ version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '493'
 modificaciones:
 - Modificado por D.S. 143 – D.O. 27.09.03; por D.S. 183 – D.O. 22.03.05, reemplaza frase.
-resumen: ''
-palabras_clave: []
+resumen: "Conjuntos de viviendas económicas en área rural (art. 55 LGUC) requieren infraestructura y servicios mínimos informados por la SEREMI, y se tramitan como loteo con construcción simultánea."
+palabras_clave: ["área rural", "vivienda económica", "art. 55 LGUC", "SEREMI MINVU", "loteo con construcción simultánea", "urbanización mínima", "conjunto rural", "parcelas de agrado"]
 relaciones:
   cita: [lguc-55, oguc-6.3.3, oguc-3.1.7, oguc-5.1.6, oguc-1.1.2]
   cita_externa: []

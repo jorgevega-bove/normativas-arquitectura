@@ -9,8 +9,8 @@ version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '364'
 modificaciones:
 - Modificado por D.S. 75 – D.O. 25.06.01, reemplaza artículo.
-resumen: ''
-palabras_clave: []
+resumen: "Locales de forraje o materiales inflamables deben tener resistencia al fuego equivalente a los establecimientos de bodegaje de la Tabla 3 del art. 4.3.4."
+palabras_clave: ["forraje", "bodega", "material inflamable", "heno", "resistencia al fuego", "tabla 3", "incendio", "caballeriza"]
 relaciones:
   cita: [oguc-4.3.4]
   cita_externa: []

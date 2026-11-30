@@ -7,8 +7,8 @@ padre: ppda-concepcion-cap-4-sec-5
 vigencia: vigente
 version: BCN, versión única 17-DIC-2019
 modificaciones: []
-resumen: ''
-palabras_clave: []
+resumen: "Las mediciones de MP y gases se hacen a plena carga (capacidad máxima nominal, cerca del 80% de la de diseño); se puede medir a otra capacidad si se acredita con instrumentos de registro aprobados por la SMA."
+palabras_clave: ["plena carga", "medición de emisiones", "capacidad nominal", "80%", "fuentes estacionarias"]
 relaciones:
   cita: []
   cita_externa: []

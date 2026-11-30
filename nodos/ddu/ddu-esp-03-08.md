@@ -12,8 +12,8 @@ vigencia: vigente
 url_fuente: https://www.minvu.gob.cl/wp-content/uploads/2019/06/DDU-ESP-003-08.pdf
 paginas: 6
 transcripcion: {metodo: 'imagen, doble pasada A/B + resolución', fecha: '2026-11-30', revisada: true, discrepancias_resueltas: 27}
-resumen: ''
-palabras_clave: []
+resumen: "El beneficio de fusión predial del art. 63 LGUC (+30% de coeficiente de constructibilidad) no permite aumentar la densidad máxima fijada por el plan regulador; esta solo se aumenta por las vías que la circular indica."
+palabras_clave: ["fusión predial", "art. 63 LGUC", "coeficiente de constructibilidad", "densidad máxima", "incentivo de constructibilidad", "30%", "plan regulador comunal"]
 relaciones:
   interpreta: [lguc-63, def-oguc-coeficiente-de-constructibilidad, def-oguc-densidad]
   cita: [lguc-4, oguc-1.1.2, oguc-2.1.13, oguc-2.1.11, oguc-6.1.8, lguc-107, lguc-66, lguc-54, oguc-2.6.4, oguc-2.6.6, oguc-2.6.7]

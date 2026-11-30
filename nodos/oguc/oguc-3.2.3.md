@@ -8,8 +8,8 @@ vigencia: vigente
 version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '223'
 modificaciones: []
-resumen: ''
-palabras_clave: []
+resumen: "Las redes de electricidad, alumbrado público y gas de una urbanización son de cargo del urbanizador y se ejecutan según normas aprobadas por el Ministerio de Economía a proposición de la SEC."
+palabras_clave: ["electrificación", "alumbrado público", "gas", "redes", "urbanizador", "SEC", "servicios eléctricos"]
 relaciones:
   cita: []
   cita_externa: []

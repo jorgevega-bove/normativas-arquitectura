@@ -12,8 +12,8 @@ hijos:
 - ppda-concepcion-101
 - ppda-concepcion-102
 - ppda-concepcion-103
-resumen: ''
-palabras_clave: []
+resumen: "Capítulo de vigencia y otras disposiciones del Plan (artículos 101 a 103)."
+palabras_clave: ["vigencia", "disposiciones finales", "PPDA Concepción"]
 relaciones: {}
 ---
 

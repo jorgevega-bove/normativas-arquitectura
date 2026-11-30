@@ -13,8 +13,8 @@ modificaciones:
 - Modificado por D.S. 75 – D.O. 25.06.01, agrega nuevo artículo.
 - Modificado por D.S. 50 – D.O. 04.03.16, agrega inciso.
 - Modificado por D.S. 21 – D.O. 26.09.25, agrega inciso final.
-resumen: ''
-palabras_clave: []
+resumen: "Condominios tipo B deben dejar terreno común para vialidad, áreas verdes y equipamiento como un loteo; en tipo A y B se exige ruta accesible mín. 1,20 x 2,10 m; pavimentos recibidos como obras complementarias."
+palabras_clave: ["condominio tipo A", "condominio tipo B", "copropiedad inmobiliaria", "ruta accesible", "áreas verdes", "vialidad interior", "pavimentación", "bienes comunes", "estacionamientos de visita", "densificación predial"]
 relaciones:
   cita: [oguc-2.3.4, oguc-3.2.5, oguc-4.1.7, oguc-2.2.8, oguc-2.4.2, oguc-6.2.9]
   cita_externa: []

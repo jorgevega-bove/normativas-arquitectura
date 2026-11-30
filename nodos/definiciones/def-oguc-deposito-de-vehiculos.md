@@ -11,8 +11,8 @@ version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '23'
 modificaciones:
 - Modificado por D.S. 270 – D.O. 06.03.04, agrega definición.
-resumen: ''
-palabras_clave: []
+resumen: "Inmueble destinado a guardar los vehículos de locomoción colectiva urbana una vez concluidos sus servicios."
+palabras_clave: ["depósito de vehículos", "terminal de buses", "cochera", "locomoción colectiva", "buses", "estacionamiento de buses"]
 relaciones:
   cita: []
   cita_externa: []

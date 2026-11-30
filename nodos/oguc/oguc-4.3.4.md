@@ -12,8 +12,8 @@ modificaciones:
 - Modificado por D.S. 75 – D.O. 25.06.01, reemplaza enunciado, encabezamiento Tabla 1 y primera línea, rectificado por D.O. 21.07.03.
 - Modificado por D.S. 87 – D.O. 09.09.04, reemplaza Tabla 3.
 - Modificado por D.S. 75 – D.O. 25.06.01; por D.S. 217 – D.O-20.02.02, elimina inciso 3º
-resumen: ''
-palabras_clave: []
+resumen: "Para fijar el tipo de edificio (a-d) se consideran destino, número de pisos, superficie edificada, carga de ocupación o densidad de carga combustible, según las tablas 1, 2 y 3; regula bodegas en locales comerciales."
+palabras_clave: ["tipo de construcción", "resistencia al fuego", "carga combustible", "destino", "número de pisos", "superficie edificada", "tablas", "bodega", "estudio de carga combustible"]
 relaciones:
   cita: []
   cita_externa: [NCh 1916, NCh 1993]

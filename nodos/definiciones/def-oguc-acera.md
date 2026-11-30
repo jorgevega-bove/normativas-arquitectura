@@ -10,8 +10,8 @@ vigencia: vigente
 version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '17'
 modificaciones: []
-resumen: ''
-palabras_clave: []
+resumen: "Parte de una vía destinada principalmente a la circulación de peatones, separada de la circulación de vehículos."
+palabras_clave: ["acera", "vereda", "peatones", "vía", "espacio público"]
 relaciones:
   cita: []
   cita_externa: []

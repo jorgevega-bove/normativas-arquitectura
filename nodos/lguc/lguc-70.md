@@ -10,8 +10,8 @@ pagina_pdf: 60
 modificaciones:
 - Agrega oración por el número 2 del Artículo tercero de la Ley N°21.558 – D.O. 25.04.23.
 - Artículo sustituido como aparece en el texto, por el artículo 80.- de la Ley Nº19.712 – D.O. 09.02.01.
-resumen: ''
-palabras_clave: []
+resumen: "Toda urbanización cede gratuitamente superficie para circulación, áreas verdes, deporte y equipamiento según la OGUC, hasta 44% del terreno original; se aplica proporcional a la intensidad de uso y a la densificación."
+palabras_clave: ["cesiones", "áreas verdes", "cesión obligatoria", "44%", "equipamiento", "urbanización", "densificación", "porcentaje de cesión"]
 relaciones:
   cita: []
   cita_externa: []

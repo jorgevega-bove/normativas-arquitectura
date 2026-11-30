@@ -8,8 +8,8 @@ vigencia: vigente
 version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: 76-77
 modificaciones: []
-resumen: ''
-palabras_clave: []
+resumen: "Modificaciones durante la obra se tramitan con el mismo procedimiento (art. 5.1.17) antes del término; derechos sobre presupuesto o tabla de costos del Minvu. Variaciones menores pueden informarse con la declaración de término."
+palabras_clave: ["modificación de proyecto", "variaciones menores", "declaración jurada", "tabla de costos unitarios", "derechos", "cambios de normas"]
 relaciones:
   cita: [oguc-5.1.17, lguc-130, oguc-5.1.18]
   cita_externa: []

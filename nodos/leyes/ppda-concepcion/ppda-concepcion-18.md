@@ -7,8 +7,8 @@ padre: ppda-concepcion-cap-3-sec-2
 vigencia: vigente
 version: BCN, versión única 17-DIC-2019
 modificaciones: []
-resumen: ''
-palabras_clave: []
+resumen: "La SEREMI del Medio Ambiente ejecuta anualmente un programa de recambio de calefactores y cocinas a leña: al menos 20.000 equipos en 10 años, de ellos 19.000 con combustible distinto a leña; cuentan los recambios desde el 1 de marzo de 2017."
+palabras_clave: ["recambio de calefactores", "programa de recambio", "20.000 equipos", "estufas", "cocinas a leña", "FNDR"]
 relaciones:
   cita: []
   cita_externa: []

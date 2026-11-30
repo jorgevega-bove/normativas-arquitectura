@@ -9,8 +9,8 @@ version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '50'
 modificaciones:
 - Modificado por D.S. 75 – D.O. 25.06.01, agrega artículo.
-resumen: ''
-palabras_clave: []
+resumen: "Planos de estructura, memoria de cálculo y mecánica de suelos son de exclusiva responsabilidad de sus profesionales, que asisten al constructor y dejan constancia en el Libro de Obras. DOM y revisor independiente no los revisan."
+palabras_clave: ["cálculo estructural", "calculista", "ingeniero civil", "mecánica de suelos", "memoria de cálculo", "planos de estructura", "libro de obras"]
 relaciones:
   cita: [oguc-5.1.7]
   cita_externa: []

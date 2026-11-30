@@ -7,8 +7,8 @@ padre: ppda-concepcion-cap-10-sec-1
 vigencia: vigente
 version: BCN, versión única 17-DIC-2019
 modificaciones: []
-resumen: ''
-palabras_clave: []
+resumen: "La SMA verifica el avance del Plan: define indicadores en 6 meses, recibe reportes de los servicios y envía anualmente a la SEREMI informes de avance y fiscalización, que se publican en la web."
+palabras_clave: ["verificación", "indicadores", "informe de avance", "SMA", "seguimiento del Plan", "reporte anual"]
 relaciones:
   cita: []
   cita_externa: []

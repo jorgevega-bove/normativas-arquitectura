@@ -8,8 +8,8 @@ vigencia: vigente
 version: LGUC MINVU act. 21-10-2026 (incorpora Ley 21.826, D.O. 24.06.2026)
 pagina_pdf: 145
 modificaciones: []
-resumen: ''
-palabras_clave: []
+resumen: "El Minvu fija por decreto supremo el nuevo texto de la Ordenanza General, que deroga y reemplaza totalmente la anterior."
+palabras_clave: ["Ordenanza General", "OGUC", "decreto supremo", "nuevo texto", "norma transitoria", "Minvu"]
 relaciones:
   cita: []
   cita_externa: []

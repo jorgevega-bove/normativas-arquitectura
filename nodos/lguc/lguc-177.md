@@ -10,8 +10,8 @@ pagina_pdf: 135
 modificaciones:
 - Inciso agregado por el número 8) letra b) del Artículo Tercero de la Ley N°21.558 – D.O. 25.04.23.
 - Frase agregada por el número 15. del Artículo primero de la Ley N°21.078 – D.O. 15.02.18; vocablo reemplazado por el número 8) letra a) del Artículo Tercero de la Ley N°21.558 – D.O. 25.04.23.
-resumen: ''
-palabras_clave: []
+resumen: "En áreas metropolitanas o con plan regulador intercomunal, las Seremi de Vivienda y Transportes elaboran un plan intercomunal de inversiones en movilidad y espacio público, aprobado por mayoría de alcaldes y el consejo regional."
+palabras_clave: ["plan intercomunal de inversiones", "movilidad", "espacio público", "área metropolitana", "gobernador regional", "alcaldes", "consejo regional", "PIIMEP"]
 relaciones:
   cita:
   - lguc-175

@@ -11,8 +11,8 @@ version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '37'
 modificaciones:
 - Modificado por D.S. 10 – D.O. 28.11.18, agrega definición.
-resumen: ''
-palabras_clave: []
+resumen: "Registro público y electrónico del artículo 7° quáter de la ley 18.168, mantenido por la Subsecretaría de Telecomunicaciones, para inscribir proyectos inmobiliarios."
+palabras_clave: ["registro de proyectos inmobiliarios", "SUBTEL", "telecomunicaciones", "ley 18.168", "inscripción de proyectos", "ducto de telecomunicaciones", "fibra óptica"]
 relaciones:
   cita: [ley-18168-7-quater]
   cita_externa: []

@@ -11,8 +11,8 @@ version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '27'
 modificaciones:
 - Modificado por D.S. 75 – D.O. 25.06.01; por D.S. 217 – D.O. 20.02.02, sustituye definición.
-resumen: ''
-palabras_clave: []
+resumen: "Paramento exterior desde el suelo natural a su punto más alto, con entrantes y salientes; no cuentan los vanos a más de 1,8 m sobre el nivel interior del piso que sirven."
+palabras_clave: ["vano", "ventana", "balcón", "terraza", "loggia", "distanciamiento", "1,8 m", "vistas"]
 relaciones:
   cita: []
   cita_externa: []

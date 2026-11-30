@@ -11,8 +11,8 @@ version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '29'
 modificaciones:
 - Modificado por D.S. 29 – D.O. 30.04.96, agrega definición.
-resumen: ''
-palabras_clave: []
+resumen: "Predio o conjunto de predios rodeados de bienes nacionales de uso público."
+palabras_clave: ["manzana", "cuadra", "predios", "BNUP", "trama urbana"]
 relaciones:
   cita: []
   cita_externa: []

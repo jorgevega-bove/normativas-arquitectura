@@ -11,8 +11,8 @@ version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '41'
 modificaciones:
 - Modificado por D.S. 89 – D.O. 29.07.98, agrega definición.
-resumen: ''
-palabras_clave: []
+resumen: "Faja de terreno fiscal de hasta 80 metros de ancho medida desde la línea de la playa del litoral o desde la ribera de ríos y lagos."
+palabras_clave: ["terreno de playa", "borde costero", "litoral", "80 metros", "ribera", "bien fiscal", "playa"]
 relaciones:
   cita: []
   cita_externa: []

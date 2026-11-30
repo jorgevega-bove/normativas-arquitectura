@@ -9,8 +9,8 @@ version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '287'
 modificaciones:
 - Modificado por D.S. 75 – D.O. 25.06.01, agrega artículo.
-resumen: ''
-palabras_clave: []
+resumen: "El ancho mínimo de cada tramo de vía de evacuación se determina por la carga de ocupación servida; reglas para piso de salida, convergencia de pisos y varias salidas. Las escaleras se rigen por el 4.2.10."
+palabras_clave: ["ancho de vía de evacuación", "piso de salida", "carga de ocupación", "salidas", "ancho mínimo", "evacuación", "pasillos"]
 relaciones:
   cita: [oguc-4.2.10]
   cita_externa: []

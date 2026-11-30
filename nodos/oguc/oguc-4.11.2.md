@@ -8,8 +8,8 @@ vigencia: vigente
 version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '361'
 modificaciones: []
-resumen: ''
-palabras_clave: []
+resumen: "En edificios de estacionamiento, las secciones de centro de reparación automotor o estación de servicio deben estar separadas del resto o rodeadas de muros cortafuego."
+palabras_clave: ["taller mecánico", "estación de servicio", "bencinera", "muro cortafuego", "edificio de estacionamiento", "reparación automotor"]
 relaciones:
   cita: []
   cita_externa: []

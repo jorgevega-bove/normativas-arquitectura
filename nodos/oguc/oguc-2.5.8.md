@@ -9,8 +9,8 @@ version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '183'
 modificaciones:
 - Modificado por D.S. 75 – D.O. 25.06.01, reemplaza artículo.
-resumen: ''
-palabras_clave: []
+resumen: "Si el IPT no lo prohíbe, en antejardines se pueden consultar caseta de portería, pérgola u otras similares y estacionamientos de visitas hasta en un tercio del frente."
+palabras_clave: ["antejardín", "caseta de portería", "pérgola", "estacionamiento de visitas", "construcciones en antejardín", "frente del predio", "conserjería"]
 relaciones:
   cita: []
   cita_externa: []

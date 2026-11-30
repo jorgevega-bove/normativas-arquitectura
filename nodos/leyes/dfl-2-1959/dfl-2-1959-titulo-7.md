@@ -6,8 +6,8 @@ titulo: "TITULO VII Disposiciones generales"
 padre: dfl-2-1959
 vigencia: vigente
 version: "BCN versión consolidada al 2020-02-24 (descargada 2026-11-30)"
-resumen: ""
-palabras_clave: []
+resumen: "Título de disposiciones generales: reajuste y plazos de créditos, impuesto a favor de la Corporación de la Vivienda, rol de las instituciones de previsión, seguros, sorteos, bonificación y subvención de dividendos (arts. 68 a 96)."
+palabras_clave: ["disposiciones generales", "reajuste", "crédito hipotecario", "instituciones de previsión", "bonificación dividendos", "subvención", "seguro incendio"]
 relaciones:
   cita: []
   cita_externa: []

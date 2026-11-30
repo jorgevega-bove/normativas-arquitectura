@@ -6,8 +6,8 @@ titulo: "Artículo 8 transitorio"
 padre: dfl-2-1959-transitorios
 vigencia: vigente
 version: "BCN versión consolidada al 2020-02-24 (descargada 2026-11-30)"
-resumen: ""
-palabras_clave: []
+resumen: "Los consejeros representantes del Instituto de Ingenieros y de los Colegios Profesionales continúan en funciones hasta el término de su mandato."
+palabras_clave: ["consejeros", "colegios profesionales", "Instituto de Ingenieros", "mandato", "transitorio"]
 relaciones:
   cita: []
   cita_externa: ["DFL 285, art. 27"]

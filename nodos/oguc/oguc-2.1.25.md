@@ -11,8 +11,8 @@ modificaciones:
 - Modificado por número 2. del D.S. 1 – D.O. 12.12.13, agrega texto; D.S. 1 de 2013 derogado por D.S. 33 – D.O. 08.04.14.
 - Modificado por D.S. 10 - D.O. 23.05.09, sustituye inciso 4°.
 - Modificado por D.S. 29 – D.O. 14.02.26, agrega inciso final.
-resumen: ''
-palabras_clave: []
+resumen: "El uso Residencial incluye vivienda, hogares de acogida y hospedaje sin servicios comerciales; en zonas no residenciales se admiten viviendas complementarias hasta 5% del predio. Admite siempre ELEAM, jardines infantiles y salas cuna."
+palabras_clave: ["uso residencial", "vivienda", "hospedaje", "hotel", "hostal", "hogar de acogida", "ELEAM", "adulto mayor", "vivienda complementaria 5%", "jardín infantil"]
 relaciones:
   cita: [oguc-2.1.36]
   cita_externa: []

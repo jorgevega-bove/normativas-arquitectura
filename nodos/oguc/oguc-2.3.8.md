@@ -8,8 +8,8 @@ vigencia: vigente
 version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '172'
 modificaciones: []
-resumen: ''
-palabras_clave: []
+resumen: "Las Seremi definen los proyectos viales que ejecuta el SERVIU (trazado, perfiles, pistas, cruces); municipios y particulares pueden definirlos para sus vías con aprobación del SERVIU."
+palabras_clave: ["SERVIU", "proyecto vial", "Seremi", "trazado", "perfil geométrico", "pistas", "enlaces", "aprobación de vías", "municipio", "particulares"]
 relaciones:
   cita: []
   cita_externa: []

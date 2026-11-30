@@ -9,8 +9,8 @@ version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '226'
 modificaciones:
 - Modificado por D.S. 75 – D.O. 25.06.01, reemplaza vocablo.
-resumen: ''
-palabras_clave: []
+resumen: "Ordena de menor a mayor calidad los pavimentos de veredas en urbanizaciones de viviendas sociales y cooperativas: asfalto en frío, pastelones, articulados, asfalto en caliente y hormigón o baldosas."
+palabras_clave: ["pavimento de veredas", "acera", "viviendas sociales", "cooperativas de viviendas", "pastelones", "baldosas", "articulados", "calidad de pavimentos"]
 relaciones:
   cita: []
   cita_externa: []

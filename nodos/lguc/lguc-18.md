@@ -18,8 +18,8 @@ modificaciones:
 - Inciso modificado por el que aparece en el texto, por letra e) del número 2) del artículo segundo de la Ley N°20.703 – D.O. 05.11.13.; reemplaza frase, artículo segundo número1) de la Ley N°21.442 - D.O. 13.04.21.
 - Artículo reemplazado por el número 5) del artículo único de la Ley Nº19.472 – D.O. 16.09.96 y sustituido inciso séptimo por el que aparece en el texto por la letra b) del número 2 del artículo único de la Ley Nº20.016 – D.O. 27.05.05.
 - Inciso nuevo por el que aparece en el texto, por la letra b) del número 2) del artículo único de la Ley Nº20.016 – D.O. 27.05.05.
-resumen: ''
-palabras_clave: []
+resumen: "Responsabilidad por fallas o defectos de construcción: primer vendedor, arquitecto, calculista, mecánico de suelos, especialistas, constructor e ITO. Acciones prescriben en 10 años (estructura), 5 (instalaciones) y 3 (terminaciones)."
+palabras_clave: ["responsabilidad civil", "fallas de construcción", "vicios", "ley del mono", "primer vendedor", "ITO", "prescripción", "garantía", "10 años", "defectos"]
 relaciones:
   cita:
   - lguc-143

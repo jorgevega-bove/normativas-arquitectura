@@ -12,8 +12,8 @@ modificaciones:
 - Inciso agregado por el número 16) del artículo único de la Ley Nº 19.472 - D.O. 16.09.96; por la letra a) del número 1) del artículo único de la Ley N°20.389 – D.O. 24.10.09. y por número 8) del artículo segundo de la Ley N°20.703 – D.O. 05.11.13.
 - Inciso intercalado por el que aparece en el texto, por la letra b) del número 1) del artículo único de la Ley N°20.389 – D.O. 24.10.09.; reemplaza frase, artículo segundo número 3) Ley N°21.442 – D.O. 13.04.22
 - Inciso agregado por el número 16) del artículo único de la Ley N°19.472 – D.O. 16.09.96; inciso 4° pasó a ser inciso 5° como aparece en el texto, por la letra b) del número 1) del artículo único de la Ley N°20.389 – D.O. 24.10.09.
-resumen: ''
-palabras_clave: []
+resumen: "La DOM fiscaliza obras de edificación y urbanización y su destino; funcionarios, revisores independientes y Bomberos tienen acceso a las obras, y Bomberos inspeccionan seguridad contra incendio también tras la recepción."
+palabras_clave: ["fiscalización", "inspección de obras", "DOM", "Bomberos", "revisor independiente", "libro de obras", "seguridad contra incendio", "plan de emergencia"]
 relaciones:
   cita:
   - lguc-116-bis

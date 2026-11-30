@@ -10,8 +10,8 @@ pagina_pdf: '180'
 modificaciones:
 - Modificado por D.S. 75 – D.O. 25.06.01; por D.S. 217 – D.O. 20.02.02, reemplaza artículo.
 - Modificado por D.S. 25 – D.O. 21.11.12, agrega inciso 2°.
-resumen: ''
-palabras_clave: []
+resumen: "Los accesos vehiculares frente a vías expresas solo por calle de servicio o si no hay vía menor; en predios con frente a varias vías pueden ir por la de menor categoría."
+palabras_clave: ["acceso vehicular", "vía expresa", "calle de servicio", "vía de menor categoría", "predio con dos frentes", "salida de vehículos", "predio esquina"]
 relaciones:
   cita: []
   cita_externa: []

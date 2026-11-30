@@ -8,8 +8,8 @@ vigencia: vigente
 version: LGUC MINVU act. 21-10-2026 (incorpora Ley 21.826, D.O. 24.06.2026)
 pagina_pdf: 64
 modificaciones: []
-resumen: ''
-palabras_clave: []
+resumen: "Para evitar el deterioro de barrios, la municipalidad puede fijar plazos de reparación, ordenar cierros de sitios eriazos (mín. 6 meses), exigir conexión a redes y demoler construcciones en ruina o ilegales, con multa."
+palabras_clave: ["deterioro urbano", "cierro de sitio eriazo", "construcción en ruina", "demolición", "conexión a alcantarillado", "multa", "construcción ilegal"]
 relaciones:
   cita: []
   cita_externa: []

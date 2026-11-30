@@ -9,7 +9,7 @@ version: LGUC MINVU act. 21-10-2026 (incorpora Ley 21.826, D.O. 24.06.2026)
 pagina_pdf: 39
 modificaciones:
 - Artículo derogado por el número 3) del Artículo 2° de la Ley N°21.074 – D.O. 15.02.18.
-resumen: ''
+resumen: "Derogado."
 palabras_clave: []
 relaciones:
   cita: []

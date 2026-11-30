@@ -10,8 +10,8 @@ vigencia: vigente
 version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '25'
 modificaciones: []
-resumen: ''
-palabras_clave: []
+resumen: "Todo elemento resistente de una construcción, como cimientos, muros soportantes, suelos, pilares, techumbres, torres y análogos."
+palabras_clave: ["elemento estructural", "estructura", "muro soportante", "cimientos", "pilar", "techumbre", "obra no estructural"]
 relaciones:
   cita: []
   cita_externa: []

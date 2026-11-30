@@ -17,8 +17,8 @@ modificaciones:
 - Modificado por D.S. 22 - D.O. 16.04.24, agrega numeral 10.
 - Modificado por D.S. 10 - D.O. 23.02.26, agrega numeral 11. (vigente desde 25.04.2026.)
 - Modificado por D.S. 13 - D.O. 28.02.22, agrega nuevo inciso final.
-resumen: ''
-palabras_clave: []
+resumen: "Lista las obras que no requieren permiso: no estructurales interiores o de fachada, cierros, mantención, piscinas a más de 1,5 m del deslinde, antenas, paneles solares, jardinería; algunas exigen archivar expediente."
+palabras_clave: ["obras sin permiso", "exención de permiso", "piscina", "cierro", "muro divisorio", "paneles solares", "antena", "obra no estructural"]
 relaciones:
   cita: [oguc-1.4.9, oguc-2.6.3, oguc-3.2.11, oguc-2.1.30]
   cita_externa: []

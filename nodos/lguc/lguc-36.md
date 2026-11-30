@@ -11,8 +11,8 @@ modificaciones:
 - Artículo 5 número 16 letra a) de la Ley N°21.807 – D.O. 16.02.26, intercala expresión.
 - Artículo 5 número 16 letra b) de la Ley N°21.807 -D.O. 16.02.26, intercala expresión.
 - Artículo reemplazado por el número 6. del Artículo primero de la Ley N°21.078 – D.O. 15.02.18.
-resumen: ''
-palabras_clave: []
+resumen: "La SEREMI de Vivienda elabora el anteproyecto de plan intercomunal o metropolitano con imagen objetivo, informe ambiental y consulta pública; las municipalidades opinan en 30 días (silencio es aprobación) y luego va al gobierno regional."
+palabras_clave: ["tramitación PRI", "anteproyecto", "SEREMI", "consejo regional", "evaluación ambiental estratégica", "EAE", "consulta municipal", "30 días"]
 relaciones:
   cita:
   - lguc-28-octies

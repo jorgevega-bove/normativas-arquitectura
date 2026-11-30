@@ -9,8 +9,8 @@ version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '294'
 modificaciones:
 - Modificado por D.S. 75 – D.O. 25.06.01, agrega artículo.
-resumen: ''
-palabras_clave: []
+resumen: "Todas las vías de evacuación y sus accesos deben señalizarse con gráfica adecuada que facilite llegar al exterior sin confusión en emergencias."
+palabras_clave: ["señalización", "señalética", "vías de evacuación", "salida de emergencia", "gráfica", "emergencia"]
 relaciones:
   cita: []
   cita_externa: []

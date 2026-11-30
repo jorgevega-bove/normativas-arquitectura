@@ -8,8 +8,8 @@ vigencia: vigente
 version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: 74-75
 modificaciones: []
-resumen: ''
-palabras_clave: []
+resumen: "Antecedentes que acompañan la declaración jurada de inicio según el caso; para piscinas a 1,5 m del deslinde: dominio, planos con medianería, especificaciones y presupuesto. Más cálculo de derechos, IMIV y, en ciertos casos, informe SEREMI y SAG."
+palabras_clave: ["antecedentes", "piscina", "declaración de dominio", "presupuesto", "planos", "SAG", "derechos municipales", "IMIV", "artículo 55 LGUC"]
 relaciones:
   cita: [oguc-1.6.3, oguc-5.1.4, oguc-5.1.6, oguc-7.2.3, lguc-170, lguc-55]
   cita_externa: []

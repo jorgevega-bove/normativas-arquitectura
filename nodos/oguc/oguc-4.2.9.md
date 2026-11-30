@@ -10,8 +10,8 @@ pagina_pdf: 288-289
 modificaciones:
 - Modificado por D.S. 217 – D.O. 20.02.02, intercala inciso 2º.
 - Modificado por D.S. 75 – D.O. 25.06.01, agrega nuevo artículo.
-resumen: ''
-palabras_clave: []
+resumen: "Patios, plazoletas, atrios y otras áreas externas ocupables deben tener vías de evacuación; su carga de ocupación la fija el arquitecto y se suma a la de la edificación si la salida pasa por ella."
+palabras_clave: ["áreas externas", "patio", "atrio", "plazoleta", "carga de ocupación", "evacuación", "arquitecto"]
 relaciones:
   cita: []
   cita_externa: []

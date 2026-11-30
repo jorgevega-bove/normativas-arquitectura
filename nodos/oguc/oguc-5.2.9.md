@@ -10,8 +10,8 @@ pagina_pdf: '427'
 modificaciones:
 - Modificado por D.S. 75 – D.O. 25.06.01, por D.S. 50 – D.O. 04.03.16, reemplaza artículo.
 - Modificado por D.S. 37 – D.O. 21.03.16, agrega inciso.
-resumen: ''
-palabras_clave: []
+resumen: "Después de la recepción definitiva la DOM puede fiscalizar en cualquier momento seguridad, conservación, accesibilidad universal y la mantención y certificación de ascensores y escaleras mecánicas."
+palabras_clave: ["fiscalización posterior", "mantención de ascensores", "accesibilidad universal", "certificación de ascensores", "seguridad", "conservación de edificios"]
 relaciones:
   cita: [oguc-5.9.5, lguc-159-bis]
   cita_externa: []

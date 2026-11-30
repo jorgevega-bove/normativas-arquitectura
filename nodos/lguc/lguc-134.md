@@ -13,8 +13,8 @@ modificaciones:
 - Inciso agregado por el número 2) del artículo único de la Ley Nº 19.057 - D.O. 03.05.91.
 - Inciso agregado por b) del número 5) del Artículo Primero de la Ley N°20.958 – D.O. 15.10.16.
 - Inciso agregado por el número 4) del Artículo Tercero de la Ley N°21.558 – D.O. 25.04.23.
-resumen: ''
-palabras_clave: []
+resumen: "Para urbanizar un terreno el propietario ejecuta a su costa pavimentos, plantaciones, instalaciones sanitarias y energéticas, aguas lluvias y obras de defensa; la OGUC fija estándares de obras fuera del predio y casos de urbanizaciones especiales."
+palabras_clave: ["urbanización", "obras de urbanización", "pavimento", "áreas verdes", "redes sanitarias", "aguas lluvias", "inserción urbana", "loteo", "costo del propietario"]
 relaciones:
   cita:
   - lguc-55

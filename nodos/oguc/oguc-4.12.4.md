@@ -8,8 +8,8 @@ vigencia: vigente
 version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '363'
 modificaciones: []
-resumen: ''
-palabras_clave: []
+resumen: "Establos y caballerizas: muros y suelos lavables no absorbentes, lavado y desagües, comederos impermeables, depósitos de guano cerrados y espacios libres para luz y ventilación del 50% del área edificada."
+palabras_clave: ["caballeriza", "establo", "guano", "higiene", "comederos", "desagües", "ventilación", "50% área edificada", "revestimientos lavables"]
 relaciones:
   cita: []
   cita_externa: []

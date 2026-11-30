@@ -8,8 +8,8 @@ vigencia: vigente
 version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '130'
 modificaciones: []
-resumen: ''
-palabras_clave: []
+resumen: "El tipo de uso Equipamiento comprende las construcciones que prestan servicios para complementar las actividades residenciales y productivas, con sus actividades anexas."
+palabras_clave: ["equipamiento", "servicios", "tipo de uso", "uso de suelo", "comercio", "complemento residencial"]
 relaciones:
   cita: []
   cita_externa: []

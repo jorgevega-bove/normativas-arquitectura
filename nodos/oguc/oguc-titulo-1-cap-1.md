@@ -10,8 +10,8 @@ version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: 17-44
 modificaciones:
 - Modificado por D.S. 14 – D.O, 22.02.18, modifica denominación.
-resumen: ''
-palabras_clave: []
+resumen: "Normas de competencia, definiciones y plazos de la OGUC (arts. 1.1.1 a 1.1.7)."
+palabras_clave: ["competencia", "definiciones", "glosario", "plazos", "días hábiles", "DOM", "SEREMI"]
 hijos: [oguc-1.1.1, oguc-1.1.2, oguc-1.1.3, oguc-1.1.4, oguc-1.1.5, oguc-1.1.6, oguc-1.1.7]
 ---
 

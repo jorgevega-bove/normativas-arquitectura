@@ -10,8 +10,8 @@ version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: 367-375
 modificaciones:
 - Modificado por D.S. 270 – D.O. 06.03.04, reemplaza capítulo.
-resumen: ''
-palabras_clave: []
+resumen: "Terminales de locomoción colectiva urbana: terminales de vehículos y depósitos, terminales externos y estaciones de intercambio modal (arts. 4.13.1 a 4.13.12)."
+palabras_clave: ["terminales de buses", "locomoción colectiva", "depósitos de vehículos", "intercambio modal", "transporte público", "paraderos"]
 hijos: [oguc-4.13.1, oguc-4.13.2, oguc-4.13.3, oguc-4.13.4, oguc-4.13.5, oguc-4.13.6, oguc-4.13.7, oguc-4.13.8, oguc-4.13.9, oguc-4.13.10, oguc-4.13.11, oguc-4.13.12]
 ---
 

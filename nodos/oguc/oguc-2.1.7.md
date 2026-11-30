@@ -14,8 +14,8 @@ modificaciones:
 - Modifica por D.S. 9 – D.O. 13.04.11, modifica frase.
 - Modificado por D.S. 29 – D.O. 14.02.26, agrega las letras j); k); y l),
 - Modificado por D.S. 112 - D.O. 05.01.93; por D.S. 101 - D.O. 22.12.93; por D.S. 10 - D.O. 23.05.09; D.S. 29 – D.O. 14.02.26; agrega frase.
-resumen: ''
-palabras_clave: []
+resumen: "Define el alcance del Plan Regulador Intercomunal (área metropolitana sobre 500.000 hab.) y su competencia: límite, vialidad expresa y troncal, densidades, áreas verdes, riesgo y usos de suelo rural (art. 55 LGUC)."
+palabras_clave: ["PRI", "plan regulador intercomunal", "plan regulador metropolitano", "PRMS", "área metropolitana", "vías expresas", "densidad", "límite urbano", "área rural", "zonas no edificables"]
 relaciones:
   cita: [ley-19175-104-bis, oguc-2.3.1, lguc-59, oguc-2.1.17, oguc-2.1.18, lguc-183, lguc-55]
   cita_externa: []

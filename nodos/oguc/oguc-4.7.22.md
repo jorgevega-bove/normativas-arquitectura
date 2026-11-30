@@ -8,8 +8,8 @@ vigencia: vigente
 version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: 345-346
 modificaciones: []
-resumen: ''
-palabras_clave: []
+resumen: "Asientos en salas de más de 500 personas: pasillos de platea de 1,20 m crecientes, 0,90 m entre respaldos, máximo 18 asientos por fila entre pasillos, altura 2,50 m, distancia mínima al muro de boca de 6 o 5 m, pantalla a 10 m."
+palabras_clave: ["butacas", "asientos", "platea", "pasillos", "distancia entre filas", "sala de cine", "fila de asientos", "visibilidad"]
 relaciones:
   cita: []
   cita_externa: []

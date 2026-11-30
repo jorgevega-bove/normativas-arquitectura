@@ -14,8 +14,8 @@ hijos:
 - lguc-17
 - lguc-18
 - lguc-19
-resumen: ''
-palabras_clave: []
+resumen: "Profesionales: artículos 16 a 19 de la LGUC."
+palabras_clave: ["profesionales", "arquitecto", "constructor", "ingeniero", "responsabilidad", "propietario primer vendedor", "calidad de la construcción"]
 relaciones: {}
 ---
 

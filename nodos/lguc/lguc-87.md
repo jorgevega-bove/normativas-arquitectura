@@ -9,8 +9,8 @@ version: LGUC MINVU act. 21-10-2026 (incorpora Ley 21.826, D.O. 24.06.2026)
 pagina_pdf: 67
 modificaciones:
 - Artículo 5 número 33 de la Ley N°21.807- D.O. 16.02.26, reemplaza inciso primero.
-resumen: ''
-palabras_clave: []
+resumen: "Regula la regeneración de barrios y conjuntos de vivienda de interés público con alto déficit habitacional o deterioro, mediante un Plan Maestro de Regeneración de obras y gestión social."
+palabras_clave: ["regeneración urbana", "plan maestro de regeneración", "barrios deteriorados", "conjuntos habitacionales", "déficit habitacional", "vivienda de interés público"]
 relaciones:
   cita: []
   cita_externa: []

@@ -10,8 +10,8 @@ pagina_pdf: 164
 origen: Disposiciones de la Ley N°20.772, D.O. 05.09.2014. Modifica Ley N°20.671, con objeto de suprimir el Límite Máximo para Regularizar Ampliaciones en Viviendas Sociales, siempre que la superficie edificada total, no exceda de noventa metros cuadrados.
 articulo_origen: Artículo 2
 modificaciones: []
-resumen: ''
-palabras_clave: []
+resumen: "Modificaciones de la Ley 20.772 a la LGUC: agrega un inciso final al artículo 133 y reemplaza el artículo 166."
+palabras_clave: ["Ley 20.772", "artículo 133", "artículo 166", "modificación LGUC", "vivienda social"]
 relaciones:
   cita: []
   cita_externa: []

@@ -9,8 +9,8 @@ version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '349'
 modificaciones:
 - Modificado por D.S. 40 – D.O. 20.06.95, por D.S. 50 – D.O. 04.03.16, reemplaza inciso.
-resumen: ''
-palabras_clave: []
+resumen: "Establecimientos deportivos y recreativos cumplen las condiciones generales de diseño, seguridad y habitabilidad; en graderías incluyen espacios libres de 1,20 x 0,90 m para sillas de ruedas según el art. 4.7.3."
+palabras_clave: ["estadio", "gimnasio", "graderías", "silla de ruedas", "instalación deportiva", "discapacidad", "recintos deportivos"]
 relaciones:
   cita: [oguc-4.7.3]
   cita_externa: []

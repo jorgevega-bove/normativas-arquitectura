@@ -9,8 +9,8 @@ version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '290'
 modificaciones:
 - Modificado por D.S. 75 – D.O. 25.06.01; por D.S. 217 – D.O. 20.02.02, reemplaza inciso 2º.
-resumen: ''
-palabras_clave: []
+resumen: "Las escaleras interiores de evacuación terminan en el piso de salida en un vestíbulo o pasillo de al menos 1,80 m de ancho hasta el exterior; distancia máxima 20 m (40 m con riesgo de incendio muy reducido)."
+palabras_clave: ["escalera", "piso de salida", "vestíbulo", "1,80 m", "20 m", "evacuación", "carga combustible", "hall"]
 relaciones:
   cita: []
   cita_externa: [NCh 1916]

@@ -8,8 +8,8 @@ vigencia: vigente
 version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '334'
 modificaciones: []
-resumen: ''
-palabras_clave: []
+resumen: "Puertas de salida al exterior de locales escolares y hogares: suma de anchos igual a la de circulaciones y escaleras, vano mínimo 1,40 m, abatir hacia fuera. Hogares de hasta 100 alumnos: puerta de escape de 0,90 m."
+palabras_clave: ["puertas de salida", "evacuación", "ancho de puerta", "colegio", "hogar estudiantil", "cierro exterior", "puerta de escape", "abatimiento"]
 relaciones:
   cita: []
   cita_externa: []

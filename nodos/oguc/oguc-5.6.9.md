@@ -8,8 +8,8 @@ vigencia: vigente
 version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: 445-446
 modificaciones: []
-resumen: ''
-palabras_clave: []
+resumen: "Entramados horizontales de madera: peso propio máximo 50 kgf/m2, viguetas a 0,50 m y cadenetas a 1,40 m, escuadrías mínimas según especie y luz y sobrecarga máxima de 150 kgf/m2 con refuerzos hasta 300."
+palabras_clave: ["entramado horizontal", "viguetas", "escuadrías", "luz", "cadenetas", "sobrecarga", "madera", "envigado de piso"]
 relaciones:
   cita: []
   cita_externa: []

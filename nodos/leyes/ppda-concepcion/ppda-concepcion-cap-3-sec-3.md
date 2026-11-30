@@ -13,8 +13,8 @@ hijos:
 - ppda-concepcion-cap-3-sec-3-2
 - ppda-concepcion-cap-3-sec-3-3
 - ppda-concepcion-cap-3-sec-3-4
-resumen: ''
-palabras_clave: []
+resumen: "Mejoramiento térmico de las viviendas: subsidios de reacondicionamiento de viviendas existentes, eficiencia térmica de viviendas nuevas, proyectos inmobiliarios y fiscalización y capacitación."
+palabras_clave: ["mejoramiento térmico", "aislación térmica", "viviendas existentes", "viviendas nuevas", "reacondicionamiento térmico", "subsidios"]
 relaciones: {}
 ---
 

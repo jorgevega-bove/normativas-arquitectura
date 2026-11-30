@@ -8,8 +8,8 @@ vigencia: vigente
 version: LGUC MINVU act. 21-10-2026 (incorpora Ley 21.826, D.O. 24.06.2026)
 pagina_pdf: 63
 modificaciones: []
-resumen: ''
-palabras_clave: []
+resumen: "Las zonas de construcción obligatoria se aprueban por decreto supremo del MINVU a propuesta de la municipalidad, y el decreto puede incluir los incentivos del art. 74."
+palabras_clave: ["zona de construcción obligatoria", "decreto supremo", "propuesta municipal", "incentivos", "MINVU"]
 relaciones:
   cita: []
   cita_externa: []

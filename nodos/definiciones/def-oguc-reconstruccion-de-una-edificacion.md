@@ -11,8 +11,8 @@ version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '37'
 modificaciones:
 - Modificado por D.S. 75 – D.O. 25.06.01; por D.S. 13 – D.O. 28.02.22, modifica vocablo y definición.
-resumen: ''
-palabras_clave: []
+resumen: "Obras para volver a construir o reproducir total o parcialmente una edificación con permiso y recepción definitiva (o anterior a la ley 4.563), retomando formalmente sus características originales."
+palabras_clave: ["reconstrucción", "reedificación", "siniestro", "incendio", "terremoto", "reponer edificio", "réplica"]
 relaciones:
   cita: []
   cita_externa: []

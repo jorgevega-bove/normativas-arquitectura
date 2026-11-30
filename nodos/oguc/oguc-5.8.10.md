@@ -8,8 +8,8 @@ vigencia: vigente
 version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: 465-466
 modificaciones: []
-resumen: ''
-palabras_clave: []
+resumen: "La DOM puede exigir cerrar los andamios con entablados o arpilleras, primer piso machihembrado, iluminación artificial, y fijar plazo de retiro de andamios si se paraliza la obra."
+palabras_clave: ["andamio", "arpillera", "malla", "entablado", "iluminación", "paralización de obra", "retiro", "DOM", "polvo"]
 relaciones:
   cita: []
   cita_externa: []

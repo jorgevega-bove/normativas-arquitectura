@@ -8,8 +8,8 @@ vigencia: vigente
 version: LGUC MINVU act. 21-10-2026 (incorpora Ley 21.826, D.O. 24.06.2026)
 pagina_pdf: 55
 modificaciones: []
-resumen: ''
-palabras_clave: []
+resumen: "Las patentes municipales deben ser concordantes con el uso de suelo y requieren informe favorable de la DOM; las que lo vulneren caducan automáticamente y el funcionario que las otorgó puede ser destituido."
+palabras_clave: ["patente municipal", "patente comercial", "uso de suelo", "informe DOM", "caducidad", "destitución"]
 relaciones:
   cita: []
   cita_externa: []

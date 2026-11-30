@@ -9,8 +9,8 @@ version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '354'
 modificaciones:
 - Modificado por D.S. 75 – D.O. 25.06.01, reemplaza artículo.
-resumen: ''
-palabras_clave: []
+resumen: "Si las habitaciones no tienen baño propio: lavamanos en cada una, un baño con tina o ducha por cada 4 habitaciones o 5 personas y un inodoro por cada 5 habitaciones, uno por piso."
+palabras_clave: ["hotel", "baño compartido", "residencial", "hostal", "inodoro", "ducha", "lavamanos", "habitaciones sin baño"]
 relaciones:
   cita: []
   cita_externa: []

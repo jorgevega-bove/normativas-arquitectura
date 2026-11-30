@@ -10,8 +10,8 @@ pagina_pdf: 32
 modificaciones:
 - Artículo 5 número 9 letra a) de la Ley N°21.807 – D.O. 16.02.26, reemplaza frase.
 - Artículo agregado por el número 4. del Artículo primero de la Ley N°21.078 – D.O. 15.02.18; Artículo 5 número 9 letra b) de la Ley N°21.807 – D.O. 16.02.26, reemplaza inciso final.
-resumen: ''
-palabras_clave: []
+resumen: "Los actos que aprueban o modifican un instrumento de planificación se publican en sitio web, diario y Diario Oficial, con aviso al SII en 5 días. Planos y ordenanza se archivan en el CBR y deben quedar públicos con resumen ejecutivo."
+palabras_clave: ["publicación", "Diario Oficial", "transparencia", "archivo en el conservador", "texto refundido", "ordenanza", "SII", "acceso a la información"]
 relaciones:
   cita:
   - lguc-7

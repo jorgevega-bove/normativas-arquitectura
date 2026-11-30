@@ -11,8 +11,8 @@ modificaciones: []
 hijos:
 - ppda-concepcion-1
 - ppda-concepcion-2
-resumen: ''
-palabras_clave: []
+resumen: "Capítulo de introducción y antecedentes generales del Plan; contiene los artículos 1 y 2."
+palabras_clave: ["introducción", "antecedentes", "PPDA Concepción", "objetivos"]
 relaciones: {}
 ---
 

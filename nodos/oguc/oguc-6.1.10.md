@@ -9,8 +9,8 @@ version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '488'
 modificaciones:
 - Modificado por D.S. 157 – D.O. 17.10.02, agrega nuevo artículo.
-resumen: ''
-palabras_clave: []
+resumen: "Las viviendas unifamiliares de conjuntos del art. 6.1.8 o de loteos con construcción simultánea en extensión cumplen entre sí las distancias del art. 4.1.15, sin aplicar el art. 2.6.3."
+palabras_clave: ["distanciamiento", "vivienda unifamiliar", "conjunto de viviendas económicas", "loteo DFL 2", "rasante", "distancias mínimas"]
 relaciones:
   cita: [oguc-6.1.8, oguc-6.2.5, oguc-4.1.15, oguc-2.6.3]
   cita_externa: []

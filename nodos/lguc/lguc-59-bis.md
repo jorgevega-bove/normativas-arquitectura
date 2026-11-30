@@ -9,8 +9,8 @@ version: LGUC MINVU act. 21-10-2026 (incorpora Ley 21.826, D.O. 24.06.2026)
 pagina_pdf: 55
 modificaciones:
 - Artículo incorporado por el número 6) del Artículo 1°. - de la Ley N°20.791 – D.O. 29.10.14.
-resumen: ''
-palabras_clave: []
+resumen: "Mientras no se expropie la parte afecta a utilidad pública, no puede aumentarse el volumen existente; se permite reconstruir tras fuerza mayor y una vivienda de hasta dos pisos en lotes sin construcciones; excepciones por el art. 121."
+palabras_clave: ["terreno afecto a utilidad pública", "congelamiento", "ampliación", "reconstrucción", "vivienda de dos pisos", "art. 121", "faja afecta", "expropiación pendiente"]
 relaciones:
   cita:
   - lguc-62

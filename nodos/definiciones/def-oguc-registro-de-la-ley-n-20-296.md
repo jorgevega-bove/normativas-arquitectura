@@ -11,8 +11,8 @@ version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '37'
 modificaciones:
 - Modificado por D.S. 37 – D.O. 21.03.16, agrega definición.
-resumen: ''
-palabras_clave: []
+resumen: "Registro Nacional de Instaladores, Mantenedores y Certificadores de Ascensores, montacargas y escaleras o rampas mecánicas creado por la Ley 20.296."
+palabras_clave: ["registro de ascensores", "ley 20.296", "instalador de ascensores", "mantenedor", "certificador", "escalera mecánica"]
 relaciones:
   cita: []
   cita_externa: []

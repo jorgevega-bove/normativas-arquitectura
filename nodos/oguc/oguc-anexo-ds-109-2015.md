@@ -8,8 +8,8 @@ vigencia: vigente
 version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: 559-560
 modificaciones: []
-resumen: ''
-palabras_clave: []
+resumen: "Transitorio del D.S. 109/2015: si el plan regulador no fija dotación, edificios con carga de ocupación sobre 50 personas deben tener 1 estacionamiento de bicicletas por cada 2 de autos, con canjes por autos."
+palabras_clave: ["estacionamiento de bicicletas", "bicicletero", "ciclovía", "carga de ocupación", "50 personas", "estacionamientos", "art. 2.4.1 bis", "DS 109 2015"]
 relaciones:
   cita: [oguc-2.4.1-bis, ley-18290-2]
   cita_externa: []

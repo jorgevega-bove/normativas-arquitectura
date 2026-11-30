@@ -6,8 +6,8 @@ titulo: "Artículos transitorios"
 padre: dfl-2-1959
 vigencia: vigente
 version: "BCN versión consolidada al 2020-02-24 (descargada 2026-11-30)"
-resumen: ""
-palabras_clave: []
+resumen: "Agrupa los 18 artículos transitorios del DFL 2/1959: recepción de obras anteriores, rebajas de deudas, régimen de la Ordenanza de Construcciones Económicas, traspaso de personal y contratos de las cajas de previsión."
+palabras_clave: ["transitorios", "disposiciones transitorias", "recepción anterior", "Ordenanza de Construcciones Económicas", "cajas de previsión", "personal"]
 relaciones:
   cita: []
   cita_externa: []

@@ -11,8 +11,8 @@ version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '22'
 modificaciones:
 - Modificado por D.S. 75 – D.O. 25.06.01, sustituye definición.
-resumen: ''
-palabras_clave: []
+resumen: "Ejecución de las obras de edificación o urbanización de un proyecto por partes que pueden recepcionarse independientemente."
+palabras_clave: ["construcción por partes", "recepción parcial", "etapas", "recepción por etapas", "recepción definitiva parcial"]
 relaciones:
   cita: []
   cita_externa: []

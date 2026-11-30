@@ -8,8 +8,8 @@ vigencia: vigente
 version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '380'
 modificaciones: []
-resumen: ''
-palabras_clave: []
+resumen: "Los pavimentos de locales donde se manipulen sustancias orgánicas deben ser impermeables y fácilmente lavables."
+palabras_clave: ["pavimento", "sustancias orgánicas", "impermeable", "lavable", "higiene", "industria", "pisos"]
 relaciones:
   cita: []
   cita_externa: []

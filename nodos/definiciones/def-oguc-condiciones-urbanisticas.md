@@ -11,8 +11,8 @@ version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '22'
 modificaciones:
 - Modificado por D.S. 259 – D.O. 16.03.04, agrega definición.
-resumen: ''
-palabras_clave: []
+resumen: "Exigencias técnicas aplicables a un predio o edificación sobre normas urbanísticas y condiciones de emplazamiento para usos y actividades de los IPT."
+palabras_clave: ["condiciones urbanísticas", "normas urbanísticas", "emplazamiento", "usos de suelo", "IPT", "plan regulador"]
 relaciones:
   cita: []
   cita_externa: []

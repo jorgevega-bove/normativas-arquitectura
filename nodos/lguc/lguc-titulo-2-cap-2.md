@@ -15,8 +15,8 @@ hijos:
 - lguc-titulo-2-cap-2-parrafo-2
 - lguc-titulo-2-cap-2-parrafo-3
 - lguc-titulo-2-cap-2-parrafo-4
-resumen: ''
-palabras_clave: []
+resumen: "Planificación urbana en particular: ámbitos de competencia y transparencia, y planificación nacional, intercomunal y comunal."
+palabras_clave: ["planificación urbana", "plan regulador", "planificación intercomunal", "planificación comunal", "transparencia", "competencias"]
 relaciones: {}
 ---
 

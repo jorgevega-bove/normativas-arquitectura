@@ -9,8 +9,8 @@ version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '410'
 modificaciones:
 - Modificado por D.S. 173 – D.O. 12.03.97; por D.S. 75 – D.O. 25.06.01; por D.S. 217 – D.O. 20.02.02, reemplaza inciso 2º-; por D.O. 19.03.02, rectifica D.S. 217
-resumen: ''
-palabras_clave: []
+resumen: "Si cambian la OGUC o el plan regulador entre el permiso y la recepción, el propietario puede acogerse a la nueva norma; o modificar el proyecto con la norma antigua si el aumento de superficie no supera 5%."
+palabras_clave: ["cambio de normativa", "norma vigente", "modificación con norma antigua", "aumento de superficie 5%", "plan regulador", "acogerse a nueva norma", "permiso aprobado"]
 relaciones:
   cita: []
   cita_externa: []

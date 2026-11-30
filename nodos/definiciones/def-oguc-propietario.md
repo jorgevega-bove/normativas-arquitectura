@@ -10,8 +10,8 @@ vigencia: vigente
 version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '36'
 modificaciones: []
-resumen: ''
-palabras_clave: []
+resumen: "Persona natural o jurídica que declara ante la DOM o el servicio público competente ser titular del dominio del predio de la actuación requerida."
+palabras_clave: ["propietario", "dueño", "titular del dominio", "mandante", "solicitante", "DOM"]
 relaciones:
   cita: []
   cita_externa: []

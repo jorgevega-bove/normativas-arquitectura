@@ -11,8 +11,8 @@ modificaciones:
 - Modificado por D.S. 217 – D.O. 20.02.02, sustituye inciso 1º.
 - Modificado por D.S. 217 – D.O. 20.02.02, sustituye expresiones.
 - Modificado por D.S. 75 – D.O. 25.06.01, agrega artículo.
-resumen: ''
-palabras_clave: []
+resumen: "Define la carga de ocupación con una tabla de m2 por persona según destino (vivienda, oficinas, comercio, educación, etc.), reglas para asientos fijos, usos mixtos o alternados y destinos no tabulados."
+palabras_clave: ["carga de ocupación", "aforo", "m2 por persona", "tabla de ocupación", "asientos fijos", "usos mixtos", "evacuación", "capacidad"]
 relaciones:
   cita: []
   cita_externa: []

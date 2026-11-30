@@ -14,8 +14,8 @@ hijos:
 - lguc-84
 - lguc-85
 - lguc-86
-resumen: ''
-palabras_clave: []
+resumen: "Expropiaciones: artículos 83 a 86."
+palabras_clave: ["expropiación", "utilidad pública", "afectación", "indemnización", "plan regulador", "terrenos afectados"]
 relaciones: {}
 ---
 

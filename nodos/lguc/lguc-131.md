@@ -8,8 +8,8 @@ vigencia: vigente
 version: LGUC MINVU act. 21-10-2026 (incorpora Ley 21.826, D.O. 24.06.2026)
 pagina_pdf: 107
 modificaciones: []
-resumen: ''
-palabras_clave: []
+resumen: "En conjuntos habitacionales con unidades repetidas (casas o pisos tipo) los derechos municipales se rebajan de 10% (3 a 5 unidades) hasta 50% (41 o más)."
+palabras_clave: ["unidades repetidas", "rebaja de derechos", "conjunto habitacional", "piso tipo", "descuento derechos municipales", "casas repetidas"]
 relaciones:
   cita: []
   cita_externa: []

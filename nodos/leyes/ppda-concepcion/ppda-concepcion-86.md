@@ -7,8 +7,8 @@ padre: ppda-concepcion-cap-8
 vigencia: vigente
 version: BCN, versión única 17-DIC-2019
 modificaciones: []
-resumen: ''
-palabras_clave: []
+resumen: "En 12 meses la SEREMI de Medio Ambiente, con Educación y Salud, fortalece la gestión ambiental local: curso e-learning para profesores SNCAE, capacitación de comités ambientales, material pedagógico, jóvenes líderes y difusión escolar."
+palabras_clave: ["SNCAE", "comités ambientales", "capacitación docente", "e-learning", "CPEIP", "educación ambiental", "colegios"]
 relaciones:
   cita: []
   cita_externa: []

@@ -9,8 +9,8 @@ version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: 217-218
 modificaciones:
 - Modificado por D.S. 112 - D.O. 05.01.93; por D.S. 4 - D.O. 07.03.94; por D.S. 75 - D.O. 25.06.01; por D.S. 99 - D.O. 06.09.08; por D.S. 14 – D.O. 22.02.18, reemplaza inciso.
-resumen: ''
-palabras_clave: []
+resumen: "Antecedentes para aprobar permiso de urbanización de terrenos afectos a utilidad pública y la división de predios afectos, según los numerales 2 y 3 del art. 2.2.4."
+palabras_clave: ["terrenos afectos a utilidad pública", "urbanización", "división de predio", "art. 2.2.4", "planos de urbanización", "DOM"]
 relaciones:
   cita: [oguc-2.2.4, oguc-3.1.4]
   cita_externa: []

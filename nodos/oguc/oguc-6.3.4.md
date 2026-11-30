@@ -9,8 +9,8 @@ version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '501'
 modificaciones:
 - Modificado por D.S. 284 – D.O. 20.12.06, agrega expresión.
-resumen: ''
-palabras_clave: []
+resumen: "La vivienda singular rural requiere agua potable (red o noria, pozo, vertiente) y alcantarillado (red o fosa séptica con pozo absorbente, letrina inicial); no se exige pavimentación ni electricidad."
+palabras_clave: ["vivienda rural", "noria", "pozo", "fosa séptica", "letrina sanitaria", "área rural", "vivienda singular", "sin pavimento"]
 relaciones:
   cita: []
   cita_externa: []

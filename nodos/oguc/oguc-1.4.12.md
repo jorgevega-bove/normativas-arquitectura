@@ -8,8 +8,8 @@ vigencia: vigente
 version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '63'
 modificaciones: []
-resumen: ''
-palabras_clave: []
+resumen: "Si en una reclamación la SEREMI estima ilegal o arbitrario el acto u omisión del DOM, debe solicitar sumario a la Contraloría General de la República."
+palabras_clave: ["reclamo", "SEREMI", "contraloría", "sumario", "DOM ilegal", "arbitrario", "artículo 12 LGUC", "artículo 118"]
 relaciones:
   cita: [lguc-12, lguc-118, lguc-15]
   cita_externa: []

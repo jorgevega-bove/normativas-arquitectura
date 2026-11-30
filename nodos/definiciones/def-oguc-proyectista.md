@@ -10,8 +10,8 @@ vigencia: vigente
 version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '36'
 modificaciones: []
-resumen: ''
-palabras_clave: []
+resumen: "Profesional competente a cargo de elaborar el proyecto de una obra sujeta a la LGUC."
+palabras_clave: ["proyectista", "arquitecto proyectista", "diseñador", "autor del proyecto", "responsable del proyecto"]
 relaciones:
   cita: []
   cita_externa: []

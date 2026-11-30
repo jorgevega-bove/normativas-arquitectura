@@ -10,8 +10,8 @@ version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: 509-516
 modificaciones:
 - Modificado por D.S. 56 – D.O. 10.07.19, agrega nuevo Capítulo 6 al Título 6.
-resumen: ''
-palabras_clave: []
+resumen: "Proyectos de viviendas integradas (arts. 6.6.1 a 6.6.8)."
+palabras_clave: ["viviendas integradas", "integración social", "vivienda social", "proyectos habitacionales", "subsidio"]
 hijos: [oguc-6.6.1, oguc-6.6.2, oguc-6.6.3, oguc-6.6.4, oguc-6.6.5, oguc-6.6.6, oguc-6.6.7, oguc-6.6.8]
 ---
 

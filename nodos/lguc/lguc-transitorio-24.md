@@ -10,8 +10,8 @@ pagina_pdf: 155
 origen: Disposición transitoria de la ley N°20.331, D.O. 12.02.2009.
 articulo_origen: Artículo único
 modificaciones: []
-resumen: ''
-palabras_clave: []
+resumen: "Renueva por un año las declaratorias de utilidad pública del transitorio de la Ley 19.939, prorrogables según el inciso cuarto del artículo 59."
+palabras_clave: ["declaratoria de utilidad pública", "renovación", "prórroga", "artículo 59", "Ley 20.331", "caducidad", "afectación"]
 relaciones:
   cita: []
   cita_externa:

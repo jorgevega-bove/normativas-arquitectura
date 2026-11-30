@@ -8,8 +8,8 @@ nombre: PROYECTOS DE INTERÉS PÚBLICO
 vigencia: vigente
 version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '541'
-resumen: ''
-palabras_clave: []
+resumen: "Proyectos de interés público: calificación y definición (arts. 7.5.1 y 7.5.2)."
+palabras_clave: ["proyecto de interés público", "vivienda de interés público", "calificación MINVU", "catástrofe", "reconstrucción"]
 hijos: [oguc-7.5.1, oguc-7.5.2]
 ---
 

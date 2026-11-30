@@ -11,8 +11,8 @@ modificaciones:
 - Modificado por D.S. 9 – D.O. 13.04.11, modifica frase.
 - Modificado por D.S. 112 - D.O. 05.01.93; por D.S. 10 - D.O. 23.05.09, reemplaza artículo; ver alcance N°25405 de C.G.R. en Anexo
 - Modificado por D.S. 68 – D.O. 02.10.2026, agrega inciso final.
-resumen: ''
-palabras_clave: []
+resumen: "Define las zonas no edificables y las áreas de riesgo en planes reguladores. Construir en área de riesgo exige un estudio fundado de especialista aprobado por el organismo competente; la DOM solo verifica su firma y requisitos formales."
+palabras_clave: ["zona no edificable", "área de riesgo", "estudio de riesgo", "desastres naturales", "inundación", "remoción en masa", "permiso de edificación", "mitigación"]
 relaciones:
   cita: [lguc-60]
   cita_externa: []

@@ -8,8 +8,8 @@ vigencia: vigente
 version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '354'
 modificaciones: []
-resumen: ''
-palabras_clave: []
+resumen: "Cocinas de establecimientos de hospedaje con ventilación natural o artificial eficaz, pavimento y zócalo impermeables hasta 1,40 m y muros y cielo lavables."
+palabras_clave: ["cocina", "ventilación", "zócalo impermeable", "hotel", "terminaciones lavables"]
 relaciones:
   cita: []
   cita_externa: []

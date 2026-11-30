@@ -9,8 +9,8 @@ version: LGUC MINVU act. 21-10-2026 (incorpora Ley 21.826, D.O. 24.06.2026)
 pagina_pdf: 69
 modificaciones:
 - Agrega nuevo capítulo por el número 6 del artículo tercero por la Ley N°21.450 – D.O. 27.05.2022.
-resumen: ''
-palabras_clave: []
+resumen: "Si fallece un beneficiario durante las obras de un plan maestro de regeneración, el SERVIU puede autorizar que continúen hasta la recepción definitiva aunque esté pendiente la posesión efectiva."
+palabras_clave: ["beneficiario fallecido", "posesión efectiva", "SERVIU", "continuidad de obras", "regeneración"]
 relaciones:
   cita: []
   cita_externa: []

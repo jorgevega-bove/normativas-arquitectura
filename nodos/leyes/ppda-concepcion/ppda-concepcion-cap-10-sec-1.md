@@ -15,8 +15,8 @@ hijos:
 - ppda-concepcion-96
 - ppda-concepcion-97
 - ppda-concepcion-98
-resumen: ''
-palabras_clave: []
+resumen: "Fiscalización y verificación del cumplimiento (artículos 93 a 98): rol de la SMA, informes de avance, indicadores de salud, supervisión del monitoreo y plataforma de información ciudadana."
+palabras_clave: ["fiscalización", "verificación", "SMA", "indicadores de salud", "monitoreo de calidad del aire", "plataforma de información"]
 relaciones: {}
 ---
 

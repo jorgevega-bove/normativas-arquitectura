@@ -9,8 +9,8 @@ version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '51'
 modificaciones:
 - Modificado por D.S. 75 – D.O. 25.06.01, agrega artículo.
-resumen: ''
-palabras_clave: []
+resumen: "Un profesional que no sea arquitecto, ingeniero civil ni constructor civil puede firmar un estudio como especialista si acredita al menos 2 años de experiencia, evaluada por el DOM."
+palabras_clave: ["profesional especialista", "estudios", "experiencia 2 años", "acreditación", "DOM"]
 relaciones:
   cita: []
   cita_externa: []

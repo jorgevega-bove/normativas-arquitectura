@@ -16,8 +16,8 @@ hijos:
 - lguc-165
 - lguc-166
 - lguc-167
-resumen: ''
-palabras_clave: []
+resumen: "Viviendas económicas: artículos 162 a 167 de la LGUC."
+palabras_clave: ["vivienda económica", "vivienda social", "regularización", "ampliaciones", "beneficios", "artículo 162", "artículo 166"]
 relaciones: {}
 ---
 

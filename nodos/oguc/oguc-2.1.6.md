@@ -9,8 +9,8 @@ version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: 90-92
 modificaciones:
 - Modificado por D.S. 57 – D.O. 06.04.23, reemplaza artículo incluido el epígrafe
-resumen: ''
-palabras_clave: []
+resumen: "Municipalidades, gobiernos regionales y servicios deben informar al Minvu, vía Seremi, los hitos del proceso de elaboración y aprobación de planes (inicio, imagen objetivo, promulgación, publicación), en plazos de 5 a 15 días."
+palabras_clave: ["sistema de información", "hitos", "plazo 15 días", "seremi minvu", "plan regulador", "art. 28 undecies", "promulgación", "publicación"]
 relaciones:
   cita: [lguc-28-undecies, lguc-28-octies, lguc-36, lguc-43, oguc-2.1.9, oguc-2.1.11, lguc-28-septies]
   cita_externa: []

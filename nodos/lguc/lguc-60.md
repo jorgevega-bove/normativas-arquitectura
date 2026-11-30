@@ -11,8 +11,8 @@ modificaciones:
 - Rectificado como aparece en el texto en el D.O. 30-04-76; reemplaza texto según número 3 letra a) i del artículo 33 de la Ley N°21.744 – D.O. 23.05.2025; elimina oración final según número 3 letra a) ii del artículo 33 de la Ley N°21.744 – D.O. 23.05.25.
 - Intercala nuevo inciso segundo según número 3 letra b) del artículo 33 de la Ley N°21.744 – D.O. 23.05.25.
 - Reemplaza Incisos tercero y cuarto por los que aparecen en el texto según el Artículo 5° número 27 de la Ley N°21.807- D.O. 16.02.26.
-resumen: ''
-palabras_clave: []
+resumen: "El plan regulador señala terrenos con riesgo y los no edificables, y las franjas de restricción por infraestructura (aeropuertos, líneas de alta tensión, ductos) o actividades peligrosas; desafectadas, se aplica la zona predominante adyacente."
+palabras_clave: ["áreas de riesgo", "zona no edificable", "áreas de restricción", "alta tensión", "aeródromo", "gasoducto", "instalaciones peligrosas", "zona predominante", "desafectación"]
 relaciones:
   cita:
   - lguc-45

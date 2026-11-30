@@ -8,8 +8,8 @@ vigencia: vigente
 version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '364'
 modificaciones: []
-resumen: ''
-palabras_clave: []
+resumen: "Las normas de caballerizas y establos no rigen para construcciones de uno o dos animales de uso del ocupante de la vivienda, que igualmente deben cumplir el Código Sanitario."
+palabras_clave: ["animales domésticos", "vivienda", "excepción", "Código Sanitario", "uno o dos animales", "caballeriza", "corral"]
 relaciones:
   cita: []
   cita_externa: []

@@ -6,8 +6,8 @@ titulo: "Artículo 5° transitorio"
 padre: ley-21442-transitorios
 vigencia: vigente
 version: "BCN versión consolidada al 2026-09-23 (descargada 2026-11-30)"
-resumen: ""
-palabras_clave: []
+resumen: "El seguro colectivo contra incendio (art. 43) es exigible 6 meses tras publicarse el reglamento; condominios previos tienen 2 años para revisar y adaptar sus pólizas. Rige mientras el art. 36 de la ley 19.537."
+palabras_clave: ["seguro contra incendio", "seguro colectivo", "pólizas", "plazo", "reglamento de la ley", "transitorio"]
 relaciones:
   cita: [ley-21442-43]
   cita_externa: ["Ley 19.537, art. 36"]

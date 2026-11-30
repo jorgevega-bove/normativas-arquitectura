@@ -10,8 +10,8 @@ pagina_pdf: '314'
 modificaciones:
 - Modificado por D.S. 177 – D.O. 25.01.03, modifica Nº2
 - Modificado por D.S. 75 – D.O. 25.06.01, agrega artículo.
-resumen: ''
-palabras_clave: []
+resumen: "Define pasillo protegido: aislado con F-120, puertas F-30 que no excedan 20% de los paramentos, con detectores de humo e iluminación de emergencia y longitud máxima de 30 m."
+palabras_clave: ["pasillo protegido", "F-120", "detector de humo", "fondo de saco", "30 m", "iluminación de emergencia", "puertas F-30"]
 relaciones:
   cita: []
   cita_externa: []

@@ -8,8 +8,8 @@ vigencia: vigente
 version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '354'
 modificaciones: []
-resumen: ''
-palabras_clave: []
+resumen: "Los hoteles deben tener servicios higiénicos independientes para hombres y mujeres destinados a las visitas."
+palabras_clave: ["hotel", "baños de visitas", "baños públicos", "hombres y mujeres"]
 relaciones:
   cita: []
   cita_externa: []

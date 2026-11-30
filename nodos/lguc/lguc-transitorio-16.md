@@ -10,8 +10,8 @@ pagina_pdf: 151
 origen: Disposición transitoria de la Ley Nº20.016, D.O. 27.05.05.
 articulo_origen: Artículo transitorio
 modificaciones: []
-resumen: ''
-palabras_clave: []
+resumen: "La Ley 20.016 rige 90 días después de publicada y sus modificaciones solo se aplican a permisos y autorizaciones que ingresen a tramitación desde esa fecha."
+palabras_clave: ["transitorio", "Ley 20.016", "calidad de la construcción", "90 días", "vigencia", "permisos"]
 relaciones:
   cita: []
   cita_externa:

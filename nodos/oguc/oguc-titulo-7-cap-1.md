@@ -8,8 +8,8 @@ nombre: NORMAS ESPECIALES PARA LA APROBACIÓN O MODIFICACIÓN DE PLANES REGULADO
 vigencia: vigente
 version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: 517-521
-resumen: ''
-palabras_clave: []
+resumen: "Normas especiales y procedimiento para aprobar o modificar planes reguladores comunales, planes seccionales y planes intercomunales o metropolitanos en zonas de catástrofe (arts. 7.1.1 a 7.1.6)."
+palabras_clave: ["plan regulador", "plan seccional", "plan intercomunal", "catástrofe", "reconstrucción", "aprobación acelerada", "modificación"]
 hijos: [oguc-7.1.1, oguc-7.1.2, oguc-7.1.3, oguc-7.1.4, oguc-7.1.5, oguc-7.1.6]
 ---
 

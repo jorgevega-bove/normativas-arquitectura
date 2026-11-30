@@ -9,8 +9,8 @@ version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '377'
 modificaciones:
 - Modificado por D.S. 112 – D.O. 05.01.93, reemplaza artículo.
-resumen: ''
-palabras_clave: []
+resumen: "Los establecimientos industriales o de bodegaje se clasifican por su rubro o giro para efectos de la patente."
+palabras_clave: ["industria", "bodega", "clasificación", "patente", "giro", "rubro", "establecimiento industrial"]
 relaciones:
   cita: []
   cita_externa: []

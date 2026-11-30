@@ -10,8 +10,8 @@ vigencia: vigente
 version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '33'
 modificaciones: []
-resumen: ''
-palabras_clave: []
+resumen: "Espacio libre de uso público arborizado, eventualmente con instalaciones para esparcimiento, recreación, deporte, cultura u otros."
+palabras_clave: ["parque", "área verde", "espacio público", "parque urbano", "arborizado", "recreación"]
 relaciones:
   cita: []
   cita_externa: []

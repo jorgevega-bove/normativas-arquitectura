@@ -12,8 +12,8 @@ modificaciones:
 - Inciso reemplazado por letra b) del número 4) del artículo segundo de la Ley N°20.703 – D.O. 05.11.13.; inciso reemplazado por letra b) del número 8 del artículo 1 de la Ley N°21.718 – D.O. 29.11.24. (vigente desde el 14.01.25)
 - Inciso intercalado por la letra c) del numeral 4) del artículo segundo de la Ley N°20.703 – D.O. 05.11.13.; inciso reemplazado por la letra c) del número 8 del artículo 1 de la Ley N°21.718 – D.O. 29.11.24. (vigente desde el 14.01.25)
 - Artículo incorporado por el número 12) del artículo único de la Ley Nº19.472 – D.O. 16.09.96. y reemplazado por el que aparece en el texto, por el número 5) del artículo único de la Ley Nº20.016 – D.O. 27.05.05; y modificado este inciso por el que aparece en el texto, por la letra d) del numeral 4) del artículo segundo de la Ley N°20.703 – D.O. 05.11.13.
-resumen: ''
-palabras_clave: []
+resumen: "Permite contratar revisor independiente (obligatorio en edificios de uso público y otros casos de la OGUC); responde solidariamente con el arquitecto y rebaja 30% los derechos municipales."
+palabras_clave: ["revisor independiente", "RI", "derechos municipales", "rebaja 30%", "informe de revisor", "edificio de uso público", "responsabilidad solidaria"]
 relaciones:
   cita:
   - lguc-130

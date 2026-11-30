@@ -9,8 +9,8 @@ version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '550'
 modificaciones:
 - Agregado por D.S. 68 – D.O. 02.10.2026, «Artículo único transitorio» del decreto.
-resumen: ''
-palabras_clave: []
+resumen: "Permisos de edificación sin recepción definitiva pueden acogerse al D.S. 68/2026 mediante modificación de proyecto con aumento de hasta 20% de superficie, sin nuevos destinos, dentro de 2 años."
+palabras_clave: ["D.S. 68 2026", "modificación de proyecto", "aumento de superficie", "20%", "art. 5.1.17", "art. 5.1.18", "permiso anterior", "acogerse"]
 relaciones:
   cita: [oguc-5.1.17, oguc-5.1.18]
   cita_externa: []

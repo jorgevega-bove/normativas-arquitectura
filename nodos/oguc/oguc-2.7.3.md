@@ -8,8 +8,8 @@ vigencia: vigente
 version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '204'
 modificaciones: []
-resumen: ''
-palabras_clave: []
+resumen: "Los elementos decorativos de fachada (antetechos, balaustradas, cornisas, molduras, etc.) deben ser estructurales autosoportantes y resistir sismos y otros fenómenos naturales para evitar desprendimientos."
+palabras_clave: ["elementos decorativos", "fachada", "cornisa", "antetecho", "molduras", "desprendimiento", "sismo", "ornamentos"]
 relaciones:
   cita: []
   cita_externa: []

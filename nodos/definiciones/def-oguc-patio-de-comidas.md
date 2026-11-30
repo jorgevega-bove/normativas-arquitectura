@@ -12,8 +12,8 @@ pagina_pdf: '33'
 modificaciones:
 - Modificado por D.S. 75 – D.O. 25.06.01, agrega definición.
 - Modificado por D.S. 75 – D.O. 25.06.01; por D.S. 259 – D.O. 16.03.04; por D.S. 10 - D.O. 23.05.09, sustituye definición.
-resumen: ''
-palabras_clave: []
+resumen: "Área de comedores dentro de un centro comercial cerrado, conectada a dos o más locales de venta de alimentos. El nodo incluye además la definición de Patrón nacional de representación de IPT."
+palabras_clave: ["patio de comidas", "food court", "centro comercial", "mall", "comedores", "patrón nacional IPT", "planos de IPT"]
 relaciones:
   cita: []
   cita_externa: []

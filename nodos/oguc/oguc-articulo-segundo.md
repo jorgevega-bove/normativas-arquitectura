@@ -8,8 +8,8 @@ vigencia: vigente
 version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '543'
 modificaciones: []
-resumen: ''
-palabras_clave: []
+resumen: "Deroga el D.F.L. 345 de 1931, el D.S. 884 (MOP) de 1949 y el D.S. 168 de 1984 (Reglamento de Viviendas Económicas), reemplazados por la nueva Ordenanza."
+palabras_clave: ["derogación", "ordenanza general de construcciones y urbanización", "viviendas económicas", "decreto 47", "DFL 345"]
 relaciones:
   cita: [dfl-2-1959-1]
   cita_externa: []

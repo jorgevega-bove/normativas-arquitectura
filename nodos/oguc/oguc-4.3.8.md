@@ -9,8 +9,8 @@ version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '308'
 modificaciones:
 - Modificado por D.S. 75 – D.O. 25.06.01, reemplaza artículo.
-resumen: ''
-palabras_clave: []
+resumen: "Edificios de 5 o más pisos con carga de ocupación sobre 200 personas deben tener detección automática de incendio y alarma zonificada y progresiva."
+palabras_clave: ["detección de incendio", "alarma", "carga de ocupación", "200 personas", "5 pisos", "detectores de humo"]
 relaciones:
   cita: []
   cita_externa: []

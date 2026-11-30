@@ -8,8 +8,8 @@ vigencia: vigente
 version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '342'
 modificaciones: []
-resumen: ''
-palabras_clave: []
+resumen: "Camarines de artistas: mínimo 4 m2 por persona, pueden tener luz y ventilación artificial, y servicios higiénicos completos separados por sexo."
+palabras_clave: ["camarines", "artistas", "4 m2 por persona", "teatro", "baños", "ventilación artificial"]
 relaciones:
   cita: []
   cita_externa: []

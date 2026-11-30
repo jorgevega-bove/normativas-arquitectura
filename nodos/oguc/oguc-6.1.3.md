@@ -8,8 +8,8 @@ vigencia: vigente
 version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '486'
 modificaciones: []
-resumen: ''
-palabras_clave: []
+resumen: "La infraestructura sanitaria, por formar parte de un proyecto de vivienda social, se rige por el DFL 2 de 1959 y las normas del título 6 sobre viviendas sociales."
+palabras_clave: ["infraestructura sanitaria", "vivienda social", "DFL 2", "unidad sanitaria", "vivienda progresiva"]
 relaciones:
   cita: []
   cita_externa: []

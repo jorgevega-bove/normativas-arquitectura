@@ -9,8 +9,8 @@ version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '205'
 modificaciones:
 - Modificado por D.S. 75 – D.O. 25.06.01; por D.S. 217 – D.O. 20.02.02, reemplaza artículo.
-resumen: ''
-palabras_clave: []
+resumen: "Los planos seccionales pueden imponer una morfología o estilo de fachadas (altura total, correlación de pisos) en un sector, plaza, calle o avenida; también en terrenos de menos de 15 m de frente entre edificios existentes."
+palabras_clave: ["plano seccional", "estilo arquitectónico", "morfología", "fachada", "armonía", "terreno angosto", "15 m de frente"]
 relaciones:
   cita: []
   cita_externa: []

@@ -18,8 +18,8 @@ hijos:
 - lguc-13
 - lguc-14
 - lguc-15
-resumen: ''
-palabras_clave: []
+resumen: "Funcionarios: artículos 8 a 15 de la LGUC."
+palabras_clave: ["funcionarios", "Director de Obras Municipales", "DOM", "asesor urbanista", "SEREMI", "atribuciones"]
 relaciones: {}
 ---
 

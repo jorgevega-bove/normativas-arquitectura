@@ -8,8 +8,8 @@ vigencia: vigente
 version: LGUC MINVU act. 21-10-2026 (incorpora Ley 21.826, D.O. 24.06.2026)
 pagina_pdf: 124
 modificaciones: []
-resumen: ''
-palabras_clave: []
+resumen: "La vivienda económica puede emplazarse en cualquier zona habitacional urbana, y en sectores rurales como habitación complementaria de actividades productivas con autorización Seremi; propietarios agrícolas solo necesitan permiso municipal."
+palabras_clave: ["vivienda económica", "zona habitacional", "área rural", "predio agrícola", "autorización Seremi", "DFL 2", "vivienda del agricultor"]
 relaciones:
   cita: []
   cita_externa: []

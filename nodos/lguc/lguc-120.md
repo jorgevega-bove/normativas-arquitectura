@@ -8,8 +8,8 @@ vigencia: vigente
 version: LGUC MINVU act. 21-10-2026 (incorpora Ley 21.826, D.O. 24.06.2026)
 pagina_pdf: 103
 modificaciones: []
-resumen: ''
-palabras_clave: []
+resumen: "La OGUC regula vigencia, caducidad y prórroga de permisos, paralización y obra sin permiso; contra la demolición ordenada por el alcalde proceden los recursos de los arts. 152 y 154."
+palabras_clave: ["caducidad del permiso", "prórroga del permiso", "vigencia del permiso", "paralización de obra", "obra sin permiso", "demolición", "recurso contra demolición"]
 relaciones:
   cita:
   - lguc-152

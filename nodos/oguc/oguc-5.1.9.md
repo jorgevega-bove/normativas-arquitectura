@@ -9,8 +9,8 @@ version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: 404-405
 modificaciones:
 - Modificado por D.S. 112 – D.O. 05.01.93, reemplaza artículo.
-resumen: ''
-palabras_clave: []
+resumen: "Prohíbe, en la parte fuera de la línea de edificación, reconstruir la zona de fachada, renovar más de la mitad del muro de fachada o agregar pisos; ninguna construcción bajo líneas de alta tensión."
+palabras_clave: ["fuera de línea", "línea de edificación", "línea oficial", "ensanche de calle", "alta tensión", "servidumbre eléctrica", "edificio existente", "nuevo piso"]
 relaciones:
   cita: []
   cita_externa: []

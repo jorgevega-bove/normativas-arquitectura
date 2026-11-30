@@ -6,8 +6,8 @@ titulo: "Párrafo 3° De los quórum de constitución de las sesiones y de adopc
 padre: ley-21442-titulo-4
 vigencia: vigente
 version: "BCN versión consolidada al 2026-09-23 (descargada 2026-11-30)"
-resumen: ""
-palabras_clave: []
+resumen: "Quórum de constitución de las sesiones y de adopción de acuerdos de la asamblea de copropietarios (artículo 15)."
+palabras_clave: ["quórum", "acuerdos de asamblea", "constitución de asamblea", "mayoría", "copropietarios"]
 relaciones:
   cita: []
   cita_externa: []

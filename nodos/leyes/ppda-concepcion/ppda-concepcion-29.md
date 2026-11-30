@@ -7,8 +7,8 @@ padre: ppda-concepcion-cap-4-sec-1
 vigencia: vigente
 version: BCN, versión única 17-DIC-2019
 modificaciones: []
-resumen: ''
-palabras_clave: []
+resumen: "Límites de emisión de MP para fuentes estacionarias (calderas y hornos de vidrio, cemento y cal) en mg/m3N, distintos para existentes y nuevas; plazos de 24 y 36 meses para existentes; exenciones por combustible bajo en azufre."
+palabras_clave: ["límite de emisión", "material particulado", "calderas", "hornos", "fuentes estacionarias", "MP", "industria"]
 relaciones:
   cita: []
   cita_externa:

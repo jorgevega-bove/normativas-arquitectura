@@ -7,8 +7,8 @@ padre: ppda-concepcion-cap-3-sec-2
 vigencia: vigente
 version: BCN, versión única 17-DIC-2019
 modificaciones: []
-resumen: ''
-palabras_clave: []
+resumen: "A seis años de vigencia se prohíben en la zona los calefactores que no cumplan la norma de emisión de MP del D.S. 39/2011 (leña y pellet); exceptúa los recambiados antes por el Ministerio del Medio Ambiente."
+palabras_clave: ["norma de emisión", "D.S. 39 de 2011", "calefactores", "estufas", "pellet", "recambio", "seis años", "material particulado"]
 relaciones:
   cita: []
   cita_externa:

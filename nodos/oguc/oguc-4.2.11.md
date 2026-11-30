@@ -9,8 +9,8 @@ version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '290'
 modificaciones:
 - Modificado por D.S. 75 – D.O. 25.06.01, agrega artículo.
-resumen: ''
-palabras_clave: []
+resumen: "Escaleras de evacuación: pasamanos en un costado (0,85 a 1,05 m en tramos), huella mínima 0,28 m, contrahuella entre 0,13 y 0,18 m, y en zonas verticales de seguridad tramos rectos y antideslizantes."
+palabras_clave: ["escalera", "pasamanos", "huella", "contrahuella", "peldaños", "zona vertical de seguridad", "antideslizante", "escalera de emergencia"]
 relaciones:
   cita: [oguc-4.2.16]
   cita_externa: []

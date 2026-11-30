@@ -8,8 +8,8 @@ vigencia: vigente
 version: LGUC MINVU act. 21-10-2026 (incorpora Ley 21.826, D.O. 24.06.2026)
 pagina_pdf: 23
 modificaciones: []
-resumen: ''
-palabras_clave: []
+resumen: "El Minvu o las Seremi pueden pedir al Consejo de Defensa del Estado acciones criminales contra alcaldes que infrinjan la ley o la OGUC; el incumplimiento es causal de remoción del alcalde."
+palabras_clave: ["alcalde", "remoción", "Consejo de Defensa del Estado", "acción criminal", "infracción del alcalde", "interferencia en denuncias"]
 relaciones:
   cita: []
   cita_externa: []

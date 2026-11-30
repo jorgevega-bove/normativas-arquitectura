@@ -10,8 +10,8 @@ pagina_pdf: 568-570
 modificaciones:
 - Modificado por D.S. 4 – D.O. 06.02.26, reemplaza artículo primero.
 - Modificado por D.S. 4 – D.O. 06.02.26, agrega inciso tercero.
-resumen: ''
-palabras_clave: []
+resumen: "Transitorio del D.S. 57/2023: las nuevas exigencias no se aplican a planes iniciados antes de su publicación; regula el sistema de información de las DOM, la actualización de planes con 10 años y los avisos en sitio electrónico."
+palabras_clave: ["instrumentos de planificación", "ley 21.078", "evaluación ambiental estratégica", "actualización plan regulador", "10 años", "sistema de información", "DS 57 2023", "transitorio"]
 relaciones:
   cita: [lguc-28-septies, oguc-1.4.22, oguc-2.1.4-bis, oguc-2.1.4, oguc-2.1.10, oguc-2.1.10-bis]
   cita_externa: []

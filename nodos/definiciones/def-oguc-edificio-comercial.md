@@ -10,8 +10,8 @@ vigencia: vigente
 version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '25'
 modificaciones: []
-resumen: ''
-palabras_clave: []
+resumen: "Edificio destinado principalmente al comercio de mercaderías."
+palabras_clave: ["edificio comercial", "comercio", "local comercial", "tienda", "destino comercial"]
 relaciones:
   cita: []
   cita_externa: []

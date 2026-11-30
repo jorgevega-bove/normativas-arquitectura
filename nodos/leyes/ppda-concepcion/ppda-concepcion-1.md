@@ -7,8 +7,8 @@ padre: ppda-concepcion-cap-1
 vigencia: vigente
 version: BCN, versión única 17-DIC-2019
 modificaciones: []
-resumen: ''
-palabras_clave: []
+resumen: "El Plan de Prevención y Descontaminación Atmosférica rige en las diez comunas de Concepción Metropolitano y busca cumplir en 10 años la norma de MP2,5 y no sobrepasar los límites de latencia de MP10."
+palabras_clave: ["PPDA", "Concepción Metropolitano", "Gran Concepción", "contaminación atmosférica", "MP2,5", "MP10", "zona saturada", "comunas"]
 relaciones:
   cita: []
   cita_externa: []

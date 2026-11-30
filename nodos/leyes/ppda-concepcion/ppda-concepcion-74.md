@@ -7,8 +7,8 @@ padre: ppda-concepcion-cap-7
 vigencia: vigente
 version: BCN, versión única 17-DIC-2019
 modificaciones: []
-resumen: ''
-palabras_clave: []
+resumen: "El MMA mantiene un sistema permanente de seguimiento de MP2,5 y MP10 con meteorología; la SEREMI informa semanalmente los días con episodios críticos según la Tabla 35 (bueno, regular, alerta, preemergencia, emergencia)."
+palabras_clave: ["calidad del aire", "monitoreo MP2,5", "MP10", "niveles de alerta", "preemergencia", "emergencia", "Tabla 35", "episodios críticos"]
 relaciones:
   cita: []
   cita_externa: []

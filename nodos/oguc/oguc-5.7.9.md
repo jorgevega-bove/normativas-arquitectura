@@ -8,8 +8,8 @@ vigencia: vigente
 version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '454'
 modificaciones: []
-resumen: ''
-palabras_clave: []
+resumen: "El hormigón simple de cimientos se dosifica con mínimo 170 kg de cemento por m3 de hormigón elaborado, sin contar el material desplazador."
+palabras_clave: ["dosificación", "hormigón de cimientos", "170 kg de cemento", "hormigón simple", "sobrecimiento", "desplazador"]
 relaciones:
   cita: []
   cita_externa: []

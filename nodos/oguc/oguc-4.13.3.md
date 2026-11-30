@@ -9,8 +9,8 @@ version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '367'
 modificaciones:
 - Modificado por D.S. 109 – D.O. 04.06.15, reemplaza texto.
-resumen: ''
-palabras_clave: []
+resumen: "Accesos y espacios interiores de terminales de locomoción colectiva se diseñan según el Manual REDEVU (D.S. 827 de 2008, MINVU), en lo que no contradiga la Ordenanza."
+palabras_clave: ["REDEVU", "vialidad urbana", "terminal de buses", "accesos", "diseño vial", "DS 827", "locomoción colectiva"]
 relaciones:
   cita: []
   cita_externa: []

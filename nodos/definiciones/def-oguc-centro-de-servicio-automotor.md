@@ -11,8 +11,8 @@ version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '21'
 modificaciones:
 - Modificado por D.S. 75 – D.O. 25.06.01, agrega definición.
-resumen: ''
-palabras_clave: []
+resumen: "Recinto destinado a prestar servicios a vehículos que no signifiquen labores de taller mecánico."
+palabras_clave: ["centro de servicio automotor", "servicentro", "bencinera", "lavado de autos", "vulcanización", "estación de servicio"]
 relaciones:
   cita: []
   cita_externa: []

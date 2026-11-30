@@ -9,8 +9,8 @@ version: LGUC MINVU act. 21-10-2026 (incorpora Ley 21.826, D.O. 24.06.2026)
 pagina_pdf: 41
 modificaciones:
 - Artículo agregado por el número 8. del Artículo primero de la Ley N°21.078 – D.O. 15.02.18. Artículo 5 número 17 de la Ley N°21.807 – D.O. 16.02.26 sustituye artículo.
-resumen: ''
-palabras_clave: []
+resumen: "Los planes intercomunales admiten enmiendas por procedimiento simplificado si la modificación no es sustantiva. Cambios a vías intercomunales exigen informe favorable; su eliminación solo por imposibilidad técnica."
+palabras_clave: ["enmienda", "modificación no sustantiva", "plan intercomunal", "vías intercomunales", "procedimiento simplificado", "EAE", "errores materiales"]
 relaciones:
   cita: []
   cita_externa:

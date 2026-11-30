@@ -10,8 +10,8 @@ pagina_pdf: 102
 modificaciones:
 - Artículo 1° numeral 9 de la Ley N°21.826 – D.O. 24.06.26, elimina inciso octavo.
 - Artículo 1° numeral 17 de la Ley N°21.718 – D.O. 29.11.24, agrega artículo 119 bis. Vigente desde 23.04.26 en conformidad artículo tercero transitorio de la Ley N°21.718, que dispuso que las enmiendas relativas a los artículos 119 bis, 144 bis, 145 y 146 de la LGUC entrarán en vigencia una vez publicada en el Diario Oficial la modificación a la OGUC, lo que se concretó mediante el Decreto 10 – D.O. 23.02.26.
-resumen: ''
-palabras_clave: []
+resumen: "Permite ejecutar ciertas obras con declaración jurada de inicio de obras firmada por arquitecto, archivada por la DOM con comprobante, sin permiso; la OGUC fija qué obras; cambios menores se informan al término."
+palabras_clave: ["declaración jurada de inicio de obras", "técnica habilitante alternativa", "sin permiso", "arquitecto", "comprobante de archivo", "obra menor", "variaciones menores"]
 relaciones:
   cita:
   - lguc-116

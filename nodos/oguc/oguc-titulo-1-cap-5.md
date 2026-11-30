@@ -10,8 +10,8 @@ version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: 69-71
 modificaciones:
 - Incorporado por D.S. 14 – D.O. 22.02.18. Agrega Capítulo y articulado (vigente desde el 18.11.2021 según D.S. 16 - D.O. 18.11.2020).
-resumen: ''
-palabras_clave: []
+resumen: "Mitigaciones directas y vigencia de los Informes de Mitigación de Impacto Vial exigidos a proyectos de urbanización y edificación (arts. 1.5.1 a 1.5.4)."
+palabras_clave: ["impacto vial", "IMIV", "mitigación vial", "estudio de tránsito", "vigencia del informe", "proyectos con impacto"]
 hijos: [oguc-1.5.1, oguc-1.5.2, oguc-1.5.3, oguc-1.5.4]
 ---
 

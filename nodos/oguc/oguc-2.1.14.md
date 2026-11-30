@@ -11,8 +11,8 @@ modificaciones:
 - Modificado por D.S. 33 – D.O. 20.04.02, reemplaza locución.
 - Modificado por D.S. 259 – D.O. 16.03.04, reemplaza enunciado inciso 3º.
 - Modificado por D.S. 112 – D.O. 05.01.93; por D.S. 33 – D.O. 20.04.02, sustituye incisos 2º y 3º.
-resumen: ''
-palabras_clave: []
+resumen: "Los Planos Seccionales precisan trazados, zonificación y usos cuando el PRC requiere más detalle. Procedimiento: exposición pública mínima 30 días, observaciones en 15 días, aprobación municipal y archivo oficial."
+palabras_clave: ["plano seccional", "plan seccional", "exposición pública", "observaciones ciudadanas", "concejo municipal", "trazados de calles", "uso de suelo industrial"]
 relaciones:
   cita: [lguc-46, lguc-62]
   cita_externa: []

@@ -10,8 +10,8 @@ pagina_pdf: 161
 origen: Disposiciones de la Ley N°20.772, D.O. 05.09.2014. Modifica Ley N°20.671, con objeto de suprimir el Límite Máximo para Regularizar Ampliaciones en Viviendas Sociales, siempre que la superficie edificada total, no exceda de noventa metros cuadrados.
 articulo_origen: Artículo 1
 modificaciones: []
-resumen: ''
-palabras_clave: []
+resumen: "Regularización única, en 2 años, de ampliaciones de viviendas sociales cuyo total no supere 90 m2, con normas rebajadas de habitabilidad, incendio y estabilidad; DOM resuelve en 90 días; sin derechos municipales."
+palabras_clave: ["ampliación vivienda social", "90 m2", "regularización", "habitabilidad", "altura 2,30 m", "resistencia al fuego F-15", "adosamiento F-60", "sin cálculo estructural", "ley del mono"]
 relaciones:
   cita: []
   cita_externa: []

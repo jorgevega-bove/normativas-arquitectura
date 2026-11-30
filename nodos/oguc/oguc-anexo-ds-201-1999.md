@@ -10,8 +10,8 @@ pagina_pdf: '551'
 modificaciones:
 - Modificado por D.S. 32 – D.O. 07.02.02, sustituye locución como aparece en texto.
 - Modificado por D.S. 32 – D.O. 07.02.02, deroga inciso 2º y reemplaza incisos 3º y 4º como aparece en texto.
-resumen: ''
-palabras_clave: []
+resumen: "D.S. 201/1999: hasta el 31-12-2003 los edificios existentes de concurrencia de público (salud, educación) debían cumplir el art. 4.1.7 (accesibilidad); permiso antes del 31-12-2002; multas de 10 y 20 UTM."
+palabras_clave: ["accesibilidad", "edificios existentes", "concurrencia de público", "art. 4.1.7", "multa", "UTM", "juzgado de policía local", "plazo 2003", "DS 201 1999"]
 relaciones:
   cita: [oguc-4.1.7]
   cita_externa: []

@@ -10,8 +10,8 @@ pagina_pdf: 488-489
 modificaciones:
 - Modificado por D.S. 28 – D.O. 27.06.15, intercala inciso.
 - Modificado por D.S. 147 - D.O. 07.08.08, agrega artículo.
-resumen: ''
-palabras_clave: []
+resumen: "Las ampliaciones de viviendas sociales, progresivas e infraestructura sanitaria solo cumplen uso de suelo, riesgo, utilidad pública y normas técnicas básicas; no pueden pasar de 140 m2 totales y tienen trámite simplificado."
+palabras_clave: ["ampliación", "vivienda social", "vivienda progresiva", "140 m2", "trámite simplificado", "ley del mono", "regularización", "permiso simplificado"]
 relaciones:
   cita: [oguc-4.1.1, oguc-5.1.4, oguc-5.2.6]
   cita_externa: []

@@ -11,8 +11,8 @@ version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '21'
 modificaciones:
 - Modificado por D.S. 13 – D.O. 28.02.22, agrega definición.
-resumen: ''
-palabras_clave: []
+resumen: "Cambiar el destino de una vivienda existente a otro destino o actividad permitido por el uso de suelo del plan regulador o, excepcionalmente, por otra norma legal."
+palabras_clave: ["cambio de destino", "cambio de uso", "vivienda a oficina", "uso de suelo", "destino de la edificación"]
 relaciones:
   cita: []
   cita_externa: []

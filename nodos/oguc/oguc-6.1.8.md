@@ -9,8 +9,8 @@ version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: 487-488
 modificaciones:
 - Modificado por D.S. 45 – D.O. 05.04.01; por D.S. 51 – D.O. 24.04.01, reemplaza artículo 7.1.6.
-resumen: ''
-palabras_clave: []
+resumen: "Conjuntos de viviendas económicas de hasta 4 pisos y 14 m solo cumplen ciertas normas del IPT (rasantes, antejardín, uso de suelo, estacionamientos, vialidad), con densidad +25% y patio mínimo de 24 m2 por vivienda."
+palabras_clave: ["conjunto de viviendas", "vivienda económica", "4 pisos", "14 m", "densidad 25%", "patio 24 m2", "rasante", "antejardín", "IPT", "DFL 2"]
 relaciones:
   cita: []
   cita_externa: []

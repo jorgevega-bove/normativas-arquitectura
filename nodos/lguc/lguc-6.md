@@ -8,8 +8,8 @@ vigencia: vigente
 version: LGUC MINVU act. 21-10-2026 (incorpora Ley 21.826, D.O. 24.06.2026)
 pagina_pdf: 13
 modificaciones: []
-resumen: ''
-palabras_clave: []
+resumen: "Intendentes y gobernadores supervigilan que los bienes nacionales de uso público se conserven como tales, impiden su ocupación con otros fines y exigen su restitución."
+palabras_clave: ["BNUP", "bien nacional de uso público", "ocupación ilegal", "espacio público", "gobernador", "intendente"]
 relaciones:
   cita: []
   cita_externa: []

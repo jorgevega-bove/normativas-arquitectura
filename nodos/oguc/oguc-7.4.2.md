@@ -8,8 +8,8 @@ vigencia: vigente
 version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '540'
 modificaciones: []
-resumen: ''
-palabras_clave: []
+resumen: "La SEREMI que otorgue un permiso o recepción en zona de catástrofe debe enviar planos y antecedentes a la DOM en un plazo máximo de 30 días, con los derechos municipales."
+palabras_clave: ["SEREMI", "archivo", "catastro", "planos", "DOM", "30 días", "derechos municipales"]
 relaciones:
   cita: []
   cita_externa: []

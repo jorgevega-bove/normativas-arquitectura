@@ -10,8 +10,8 @@ vigencia: vigente
 version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '20'
 modificaciones: []
-resumen: ''
-palabras_clave: []
+resumen: "La calle que tiene acceso solamente a una vía."
+palabras_clave: ["calle ciega", "pasaje", "cul-de-sac", "sin salida", "acceso único"]
 relaciones:
   cita: []
   cita_externa: []

@@ -8,8 +8,8 @@ vigencia: vigente
 version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '326'
 modificaciones: []
-resumen: ''
-palabras_clave: []
+resumen: "Tabla de volumen de aire y superficie por alumno en salas, talleres, laboratorios y bibliotecas según nivel; hogares estudiantiles: 5 m2 por cama en dormitorios. Altura mínima de recintos de 2,20 m."
+palabras_clave: ["superficie por alumno", "sala de clases", "volumen de aire", "altura mínima 2,20 m", "biblioteca", "laboratorio", "dormitorio", "cabida"]
 relaciones:
   cita: []
   cita_externa: []

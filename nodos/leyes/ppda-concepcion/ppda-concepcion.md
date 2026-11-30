@@ -22,8 +22,8 @@ hijos:
 - ppda-concepcion-cap-10
 - ppda-concepcion-cap-11
 - ppda-concepcion-promulgacion
-resumen: ''
-palabras_clave: []
+resumen: "Plan de Prevención y Descontaminación Atmosférica de Concepción Metropolitano: calefacción domiciliaria, fuentes estacionarias, quemas, transporte, episodios críticos, áreas verdes y ciclovías, fiscalización y vigencia."
+palabras_clave: ["PPDA", "Concepción", "contaminación atmosférica", "zona saturada", "leña", "calefacción", "calderas", "episodios críticos", "MMA"]
 relaciones: {}
 ---
 

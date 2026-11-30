@@ -9,8 +9,8 @@ version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: 125-126
 modificaciones:
 - Modificado por D.S. 143 – D.O. 27.09.03, suprime expresión.
-resumen: ''
-palabras_clave: []
+resumen: "Fija la superficie predial mínima en área urbana: libre si el IPT no la define, 2.500 m2 o menos si la zona no tiene riesgo, pendiente promedio sobre 20% ni falta de urbanización; en área rural la fija el IPT."
+palabras_clave: ["superficie predial mínima", "subdivisión predial", "subdivisión", "lote mínimo", "2.500 m2", "pendiente 20%", "área urbana", "área rural", "loteo"]
 relaciones:
   cita: []
   cita_externa: []

@@ -8,8 +8,8 @@ vigencia: vigente
 version: LGUC MINVU act. 21-10-2026 (incorpora Ley 21.826, D.O. 24.06.2026)
 pagina_pdf: 145
 modificaciones: []
-resumen: ''
-palabras_clave: []
+resumen: "Deroga el DFL 224 de 1953 en lo referido a la Ley General de Construcciones, deja vigente la Ley 6.071 (propiedad horizontal) mientras no haya nuevo texto, y deroga los arts. 22 y 23 de la Ley 17.235 y normas contrarias."
+palabras_clave: ["derogación", "DFL 224", "ley 6.071", "propiedad horizontal", "ley 17.235", "disposiciones derogadas", "norma final"]
 relaciones:
   cita: []
   cita_externa:

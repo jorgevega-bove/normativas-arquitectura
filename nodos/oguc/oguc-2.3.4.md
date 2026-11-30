@@ -10,8 +10,8 @@ pagina_pdf: '171'
 modificaciones:
 - Modificado por D.S. 89 – D.O. 29.07.98; por D.S. 75 – D.O. 25.06.01; reemplaza artículo.
 - Modificado por D.S 217 – D.O. 20.02.02, sustituye línea correspondiente a desplazamiento peatonal.
-resumen: ''
-palabras_clave: []
+resumen: "Anchos mínimos entre líneas oficiales para vías en urbanización de terrenos, si el plan no los fija: expresa 50 m, troncal 30 m, colectora 20 m, servicio 15 m, local 11 m; pasajes 8, 6 y 4 m."
+palabras_clave: ["ancho mínimo de vía", "línea oficial", "vía local", "pasaje", "unidireccional", "bidireccional", "loteo", "perfil de calle", "vía colectora"]
 relaciones:
   cita: []
   cita_externa: []

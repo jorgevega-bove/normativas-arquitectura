@@ -8,8 +8,8 @@ vigencia: vigente
 version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '555'
 modificaciones: []
-resumen: ''
-palabras_clave: []
+resumen: "Transitorio del D.S. 193/2006: se entienden derogadas las disposiciones de los planes vigentes sobre niveles, escalas o denominaciones del equipamiento (vecinal, comunal, intercomunal, etc.)."
+palabras_clave: ["escalas de equipamiento", "vecinal", "comunal", "intercomunal", "metropolitano", "derogación automática", "plan regulador", "DS 193 2006"]
 relaciones:
   cita: []
   cita_externa: []

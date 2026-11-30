@@ -11,8 +11,8 @@ version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '39'
 modificaciones:
 - Modificado por D.S. 75 – D.O. 25-06.01, agrega definición.
-resumen: ''
-palabras_clave: []
+resumen: "Conjunto de elementos para prevenir, inhibir o mitigar riesgos o siniestros en edificios: seguridad contra incendio pasiva y activa, evacuación, control de accesos, señalización e instalaciones de emergencia."
+palabras_clave: ["sistema de seguridad", "protección contra incendio", "sistemas pasivos", "sistemas activos", "control de acceso", "señalización", "emergencia"]
 relaciones:
   cita: []
   cita_externa: []

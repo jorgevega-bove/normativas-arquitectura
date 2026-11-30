@@ -8,8 +8,8 @@ vigencia: vigente
 version: LGUC MINVU act. 21-10-2026 (incorpora Ley 21.826, D.O. 24.06.2026)
 pagina_pdf: 138
 modificaciones: []
-resumen: ''
-palabras_clave: []
+resumen: "Si un proyecto aumenta su constructibilidad por beneficios urbanísticos, el avalúo fiscal del terreno para calcular el aporte se incrementa en la misma proporción del beneficio obtenido."
+palabras_clave: ["bonificación de constructibilidad", "beneficio urbanístico", "avalúo fiscal", "aporte", "cesión", "incentivo normativo", "coeficiente de constructibilidad"]
 relaciones:
   cita: []
   cita_externa: []

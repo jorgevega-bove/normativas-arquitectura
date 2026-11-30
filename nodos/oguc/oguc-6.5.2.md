@@ -8,8 +8,8 @@ vigencia: vigente
 version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '507'
 modificaciones: []
-resumen: ''
-palabras_clave: []
+resumen: "Sistemas o clases de edificación no previstos en la Ordenanza usados en viviendas económicas requieren aprobación previa del MINVU, salvo los adoptados por la ex CORVI o la ex Fundación de Viviendas."
+palabras_clave: ["sistema constructivo", "aprobación MINVU", "vivienda económica", "CORVI", "sistemas no tradicionales", "edificación no convencional"]
 relaciones:
   cita: []
   cita_externa: []

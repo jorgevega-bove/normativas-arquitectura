@@ -6,8 +6,8 @@ titulo: "TITULO V De la Corporación de la Vivienda y modificaciones al decreto 
 padre: dfl-2-1959
 vigencia: vigente
 version: "BCN versión consolidada al 2020-02-24 (descargada 2026-11-30)"
-resumen: ""
-palabras_clave: []
+resumen: "Título sobre la Corporación de la Vivienda y modificaciones al DFL 285 de 1953: artículos 46 a 57."
+palabras_clave: ["Corporación de la Vivienda", "CORVI", "DFL 285", "instituciones de previsión", "organización"]
 relaciones:
   cita: []
   cita_externa: ["DFL 285"]

@@ -22,8 +22,8 @@ modificaciones:
 - Inciso agregado por el número 11) del artículo único de la Ley Nº19.472 - D.O. 16.09.96 y oración agregada por artículo único de la Ley N°20.917 – D.O. 27.04.16; Reemplaza expresión en el inciso octavo que pasó a ser el décimo, por letra e) del número 7 del artículo 1 de la Ley N°21.718 – D.O. 29.11.24. (vigente desde el 14.01.25)
 - Inciso agregado por el número 11) del artículo único de la Ley Nº 19.472 - D.0. 16.09.96 y reemplazado por el que aparece en el texto, por el número 2) del artículo único de la Ley Nº19.878 – D.O. 31.05.03.
 - Inciso agregado por el número 3) del artículo único de la Ley Nº19.878 – D.O. 31.05.03. Artículo 1° numeral 3 letra a) reemplaza frase; letra b) suprime fase y letra c) reemplaza frase, Ley N°21.826 – D.O. 24.06.26.
-resumen: ''
-palabras_clave: []
+resumen: "Exige permiso de la DOM, a solicitud del propietario, para construir, ampliar, alterar, reparar o demoler edificios y urbanizar (urbano o rural); fija excepciones y condiciones de otorgamiento y rechazo."
+palabras_clave: ["permiso de edificación", "permiso de construcción", "DOM", "excepciones al permiso", "obra menor", "obra provisoria", "zona rural", "observaciones"]
 relaciones:
   cita:
   - lguc-55

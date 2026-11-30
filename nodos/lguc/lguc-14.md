@@ -8,8 +8,8 @@ vigencia: vigente
 version: LGUC MINVU act. 21-10-2026 (incorpora Ley 21.826, D.O. 24.06.2026)
 pagina_pdf: 16
 modificaciones: []
-resumen: ''
-palabras_clave: []
+resumen: "Los Directores de Obras y Asesores Urbanistas deben representar al Seremi Minvu y a la Contraloría las acciones ilegales del Municipio contra la normativa urbanística."
+palabras_clave: ["deber de representar ilegalidad", "DOM", "asesor urbanista", "Contraloría", "SEREMI", "acciones ilegales municipio"]
 relaciones:
   cita: []
   cita_externa: []

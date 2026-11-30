@@ -12,8 +12,8 @@ modificaciones:
 - Modificado por D.S. 50 – D.O. 04.03.16, reemplaza letra c)
 - Modificado por D.S. 50 – D.O. 04.03.16, reemplaza expresión.
 - Modificado por D.S. 50 – D.O. 04.03.16, agrega letra h)
-resumen: ''
-palabras_clave: []
+resumen: "Instalaciones deportivas: tipología por carga de ocupación (vecinal hasta 1.000, comunal hasta 5.000, regional o nacional sobre 5.000), localización según el IPT y condiciones de acceso, camarines, accesibilidad, primeros auxilios y graderías."
+palabras_clave: ["estadio", "gimnasio", "piscina", "multicancha", "instalación deportiva", "carga de ocupación", "camarines", "graderías", "primeros auxilios", "acústica"]
 relaciones:
   cita: [oguc-2.1.33, oguc-2.1.36, oguc-4.1.7]
   cita_externa: []

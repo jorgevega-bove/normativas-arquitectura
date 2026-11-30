@@ -12,8 +12,8 @@ modificaciones: []
 hijos:
 - lguc-146
 - lguc-147
-resumen: ''
-palabras_clave: []
+resumen: "Paralización de obras: artículos 146 y 147."
+palabras_clave: ["paralización de obras", "suspensión de obras", "clausura", "obra paralizada", "infracción"]
 relaciones: {}
 ---
 

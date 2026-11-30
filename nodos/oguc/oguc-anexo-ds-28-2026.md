@@ -8,8 +8,8 @@ vigencia: vigente
 version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: 570-571
 modificaciones: []
-resumen: ''
-palabras_clave: []
+resumen: "Transitorio del D.S. 28/2026: rige 30 días corridos tras su publicación; los Capítulos 2, 3 y 4 del Título 7 solo se aplican a solicitudes ingresadas desde entonces."
+palabras_clave: ["catástrofe", "Título 7", "30 días", "solicitudes ingresadas", "DS 28 2026", "transitorio", "plan regulador"]
 relaciones:
   cita: []
   cita_externa: []

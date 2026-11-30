@@ -11,8 +11,8 @@ version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '38'
 modificaciones:
 - Modificado por D.S. 75 – D.O. 25.06.01, agrega definición.
-resumen: ''
-palabras_clave: []
+resumen: "Escalonamiento vertical de la fachada de un edificio hacia el interior del predio."
+palabras_clave: ["retranqueo", "escalonamiento", "fachada retranqueada", "retiro", "rasante", "volumetría"]
 relaciones:
   cita: []
   cita_externa: []

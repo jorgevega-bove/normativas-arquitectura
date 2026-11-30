@@ -9,8 +9,8 @@ version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '313'
 modificaciones:
 - Modificado por D.S. 75 – D.O. 25.06.01, reemplaza artículo.
-resumen: ''
-palabras_clave: []
+resumen: "Una edificación puede subdividirse en compartimentos con muros F-120 y puertas o registros F-60 con cierre automático, lo que reduce la superficie de cálculo para las tablas del art. 4.3.4."
+palabras_clave: ["compartimentación", "muro F-120", "puerta cortafuego", "sectorización", "superficie de cálculo", "compartimento", "incendio"]
 relaciones:
   cita: [oguc-4.3.4]
   cita_externa: []

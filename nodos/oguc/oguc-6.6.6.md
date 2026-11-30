@@ -8,8 +8,8 @@ vigencia: vigente
 version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '515'
 modificaciones: []
-resumen: ''
-palabras_clave: []
+resumen: "La resolución que establece los beneficios rige entre 5 y 10 años desde su publicación en el Diario Oficial; el MINVU puede revisarla, dejarla sin efecto o modificarla antes."
+palabras_clave: ["vigencia", "beneficios urbanísticos", "5 a 10 años", "resolución", "viviendas integradas", "Diario Oficial"]
 relaciones:
   cita: []
   cita_externa: []

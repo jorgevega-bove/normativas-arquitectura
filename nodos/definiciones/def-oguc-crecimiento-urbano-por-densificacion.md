@@ -11,8 +11,8 @@ version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '23'
 modificaciones:
 - Modificado por D.S. 14 – D.O. 22.02.18, reemplaza vocablo (vigente desde el 18.11.2020).
-resumen: ''
-palabras_clave: []
+resumen: "Proceso que aumenta la intensidad de ocupación del suelo por más habitantes, ocupantes o edificación, dentro o fuera de límites urbanos, en los casos autorizados por la LGUC."
+palabras_clave: ["densificación", "crecimiento urbano", "intensidad de ocupación", "densificar", "límite urbano"]
 relaciones:
   cita: []
   cita_externa: []

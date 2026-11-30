@@ -9,8 +9,8 @@ version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '44'
 modificaciones:
 - Modificado por D.S. 75 – D.O. 25.06.01, agrega artículo.
-resumen: ''
-palabras_clave: []
+resumen: "Si las SEREMI de Vivienda otorgan permisos de construcción por falta de Director de Obras Municipales, pueden cobrar el 50% de los derechos correspondientes."
+palabras_clave: ["SEREMI", "permiso de construcción", "derechos municipales", "falta de DOM", "cobro 50%"]
 relaciones:
   cita: []
   cita_externa: []

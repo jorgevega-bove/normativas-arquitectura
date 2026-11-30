@@ -8,8 +8,8 @@ vigencia: vigente
 version: LGUC MINVU act. 21-10-2026 (incorpora Ley 21.826, D.O. 24.06.2026)
 pagina_pdf: 95
 modificaciones: []
-resumen: ''
-palabras_clave: []
+resumen: "Define territorio saturado de torres de antenas (nueva torre a menos de 100 m de dos o más de 12 m o más) y exige colocalizar; solo excepcionalmente se permiten nuevas torres de más de 12 m."
+palabras_clave: ["territorio saturado", "antenas", "colocalización", "100 metros", "Subsecretaría de Telecomunicaciones", "torre de antena", "franja de 500 m"]
 relaciones:
   cita: []
   cita_externa:

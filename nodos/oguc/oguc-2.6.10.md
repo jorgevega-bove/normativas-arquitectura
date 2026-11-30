@@ -10,8 +10,8 @@ pagina_pdf: '196'
 modificaciones:
 - Modificado por D.S. 128 – D.O. 02.11.96, reemplaza artículo; por D.S. 75 – D.O. 25.06.01, sustituye punto final inciso 1º.
 - Modificado por D.S. 128 – D.O. 02.11.96; por D.S. 75 – D.O. 25.06.01, sustituye punto final inciso 2º.
-resumen: ''
-palabras_clave: []
+resumen: "En conjuntos armónicos, subir el coeficiente de constructibilidad no permite exceder las alturas incrementadas (art. 2.6.9), ni el aumento de altura excede el coeficiente; ambos siguen sujetos a rasantes y distanciamientos."
+palabras_clave: ["conjunto armónico", "constructibilidad", "altura máxima", "rasantes", "distanciamientos", "incentivo", "bonificación", "coeficiente de constructibilidad"]
 relaciones:
   cita: [oguc-2.6.9, oguc-2.6.11, oguc-2.6.5, oguc-2.6.6, oguc-2.6.7]
   cita_externa: []

@@ -9,8 +9,8 @@ version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '62'
 modificaciones:
 - Modificado por D.S. 142 – D.O. 08.10.03, reemplaza enunciado de inciso 2º.
-resumen: ''
-palabras_clave: []
+resumen: "Regula la aprobación de anteproyectos de loteo o edificación, que mantiene las condiciones urbanísticas por 180 días (1 año si loteo >5 ha, edificación >10.000 m2 o requiere otra repartición)."
+palabras_clave: ["anteproyecto", "vigencia del anteproyecto", "180 días", "loteo", "edificación", "congelamiento de normas", "postergación de permisos"]
 relaciones:
   cita: [oguc-3.1.4, oguc-5.1.5, lguc-117]
   cita_externa: []

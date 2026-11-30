@@ -8,8 +8,8 @@ vigencia: vigente
 version: LGUC MINVU act. 21-10-2026 (incorpora Ley 21.826, D.O. 24.06.2026)
 pagina_pdf: 71
 modificaciones: []
-resumen: ''
-palabras_clave: []
+resumen: "El MINVU puede proponer normas urbanísticas especiales para terrenos fiscales o de empresas públicas destinados a vivienda de interés público y equipamiento; solo valen para los proyectos que las justificaron."
+palabras_clave: ["normas urbanísticas especiales", "habilitación normativa", "vivienda de interés público", "terrenos fiscales", "SERVIU", "equipamiento", "bienes públicos urbanos"]
 relaciones:
   cita: []
   cita_externa: []

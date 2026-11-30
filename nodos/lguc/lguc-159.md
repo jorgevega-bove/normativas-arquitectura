@@ -8,8 +8,8 @@ vigencia: vigente
 version: LGUC MINVU act. 21-10-2026 (incorpora Ley 21.826, D.O. 24.06.2026)
 pagina_pdf: 120
 modificaciones: []
-resumen: ''
-palabras_clave: []
+resumen: "Los propietarios de establecimientos o edificios sin garantías de salubridad, higiene o seguridad deben hacer las mejoras o reparaciones que determine el DOM en el plazo fijado por la municipalidad."
+palabras_clave: ["salubridad", "higiene", "seguridad", "mejoras obligatorias", "edificios deficientes", "establecimientos industriales", "comerciales", "reparaciones"]
 relaciones:
   cita: []
   cita_externa: []

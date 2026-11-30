@@ -7,8 +7,8 @@ padre: ppda-concepcion-cap-6
 vigencia: vigente
 version: BCN, versión única 17-DIC-2019
 modificaciones: []
-resumen: ''
-palabras_clave: []
+resumen: "El Gobierno Regional procurará recursos para recambiar al menos 200 buses de transporte público en 5 años, retirando los más antiguos (Euro I o sin norma) por Euro V o superior."
+palabras_clave: ["recambio de buses", "transporte público", "Euro V", "200 buses", "Gobierno Regional", "renovación de flota"]
 relaciones:
   cita: []
   cita_externa: []

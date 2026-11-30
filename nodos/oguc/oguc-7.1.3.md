@@ -8,8 +8,8 @@ vigencia: vigente
 version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: 518-519
 modificaciones: []
-resumen: ''
-palabras_clave: []
+resumen: "Tramitación municipal del plan en catástrofe: exposición pública de 30 días, aprobación del concejo en 15 días (aprobada si no se pronuncia), envío al MINVU en 30 días y decreto supremo dentro de los plazos indicados."
+palabras_clave: ["exposición pública", "concejo municipal", "30 días", "15 días", "plan regulador comunal", "catástrofe", "decreto supremo", "observaciones", "participación"]
 relaciones:
   cita: []
   cita_externa: []

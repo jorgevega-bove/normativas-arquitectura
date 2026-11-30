@@ -8,8 +8,8 @@ vigencia: vigente
 version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '520'
 modificaciones: []
-resumen: ''
-palabras_clave: []
+resumen: "Tramitación de la modificación de un plan intercomunal o metropolitano en catástrofe: exposición pública de 30 días, aprobación del Consejo Regional en 15 días, remisión al MINVU y decreto supremo en plazos de 30 días."
+palabras_clave: ["exposición pública", "consejo regional", "SEREMI", "plan intercomunal", "catástrofe", "30 días", "15 días", "decreto supremo", "consulta municipal"]
 relaciones:
   cita: []
   cita_externa: []

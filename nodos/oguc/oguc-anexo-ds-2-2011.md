@@ -8,8 +8,8 @@ vigencia: vigente
 version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: 557-558
 modificaciones: []
-resumen: ''
-palabras_clave: []
+resumen: "Transitorio del D.S. 2/2011: por 4 años, procedimiento simplificado de permiso y recepción para viviendas unifamiliares de damnificados del terremoto de 2010, exigiendo solo normas esenciales (zonas no edificables, riesgo, seguridad)."
+palabras_clave: ["terremoto 2010", "damnificados", "vivienda unifamiliar", "procedimiento simplificado", "reconstrucción", "catástrofe", "transitorio"]
 relaciones:
   cita: [oguc-5.1.7, lguc-116-bis-d, oguc-5.1.4, lguc-55]
   cita_externa: []

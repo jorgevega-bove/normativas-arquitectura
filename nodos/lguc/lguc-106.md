@@ -9,8 +9,8 @@ version: LGUC MINVU act. 21-10-2026 (incorpora Ley 21.826, D.O. 24.06.2026)
 pagina_pdf: 77
 modificaciones:
 - Inciso agregado por el número 6 del artículo 1 de la Ley N°21.718 – D.O. 29.11.24.
-resumen: ''
-palabras_clave: []
+resumen: "Los materiales y sistemas de construcción deben cumplir las Normas Técnicas del Minvu o del INN; las empresas sanitarias y energéticas deben entregar la información requerida para el proyecto en 10 días."
+palabras_clave: ["normas técnicas", "INN", "materiales de construcción", "empresas sanitarias", "servicios energéticos", "plazo 10 días", "información de factibilidad"]
 relaciones:
   cita: []
   cita_externa: []

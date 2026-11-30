@@ -8,8 +8,8 @@ vigencia: vigente
 version: LGUC MINVU act. 21-10-2026 (incorpora Ley 21.826, D.O. 24.06.2026)
 pagina_pdf: 78
 modificaciones: []
-resumen: ''
-palabras_clave: []
+resumen: "Las condiciones mínimas para aplicar el concepto de conjunto armónico se reglamentan en la Ordenanza General."
+palabras_clave: ["conjunto armónico", "OGUC", "condiciones mínimas", "remisión reglamentaria"]
 relaciones:
   cita: []
   cita_externa: []

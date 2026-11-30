@@ -8,8 +8,8 @@ vigencia: vigente
 version: LGUC MINVU act. 21-10-2026 (incorpora Ley 21.826, D.O. 24.06.2026)
 pagina_pdf: 118
 modificaciones: []
-resumen: ''
-palabras_clave: []
+resumen: "Cualquier persona puede denunciar al municipio obras que amenacen ruina o puedan desprender materiales; la DOM debe pedir al alcalde la demolición total o parcial."
+palabras_clave: ["denuncia", "edificio en ruina", "caída de materiales", "peligro de derrumbe", "demolición", "vecino", "DOM"]
 relaciones:
   cita: []
   cita_externa: []

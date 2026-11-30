@@ -10,8 +10,8 @@ pagina_pdf: '456'
 modificaciones:
 - Modificado por D.S. 75 – D.O. 25.06.01, sustituye inciso 2º.
 - Modificado por D.S. 75 – D.O. 25.06.01, sustituye inciso 3º.
-resumen: ''
-palabras_clave: []
+resumen: "En terrenos húmedos o con napa poco profunda la DOM puede exigir capas antihumedad o drenes. Prohíbe apoyar en suelos movedizos, vegetales o pantanosos sin solución de ingeniería; suelo artificial bajo responsabilidad del proyectista."
+palabras_clave: ["humedad", "capilaridad", "drenaje", "napa freática", "suelo pantanoso", "mejoramiento de suelo", "barrera hidrófuga", "tierra vegetal"]
 relaciones:
   cita: []
   cita_externa: []

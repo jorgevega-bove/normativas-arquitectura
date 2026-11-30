@@ -15,8 +15,8 @@ hijos:
 - lguc-31
 - lguc-32
 - lguc-33
-resumen: ''
-palabras_clave: []
+resumen: "Párrafo sin título propio, artículos 30 a 33 de la LGUC, dentro de la planificación urbana en particular."
+palabras_clave: ["artículos 30 a 33", "planificación urbana", "plan regulador", "planificación regional"]
 relaciones: {}
 ---
 

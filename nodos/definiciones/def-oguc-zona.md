@@ -11,8 +11,8 @@ version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '42'
 modificaciones:
 - Modificado por D.S. 75 – D.O. 25.06.01; por D.S. 177 – D.O. 25.01.05.
-resumen: ''
-palabras_clave: []
+resumen: "Porción de territorio regulado por un IPT con iguales condiciones de uso de suelo o de edificación."
+palabras_clave: ["zona", "zonificación", "zona del plan regulador", "PRC", "normas urbanísticas", "uso de suelo"]
 relaciones:
   cita: []
   cita_externa: []

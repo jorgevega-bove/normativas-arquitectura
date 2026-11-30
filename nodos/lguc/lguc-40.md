@@ -8,8 +8,8 @@ vigencia: vigente
 version: LGUC MINVU act. 21-10-2026 (incorpora Ley 21.826, D.O. 24.06.2026)
 pagina_pdf: 42
 modificaciones: []
-resumen: ''
-palabras_clave: []
+resumen: "Las SEREMI pueden designar comisiones asesoras para estudios de planificación intercomunal y coordinar su ejecución con planes de obras; en áreas metropolitanas pueden asesorar a Juntas de Alcaldes."
+palabras_clave: ["comisión asesora", "planificación intercomunal", "juntas de alcaldes", "área metropolitana", "planes de obras"]
 relaciones:
   cita: []
   cita_externa: []

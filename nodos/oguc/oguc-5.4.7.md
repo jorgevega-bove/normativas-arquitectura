@@ -8,8 +8,8 @@ vigencia: vigente
 version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '435'
 modificaciones: []
-resumen: ''
-palabras_clave: []
+resumen: "En albañilería de ladrillo o bloque sin armar, la fatiga de corte máxima es (0,5 + 0,1 sigma) kg/cm2, con sigma la compresión efectiva; en bloques huecos se usa la sección efectiva."
+palabras_clave: ["albañilería sin armar", "fatiga de corte", "ladrillo", "bloque hueco", "resistencia al corte", "compresión", "cálculo estructural"]
 relaciones:
   cita: []
   cita_externa: []

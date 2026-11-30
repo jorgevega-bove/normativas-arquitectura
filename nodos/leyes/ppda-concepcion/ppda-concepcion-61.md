@@ -7,8 +7,8 @@ padre: ppda-concepcion-cap-4-sec-7
 vigencia: vigente
 version: BCN, versión única 17-DIC-2019
 modificaciones: []
-resumen: ''
-palabras_clave: []
+resumen: "Los grupos electrógenos cumplen los límites en los plazos del decreto, salvo que antes del plazo del artículo 59 se publique una norma de emisión nacional, que entonces prevalece."
+palabras_clave: ["grupo electrógeno", "generador", "norma de emisión nacional", "plazos", "límites de emisión"]
 relaciones:
   cita:
   - ppda-concepcion-59

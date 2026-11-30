@@ -11,8 +11,8 @@ modificaciones: []
 hijos:
 - ppda-concepcion-cap-10-sec-1
 - ppda-concepcion-cap-10-sec-2
-resumen: ''
-palabras_clave: []
+resumen: "Fiscalización, verificación del cumplimiento y actualización del Plan: seguimiento de medidas, indicadores, monitoreo de calidad del aire y revisión a los cinco años."
+palabras_clave: ["fiscalización", "verificación", "actualización del Plan", "monitoreo", "indicadores", "SMA"]
 relaciones: {}
 ---
 

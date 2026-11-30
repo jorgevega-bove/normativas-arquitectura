@@ -9,8 +9,8 @@ version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '337'
 modificaciones:
 - Modificado por D.S. 75 – D.O. 25.06.01, reemplaza artículo.
-resumen: ''
-palabras_clave: []
+resumen: "Los edificios de culto cumplen las disposiciones generales de la Ordenanza, en especial las de edificios de uso público y los Capítulos 1, 2 y 3 del Título 4."
+palabras_clave: ["iglesia", "templo", "edificio de culto", "uso público", "seguridad", "evacuación"]
 relaciones:
   cita: []
   cita_externa: []

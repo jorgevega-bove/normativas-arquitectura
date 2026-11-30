@@ -11,8 +11,8 @@ version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '35'
 modificaciones:
 - Modificado por D.S. 173 – D.O. 12.03.97, sustituye definición.
-resumen: ''
-palabras_clave: []
+resumen: "Arquitecto, ingeniero civil, ingeniero constructor o constructor civil, según su ámbito de competencia, para tareas u obras de la LGUC y la Ordenanza."
+palabras_clave: ["profesional competente", "arquitecto", "ingeniero civil", "constructor civil", "ingeniero constructor", "responsable"]
 relaciones:
   cita: []
   cita_externa: []

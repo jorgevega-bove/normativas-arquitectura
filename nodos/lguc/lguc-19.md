@@ -11,8 +11,8 @@ modificaciones:
 - Reemplaza frase como aparece en el texto, por letra A) del artículo único de la Ley N°20.443 – D.O. 23.11.2010.
 - Artículo sustituido por el que aparece en el texto, por el número 6) del artículo único de la Ley Nº 19.472 - D.O. 16.09.96.
 - Agrega inciso como aparece en el texto, por letra B) del artículo único de la Ley N°20.443 – D.O. 23.11.10
-resumen: ''
-palabras_clave: []
+resumen: "Las causas por fallas del art. 18 siguen el procedimiento sumario o arbitraje; si afectan a inmuebles con un mismo permiso se aplica la acción colectiva de la Ley del Consumidor, con mínimo 6 propietarios afectados."
+palabras_clave: ["demanda colectiva", "ley del mono", "juicio por fallas", "procedimiento sumario", "arbitraje", "copropietarios", "Ley del Consumidor", "6 propietarios"]
 relaciones:
   cita:
   - lguc-18

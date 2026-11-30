@@ -11,8 +11,8 @@ version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '36'
 modificaciones:
 - Modificado por D.S. 37 – D.O. 21.03.16, agrega definición.
-resumen: ''
-palabras_clave: []
+resumen: "Instalación motorizada para transportar personas con superficie ininterrumpida paralela a la dirección del movimiento."
+palabras_clave: ["rampa mecánica", "pasillo rodante", "cinta transportadora", "andén móvil", "transporte de personas"]
 relaciones:
   cita: []
   cita_externa: []

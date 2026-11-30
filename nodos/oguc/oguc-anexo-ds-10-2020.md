@@ -8,8 +8,8 @@ vigencia: vigente
 version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '567'
 modificaciones: []
-resumen: ''
-palabras_clave: []
+resumen: "Transitorio del D.S. 10/2020: rige 180 días después del reglamento de reutilización de aguas grises (ley 21.075) y solo a proyectos con permiso solicitado desde entonces."
+palabras_clave: ["aguas grises", "reutilización", "ley 21.075", "entrada en vigencia", "DS 10 2020", "transitorio"]
 relaciones:
   cita: [ley-21075-3]
   cita_externa: []

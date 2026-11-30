@@ -8,8 +8,8 @@ vigencia: vigente
 version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '139'
 modificaciones: []
-resumen: ''
-palabras_clave: []
+resumen: "Procedimiento para que un municipio con PRC declare Zonas de Construcción Obligatoria: plano catastral 1:1.000 y memoria, propuesta al Minvu con consulta (60 días), decreto supremo y publicación en el Diario Oficial."
+palabras_clave: ["zona de construcción obligatoria", "sitios eriazos", "plano catastral", "decreto supremo", "art. 76 y 77 LGUC", "incentivos", "municipalidad", "Diario Oficial"]
 relaciones:
   cita: [lguc-76, lguc-77, lguc-74]
   cita_externa: []

@@ -7,8 +7,8 @@ padre: ppda-concepcion-cap-3-sec-3-1
 vigencia: vigente
 version: BCN, versión única 17-DIC-2019
 modificaciones: []
-resumen: ''
-palabras_clave: []
+resumen: "Si la vivienda que postula al subsidio térmico tiene ampliaciones no regularizadas, el subsidio puede aumentar para financiar obras y trámites de regularización ante la DOM, desarrollando el proyecto antes de las obras."
+palabras_clave: ["ampliaciones no regularizadas", "regularización", "ley del mono", "DOM", "subsidio térmico", "acondicionamiento térmico", "vivienda existente"]
 relaciones:
   cita: []
   cita_externa: []

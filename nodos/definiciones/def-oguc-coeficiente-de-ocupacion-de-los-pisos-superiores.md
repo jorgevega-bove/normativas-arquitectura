@@ -11,8 +11,8 @@ version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '22'
 modificaciones:
 - Modificado por D.S. 75 – D.O. 25.06.01, agrega definición.
-resumen: ''
-palabras_clave: []
+resumen: "Número que multiplicado por la superficie del predio, descontadas las áreas de utilidad pública, fija el máximo de superficie edificable en cada piso sobre el primero."
+palabras_clave: ["coeficiente de ocupación pisos superiores", "ocupación de suelo", "pisos superiores", "superficie edificada", "norma urbanística"]
 relaciones:
   cita: []
   cita_externa: []

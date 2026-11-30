@@ -8,8 +8,8 @@ vigencia: vigente
 version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '555'
 modificaciones: []
-resumen: ''
-palabras_clave: []
+resumen: "Transitorio del D.S. 192/2006: el art. 4.1.10 en su nuevo texto rige un año después de publicado el decreto."
+palabras_clave: ["art. 4.1.10", "un año", "entrada en vigencia", "DS 192 2006", "transitorio"]
 relaciones:
   cita: [oguc-4.1.10]
   cita_externa: []

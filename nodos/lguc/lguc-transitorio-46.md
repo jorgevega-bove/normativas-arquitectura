@@ -10,8 +10,8 @@ pagina_pdf: 167
 origen: Disposiciones transitorias de la Ley N°20.958 – D.O. 15.10.2016. Aportes al Espacio Público.
 articulo_origen: Artículo tercero
 modificaciones: []
-resumen: ''
-palabras_clave: []
+resumen: "Municipios sin plan regulador pueden incluir en su plan comunal de inversiones obras coherentes con el PLADECO; mientras no lo aprueben, usan los aportes solo en elaborarlo y en obras propuestas por el alcalde (art. 179)."
+palabras_clave: ["aportes al espacio público", "sin plan regulador", "plan comunal de inversiones", "PLADECO", "artículo 179", "alcalde", "Ley 20.958"]
 relaciones:
   cita: []
   cita_externa: []

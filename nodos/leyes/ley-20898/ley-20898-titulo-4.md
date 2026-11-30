@@ -15,8 +15,8 @@ hijos:
 - ley-20898-15
 - ley-20898-16
 - ley-20898-17
-resumen: ''
-palabras_clave: []
+resumen: "Agrupa los artículos 12 a 17: responsabilidades de DOM y profesionales, copropiedad, subsidios del Minvu, circulares y alcance de los plazos."
+palabras_clave: ["disposiciones generales", "responsabilidad", "copropiedad", "subsidios", "circulares", "plazos"]
 relaciones: {}
 ---
 

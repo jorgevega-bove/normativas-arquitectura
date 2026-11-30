@@ -10,8 +10,8 @@ version: BCN, versión única 17-DIC-2019
 modificaciones: []
 hijos:
 - ppda-concepcion-32
-resumen: ''
-palabras_clave: []
+resumen: "Límites de emisión para centrales termoeléctricas (artículo 32)."
+palabras_clave: ["centrales termoeléctricas", "límites de emisión", "termoeléctrica", "generación eléctrica"]
 relaciones: {}
 ---
 

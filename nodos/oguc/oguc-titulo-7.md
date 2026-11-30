@@ -10,8 +10,8 @@ version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: 517-541
 modificaciones:
 - Incorporado por D.S. 28 – D.O. 23.01.26. Agrega Título 7, Capítulos 1, 2, 3, 4 y 5, y articulado. (vigente desde 23.02.2026)
-resumen: ''
-palabras_clave: []
+resumen: "Normas aplicables en zonas decretadas afectadas por catástrofe: planes reguladores, permisos simplificados, recepciones, permisos otorgados por la SEREMI y proyectos de interés público."
+palabras_clave: ["catástrofe", "reconstrucción", "terremoto", "incendio", "zona afectada", "procedimientos simplificados", "emergencia"]
 hijos: [oguc-titulo-7-cap-1, oguc-titulo-7-cap-2, oguc-titulo-7-cap-3, oguc-titulo-7-cap-4, oguc-titulo-7-cap-5]
 ---
 

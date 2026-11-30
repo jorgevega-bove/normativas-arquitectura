@@ -8,8 +8,8 @@ vigencia: vigente
 version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '56'
 modificaciones: []
-resumen: ''
-palabras_clave: []
+resumen: "Las exigencias de la LGUC y la OGUC son las únicas que puede pedir la DOM. Regula ficha de control, comprobante de ingreso y los casos de rechazo de ingreso (solo falta de antecedentes; no si hay informe favorable de revisor independiente)."
+palabras_clave: ["requisitos de ingreso", "expediente", "comprobante de ingreso", "rechazo de ingreso", "ficha de control", "acta de observaciones", "revisor independiente", "tramitación"]
 relaciones:
   cita: []
   cita_externa: []

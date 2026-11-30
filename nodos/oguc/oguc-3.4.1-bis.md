@@ -9,8 +9,8 @@ version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '233'
 modificaciones:
 - Modificado por D.S. 99 – D.O. 06.09.08, agrega artículo.
-resumen: ''
-palabras_clave: []
+resumen: "Si la recepción incluye terrenos cedidos para equipamiento (art. 70 LGUC), se exige certificado del Conservador de Bienes Raíces sin gravámenes y certificados de SII y servicios básicos sin deudas."
+palabras_clave: ["terreno cedido", "equipamiento", "recepción definitiva", "Conservador de Bienes Raíces", "gravámenes", "contribuciones", "deudas servicios básicos", "artículo 70 LGUC"]
 relaciones:
   cita: [lguc-70, oguc-3.4.1]
   cita_externa: []

@@ -7,8 +7,8 @@ padre: ppda-concepcion-cap-4-sec-5
 vigencia: vigente
 version: BCN, versión única 17-DIC-2019
 modificaciones: []
-resumen: ''
-palabras_clave: []
+resumen: "En 12 meses, calderas y hornos sin monitoreo continuo que deban acreditar límites miden de forma discreta MP, SO2 y NOx con la frecuencia de la Tabla 24 (6 a 24 meses) según combustible y sector."
+palabras_clave: ["medición discreta", "Tabla 24", "frecuencia de medición", "calderas", "hornos", "MP", "SO2", "NOx", "combustible"]
 relaciones:
   cita: []
   cita_externa: []

@@ -6,8 +6,8 @@ titulo: "Párrafo 1° De la naturaleza jurídica y clasificación de los condomi
 padre: ley-21442-titulo-1
 vigencia: vigente
 version: "BCN versión consolidada al 2026-09-23 (descargada 2026-11-30)"
-resumen: ""
-palabras_clave: []
+resumen: "Naturaleza jurídica y clasificación de los condominios (artículo 1°)."
+palabras_clave: ["clasificación de condominios", "naturaleza jurídica", "condominio tipo A y B", "copropiedad"]
 relaciones:
   cita: []
   cita_externa: []

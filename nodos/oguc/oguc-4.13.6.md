@@ -8,8 +8,8 @@ vigencia: vigente
 version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: 368-369
 modificaciones: []
-resumen: ''
-palabras_clave: []
+resumen: "Clasifica terminales y depósitos de vehículos en categorías según superficie de terreno neto: automóviles A1 a A6 (150 m2 a más de 1.000 m2) y buses B1 a B7 (hasta 600 m2 a más de 20.000 m2)."
+palabras_clave: ["terminal de buses", "depósito de vehículos", "categorías A1 B7", "terreno neto", "taxis colectivos", "superficie", "clasificación", "maniobra"]
 relaciones:
   cita: []
   cita_externa: []

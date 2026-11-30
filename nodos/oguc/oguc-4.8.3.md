@@ -10,8 +10,8 @@ pagina_pdf: '351'
 modificaciones:
 - Modificado por D.S. 50 – D.O. 04.03.16; por D.S. 14 – D.O. 22.02.18, elimina frase (a partir del 18.11.2021, según D.S. 16 – D.O. 18.11.2020).
 - Modificado por D.S. 14 – D.O. 22.02.18, elimina inciso (a partir del 18.11.2021, según D.S. 16 – D.O. 18.11.2020).
-resumen: ''
-palabras_clave: []
+resumen: "Estacionamientos de instalaciones deportivas según el IPT; los de discapacidad son el 50% de los espacios para espectadores en silla de ruedas, mínimo 2, conectados por ruta accesible."
+palabras_clave: ["estacionamientos", "estadio", "gimnasio", "discapacidad", "dotación", "ruta accesible", "instalación deportiva"]
 relaciones:
   cita: [oguc-2.4.2]
   cita_externa: []

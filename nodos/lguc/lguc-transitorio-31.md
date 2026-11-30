@@ -11,8 +11,8 @@ origen: Disposiciones de la Ley N°20.671, D.O. 08.06.2013. “Renueva y modific
 articulo_origen: Artículo 1
 modificaciones:
 - Artículo 1° de Ley N°20.671, aplicable a solicitudes ingresadas desde 08.06.2013 hasta 04.09.2014. Solicitudes posteriores ver Ley N°20.772.
-resumen: ''
-palabras_clave: []
+resumen: "Regularización única, en 2 años, de ampliaciones de hasta 25 m2 en viviendas sociales, con declaración, especificaciones y plano esquemático; DOM resuelve en 90 días, sin derechos; segundo piso exige arquitecto o inspección."
+palabras_clave: ["ampliación vivienda social", "25 m2", "regularización", "Ley 20.671", "segundo piso", "exención de derechos", "permiso y recepción simultáneos", "ley del mono"]
 relaciones:
   cita: []
   cita_externa:

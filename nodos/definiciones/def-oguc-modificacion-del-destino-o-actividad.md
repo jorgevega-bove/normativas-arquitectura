@@ -11,8 +11,8 @@ version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '30'
 modificaciones:
 - Modificado por D.S. 13 – D.O. 28.02.22, agrega definición.
-resumen: ''
-palabras_clave: []
+resumen: "Variar el destino o actividad fijado en el permiso de edificación a otro permitido por el uso de suelo, mediante permiso de obra menor, reconstrucción, reparación, alteración o ampliación."
+palabras_clave: ["modificación del destino", "cambio de actividad", "cambio de uso", "permiso de obra menor", "uso de suelo", "destino"]
 relaciones:
   cita: []
   cita_externa: []

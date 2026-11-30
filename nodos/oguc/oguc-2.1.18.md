@@ -9,8 +9,8 @@ version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '123'
 modificaciones:
 - Modificado por D.S. 112 - D.O. 05.01.93; por D.S. 10 - D.O. 23.05.09, reemplaza artículo.
-resumen: ''
-palabras_clave: []
+resumen: "Los IPT deben reconocer áreas de protección de recursos de valor natural (borde costero, parques, reservas) y definir las de valor patrimonial cultural (ZCH, ICH, monumentos), con normas urbanísticas compatibles con su protección."
+palabras_clave: ["áreas de protección", "valor natural", "valor patrimonial", "monumento nacional", "zona de conservación histórica", "inmueble de conservación histórica", "borde costero", "patrimonio"]
 relaciones:
   cita: []
   cita_externa: []

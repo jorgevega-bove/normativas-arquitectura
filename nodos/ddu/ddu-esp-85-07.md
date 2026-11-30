@@ -12,8 +12,8 @@ vigencia: vigente
 url_fuente: https://www.minvu.gob.cl/wp-content/uploads/2019/06/DDU-ESP-085-07.pdf
 paginas: 3
 transcripcion: {metodo: 'imagen, doble pasada A/B + resolución', fecha: '2026-11-30', revisada: true, discrepancias_resueltas: 10}
-resumen: ''
-palabras_clave: []
+resumen: "Para aplicar rasantes en terrenos intervenidos, el suelo natural se determina con la topografía anterior o, si no existe, con la topografía circundante en un plano de profesional competente (art. 5.1.13 OGUC)."
+palabras_clave: ["suelo natural", "terreno intervenido", "relleno", "rasante", "art. 5.1.13", "topografía", "emparejamiento del suelo", "nivel de aplicación de rasantes"]
 relaciones:
   interpreta: [oguc-5.1.13, def-oguc-suelo-natural]
   cita: [lguc-4, oguc-1.1.2, oguc-2.6.2]

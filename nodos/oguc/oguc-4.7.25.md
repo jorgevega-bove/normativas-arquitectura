@@ -8,8 +8,8 @@ vigencia: vigente
 version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '348'
 modificaciones: []
-resumen: ''
-palabras_clave: []
+resumen: "Ningún teatro, sala de baile o de reunión abre al público sin inspección y aprobación previa de la DOM de la construcción y de sus instalaciones eléctricas, de calefacción e higiene."
+palabras_clave: ["recepción", "DOM", "teatro", "sala de baile", "apertura", "inspección", "instalaciones", "recepción final"]
 relaciones:
   cita: []
   cita_externa: []

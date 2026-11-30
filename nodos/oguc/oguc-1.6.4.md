@@ -8,8 +8,8 @@ vigencia: vigente
 version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '74'
 modificaciones: []
-resumen: ''
-palabras_clave: []
+resumen: "La declaración jurada de inicio se presenta solo en el formulario del Minvu, firmada por propietario, arquitecto y profesionales, que certifican cumplimiento de normas urbanísticas y que la obra puede habilitarse por este medio."
+palabras_clave: ["formulario Minvu", "declaración jurada", "arquitecto", "propietario", "revisor independiente", "certificación", "normas urbanísticas"]
 relaciones:
   cita: []
   cita_externa: []

@@ -11,8 +11,8 @@ modificaciones:
 - Expresión reemplazada por el número 4) del Artículo Primero de la Ley N°20.958 – D.O. 15.10.16.
 - Agrega frase por el numeral 3) letra b) del Artículo Tercero de la Ley N°21.558 – D.O. 25.04.23.
 - Expresión reemplazada por el número 2) letra a) del Artículo Tercero de la Ley N°21.558 – D.O. 25.04.23.
-resumen: ''
-palabras_clave: []
+resumen: "La garantía de urbanización por el total de obras (valores hipotecarios, boletas bancarias o pólizas) permite vender lotes antes de urbanizar; se ejecuta con certificado del DOM. Para el sector vivienda basta una carta de resguardo."
+palabras_clave: ["garantía de urbanización", "boleta de garantía", "póliza de seguro", "venta de lotes", "carta de resguardo", "urbanización pendiente", "loteo"]
 relaciones:
   cita: []
   cita_externa: []

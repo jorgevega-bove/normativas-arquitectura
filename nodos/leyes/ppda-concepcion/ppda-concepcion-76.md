@@ -7,8 +7,8 @@ padre: ppda-concepcion-cap-7
 vigencia: vigente
 version: BCN, versión única 17-DIC-2019
 modificaciones: []
-resumen: ''
-palabras_clave: []
+resumen: "Durante los episodios críticos la SEREMI aplica un plan comunicacional: datos de calidad del aire, pronóstico diario, medidas, información a los organismos y un canal de denuncias."
+palabras_clave: ["plan comunicacional", "difusión", "denuncias", "pronóstico diario", "episodios críticos", "calidad del aire"]
 relaciones:
   cita: []
   cita_externa: []

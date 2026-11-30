@@ -9,8 +9,8 @@ version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '161'
 modificaciones:
 - Modificado por D.S. 143 – D.O. 27.09.03, agrega nuevo artículo.
-resumen: ''
-palabras_clave: []
+resumen: "Grados mínimos de urbanización exigidos para subdividir o urbanizar en área rural (art. 55 LGUC): agua potable, alcantarillado, aguas lluvias, pavimentación y electricidad; casos especiales de viviendas hasta 1.000 UF."
+palabras_clave: ["área rural", "artículo 55", "subdivisión rural", "parcelas de agrado", "agua potable", "alcantarillado", "electricidad", "informe favorable Seremi", "urbanización mínima", "viviendas sociales"]
 relaciones:
   cita: [lguc-55, oguc-3.2.5, oguc-6.2.8, oguc-6.3.3]
   cita_externa: []

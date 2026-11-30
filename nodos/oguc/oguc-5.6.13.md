@@ -8,8 +8,8 @@ vigencia: vigente
 version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: 451-452
 modificaciones: []
-resumen: ''
-palabras_clave: []
+resumen: "Edificaciones de madera: pilares aislados 95 x 95 mm (145 x 145 con segundo piso), arriostramiento, anclajes de 6 mm cada 0,50 m al sobrecimiento, unión de diafragmas con 3 pernos de 8 mm y entramados estancos."
+palabras_clave: ["casa de madera", "pilares", "anclajes", "sobrecimiento", "pernos", "arriostramiento", "estanqueidad", "humedad", "mansarda"]
 relaciones:
   cita: []
   cita_externa: []

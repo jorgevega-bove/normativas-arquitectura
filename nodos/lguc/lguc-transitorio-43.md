@@ -10,8 +10,8 @@ pagina_pdf: 166
 origen: Prorroga vigencia artículo 116 Bis D) por Decreto N°10 – D.O. 06.04.2016. En relación a las Zonas afectadas por catástrofe de acuerdo al Decreto Supremo N°947 (Interior), de 2014. (En Comunas de Valparaíso y Viña del Mar afectadas por incendio forestal)
 articulo_origen: Artículo único
 modificaciones: []
-resumen: ''
-palabras_clave: []
+resumen: "Prorroga dos años el artículo 116 bis D para las zonas de catástrofe del DS 947 de 2014 (incendio forestal en Valparaíso y Viña del Mar)."
+palabras_clave: ["zona de catástrofe", "incendio Valparaíso", "Viña del Mar", "116 bis D", "prórroga", "Decreto 10", "reconstrucción"]
 relaciones:
   cita: []
   cita_externa:

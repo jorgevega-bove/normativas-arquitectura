@@ -8,8 +8,8 @@ nombre: DE LA URBANIZACIÓN
 vigencia: vigente
 version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: 213-235
-resumen: ''
-palabras_clave: []
+resumen: "Urbanización: permisos de las obras y sus trámites, ejecución de las obras, garantías y recepción de obras con sus transferencias e inscripciones."
+palabras_clave: ["urbanización", "loteo", "permisos", "obras", "garantías", "recepción", "inscripción", "subdivisión"]
 hijos: [oguc-titulo-3-cap-1, oguc-titulo-3-cap-2, oguc-titulo-3-cap-3, oguc-titulo-3-cap-4]
 ---
 

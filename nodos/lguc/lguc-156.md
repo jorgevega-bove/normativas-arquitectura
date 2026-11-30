@@ -8,8 +8,8 @@ vigencia: vigente
 version: LGUC MINVU act. 21-10-2026 (incorpora Ley 21.826, D.O. 24.06.2026)
 pagina_pdf: 119
 modificaciones: []
-resumen: ''
-palabras_clave: []
+resumen: "Si el derrumbe es inminente, la Alcaldía puede adoptar de inmediato medidas, incluso demoler sin trámite a cuenta del propietario, dejando acta firmada por el DOM, Carabineros y un ministro de fe."
+palabras_clave: ["peligro inminente", "derrumbe", "demolición de emergencia", "acta", "Carabineros", "alcalde", "riesgo de colapso"]
 relaciones:
   cita: []
   cita_externa: []

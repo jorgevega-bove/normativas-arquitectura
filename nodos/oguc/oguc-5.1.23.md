@@ -8,8 +8,8 @@ vigencia: vigente
 version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: 412-413
 modificaciones: []
-resumen: ''
-palabras_clave: []
+resumen: "Permite recepcionar una edificación por partes si cada una puede habilitarse independientemente: carta del arquitecto, planos de lo terminado, cuadro de superficies, cuota de estacionamientos y certificados parciales."
+palabras_clave: ["recepción parcial", "recepción definitiva parcial", "habilitación independiente", "certificados de servicios", "estacionamientos", "recepción por etapas"]
 relaciones:
   cita: []
   cita_externa: []

@@ -8,8 +8,8 @@ vigencia: vigente
 version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '464'
 modificaciones: []
-resumen: ''
-palabras_clave: []
+resumen: "Antes de demoler un edificio o muro con faroles, placas de calles o soportes de líneas, el constructor avisa a las empresas con 10 días de anticipación e informa a la DOM la fecha del aviso."
+palabras_clave: ["demolición", "aviso previo", "10 días", "alumbrado público", "postes", "empresas de servicios", "constructor"]
 relaciones:
   cita: []
   cita_externa: []

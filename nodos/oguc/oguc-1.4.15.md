@@ -8,8 +8,8 @@ vigencia: vigente
 version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '63'
 modificaciones: []
-resumen: ''
-palabras_clave: []
+resumen: "Toda obra de urbanización o edificación debe ejecutarse con sujeción estricta a los planos, especificaciones y antecedentes aprobados por la DOM."
+palabras_clave: ["ejecución conforme a planos", "obra disconforme", "permiso aprobado", "especificaciones técnicas"]
 relaciones:
   cita: []
   cita_externa: []

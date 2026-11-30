@@ -1,0 +1,29 @@
+---
+id: ley-19300-titulo-5
+tipo: estructura
+fuente: "Ley 19.300"
+titulo: "TITULO V Del Fondo de Protección Ambiental"
+padre: ley-19300
+vigencia: vigente
+version: "BCN versión consolidada al 2026-10-17 (descargada 2026-11-30)"
+resumen: "Título V, Fondo de Protección Ambiental: su objeto, selección de proyectos (500 UF) y composición."
+palabras_clave: ["Fondo de Protección Ambiental", "FPA", "financiamiento", "proyectos ambientales", "donaciones"]
+relaciones:
+  cita: []
+  cita_externa: []
+---
+
+## Texto literal
+
+TITULO V
+
+Del Fondo de Protección Ambiental
+
+## Contenido
+
+- [[ley-19300-66]] Artículo 66
+- [[ley-19300-67]] Artículo 67
+- [[ley-19300-68]] Artículo 68
+
+<!-- generado:inicio -->
+<!-- generado:fin -->

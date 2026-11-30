@@ -7,8 +7,8 @@ padre: ppda-concepcion-cap-7
 vigencia: vigente
 version: BCN, versión única 17-DIC-2019
 modificaciones: []
-resumen: ''
-palabras_clave: []
+resumen: "Durante la gestión de episodios críticos, los organismos competentes intensifican con sus medios disponibles las fiscalizaciones habituales."
+palabras_clave: ["fiscalización", "episodios críticos", "intensificación", "organismos competentes"]
 relaciones:
   cita: []
   cita_externa: []

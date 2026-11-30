@@ -9,8 +9,8 @@ version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '61'
 modificaciones:
 - Modificado por D.S. 217 – D.O. 20.02.02, reemplaza inciso 3º por incisos 3º y 4º.
-resumen: ''
-palabras_clave: []
+resumen: "La DOM debe formular en un solo acto, por Acta de Observaciones, todas las observaciones citando la norma incumplida. Si no se subsanan en 60 días, rechaza la solicitud y devuelve los antecedentes."
+palabras_clave: ["acta de observaciones", "observaciones DOM", "plazo 60 días", "rechazo de solicitud", "revisor independiente", "subsanar"]
 relaciones:
   cita: []
   cita_externa: []

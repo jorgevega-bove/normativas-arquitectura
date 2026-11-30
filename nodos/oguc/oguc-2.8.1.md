@@ -8,8 +8,8 @@ vigencia: vigente
 version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: 209-210
 modificaciones: []
-resumen: ''
-palabras_clave: []
+resumen: "Cada municipio debe elaborar un plan comunal de inversiones en infraestructura de movilidad y espacio público (cartera priorizada y plano), aprobado por el Concejo, publicado en el Diario Oficial y actualizado al menos cada 10 años."
+palabras_clave: ["plan comunal de inversiones", "movilidad", "espacio público", "aportes al espacio público", "cartera de proyectos", "concejo municipal", "ciclovías", "áreas verdes"]
 relaciones:
   cita: [lguc-176, lguc-180]
   cita_externa: []

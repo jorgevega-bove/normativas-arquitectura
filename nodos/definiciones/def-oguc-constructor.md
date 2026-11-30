@@ -10,8 +10,8 @@ vigencia: vigente
 version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '23'
 modificaciones: []
-resumen: ''
-palabras_clave: []
+resumen: "Profesional competente a cargo de ejecutar una obra sujeta a la LGUC; también la persona jurídica con ese objeto social que actúa mediante un profesional competente."
+palabras_clave: ["constructor", "constructora", "contratista", "ejecución de obra", "profesional competente", "empresa constructora"]
 relaciones:
   cita: []
   cita_externa: []

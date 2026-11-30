@@ -6,8 +6,8 @@ titulo: "TÍTULO IV DE LA ADMINISTRACIÓN DE LAS COPROPIEDADES"
 padre: ley-21442-articulo-primero
 vigencia: vigente
 version: "BCN versión consolidada al 2026-09-23 (descargada 2026-11-30)"
-resumen: ""
-palabras_clave: []
+resumen: "Administración de las copropiedades: órganos, asamblea, quórum, citaciones, comité de administración, administrador y subadministraciones."
+palabras_clave: ["administración de condominios", "asamblea", "comité de administración", "administrador", "quórum", "subadministración"]
 relaciones:
   cita: []
   cita_externa: []

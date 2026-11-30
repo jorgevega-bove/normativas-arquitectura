@@ -14,8 +14,8 @@ modificaciones:
 - Modificado por D.S. 171 – D.O. 17.01.97; por D.S. 89 – D.O. 29.07.98, suprime Tabla 2, reemplaza inciso 2º y agrega nuevos incisos 3º, 5º y 6º.
 - Modificado por D.S. 75 – D.O. 25.06.01, agrega nuevo inciso.
 - Modificado por D.S. 14 – D.O. 22.02.18, agrega los siguientes artículos 2.2.5. Bis, 2.2.5. Bis A, 2.2.5. Bis B, 2.2.5. Bis C, 2.2.5. Bis D y 2.2.5. Bis E (vigentes desde el 18.11.2020).
-resumen: ''
-palabras_clave: []
+resumen: "Cesiones gratuitas obligatorias en loteos para áreas verdes, equipamiento y circulaciones según tabla por densidad bruta; 20% del área verde para deporte; cómo calcular la densidad y cómo disponer las áreas verdes (mín. 3 m de ancho)."
+palabras_clave: ["cesiones", "loteo", "áreas verdes", "equipamiento", "densidad bruta", "tabla de cesión", "porcentaje a ceder", "artículo 70 LGUC", "circulaciones", "multicancha", "terreno a ceder"]
 relaciones:
   cita: [lguc-70, oguc-1.1.2]
   cita_externa: []

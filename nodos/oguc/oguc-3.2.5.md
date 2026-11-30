@@ -12,8 +12,8 @@ modificaciones:
 - Modificado por D.S. 50 – D.O. 04.03.16, reemplaza y agrega expresiones.
 - Modificado por D.S. 50 – D.O. 04.03.16, agrega frase.
 - Modificado por D.S. 75 – D.O. 25.06.01; por D.S. 50 – D.O. 04.03.16, reemplaza expresión.
-resumen: ''
-palabras_clave: []
+resumen: "La pavimentación de vías de la urbanización es de cargo del urbanizador; SERVIU fija las especificaciones. Fija anchos mínimos de calzada y vereda por tipo de vía y pasaje, y calzada de hormigón vibrado de 0,12 m mínimo."
+palabras_clave: ["pavimentación", "calzada", "vereda", "ancho mínimo de calzada", "pasajes", "SERVIU", "hormigón vibrado", "solera", "acera", "vía local"]
 relaciones:
   cita: [oguc-2.2.4, oguc-2.2.8]
   cita_externa: []

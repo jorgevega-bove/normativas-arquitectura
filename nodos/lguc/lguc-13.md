@@ -8,8 +8,8 @@ vigencia: vigente
 version: LGUC MINVU act. 21-10-2026 (incorpora Ley 21.826, D.O. 24.06.2026)
 pagina_pdf: 16
 modificaciones: []
-resumen: ''
-palabras_clave: []
+resumen: "Prohíbe a funcionarios municipales intervenir en estudios u obras de particulares en su comuna si deben ser aprobadas por su departamento; excepción con autorización del alcalde si es predio propio o de parientes. Sanción hasta destitución."
+palabras_clave: ["incompatibilidad funcionario municipal", "prohibición", "conflicto de interés", "funcionario DOM", "parientes", "sumario", "destitución"]
 relaciones:
   cita: []
   cita_externa: []

@@ -12,8 +12,8 @@ modificaciones: []
 hijos:
 - lguc-titulo-3-cap-1
 - lguc-titulo-3-cap-2
-resumen: ''
-palabras_clave: []
+resumen: "Construcción en la LGUC: normas de diseño y ejecución de obras de urbanización, edificación e instalaciones complementarias."
+palabras_clave: ["construcción", "normas de diseño", "permisos de edificación", "recepción de obras", "obras de urbanización", "instalaciones"]
 relaciones: {}
 ---
 

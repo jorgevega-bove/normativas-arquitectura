@@ -11,8 +11,8 @@ modificaciones:
 - Agrega en el inciso cuarto las siguientes oraciones por el número 19 letra a) del artículo 1 de la Ley N°21.718 – D.O. 29.11.24. (vigente desde el 14.01.25)
 - Sustituye frase por la letra b) del número 19 del artículo 1 de la Ley N°21.718 – D.O. 29.11.24(vigente desde el 14.01.25).
 - Artículo reemplazado por el número 17), del artículo único de la Ley Nº 19.472 - D.O. 16.09.96., y artículo reemplazado como aparece en el texto por número 9) del artículo segundo de la Ley N°20.703 – D.0. 05.11.13.
-resumen: ''
-palabras_clave: []
+resumen: "El constructor debe aplicar medidas de gestión y control de calidad (documento en obra y declaración jurada final); en edificios de uso público es obligatorio un ITO independiente inscrito. Exige Libro de Obras permanente en faena."
+palabras_clave: ["ITO", "inspector técnico de obra", "control de calidad", "libro de obras", "constructor", "declaración jurada", "edificio de uso público", "faena", "supervisión de obra"]
 relaciones:
   cita:
   - lguc-5

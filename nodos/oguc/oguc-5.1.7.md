@@ -10,8 +10,8 @@ pagina_pdf: 403-404
 modificaciones:
 - D.O. 10.08.02, rectifica expresión. 23 3 1D8 .O. 10.08.02, rectifica expresión.
 - Modificado por D.S. 112 – D.O. 05.01.93; por D.S. 173 – D.O. 12.03.97; por D.S. 115 – D.O. 03.08.02, reemplaza artículo.
-resumen: ''
-palabras_clave: []
+resumen: "Toda edificación requiere proyecto de cálculo estructural de ingeniero o arquitecto, con memoria y planos; se exceptúan las menores de 100 m², obras menores y clases C a F con carga de ocupación bajo 20 personas."
+palabras_clave: ["cálculo estructural", "proyecto estructural", "memoria de cálculo", "planos de estructura", "ingeniero civil", "exención de cálculo", "100 m²", "calculista"]
 relaciones:
   cita: []
   cita_externa: [NCh 433]

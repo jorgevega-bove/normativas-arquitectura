@@ -9,8 +9,8 @@ version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '353'
 modificaciones:
 - Modificado por D.S. 75 – D.O. 25.06.01, reemplaza artículo.
-resumen: ''
-palabras_clave: []
+resumen: "Establecimientos de hospedaje de 3 o más pisos con más de 50 habitaciones o carga sobre 50 personas deben tener al menos dos escaleras, una de ellas puede ser de servicio."
+palabras_clave: ["hotel", "dos escaleras", "escalera de servicio", "50 habitaciones", "hospedaje", "evacuación"]
 relaciones:
   cita: []
   cita_externa: []

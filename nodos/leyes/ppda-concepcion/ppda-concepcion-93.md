@@ -7,8 +7,8 @@ padre: ppda-concepcion-cap-10-sec-1
 vigencia: vigente
 version: BCN, versión única 17-DIC-2019
 modificaciones: []
-resumen: ''
-palabras_clave: []
+resumen: "La SMA fiscaliza el cumplimiento permanente de las medidas del decreto, sin perjuicio de las atribuciones de los organismos sectoriales que participan."
+palabras_clave: ["fiscalización", "Superintendencia del Medio Ambiente", "cumplimiento del Plan", "organismos sectoriales"]
 relaciones:
   cita: []
   cita_externa: []

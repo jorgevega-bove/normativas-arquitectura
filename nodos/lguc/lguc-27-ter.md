@@ -9,8 +9,8 @@ version: LGUC MINVU act. 21-10-2026 (incorpora Ley 21.826, D.O. 24.06.2026)
 pagina_pdf: 26
 modificaciones:
 - Artículo 5 numeral 4 de la Ley N°21.807 – D.O. 16.02.26, incorpora el artículo 27 ter.
-resumen: ''
-palabras_clave: []
+resumen: "El proceso de planificación urbana de un IPT parte con un acto de inicio y tiene tres etapas: preparación, diseño y aprobación. Fija el contenido del acto de inicio y el acuerdo del consejo regional o concejo municipal."
+palabras_clave: ["acto de inicio", "etapas de planificación", "plan regulador", "IPT", "preparación diseño aprobación", "imagen objetivo", "consulta pública"]
 relaciones:
   cita:
   - lguc-36

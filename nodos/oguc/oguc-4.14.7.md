@@ -8,8 +8,8 @@ vigencia: vigente
 version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: 378-379
 modificaciones: []
-resumen: ''
-palabras_clave: []
+resumen: "Al solicitar permiso para establecimientos industriales o de bodegaje se agregan planos de maquinarias e instalaciones (escala 1:100 o mayor) y detalle del uso de cursos de agua, fuerza motriz y medidas para no dañar a vecinos."
+palabras_clave: ["permiso de edificación", "industria", "planos de maquinaria", "escala 1:100", "cursos de agua", "fuerza motriz", "antecedentes", "DOM"]
 relaciones:
   cita: []
   cita_externa: []

@@ -6,8 +6,8 @@ titulo: "Artículo 7° transitorio"
 padre: ley-21442-transitorios
 vigencia: vigente
 version: "BCN versión consolidada al 2026-09-23 (descargada 2026-11-30)"
-resumen: ""
-palabras_clave: []
+resumen: "El mayor gasto fiscal del primer año se financia con el presupuesto del Minvu y, en lo que falte, con el Tesoro Público."
+palabras_clave: ["financiamiento", "gasto fiscal", "presupuesto", "Minvu", "transitorio"]
 relaciones:
   cita: []
   cita_externa: []

@@ -8,8 +8,8 @@ vigencia: vigente
 version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '239'
 modificaciones: []
-resumen: ''
-palabras_clave: []
+resumen: "Clasifica los locales en cuatro grupos según su exigencia acústica (aislados, parcialmente aislados, sin exigencias, ruidosos). Los ruidosos no van en zonas habitacionales ni a menos de 100 m de los del grupo 1."
+palabras_clave: ["acústica", "ruido", "aislación acústica", "locales ruidosos", "contaminación acústica", "clasificación acústica", "100 m", "zona habitacional"]
 relaciones:
   cita: []
   cita_externa: []

@@ -9,8 +9,8 @@ version: LGUC MINVU act. 21-10-2026 (incorpora Ley 21.826, D.O. 24.06.2026)
 pagina_pdf: 145
 modificaciones:
 - Agrega artículo por número 26 del artículo 1 de la Ley N°21.718 – D.O. 29.11.24. (vigente desde el 14.01.25)
-resumen: ''
-palabras_clave: []
+resumen: "Las Seremi de Salud deben pronunciarse en 20 días (prorrogable una vez por otros 20) sobre viviendas y equipamientos según los arts. 69, 71 y 78 del Código Sanitario; si no responden, el proyecto se tiene por aprobado."
+palabras_clave: ["Seremi de Salud", "Código Sanitario", "plazo 20 días", "silencio positivo", "aprobación tácita", "viviendas", "informe sanitario"]
 relaciones:
   cita: []
   cita_externa:

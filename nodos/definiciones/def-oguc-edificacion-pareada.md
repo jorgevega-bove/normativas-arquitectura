@@ -11,8 +11,8 @@ version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '24'
 modificaciones:
 - Modificado por D.S. 112 – D.O. 05.01.93, sustituye definición.
-resumen: ''
-palabras_clave: []
+resumen: "Dos edificaciones emplazadas desde un deslinde común con igual línea de fachada, altura y longitud de pareo; las fachadas no pareadas cumplen las normas de edificación aislada."
+palabras_clave: ["pareo", "casa pareada", "adosamiento", "deslinde común", "sistema de agrupamiento", "edificación aislada"]
 relaciones:
   cita: []
   cita_externa: []

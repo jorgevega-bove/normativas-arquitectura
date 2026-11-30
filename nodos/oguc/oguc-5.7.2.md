@@ -8,8 +8,8 @@ vigencia: vigente
 version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '453'
 modificaciones: []
-resumen: ''
-palabras_clave: []
+resumen: "Los cimientos deben tener la superficie para que la presión máxima sobre el terreno no exceda el valor admisible según norma oficial o, a falta de ella, la calidad del terreno."
+palabras_clave: ["cimientos", "presión admisible", "mecánica de suelos", "capacidad de soporte", "fundaciones", "terreno"]
 relaciones:
   cita: []
   cita_externa: []

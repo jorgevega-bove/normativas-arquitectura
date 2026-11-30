@@ -7,8 +7,8 @@ padre: ppda-concepcion-cap-10-sec-1
 vigencia: vigente
 version: BCN, versión única 17-DIC-2019
 modificaciones: []
-resumen: ''
-palabras_clave: []
+resumen: "En 12 meses el MMA determina las acciones para mejorar y rediseñar el monitoreo de calidad del aire y meteorología, y oficializa la nueva red por resolución."
+palabras_clave: ["red de monitoreo", "calidad del aire", "meteorología", "rediseño", "resolución MMA"]
 relaciones:
   cita: []
   cita_externa: []

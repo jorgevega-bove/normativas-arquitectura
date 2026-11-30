@@ -11,8 +11,8 @@ version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '42'
 modificaciones:
 - Modificado por D.S. 75 – D.O. 25.06.01; por D.S. 217 – D.O. 20.02.02, sustituye definición.
-resumen: ''
-palabras_clave: []
+resumen: "Envolvente máxima en m3 resultante de aplicar rasantes, distanciamientos, antejardines y alturas máximas a un terreno."
+palabras_clave: ["volumen teórico", "envolvente máxima", "cabida", "rasantes", "distanciamientos", "antejardín", "altura máxima", "estudio de cabida"]
 relaciones:
   cita: []
   cita_externa: []

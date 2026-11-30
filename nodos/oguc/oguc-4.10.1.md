@@ -8,8 +8,8 @@ vigencia: vigente
 version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '357'
 modificaciones: []
-resumen: ''
-palabras_clave: []
+resumen: "Los centros comerciales deben cumplir las normas generales y las de este Capítulo, que prevalecen en caso de contradicción, además del Código Sanitario, en especial condiciones de trabajo y alimentos."
+palabras_clave: ["centro comercial", "mall", "Código Sanitario", "locales de alimentos", "prevalencia", "ámbito de aplicación", "comercio"]
 relaciones:
   cita: []
   cita_externa: []

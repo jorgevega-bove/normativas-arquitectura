@@ -6,8 +6,8 @@ titulo: "TÍTULO IV De la seguridad del condominio"
 padre: ds-7-2025
 vigencia: vigente
 version: "BCN versión consolidada al 2025-01-09 (descargada 2026-11-30)"
-resumen: ""
-palabras_clave: []
+resumen: "Trata la seguridad del condominio (arts. 33 a 40): planes de emergencia y evacuación, su entrega a Carabineros y Bomberos, ingreso forzado a unidades y seguro colectivo contra incendio."
+palabras_clave: ["seguridad del condominio", "plan de emergencia", "plan de evacuación", "seguro contra incendio", "ingreso forzado", "Bomberos"]
 relaciones:
   cita: []
   cita_externa: []

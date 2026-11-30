@@ -9,8 +9,8 @@ version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '140'
 modificaciones:
 - Modificado por D.S. 177 – D.O. 25.01.03, agrega artículo.
-resumen: ''
-palabras_clave: []
+resumen: "Fija los requisitos para declarar zonas o inmuebles de conservación histórica (valor cultural, relevancia urbanística, hito arquitectónico, relación con monumentos nacionales); pueden regirse por normas especiales del art. 2.1.10."
+palabras_clave: ["conservación histórica", "ZCH", "ICH", "inmueble de conservación histórica", "zona típica", "monumento histórico", "patrimonio", "art. 60 LGUC", "demolición"]
 relaciones:
   cita: [lguc-60, oguc-2.1.10, oguc-2.7.8]
   cita_externa: []

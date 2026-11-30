@@ -11,8 +11,8 @@ version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '25'
 modificaciones:
 - Modificado por D.S. 75 – D.O. 25.06.01, agrega definición.
-resumen: ''
-palabras_clave: []
+resumen: "Edificio con sistema automático de extinción de incendio diseñado y recepcionado por un profesional competente."
+palabras_clave: ["protección activa", "sprinklers", "extinción automática", "rociadores", "incendio", "protección contra incendio"]
 relaciones:
   cita: []
   cita_externa: []

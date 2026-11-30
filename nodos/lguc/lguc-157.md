@@ -8,8 +8,8 @@ vigencia: vigente
 version: LGUC MINVU act. 21-10-2026 (incorpora Ley 21.826, D.O. 24.06.2026)
 pagina_pdf: 119
 modificaciones: []
-resumen: ''
-palabras_clave: []
+resumen: "El Seremi Minvu puede ordenar paralizar y demoler obras que contravengan el plan regulador o sin permiso, con solo informe del DOM (15 días). Reclamo ante la justicia en 10 días hábiles; si no, el Serviu demuele."
+palabras_clave: ["paralización", "demolición", "SEREMI", "obra sin permiso", "contra plan regulador", "informe DOM 15 días", "reclamo 10 días hábiles", "Serviu"]
 relaciones:
   cita:
   - lguc-151

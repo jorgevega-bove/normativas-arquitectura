@@ -7,8 +7,8 @@ padre: ppda-concepcion-cap-9
 vigencia: vigente
 version: BCN, versión única 17-DIC-2019
 modificaciones: []
-resumen: ''
-palabras_clave: []
+resumen: "En 18 meses la SEREMI de Medio Ambiente, municipios y SEREMI de Vivienda elaboran un programa para subir las áreas verdes por habitante de 4,1 a 6,0 m2/hab, con FNDR o financiamiento sectorial."
+palabras_clave: ["áreas verdes", "m2 por habitante", "4,1 a 6,0", "SEREMI MINVU", "FNDR", "plazas y parques"]
 relaciones:
   cita: []
   cita_externa: []

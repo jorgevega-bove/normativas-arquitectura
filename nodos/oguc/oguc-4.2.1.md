@@ -9,8 +9,8 @@ version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '283'
 modificaciones:
 - Modificado por D.S. 40 – D.O. 20.06.95; por D.S. 29 – D.O. 30.04.96, por D.S. 75 – D.O. 25.06.01, reemplaza artículo.
-resumen: ''
-palabras_clave: []
+resumen: "Ámbito del Capítulo de condiciones de seguridad y evacuación: áreas comunes de edificios colectivos y áreas de público de edificios de uso público. Prevalecen normas especiales por destino. El 4.2.7 aplica a casi toda edificación."
+palabras_clave: ["evacuación", "seguridad", "áreas comunes", "edificio de uso público", "edificio colectivo", "ámbito de aplicación", "privación de libertad"]
 relaciones:
   cita: [oguc-4.2.7]
   cita_externa: []

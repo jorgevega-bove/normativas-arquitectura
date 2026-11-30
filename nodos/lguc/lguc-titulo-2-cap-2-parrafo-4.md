@@ -23,8 +23,8 @@ hijos:
 - lguc-49
 - lguc-50
 - lguc-51
-resumen: ''
-palabras_clave: []
+resumen: "Planificación urbana comunal: artículos 41 a 51, incluidos 43 bis y 43 ter."
+palabras_clave: ["planificación comunal", "plan regulador comunal", "PRC", "plan seccional", "límite urbano", "municipalidad", "zonificación"]
 relaciones: {}
 ---
 

@@ -9,8 +9,8 @@ version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: 46-47
 modificaciones:
 - Modificado por D.S. 75 – D.O. 25.06.01; por D.S. 115 – D.O. 03.08.02, sustituye expresión.
-resumen: ''
-palabras_clave: []
+resumen: "Planos y especificaciones deben ir firmados por los profesionales y el propietario; el dominio se acredita con declaración jurada. Para anteproyectos basta promesa de compraventa. La DOM no estudia títulos de dominio."
+palabras_clave: ["firma de planos", "propietario", "declaración jurada", "dominio", "anteproyecto", "promesa de compraventa", "fusión de terrenos", "título de dominio"]
 relaciones:
   cita: []
   cita_externa: []

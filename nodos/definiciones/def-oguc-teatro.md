@@ -10,8 +10,8 @@ vigencia: vigente
 version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '40'
 modificaciones: []
-resumen: ''
-palabras_clave: []
+resumen: "Local destinado a espectáculos públicos."
+palabras_clave: ["teatro", "sala de espectáculos", "auditorio", "cine", "equipamiento cultural", "espectáculos"]
 relaciones:
   cita: []
   cita_externa: []

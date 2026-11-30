@@ -10,8 +10,8 @@ vigencia: vigente
 version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '35'
 modificaciones: []
-resumen: ''
-palabras_clave: []
+resumen: "Espacio libre de uso público destinado, entre otros, al esparcimiento y la circulación peatonal."
+palabras_clave: ["plaza", "espacio público", "área verde", "plazoleta", "espacio libre"]
 relaciones:
   cita: []
   cita_externa: []

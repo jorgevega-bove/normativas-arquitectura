@@ -10,8 +10,8 @@ pagina_pdf: 94
 modificaciones:
 - Intercala y elimina frase según número 5. del artículo 88 de la Ley N°21.770 – D.O. 29.09.25.
 - Artículo agregado por la letra b) del artículo 1°.- de la Ley N°20.599 - D.O. 11.06.12. Su artículo 2° introduce modificaciones en la Ley N°18.168, General de Telecomunicaciones. Su artículo 3° crea fondo concursable para desarrollo, investigaciones de sistemas radiantes de telecomunicaciones Sus disposiciones transitorias contienen 5 artículos.
-resumen: ''
-palabras_clave: []
+resumen: "Torres de antenas de 3 m o menos, las sobre edificios de más de cinco pisos y las rurales requieren solo aviso de instalación a la DOM; colocalizar en torre existente no requiere permiso ni aviso."
+palabras_clave: ["aviso de instalación", "antena pequeña", "torre hasta 3 metros", "antena en azotea", "colocalización", "zona rural", "telecomunicaciones"]
 relaciones:
   cita:
   - lguc-2-bis

@@ -10,8 +10,8 @@ pagina_pdf: '79'
 modificaciones:
 - Modificado por D.S. 57 – D.O. 06.04.23, reemplaza vocablo “acción” por “competencia”
 - Modificado por D.S. 29 – D.O. 14.02.26, agrega inciso final.
-resumen: ''
-palabras_clave: []
+resumen: "Define la planificación urbana y sus instrumentos, cada uno con ámbito propio. La LGUC y la OGUC priman sobre los IPT; los de mayor nivel obligan a los menores. Exige criterios de integración e inclusión social y urbana."
+palabras_clave: ["planificación urbana", "IPT", "plan regulador", "jerarquía de normas", "integración social", "instrumentos de planificación territorial"]
 relaciones:
   cita: []
   cita_externa: []

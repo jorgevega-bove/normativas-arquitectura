@@ -8,8 +8,8 @@ vigencia: vigente
 version: LGUC MINVU act. 21-10-2026 (incorpora Ley 21.826, D.O. 24.06.2026)
 pagina_pdf: 60
 modificaciones: []
-resumen: ''
-palabras_clave: []
+resumen: "La subdivisión o loteo de terrenos fiscales urbanos sigue el plan regulador y se aprueba por la DOM; en áreas rurales con fin no agrícola requiere informe favorable de la SEREMI de Vivienda y obras mínimas de urbanización."
+palabras_clave: ["terrenos fiscales", "subdivisión", "loteo", "DOM", "área rural", "título de dominio", "urbanización mínima"]
 relaciones:
   cita: []
   cita_externa: []

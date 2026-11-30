@@ -9,8 +9,8 @@ version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '150'
 modificaciones:
 - Modificado por D.S. 99 - D.O. 06.09.08, reemplaza artículo.
-resumen: ''
-palabras_clave: []
+resumen: "Los terrenos cedidos para equipamiento se inscriben a nombre de la Municipalidad en el Conservador de Bienes Raíces, con el certificado de recepción definitiva emitido por el DOM."
+palabras_clave: ["inscripción", "conservador de bienes raíces", "terrenos cedidos", "recepción definitiva", "DOM", "municipalidad", "cesión de terreno", "equipamiento"]
 relaciones:
   cita: []
   cita_externa: []

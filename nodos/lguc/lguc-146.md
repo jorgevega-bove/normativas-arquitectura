@@ -10,8 +10,8 @@ pagina_pdf: 117
 modificaciones:
 - Artículo 1° numeral 24 de la Ley N°21.718 – D.O. 29.11.24, reemplaza inciso segundo del artículo 146. Vigente desde 23.04.26 en conformidad artículo tercero transitorio de la Ley N°21.718, que dispuso que las enmiendas relativas a los artículos 119 bis, 144 bis, 145 y 146 de la LGUC entrarán en vigencia una vez publicada en el Diario Oficial la modificación a la OGUC, lo que se concretó mediante el Decreto 10 – D.O. 23.02.26.
 - Inciso agregado por el número 3 del artículo único de la Ley N°20.943 – D.O. 19.08.16
-resumen: ''
-palabras_clave: []
+resumen: "El Director de Obras puede ordenar la paralización de obras, de inmediato si no hay permiso o declaración, hay disconformidad con el proyecto, falta supervisión técnica o hay riesgo, fijando plazo para subsanar."
+palabras_clave: ["paralización de obra", "orden de paralizar", "obra sin permiso", "clausura de obra", "fiscalización", "riesgo", "DOM", "plazo para subsanar"]
 relaciones:
   cita:
   - lguc-55

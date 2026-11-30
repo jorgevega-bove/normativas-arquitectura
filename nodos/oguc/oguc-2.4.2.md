@@ -19,8 +19,8 @@ modificaciones:
 - Modificado por D.S. 50 - D.O. 04.03.16, intercala inciso.
 - Modificado por D.S. 193 - D.O. 13.01.06, elimina locución.
 - Modificado por D.S. 28 - D.O. 27.04.95; por D.S. 75 – D.O. 25.06.01; por D.S. 10 - D.O. 23.05.09, sustituye incisos 2° al 4° por incisos 2° al 8°, pasando incisos 5° al 7° a ser incisos 9° al 11°, y se elimina inciso final.
-resumen: ''
-palabras_clave: []
+resumen: "Cumplimiento y diseño de estacionamientos: en el mismo predio o hasta 300 m (vivienda) y 600 m (otros usos); medidas mín. 2,5 x 5 m; cuota para discapacitados según tabla; estacionamientos dobles hasta 30%."
+palabras_clave: ["estacionamientos", "discapacitados", "dimensiones de estacionamiento", "estacionamiento compartido", "estacionamiento en otro predio", "estacionamiento doble", "cuota", "edificio de estacionamientos", "visitas", "PMR"]
 relaciones:
   cita: [oguc-4.1.7]
   cita_externa: []

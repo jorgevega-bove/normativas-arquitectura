@@ -9,8 +9,8 @@ version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '283'
 modificaciones:
 - Modificado por D.S. 75 – D.O. 25.06.01, agrega artículo.
-resumen: ''
-palabras_clave: []
+resumen: "El dimensionamiento de las vías de evacuación se basa en la carga de ocupación de la superficie que sirven."
+palabras_clave: ["vías de evacuación", "carga de ocupación", "dimensionamiento", "salidas", "escape"]
 relaciones:
   cita: []
   cita_externa: []

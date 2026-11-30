@@ -8,8 +8,8 @@ vigencia: vigente
 version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '310'
 modificaciones: []
-resumen: ''
-palabras_clave: []
+resumen: "Delante de chimeneas con entramado de piso inferior a F-60, revestimiento resistente de 0,50 m de ancho que sobresalga 0,30 m por lado; caños de cocinas a carbón y calderas de material no combustible."
+palabras_clave: ["chimenea", "hogar", "revestimiento ignífugo", "piso de madera", "cocina a carbón", "caldera", "F-60", "estufa"]
 relaciones:
   cita: []
   cita_externa: []

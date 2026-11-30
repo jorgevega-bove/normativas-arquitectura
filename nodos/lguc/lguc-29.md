@@ -8,8 +8,8 @@ vigencia: vigente
 version: LGUC MINVU act. 21-10-2026 (incorpora Ley 21.826, D.O. 24.06.2026)
 pagina_pdf: 38
 modificaciones: []
-resumen: ''
-palabras_clave: []
+resumen: "El MINVU planifica el desarrollo urbano nacional y la OGUC fija las normas para estudiar, aprobar y modificar los instrumentos de planificación; estos tienen fuerza legal, incluso para reparticiones públicas."
+palabras_clave: ["planificación nacional", "MINVU", "instrumentos de planificación", "fuerza legal", "OGUC", "reparticiones públicas"]
 relaciones:
   cita: []
   cita_externa: []

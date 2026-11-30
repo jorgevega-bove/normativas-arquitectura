@@ -11,8 +11,8 @@ version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '34'
 modificaciones:
 - Modificado por D.S. 10 – D.O. 17.12.20, agrega vocablo y su definición (vigente desde el 05.05.2025).
-resumen: ''
-palabras_clave: []
+resumen: "Instalaciones y equipamiento para depurar aguas grises hasta los estándares exigidos para su reutilización."
+palabras_clave: ["aguas grises", "reutilización de agua", "planta de tratamiento", "depuración", "sustentabilidad", "riego"]
 relaciones:
   cita: []
   cita_externa: []

@@ -11,8 +11,8 @@ version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '28'
 modificaciones:
 - Modificado por D.S. 68 – D.O. 31.12.09, agrega definición.
-resumen: ''
-palabras_clave: []
+resumen: "Línea imaginaria que fija la superficie máxima destinada al crecimiento urbano proyectado por el plan regulador intercomunal."
+palabras_clave: ["límite urbano", "extensión urbana", "expansión urbana", "plan regulador intercomunal", "área de extensión"]
 relaciones:
   cita: []
   cita_externa: []

@@ -10,8 +10,8 @@ pagina_pdf: '293'
 modificaciones:
 - Modificado por D.S. 50 – D.O. 04.03.16, agrega expresión.
 - Modificado por D.S. 75 – D.O. 25.06.01, agrega artículo, por D.S. 50, elimina inciso cuarto.
-resumen: ''
-palabras_clave: []
+resumen: "Puertas de escape: hoja de 0,85 m de ancho y 2 m de alto mínimo, ancho libre mínimo 0,80 m, dispositivos antipánico a 0,95 m; puerta de escalera en piso de salida con hoja de 0,90 m."
+palabras_clave: ["puerta de escape", "ancho de puerta", "antipánico", "barra antipánico", "umbral", "altura de puerta", "salida de emergencia"]
 relaciones:
   cita: []
   cita_externa: []

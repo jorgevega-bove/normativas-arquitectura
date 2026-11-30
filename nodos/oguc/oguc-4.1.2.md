@@ -10,8 +10,8 @@ pagina_pdf: 237-238
 modificaciones:
 - Modificado por D.S. 217 – D.O. 20.02.02, sustituye oración inicial.
 - Modificado por D.S. 75 – D.O. 25.06.01, reemplaza artículo.
-resumen: ''
-palabras_clave: []
+resumen: "Los locales habitables deben tener ventana al exterior (dormitorios con 1,5 m libres frente a ella). Se admiten ventanas selladas con ductos o aire acondicionado con grupo electrógeno, salvo dormitorios o artefactos de combustión."
+palabras_clave: ["ventana", "iluminación natural", "ventilación", "local habitable", "dormitorio", "ventana fija", "climatización", "centro comercial"]
 relaciones:
   cita: []
   cita_externa: []

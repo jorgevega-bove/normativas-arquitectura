@@ -14,8 +14,8 @@ hijos:
 - lguc-titulo-1-cap-2
 - lguc-titulo-1-cap-3
 - lguc-titulo-1-cap-4
-resumen: ''
-palabras_clave: []
+resumen: "Disposiciones generales de la LGUC: normas de competencia, funcionarios, profesionales y sanciones."
+palabras_clave: ["disposiciones generales", "competencia", "funcionarios", "profesionales", "sanciones", "MINVU"]
 relaciones: {}
 ---
 

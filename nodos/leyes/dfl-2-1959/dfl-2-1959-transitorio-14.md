@@ -6,8 +6,8 @@ titulo: "Artículo 14 transitorio"
 padre: dfl-2-1959-transitorios
 vigencia: vigente
 version: "BCN versión consolidada al 2020-02-24 (descargada 2026-11-30)"
-resumen: ""
-palabras_clave: []
+resumen: "Los préstamos hipotecarios de cajas de previsión para vender viviendas de los transitorios 6 y 11 se reajustan según el art. 68 más interés; se excluyen las ya asignadas o con más de 50% invertido al 30.7.1959."
+palabras_clave: ["reajuste", "préstamo hipotecario", "interés", "viviendas asignadas", "50% avance", "instituciones de previsión", "transitorio"]
 relaciones:
   cita: [dfl-2-1959-48, dfl-2-1959-transitorio-6, dfl-2-1959-transitorio-11, dfl-2-1959-68]
   cita_externa: ["DFL 108"]

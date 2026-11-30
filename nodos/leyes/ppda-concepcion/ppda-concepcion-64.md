@@ -7,8 +7,8 @@ padre: ppda-concepcion-cap-5
 vigencia: vigente
 version: BCN, versión única 17-DIC-2019
 modificaciones: []
-resumen: ''
-palabras_clave: []
+resumen: "CONAF, a solicitud del SAG y por resolución fundada, puede autorizar quemas controladas en cualquier época solo ante emergencia de seguridad fitosanitaria en la Región del Biobío."
+palabras_clave: ["quema controlada", "CONAF", "SAG", "emergencia fitosanitaria", "excepción", "Biobío"]
 relaciones:
   cita: []
   cita_externa: []

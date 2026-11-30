@@ -9,8 +9,8 @@ version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: 115-117
 modificaciones:
 - Modificado por D.S. 29 – D.O. 14.02.26, agrega nuevo artículo 2.1.13. bis.
-resumen: ''
-palabras_clave: []
+resumen: "Permite al Concejo, por enmienda del PRC, exigir cuotas de viviendas de interés público o fijar incentivos normativos en zonas residenciales, delimitando sectores según déficit de bienes públicos o potencial de densificación."
+palabras_clave: ["enmienda plan regulador", "viviendas de interés público", "incentivos normativos", "capacidad máxima de edificación", "densificación", "integración social", "cuota de vivienda"]
 relaciones:
   cita: [lguc-45, oguc-1.1.2]
   cita_externa: []

@@ -8,8 +8,8 @@ vigencia: vigente
 version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: 440-441
 modificaciones: []
-resumen: ''
-palabras_clave: []
+resumen: "Pilares de hormigón armado en intersecciones de muros, intermedios si la distancia supera 1,8 veces la altura o 6 m; sección mínima 400 cm2, armaduras, estribos de 6 mm cada 0,20 m, hormigón de 255 kg cemento/m3."
+palabras_clave: ["pilares", "hormigón armado", "albañilería confinada", "armadura", "estribos", "255 kg de cemento", "sección mínima"]
 relaciones:
   cita: [oguc-5.6.4]
   cita_externa: []

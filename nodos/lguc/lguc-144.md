@@ -14,8 +14,8 @@ modificaciones:
 - Artículo 1° numeral 10 letra a) de la Ley N°21.826 – D.O. 24.06.26, incorpora nuevo inciso cuarto.
 - Inciso cuarto reemplazado por número 20 del artículo 1 de la Ley N°21.718 – D.O. 29.11.24. (vigente desde el 14.01.25). Artículo 1° numeral 10 letra b) de la Ley N°21.826 – D.O. 24.06.26, en el inciso cuarto que ha pasado a ser quinto, reemplaza frase.
 - Inciso quinto reemplazado por número 20 del artículo 1 de la Ley N°21.718 – D.O. 29.11.24. (vigente desde el 14.01.25)
-resumen: ''
-palabras_clave: []
+resumen: "Terminada la obra, propietario y arquitecto piden la recepción definitiva (parcial o total) a la DOM, con informes del arquitecto, revisor e ITO y plan de emergencia desde 100 personas; plazos del art. 118."
+palabras_clave: ["recepción definitiva", "recepción final", "certificado de recepción", "recepción parcial", "ITO", "plan de emergencia", "carga de ocupación", "DOM"]
 relaciones:
   cita:
   - lguc-119

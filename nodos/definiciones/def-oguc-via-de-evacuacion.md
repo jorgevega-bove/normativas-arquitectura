@@ -11,8 +11,8 @@ version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '42'
 modificaciones:
 - Modificado por D.S. 75 – D.O. 25.06.01; por D.S. 217 – D.O. 20.02.02, sustituye definición.
-resumen: ''
-palabras_clave: []
+resumen: "Circulación horizontal y vertical que permite la salida fluida de personas en emergencia, desde el acceso de cada unidad hasta un espacio exterior libre de riesgo comunicado a la vía pública."
+palabras_clave: ["vía de evacuación", "escape", "pasillo", "escalera", "salida de emergencia", "seguridad humana", "zona segura"]
 relaciones:
   cita: []
   cita_externa: []

@@ -9,8 +9,8 @@ version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '293'
 modificaciones:
 - Modificado por D.S. 75 – D.O. 25.06.01, agrega artículo.
-resumen: ''
-palabras_clave: []
+resumen: "Las puertas de escape deben ser fácilmente reconocibles y no pueden cubrirse con materiales reflectantes o decoraciones que disimulen su ubicación."
+palabras_clave: ["puerta de escape", "salida de emergencia", "señalización", "espejos", "decoración", "reconocible"]
 relaciones:
   cita: []
   cita_externa: []

@@ -9,8 +9,8 @@ version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: 322-323
 modificaciones:
 - Modificado por D.S. 56 – D.O. 16.01.10, intercala inciso.
-resumen: ''
-palabras_clave: []
+resumen: "La DOM solo tramita permisos de locales escolares si el plan regulador permite equipamiento educacional (jardines infantiles siempre admitidos). Hogares estudiantiles como vivienda. No se usan sin recepción definitiva."
+palabras_clave: ["permiso de edificación", "colegio", "uso de suelo", "equipamiento educacional", "jardín infantil", "recepción definitiva", "plan regulador", "cambio de destino"]
 relaciones:
   cita: [oguc-2.1.24]
   cita_externa: []

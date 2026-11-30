@@ -8,8 +8,8 @@ vigencia: vigente
 version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '541'
 modificaciones: []
-resumen: ''
-palabras_clave: []
+resumen: "Proyecto de interés público es el que considera viviendas de interés público o bienes públicos urbanos relevantes, según el art. 27 de la LGUC."
+palabras_clave: ["proyecto de interés público", "vivienda de interés público", "bienes públicos urbanos", "definición", "catástrofe"]
 relaciones:
   cita: [lguc-27]
   cita_externa: []

@@ -13,8 +13,8 @@ hijos:
 - lguc-183
 - lguc-184
 - lguc-184-bis
-resumen: ''
-palabras_clave: []
+resumen: "Mitigación e incentivos en los instrumentos de planificación territorial: artículos 183, 184 y 184 bis."
+palabras_clave: ["incentivos normativos", "plan regulador", "mitigación", "IPT", "beneficios urbanísticos", "bonificación"]
 relaciones: {}
 ---
 

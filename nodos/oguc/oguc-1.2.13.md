@@ -8,8 +8,8 @@ vigencia: vigente
 version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '50'
 modificaciones: []
-resumen: ''
-palabras_clave: []
+resumen: "La publicidad vigente al cierre del negocio, promesa o compraventa se entiende incorporada al contrato (si concurren las tres, la primera); la publicidad es indefinida salvo plazo expreso."
+palabras_clave: ["publicidad", "compraventa", "promesa de compraventa", "inmobiliaria", "folleto", "condiciones ofrecidas", "consumidor"]
 relaciones:
   cita: []
   cita_externa: []

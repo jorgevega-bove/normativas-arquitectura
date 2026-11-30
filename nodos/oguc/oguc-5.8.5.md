@@ -8,8 +8,8 @@ vigencia: vigente
 version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '464'
 modificaciones: []
-resumen: ''
-palabras_clave: []
+resumen: "Los escombros retirados desde más de 3 m de altura deben bajarse por canaletas o conductos cerrados. Los muros frente a vías públicas se demuelen progresivamente, nunca por bloques ni por volteo."
+palabras_clave: ["escombros", "canaleta", "demolición", "muro", "volteo", "polvo", "altura 3 m"]
 relaciones:
   cita: []
   cita_externa: []

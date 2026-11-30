@@ -21,8 +21,8 @@ hijos:
 - ppda-concepcion-82
 - ppda-concepcion-83
 - ppda-concepcion-84
-resumen: ''
-palabras_clave: []
+resumen: "Plan operacional de gestión de episodios críticos (artículos 73 a 84): monitoreo, pronóstico, comunicación, declaración, polígonos, medidas por nivel, exenciones, colegios, deporte y fiscalización."
+palabras_clave: ["episodios críticos", "alerta ambiental", "preemergencia", "emergencia", "gestión de episodios", "leña", "calidad del aire"]
 relaciones: {}
 ---
 

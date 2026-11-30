@@ -8,8 +8,8 @@ vigencia: vigente
 version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '341'
 modificaciones: []
-resumen: ''
-palabras_clave: []
+resumen: "Teatros con sala principal sobre el primer piso: edificio clase A o B, accesos independientes de locales de primer piso, sin depósitos inflamables, escaleras de 2 m con máximo 16 gradas y 1 m de ancho de salida por 125 espectadores."
+palabras_clave: ["teatro", "sala en piso superior", "escaleras", "125 espectadores", "ancho de pasillos", "clase A o B", "inflamables", "evacuación"]
 relaciones:
   cita: []
   cita_externa: []

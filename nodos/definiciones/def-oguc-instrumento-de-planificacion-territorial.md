@@ -11,8 +11,8 @@ version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '28'
 modificaciones:
 - Modificado por D.S. 75 – D.O. 25.06.01; por D.S. 57 – D.O. 06.04.23, sustituye definición.
-resumen: ''
-palabras_clave: []
+resumen: "Término genérico para el Plan Regulador Intercomunal o Metropolitano, el Plan Regulador Comunal, el Plan Seccional (si no hay los anteriores) o el Límite Urbano."
+palabras_clave: ["IPT", "plan regulador", "PRC", "PRI", "PRMS", "plan seccional", "límite urbano"]
 relaciones:
   cita: []
   cita_externa: []

@@ -8,8 +8,8 @@ vigencia: vigente
 version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: 75-76
 modificaciones: []
-resumen: ''
-palabras_clave: []
+resumen: "Presentada la declaración jurada de inicio, la DOM emite el giro de derechos en 3 días hábiles; pagado, la archiva y emite comprobante, desde lo cual pueden ejecutarse las obras. No hay facilidades de pago."
+palabras_clave: ["archivo de declaración jurada", "derechos municipales", "giro", "3 días hábiles", "comprobante de archivo", "fiscalización", "inicio de obras"]
 relaciones:
   cita: [lguc-130, lguc-128]
   cita_externa: []

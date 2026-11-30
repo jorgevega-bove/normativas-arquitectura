@@ -8,8 +8,8 @@ vigencia: vigente
 version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '173'
 modificaciones: []
-resumen: ''
-palabras_clave: []
+resumen: "Los profesionales que proyectan vías públicas deben cumplir las normas oficiales y pueden usar complementariamente el Manual de Vialidad Urbana y el Manual de Carreteras del MOP."
+palabras_clave: ["proyecto de vías", "normas oficiales", "manual de vialidad urbana", "manual de carreteras", "MOP", "profesional competente", "diseño vial"]
 relaciones:
   cita: [oguc-2.3.7]
   cita_externa: []

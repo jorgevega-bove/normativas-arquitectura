@@ -10,8 +10,8 @@ vigencia: vigente
 version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '23'
 modificaciones: []
-resumen: ''
-palabras_clave: []
+resumen: "Número de unidades (personas, familias, viviendas, locales, m2 construidos, etc.) por unidad de superficie (predio, lote, manzana, hectárea, etc.)."
+palabras_clave: ["densidad", "habitantes por hectárea", "viviendas por hectárea", "densidad habitacional", "norma urbanística"]
 relaciones:
   cita: []
   cita_externa: []

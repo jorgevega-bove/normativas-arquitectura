@@ -8,8 +8,8 @@ vigencia: vigente
 version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '50'
 modificaciones: []
-resumen: ''
-palabras_clave: []
+resumen: "Las empresas proyectistas o constructoras constituidas como personas jurídicas responden solidariamente con el profesional que actúe por ellas por los daños que ocasionen."
+palabras_clave: ["responsabilidad solidaria", "empresa constructora", "empresa proyectista", "persona jurídica", "daños"]
 relaciones:
   cita: []
   cita_externa: []

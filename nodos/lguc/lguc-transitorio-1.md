@@ -10,8 +10,8 @@ pagina_pdf: 147
 origen: DFL 458 de 1975, artículos transitorios originales
 articulo_origen: Artículo 1
 modificaciones: []
-resumen: ''
-palabras_clave: []
+resumen: "Las construcciones y urbanizaciones iniciadas antes de la vigencia de la ley se rigen por las normas vigentes al permiso en construcción y por esta ley en urbanización."
+palabras_clave: ["transitorio", "DFL 458", "vigencia de la ley", "obras iniciadas", "permiso anterior", "derecho transitorio"]
 relaciones:
   cita: []
   cita_externa: []

@@ -10,8 +10,8 @@ pagina_pdf: '404'
 modificaciones:
 - Modificado por D.S. 217 – D.O. 20.02.02, reemplaza expresión.
 - Modificado por D.S. 112 – D.O. 05.01.93; por D.S. 173 – D.O. 12.03.97; por D.S. 75 – D.O. 25.06.01, reemplaza artículo.
-resumen: ''
-palabras_clave: []
+resumen: "Anteproyectos y proyectos se firman según el art. 1.2.2; cada profesional responde por lo que suscribe. El constructor debe mantener el Libro de Obras y el control de calidad y presentarlos en la recepción."
+palabras_clave: ["libro de obras", "constructor", "responsabilidad del profesional", "control de calidad", "inspector técnico", "firma de planos", "recepción de obras"]
 relaciones:
   cita: [oguc-1.2.2, oguc-1.2.7, oguc-1.2.9]
   cita_externa: []

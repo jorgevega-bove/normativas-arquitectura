@@ -8,8 +8,8 @@ vigencia: vigente
 version: LGUC MINVU act. 21-10-2026 (incorpora Ley 21.826, D.O. 24.06.2026)
 pagina_pdf: 107
 modificaciones: []
-resumen: ''
-palabras_clave: []
+resumen: "Los derechos, aportes y garantías por uniones, empalmes, extensiones, refuerzos o servicios sanitarios y de pavimentación los fija el servicio respectivo por resolución, previa aprobación del Minvu."
+palabras_clave: ["empalmes", "aportes reembolsables", "factibilidad sanitaria", "agua potable", "alcantarillado", "pavimentación", "derechos de servicios"]
 relaciones:
   cita: []
   cita_externa: []

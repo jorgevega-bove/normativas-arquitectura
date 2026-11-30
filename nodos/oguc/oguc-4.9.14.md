@@ -11,8 +11,8 @@ modificaciones:
 - Modificado por D.S. 75 - D.O. 25.06.01, por D.S. 259 – D.O. 16.03.04, por D.S. 50 – D.O. 04.03.16, reemplaza locución.
 - Modificado por D.S. 50 – D.O. 04.03.16, intercala inciso.
 - Modificado por D.S. 10 - D.O. 23.05.09, por D.S. 50 – D.O. 04.03.16, reemplaza frase.
-resumen: ''
-palabras_clave: []
+resumen: "Hoteles de más de 25 habitaciones o 50 camas deben tener al menos una habitación con baño accesible para silla de ruedas, con botón de emergencia, ruta accesible y acceso a piscinas y camarines."
+palabras_clave: ["hotel accesible", "habitación accesible", "discapacidad", "silla de ruedas", "baño accesible", "botón de emergencia", "piscina", "ruta accesible"]
 relaciones:
   cita: [oguc-6.4.2, oguc-4.1.7]
   cita_externa: []

@@ -8,8 +8,8 @@ vigencia: vigente
 version: LGUC MINVU act. 21-10-2026 (incorpora Ley 21.826, D.O. 24.06.2026)
 pagina_pdf: 135
 modificaciones: []
-resumen: ''
-palabras_clave: []
+resumen: "Proyectos que densifican deben cumplir la cesión del art. 70 directamente o mediante aporte equivalente al avalúo fiscal del porcentaje de terreno a ceder, según densidad y destino."
+palabras_clave: ["aporte al espacio público", "cesión de terreno", "densificación", "avalúo fiscal", "artículo 70", "aporte en dinero", "ley de aportes"]
 relaciones:
   cita:
   - lguc-70

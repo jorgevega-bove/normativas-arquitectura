@@ -10,8 +10,8 @@ pagina_pdf: 55
 modificaciones:
 - Artículo modificado por la Ley N°19.939 – D.O. 13-02-04;
 - Artículo reemplazado por el que aparece en el texto, por el número 5) del artículo 1°.- de la Ley N°20.791 – D.O. 29.10.14.
-resumen: ''
-palabras_clave: []
+resumen: "Declara de utilidad pública los terrenos de los planes destinados a circulaciones, plazas y parques, incluidos ensanches. Los propietarios pueden pedir planos de detalle que precisen la parte afecta, aprobados en seis meses."
+palabras_clave: ["declaratoria de utilidad pública", "afectación", "expropiación", "vialidad", "ensanche", "plano de detalle", "seis meses", "áreas verdes"]
 relaciones:
   cita: []
   cita_externa: []

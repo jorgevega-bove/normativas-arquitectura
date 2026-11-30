@@ -8,8 +8,8 @@ vigencia: vigente
 version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '204'
 modificaciones: []
-resumen: ''
-palabras_clave: []
+resumen: "Las partes de un muro divisorio visibles desde espacios públicos deben terminarse de modo que su aspecto guarde relación con el resto de la edificación."
+palabras_clave: ["muro divisorio", "medianero", "terminación", "fachada visible", "espacio público", "estética", "muro medianero"]
 relaciones:
   cita: []
   cita_externa: []

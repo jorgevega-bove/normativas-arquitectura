@@ -6,8 +6,8 @@ titulo: "TÍTULO VI DE LAS OBLIGACIONES ECONÓMICAS"
 padre: ley-21442-articulo-primero
 vigencia: vigente
 version: "BCN versión consolidada al 2026-09-23 (descargada 2026-11-30)"
-resumen: ""
-palabras_clave: []
+resumen: "Obligaciones económicas de los copropietarios: cobro de gastos comunes y fondo común de reserva."
+palabras_clave: ["gastos comunes", "fondo de reserva", "cobro", "morosidad", "condominio"]
 relaciones:
   cita: []
   cita_externa: []

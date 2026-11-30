@@ -11,8 +11,8 @@ version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '27'
 modificaciones:
 - Modificado por D.S. 112 – D.O. 05.01.93, por D.S. 75 – D.O. 25.06.01, sustituye definición.
-resumen: ''
-palabras_clave: []
+resumen: "Documento técnico de uno o más especialistas que define peligros reales o potenciales para el emplazamiento de asentamientos humanos."
+palabras_clave: ["estudio de riesgos", "amenazas naturales", "zonas de riesgo", "peligros", "inundación", "remoción en masa"]
 relaciones:
   cita: []
   cita_externa: []

@@ -11,8 +11,8 @@ version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '29'
 modificaciones:
 - Modificado por D.S. 67 – D.O. 14.07.93, sustituye definición.
-resumen: ''
-palabras_clave: []
+resumen: "Línea indicada en el plano del IPT como deslinde entre propiedades particulares y bienes de uso público, o entre bienes de uso público."
+palabras_clave: ["línea oficial", "deslinde", "BNUP", "cierre", "vereda", "línea de cierro"]
 relaciones:
   cita: []
   cita_externa: []

@@ -8,8 +8,8 @@ vigencia: vigente
 version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '50'
 modificaciones: []
-resumen: ''
-palabras_clave: []
+resumen: "Si la persona jurídica responsable se disolvió, la responsabilidad civil se hace efectiva contra sus representantes legales a la fecha del contrato."
+palabras_clave: ["disolución de sociedad", "representantes legales", "responsabilidad civil", "empresa disuelta"]
 relaciones:
   cita: []
   cita_externa: []

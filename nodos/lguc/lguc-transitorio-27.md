@@ -10,8 +10,8 @@ pagina_pdf: 156
 origen: Disposiciones transitorias de la ley N°20.599, D.O. 11.06.2012.
 articulo_origen: Artículo 2
 modificaciones: []
-resumen: ''
-palabras_clave: []
+resumen: "Subtel tiene 90 días para el reglamento de la Ley 20.599 y el MINVU para la resolución del catálogo de diseños de antenas (116 bis F letra b); las normas del artículo 7 de la ley 18.168 se inician en 120 días."
+palabras_clave: ["antenas", "catálogo de diseños", "116 bis F", "Subtel", "reglamento", "Ley 20.599", "90 días", "120 días"]
 relaciones:
   cita: []
   cita_externa:

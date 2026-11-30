@@ -10,8 +10,8 @@ pagina_pdf: 164
 origen: Disposiciones de la Ley N°20.772, D.O. 05.09.2014. Modifica Ley N°20.671, con objeto de suprimir el Límite Máximo para Regularizar Ampliaciones en Viviendas Sociales, siempre que la superficie edificada total, no exceda de noventa metros cuadrados.
 articulo_origen: Artículo 3
 modificaciones: []
-resumen: ''
-palabras_clave: []
+resumen: "El MINVU, a través de la División de Desarrollo Urbano, imparte mediante circulares públicas las instrucciones para aplicar la Ley 20.772."
+palabras_clave: ["Ley 20.772", "circulares", "DDU", "MINVU", "División de Desarrollo Urbano", "instrucciones"]
 relaciones:
   cita: []
   cita_externa: []

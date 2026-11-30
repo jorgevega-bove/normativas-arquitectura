@@ -7,8 +7,8 @@ padre: ppda-concepcion-cap-4-sec-6-2
 vigencia: vigente
 version: BCN, versión única 17-DIC-2019
 modificaciones: []
-resumen: ''
-palabras_clave: []
+resumen: "La SMA fiscaliza el cumplimiento de las medidas de compensación de los Programas de Compensación de Emisiones aprobados."
+palabras_clave: ["fiscalización", "SMA", "compensación de emisiones", "PCE"]
 relaciones:
   cita: []
   cita_externa: []

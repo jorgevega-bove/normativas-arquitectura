@@ -6,8 +6,8 @@ titulo: "Artículo 1° transitorio"
 padre: ley-21442-transitorios
 vigencia: vigente
 version: "BCN versión consolidada al 2026-09-23 (descargada 2026-11-30)"
-resumen: ""
-palabras_clave: []
+resumen: "Condominios creados antes de la ley deben dotarse de reglamento de copropiedad; si en un año desde la publicación no lo dictan, se aplica el reglamento tipo aprobado por el Minvu por resolución exenta."
+palabras_clave: ["reglamento tipo", "condominios antiguos", "plazo de un año", "reglamento de copropiedad", "disposición transitoria"]
 relaciones:
   cita: []
   cita_externa: []

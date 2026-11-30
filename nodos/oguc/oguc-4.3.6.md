@@ -10,8 +10,8 @@ pagina_pdf: 305-306
 modificaciones:
 - Modificado por D.S. 75 - D.O. 25.06.01, reemplaza inciso 3º.
 - Modificado por D.S. 75 - D.O. 25.06.01, agrega nuevo inciso 4º.
-resumen: ''
-palabras_clave: []
+resumen: "Define muro cortina; sus separaciones con entrepisos o divisorios se rellenan con F-60. En edificios de 10 o más pisos exige dinteles y antepechos F-60, salvo extinción automática avalada por estudio de seguridad."
+palabras_clave: ["muro cortina", "fachada vidriada", "F-60", "antepecho", "dintel", "edificio de 10 pisos", "resistencia al fuego", "rociadores"]
 relaciones:
   cita: []
   cita_externa: [NCh 935/1]

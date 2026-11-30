@@ -12,8 +12,8 @@ modificaciones: []
 hijos:
 - lguc-185
 - lguc-186
-resumen: ''
-palabras_clave: []
+resumen: "Aportes urbanos reembolsables: artículos 185 y 186."
+palabras_clave: ["aportes urbanos reembolsables", "empresas sanitarias", "servicios públicos", "reembolso", "urbanización", "AUR"]
 relaciones: {}
 ---
 

@@ -6,8 +6,8 @@ titulo: "Artículo 3 transitorio"
 padre: dfl-2-1959-transitorios
 vigencia: vigente
 version: "BCN versión consolidada al 2020-02-24 (descargada 2026-11-30)"
-resumen: ""
-palabras_clave: []
+resumen: "Mientras no haya reglamento, rigen la Ordenanza de Construcciones Económicas (D. 2.307/1954) y el reglamento de la ley 9.135; acceden a los beneficios las viviendas iniciadas hasta el 31 de diciembre de 1959 según la ley 9.135."
+palabras_clave: ["construcciones económicas", "ley 9.135", "permiso de construcción", "reglamento transitorio", "inicio de obras", "vivienda económica"]
 relaciones:
   cita: []
   cita_externa: ["Decreto 2"]

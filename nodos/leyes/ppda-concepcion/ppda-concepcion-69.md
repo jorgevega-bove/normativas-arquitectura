@@ -7,8 +7,8 @@ padre: ppda-concepcion-cap-6
 vigencia: vigente
 version: BCN, versión única 17-DIC-2019
 modificaciones: []
-resumen: ''
-palabras_clave: []
+resumen: "En 12 meses el MTT debe exigir en las bases de nuevas concesiones de plantas de revisión técnica del Biobío la segunda fase del ASM, para aplicar la norma de NO, HC y CO de vehículos Otto (DS 149/2006)."
+palabras_clave: ["revisión técnica", "ASM", "plantas de revisión técnica", "vehículos a gasolina", "DS 149", "Biobío", "concesiones"]
 relaciones:
   cita: []
   cita_externa:

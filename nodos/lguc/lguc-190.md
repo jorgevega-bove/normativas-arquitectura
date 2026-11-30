@@ -9,8 +9,8 @@ version: LGUC MINVU act. 21-10-2026 (incorpora Ley 21.826, D.O. 24.06.2026)
 pagina_pdf: 145
 modificaciones:
 - Nuevo artículo introducido por número 8) del Artículo Primero de la Ley N°20.958 – D.O. 15.10.16.
-resumen: ''
-palabras_clave: []
+resumen: "Los plazos de días de la ley son corridos salvo que se indique que son hábiles; si el último día es inhábil se prorroga al primer día hábil siguiente."
+palabras_clave: ["plazos", "días corridos", "días hábiles", "cómputo de plazos", "plazo inhábil", "prórroga"]
 relaciones:
   cita: []
   cita_externa: []

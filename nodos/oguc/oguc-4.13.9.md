@@ -8,8 +8,8 @@ vigencia: vigente
 version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '374'
 modificaciones: []
-resumen: ''
-palabras_clave: []
+resumen: "Terminales externos pueden estar en recinto privado o en espacio público (con autorización municipal), con área de detención de capacidad limitada, sin aseo, mantención ni reparación; admiten caseta, sala de descanso y baños."
+palabras_clave: ["terminal externo", "espacio público", "autorización municipal", "área de detención", "caseta", "sala de descanso", "locomoción colectiva"]
 relaciones:
   cita: []
   cita_externa: []

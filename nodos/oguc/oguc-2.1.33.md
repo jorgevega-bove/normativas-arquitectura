@@ -12,8 +12,8 @@ modificaciones:
 - Modificado por D.S. 66 - D.O. 01.04.03, elimina frase
 - Modificado por D.S. 217 - D.O. 20.02.02, reemplaza expresión.
 - Modificado por número 5. del D.S. 1 – D.O. 12.12.13, agrega oración; D.S. 1 del 2013 derogado por D.S. 33 – D.O. 08.04.2014.
-resumen: ''
-palabras_clave: []
+resumen: "Define las clases de equipamiento (científico, comercio, culto y cultura, deporte, educación, esparcimiento, salud, seguridad, servicios, social). Proyectos mixtos se admiten si dos tercios de lo edificado es compatible con el uso de suelo."
+palabras_clave: ["clases de equipamiento", "comercio", "educación", "salud", "deporte", "culto", "seguridad", "servicios", "social", "esparcimiento", "dos tercios", "uso mixto"]
 relaciones:
   cita: []
   cita_externa: []

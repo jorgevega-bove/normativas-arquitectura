@@ -7,8 +7,8 @@ padre: ppda-concepcion-cap-3-sec-1
 vigencia: vigente
 version: BCN, versión única 17-DIC-2019
 modificaciones: []
-resumen: ''
-palabras_clave: []
+resumen: "Los comerciantes de leña de la zona del Plan deben inscribirse en un registro obligatorio de la SEREMI de Medio Ambiente en 6 meses e informar mensualmente su stock de leña seca. La SEREMI reporta cada marzo a la SMA."
+palabras_clave: ["registro de leñeros", "comerciante de leña", "stock leña seca", "SEREMI Medio Ambiente", "patente municipal"]
 relaciones:
   cita:
   - ppda-concepcion-9

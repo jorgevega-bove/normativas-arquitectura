@@ -9,8 +9,8 @@ version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: 94-97
 modificaciones:
 - Modificado por D.S. 29 – D.O. 14.02.26, agrega nuevo artículo 2.1.7. bis.
-resumen: ''
-palabras_clave: []
+resumen: "Los planes reguladores intercomunales pueden exigir condiciones adicionales de urbanización o equipamiento y obras ambientales (obras fuera del terreno, movilidad, vivienda, áreas verdes), con caducidad si se incumplen."
+palabras_clave: ["plan regulador intercomunal", "PRMS", "condiciones adicionales", "obras de urbanización", "movilidad urbana", "art. 183 LGUC", "cambio climático", "caducidad", "área de extensión urbana"]
 relaciones:
   cita: [lguc-183, lguc-55, lguc-173]
   cita_externa: []

@@ -11,8 +11,8 @@ origen: DFL 458 de 1975, artículos transitorios originales
 articulo_origen: Artículo 10
 modificaciones:
 - Artículo agregado por el número 4) del artículo único de la Ley Nº 19.057 - D.O. 03.05.91.
-resumen: ''
-palabras_clave: []
+resumen: "La arborización de áreas verdes, calles y obras de ornato en loteos anteriores a la ley se rige por las normas vigentes al permiso de urbanización respectivo."
+palabras_clave: ["transitorio", "arborización", "áreas verdes", "obras de ornato", "loteos", "permiso de urbanización"]
 relaciones:
   cita: []
   cita_externa: []

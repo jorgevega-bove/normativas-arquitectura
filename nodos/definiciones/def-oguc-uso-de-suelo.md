@@ -11,8 +11,8 @@ version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '41'
 modificaciones:
 - Modificado por D.S 75 – D.O. 25.06.01, agrega definición.
-resumen: ''
-palabras_clave: []
+resumen: "Conjunto genérico de actividades que el IPT admite o restringe en un área predial para autorizar los destinos de construcciones o instalaciones."
+palabras_clave: ["uso de suelo", "zonificación", "destino", "actividades permitidas", "usos prohibidos", "plan regulador", "compatibilidad"]
 relaciones:
   cita: []
   cita_externa: []

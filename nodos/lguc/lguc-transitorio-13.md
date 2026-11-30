@@ -10,8 +10,8 @@ pagina_pdf: 149
 origen: Disposición transitoria de la ley N°19.748, D.O. 23.08.01.
 articulo_origen: Artículo transitorio
 modificaciones: []
-resumen: ''
-palabras_clave: []
+resumen: "La OGUC debe modificarse en 180 días desde la publicación de la Ley 19.748 para adecuarla a su artículo único, número 1."
+palabras_clave: ["transitorio", "Ley 19.748", "180 días", "revisión de cálculo estructural", "modificación OGUC", "plazo"]
 relaciones:
   cita: []
   cita_externa:

@@ -13,8 +13,8 @@ modificaciones:
 - Modificado por D.S. 112 - D.O. 05.01.93; por D.S. 75 – D.O. 25.06.01, reemplaza artículo.
 - Modificado por D.S. 10 - D.O. 23.05.09, agrega inciso.
 - Modificado por D.S. 10 – D.O. 23.05.09.
-resumen: ''
-palabras_clave: []
+resumen: "Modificación de proyectos de urbanización o con construcción simultánea antes de la recepción: documentos exigidos (solicitud, planos, cuadro de superficies, presupuesto), verificación del IMIV, nuevo cálculo de cesiones; solo lo no recepcionado."
+palabras_clave: ["modificación de proyecto", "modificación de loteo", "urbanización", "cesiones", "IMIV", "recepción parcial", "cuadro de superficies", "DOM"]
 relaciones:
   cita: [ley-19880-64]
   cita_externa: []

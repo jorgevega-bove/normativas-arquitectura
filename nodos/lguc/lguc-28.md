@@ -12,8 +12,8 @@ modificaciones:
 - Palabra reemplazada por la letra a) del número 2) del Artículo 2° de la Ley N°21.074 – D.O. 15.02.18.
 - Inciso agregado por el número1) del Artículo 1°. - de la Ley N°20.791 – D.O. 29.10.14; Artículo 5 número 5) de la Ley N°21.807 – D.O. 16.02.26, intercala frase
 - Artículo 5 número 5 de la Ley N°21.807 – D.O. 16.02.26, incorpora inciso final.
-resumen: ''
-palabras_clave: []
+resumen: "La planificación urbana opera en tres niveles (nacional, intercomunal y comunal), cada uno con su ámbito propio. Admite normas transitorias supletorias solo en territorios no planificados, que caen al regir el instrumento competente."
+palabras_clave: ["niveles de planificación", "PRI", "PRC", "PRMS", "ámbito de competencia", "normas supletorias transitorias", "instrumento de planificación territorial", "IPT"]
 relaciones:
   cita: []
   cita_externa: []

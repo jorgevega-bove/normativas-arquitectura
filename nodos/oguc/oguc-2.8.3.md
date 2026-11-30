@@ -9,8 +9,8 @@ version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '211'
 modificaciones:
 - Modificado por D.S. 14 – D.O. 22.02.18, agrega artículo (vigente a partir del 18.11.2021, según D.S. 16 – D.O. 18.11.2020).
-resumen: ''
-palabras_clave: []
+resumen: "Cuando se apruebe que el Aporte al Espacio Público se cumpla ejecutando estudios, proyectos, obras y medidas (art. 179 LGUC), estos pasan a integrar la cartera priorizada de los planes de inversiones."
+palabras_clave: ["aporte al espacio público", "silencio positivo", "cartera priorizada", "artículo 179 LGUC", "obras de mitigación", "plan de inversiones"]
 relaciones:
   cita: [lguc-179]
   cita_externa: []

@@ -6,8 +6,8 @@ titulo: "Artículo 1 transitorio"
 padre: dfl-2-1959-transitorios
 vigencia: vigente
 version: "BCN versión consolidada al 2020-02-24 (descargada 2026-11-30)"
-resumen: ""
-palabras_clave: []
+resumen: "Las poblaciones, viviendas y urbanizaciones construidas antes del DFL tienen para su recepción municipal el trato del art. 7, contando como fecha de solicitud la de vigencia del decreto."
+palabras_clave: ["recepción municipal", "construcciones anteriores", "60 días", "vivienda económica", "transitorio", "recepción final"]
 relaciones:
   cita: [dfl-2-1959-7]
   cita_externa: []

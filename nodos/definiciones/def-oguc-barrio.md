@@ -10,8 +10,8 @@ vigencia: vigente
 version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '20'
 modificaciones: []
-resumen: ''
-palabras_clave: []
+resumen: "Área habitacional, industrial, comercial o mixta de una ciudad, compuesta generalmente por manzanas de características similares."
+palabras_clave: ["barrio", "sector", "manzanas", "zona urbana", "vecindario"]
 relaciones:
   cita: []
   cita_externa: []

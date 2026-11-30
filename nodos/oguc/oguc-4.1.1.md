@@ -10,8 +10,8 @@ pagina_pdf: '237'
 modificaciones:
 - Modificado por D.S. 217 – D.O. 20.02.02, reemplaza guarismo.
 - Modificado por D.S. 75 – D.O. 25.06.01, reemplaza artículo.
-resumen: ''
-palabras_clave: []
+resumen: "Distingue locales habitables (dormitorios, comedores, oficinas) y no habitables (baños, cocinas, pasillos). Altura mínima de piso a cielo en habitables: 2,30 m; 2 m bajo vigas en pasadas peatonales."
+palabras_clave: ["local habitable", "recinto habitable", "altura mínima", "2,30 m", "altura de cielo", "dormitorio", "obra gruesa habitable", "pasillos", "baños"]
 relaciones:
   cita: []
   cita_externa: []

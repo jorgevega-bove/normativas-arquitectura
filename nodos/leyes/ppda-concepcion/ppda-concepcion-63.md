@@ -7,8 +7,8 @@ padre: ppda-concepcion-cap-5
 vigencia: vigente
 version: BCN, versión única 17-DIC-2019
 modificaciones: []
-resumen: ''
-palabras_clave: []
+resumen: "En 2 años se prohíbe quemar rastrojos y vegetación en terrenos agrícolas, ganaderos o forestales entre el 30 de mayo y el 30 de agosto; a los 5 años, del 1 de abril al 30 de septiembre. Fiscaliza CONAF."
+palabras_clave: ["quema de rastrojos", "quemas agrícolas", "prohibición del fuego", "CONAF", "terrenos forestales", "30 de mayo"]
 relaciones:
   cita: []
   cita_externa: []

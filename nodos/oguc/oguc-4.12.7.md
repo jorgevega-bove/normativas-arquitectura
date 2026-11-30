@@ -8,8 +8,8 @@ vigencia: vigente
 version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '364'
 modificaciones: []
-resumen: ''
-palabras_clave: []
+resumen: "Caballerizas y establos con al menos 40% de los muros interiores con vanos abiertos con celosías o ventanas; hasta 50% de esa área puede ser por escotillas en techumbre."
+palabras_clave: ["caballeriza", "establo", "iluminación", "ventilación natural", "celosía", "escotilla", "40%", "vanos"]
 relaciones:
   cita: []
   cita_externa: []

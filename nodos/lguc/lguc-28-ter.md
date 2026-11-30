@@ -9,8 +9,8 @@ version: LGUC MINVU act. 21-10-2026 (incorpora Ley 21.826, D.O. 24.06.2026)
 pagina_pdf: 30
 modificaciones:
 - Artículo agregado por el número 1) del Artículo Primero de la Ley N°20.958 – D.O. 15.10.16
-resumen: ''
-palabras_clave: []
+resumen: "Los planos de detalle también fijan diseño de espacios públicos, límites de zonas, agrupamiento y arquitectura en sectores con monumentos, conservación histórica o estilo exigido. Exigen audiencias y exposición de 30 días."
+palabras_clave: ["plano de detalle", "diseño de espacios públicos", "zona de conservación histórica", "monumento nacional", "morfología", "fachadas", "audiencia pública"]
 relaciones:
   cita:
   - lguc-43

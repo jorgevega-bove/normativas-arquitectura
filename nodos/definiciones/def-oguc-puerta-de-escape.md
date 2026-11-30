@@ -11,8 +11,8 @@ version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '36'
 modificaciones:
 - Modificado por D.S. 75 – D.O. 25.06.01, agrega definición.
-resumen: ''
-palabras_clave: []
+resumen: "Puerta de salida que forma parte de un sistema de evacuación."
+palabras_clave: ["puerta de escape", "salida de emergencia", "evacuación", "vía de evacuación", "puerta de emergencia"]
 relaciones:
   cita: []
   cita_externa: []

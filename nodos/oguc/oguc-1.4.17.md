@@ -8,8 +8,8 @@ vigencia: vigente
 version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: 63-64
 modificaciones: []
-resumen: ''
-palabras_clave: []
+resumen: "El permiso caduca a los 3 años si no se iniciaron las obras o si estuvieron paralizadas ese tiempo. La obra se inicia con trazados y excavaciones contemplados en los planos."
+palabras_clave: ["caducidad del permiso", "3 años", "inicio de obras", "paralización", "vigencia del permiso", "excavaciones"]
 relaciones:
   cita: []
   cita_externa: []

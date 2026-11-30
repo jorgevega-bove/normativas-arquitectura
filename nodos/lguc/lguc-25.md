@@ -9,8 +9,8 @@ version: LGUC MINVU act. 21-10-2026 (incorpora Ley 21.826, D.O. 24.06.2026)
 pagina_pdf: 24
 modificaciones:
 - Artículo sustituido por el que aparece en el texto, por el número 9) del artículo único de la Ley Nº 19.472 - D.O. 16.09.96.
-resumen: ''
-palabras_clave: []
+resumen: "El Minvu debe disponer mecanismos que aseguren la calidad en viviendas con financiamiento estatal; los Serviu pueden hacerse parte en las causas por fallas del art. 18."
+palabras_clave: ["vivienda social", "calidad de la construcción", "Serviu", "subsidio", "financiamiento estatal", "fallas", "programas habitacionales"]
 relaciones:
   cita:
   - lguc-18

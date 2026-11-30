@@ -11,8 +11,8 @@ version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '27'
 modificaciones:
 - Modificado por D.S. 75 – D.O. 25.06.01, por D.S. 87 – D.O. 09.09.04, sustituye definición.
-resumen: ''
-palabras_clave: []
+resumen: "Evaluación y clasificación de materiales, instalaciones y contenidos de un edificio según NCh 1916 y NCh 1993, suscrita por un profesional especialista."
+palabras_clave: ["carga combustible", "NCh 1916", "NCh 1993", "seguridad contra incendio", "estudio de incendio", "especialista"]
 relaciones:
   cita: []
   cita_externa: [NCh 1916, NCh 1993]

@@ -8,8 +8,8 @@ vigencia: vigente
 version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: 137-138
 modificaciones: []
-resumen: ''
-palabras_clave: []
+resumen: "La DOM puede aprobar solicitudes en edificios de interés patrimonial sin aplicar normas de seguridad de los Caps. 2 y 3 del Título 4, con estudio de seguridad. El propietario puede pedir declararlo inmueble de conservación histórica."
+palabras_clave: ["patrimonio", "monumento nacional", "inmueble de conservación histórica", "zona típica", "estudio de seguridad", "excepción normativa", "DOM", "edificio antiguo"]
 relaciones:
   cita: []
   cita_externa: []

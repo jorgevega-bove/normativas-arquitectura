@@ -8,8 +8,8 @@ vigencia: vigente
 version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '238'
 modificaciones: []
-resumen: ''
-palabras_clave: []
+resumen: "Locales comerciales o industriales (tiendas, oficinas, talleres, bodegas, garajes) ventilan a patios o vías, con aberturas de 1/12 del piso, o por medios mecánicos. Locales en galerías sin ventilación directa: shafts de 0,20 m2."
+palabras_clave: ["ventilación", "local comercial", "galería comercial", "shaft", "ventilación mecánica", "bodega", "taller", "garaje", "1/12 del piso"]
 relaciones:
   cita: []
   cita_externa: []

@@ -10,8 +10,8 @@ pagina_pdf: 123-125
 modificaciones:
 - Modificado por D.S. 7 – D.O. 28.09.23, agrega expresión.
 - Modificado por D.S. 143 – D.O. 27.09.03, reemplaza artículo.
-resumen: ''
-palabras_clave: []
+resumen: "Reglas para subdividir y edificar fuera del límite urbano: predios rústicos divisibles en lotes de al menos 0,5 ha con certificación SAG; excepciones de art. 55 LGUC con autorización Seremi Agricultura, informe Seremi Minvu (30 días) y permiso DOM."
+palabras_clave: ["suelo rural", "subdivisión predial rústica", "parcelación", "parcela de agrado", "0,5 hectárea", "SAG", "art. 55 LGUC", "DL 3516", "vivienda social rural", "construcción fuera del límite urbano"]
 relaciones:
   cita: [lguc-55, ley-18755-46, ley-18695-24, oguc-3.1.7, oguc-2.2.10, oguc-6.3.3, lguc-116, oguc-5.1.6, oguc-5.1.5, oguc-6.1.4, oguc-6.1.2, lguc-118, lguc-130, oguc-1.4.9, oguc-3.1.8, oguc-5.1.14]
   cita_externa: []

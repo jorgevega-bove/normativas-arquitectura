@@ -11,8 +11,8 @@ modificaciones:
 - Modificado por D.S. 10 – D.O. 17.12.20, reemplaza expresión (vigente desde el 05.05.2025).
 - Modificado por D.S. 10 – D.O. 17.12.20, reemplaza numeral (vigente desde el 05.05.2025).
 - Modificado por D.S. 10 – D.O. 17.12.20, reemplaza expresión e intercala término (vigente desde el 05.05.2025).
-resumen: ''
-palabras_clave: []
+resumen: "Instalaciones domiciliarias de agua potable, alcantarillado y aguas grises: recepción por la sanitaria o la autoridad sanitaria, estanques, cañerías, grifos de 100 mm, elevación de aguas servidas y reutilización de aguas grises."
+palabras_clave: ["agua potable", "alcantarillado", "aguas grises", "estanque", "grifo", "sanitaria", "arranque", "unión domiciliaria", "instalaciones sanitarias", "bomba"]
 relaciones:
   cita: []
   cita_externa: []

@@ -6,8 +6,8 @@ titulo: "Artículo 11 transitorio"
 padre: dfl-2-1959-transitorios
 vigencia: vigente
 version: "BCN versión consolidada al 2020-02-24 (descargada 2026-11-30)"
-resumen: ""
-palabras_clave: []
+resumen: "Hasta el 30 de junio de 1961, las instituciones de previsión y la Corporación de la Vivienda pueden adquirir conjuntos habitacionales o viviendas de otras cajas, de la Corporación o de la Sociedad Modernizadora de Arica, para venderlas."
+palabras_clave: ["adquisición de conjuntos", "Sociedad Modernizadora de Arica", "30 junio 1961", "venta de viviendas", "transitorio"]
 relaciones:
   cita: [dfl-2-1959-33]
   cita_externa: []

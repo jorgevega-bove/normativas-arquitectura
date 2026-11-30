@@ -8,8 +8,8 @@ vigencia: vigente
 version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '309'
 modificaciones: []
-resumen: ''
-palabras_clave: []
+resumen: "En locales donde se manipule, expenda o almacene productos inflamables, la DOM debe exigir dispositivos contra incendio adecuados antes de otorgar la patente."
+palabras_clave: ["productos inflamables", "patente", "DOM", "extintores", "almacenamiento", "combustibles", "protección contra incendio"]
 relaciones:
   cita: []
   cita_externa: []

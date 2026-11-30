@@ -12,8 +12,8 @@ hijos:
 - ppda-concepcion-22
 - ppda-concepcion-23
 - ppda-concepcion-24
-resumen: ''
-palabras_clave: []
+resumen: "Subsidios de reacondicionamiento térmico para viviendas existentes (artículos 22 a 24)."
+palabras_clave: ["subsidios", "reacondicionamiento térmico", "viviendas existentes", "aislación térmica"]
 relaciones: {}
 ---
 

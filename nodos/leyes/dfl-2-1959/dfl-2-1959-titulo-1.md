@@ -6,8 +6,8 @@ titulo: "TITULO I De las Viviendas Económicas"
 padre: dfl-2-1959
 vigencia: vigente
 version: "BCN versión consolidada al 2020-02-24 (descargada 2026-11-30)"
-resumen: ""
-palabras_clave: []
+resumen: "Título sobre viviendas económicas: reúne los artículos 1 a 7, el último de los cuales regula la recepción municipal de las viviendas y urbanizaciones."
+palabras_clave: ["vivienda económica", "DFL 2", "definición vivienda económica", "recepción de viviendas", "DFL2"]
 relaciones:
   cita: []
   cita_externa: []

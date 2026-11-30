@@ -16,8 +16,8 @@ hijos:
 - lguc-89
 - lguc-90
 - lguc-91
-resumen: ''
-palabras_clave: []
+resumen: "Regeneración de barrios o conjuntos habitacionales de vivienda de interés público altamente segregados o deteriorados: artículos 87 a 91."
+palabras_clave: ["regeneración de barrios", "conjuntos habitacionales", "vivienda de interés público", "segregación", "deterioro", "barrio deteriorado"]
 relaciones: {}
 ---
 

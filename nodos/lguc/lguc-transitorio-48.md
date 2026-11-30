@@ -10,8 +10,8 @@ pagina_pdf: 168
 origen: Disposiciones transitorias de la Ley N°20.958 – D.O. 15.10.2016. Aportes al Espacio Público.
 articulo_origen: Artículo quinto
 modificaciones: []
-resumen: ''
-palabras_clave: []
+resumen: "MINVU y MTT deben someter a consulta pública 30 días el proyecto de reglamento del artículo 171 y dictarlo dentro de 6 meses desde la publicación de la Ley 20.958."
+palabras_clave: ["reglamento", "artículo 171", "consulta pública", "seis meses", "MTT", "MINVU", "Ley 20.958", "aportes al espacio público"]
 relaciones:
   cita: []
   cita_externa: []

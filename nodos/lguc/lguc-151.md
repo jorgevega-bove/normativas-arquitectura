@@ -8,8 +8,8 @@ vigencia: vigente
 version: LGUC MINVU act. 21-10-2026 (incorpora Ley 21.826, D.O. 24.06.2026)
 pagina_pdf: 118
 modificaciones: []
-resumen: ''
-palabras_clave: []
+resumen: "La resolución de demolición se notifica al propietario, por tres avisos en un periódico de la capital provincial si no es habido, y además a arrendatarios u ocupantes en edificios."
+palabras_clave: ["notificación", "demolición", "avisos en periódico", "arrendatarios", "ocupantes", "propietario no habido"]
 relaciones:
   cita: []
   cita_externa: []

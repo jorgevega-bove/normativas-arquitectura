@@ -8,8 +8,8 @@ vigencia: vigente
 version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '357'
 modificaciones: []
-resumen: ''
-palabras_clave: []
+resumen: "Galerías de centros comerciales abiertos de un piso: ancho según vías de evacuación, mínimo 1,8 m si hay más de 100 personas. Ferias y mercados persas son centros abiertos; desde el segundo piso rigen reglas de cerrados."
+palabras_clave: ["centro comercial abierto", "galería", "feria", "mercado persa", "ancho de galería", "1,8 m", "strip center", "evacuación"]
 relaciones:
   cita: []
   cita_externa: []

@@ -9,8 +9,8 @@ version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: 290-291
 modificaciones:
 - Modificado por D.S. 75 – D.O. 25.06.01, agrega artículo.
-resumen: ''
-palabras_clave: []
+resumen: "En pisos de estacionamientos, bodegas y servicios, la distancia máxima a la escalera es 60 m (90 m si la planta está abierta en 50% del perímetro), ampliable un tercio con rociadores."
+palabras_clave: ["estacionamiento", "subterráneo", "distancia a escalera", "recorrido de evacuación", "60 m", "90 m", "bodegas", "rociadores"]
 relaciones:
   cita: []
   cita_externa: []

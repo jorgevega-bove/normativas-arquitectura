@@ -6,8 +6,8 @@ titulo: "TÍTULO X EXIGENCIAS URBANAS Y DE CONSTRUCCIÓN"
 padre: ley-21442-articulo-primero
 vigencia: vigente
 version: "BCN versión consolidada al 2026-09-23 (descargada 2026-11-30)"
-resumen: ""
-palabras_clave: []
+resumen: "Exigencias urbanas y de construcción para condominios (artículos 54 a 60); sin más detalle en el título."
+palabras_clave: ["exigencias urbanas condominios", "estacionamientos", "construcción en condominio", "requisitos de construcción", "copropiedad"]
 relaciones:
   cita: []
   cita_externa: []

@@ -10,8 +10,8 @@ vigencia: vigente
 version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '18'
 modificaciones: []
-resumen: ''
-palabras_clave: []
+resumen: "Área entre la línea oficial y la línea de edificación, regulada por el instrumento de planificación territorial."
+palabras_clave: ["antejardín", "línea oficial", "línea de edificación", "retiro frontal", "jardín frontal"]
 relaciones:
   cita: []
   cita_externa: []

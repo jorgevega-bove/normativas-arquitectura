@@ -9,8 +9,8 @@ version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '322'
 modificaciones:
 - Modificado por D.S. 50 – D.O. 04.03.16, agrega inciso.
-resumen: ''
-palabras_clave: []
+resumen: "Locales escolares y hogares estudiantiles cumplen la LGUC, la OGUC y este capítulo, que prima sobre las normas generales, y el art. 4.1.7 con ruta accesible. La subvención escolar la verifica el Mineduc."
+palabras_clave: ["colegio", "escuela", "establecimiento educacional", "hogar estudiantil", "ruta accesible", "subvención", "Mineduc", "local escolar"]
 relaciones:
   cita: [oguc-4.1.7]
   cita_externa: []

@@ -8,8 +8,8 @@ vigencia: vigente
 version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '552'
 modificaciones: []
-resumen: ''
-palabras_clave: []
+resumen: "Transitorio del D.S. 115/1999: el art. 4.1.10 rige 180 días corridos después de la publicación del decreto."
+palabras_clave: ["art. 4.1.10", "180 días", "entrada en vigencia", "DS 115 1999", "transitorio"]
 relaciones:
   cita: [oguc-4.1.10]
   cita_externa: []

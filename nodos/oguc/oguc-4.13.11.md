@@ -8,8 +8,8 @@ vigencia: vigente
 version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '375'
 modificaciones: []
-resumen: ''
-palabras_clave: []
+resumen: "Proyectos con terminal externo con movimiento de pasajeros en el predio pueden descontar hasta 30% de los estacionamientos exigidos por el IPT, con autorización del MTT presentada al solicitar el permiso, mientras el terminal se mantenga."
+palabras_clave: ["rebaja de estacionamientos", "30%", "terminal externo", "permiso de edificación", "Ministerio de Transportes", "estacionamientos exigidos", "beneficio"]
 relaciones:
   cita: []
   cita_externa: []

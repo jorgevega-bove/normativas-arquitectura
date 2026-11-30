@@ -11,8 +11,8 @@ version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '20'
 modificaciones:
 - Modificado por D.S. 37 – D.O. 21.03.16, agrega definición.
-resumen: ''
-palabras_clave: []
+resumen: "Ascensor sobre rieles inclinados: el inclinado tiene una cabina con tracción por adherencia o arrastre; el funicular, dos cabinas unidas por cables con contrapeso."
+palabras_clave: ["ascensor inclinado", "funicular", "rieles guía", "cabina", "cables tractores", "elevador"]
 relaciones:
   cita: []
   cita_externa: []

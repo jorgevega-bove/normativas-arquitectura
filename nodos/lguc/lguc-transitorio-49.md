@@ -10,8 +10,8 @@ pagina_pdf: 168
 origen: Disposición especial de la Ley N°21.078 – D.O. 15.02.2018. Transparencia del Mercado del Suelo e Impuesto al aumento de valor por ampliación del Límite Urbano.
 articulo_origen: Artículo quinto
 modificaciones: []
-resumen: ''
-palabras_clave: []
+resumen: "Interpreta los artículos 183 y 184: son válidos los incentivos o condiciones de planes reguladores anteriores a la Ley 20.958, sin aplicar la limitación del inciso tercero del artículo 184."
+palabras_clave: ["incentivos normativos", "planes reguladores", "artículo 183", "artículo 184", "Ley 21.078", "Ley 20.958", "transparencia mercado del suelo"]
 relaciones:
   cita: []
   cita_externa:

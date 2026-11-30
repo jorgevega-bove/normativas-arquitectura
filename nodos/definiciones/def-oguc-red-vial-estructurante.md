@@ -10,8 +10,8 @@ vigencia: vigente
 version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '37'
 modificaciones: []
-resumen: ''
-palabras_clave: []
+resumen: "Conjunto de vías existentes o proyectadas importantes para el desarrollo del centro urbano, que debe definir el IPT."
+palabras_clave: ["red vial estructurante", "vialidad estructurante", "vías proyectadas", "trazado vial", "ensanche", "IPT"]
 relaciones:
   cita: []
   cita_externa: []

@@ -10,8 +10,8 @@ pagina_pdf: '134'
 modificaciones:
 - Modificado por D.S. 183 - D.O. 22.03.05, reemplaza inciso 1º.
 - Modificado por D.S. 183 - D.O. 22.03.05, elimina expresión.
-resumen: ''
-palabras_clave: []
+resumen: "Los IPT pueden distinguir clases de equipamiento y limitar o fomentar actividades; si asignan equipamiento sin especificar clase, se admiten todas según las escalas de los arts. 2.1.33 y 2.1.36."
+palabras_clave: ["clases de equipamiento", "equipamiento", "uso de suelo", "escala de equipamiento", "instrumento de planificación"]
 relaciones:
   cita: [oguc-2.1.33, oguc-2.1.36]
   cita_externa: []

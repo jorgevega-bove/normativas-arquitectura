@@ -9,8 +9,8 @@ version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '537'
 modificaciones:
 - Modificado por D.S. 10 – D.O. 23.02.26, agrega párrafo final.
-resumen: ''
-palabras_clave: []
+resumen: "Las normas de los arts. 5.2.1 a 5.2.4 (recepción de obras) se aplican a las obras ejecutadas en zonas de catástrofe según los arts. 7.2.2 y 7.2.3 y el Capítulo 6 del Título 1."
+palabras_clave: ["recepción de obras", "catástrofe", "recepción definitiva", "normas aplicables", "procedimiento simplificado"]
 relaciones:
   cita: [oguc-5.2.1, oguc-5.2.2, oguc-5.2.3, oguc-5.2.4, oguc-7.2.2, oguc-7.2.3]
   cita_externa: []

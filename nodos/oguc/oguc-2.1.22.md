@@ -10,8 +10,8 @@ pagina_pdf: '127'
 modificaciones:
 - Modificado por D.S. 183 - D.O. 22.03.05; por D.S. 10 - D.O. 23.05.09, reemplaza artículo.
 - Modificado por D.S. 68 – D.O. 02.10.2026, cambia el coeficiente 4 por 2,8 en el inciso primero y agrega incisos tercero y cuarto.
-resumen: ''
-palabras_clave: []
+resumen: "La densidad se expresa en habitantes por hectárea y se convierte a viviendas dividiendo por 2,8; se usa 1,4 hab/vivienda cerca de metro o tren (600 m) o vías expresas (200 m) y troncales (100 m). PRC en viv/ha: se multiplica por 4."
+palabras_clave: ["densidad", "densidad bruta", "habitantes por hectárea", "viviendas por hectárea", "coeficiente 2,8", "1,4 hab por vivienda", "cerca del metro", "vías expresas", "vías troncales"]
 relaciones:
   cita: []
   cita_externa: []

@@ -8,8 +8,8 @@ vigencia: vigente
 version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '556'
 modificaciones: []
-resumen: ''
-palabras_clave: []
+resumen: "Transitorio del D.S. 99/2008: terrenos cedidos para equipamiento antes de la ley 20.218 pueden inscribirse a nombre de la Municipalidad en el Conservador con plano de loteo y recepción definitiva."
+palabras_clave: ["cesión de terrenos", "equipamiento", "Conservador de Bienes Raíces", "inscripción municipal", "ley 20.218", "art. 70 LGUC", "DS 99 2008"]
 relaciones:
   cita: [lguc-70, lguc-135]
   cita_externa: []

@@ -7,8 +7,8 @@ padre: ppda-concepcion-cap-4-sec-3
 vigencia: vigente
 version: BCN, versión única 17-DIC-2019
 modificaciones: []
-resumen: ''
-palabras_clave: []
+resumen: "Límites de emisión de NOx para calderas y hornos de vidrio, cemento y cal, con plazos de 36 y 60 meses para existentes; exime calderas de cogeneración con eficiencia sobre 80%, uso bajo 30% anual y termoeléctricas."
+palabras_clave: ["NOx", "óxidos de nitrógeno", "calderas", "hornos", "cogeneración", "límite de emisión", "fuentes estacionarias"]
 relaciones:
   cita: []
   cita_externa:

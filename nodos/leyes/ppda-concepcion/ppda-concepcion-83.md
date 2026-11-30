@@ -7,8 +7,8 @@ padre: ppda-concepcion-cap-7
 vigencia: vigente
 version: BCN, versión única 17-DIC-2019
 modificaciones: []
-resumen: ''
-palabras_clave: []
+resumen: "La SEREMI del Deporte y los municipios informan el inicio del plan de episodios y suspenden las actividades deportivas al aire libre organizadas por sus reparticiones los días de episodio crítico."
+palabras_clave: ["actividades deportivas", "aire libre", "suspensión", "municipios", "SEREMI del Deporte", "episodios críticos"]
 relaciones:
   cita: []
   cita_externa: []

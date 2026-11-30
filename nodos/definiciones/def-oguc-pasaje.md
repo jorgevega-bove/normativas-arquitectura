@@ -10,8 +10,8 @@ vigencia: vigente
 version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '33'
 modificaciones: []
-resumen: ''
-palabras_clave: []
+resumen: "Vía de tránsito peatonal con circulación eventual de vehículos, con salida a otras vías o espacios públicos, edificada a uno o ambos costados."
+palabras_clave: ["pasaje", "calle peatonal", "vía local", "acceso peatonal", "paseo"]
 relaciones:
   cita: []
   cita_externa: []

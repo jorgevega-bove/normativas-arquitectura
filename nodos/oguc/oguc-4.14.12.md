@@ -9,8 +9,8 @@ version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '380'
 modificaciones:
 - Modificado por D.S. 40 – D.O. 20.06.95, por D.S. 50 – D.O. 04.03.16, reemplaza inciso.
-resumen: ''
-palabras_clave: []
+resumen: "Industrias deben tener servicios higiénicos según el Ministerio de Salud y espacios para discapacidad; con más de 50 personas, sala de primeros auxilios; con más de 20 mujeres, sala cuna."
+palabras_clave: ["servicios higiénicos", "sala cuna", "primeros auxilios", "discapacidad", "industria", "50 personas", "20 trabajadoras", "baños", "accesibilidad"]
 relaciones:
   cita: []
   cita_externa: []

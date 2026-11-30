@@ -8,8 +8,8 @@ vigencia: vigente
 version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '343'
 modificaciones: []
-resumen: ''
-palabras_clave: []
+resumen: "Puertas de locales de público abren hacia afuera, con dispositivos para abrirlas o retirarlas rápidamente en alarma, e independientes de las de vehículos."
+palabras_clave: ["puerta de escape", "abatimiento hacia afuera", "teatro", "pánico", "barra antipánico", "evacuación"]
 relaciones:
   cita: []
   cita_externa: []

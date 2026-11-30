@@ -9,8 +9,8 @@ version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '293'
 modificaciones:
 - Modificado por D.S. 75 – D.O. 25.06.01, agrega artículo.
-resumen: ''
-palabras_clave: []
+resumen: "Las puertas de acceso a una escalera de evacuación no pueden obstruir, al abrirse, más de un tercio del ancho libre requerido para la escalera."
+palabras_clave: ["puerta de escalera", "abatimiento", "ancho libre", "escalera de evacuación", "obstrucción"]
 relaciones:
   cita: []
   cita_externa: []

@@ -9,8 +9,8 @@ version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: 333-334
 modificaciones:
 - Modificado por D.S. 259 – D.O. 16.03.04, sustituye inciso 3º.
-resumen: ''
-palabras_clave: []
+resumen: "Escalera principal de ancho mínimo 1,20 m (más 0,60 m cada 120 alumnos sobre 360), tramos rectos, grada máxima 0,18 m y huella 0,25 m; escalera de escape desde 135 alumnos en pisos superiores; pasamanos, antideslizante."
+palabras_clave: ["escalera", "escalera de escape", "colegio", "ancho de escalera", "huella", "contrahuella", "pasamanos", "sala cuna", "evacuación"]
 relaciones:
   cita: []
   cita_externa: []

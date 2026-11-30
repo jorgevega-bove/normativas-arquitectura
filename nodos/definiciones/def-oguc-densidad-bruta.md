@@ -11,8 +11,8 @@ version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '23'
 modificaciones:
 - Modificado por D.S. 75 – D.O. 25.06.01, sustituye definición.
-resumen: ''
-palabras_clave: []
+resumen: "Unidades por unidad de superficie, considerando el predio más la superficie exterior hasta el eje del espacio público adyacente, existente o previsto, en una franja de hasta 30 m."
+palabras_clave: ["densidad bruta", "hab/ha", "viv/ha", "eje del espacio público", "30 m", "cálculo de densidad"]
 relaciones:
   cita: []
   cita_externa: []

@@ -10,8 +10,8 @@ vigencia: vigente
 version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '31'
 modificaciones: []
-resumen: ''
-palabras_clave: []
+resumen: "El muro que separa dos propiedades distintas."
+palabras_clave: ["muro divisorio", "muro medianero", "medianería", "deslinde", "muro cortafuego", "vecino"]
 relaciones:
   cita: []
   cita_externa: []

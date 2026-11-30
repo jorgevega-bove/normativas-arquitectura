@@ -9,8 +9,8 @@ version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '64'
 modificaciones:
 - Modificado por D.S. 217 – D.O. 20.02.02; por D.S. 193 – D.O. 13.01.06, reemplaza inciso final
-resumen: ''
-palabras_clave: []
+resumen: "Procedimiento de postergación de permisos de subdivisión, loteo y edificación por estudios de modificación del plan regulador: resolución fundada, vigente desde publicación en Diario Oficial, máximo 12 meses por predio."
+palabras_clave: ["postergación de permisos", "congelamiento de permisos", "plan regulador", "modificación del PRC", "12 meses", "artículo 117 LGUC", "Diario Oficial"]
 relaciones:
   cita: [lguc-117]
   cita_externa: []

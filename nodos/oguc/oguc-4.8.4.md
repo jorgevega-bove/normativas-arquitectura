@@ -8,8 +8,8 @@ vigencia: vigente
 version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '351'
 modificaciones: []
-resumen: ''
-palabras_clave: []
+resumen: "Las piscinas públicas se rigen por el D.S. 327 de Salud de 1977, dictado conforme al Código Sanitario."
+palabras_clave: ["piscina", "piscina pública", "Reglamento de Piscinas", "Minsal", "D.S. 327", "Código Sanitario"]
 relaciones:
   cita: []
   cita_externa: []

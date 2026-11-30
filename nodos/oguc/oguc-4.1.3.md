@@ -11,8 +11,8 @@ modificaciones:
 - Modificado por D.S. 217 – D.O. 20.02.02, reemplaza expresión.
 - Modificado por D.S. 217 – D.O. 20.02.02, sustituye inciso 3º.
 - Modificado por D.S. 111 – D.O. 29.07.98; por D.S. 75 – D.O. 25.06.01; reemplaza artículo.
-resumen: ''
-palabras_clave: []
+resumen: "Baños, cocinas y lavaderos sin ventana deben ventilar por ducto exclusivo de al menos 0,16 m2 (reducible con tiraje forzado), que sobresalga 1 m de la cubierta y quede a 3 m de obstáculos."
+palabras_clave: ["ducto de ventilación", "shaft", "baño ciego", "cocina", "lavadero", "tiraje forzado", "0,16 m2", "ventilación"]
 relaciones:
   cita: []
   cita_externa: []

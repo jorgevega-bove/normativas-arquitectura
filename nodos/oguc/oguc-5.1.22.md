@@ -9,8 +9,8 @@ version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '412'
 modificaciones:
 - Modificado por D.S. 75 – D.O. 25.06.01, sustituye artículo.
-resumen: ''
-palabras_clave: []
+resumen: "Los reclamos durante las faenas se presentan por escrito y fundados a la DOM, que los comunica al supervisor de la obra."
+palabras_clave: ["reclamo de vecinos", "reclamo durante la obra", "denuncia", "molestias de obra", "DOM", "supervisor de la obra"]
 relaciones:
   cita: []
   cita_externa: []

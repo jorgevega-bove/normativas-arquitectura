@@ -8,8 +8,8 @@ vigencia: vigente
 version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '380'
 modificaciones: []
-resumen: ''
-palabras_clave: []
+resumen: "Fábricas de alimentos (panaderías, dulcerías): muros hasta 1,80 m como mínimo y pavimento impermeables, sin grietas y de fácil lavado; el resto de las paredes de fácil aseo."
+palabras_clave: ["panadería", "dulcería", "fábrica de alimentos", "pavimento impermeable", "muros lavables", "1,80 m", "higiene", "industria alimentaria"]
 relaciones:
   cita: []
   cita_externa: []

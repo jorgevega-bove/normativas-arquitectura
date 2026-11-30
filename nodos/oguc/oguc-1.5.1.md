@@ -10,8 +10,8 @@ pagina_pdf: '69'
 modificaciones:
 - Modificado por D.S. 68 – D.O. 02.10.2026, sustituye los incisos tercero y cuarto.
 - Modificado por D.S. 12 – D.O. 14.09.2021, que agregó al D.S. 14 – D.O. 22.02.18 los incisos cuarto y final al artículo 1.5.1. (vigentes desde el 18.11.2021 según D.S. 16 - D.O. 18.11.2020).
-resumen: ''
-palabras_clave: []
+resumen: "Proyectos de crecimiento urbano con impacto relevante en la movilidad deben aprobar un IMIV. Se acompaña comprobante o certificado de exención al solicitar permiso; el IMIV mayor se exige para permiso, el básico o intermedio para la recepción."
+palabras_clave: ["IMIV", "informe de mitigación", "impacto vial", "movilidad", "SEIM", "permiso de edificación", "recepción definitiva", "crecimiento urbano", "impacto en transporte"]
 relaciones:
   cita: [lguc-170, lguc-171, lguc-172, lguc-173, lguc-174, oguc-1.4.9]
   cita_externa: []

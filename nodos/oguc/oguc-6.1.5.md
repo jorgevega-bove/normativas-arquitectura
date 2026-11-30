@@ -9,8 +9,8 @@ version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: 486-487
 modificaciones:
 - Modificado por D.S. 112 – D.O. 05.01.93; por D.S. 78 – D.O. 06.09.97; por D.S. 108 – D.O. 04.08.98, agrega inciso segundo al artículo 7.1.5.
-resumen: ''
-palabras_clave: []
+resumen: "Para la superficie edificada de una vivienda no cuenta la parte de bienes comunes si es inferior al 20% de la vivienda; el excedente se prorratea y suma. Para derechos municipales se usa la superficie total sin la exención."
+palabras_clave: ["superficie edificada", "bienes comunes", "20%", "coeficiente de constructibilidad", "prorrateo", "derechos municipales", "departamento", "superficie común"]
 relaciones:
   cita: [oguc-5.1.11]
   cita_externa: []

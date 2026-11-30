@@ -9,8 +9,8 @@ version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '363'
 modificaciones:
 - Modificado por D.S. 75 – D.O. 25.06.01, reemplaza artículo.
-resumen: ''
-palabras_clave: []
+resumen: "Caballerizas y establos solo en zonas que fije el instrumento de planificación territorial; si nada dice, en equipamiento de deporte o esparcimiento o áreas verdes privadas, cumpliendo normas sanitarias."
+palabras_clave: ["caballeriza", "establo", "uso de suelo", "planificación territorial", "equipamiento deporte", "áreas verdes privadas", "animales", "higiene"]
 relaciones:
   cita: []
   cita_externa: []

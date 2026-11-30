@@ -10,8 +10,8 @@ pagina_pdf: 156
 origen: Disposiciones transitorias de la ley N°20.599, D.O. 11.06.2012.
 articulo_origen: Artículo 1
 modificaciones: []
-resumen: ''
-palabras_clave: []
+resumen: "Las solicitudes de concesión o permiso de telecomunicaciones en trámite al publicarse la Ley 20.599 se rigen por la ley vigente al presentarlas; Subtel dicta normas especiales en 30 días."
+palabras_clave: ["antenas", "telecomunicaciones", "Ley 20.599", "concesiones", "Subtel", "transitorio", "30 días"]
 relaciones:
   cita: []
   cita_externa:

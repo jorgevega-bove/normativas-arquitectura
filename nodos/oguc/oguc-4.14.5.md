@@ -8,8 +8,8 @@ vigencia: vigente
 version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '378'
 modificaciones: []
-resumen: ''
-palabras_clave: []
+resumen: "La localización de establecimientos industriales o de bodegaje en área rural se rige por el artículo 55 de la Ley General de Urbanismo y Construcciones."
+palabras_clave: ["área rural", "artículo 55", "LGUC", "industria rural", "subdivisión predial", "construcciones en zona rural"]
 relaciones:
   cita: [lguc-55]
   cita_externa: []

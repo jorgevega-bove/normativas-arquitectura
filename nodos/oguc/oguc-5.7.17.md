@@ -9,8 +9,8 @@ version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '457'
 modificaciones:
 - Modificado por D.S. 75 – D.O. 25.06.01, reemplaza artículo.
-resumen: ''
-palabras_clave: []
+resumen: "El relleno de excavaciones fuera de la línea de edificación, tras terminar los cimientos, usa material adecuado indicado por el profesional en el Libro de Obras."
+palabras_clave: ["relleno de excavación", "material de relleno", "libro de obras", "cimientos", "compactación"]
 relaciones:
   cita: []
   cita_externa: []

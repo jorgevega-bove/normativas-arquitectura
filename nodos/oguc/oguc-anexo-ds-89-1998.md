@@ -8,8 +8,8 @@ vigencia: vigente
 version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '551'
 modificaciones: []
-resumen: ''
-palabras_clave: []
+resumen: "Transitorio del D.S. 89/1998: las modificaciones rigen 180 días tras su publicación, salvo el nuevo art. 5.8.3 que rige de inmediato."
+palabras_clave: ["art. 5.8.3", "180 días", "entrada en vigencia", "DS 89 1998", "transitorio"]
 relaciones:
   cita: [oguc-5.8.3]
   cita_externa: []

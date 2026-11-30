@@ -11,8 +11,8 @@ version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '26'
 modificaciones:
 - Modificado por D.S. 75 – D.O. 25.06.01, agrega definición.
-resumen: ''
-palabras_clave: []
+resumen: "Elementos que no se encienden ni alimentan la combustión, o con base incombustible y revestimiento menor a 3 mm cuya llama avanza a menos de 5 m/min."
+palabras_clave: ["incombustible", "no combustible", "resistencia al fuego", "seguridad contra incendio", "revestimiento", "propagación de llama"]
 relaciones:
   cita: []
   cita_externa: []

@@ -9,8 +9,8 @@ version: LGUC MINVU act. 21-10-2026 (incorpora Ley 21.826, D.O. 24.06.2026)
 pagina_pdf: 65
 modificaciones:
 - Artículo reemplazado por el que aparece en el texto, por el número 8) del Artículo 1°. - de la Ley N°20.791 – D.O. 29.10.14;
-resumen: ''
-palabras_clave: []
+resumen: "Mientras no se expropie, la parte de un inmueble declarada de utilidad pública está exenta de contribuciones; se acredita ante el SII con certificado de informaciones previas."
+palabras_clave: ["exención de contribuciones", "utilidad pública", "afectación", "SII", "certificado de informaciones previas", "CIP", "avalúo fiscal"]
 relaciones:
   cita:
   - lguc-59

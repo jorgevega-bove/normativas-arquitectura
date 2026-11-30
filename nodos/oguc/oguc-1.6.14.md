@@ -8,8 +8,8 @@ vigencia: vigente
 version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '78'
 modificaciones: []
-resumen: ''
-palabras_clave: []
+resumen: "La DOM archiva la declaración de término sin cobrar derechos y emite comprobante; desde entonces la obra puede habitarse y se considera recepción definitiva para la responsabilidad del art. 18 LGUC, sin impedir su fiscalización."
+palabras_clave: ["archivo", "comprobante", "habitar la obra", "recepción definitiva", "sin derechos", "fiscalización", "artículo 18 LGUC", "accesibilidad"]
 relaciones:
   cita: [lguc-18]
   cita_externa: []

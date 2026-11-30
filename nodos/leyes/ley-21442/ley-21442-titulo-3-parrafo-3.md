@@ -6,8 +6,8 @@ titulo: "Párrafo 3° De la acción de impugnación del reglamento"
 padre: ley-21442-titulo-3
 vigencia: vigente
 version: "BCN versión consolidada al 2026-09-23 (descargada 2026-11-30)"
-resumen: ""
-palabras_clave: []
+resumen: "Acción de impugnación del reglamento de copropiedad (artículo 10)."
+palabras_clave: ["impugnación del reglamento", "reglamento de copropiedad", "acción judicial"]
 relaciones:
   cita: []
   cita_externa: []

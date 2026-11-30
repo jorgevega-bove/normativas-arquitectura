@@ -7,8 +7,8 @@ padre: ppda-concepcion-cap-4-sec-4
 vigencia: vigente
 version: BCN, versión única 17-DIC-2019
 modificaciones: []
-resumen: ''
-palabras_clave: []
+resumen: "En doce meses las centrales termoeléctricas con combustibles sólidos regidas por el D.S. 13/2011 cumplen un límite de material particulado de 30 mg/m3N."
+palabras_clave: ["termoeléctricas", "central termoeléctrica", "D.S. 13", "material particulado", "límite de emisión", "combustibles sólidos"]
 relaciones:
   cita: []
   cita_externa:

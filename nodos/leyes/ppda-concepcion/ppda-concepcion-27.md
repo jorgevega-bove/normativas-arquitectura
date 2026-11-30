@@ -7,8 +7,8 @@ padre: ppda-concepcion-cap-3-sec-3-3
 vigencia: vigente
 version: BCN, versión única 17-DIC-2019
 modificaciones: []
-resumen: ''
-palabras_clave: []
+resumen: "En tres años el Ministerio del Medio Ambiente, con Minvu y Energía, evalúa un proyecto de calefacción distrital para un conjunto habitacional en la zona y, si es favorable, solicita financiamiento."
+palabras_clave: ["calefacción distrital", "conjunto habitacional", "evaluación de proyecto", "FNDR", "tres años"]
 relaciones:
   cita: []
   cita_externa: []

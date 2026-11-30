@@ -9,8 +9,8 @@ version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '51'
 modificaciones:
 - Modificado por D.S. 75 – D.O. 25.06.01, agrega artículo.
-resumen: ''
-palabras_clave: []
+resumen: "El supervisor vela porque el proyecto de arquitectura se materialice según planos y especificaciones aprobados; debe identificarse siempre en la solicitud de permiso, aunque sea el autor del proyecto."
+palabras_clave: ["supervisor", "arquitecto", "supervisión de obra", "solicitud de permiso", "modificaciones de proyecto"]
 relaciones:
   cita: []
   cita_externa: []

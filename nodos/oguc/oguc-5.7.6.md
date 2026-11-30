@@ -8,8 +8,8 @@ vigencia: vigente
 version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '454'
 modificaciones: []
-resumen: ''
-palabras_clave: []
+resumen: "Ningún cimiento es más delgado que el muro que soporta; espesor mínimo de 0,20 m en hormigón y 0,30 m en albañilería."
+palabras_clave: ["espesor de cimientos", "ancho de cimiento", "hormigón", "albañilería", "fundaciones", "0,20 m"]
 relaciones:
   cita: []
   cita_externa: []

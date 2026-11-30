@@ -10,8 +10,8 @@ pagina_pdf: 148
 origen: DFL 458 de 1975, artículos transitorios originales
 articulo_origen: Artículo 8
 modificaciones: []
-resumen: ''
-palabras_clave: []
+resumen: "Incorpora el DS 525 de 1974 y obliga a las DOM a recibir viviendas y equipamiento del MINVU anteriores a la ley aunque falten ornato, pavimentos o certificados; sin permiso basta presentar planos."
+palabras_clave: ["transitorio", "DS 525", "viviendas MINVU", "recepción final", "permiso y recepción simultáneos", "equipamiento comunitario", "DOM"]
 relaciones:
   cita: []
   cita_externa:

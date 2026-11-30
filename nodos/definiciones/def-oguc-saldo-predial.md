@@ -11,8 +11,8 @@ version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '38'
 modificaciones:
 - Modificado por D.S. 183 – D.O. 22.03.05, reemplaza definición.
-resumen: ''
-palabras_clave: []
+resumen: "Sitio cuya superficie, por expropiación o cesión obligatoria, queda menor a la subdivisión predial mínima del IPT."
+palabras_clave: ["saldo predial", "expropiación", "cesión obligatoria", "subdivisión mínima", "resto de predio", "afectación a utilidad pública"]
 relaciones:
   cita: []
   cita_externa: []

@@ -9,8 +9,8 @@ version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: 298-299
 modificaciones:
 - Modificado por D.S. 75 – D.O. 25.06.01, reemplaza inciso 1º.
-resumen: ''
-palabras_clave: []
+resumen: "Los edificios se proyectan según uno de cuatro tipos (a, b, c, d) con la resistencia al fuego F exigida a muros cortafuego, cajas de escalera, soportantes, tabiques, escaleras y techumbre; rige la mayor exigencia."
+palabras_clave: ["resistencia al fuego", "tipo a b c d", "muro cortafuego", "clase F", "F-120", "estructura", "caja de escalera", "techumbre"]
 relaciones:
   cita: [oguc-4.3.2]
   cita_externa: []

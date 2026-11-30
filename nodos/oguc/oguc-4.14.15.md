@@ -8,8 +8,8 @@ vigencia: vigente
 version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '380'
 modificaciones: []
-resumen: ''
-palabras_clave: []
+resumen: "Productos inflamables o fácilmente combustibles se almacenan en locales independientes con resistencia al fuego tipo a, lejos de escaleras y puertas de salida; igual para motores térmicos."
+palabras_clave: ["inflamables", "almacenamiento", "combustibles", "resistencia tipo a", "motores térmicos", "bodega", "escaleras", "incendio"]
 relaciones:
   cita: []
   cita_externa: []

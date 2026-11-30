@@ -9,8 +9,8 @@ version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '461'
 modificaciones:
 - Modificado por D.S. 75 – D.O. 25.06.01, reemplaza artículo.
-resumen: ''
-palabras_clave: []
+resumen: "El propietario amenazado por maquinarias, grúas o andamios de una obra vecina puede pedir inspección a la DOM, que atiende según el art. 5.1.22; los daños se rigen por los arts. 18 y 19 de la LGUC."
+palabras_clave: ["grúa torre", "andamios", "obra vecina", "reclamo", "inspección DOM", "daños a terceros", "riesgo de caída", "demolición", "vecino"]
 relaciones:
   cita: [oguc-5.1.22, lguc-18, lguc-19]
   cita_externa: []

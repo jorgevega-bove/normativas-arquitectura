@@ -9,8 +9,8 @@ version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '353'
 modificaciones:
 - Modificado por D.S. 75 – D.O. 25.06.01, reemplaza artículo.
-resumen: ''
-palabras_clave: []
+resumen: "Hoteles, moteles, residenciales, hogares de ancianos o niños y similares cumplen este capítulo, que prevalece sobre las normas generales; hoteles y moteles cumplen además reglamentos de Economía y Salud."
+palabras_clave: ["hotel", "motel", "apart-hotel", "residencial", "hostal", "hogar de ancianos", "hospedaje", "alojamiento"]
 relaciones:
   cita: []
   cita_externa: []

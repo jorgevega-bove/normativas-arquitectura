@@ -8,8 +8,8 @@ vigencia: vigente
 version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '78'
 modificaciones: []
-resumen: ''
-palabras_clave: []
+resumen: "Con la declaración de término se presentan: antecedentes de recepción de obra menor, pago de aportes (art. 179 LGUC), ejecución de mitigaciones del IMIV y nómina de profesionales con posible responsabilidad."
+palabras_clave: ["declaración de término", "antecedentes", "aportes al espacio público", "mitigaciones", "nómina de profesionales", "obra menor"]
 relaciones:
   cita: [oguc-5.2.6, oguc-7.3.3, oguc-1.6.3, lguc-179]
   cita_externa: []

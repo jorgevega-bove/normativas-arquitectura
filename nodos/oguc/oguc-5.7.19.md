@@ -8,8 +8,8 @@ vigencia: vigente
 version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '458'
 modificaciones: []
-resumen: ''
-palabras_clave: []
+resumen: "En edificios sobre pilotes la capacidad soportante se determina por ensayo de carga, fórmula empírica o normas técnicas; la carga admisible es solo la cuarta parte de la capacidad de carga del pilote."
+palabras_clave: ["pilotes", "capacidad de carga", "ensayo de carga", "carga admisible", "fundaciones profundas", "factor de seguridad"]
 relaciones:
   cita: []
   cita_externa: []

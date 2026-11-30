@@ -19,8 +19,8 @@ hijos:
 - ppda-concepcion-19
 - ppda-concepcion-20
 - ppda-concepcion-21
-resumen: ''
-palabras_clave: []
+resumen: "Regula el uso y la calidad de los artefactos de calefacción (artículos 12 a 21)."
+palabras_clave: ["artefactos a leña", "calefactores", "estufas", "salamandras", "calidad de artefactos", "recambio"]
 relaciones: {}
 ---
 

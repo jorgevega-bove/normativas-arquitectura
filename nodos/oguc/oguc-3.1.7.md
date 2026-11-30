@@ -13,8 +13,8 @@ modificaciones:
 - Modificado por D.S. 112 – D.O. 05.01.93; por D.S. 75 – D.O. 25.06.01; por D.S. 57 – D.O. 06.04.23, reemplaza expresión.
 - Modificado por D.S. 14 – D.O. 22.02.18, agrega inciso (vigente a partir del 18.11.2021, según D.S. 16 – D.O. 18.11.2020).
 - Modificado por D.S. 14 – D.O. 22.02.18, agrega inciso (vigente a partir del 18.11.2021, según D.S. 16 – D.O. 18.11.2020).
-resumen: ''
-palabras_clave: []
+resumen: "Procedimiento para subdividir y urbanizar fuera del límite urbano: solicitud ante Seremi de Agricultura (45 días, informe SAG), informe de Seremi Minvu (30 días) y luego permiso del DOM; exige conexión a vía pública."
+palabras_clave: ["subdivisión rural", "fuera del límite urbano", "parcelas de agrado", "Seremi de Agricultura", "SAG", "cambio de uso de suelo", "ley del mono", "informe favorable Minvu", "área rural"]
 relaciones:
   cita: [oguc-2.1.19, oguc-2.2.10, oguc-6.3.3, oguc-2.2.4-bis]
   cita_externa: []

@@ -6,8 +6,8 @@ titulo: "TÍTULO XIV DE LAS INFRACCIONES, RECLAMACIONES, SANCIONES Y PROCEDIMIEN
 padre: ley-21442-articulo-primero
 vigencia: vigente
 version: "BCN versión consolidada al 2026-09-23 (descargada 2026-11-30)"
-resumen: ""
-palabras_clave: []
+resumen: "Infracciones, reclamaciones, sanciones y procedimiento ante el incumplimiento de los administradores de condominios."
+palabras_clave: ["infracciones administrador", "sanciones", "reclamación", "SEREMI", "procedimiento sancionatorio"]
 relaciones:
   cita: []
   cita_externa: []

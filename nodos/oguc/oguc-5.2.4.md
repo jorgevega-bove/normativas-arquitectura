@@ -9,8 +9,8 @@ version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '421'
 modificaciones:
 - Modificado por D.S. 75 – D.O. 25.06.01, sustituye artículo.
-resumen: ''
-palabras_clave: []
+resumen: "Los inspectores municipales deben informar de inmediato al Director de Obras los defectos graves de seguridad o salubridad o peligros inminentes para el vecindario."
+palabras_clave: ["inspectores municipales", "defectos graves", "peligro inminente", "seguridad", "salubridad", "denuncia al DOM"]
 relaciones:
   cita: []
   cita_externa: []

@@ -7,8 +7,8 @@ padre: ppda-concepcion-cap-4-sec-6-2
 vigencia: vigente
 version: BCN, versión única 17-DIC-2019
 modificaciones: []
-resumen: ''
-palabras_clave: []
+resumen: "Proyectos que ingresen al SEIA y aumenten emisiones sobre umbrales (MP2,5 2,5; MP10 5; SO2 10; NOx 20 t/año) deben compensar 120%. En inmobiliarios, la calefacción domiciliaria cuenta como emisión indirecta."
+palabras_clave: ["compensación de emisiones", "SEIA", "120%", "Tabla 27", "proyectos inmobiliarios", "emisiones indirectas", "situación base"]
 relaciones:
   cita: []
   cita_externa: []

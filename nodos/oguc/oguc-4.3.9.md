@@ -9,8 +9,8 @@ version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '308'
 modificaciones:
 - Modificado por D.S. 75 – D.O. 25.06.01; por D.S. 217 – D.O. 20-.02.02; por D.S. 193 – D.O. 13.01.06, reemplaza artículo.
-resumen: ''
-palabras_clave: []
+resumen: "Las edificaciones que corresponda deben tener estanques de agua potable y red de incendio (húmeda y seca) según el RIDAA (D.S. 50 MOP, 2002)."
+palabras_clave: ["red húmeda", "red seca", "red de incendio", "estanque de agua", "RIDAA", "grifo", "extinción de incendio"]
 relaciones:
   cita: []
   cita_externa: []

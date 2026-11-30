@@ -8,8 +8,8 @@ vigencia: vigente
 version: LGUC MINVU act. 21-10-2026 (incorpora Ley 21.826, D.O. 24.06.2026)
 pagina_pdf: 133
 modificaciones: []
-resumen: ''
-palabras_clave: []
+resumen: "Los informes de mitigación y sus resoluciones finales son públicos en los sitios electrónicos del Ministerio de Transportes y de los municipios, según la Ley de Transparencia."
+palabras_clave: ["transparencia", "publicidad de informes", "informe de mitigación", "acceso a la información", "Seremi Transportes", "municipio"]
 relaciones:
   cita:
   - lguc-170

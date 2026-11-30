@@ -8,8 +8,8 @@ vigencia: vigente
 version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '73'
 modificaciones: []
-resumen: ''
-palabras_clave: []
+resumen: "Las técnicas habilitantes alternativas permiten ejecutar ciertas obras sin permiso previo de la DOM, por ejemplo con declaración jurada archivada, sin eximir de cumplir las demás normas aplicables."
+palabras_clave: ["declaración jurada", "técnica habilitante", "obras sin permiso", "obra menor", "archivo DOM", "sin permiso"]
 relaciones:
   cita: []
   cita_externa: []

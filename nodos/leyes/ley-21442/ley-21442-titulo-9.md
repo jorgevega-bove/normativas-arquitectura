@@ -6,8 +6,8 @@ titulo: "TÍTULO IX DE LA CONSTITUCIÓN DE LA COPROPIEDAD"
 padre: ley-21442-articulo-primero
 vigencia: vigente
 version: "BCN versión consolidada al 2026-09-23 (descargada 2026-11-30)"
-resumen: ""
-palabras_clave: []
+resumen: "Constitución de la copropiedad (artículos 48 a 53)."
+palabras_clave: ["acogerse a copropiedad", "certificado de copropiedad", "plano de copropiedad", "DOM", "constitución del condominio"]
 relaciones:
   cita: []
   cita_externa: []

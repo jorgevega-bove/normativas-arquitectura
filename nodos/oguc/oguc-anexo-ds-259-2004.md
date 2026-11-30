@@ -8,8 +8,8 @@ vigencia: vigente
 version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '554'
 modificaciones: []
-resumen: ''
-palabras_clave: []
+resumen: "Transitorio del D.S. 259/2004: por un año, equipamiento con denominaciones antiguas y cuerpos salientes hasta 2 m sobre antejardines de 5 m o más y hasta 1,20 m en menores, si el plan no regula."
+palabras_clave: ["cuerpos salientes", "antejardín", "volados", "equipamiento", "art. 2.7.11", "un año", "DS 259 2004", "transitorio"]
 relaciones:
   cita: [oguc-2.1.36, oguc-2.1.35, oguc-2.7.11, oguc-2.1.33, oguc-2.1.1]
   cita_externa: []

@@ -9,8 +9,8 @@ version: LGUC MINVU act. 21-10-2026 (incorpora Ley 21.826, D.O. 24.06.2026)
 pagina_pdf: 140
 modificaciones:
 - Reemplaza artículo por número 10 del artículo tercero de la Ley N°21.450 – D.O. 27.05.22.
-resumen: ''
-palabras_clave: []
+resumen: "Las viviendas de interés público originadas en condiciones o incentivos se singularizan en permisos y recepciones; si son pagadas con apoyo estatal solo pueden revenderse a beneficiarios, y antes del plazo de prohibición con autorización del Serviu."
+palabras_clave: ["vivienda de interés público", "subsidio", "prohibición de enajenar", "Serviu", "beneficiarios", "reventa", "permiso de edificación", "compraventa", "movilidad habitacional"]
 relaciones:
   cita:
   - lguc-27

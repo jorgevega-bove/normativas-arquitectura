@@ -11,8 +11,8 @@ version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '32'
 modificaciones:
 - Modificado por D.S. 29 – D.O. 14.02.26, agrega definición.
-resumen: ''
-palabras_clave: []
+resumen: "Planes reguladores elaborados por primera vez, que rigen territorios sin plan regulador comunal, intercomunal o metropolitano."
+palabras_clave: ["nuevo plan regulador", "primer PRC", "PRI", "territorio sin plan", "elaboración de plan"]
 relaciones:
   cita: []
   cita_externa: []

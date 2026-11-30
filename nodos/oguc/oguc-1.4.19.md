@@ -9,8 +9,8 @@ version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '64'
 modificaciones:
 - Modificado por D.S. 177 – D.O. 25.01.03, reemplaza artículo.
-resumen: ''
-palabras_clave: []
+resumen: "Los estudios de seguridad, evacuación, riesgo, carga combustible y ascensores firmados por el especialista no requieren aprobación de otros organismos para permisos o anteproyectos."
+palabras_clave: ["estudio de seguridad", "estudio de evacuación", "carga combustible", "estudio de ascensores", "estudio de riesgo", "especialista", "bomberos"]
 relaciones:
   cita: []
   cita_externa: []

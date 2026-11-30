@@ -8,8 +8,8 @@ vigencia: vigente
 version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '343'
 modificaciones: []
-resumen: ''
-palabras_clave: []
+resumen: "Puertas laterales, de escape y de pasillos a escaleras tienen sobre el dintel letreros luminosos con la palabra Salida."
+palabras_clave: ["señalética", "salida de emergencia", "letrero luminoso", "teatro", "evacuación"]
 relaciones:
   cita: []
   cita_externa: []

@@ -8,8 +8,8 @@ vigencia: vigente
 version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '555'
 modificaciones: []
-resumen: ''
-palabras_clave: []
+resumen: "Transitorio del D.S. 103/2007: la facultad del art. 2.6.19 puede ejercerse hasta por dos años desde su publicación, con el procedimiento del art. 2.1.14 inciso segundo."
+palabras_clave: ["art. 2.6.19", "dos años", "plazo", "art. 2.1.14", "DS 103 2007", "transitorio"]
 relaciones:
   cita: [oguc-2.6.19, oguc-2.1.14]
   cita_externa: []

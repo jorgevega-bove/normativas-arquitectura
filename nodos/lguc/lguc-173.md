@@ -8,8 +8,8 @@ vigencia: vigente
 version: LGUC MINVU act. 21-10-2026 (incorpora Ley 21.826, D.O. 24.06.2026)
 pagina_pdf: 132
 modificaciones: []
-resumen: ''
-palabras_clave: []
+resumen: "La DOM no puede dar recepción definitiva sin acreditar las medidas de mitigación o una caución (boleta o póliza), que puede subir hasta 50% por imprevistos y garantiza la ejecución dentro del año siguiente a la recepción."
+palabras_clave: ["garantía de mitigación", "boleta bancaria", "póliza de seguro", "recepción definitiva", "caución", "50%", "recepción por etapas", "medidas de mitigación"]
 relaciones:
   cita: []
   cita_externa: []

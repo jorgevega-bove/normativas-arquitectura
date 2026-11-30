@@ -11,8 +11,8 @@ modificaciones:
 - Modificado por D.S. 75 – D.O. 25.06.01, agrega inciso 2º.
 - Modificado por D.S. 75 – D.O. 25.06.01, agrega inciso 3º.
 - Modificado por D.S. 75 – D.O. 25.06.01, agrega inciso 4º.
-resumen: ''
-palabras_clave: []
+resumen: "Instalar cierros, elevadores de materiales o andamios en aceras exige permiso especial de la DOM, con derechos y plazo determinado, y es revocable. Las faenas exteriores desde el espacio público solo se informan a la DOM, sin aprobación."
+palabras_clave: ["cierro provisorio", "andamio", "acera", "permiso DOM", "faenas exteriores", "fachada", "espacio público", "obra en vereda"]
 relaciones:
   cita: []
   cita_externa: []

@@ -8,8 +8,8 @@ vigencia: vigente
 version: LGUC MINVU act. 21-10-2026 (incorpora Ley 21.826, D.O. 24.06.2026)
 pagina_pdf: 110
 modificaciones: []
-resumen: ''
-palabras_clave: []
+resumen: "Una cooperativa de vivienda puede adquirir terrenos sin urbanizar con autorización de la Seremi y urbanizar en dos etapas (redes y pavimento básico; luego pavimentación restante); no puede transferir lotes hasta completar la segunda etapa."
+palabras_clave: ["cooperativa de vivienda", "urbanización en dos etapas", "Seremi", "venta sin urbanizar", "pavimentación", "transferencia de lotes"]
 relaciones:
   cita:
   - lguc-134

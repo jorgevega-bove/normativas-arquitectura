@@ -9,8 +9,8 @@ version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '541'
 modificaciones:
 - Modificado por D.S. 10 – D.O. 23.02.26, reemplaza frase.
-resumen: ''
-palabras_clave: []
+resumen: "El MINVU puede calificar por resolución fundada, publicada en el Diario Oficial, un proyecto como de interés público para acogerse a las normas y procedimientos simplificados del Título 7 aunque no esté en un plan de reconstrucción."
+palabras_clave: ["proyecto de interés público", "resolución MINVU", "reconstrucción", "procedimiento simplificado", "Diario Oficial", "catástrofe"]
 relaciones:
   cita: [lguc-116-bis-d]
   cita_externa: []

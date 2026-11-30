@@ -8,8 +8,8 @@ vigencia: vigente
 version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '512'
 modificaciones: []
-resumen: ''
-palabras_clave: []
+resumen: "Los beneficios para viviendas integradas incrementan densidad o capacidad de edificación: constructibilidad, ocupación de suelo, densidad, altura, subdivisión mínima, estacionamientos y rasantes (sin superar los ángulos del art. 2.6.3)."
+palabras_clave: ["beneficios urbanísticos", "viviendas integradas", "constructibilidad", "densidad", "altura máxima", "rasantes", "ocupación de suelo", "subdivisión mínima", "estacionamientos"]
 relaciones:
   cita: [oguc-2.6.3]
   cita_externa: []

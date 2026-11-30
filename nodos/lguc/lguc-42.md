@@ -11,8 +11,8 @@ modificaciones:
 - Artículo 5 número 19 de la Ley N°21.807 – D.O. 16.02.26, reemplaza letra a).
 - Agrega frase como aparece en el texto, por el número 2 del artículo 33 de la Ley N°21.744 – D.O. 23.05.2025
 - Inciso reemplazado por el número 9. del Artículo primero de la Ley N°21.078 – D.O. 15.02.18.
-resumen: ''
-palabras_clave: []
+resumen: "El Plan Regulador Comunal se compone de memoria explicativa (con indicadores), estudio de factibilidad de agua potable y alcantarillado, ordenanza local y planos, como un solo cuerpo normativo."
+palabras_clave: ["componentes del PRC", "memoria explicativa", "ordenanza local", "planos", "factibilidad sanitaria", "agua potable", "alcantarillado"]
 relaciones:
   cita:
   - lguc-28-sexies

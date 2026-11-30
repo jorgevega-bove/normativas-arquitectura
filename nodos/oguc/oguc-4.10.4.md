@@ -8,8 +8,8 @@ vigencia: vigente
 version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '358'
 modificaciones: []
-resumen: ''
-palabras_clave: []
+resumen: "Locales comerciales con recorrido interior mayor a 25 m o más de 100 personas en atención de público requieren dos salidas independientes; la distancia máxima a una salida es 60 m."
+palabras_clave: ["local comercial", "dos salidas", "25 m", "60 m", "100 personas", "evacuación", "salida de emergencia", "tienda"]
 relaciones:
   cita: []
   cita_externa: []

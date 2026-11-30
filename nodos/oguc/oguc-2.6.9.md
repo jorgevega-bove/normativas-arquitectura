@@ -10,8 +10,8 @@ pagina_pdf: '195'
 modificaciones:
 - Modificado por D.S. 128 – D.O. 02.11.96, reemplaza artículo.
 - Modificado por D.S. 68 – D.O. 02.10.2026, elimina la expresión "y/o de uso" y agrega inciso segundo.
-resumen: ''
-palabras_clave: []
+resumen: "Los Conjuntos Armónicos por dimensión pueden exceder hasta 25% la altura máxima del plan regulador (fracción de piso ≥0,5 permite un piso más); hasta 50% si son viviendas de hasta 90 m2 frente a vía expresa o troncal por 20 m."
+palabras_clave: ["conjunto armónico", "altura máxima", "bonificación de altura", "25%", "50%", "pisos", "vía expresa", "vía troncal", "vivienda 90 m2"]
 relaciones:
   cita: []
   cita_externa: []

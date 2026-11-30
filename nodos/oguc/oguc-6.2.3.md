@@ -9,8 +9,8 @@ version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '491'
 modificaciones:
 - Modificado por D.S. 32 – D.O. 13.06.20; reemplaza artículo.
-resumen: ''
-palabras_clave: []
+resumen: "En viviendas sociales la puerta de acceso de edificios colectivos o viviendas unifamiliares no puede estar a más de 50 m, por recorrido peatonal, del acceso a una vía pública o espacio público."
+palabras_clave: ["vivienda social", "50 m", "acceso peatonal", "vía pública", "distancia máxima", "pasaje"]
 relaciones:
   cita: []
   cita_externa: []

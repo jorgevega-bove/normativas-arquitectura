@@ -6,8 +6,8 @@ titulo: "TITULO III De los Monumentos Históricos"
 padre: ley-17288
 vigencia: vigente
 version: "BCN versión consolidada al 2026-10-17 (descargada 2026-11-30)"
-resumen: ""
-palabras_clave: []
+resumen: "Regula los Monumentos Históricos (arts. 9 a 16): declaratoria, denuncia, autorizaciones de intervención, obligaciones del propietario, exportación, preferencia estatal en ventas y expropiación."
+palabras_clave: ["monumento histórico", "declaratoria", "intervención", "propietario", "expropiación", "exportación", "patrimonio"]
 relaciones:
   cita: []
   cita_externa: []

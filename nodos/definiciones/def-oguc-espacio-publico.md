@@ -11,8 +11,8 @@ version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '26'
 modificaciones:
 - Modificado por D.S. 75 – D.O. 25.06.01, agrega definición.
-resumen: ''
-palabras_clave: []
+resumen: "Bien nacional de uso público destinado, entre otros, a circulación y esparcimiento."
+palabras_clave: ["espacio público", "BNUP", "bien nacional de uso público", "calle", "plaza", "vereda"]
 relaciones:
   cita: []
   cita_externa: []

@@ -9,8 +9,8 @@ version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: 227-228
 modificaciones:
 - Modificado por D.S. 75 – D.O. 25.06.01; por D.S. 217 – D.O. 20.02.02; por D.S. 10 - D.O. 23.05.09, reemplaza artículo.
-resumen: ''
-palabras_clave: []
+resumen: "El urbanizador debe ejecutar a su costa plantaciones y obras de ornato (mobiliario, iluminación, pavimentos peatonales, vegetación con riego) mediante un proyecto aprobado y recibido por la DOM."
+palabras_clave: ["áreas verdes", "plantaciones", "obras de ornato", "mobiliario urbano", "paisajismo", "riego", "urbanizador", "iluminación"]
 relaciones:
   cita: [oguc-2.2.4, lguc-134]
   cita_externa: []

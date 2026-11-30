@@ -8,8 +8,8 @@ vigencia: vigente
 version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '322'
 modificaciones: []
-resumen: ''
-palabras_clave: []
+resumen: "Califica como local escolar el edificio para enseñanza de nivel parvulario (sala cuna y jardín infantil), básico, medio, especial, superior o adultos; y como hogar estudiantil el destinado a residencia de estudiantes."
+palabras_clave: ["local escolar", "hogar estudiantil", "jardín infantil", "sala cuna", "colegio", "educación superior", "residencia estudiantil", "definición"]
 relaciones:
   cita: []
   cita_externa: []

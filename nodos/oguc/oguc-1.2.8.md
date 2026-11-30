@@ -8,8 +8,8 @@ vigencia: vigente
 version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '49'
 modificaciones: []
-resumen: ''
-palabras_clave: []
+resumen: "El inspector técnico fiscaliza que la obra cumpla las normas y el permiso; puede ser persona natural o jurídica independiente del constructor y responde subsidiariamente con este."
+palabras_clave: ["inspector técnico", "ITO", "fiscalización de obra", "responsabilidad subsidiaria", "independiente del constructor"]
 relaciones:
   cita: []
   cita_externa: []

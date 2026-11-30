@@ -8,8 +8,8 @@ vigencia: vigente
 version: LGUC MINVU act. 21-10-2026 (incorpora Ley 21.826, D.O. 24.06.2026)
 pagina_pdf: 13
 modificaciones: []
-resumen: ''
-palabras_clave: []
+resumen: "Las municipalidades aplican la ley, la OGUC, las normas técnicas y reglamentos en sus acciones de planificación urbana, urbanización y construcción, y velan por su cumplimiento."
+palabras_clave: ["municipalidad", "competencia municipal", "fiscalización", "aplicación de la ley", "planificación urbana"]
 relaciones:
   cita: []
   cita_externa: []

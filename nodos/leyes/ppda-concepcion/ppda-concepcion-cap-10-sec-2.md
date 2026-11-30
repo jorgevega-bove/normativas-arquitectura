@@ -11,8 +11,8 @@ modificaciones: []
 hijos:
 - ppda-concepcion-99
 - ppda-concepcion-100
-resumen: ''
-palabras_clave: []
+resumen: "Actualización del Plan (artículos 99 y 100): revisión y actualización del decreto."
+palabras_clave: ["actualización del Plan", "revisión", "PPDA"]
 relaciones: {}
 ---
 

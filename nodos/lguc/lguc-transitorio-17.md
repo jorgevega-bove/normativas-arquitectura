@@ -10,8 +10,8 @@ pagina_pdf: 151
 origen: Disposición transitoria de la Ley N°20.218, D.O. 29.09.07.
 articulo_origen: Artículo transitorio
 modificaciones: []
-resumen: ''
-palabras_clave: []
+resumen: "Los terrenos cedidos para equipamiento conforme al artículo 70 antes de la Ley 20.218 pueden inscribirse a nombre de la municipalidad en el Conservador, según el artículo 135 letra b)."
+palabras_clave: ["cesiones", "equipamiento", "artículo 70", "artículo 135", "inscripción municipal", "Conservador de Bienes Raíces", "Ley 20.218"]
 relaciones:
   cita: []
   cita_externa:

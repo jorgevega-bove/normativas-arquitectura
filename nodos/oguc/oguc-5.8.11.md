@@ -11,8 +11,8 @@ modificaciones:
 - Modificado por D.S. 10 - D.O. 23.05.09, reemplaza expresión.
 - Modificado por D.S. 10 - D.O. 23.05.09, agrega oración.
 - Modificado por D.S. 75 - D.O. 25.06.01.
-resumen: ''
-palabras_clave: []
+resumen: "Antes de excavar subterráneos junto a la vía pública se avisa a las empresas de servicios. Si la excavación llega al nivel de cimientos vecinos se exige informe de ingeniero civil con medidas para no afectarlos."
+palabras_clave: ["excavación", "subterráneo", "cimientos vecinos", "ingeniero civil", "empresas de servicios", "mecánica de suelos", "peatones", "socalzado"]
 relaciones:
   cita: [oguc-5.1.22]
   cita_externa: []

@@ -6,8 +6,8 @@ titulo: "Artículo 18 transitorio"
 padre: dfl-2-1959-transitorios
 vigencia: vigente
 version: "BCN versión consolidada al 2020-02-24 (descargada 2026-11-30)"
-resumen: ""
-palabras_clave: []
+resumen: "Las municipalidades debían pronunciarse antes del 30.4.1960 sobre recepciones solicitadas por instituciones de previsión antes del 30.11.1959; si no lo hacen o rechazan, se aplica el art. 7."
+palabras_clave: ["recepción municipal", "plazo", "30 abril 1960", "instituciones de previsión", "silencio", "transitorio"]
 relaciones:
   cita: [dfl-2-1959-7]
   cita_externa: []

@@ -8,8 +8,8 @@ vigencia: vigente
 version: LGUC MINVU act. 21-10-2026 (incorpora Ley 21.826, D.O. 24.06.2026)
 pagina_pdf: 104
 modificaciones: []
-resumen: ''
-palabras_clave: []
+resumen: "El DOM puede autorizar construcciones provisorias por una sola vez hasta 3 años (ampliable en casos calificados con la Seremi); si no se retiran, el alcalde puede ordenar desalojo y demolición a costa del propietario."
+palabras_clave: ["construcción provisoria", "obra provisoria", "3 años", "plazo", "demolición", "desalojo", "permiso transitorio", "multas"]
 relaciones:
   cita: []
   cita_externa: []

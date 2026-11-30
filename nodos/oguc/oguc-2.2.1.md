@@ -11,8 +11,8 @@ modificaciones:
 - Modificado por D.S. 217 – D.O. 20.02.02, sustituye expresión.
 - Modificado por D.S. 217 – D.O. 20.02.02, sustituye expresión.
 - Modificado por D.S. 75 – D.O. 25.06.01, reemplaza artículo.
-resumen: ''
-palabras_clave: []
+resumen: "Define urbanización y sus dos gestiones (obras dentro del predio por el propietario; obras en espacio público por municipios). Fija la contribución de pavimentación del propietario (acera 3 m, calzada 5 m) según Ley 8.946."
+palabras_clave: ["urbanización", "obras de urbanización", "pavimentación", "contribución de pavimentación", "loteo", "espacio público", "ensanche", "calzada", "acera"]
 relaciones:
   cita: [lguc-134, oguc-2.2.4]
   cita_externa: []

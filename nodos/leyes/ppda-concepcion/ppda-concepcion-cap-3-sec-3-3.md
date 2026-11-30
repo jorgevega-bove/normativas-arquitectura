@@ -10,8 +10,8 @@ version: BCN, versión única 17-DIC-2019
 modificaciones: []
 hijos:
 - ppda-concepcion-27
-resumen: ''
-palabras_clave: []
+resumen: "Regulación referida a proyectos inmobiliarios en materia de calefacción y eficiencia (artículo 27)."
+palabras_clave: ["proyectos inmobiliarios", "inmobiliaria", "calefacción", "eficiencia térmica"]
 relaciones: {}
 ---
 

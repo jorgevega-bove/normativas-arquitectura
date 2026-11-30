@@ -8,8 +8,8 @@ vigencia: vigente
 version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '537'
 modificaciones: []
-resumen: ''
-palabras_clave: []
+resumen: "Terminada una obra emplazada en zona de catástrofe, se pide recepción definitiva (parcial o total) a la DOM o SEREMI, con certificados de instalaciones e informe del arquitecto y del revisor independiente."
+palabras_clave: ["recepción definitiva", "recepción parcial", "catástrofe", "certificados instalaciones", "informe arquitecto", "revisor independiente", "DOM"]
 relaciones:
   cita: [oguc-7.2.2, oguc-7.2.3]
   cita_externa: []

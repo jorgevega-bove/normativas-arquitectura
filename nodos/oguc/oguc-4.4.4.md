@@ -8,8 +8,8 @@ vigencia: vigente
 version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: 319-320
 modificaciones: []
-resumen: ''
-palabras_clave: []
+resumen: "Establecimientos con enfermos de ambos sexos separan hombres, mujeres y niños. Salas de máximo 30 camas, asoleamiento 3 horas, 1 inodoro, ducha y lavamanos cada 12 enfermos, ventanas de 1/5 del piso; muros cortafuego con colindantes."
+palabras_clave: ["sala de enfermos", "30 camas", "hospital", "sanatorio", "ventanas", "muro cortafuego", "artefactos sanitarios", "asoleamiento"]
 relaciones:
   cita: []
   cita_externa: []

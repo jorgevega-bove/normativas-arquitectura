@@ -8,8 +8,8 @@ vigencia: vigente
 version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '136'
 modificaciones: []
-resumen: ''
-palabras_clave: []
+resumen: "El PRC y los Planes Seccionales determinan la ubicación y clase de equipamiento en cada caso, conforme a este Capítulo."
+palabras_clave: ["equipamiento", "ubicación", "plan regulador comunal", "plan seccional", "clase de equipamiento"]
 relaciones:
   cita: []
   cita_externa: []

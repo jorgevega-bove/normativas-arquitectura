@@ -7,8 +7,8 @@ padre: ppda-concepcion-cap-4-sec-7
 vigencia: vigente
 version: BCN, versión única 17-DIC-2019
 modificaciones: []
-resumen: ''
-palabras_clave: []
+resumen: "Grupos electrógenos nuevos y existentes de más de 50 kW con combustible líquido deben mantenerse (1 o 2 veces al año según horas, Tabla 34) e informar a la SMA, con horómetro digital sellado."
+palabras_clave: ["grupo electrógeno", "generador", "mantención", "horómetro", "informe a la SMA", "50 kW", "Tabla 34"]
 relaciones:
   cita: []
   cita_externa: []

@@ -10,8 +10,8 @@ pagina_pdf: '43'
 modificaciones:
 - Modificado por D.S. 14 – D.O. 30.09.19, agrega inciso segundo.
 - Modificado por D.S. 75 – D.O. 25.06.01; por D.S. 259 – D.O. 16.03.04, reemplaza artículo.
-resumen: ''
-palabras_clave: []
+resumen: "Las solicitudes se resuelven con las normas vigentes a la fecha de ingreso; los permisos de la DOM tienen presunción de legalidad. Igual regla para normas técnicas de instalaciones y urbanización."
+palabras_clave: ["norma aplicable", "fecha de ingreso", "vigencia de normas", "presunción de legalidad", "permiso DOM", "derechos adquiridos"]
 relaciones:
   cita: [ley-19880-3]
   cita_externa: []

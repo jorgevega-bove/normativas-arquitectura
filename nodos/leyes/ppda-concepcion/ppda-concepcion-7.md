@@ -7,8 +7,8 @@ padre: ppda-concepcion-cap-3-sec-1
 vigencia: vigente
 version: BCN, versión única 17-DIC-2019
 modificaciones: []
-resumen: ''
-palabras_clave: []
+resumen: "En 6 meses los comerciantes de leña deben exhibir tablas de conversión de energía, informar por escrito unidades vendidas y humedad, y tener un xilohigrómetro calibrado con electrodos de al menos 20 mm. Fiscaliza la SMA."
+palabras_clave: ["tablas de conversión de energía", "xilohigrómetro", "humedad de la leña", "comerciante de leña", "Ministerio de Energía"]
 relaciones:
   cita: []
   cita_externa: []

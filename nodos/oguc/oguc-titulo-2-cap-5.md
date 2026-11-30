@@ -11,8 +11,8 @@ pagina_pdf: 181-183
 modificaciones:
 - Modificado por D.S. 112 – D.O. 05.01.93, reemplaza capítulo.
 - Modificado por D.S. 193 – D.O. 13.01.06, reemplaza denominación del capítulo.
-resumen: ''
-palabras_clave: []
+resumen: "Cierros, propiedades abandonadas, líneas de edificación, ochavos y antejardines (arts. 2.5.1 a 2.5.8)."
+palabras_clave: ["cierros", "cercos", "muros medianeros", "línea de edificación", "ochavo", "antejardín", "propiedad abandonada", "línea oficial"]
 hijos: [oguc-2.5.1, oguc-2.5.2, oguc-2.5.3, oguc-2.5.4, oguc-2.5.5, oguc-2.5.6, oguc-2.5.7, oguc-2.5.8]
 ---
 

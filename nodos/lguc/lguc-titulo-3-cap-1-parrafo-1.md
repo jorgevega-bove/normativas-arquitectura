@@ -12,8 +12,8 @@ modificaciones: []
 hijos:
 - lguc-105
 - lguc-106
-resumen: ''
-palabras_clave: []
+resumen: "Diseño de obras de urbanización y edificación: artículos 105 y 106."
+palabras_clave: ["diseño", "urbanización", "edificación", "artículo 105", "Ordenanza General", "normas de construcción", "seguridad"]
 relaciones: {}
 ---
 

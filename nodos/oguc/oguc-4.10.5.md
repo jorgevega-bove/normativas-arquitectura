@@ -8,8 +8,8 @@ vigencia: vigente
 version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '358'
 modificaciones: []
-resumen: ''
-palabras_clave: []
+resumen: "En centros comerciales cerrados, el recorrido desde cada local hasta la salida o escalera más cercana no excede 60 m; las salidas llevan al exterior o a un compartimiento conforme al art. 4.3.24."
+palabras_clave: ["centro comercial cerrado", "mall", "recorrido de evacuación", "60 m", "compartimiento", "escalera", "salida"]
 relaciones:
   cita: [oguc-4.3.24]
   cita_externa: []

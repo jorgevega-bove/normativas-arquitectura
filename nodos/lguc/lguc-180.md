@@ -8,8 +8,8 @@ vigencia: vigente
 version: LGUC MINVU act. 21-10-2026 (incorpora Ley 21.826, D.O. 24.06.2026)
 pagina_pdf: 137
 modificaciones: []
-resumen: ''
-palabras_clave: []
+resumen: "Los aportes los recauda el municipio en cuenta separada y solo se usan en obras de los planes de inversiones, expropiaciones, planes y proyectos, y hasta 10% en administración; mínimo 70% en movilidad y 40% al plan intercomunal."
+palabras_clave: ["destino de los aportes", "cuenta especial", "70% movilidad", "40% intercomunal", "gastos de administración 10%", "expropiaciones", "municipio"]
 relaciones:
   cita: []
   cita_externa: []

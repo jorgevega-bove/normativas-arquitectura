@@ -8,8 +8,8 @@ vigencia: vigente
 version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: 149-150
 modificaciones: []
-resumen: ''
-palabras_clave: []
+resumen: "El aporte en dinero por densificación se paga al municipio antes de la recepción definitiva (proporcional si es parcial) y, en cambios de destino o ampliaciones de patente, antes de la autorización respectiva."
+palabras_clave: ["pago aporte", "recepción definitiva", "municipio", "cambio de destino", "patente comercial", "aporte al espacio público", "recepción parcial", "densificación"]
 relaciones:
   cita: [oguc-2.2.5-bis-b, lguc-144]
   cita_externa: []

@@ -7,8 +7,8 @@ padre: ppda-concepcion-cap-7
 vigencia: vigente
 version: BCN, versión única 17-DIC-2019
 modificaciones: []
-resumen: ''
-palabras_clave: []
+resumen: "Procedimiento de declaración de episodio crítico: la SEREMI informa a diario a la Intendencia, que declara por resolución y hace públicas las medidas; puede dejar sin efecto o relajar la declaración si mejoran las condiciones."
+palabras_clave: ["declaración de episodio crítico", "Intendente", "resolución", "alerta ambiental", "preemergencia", "emergencia", "procedimiento"]
 relaciones:
   cita: []
   cita_externa: []

@@ -20,8 +20,8 @@ hijos:
 - lguc-155
 - lguc-156
 - lguc-157
-resumen: ''
-palabras_clave: []
+resumen: "Demoliciones: artículos 148 a 157."
+palabras_clave: ["demolición", "demoler", "edificios en mal estado", "derribo", "orden de demolición", "permiso de demolición"]
 relaciones: {}
 ---
 

@@ -11,8 +11,8 @@ modificaciones: []
 hijos:
 - ppda-concepcion-25
 - ppda-concepcion-26
-resumen: ''
-palabras_clave: []
+resumen: "Eficiencia térmica de viviendas nuevas (artículos 25 y 26)."
+palabras_clave: ["eficiencia térmica", "viviendas nuevas", "aislación térmica", "calificación energética"]
 relaciones: {}
 ---
 

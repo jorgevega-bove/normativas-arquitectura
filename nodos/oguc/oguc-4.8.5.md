@@ -9,8 +9,8 @@ version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: 351-352
 modificaciones:
 - Modificado por D.S. 11 – D.O. 09 .08.21, agrega nuevo artículo.
-resumen: ''
-palabras_clave: []
+resumen: "Techumbres de establecimientos deportivos aislados con carga de 8.000 o más personas pueden superar la altura máxima del IPT respetando rasantes, con oficinas y equipos bajo cubierta; no con Conjunto Armónico."
+palabras_clave: ["estadio", "altura máxima", "techumbre", "rasante", "8.000 personas", "excepción de altura", "conjunto armónico"]
 relaciones:
   cita: [oguc-2.6.11]
   cita_externa: []

@@ -18,8 +18,8 @@ hijos:
 - lguc-38
 - lguc-39
 - lguc-40
-resumen: ''
-palabras_clave: []
+resumen: "Planificación urbana intercomunal: artículos 34 a 40 (incluido el 37 bis)."
+palabras_clave: ["planificación intercomunal", "plan regulador intercomunal", "PRI", "plan regulador metropolitano", "PRM", "área metropolitana"]
 relaciones: {}
 ---
 

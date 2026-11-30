@@ -11,8 +11,8 @@ modificaciones:
 - Modificado por D.S. 57 – D.O. 06.04.23, reemplaza artículo.
 - Modificado por D.S. 4 – D.O. 06.02.26, reemplaza letra.
 - Modificado por D.S. 57 – D.O. 06.04.23, agrega nuevo artículo 2.1.9. Bis.
-resumen: ''
-palabras_clave: []
+resumen: "Enmiendas no sustantivas a PRI/Metropolitanos (vías, densidad hasta 20%, áreas verdes bajo 5%, zonas no edificables), con consulta a municipios en 30 días, exposición de 30 días y aprobación del Consejo Regional."
+palabras_clave: ["enmienda", "modificación plan regulador", "PRI", "cambios no sustantivos", "densidad", "áreas verdes", "vialidad intercomunal", "consejo regional", "exposición pública"]
 relaciones:
   cita: [oguc-4.14.2, oguc-2.1.7, oguc-2.1.13, lguc-28-octies, lguc-28-septies]
   cita_externa: []

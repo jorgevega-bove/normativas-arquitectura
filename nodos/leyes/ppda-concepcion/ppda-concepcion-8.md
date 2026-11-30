@@ -7,8 +7,8 @@ padre: ppda-concepcion-cap-3-sec-1
 vigencia: vigente
 version: BCN, versión única 17-DIC-2019
 modificaciones: []
-resumen: ''
-palabras_clave: []
+resumen: "CONAF coordina en 6 meses una mesa de fiscalización forestal con municipios, SII, Carabineros, SMA y SEREMI para fiscalizar producción, transporte, comercialización y uso de leña."
+palabras_clave: ["mesa de fiscalización forestal", "CONAF", "leña", "fiscalización", "Carabineros", "SII"]
 relaciones:
   cita: []
   cita_externa: []

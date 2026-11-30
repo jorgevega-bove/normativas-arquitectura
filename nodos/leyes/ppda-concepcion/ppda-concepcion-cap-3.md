@@ -12,8 +12,8 @@ hijos:
 - ppda-concepcion-cap-3-sec-1
 - ppda-concepcion-cap-3-sec-2
 - ppda-concepcion-cap-3-sec-3
-resumen: ''
-palabras_clave: []
+resumen: "Regulación de emisiones por calefacción domiciliaria: calidad de la leña, calidad de los artefactos y mejoramiento térmico de viviendas (subsidios, viviendas nuevas, proyectos inmobiliarios, fiscalización)."
+palabras_clave: ["calefacción domiciliaria", "leña", "artefactos a leña", "calefactores", "acondicionamiento térmico", "viviendas nuevas", "proyectos inmobiliarios"]
 relaciones: {}
 ---
 

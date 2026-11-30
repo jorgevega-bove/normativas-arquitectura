@@ -8,8 +8,8 @@ vigencia: vigente
 version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '358'
 modificaciones: []
-resumen: ''
-palabras_clave: []
+resumen: "Las tiendas por departamento o tiendas ancla deben tener vías de evacuación propias, independientes de las del centro comercial."
+palabras_clave: ["tienda ancla", "tienda por departamento", "evacuación", "centro comercial", "mall", "vías propias"]
 relaciones:
   cita: []
   cita_externa: []

@@ -9,8 +9,8 @@ version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '291'
 modificaciones:
 - Modificado por D.S. 75 – D.O. 25.06.01, agrega artículo.
-resumen: ''
-palabras_clave: []
+resumen: "Edificios de 10 o más pisos con una sola escalera de evacuación deben terminar en una terraza de evacuación en cubierta, de 3 m de ancho mínimo y 0,2 m2 por persona."
+palabras_clave: ["terraza de evacuación", "cubierta", "edificio en altura", "una escalera", "10 pisos", "evacuación", "estudio de seguridad"]
 relaciones:
   cita: []
   cita_externa: []

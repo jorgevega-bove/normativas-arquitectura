@@ -10,8 +10,8 @@ pagina_pdf: 156
 origen: Disposiciones transitorias de la ley N°20.599, D.O. 11.06.2012.
 articulo_origen: Artículo 4
 modificaciones: []
-resumen: ''
-palabras_clave: []
+resumen: "Torres de antenas de más de 12 m no armonizadas, en territorio saturado (más de dos torres en 100 m), deben colocalizarse o compensar con obras de espacio público (20% o 50% del valor de reemplazo); regula plazos, vecinos y Concejo."
+palabras_clave: ["torres de antenas", "colocalización", "territorio saturado", "12 metros", "espacio público", "Ley 20.599", "Concejo Municipal", "retiro de instalación"]
 relaciones:
   cita: []
   cita_externa:

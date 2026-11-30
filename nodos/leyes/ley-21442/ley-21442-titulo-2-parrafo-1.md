@@ -6,8 +6,8 @@ titulo: "Párrafo 1° De los derechos de los copropietarios"
 padre: ley-21442-titulo-2
 vigencia: vigente
 version: "BCN versión consolidada al 2026-09-23 (descargada 2026-11-30)"
-resumen: ""
-palabras_clave: []
+resumen: "Derechos de los copropietarios (artículos 3° y 4°)."
+palabras_clave: ["derechos de copropietarios", "copropietario", "derechos en condominio"]
 relaciones:
   cita: []
   cita_externa: []

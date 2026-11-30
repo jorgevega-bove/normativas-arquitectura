@@ -9,8 +9,8 @@ version: LGUC MINVU act. 21-10-2026 (incorpora Ley 21.826, D.O. 24.06.2026)
 pagina_pdf: 93
 modificaciones:
 - Artículo agregado por la letra b) del artículo 1°.- de la Ley N°20.599 - D.O. 11.06.12. Su artículo 2° introduce modificaciones en la Ley N°18.168, General de Telecomunicaciones. Su artículo 3° crea fondo concursable para desarrollo, investigaciones de sistemas radiantes de telecomunicaciones Sus disposiciones transitorias contienen 5 artículos.
-resumen: ''
-palabras_clave: []
+resumen: "Torres de antenas de más de 3 y hasta 12 m requieren permiso del DOM, con aviso a vecinos 15 días antes y posible diseño alternativo; no se puede denegar por saturación."
+palabras_clave: ["torre de antena 3 a 12 metros", "permiso de instalación", "antena", "vecinos", "diseño alternativo", "colocalización", "DOM"]
 relaciones:
   cita:
   - lguc-116-bis-e

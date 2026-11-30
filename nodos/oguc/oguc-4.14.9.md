@@ -9,8 +9,8 @@ version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '379'
 modificaciones:
 - Modificado por D.S. 112 – D.O. 05.01.93, reemplaza artículo.
-resumen: ''
-palabras_clave: []
+resumen: "Los establecimientos industriales pueden tener faenas en subterráneos o bajo el nivel de la calle si los locales cumplen las condiciones de locales habitables (Título 4, Capítulos 1 y 3)."
+palabras_clave: ["subterráneo", "industria", "faenas", "local habitable", "bajo nivel de calle", "condiciones habitables"]
 relaciones:
   cita: []
   cita_externa: []

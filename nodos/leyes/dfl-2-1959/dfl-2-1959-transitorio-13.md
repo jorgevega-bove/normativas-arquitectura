@@ -6,8 +6,8 @@ titulo: "Artículo 13 transitorio"
 padre: dfl-2-1959-transitorios
 vigencia: vigente
 version: "BCN versión consolidada al 2020-02-24 (descargada 2026-11-30)"
-resumen: ""
-palabras_clave: []
+resumen: "Pese al art. 76, las instituciones de previsión pueden modificar sus presupuestos por el año en curso según las normas vigentes al 30 de julio de 1959."
+palabras_clave: ["presupuestos", "instituciones de previsión", "modificación presupuestaria", "1959", "transitorio"]
 relaciones:
   cita: [dfl-2-1959-76, dfl-2-1959-48]
   cita_externa: []

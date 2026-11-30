@@ -11,8 +11,8 @@ modificaciones:
 - Modificado por D.S. 10 – D.O. 23.02.26, reemplaza numeral. (vigente desde 25.04.2026.)
 - Modificado por D.S. 10 – D.O. 28.11.18, agrega numeral.
 - Modificado por D.S. 75 – D.O. 25.06.01, sustituye artículo.
-resumen: ''
-palabras_clave: []
+resumen: "Lista los casos en que el DOM puede ordenar la paralización de obras: sin permiso, sin constructor a cargo, sin documentos en obra, sin aviso de cambios de profesionales, riesgo a terceros o desvío del proyecto."
+palabras_clave: ["paralización de obra", "clausura", "obra sin constructor", "riesgo a terceros", "fiscalización de obras", "resolución fundada", "DOM"]
 relaciones:
   cita: [oguc-5.1.16, oguc-5.1.20]
   cita_externa: []

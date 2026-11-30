@@ -9,8 +9,8 @@ version: LGUC MINVU act. 21-10-2026 (incorpora Ley 21.826, D.O. 24.06.2026)
 pagina_pdf: 16
 modificaciones:
 - Artículo modificado por el número 1 del artículo 1 de la Ley N°21.718 – D.O. 29.11.24. (vigente desde el 14.01.25)
-resumen: ''
-palabras_clave: []
+resumen: "Si falta Director de Obras, la Secretaría Regional del Minvu otorga permisos, autorizaciones, certificados y solicitudes de copropiedad; la municipalidad cobra solo el 50% de los derechos."
+palabras_clave: ["falta de DOM", "SEREMI Minvu", "permisos", "derechos municipales", "copropiedad inmobiliaria", "certificados", "50% de derechos"]
 relaciones:
   cita: []
   cita_externa: []

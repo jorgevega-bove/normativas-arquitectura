@@ -20,8 +20,8 @@ modificaciones:
 - Modificado por D.S. 14 – D.O. 22.02.18, agrega inciso final (vigente desde el 18.11.2020).
 - Modificado por D.S. 141 – D.O. 08.01.11; por D.S. 28 – D.0. 23.01.26, elimina artículo 5.2.6. bis
 - Modificado por D.S. 29 – D.O. 14.02.26, agrega nuevos incisos undécimo y décimo segundo final.
-resumen: ''
-palabras_clave: []
+resumen: "La recepción definitiva solo se pide con la obra terminada y la urbanización recibida; se acompañan el expediente completo y certificados de agua, electricidad, gas, ascensores, informe de control de calidad y otros."
+palabras_clave: ["recepción final", "documentos de recepción", "certificado de agua y alcantarillado", "certificado de electricidad", "obra terminada", "urbanización recibida", "ascensores", "legajo"]
 relaciones:
   cita: [oguc-5.8.3, oguc-5.9.2, oguc-5.9.3, ley-18168-7-quater, oguc-5.9.5, oguc-4.1.10, lguc-179, oguc-5.1.7, oguc-5.1.25, oguc-5.1.16, lguc-27, lguc-34, lguc-45, lguc-183, lguc-184]
   cita_externa: []

@@ -9,8 +9,8 @@ version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: 415-416
 modificaciones:
 - Modificado por D.S. 115 – D.O. 03.08.02, agrega artículo.
-resumen: ''
-palabras_clave: []
+resumen: "El informe favorable del revisor de cálculo debe entregarse con la solicitud de permiso, o hasta su otorgamiento si ya se acreditó la contratación; su falta se sanciona con paralización de la obra."
+palabras_clave: ["informe del revisor de cálculo", "revisor de cálculo estructural", "solicitud de permiso", "paralización", "plazo del informe", "contratación del revisor"]
 relaciones:
   cita: [oguc-1.3.2]
   cita_externa: []

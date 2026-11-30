@@ -8,8 +8,8 @@ vigencia: vigente
 version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: 344-345
 modificaciones: []
-resumen: ''
-palabras_clave: []
+resumen: "Sin gradas en sala principal, vestíbulos y pasillos de teatros: diferencias de nivel con rampas de hasta 10%. Con pantalla panorámica la platea admite 15% y soluciones mixtas con iluminación de gradas."
+palabras_clave: ["rampa", "pendiente 10%", "platea", "sala de cine", "pantalla panorámica", "escaleras", "foyer", "gradas"]
 relaciones:
   cita: []
   cita_externa: []

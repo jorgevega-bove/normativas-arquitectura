@@ -7,8 +7,8 @@ padre: ppda-concepcion-cap-6
 vigencia: vigente
 version: BCN, versión única 17-DIC-2019
 modificaciones: []
-resumen: ''
-palabras_clave: []
+resumen: "El Ministerio de Transportes aumenta en 10% la cobertura de los controles de opacidad del parque de buses urbanos de la zona del Plan."
+palabras_clave: ["control de opacidad", "buses urbanos", "fiscalización de transporte", "Ministerio de Transportes"]
 relaciones:
   cita: []
   cita_externa: []

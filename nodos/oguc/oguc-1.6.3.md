@@ -8,8 +8,8 @@ vigencia: vigente
 version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '74'
 modificaciones: []
-resumen: ''
-palabras_clave: []
+resumen: "Casos en que basta una declaración jurada de inicio de obras previo pago de derechos: obras menores listadas en 5.1.4, 5.1.6 y 7.2.3, edificaciones complementarias al área verde y piscinas privadas a 1,5 m o menos del deslinde."
+palabras_clave: ["declaración jurada de inicio", "piscina", "pérgola", "sombreadero", "área verde", "obra menor", "1,5 m deslinde", "derechos municipales"]
 relaciones:
   cita: [oguc-1.6.4, oguc-1.6.5, oguc-1.6.6, lguc-130, oguc-5.1.4, oguc-5.1.6, oguc-7.2.3, oguc-2.1.30, oguc-2.1.31]
   cita_externa: []

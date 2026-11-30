@@ -8,8 +8,8 @@ vigencia: vigente
 version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '77'
 modificaciones: []
-resumen: ''
-palabras_clave: []
+resumen: "El propietario informa de inmediato a la DOM el cese o desistimiento de los profesionales que firmaron la declaración jurada y el cambio de propietario, conforme al art. 5.1.20."
+palabras_clave: ["cambio de profesional", "cambio de propietario", "desistimiento", "declaración jurada", "arquitecto", "aviso a la DOM"]
 relaciones:
   cita: [oguc-5.1.20]
   cita_externa: []

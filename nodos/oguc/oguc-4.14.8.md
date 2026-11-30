@@ -8,8 +8,8 @@ vigencia: vigente
 version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '379'
 modificaciones: []
-resumen: ''
-palabras_clave: []
+resumen: "Salas con faenas peligrosas: un solo piso (salvo medidas especiales) y puertas o ventanas a 10 m o más de la vía pública. Si se mezcla con otros usos, accesos independientes."
+palabras_clave: ["faenas peligrosas", "sala de trabajo", "un piso", "10 m", "vía pública", "accesos independientes", "industria"]
 relaciones:
   cita: []
   cita_externa: []

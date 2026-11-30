@@ -8,8 +8,8 @@ vigencia: vigente
 version: LGUC MINVU act. 21-10-2026 (incorpora Ley 21.826, D.O. 24.06.2026)
 pagina_pdf: 121
 modificaciones: []
-resumen: ''
-palabras_clave: []
+resumen: "Para industrias o bodegas con peligro de explosión o incendio, o con emanaciones, ruidos o molestias, la municipalidad fija, previo informe Seremi y Salud, un plazo de retiro del sector no inferior a un año."
+palabras_clave: ["industria molesta", "relocalización", "peligro de incendio", "ruidos", "emanaciones", "retiro del sector", "plazo un año", "bodegas"]
 relaciones:
   cita: []
   cita_externa: []

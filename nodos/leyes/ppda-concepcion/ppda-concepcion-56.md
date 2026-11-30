@@ -7,8 +7,8 @@ padre: ppda-concepcion-cap-4-sec-6-2
 vigencia: vigente
 version: BCN, versión única 17-DIC-2019
 modificaciones: []
-resumen: ''
-palabras_clave: []
+resumen: "En proyectos inmobiliarios de viviendas nuevas obligados a compensar, el PCE debe priorizar reemplazar calefactores a leña por sistemas más eficientes que no usen leña."
+palabras_clave: ["proyecto inmobiliario", "viviendas nuevas", "recambio de calefactores", "leña", "compensación", "PCE", "inmobiliaria"]
 relaciones:
   cita: []
   cita_externa: []

@@ -6,8 +6,8 @@ titulo: "Artículo 6° transitorio"
 padre: ley-21442-transitorios
 vigencia: vigente
 version: "BCN versión consolidada al 2026-09-23 (descargada 2026-11-30)"
-resumen: ""
-palabras_clave: []
+resumen: "El reglamento de la ley y el del Registro Nacional de Administradores deben dictarse en 12 meses desde la publicación, con consulta pública no inferior a 30 días."
+palabras_clave: ["reglamento de la ley", "consulta pública", "plazo de doce meses", "registro de administradores", "transitorio"]
 relaciones:
   cita: []
   cita_externa: []

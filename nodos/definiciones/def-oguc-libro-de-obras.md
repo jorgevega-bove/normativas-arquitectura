@@ -11,8 +11,8 @@ version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '28'
 modificaciones:
 - Modificado por D.S. 173 – D.O. 12.03.97; por D.S. 75 – D.O. 25.06.01, sustituye definición.
-resumen: ''
-palabras_clave: []
+resumen: "Documento de páginas numeradas, parte del expediente de la obra y mantenido en ella, donde se anotan instrucciones y observaciones de profesionales, instaladores, ITO, revisor independiente e inspectores DOM."
+palabras_clave: ["libro de obras", "bitácora", "ITO", "DOM", "expediente de obra", "revisor independiente", "observaciones"]
 relaciones:
   cita: []
   cita_externa: []

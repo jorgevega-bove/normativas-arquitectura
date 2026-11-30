@@ -9,8 +9,8 @@ vigencia: vigente
 version: LGUC MINVU act. 21-10-2026 (incorpora Ley 21.826, D.O. 24.06.2026)
 pagina_pdf: 1
 modificaciones: []
-resumen: ''
-palabras_clave: []
+resumen: "Tabla cronológica de leyes y decretos que han modificado o rectificado la LGUC desde 1976 hasta 2026, con fecha de publicación y materia (calidad de la construcción, aportes al espacio público, copropiedad, permisos, etc.)."
+palabras_clave: ["modificaciones LGUC", "historial de leyes", "leyes modificatorias", "Diario Oficial", "Ley 20.958", "Ley 21.442", "Ley 21.718", "Ley 21.450"]
 relaciones: {}
 ---
 

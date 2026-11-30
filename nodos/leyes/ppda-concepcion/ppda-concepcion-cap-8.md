@@ -12,8 +12,8 @@ hijos:
 - ppda-concepcion-85
 - ppda-concepcion-86
 - ppda-concepcion-87
-resumen: ''
-palabras_clave: []
+resumen: "Programa de difusión y educación (artículos 85 a 87): educación ambiental, calidad del aire, certificación ambiental escolar y educación no formal."
+palabras_clave: ["educación ambiental", "difusión", "colegios", "SNCAE", "calidad del aire"]
 relaciones: {}
 ---
 

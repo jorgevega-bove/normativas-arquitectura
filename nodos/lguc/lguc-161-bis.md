@@ -9,8 +9,8 @@ version: LGUC MINVU act. 21-10-2026 (incorpora Ley 21.826, D.O. 24.06.2026)
 pagina_pdf: 121
 modificaciones:
 - Artículo incorporado por el número 12) del artículo segundo de la Ley N°20.703 – D.O. 05.11.13.
-resumen: ''
-palabras_clave: []
+resumen: "Previo informe fundado de la DOM, la municipalidad puede decretar la inhabitabilidad parcial o total de edificios con daños de estabilidad y ordenar desalojo; la parte inhabitable no se usa hasta recepción de reparaciones."
+palabras_clave: ["inhabitabilidad", "desalojo", "edificio dañado", "estabilidad", "terremoto", "recepción de reparación", "declaración de inhabitable"]
 relaciones:
   cita: []
   cita_externa: []

@@ -11,8 +11,8 @@ modificaciones:
 - Modificado por D.S. 259 – D.O. 16.03.04, reemplaza expresión.
 - Modificado por D.S. 112 – D.O. 05.01.93, reemplaza inciso del artículo 7.4.1.
 - Modificado por D.S. 259 – D.O. 16.03.04; por D.S. 94 - D.O. 18.06.08; por D.S. 57 – D.O. 06.04.23, reemplaza frase.
-resumen: ''
-palabras_clave: []
+resumen: "Las condiciones arquitectónicas de la vivienda económica quedan a iniciativa del arquitecto, respetando habitabilidad (4.1.1 a 4.1.3). Fija programa mínimo de recintos y permite 16 m2 exteriores adicionales en regiones del sur y austral."
+palabras_clave: ["vivienda económica", "programa mínimo", "habitabilidad", "vivienda social", "recintos", "140 m2", "construcción adicional 16 m2", "comunidades nativas", "Araucanía"]
 relaciones:
   cita: [oguc-4.1.1, oguc-4.1.2, oguc-4.1.3, oguc-6.1.2]
   cita_externa: []

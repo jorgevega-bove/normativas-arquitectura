@@ -17,8 +17,8 @@ hijos:
 - lguc-titulo-5
 - lguc-titulo-final
 - lguc-transitorios
-resumen: ''
-palabras_clave: []
+resumen: "Ley General de Urbanismo y Construcciones (DFL 458): resumen de modificaciones y Títulos I a V (disposiciones generales, planificación urbana, construcción, viviendas económicas, aportes al espacio público), Título Final y transitorios."
+palabras_clave: ["LGUC", "ley de urbanismo", "DFL 458", "ley general", "urbanismo y construcciones", "normativa legal"]
 relaciones: {}
 ---
 

@@ -10,8 +10,8 @@ pagina_pdf: 57
 modificaciones:
 - Inciso reemplazado como aparece en el texto, por el artículo único de la Ley Nº19.744 – D.O. 10.08.01.
 - Inciso agregado por el artículo 3 de la Ley N°21.636 – D.O. 14.12.23.
-resumen: ''
-palabras_clave: []
+resumen: "Los usos no conformes con el plan quedan congelados: no puede aumentarse el volumen construido, salvo para mitigar impactos, mejorar arquitectura o ampliar cárceles hasta 50%. Industrias mal ubicadas deben trasladarse, con plazo mínimo de un año."
+palabras_clave: ["congelamiento", "uso no conforme", "industria molesta", "traslado de industrias", "fuera de norma", "ampliación", "establecimientos penitenciarios", "un año"]
 relaciones:
   cita:
   - lguc-116

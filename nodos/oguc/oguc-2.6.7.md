@@ -10,8 +10,8 @@ pagina_pdf: '195'
 modificaciones:
 - Modificado por D.S. 128 – D.O. 02.11.96, reemplaza artículo; por D.S. 103 – D.O. 11.07.07, reemplaza artículo.
 - Modificado por D.S. 68 – D.O. 02.10.2026, agrega inciso segundo.
-resumen: ''
-palabras_clave: []
+resumen: "Conjuntos Armónicos por localización y ampliación (monumentos o inmuebles de conservación histórica) pueden aumentar la constructibilidad hasta 50%, y hasta 75% si son viviendas de hasta 90 m2 en situaciones del art. 2.1.22."
+palabras_clave: ["conjunto armónico", "constructibilidad", "bonificación", "monumento nacional", "conservación histórica", "75%", "vivienda 90 m2"]
 relaciones:
   cita: [oguc-2.6.4, oguc-2.1.22]
   cita_externa: []

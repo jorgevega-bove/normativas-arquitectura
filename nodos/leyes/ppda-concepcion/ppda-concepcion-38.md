@@ -7,8 +7,8 @@ padre: ppda-concepcion-cap-4-sec-5
 vigencia: vigente
 version: BCN, versión única 17-DIC-2019
 modificaciones: []
-resumen: ''
-palabras_clave: []
+resumen: "Calderas y hornos con potencia térmica de 20 MWt o más deben instalar y validar monitoreo continuo (CEMS) de MP y SO2: 18 meses calderas, 30 hornos. Se exceptúa combustible gaseoso con azufre hasta 50 ppmv."
+palabras_clave: ["CEMS", "monitoreo continuo", "calderas", "hornos", "20 MWt", "material particulado", "SO2"]
 relaciones:
   cita:
   - ppda-concepcion-40

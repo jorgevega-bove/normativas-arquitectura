@@ -9,8 +9,8 @@ version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '457'
 modificaciones:
 - Modificado por D.S. 75 – D.O. 25.06.01, reemplaza artículo.
-resumen: ''
-palabras_clave: []
+resumen: "Fundaciones sobre rellenos artificiales se aceptan bajo responsabilidad del profesional autor del proyecto estructural, con constancia en el Libro de Obras."
+palabras_clave: ["relleno artificial", "fundaciones", "libro de obras", "profesional competente", "terreno de relleno", "ingeniero estructural"]
 relaciones:
   cita: []
   cita_externa: []

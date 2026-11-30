@@ -15,8 +15,8 @@ hijos:
 - ppda-concepcion-56
 - ppda-concepcion-57
 - ppda-concepcion-58
-resumen: ''
-palabras_clave: []
+resumen: "Compensación de emisiones (artículos 53 a 58): obligación para proyectos del SEIA, programa de compensación, caso inmobiliario, publicación y fiscalización."
+palabras_clave: ["compensación de emisiones", "SEIA", "PCE", "proyectos inmobiliarios", "programa de compensación"]
 relaciones: {}
 ---
 

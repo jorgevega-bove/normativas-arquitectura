@@ -9,8 +9,8 @@ version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '354'
 modificaciones:
 - Modificado por D.S. 75 – D.O. 25.06.01, reemplaza artículo.
-resumen: ''
-palabras_clave: []
+resumen: "Establecimientos que sirven comidas tienen cocina de 1,5 m2 por cada una de las primeras 20 habitaciones más 1 m2 por cada 5 adicionales o fracción, con un mínimo de 20 m2."
+palabras_clave: ["cocina", "hotel", "restaurante", "superficie de cocina", "20 m2", "habitaciones"]
 relaciones:
   cita: []
   cita_externa: []

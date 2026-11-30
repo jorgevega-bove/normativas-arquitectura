@@ -9,8 +9,8 @@ version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '47'
 modificaciones:
 - Modificado por D.S. 75 – D.O. 25.06.01; por D.S. 217 – D.O. 20.02.02, reemplaza inciso 2º.
-resumen: ''
-palabras_clave: []
+resumen: "Los proyectistas responden por sus errores que causen daños. Son responsables de los cálculos de superficie, constructibilidad, ocupación de suelo y sombras, que la DOM no verifica."
+palabras_clave: ["responsabilidad del proyectista", "arquitecto", "errores de proyecto", "cálculo de superficies", "constructibilidad", "ocupación de suelo", "cuadro de superficies"]
 relaciones:
   cita: []
   cita_externa: []

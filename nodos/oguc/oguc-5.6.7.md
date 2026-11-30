@@ -9,8 +9,8 @@ version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '444'
 modificaciones:
 - Modificado por D.S. 14 – D.O. 30.03.94, reemplaza artículo.
-resumen: ''
-palabras_clave: []
+resumen: "Edificaciones con estructura de madera sin cálculo estructural pueden tener hasta dos pisos, incluida cubierta o mansarda, y altura máxima de 7 m."
+palabras_clave: ["casa de madera", "sin cálculo estructural", "2 pisos", "7 m", "mansarda", "vivienda de madera", "estructura de madera"]
 relaciones:
   cita: []
   cita_externa: []

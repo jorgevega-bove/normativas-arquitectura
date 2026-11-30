@@ -8,8 +8,8 @@ vigencia: vigente
 version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '346'
 modificaciones: []
-resumen: ''
-palabras_clave: []
+resumen: "Las salas de espectadores tienen dispositivos o instalaciones mecánicas de ventilación y calefacción acordes al clima local."
+palabras_clave: ["ventilación", "calefacción", "sala de espectáculos", "clima", "teatro"]
 relaciones:
   cita: []
   cita_externa: []

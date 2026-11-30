@@ -13,8 +13,8 @@ modificaciones:
 - Frase reemplazada por el número 1, letra a). del Artículo único de la Ley N°21.284 - D.O. 12.11.20.
 - Intercala inciso segundo por el número 1, letra b) del Artículo único de la Ley N°21.284 – D.O. 12.11.20.
 - Frase reemplazada por el número 1, letra c). del Artículo único de la Ley N°21.284 - D.O. 12.11.20.
-resumen: ''
-palabras_clave: []
+resumen: "Los aportes al espacio público exigibles 18 meses después del reglamento del artículo 171, y las mitigaciones directas 30 meses después; entre tanto se evalúan los EISTU e informes viales con las normas anteriores."
+palabras_clave: ["aportes al espacio público", "mitigaciones directas", "18 meses", "30 meses", "reglamento artículo 171", "EISTU", "informe vial básico", "Ley 20.958", "entrada en vigencia"]
 relaciones:
   cita:
   - oguc-2.4.3

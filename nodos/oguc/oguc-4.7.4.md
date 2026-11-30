@@ -8,8 +8,8 @@ vigencia: vigente
 version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '341'
 modificaciones: []
-resumen: ''
-palabras_clave: []
+resumen: "Los locales o salas de teatros y reuniones públicas deben estar totalmente rodeados de muros cortafuego."
+palabras_clave: ["teatro", "muro cortafuego", "sala de espectáculos", "resistencia al fuego", "cine"]
 relaciones:
   cita: []
   cita_externa: []

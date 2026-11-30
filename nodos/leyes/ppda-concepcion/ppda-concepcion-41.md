@@ -7,8 +7,8 @@ padre: ppda-concepcion-cap-4-sec-5
 vigencia: vigente
 version: BCN, versión única 17-DIC-2019
 modificaciones: []
-resumen: ''
-palabras_clave: []
+resumen: "Calderas y hornos de vidrio, cemento o cal de más de 10 y hasta 20 MWt deben medir horas de funcionamiento y caudal de combustible para estimar emisiones; 24 meses desde los protocolos que la SMA fije en 6 meses."
+palabras_clave: ["hornos de cal", "cemento", "vidrio", "instrumentación", "caudal de combustible", "estimación de emisiones", "10 MWt"]
 relaciones:
   cita: []
   cita_externa: []

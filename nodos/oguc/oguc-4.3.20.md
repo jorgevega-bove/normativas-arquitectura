@@ -8,8 +8,8 @@ vigencia: vigente
 version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '311'
 modificaciones: []
-resumen: ''
-palabras_clave: []
+resumen: "Edificios de 7 o más pisos deben tener acceso desde la vía pública hasta su base para ambulancias, carros bomba y de escalas, con resistencia y ancho suficientes."
+palabras_clave: ["acceso bomberos", "carro bomba", "ambulancia", "7 pisos", "edificio en altura", "acceso de emergencia", "escalera mecánica"]
 relaciones:
   cita: []
   cita_externa: []

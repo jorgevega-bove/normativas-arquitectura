@@ -8,8 +8,8 @@ vigencia: vigente
 version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '358'
 modificaciones: []
-resumen: ''
-palabras_clave: []
+resumen: "Cines y locales de reunión (excepto patios de comida) con más de 200 personas dentro de un centro comercial cerrado deben tener al menos la mitad de sus salidas independientes de las vías del centro comercial."
+palabras_clave: ["cine", "local de reunión", "centro comercial cerrado", "mall", "salidas independientes", "200 personas", "evacuación"]
 relaciones:
   cita: []
   cita_externa: []

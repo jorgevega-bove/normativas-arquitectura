@@ -6,8 +6,8 @@ titulo: "TÍTULO XIII DEL REGISTRO NACIONAL DE ADMINISTRADORES DE CONDOMINIOS"
 padre: ley-21442-articulo-primero
 vigencia: vigente
 version: "BCN versión consolidada al 2026-09-23 (descargada 2026-11-30)"
-resumen: ""
-palabras_clave: []
+resumen: "Registro Nacional de Administradores de Condominios (artículos 82 a 86)."
+palabras_clave: ["registro de administradores", "administrador de condominio", "inscripción", "requisitos del administrador"]
 relaciones:
   cita: []
   cita_externa: []

@@ -8,8 +8,8 @@ vigencia: vigente
 version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: 434-435
 modificaciones: []
-resumen: ''
-palabras_clave: []
+resumen: "Estabilidad: se considera la acción sísmica según normas oficiales, sumada al peso propio y la mitad de la sobrecarga y de la temperatura, sin exceder límites admisibles. Las demás solicitaciones se verifican aparte, sin sismo."
+palabras_clave: ["sismo", "cálculo sísmico", "estabilidad", "solicitaciones", "peso propio", "sobrecarga", "temperatura", "fundaciones", "cálculo estructural"]
 relaciones:
   cita: []
   cita_externa: []

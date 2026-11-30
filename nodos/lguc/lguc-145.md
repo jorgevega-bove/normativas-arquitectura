@@ -10,8 +10,8 @@ pagina_pdf: 116
 modificaciones:
 - Artículo 1° numeral 22 de la Ley N°21.718 – D.O. 29.11.24, reemplaza incisos primero y segundo del artículo 145. Vigente desde 23.04.26 en conformidad artículo tercero transitorio de la Ley N°21.718, que dispuso que las enmiendas relativas a los artículos 119 bis, 144 bis, 145 y 146 de la LGUC entrarán en vigencia una vez publicada en el Diario Oficial la modificación a la OGUC, lo que se concretó mediante el Decreto 10 – D.O. 23.02.26.
 - Artículo sustituido por el que aparece en el texto, por el artículo 27) letra a) de la Ley Nº 18.101 - D.O. 29.01.82.
-resumen: ''
-palabras_clave: []
+resumen: "Prohíbe habitar u ocupar una obra antes de su recepción definitiva o archivo de la declaración jurada de término; el cambio de destino de viviendas requiere autorización; la infracción puede acarrear desalojo."
+palabras_clave: ["habitar sin recepción", "ocupación sin recepción", "cambio de destino", "inhabilidad de la obra", "desalojo", "recepción final", "multa", "comercio en casa"]
 relaciones:
   cita:
   - lguc-144-bis

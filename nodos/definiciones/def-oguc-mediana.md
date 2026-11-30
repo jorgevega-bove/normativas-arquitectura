@@ -10,8 +10,8 @@ vigencia: vigente
 version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '29'
 modificaciones: []
-resumen: ''
-palabras_clave: []
+resumen: "Isla continua, realzada con soleras, que separa flujos vehiculares."
+palabras_clave: ["mediana", "bandejón", "isla", "solera", "separador de vías", "vialidad"]
 relaciones:
   cita: []
   cita_externa: []

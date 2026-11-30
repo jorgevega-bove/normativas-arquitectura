@@ -8,8 +8,8 @@ vigencia: vigente
 version: LGUC MINVU act. 21-10-2026 (incorpora Ley 21.826, D.O. 24.06.2026)
 pagina_pdf: 19
 modificaciones: []
-resumen: ''
-palabras_clave: []
+resumen: "Toda obra sujeta a la ley debe ser proyectada y ejecutada por profesionales legalmente autorizados, según las normas de la Ordenanza General."
+palabras_clave: ["profesionales autorizados", "quién puede proyectar", "obligación de profesional", "proyecto y ejecución", "título profesional"]
 relaciones:
   cita: []
   cita_externa: []

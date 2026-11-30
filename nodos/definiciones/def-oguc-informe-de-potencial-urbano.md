@@ -11,8 +11,8 @@ version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '486'
 modificaciones:
 - Modificado por D.S. 56 – D.O. 10-07-2019, incorpora definición.
-resumen: ''
-palabras_clave: []
+resumen: "Análisis fundado, basado en el diagnóstico del artículo 6.6.4, que sirve para establecer beneficios de normas urbanísticas a predios de un polígono destinados a viviendas integradas."
+palabras_clave: ["potencial urbano", "viviendas integradas", "integración social", "beneficios normativos", "polígono", "artículo 6.6.4"]
 relaciones:
   cita: [oguc-6.6.4]
   cita_externa: []

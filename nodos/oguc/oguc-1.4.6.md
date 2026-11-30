@@ -8,8 +8,8 @@ vigencia: vigente
 version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '60'
 modificaciones: []
-resumen: ''
-palabras_clave: []
+resumen: "Las DOM no aceptan documentos que infrinjan la ley del sistema métrico decimal."
+palabras_clave: ["sistema métrico decimal", "unidades de medida", "planos", "metros", "documentos"]
 relaciones:
   cita: []
   cita_externa: []

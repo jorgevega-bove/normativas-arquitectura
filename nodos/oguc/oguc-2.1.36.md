@@ -16,8 +16,8 @@ modificaciones:
 - Modificado por D.S. 25 – D.O. 26.11.24, agrega numeral 5.
 - Modificado por D.S. 25 – D.O. 26.11.24, elimina inciso.
 - Modificado por D.S. 284 - D.O. 20.12.06; por D.S. 33 - D.O. 20.04.02; por D.S. 157 - D.O. 17.10.02; por D.S. 259 - D.O. 16.03.04; por D.S. 10 - D.O. 23.05.09, reemplaza artículo; D.S. 25 – D.O. 26.11.24, reemplaza frase.
-resumen: ''
-palabras_clave: []
+resumen: "Cinco escalas de equipamiento por carga de ocupación y vía que enfrenta: mayor (más de 6.000 pers.), mediano (1.000 a 6.000), menor (250 a 1.000), básico (100 a 250) y vecinal (hasta 100). Hay excepciones para salud y vías de menor categoría."
+palabras_clave: ["escalas de equipamiento", "equipamiento mayor", "mediano", "menor", "básico", "vecinal", "carga de ocupación", "vía expresa", "vía troncal", "vía colectora", "vía local", "pasaje"]
 relaciones:
   cita: [oguc-2.3.3]
   cita_externa: []

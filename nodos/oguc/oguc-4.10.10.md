@@ -8,8 +8,8 @@ vigencia: vigente
 version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '359'
 modificaciones: []
-resumen: ''
-palabras_clave: []
+resumen: "Centros comerciales cerrados de más de 500 personas: 2 m libres frente a locales, quioscos a 3 m, señales de salida a menos de 30 m, iluminación de emergencia con grupo electrógeno y señalización de prohibición de almacenar."
+palabras_clave: ["centro comercial cerrado", "mall", "500 personas", "quiosco", "señalética", "grupo electrógeno", "luz de emergencia", "salida", "almacenaje"]
 relaciones:
   cita: [oguc-4.3.2]
   cita_externa: []

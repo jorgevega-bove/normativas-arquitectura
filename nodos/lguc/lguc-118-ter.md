@@ -13,8 +13,8 @@ modificaciones:
 - Artículo 1° numeral 8 letra c) de la Ley N°21.826 – D.O. 24.06.26, reemplaza inciso octavo.
 - Artículo 1° numeral 8 letra d) de la Ley N°21.826 – D.O. 24.06.26, incorpora nuevo inciso noveno, pasando el anterior inciso noveno a ser inciso décimo.
 - Introduce nuevo artículo 118 ter por el número 14 del Artículo 1 de la Ley N°21.718 – D.O. 24.11.24. (vigente desde el 30.05.25)
-resumen: ''
-palabras_clave: []
+resumen: "Las resoluciones de la SEREMI sobre reclamos se impugnan ante la Corte de Apelaciones dentro de 15 días hábiles; contra la sentencia proceden casación en la forma y el fondo en 10 días."
+palabras_clave: ["reclamo de ilegalidad", "Corte de Apelaciones", "15 días hábiles", "casación", "impugnar resolución SEREMI", "indemnización de perjuicios"]
 relaciones:
   cita:
   - lguc-12

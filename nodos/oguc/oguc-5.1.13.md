@@ -10,8 +10,8 @@ pagina_pdf: '406'
 modificaciones:
 - Modificado por D.S. 75 – D.O. 25.06.01, sustituye artículo.
 - Modificado por D.S. 217 – D.O. 20.02.02, elimina palabra.
-resumen: ''
-palabras_clave: []
+resumen: "El suelo natural en terrenos intervenidos se determina con la topografía previa o la circundante en plano de profesional; en loteos con rellenos rige el nivel resultante, y el DOM puede autorizar emparejamientos."
+palabras_clave: ["suelo natural", "terreno intervenido", "relleno", "desmonte", "emparejamiento", "topografía", "rasante", "loteo"]
 relaciones:
   cita: []
   cita_externa: []

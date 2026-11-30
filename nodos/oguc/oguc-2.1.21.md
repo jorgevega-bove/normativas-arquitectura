@@ -12,8 +12,8 @@ modificaciones:
 - Modificado por D.S. 68 – D.O. 31.12.09, reemplaza locución.
 - Modificado por D.S. 68 – D.O. 31.12.09, intercala inciso 3°.
 - Modificado por D.S. 68 – D.O. 31.12.09, agrega inciso.
-resumen: ''
-palabras_clave: []
+resumen: "Predio afecto a dos o más zonas: se cumple la norma de cada zona, pero densidad, constructibilidad y ocupación de suelo pueden promediarse y distribuirse, respetando alturas. Regula también los usos admitidos y predios divididos por vías afectas."
+palabras_clave: ["predio en dos zonas", "zonas distintas", "promedio de constructibilidad", "densidad", "usos de suelo", "predio afecto a vialidad", "dos tercios", "actividades productivas"]
 relaciones:
   cita: [lguc-70, lguc-55]
   cita_externa: []

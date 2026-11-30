@@ -8,8 +8,8 @@ nombre: DE LA ARQUITECTURA
 vigencia: vigente
 version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: 503-506
-resumen: ''
-palabras_clave: []
+resumen: "Arquitectura de las viviendas económicas (arts. 6.4.1 y 6.4.2)."
+palabras_clave: ["arquitectura", "vivienda económica", "diseño", "superficies mínimas", "vivienda social"]
 hijos: [oguc-6.4.1, oguc-6.4.2]
 ---
 

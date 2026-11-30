@@ -11,8 +11,8 @@ modificaciones:
 - Modificado por D.S. 103 – D.O. 11.07.07, reemplaza expresión en inciso 1°.
 - Modificado por D.S. 128 – D.O. 02.11.96, reemplaza artículo.
 - Modificado por D.S. 68 – D.O. 02.10.2026, agrega inciso tercero.
-resumen: ''
-palabras_clave: []
+resumen: "Los Conjuntos Armónicos por dimensión pueden exceder la constructibilidad del plan regulador hasta 50% (terreno o manzana) o 30% (fusión predial); hasta 75% si son viviendas de hasta 90 m2 en los casos del art. 2.1.22."
+palabras_clave: ["conjunto armónico", "coeficiente de constructibilidad", "bonificación", "50%", "30%", "75%", "vivienda 90 m2", "incentivo"]
 relaciones:
   cita: [oguc-2.6.4, oguc-2.1.22]
   cita_externa: []

@@ -10,8 +10,8 @@ version: BCN, versión única 17-DIC-2019
 modificaciones: []
 hijos:
 - ppda-concepcion-31
-resumen: ''
-palabras_clave: []
+resumen: "Control de emisiones de óxidos de nitrógeno, NOx (artículo 31)."
+palabras_clave: ["óxidos de nitrógeno", "NOx", "límites de emisión", "fuentes estacionarias"]
 relaciones: {}
 ---
 

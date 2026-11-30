@@ -6,8 +6,8 @@ titulo: "Artículo 17 transitorio"
 padre: dfl-2-1959-transitorios
 vigencia: vigente
 version: "BCN versión consolidada al 2020-02-24 (descargada 2026-11-30)"
-resumen: ""
-palabras_clave: []
+resumen: "Autoriza a cajas de previsión a dar préstamos hipotecarios para terminar obras iniciadas antes del 31.7.1959, con montos globales por institución, máximo individual de 80 sueldos vitales mensuales, reajustables."
+palabras_clave: ["préstamo para terminar obras", "80 sueldos vitales", "permiso de construcción", "cajas de previsión", "reajustable", "transitorio"]
 relaciones:
   cita: [dfl-2-1959-80, dfl-2-1959-7, dfl-2-1959-68]
   cita_externa: []

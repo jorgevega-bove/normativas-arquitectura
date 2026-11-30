@@ -11,8 +11,8 @@ version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '20'
 modificaciones:
 - Modificado por D.S. 37 – D.O. 21.03.16, agrega definición.
-resumen: ''
-palabras_clave: []
+resumen: "Ascensor vertical para personas con discapacidad o movilidad reducida, con cabina apta para silla de ruedas, carga nominal hasta 400 kg y velocidad entre 0,15 y 0,4 m/s."
+palabras_clave: ["ascensor especial", "accesibilidad universal", "silla de ruedas", "discapacidad", "movilidad reducida", "400 kg", "elevador"]
 relaciones:
   cita: []
   cita_externa: []

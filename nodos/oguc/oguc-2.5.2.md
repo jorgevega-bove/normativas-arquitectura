@@ -8,8 +8,8 @@ vigencia: vigente
 version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '182'
 modificaciones: []
-resumen: ''
-palabras_clave: []
+resumen: "Procedimiento para que un municipio con plan regulador fije plazos para adoptar la línea de edificación en propiedades fuera de línea: plano catastral 1:500 o 1:1.000 del DOM y memoria explicativa."
+palabras_clave: ["fuera de línea", "línea de edificación", "plano catastral", "DOM", "artículo 78 LGUC", "propiedades afectas", "plan regulador comunal", "congelamiento", "ensanche de calle"]
 relaciones:
   cita: [lguc-78]
   cita_externa: []

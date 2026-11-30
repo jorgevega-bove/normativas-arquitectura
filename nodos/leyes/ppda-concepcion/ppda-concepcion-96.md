@@ -7,8 +7,8 @@ padre: ppda-concepcion-cap-10-sec-1
 vigencia: vigente
 version: BCN, versión única 17-DIC-2019
 modificaciones: []
-resumen: ''
-palabras_clave: []
+resumen: "Desde los 12 meses, los establecimientos obligados a monitorear la calidad del aire con estaciones de representatividad poblacional entregan su supervisión al Ministerio del Medio Ambiente."
+palabras_clave: ["estaciones de monitoreo", "calidad del aire", "representatividad poblacional", "supervisión", "Ministerio del Medio Ambiente"]
 relaciones:
   cita: []
   cita_externa: []

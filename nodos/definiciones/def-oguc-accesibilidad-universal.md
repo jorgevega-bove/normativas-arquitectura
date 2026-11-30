@@ -11,8 +11,8 @@ version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '17'
 modificaciones:
 - Modificado por D.S. 50 – D.O. 04.03.16, agrega definición.
-resumen: ''
-palabras_clave: []
+resumen: "Condición que deben cumplir entornos, bienes, productos y servicios para ser comprensibles, utilizables y practicables por todas las personas, de forma segura, cómoda, autónoma y natural."
+palabras_clave: ["accesibilidad universal", "discapacidad", "accesibilidad", "diseño universal", "movilidad reducida"]
 relaciones:
   cita: []
   cita_externa: []

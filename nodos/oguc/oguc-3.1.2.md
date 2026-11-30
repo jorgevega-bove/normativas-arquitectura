@@ -10,8 +10,8 @@ pagina_pdf: '213'
 modificaciones:
 - Modificado por D.S. 75 – D.O. 25.06.01, reemplaza número 4.
 - Modificado por D.S. 112 – D.O.05.01.93; por D.S. 173 – D.O. 12.03.97; por D.S. 75 – D.O. 25.06.01, reemplaza inciso 2º.
-resumen: ''
-palabras_clave: []
+resumen: "Antecedentes para solicitar al DOM la aprobación de una subdivisión: solicitud con declaración de dominio, avalúo fiscal, CIP y planos (subdivisión 1:1.000 con curvas de nivel, ubicación 1:5.000, predial) firmados por propietario y arquitecto."
+palabras_clave: ["subdivisión", "solicitud", "plano de subdivisión", "certificado de avalúo fiscal", "certificado de informaciones previas", "curvas de nivel", "dividir predio", "DOM"]
 relaciones:
   cita: []
   cita_externa: []

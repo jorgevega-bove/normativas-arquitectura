@@ -11,8 +11,8 @@ version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '41'
 modificaciones:
 - Modificado por D.S.112 – D.O. 05.01.93, por D.S. 30 – D.O. 15.05.23, reemplaza vocablo.
-resumen: ''
-palabras_clave: []
+resumen: "Espacio continuo de la acera, pavimentado y libre de obstáculos, exclusivo para peatones, con ancho y características mínimas fijadas en la Ordenanza."
+palabras_clave: ["vereda", "acera", "peatonal", "ancho mínimo", "accesibilidad", "pavimento", "espacio público"]
 relaciones:
   cita: []
   cita_externa: []

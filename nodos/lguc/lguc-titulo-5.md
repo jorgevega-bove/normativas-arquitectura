@@ -16,8 +16,8 @@ hijos:
 - lguc-titulo-5-cap-3
 - lguc-titulo-5-cap-4
 - lguc-titulo-5-cap-5
-resumen: ''
-palabras_clave: []
+resumen: "Mitigaciones y aportes al espacio público: principios, mitigaciones directas, aportes al espacio público, mitigación e incentivos en los IPT y aportes urbanos reembolsables."
+palabras_clave: ["mitigaciones", "aportes al espacio público", "Ley 20.958", "EISTU", "incentivos", "aportes urbanos reembolsables", "impacto vial"]
 relaciones: {}
 ---
 

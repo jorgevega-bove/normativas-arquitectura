@@ -13,8 +13,8 @@ hijos:
 - lguc-76
 - lguc-77
 - lguc-78
-resumen: ''
-palabras_clave: []
+resumen: "Zonas de construcción obligatoria: artículos 76 a 78."
+palabras_clave: ["construcción obligatoria", "terrenos eriales", "sitios eriales", "renovación urbana", "obligación de edificar"]
 relaciones: {}
 ---
 

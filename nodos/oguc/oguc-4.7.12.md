@@ -8,8 +8,8 @@ vigencia: vigente
 version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '342'
 modificaciones: []
-resumen: ''
-palabras_clave: []
+resumen: "Teatros y salas de reunión con doble instalación de luz: una de seguridad independiente para sala, vestíbulos, pasillos y escapes, y otra general, según la SEC."
+palabras_clave: ["iluminación de emergencia", "luz de seguridad", "teatro", "instalación eléctrica", "SEC", "salas de reunión"]
 relaciones:
   cita: []
   cita_externa: []

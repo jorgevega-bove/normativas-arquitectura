@@ -9,8 +9,8 @@ version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '553'
 modificaciones:
 - Rectificado por D.O. 10.08.02, agrega número.
-resumen: ''
-palabras_clave: []
+resumen: "Transitorio del D.S. 115/2002: rige 180 días tras publicación o desde que opere el Registro de Revisores de Cálculo Estructural; por dos años los numerales 3, 4 y 5 del art. 5.1.25 no exigen revisión estructural."
+palabras_clave: ["revisor de cálculo estructural", "registro de revisores", "art. 5.1.25", "180 días", "DS 115 2002", "transitorio"]
 relaciones:
   cita: [oguc-5.1.25]
   cita_externa: []

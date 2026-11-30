@@ -10,8 +10,8 @@ pagina_pdf: '185'
 modificaciones:
 - Modificado por D.S. 112 – D.O. 05.01.93, sustituye inciso segundo.
 - Modificado por D.S. 75 – D.O. 25.06.01, reemplaza artículo.
-resumen: ''
-palabras_clave: []
+resumen: "Agrupamiento de edificios (aislada, pareada, continua) definido por el plan regulador; el pareo exige ejecución simultánea; si nada se dice, excepciones a la continuidad hasta un tercio del frente; libre determinación si el plan no regula."
+palabras_clave: ["agrupamiento", "edificación aislada", "pareada", "continua", "pareo", "fachada continua", "plan regulador comunal", "retranqueo", "sitio esquina", "zona de conservación histórica"]
 relaciones:
   cita: []
   cita_externa: []

@@ -11,8 +11,8 @@ version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '31'
 modificaciones:
 - Modificado por D.S. 29 – D.O. 14.02.26, agrega definición.
-resumen: ''
-palabras_clave: []
+resumen: "Exigencias de los IPT para asegurar viviendas de interés público y reducir el déficit habitacional, como cuotas obligatorias de viviendas de interés público o áreas de desarrollo prioritario."
+palabras_clave: ["normas de resguardo", "vivienda de interés público", "cuota de vivienda", "déficit habitacional", "integración social", "área de desarrollo prioritario"]
 relaciones:
   cita: []
   cita_externa: []

@@ -12,8 +12,8 @@ modificaciones:
 - Modificado por D.S. 50 – D.O. 04.03.16, agrega inciso.
 - Modificado por D.S. 50 – D.O. 04.03.16, agrega inciso.
 - 'Modificado por D.S. 40 – D.O. 20.06.95, por D.S. 75 – D.O: 25.06.01; por D.S. 50 – D.O. 04.03.16.'
-resumen: ''
-palabras_clave: []
+resumen: "Edificios con asistencia hospitalaria cumplen además el Código Sanitario. Establecimientos de salud: un baño para discapacidad por piso o área con servicios, y uno por cada 50 pacientes hospedados, en áreas de atención de público."
+palabras_clave: ["hospital", "clínica", "consultorio", "establecimiento de salud", "baño universal", "discapacidad", "Código Sanitario", "accesibilidad"]
 relaciones:
   cita: [oguc-4.1.7]
   cita_externa: []

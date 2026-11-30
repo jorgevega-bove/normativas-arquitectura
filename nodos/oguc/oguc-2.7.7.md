@@ -8,8 +8,8 @@ vigencia: vigente
 version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '204'
 modificaciones: []
-resumen: ''
-palabras_clave: []
+resumen: "El plan regulador comunal o seccional puede exigir portales o marquesinas en edificios que enfrenten espacios o edificios de uso público; el DOM fija las características de arcadas y pórticos."
+palabras_clave: ["portales", "marquesina", "arcadas", "pórticos", "plan regulador", "espacio público", "DOM", "galería"]
 relaciones:
   cita: []
   cita_externa: []

@@ -6,8 +6,8 @@ titulo: "TÍTULO FINAL DISPOSICIONES GENERALES"
 padre: ley-21442-articulo-primero
 vigencia: vigente
 version: "BCN versión consolidada al 2026-09-23 (descargada 2026-11-30)"
-resumen: ""
-palabras_clave: []
+resumen: "Disposiciones generales finales (artículos 97 a 102), incluidas las instrucciones del Minvu y la Secretaría Ejecutiva de Condominios, el registro de condominios y la aplicación a comunidades antiguas."
+palabras_clave: ["Secretaría Ejecutiva de Condominios", "registro de condominios", "disposiciones generales", "propiedad horizontal", "circulares Minvu"]
 relaciones:
   cita: []
   cita_externa: []

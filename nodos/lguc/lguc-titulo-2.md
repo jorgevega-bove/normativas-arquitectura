@@ -19,8 +19,8 @@ hijos:
 - lguc-titulo-2-cap-7
 - lguc-titulo-2-cap-8
 - lguc-titulo-2-cap-9
-resumen: ''
-palabras_clave: []
+resumen: "Planificación urbana en la LGUC: definiciones, planificación en particular, límites urbanos, uso del suelo, subdivisión y urbanización, renovación urbana, expropiaciones, regeneración de barrios y habilitación normativa de terrenos."
+palabras_clave: ["planificación urbana", "plan regulador", "límite urbano", "uso de suelo", "loteo", "renovación urbana", "expropiación", "regeneración de barrios"]
 relaciones: {}
 ---
 

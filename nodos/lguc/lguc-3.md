@@ -11,8 +11,8 @@ modificaciones:
 - Inciso reemplazado por el número 1) del artículo único de la Ley Nº 18.738, D.O. 14.09.88.; Inciso suprimido por el número 1) del Artículo 2° de la Ley N°21.074 – D. O. 15.02.18; Inciso derogado, por la letra a) del número 1. del artículo primero de la Ley N°21.078 – D.O. 15.02.2018.
 - Frase reemplazada por la letra b) del número 1. del artículo primero de la Ley N°21.078 - D.O. 15.02.18.
 - Frase reemplazada por la letra c) del número 1. del artículo primero de la Ley N°21.078 - D.O. 15.02.18.
-resumen: ''
-palabras_clave: []
+resumen: "El Ministerio de Vivienda y Urbanismo propone al Presidente las modificaciones a la ley, estudia las de la OGUC y aprueba por decreto supremo las normas técnicas del INN y las de pavimentación."
+palabras_clave: ["MINVU", "modificación de la ley", "OGUC", "normas técnicas", "INN", "pavimentación", "decreto supremo"]
 relaciones:
   cita: []
   cita_externa: []

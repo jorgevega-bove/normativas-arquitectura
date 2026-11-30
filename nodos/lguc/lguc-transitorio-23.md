@@ -10,8 +10,8 @@ pagina_pdf: 155
 origen: Disposiciones transitorias de la ley N°20.296, D.O. 23.10.08.
 articulo_origen: Artículo 2
 modificaciones: []
-resumen: ''
-palabras_clave: []
+resumen: "El reglamento del Registro Nacional de instaladores, mantenedores y certificadores de ascensores, montacargas y escaleras o rampas mecánicas debe dictarse en 180 días desde la publicación de la Ley 20.296."
+palabras_clave: ["ascensores", "registro nacional", "montacargas", "escaleras mecánicas", "funiculares", "reglamento", "180 días", "Ley 20.296"]
 relaciones:
   cita: []
   cita_externa: []

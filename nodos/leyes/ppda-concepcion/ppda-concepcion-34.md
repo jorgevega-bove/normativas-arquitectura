@@ -7,8 +7,8 @@ padre: ppda-concepcion-cap-4-sec-5
 vigencia: vigente
 version: BCN, versión única 17-DIC-2019
 modificaciones: []
-resumen: ''
-palabras_clave: []
+resumen: "Para acreditar uso exclusivo y permanente de un combustible se presenta por única vez ante la SMA una declaración con el número de registro de la SEREMI de Salud: 12 meses para fuentes existentes, antes de operar si son nuevas."
+palabras_clave: ["uso exclusivo de combustible", "declaración", "Superintendencia del Medio Ambiente", "registro de caldera", "SEREMI de Salud", "plazo"]
 relaciones:
   cita: []
   cita_externa: []

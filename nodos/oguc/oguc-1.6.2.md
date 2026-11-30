@@ -8,8 +8,8 @@ vigencia: vigente
 version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '73'
 modificaciones: []
-resumen: ''
-palabras_clave: []
+resumen: "Define la declaración jurada suscrita por propietario, arquitecto y profesionales (tipos: inicio y término de obras, obras auxiliares), los documentos que la acompañan y su aplicación fuera del límite urbano (art. 55 LGUC)."
+palabras_clave: ["declaración jurada", "propietario", "arquitecto", "firma", "fuera del límite urbano", "artículo 55 LGUC", "obras auxiliares"]
 relaciones:
   cita: [oguc-1.6.3, oguc-1.6.11, oguc-5.1.3, oguc-1.2.2, lguc-55]
   cita_externa: []

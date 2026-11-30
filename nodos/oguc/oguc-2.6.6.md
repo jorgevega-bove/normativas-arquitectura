@@ -9,7 +9,7 @@ version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '195'
 modificaciones:
 - Modificado por D.S. 68 – D.O. 02.10.2026, suprime el artículo.
-resumen: ''
+resumen: "Suprimido."
 palabras_clave: []
 relaciones:
   cita: []

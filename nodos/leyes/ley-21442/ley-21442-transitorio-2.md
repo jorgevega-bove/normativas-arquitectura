@@ -6,8 +6,8 @@ titulo: "Artículo 2° transitorio"
 padre: ley-21442-transitorios
 vigencia: vigente
 version: "BCN versión consolidada al 2026-09-23 (descargada 2026-11-30)"
-resumen: ""
-palabras_clave: []
+resumen: "Hasta que rija el Registro Nacional de Administradores, siguen ejerciendo quienes tengan 3 meses de antigüedad; tienen 18 meses para acreditar capacitación o certificación e inscribirse, o quedan inhabilitados."
+palabras_clave: ["administradores en ejercicio", "registro de administradores", "capacitación", "dieciocho meses", "transitorio"]
 relaciones:
   cita: [ley-21442-84]
   cita_externa: []

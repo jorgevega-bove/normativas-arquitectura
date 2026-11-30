@@ -9,8 +9,8 @@ version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '555'
 modificaciones:
 - Modificado por D.S. Nº 8 – D.O. 01.03.05, reemplaza expresión “180 días” por “265 días”.
-resumen: ''
-palabras_clave: []
+resumen: "Transitorio del D.S. 87/2004: el nuevo art. 4.1.6 rige 265 días después de publicado el decreto."
+palabras_clave: ["art. 4.1.6", "265 días", "entrada en vigencia", "DS 87 2004", "transitorio"]
 relaciones:
   cita: [oguc-4.1.6]
   cita_externa: []

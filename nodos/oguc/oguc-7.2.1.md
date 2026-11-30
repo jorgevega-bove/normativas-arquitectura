@@ -13,8 +13,8 @@ modificaciones:
 - Modificado por D.S. 10 – D.O. 23.02.26. Agrega frase.
 - Modificado por D.S. 10 – D.O. 23.02.26. Agrega frase.
 - Modificado por D.S. 68 – D.O. 02.10.2026, agrega inciso final.
-resumen: ''
-palabras_clave: []
+resumen: "En zonas de catástrofe, permisos y recepciones simplificados para obra nueva, reparación y regularización ligados a la reconstrucción; solicitud dentro de 2 años, DOM resuelve en 30 días; define reposición (hasta +20%) y daño."
+palabras_clave: ["catástrofe", "reconstrucción", "reposición", "permiso simplificado", "regularización", "2 años", "30 días", "DOM", "declaración jurada de inicio de obras", "terremoto"]
 relaciones:
   cita: [oguc-1.6.3, oguc-1.6.11, lguc-116-bis-d, lguc-161-bis, oguc-2.3.8, oguc-3.2.9, ley-16282-27]
   cita_externa: []

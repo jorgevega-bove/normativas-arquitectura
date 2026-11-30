@@ -11,8 +11,8 @@ version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '26'
 modificaciones:
 - Modificado por D.S. 37 – D.O. 21.03.16, agrega definición.
-resumen: ''
-palabras_clave: []
+resumen: "Escalera motorizada inclinada para subir o bajar personas, cuya superficie de transporte permanece horizontal."
+palabras_clave: ["escalera mecánica", "escalera eléctrica", "transporte vertical", "circulación vertical"]
 relaciones:
   cita: []
   cita_externa: []

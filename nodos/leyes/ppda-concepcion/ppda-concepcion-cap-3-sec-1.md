@@ -17,8 +17,8 @@ hijos:
 - ppda-concepcion-9
 - ppda-concepcion-10
 - ppda-concepcion-11
-resumen: ''
-palabras_clave: []
+resumen: "Regula el uso y la calidad de la leña (artículos 4 a 11): leña seca, registro de comerciantes, información al comprador, fiscalización y fomento."
+palabras_clave: ["leña", "leña seca", "comerciantes de leña", "calidad de la leña"]
 relaciones: {}
 ---
 

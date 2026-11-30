@@ -11,8 +11,8 @@ version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '24'
 modificaciones:
 - Modificado por D.S. 75 – D.O. 25.06.01; por D.S. 217 – D.O. 20.02.02, sustituye definición.
-resumen: ''
-palabras_clave: []
+resumen: "Distancia mínima horizontal entre el deslinde del predio y el punto más cercano de la edificación, sin contar techumbre en volado, aleros, vigas, jardineras o marquesinas."
+palabras_clave: ["distanciamiento", "deslinde", "retiro", "separación a medianero", "volado", "alero", "norma urbanística"]
 relaciones:
   cita: []
   cita_externa: []

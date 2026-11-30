@@ -11,8 +11,8 @@ version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '18'
 modificaciones:
 - Modificado por D.S. 75 – D.O. 25.06.01, sustituye definición.
-resumen: ''
-palabras_clave: []
+resumen: "Distancia vertical, en metros, entre el suelo natural y un plano paralelo superior a él."
+palabras_clave: ["altura", "altura máxima", "altura de edificación", "suelo natural", "metros", "pisos"]
 relaciones:
   cita: []
   cita_externa: []

@@ -6,8 +6,8 @@ titulo: "Artículo 4 transitorio"
 padre: dfl-2-1959-transitorios
 vigencia: vigente
 version: "BCN versión consolidada al 2020-02-24 (descargada 2026-11-30)"
-resumen: ""
-palabras_clave: []
+resumen: "Hasta fijarse la nueva planta de la Corporación de la Vivienda, pasa a ella el personal de la ex Corporación Nacional de Inversiones de Previsión y de los departamentos técnicos, conservando remuneraciones y derechos."
+palabras_clave: ["traspaso de personal", "planta", "Corporación de la Vivienda", "remuneraciones", "transitorio"]
 relaciones:
   cita: [dfl-2-1959-48]
   cita_externa: []

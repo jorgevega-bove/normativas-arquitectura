@@ -11,8 +11,8 @@ modificaciones:
 - Modificado por D.S. 75 – D.O. 25.06.01, reemplaza vocablo.
 - Modificado por D.S. 75 – D.O. 25.06.01, reemplaza vocablo.
 - Modificado por D.S. 75 – D.O. 25.06.01, reemplaza vocablo.
-resumen: ''
-palabras_clave: []
+resumen: "Define las obras mínimas de pavimentación básica parcial de viviendas sociales y cooperativas por zona del país (norte, central, sur): tipo y espesor de pavimento de calles, veredas (1 m de ancho) y pasajes."
+palabras_clave: ["pavimentación básica", "viviendas sociales", "zona norte", "zona central", "zona sur", "calles", "veredas", "pasajes", "espesores"]
 relaciones:
   cita: []
   cita_externa: []

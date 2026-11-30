@@ -9,8 +9,8 @@ version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '207'
 modificaciones:
 - Modificado por D.S. 259 – D.O. 16.03.04, agrega artículo.
-resumen: ''
-palabras_clave: []
+resumen: "Los planes reguladores comunales pueden establecer disposiciones sobre los cuerpos salientes que sobresalgan del plano vertical de la línea de edificación sobre el antejardín."
+palabras_clave: ["cuerpos salientes", "antejardín", "línea de edificación", "plan regulador comunal", "balcón", "volado"]
 relaciones:
   cita: []
   cita_externa: []

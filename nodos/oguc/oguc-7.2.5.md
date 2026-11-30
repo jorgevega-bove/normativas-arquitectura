@@ -10,8 +10,8 @@ pagina_pdf: 535-536
 modificaciones:
 - Modificado por D.S. 10 – D.O. 23.02.26, agrega párrafo final.
 - Modificado por D.S. 10 – D.O. 23.02.26, agrega frase.
-resumen: ''
-palabras_clave: []
+resumen: "Regula modificar el permiso (edificación, reconstrucción, reparación, loteo) antes de la recepción final; remite a los arts. 5.1.17, 3.1.9 y 1.6.8. Tras vencido el plazo, permite hasta 5% más de superficie y 20% de lotes."
+palabras_clave: ["modificación de permiso", "modificación de proyecto", "recepción definitiva", "catástrofe", "cálculo estructural", "DOM", "variante"]
 relaciones:
   cita: [oguc-1.6.8, oguc-7.2.3, oguc-5.1.17, oguc-5.2.8, oguc-5.1.7, oguc-5.1.25, oguc-3.1.9, oguc-7.2.1]
   cita_externa: []

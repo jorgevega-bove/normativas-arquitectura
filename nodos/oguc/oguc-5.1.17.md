@@ -15,8 +15,8 @@ modificaciones:
 - Modificado por D.S. 14 – D.O. 22.02.18, agrega numeral 12 (vigente a partir del 18.11.2021, según D.S. 16 – D.O. 18.11.20).
 - Modificado por D.S. 12 – D.O. 14.09.2021, que agregó al D.S. 14 – D.O. 22.02.18 el párrafo final al numeral 12 del artículo 5.1.17. (vigente desde el 18.11.2021 según D.S. 16 - D.O. 18.11.2020).
 - Modificado por D.S. 112 – D.O. 05.01.93; por D.S. 173 – D.O. 12.03.97; por D.S. 75 – D.O. 25.06.01, sustituye artículo.
-resumen: ''
-palabras_clave: []
+resumen: "Para modificar un proyecto aprobado antes de la recepción se presenta solicitud con lista de cambios, planos, cuadro de superficies e informes de revisores; los nuevos antecedentes reemplazan a los originales."
+palabras_clave: ["modificación de proyecto", "cambios de proyecto", "planos modificados", "permiso modificado", "revisor independiente", "mitigación vial", "antes de la recepción"]
 relaciones:
   cita: [ley-19880-64]
   cita_externa: []

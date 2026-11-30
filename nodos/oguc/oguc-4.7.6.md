@@ -8,8 +8,8 @@ vigencia: vigente
 version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '341'
 modificaciones: []
-resumen: ''
-palabras_clave: []
+resumen: "Los locales para espectadores tienen capacidad volumétrica mínima de 3 m3 por persona, con ventilación higiénica; puede reducirse con medios mecánicos adecuados."
+palabras_clave: ["teatro", "volumen por persona", "3 m3", "ventilación", "sala de espectáculos", "ventilación mecánica"]
 relaciones:
   cita: []
   cita_externa: []

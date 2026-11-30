@@ -8,8 +8,8 @@ vigencia: vigente
 version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '552'
 modificaciones: []
-resumen: ''
-palabras_clave: []
+resumen: "Transitorio del D.S. 75/2001: equipamiento admitido según art. 2.1.36 en predios con equipamiento del plan regulador; densidad bruta o neta según art. 1.1.2 (neta si no se indica); rige a los 60 días."
+palabras_clave: ["equipamiento", "densidad bruta", "densidad neta", "plan regulador", "60 días", "DS 75 2001", "transitorio"]
 relaciones:
   cita: [oguc-2.1.36, oguc-1.1.2]
   cita_externa: []

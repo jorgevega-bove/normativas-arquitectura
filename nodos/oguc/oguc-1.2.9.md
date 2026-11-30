@@ -8,8 +8,8 @@ vigencia: vigente
 version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '49'
 modificaciones: []
-resumen: ''
-palabras_clave: []
+resumen: "El constructor u otros profesionales contratados adoptan medidas de gestión y control de calidad, e informan y certifican su cumplimiento al DOM al terminar. Las personas jurídicas responden solidariamente con el constructor."
+palabras_clave: ["control de calidad", "gestión de calidad", "constructor", "certificación", "responsabilidad solidaria", "término de obra"]
 relaciones:
   cita: []
   cita_externa: []

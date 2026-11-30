@@ -7,8 +7,8 @@ padre: ppda-concepcion-cap-4-sec-6-1
 vigencia: vigente
 version: BCN, versión única 17-DIC-2019
 modificaciones: []
-resumen: ''
-palabras_clave: []
+resumen: "Para contabilizar la reducción se pueden convertir gases precursores a MP2,5 equivalente (1 t SO2 = 0,297; NOx = 0,283; NH3 = 0,766) en fuentes con combustión, incluida la compensación del artículo 53."
+palabras_clave: ["MP2,5 equivalente", "gases precursores", "Tabla 26", "SO2", "NOx", "NH3", "equivalencias"]
 relaciones:
   cita:
   - ppda-concepcion-53

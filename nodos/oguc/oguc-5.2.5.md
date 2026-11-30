@@ -11,8 +11,8 @@ modificaciones:
 - Modificado por D.S. 112 – D.O. 05.01.93; por D.S. 173 – D.O. 12.03.97; por D.S. 120 – D.O. 11.11.97; por D.S. 75 – D.O. 25.06.01, sustituye artículo.
 - Modificado por D.S. 14 – D.O. 22.02.18, agrega incisos octavo y noveno (vigentes desde el 18.11.2021 según D.S. 16 - D.O. 18.11.2020).
 - Modificado por D.S. 29 – D.O. 14.02.26, agrega nuevos incisos décimo y undécimo primero.
-resumen: ''
-palabras_clave: []
+resumen: "Recepción definitiva total o parcial: la pide el propietario; con revisor independiente la DOM revisa solo lo urbanístico (obligatorio en edificios de uso público); deben acompañarse los certificados del art. 5.2.6."
+palabras_clave: ["recepción definitiva", "recepción final", "certificado de recepción", "recepción parcial", "revisor independiente", "edificio de uso público", "DOM", "vivienda de interés público"]
 relaciones:
   cita: [oguc-5.2.6, oguc-3.4.1, lguc-116-bis-a, lguc-179, lguc-27, lguc-34, lguc-45, lguc-183, lguc-184]
   cita_externa: []

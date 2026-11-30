@@ -9,8 +9,8 @@ version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '353'
 modificaciones:
 - Modificado por D.S. 75 – D.O. 25.06.01, reemplaza artículo.
-resumen: ''
-palabras_clave: []
+resumen: "Para las normas contra incendio, las habitaciones de hospedaje son unidades funcionales independientes solo si están acogidas a la Ley de Copropiedad Inmobiliaria."
+palabras_clave: ["hotel", "incendio", "copropiedad inmobiliaria", "unidad funcional", "condo-hotel", "habitaciones"]
 relaciones:
   cita: []
   cita_externa: []

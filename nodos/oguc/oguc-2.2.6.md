@@ -8,8 +8,8 @@ vigencia: vigente
 version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '150'
 modificaciones: []
-resumen: ''
-palabras_clave: []
+resumen: "Si el municipio permuta o enajena terrenos cedidos para equipamiento, los nuevos emplazamientos deben ser compatibles con los usos de suelo de las zonas del instrumento de planificación."
+palabras_clave: ["permuta de terrenos", "enajenación", "terrenos de cesión", "equipamiento", "municipalidad", "usos de suelo", "artículo 70 LGUC"]
 relaciones:
   cita: [lguc-70]
   cita_externa: []

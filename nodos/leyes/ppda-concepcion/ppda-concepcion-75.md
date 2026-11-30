@@ -7,8 +7,8 @@ padre: ppda-concepcion-cap-7
 vigencia: vigente
 version: BCN, versión única 17-DIC-2019
 modificaciones: []
-resumen: ''
-palabras_clave: []
+resumen: "En 12 meses la SEREMI implementa un pronóstico de MP2,5 y MP10 con al menos 24 horas de anticipación; sin pronóstico, el episodio se constata con el promedio móvil de 24 horas entre el 1 de abril y el 30 de septiembre."
+palabras_clave: ["pronóstico de calidad del aire", "constatación del episodio", "promedio móvil 24 horas", "episodios críticos", "MP2,5", "MP10"]
 relaciones:
   cita:
   - ppda-concepcion-77

@@ -198,8 +198,8 @@ modificaciones:
 - Modificado por D.S. 94 – D.O. 18.06.08; por D.S. 57 – D.O. 06.04.23, sustituye definición.
 - Modificado por D.S. 75 – D.O. 25.06.01, agrega definición.
 - Modificado por D.S. 75 – D.O. 25.06.01, agrega inciso segundo.
-resumen: ''
-palabras_clave: []
+resumen: "Define los términos técnicos de la Ordenanza (antejardín, rasante, altura, coeficientes, áreas, muros, tipos de edificio, obras, etc.). Prevalecen sobre las definiciones de los instrumentos de planificación territorial."
+palabras_clave: ["definiciones", "glosario", "antejardín", "coeficiente de constructibilidad", "ocupación de suelo", "área libre", "altura de edificación", "obra menor", "edificio de uso público", "muro medianero"]
 relaciones:
   cita: [lguc-28-sexies, oguc-2.1.4-bis, lguc-70, lguc-179, lguc-27, oguc-2.1.5, lguc-170, oguc-4.3.3, ley-18168-7-quater, lguc-134]
   cita_externa: [NCh 1916, NCh 1993, NCh 3180]

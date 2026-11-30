@@ -11,8 +11,8 @@ version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '35'
 modificaciones:
 - Modificado por D.S. 75 – D.O. 25.06.01; por D.S. 217 – D.O. 20.02.02, sustituye definición; por D.O. 19.03.02, rectifica D.S. 217.
-resumen: ''
-palabras_clave: []
+resumen: "Predio cuya superficie es inferior a la mínima establecida en el IPT."
+palabras_clave: ["predio remanente", "resto de predio", "superficie mínima", "subdivisión predial", "sobrante"]
 relaciones:
   cita: []
   cita_externa: []

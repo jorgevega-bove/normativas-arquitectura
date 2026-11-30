@@ -10,8 +10,8 @@ pagina_pdf: 59
 modificaciones:
 - Vocablo reemplazado por el número 3) letra a) del Artículo tercero de la Ley N°21.558 – D.O. 25.04.23.
 - Agrega literal d) por el número 3 letra b) del Artículo tercero de la Ley N°21.558 – D.O. 25.04.23.
-resumen: ''
-palabras_clave: []
+resumen: "El proceso de subdivisión y urbanización incluye cuatro casos: subdivisión sin obras, loteos con urbanización, urbanización de loteos existentes y urbanizaciones voluntarias. La transferencia exige cumplir los requisitos del Título III."
+palabras_clave: ["subdivisión", "loteo", "urbanización", "urbanización voluntaria", "loteo existente", "transferencia de terrenos", "división del suelo"]
 relaciones:
   cita: []
   cita_externa: []

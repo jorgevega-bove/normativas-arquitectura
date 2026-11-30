@@ -6,8 +6,8 @@ titulo: "Artículo primero"
 padre: ley-21442
 vigencia: vigente
 version: "BCN versión consolidada al 2026-09-23 (descargada 2026-11-30)"
-resumen: ""
-palabras_clave: []
+resumen: "Aprueba la ley sobre copropiedad inmobiliaria, en catorce títulos (régimen, derechos, reglamento, administración, bienes, gastos, seguridad, conflictos, constitución, exigencias urbanas y otros), título final y transitorias."
+palabras_clave: ["copropiedad inmobiliaria", "condominios", "articulado ley 21.442", "reglamento de copropiedad", "administración de condominios"]
 relaciones:
   cita: []
   cita_externa: []

@@ -8,8 +8,8 @@ vigencia: vigente
 version: LGUC MINVU act. 21-10-2026 (incorpora Ley 21.826, D.O. 24.06.2026)
 pagina_pdf: 112
 modificaciones: []
-resumen: ''
-palabras_clave: []
+resumen: "Municipalidades, intendentes, gobernadores y servicios de vivienda deben ejercer acciones penales por los delitos del art. 138; gozan de privilegio de pobreza y es competente el juez del lugar del inmueble."
+palabras_clave: ["acción penal", "querella", "loteo irregular", "privilegio de pobreza", "competencia", "municipalidad", "delitos de loteo"]
 relaciones:
   cita: []
   cita_externa: []

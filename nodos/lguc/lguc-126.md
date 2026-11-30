@@ -9,8 +9,8 @@ version: LGUC MINVU act. 21-10-2026 (incorpora Ley 21.826, D.O. 24.06.2026)
 pagina_pdf: 104
 modificaciones:
 - Inciso agregado por el número 14) del artículo único de la Ley Nº 19.472 - D.O. 16.09.96.
-resumen: ''
-palabras_clave: []
+resumen: "Los permisos de urbanización, subdivisión, loteo y construcción requieren pago de derechos municipales: subdivisión sobre avalúo fiscal, construcción sobre presupuesto de obra, urbanización exenta. El DOM puede exigir consignar hasta 10% al ingresar."
+palabras_clave: ["derechos municipales", "permiso de edificación", "presupuesto de obra", "avalúo fiscal", "subdivisión", "loteo", "consignación 10%", "costos del permiso"]
 relaciones:
   cita:
   - lguc-130

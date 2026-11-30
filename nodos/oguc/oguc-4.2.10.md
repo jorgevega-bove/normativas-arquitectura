@@ -9,8 +9,8 @@ version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '289'
 modificaciones:
 - Modificado por D.S. 75 – D.O. 25.06.01; por D.S. 217 – D.O. 20.02.02, reemplaza inciso 3º.
-resumen: ''
-palabras_clave: []
+resumen: "Tabla de cantidad y ancho mínimo de escaleras de evacuación según personas (1 escalera de 1,10 m hasta 50; 2 escaleras desde 251). Sobre 1.000 personas exige Estudio de Evacuación. Escaleras alternativas, aisladas y separadas 3 m."
+palabras_clave: ["escalera de evacuación", "ancho de escalera", "escalera de emergencia", "carga de ocupación", "estudio de evacuación", "terraza de evacuación", "dos escaleras"]
 relaciones:
   cita: [oguc-4.2.15, oguc-4.3.3]
   cita_externa: []

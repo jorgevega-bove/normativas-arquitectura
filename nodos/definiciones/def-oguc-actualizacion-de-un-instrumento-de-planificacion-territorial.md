@@ -11,8 +11,8 @@ version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '18'
 modificaciones:
 - Modificado por D.S. 29 – D.O. 14.02.26, agrega definición.
-resumen: ''
-palabras_clave: []
+resumen: "Modificación, integral o no, de un IPT que resulta directamente de aplicar el artículo 28 sexies de la LGUC, según el procedimiento del artículo 2.1.4 bis de la OGUC."
+palabras_clave: ["actualización IPT", "plan regulador", "modificación", "28 sexies", "instrumento de planificación territorial", "PRC"]
 relaciones:
   cita: [lguc-28-sexies, oguc-2.1.4-bis]
   cita_externa: []

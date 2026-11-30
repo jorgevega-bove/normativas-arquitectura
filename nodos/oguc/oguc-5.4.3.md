@@ -8,8 +8,8 @@ vigencia: vigente
 version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: 433-434
 modificaciones: []
-resumen: ''
-palabras_clave: []
+resumen: "Las sobrecargas del art. 5.4.2 rigen solo para uso normal; cargas especiales se suman y la DOM define las de maquinaria pesada. En edificios de vivienda u oficina se reducen 10 a 30% desde 4 pisos."
+palabras_clave: ["sobrecarga", "reducción de sobrecargas", "maquinaria pesada", "DOM", "cargas especiales", "pisos", "cimientos"]
 relaciones:
   cita: []
   cita_externa: []

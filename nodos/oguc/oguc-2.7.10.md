@@ -9,8 +9,8 @@ version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: 205-206
 modificaciones:
 - Modificado por D.S. 112 – D.O. 05.01.93; por D.S. 75 – D.O. 25.06.01; por D.S. 217 – D.O. 20.02.02; por D.S. 193 – D.O. 13.01.06, reemplaza artículo.
-resumen: ''
-palabras_clave: []
+resumen: "Exigencias mínimas para instalar publicidad visible o audible desde la vía pública: normas urbanísticas, seguridad estructural, no obstruir señales ni alumbrado, restricciones en áreas verdes, avisos luminosos y permiso municipal con antecedentes."
+palabras_clave: ["publicidad", "letrero", "aviso luminoso", "cartel", "propaganda", "vía pública", "ordenanza de publicidad", "permiso de publicidad", "pendón"]
 relaciones:
   cita: [lguc-130]
   cita_externa: []

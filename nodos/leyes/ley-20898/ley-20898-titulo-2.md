@@ -15,8 +15,8 @@ hijos:
 - ley-20898-6
 - ley-20898-7
 - ley-20898-8
-resumen: ''
-palabras_clave: []
+resumen: "Agrupa los artículos 4 a 8 sobre regularización de edificaciones de microempresas inofensivas y equipamiento social: requisitos, documentos, definiciones y plazos."
+palabras_clave: ["microempresa inofensiva", "equipamiento social", "regularización", "ley del mono", "patentes"]
 relaciones: {}
 ---
 

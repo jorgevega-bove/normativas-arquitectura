@@ -10,8 +10,8 @@ pagina_pdf: 147
 origen: DFL 458 de 1975, artículos transitorios originales
 articulo_origen: Artículo 3
 modificaciones: []
-resumen: ''
-palabras_clave: []
+resumen: "Los reglamentos de instalaciones sanitarias y de pavimentación deben adecuarse a la nueva Ordenanza General en el plazo que ésta señale, con modificaciones por decreto del MINVU."
+palabras_clave: ["transitorio", "reglamento sanitario", "agua potable", "alcantarillado", "pavimentación", "adecuación", "OGUC"]
 relaciones:
   cita: []
   cita_externa: []

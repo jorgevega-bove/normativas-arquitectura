@@ -7,8 +7,8 @@ padre: ppda-concepcion-cap-10-sec-2
 vigencia: vigente
 version: BCN, versión única 17-DIC-2019
 modificaciones: []
-resumen: ''
-palabras_clave: []
+resumen: "El decreto se revisa y actualiza a los cinco años de su entrada en vigencia, para complementar instrumentos y medidas y cumplir las metas de reducción."
+palabras_clave: ["revisión del Plan", "actualización", "cinco años", "metas de reducción"]
 relaciones:
   cita: []
   cita_externa: []

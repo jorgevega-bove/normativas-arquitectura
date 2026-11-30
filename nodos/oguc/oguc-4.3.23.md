@@ -8,8 +8,8 @@ vigencia: vigente
 version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '312'
 modificaciones: []
-resumen: ''
-palabras_clave: []
+resumen: "Empalmes de gas de red y estanques de gas licuado deben proyectarse sin impedir la evacuación y con dispositivos accesibles a bomberos para cortar el suministro. Define gas de red (ley 18.856)."
+palabras_clave: ["gas", "gas licuado", "gas natural", "estanque", "empalme de gas", "corte de suministro", "bomberos", "medidor", "ley 18.856"]
 relaciones:
   cita: []
   cita_externa: []

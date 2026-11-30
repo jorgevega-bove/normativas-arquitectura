@@ -16,8 +16,8 @@ hijos:
 - lguc-189
 - lguc-190
 - lguc-191
-resumen: ''
-palabras_clave: []
+resumen: "Título final de la LGUC: artículos 187 a 191."
+palabras_clave: ["disposiciones finales", "título final", "artículos 187 a 191", "vigencia", "derogaciones"]
 relaciones: {}
 ---
 

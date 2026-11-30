@@ -7,8 +7,8 @@ padre: ppda-concepcion-cap-11
 vigencia: vigente
 version: BCN, versión única 17-DIC-2019
 modificaciones: []
-resumen: ''
-palabras_clave: []
+resumen: "Si el decreto entra en vigor después del inicio del período de gestión de episodios críticos (art. 73), las medidas de ese período se suspenden hasta el período del año siguiente."
+palabras_clave: ["episodios críticos", "gestión de episodios", "suspensión de medidas", "entrada en vigencia"]
 relaciones:
   cita:
   - ppda-concepcion-73

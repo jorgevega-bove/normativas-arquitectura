@@ -9,8 +9,8 @@ version: LGUC MINVU act. 21-10-2026 (incorpora Ley 21.826, D.O. 24.06.2026)
 pagina_pdf: 87
 modificaciones:
 - Artículo agregado por la letra b) del artículo 1°.- de la Ley N°20.599 - D.O. 11.06.12. Su artículo 2° introduce modificaciones en la Ley N°18.168, General de Telecomunicaciones. Su artículo 3° crea fondo concursable para desarrollo, investigaciones de sistemas radiantes de telecomunicaciones Sus disposiciones transitorias contienen 5 artículos.
-resumen: ''
-palabras_clave: []
+resumen: "Regula torres soporte de antenas de telecomunicaciones en áreas urbanas y rurales, con exigencias especiales en áreas de riesgo y protección y reglas de altura y distancia; remite a los arts. 116 bis F a I."
+palabras_clave: ["torre de antena", "antena de telecomunicaciones", "telefonía celular", "área de riesgo", "torre soporte", "instalación de antenas"]
 relaciones:
   cita:
   - lguc-116-bis-f

@@ -22,8 +22,8 @@ hijos:
 - lguc-28-nonies
 - lguc-28-decies
 - lguc-28-undecies
-resumen: ''
-palabras_clave: []
+resumen: "Ámbitos de competencia y medidas de transparencia en la planificación urbana: artículos 28 a 28 undecies."
+palabras_clave: ["transparencia", "competencia", "planificación urbana", "participación ciudadana", "actualización de IPT", "evaluación ambiental estratégica", "artículo 28"]
 relaciones: {}
 ---
 

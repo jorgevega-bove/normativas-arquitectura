@@ -6,8 +6,8 @@ titulo: "Artículo 12 transitorio"
 padre: dfl-2-1959-transitorios
 vigencia: vigente
 version: "BCN versión consolidada al 2020-02-24 (descargada 2026-11-30)"
-resumen: ""
-palabras_clave: []
+resumen: "Suprime el cargo de Gerente de la Corporación de la Vivienda, reemplaza el de Arquitecto Jefe por Jefe del Departamento de Construcción y subordina Contabilidad y Administrativo al nuevo Departamento de Administración."
+palabras_clave: ["organización", "cargos", "Jefe de Departamento de Construcción", "Gerente", "Corporación de la Vivienda", "transitorio"]
 relaciones:
   cita: []
   cita_externa: ["DFL 285, art. 26", "DFL 286"]

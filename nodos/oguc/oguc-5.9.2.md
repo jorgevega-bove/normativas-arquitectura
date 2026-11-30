@@ -8,8 +8,8 @@ vigencia: vigente
 version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '470'
 modificaciones: []
-resumen: ''
-palabras_clave: []
+resumen: "Las instalaciones eléctricas interiores deben ajustarse a la normativa técnica; se acreditan ante la DOM con copia de la declaración de instalación acusada por la SEC al solicitar la recepción."
+palabras_clave: ["instalación eléctrica", "SEC", "declaración de instalación", "TE1", "recepción final", "electricidad", "DOM"]
 relaciones:
   cita: []
   cita_externa: []

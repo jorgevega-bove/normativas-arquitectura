@@ -9,8 +9,8 @@ version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '543'
 modificaciones:
 - Modificado por D.S. 90 - D.O. 07.09.92, agrega inciso 2º.
-resumen: ''
-palabras_clave: []
+resumen: "La OGUC rige 120 días después de su publicación; los incisos tercero y cuarto del art. 4.3.2 rigen desde el 17-06-1993."
+palabras_clave: ["entrada en vigencia", "120 días", "art. 4.3.2", "decreto 47", "transitorio LGUC"]
 relaciones:
   cita: [lguc-transitorio-2, lguc-transitorio-4, oguc-4.3.2]
   cita_externa: []

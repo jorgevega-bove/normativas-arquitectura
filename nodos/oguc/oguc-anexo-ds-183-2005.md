@@ -8,8 +8,8 @@ vigencia: vigente
 version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '555'
 modificaciones: []
-resumen: ''
-palabras_clave: []
+resumen: "Transitorio del D.S. 183/2005: la modificación a la letra b) del numeral 4 del art. 4.3.7 rige un año después de publicado el decreto."
+palabras_clave: ["art. 4.3.7", "un año", "entrada en vigencia", "DS 183 2005", "transitorio"]
 relaciones:
   cita: [oguc-4.3.7]
   cita_externa: []

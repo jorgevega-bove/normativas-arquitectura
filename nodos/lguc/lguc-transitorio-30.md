@@ -10,8 +10,8 @@ pagina_pdf: 159
 origen: Disposiciones transitorias de la ley N°20.599, D.O. 11.06.2012.
 articulo_origen: Artículo 5
 modificaciones: []
-resumen: ''
-palabras_clave: []
+resumen: "Torres de más de 12 m ya instaladas cerca de establecimientos sensibles: verificar distancia a 40 m en 12 meses; entre 40 y 80 m solo hasta 25 m de altura con colocalización; entre 80 y 120 m, colocalización obligatoria."
+palabras_clave: ["torres de antenas", "distancia 40 m", "80 m", "120 m", "colegios", "colocalización", "25 metros", "Ley 20.599", "116 bis E"]
 relaciones:
   cita: []
   cita_externa:

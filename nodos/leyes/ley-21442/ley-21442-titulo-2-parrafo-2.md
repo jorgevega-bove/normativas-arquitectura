@@ -6,8 +6,8 @@ titulo: "Párrafo 2° De las obligaciones de los copropietarios"
 padre: ley-21442-titulo-2
 vigencia: vigente
 version: "BCN versión consolidada al 2026-09-23 (descargada 2026-11-30)"
-resumen: ""
-palabras_clave: []
+resumen: "Obligaciones de los copropietarios (artículos 5° a 7°)."
+palabras_clave: ["obligaciones de copropietarios", "deberes del copropietario", "condominio", "convivencia"]
 relaciones:
   cita: []
   cita_externa: []

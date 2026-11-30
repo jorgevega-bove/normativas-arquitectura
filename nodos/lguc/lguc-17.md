@@ -10,8 +10,8 @@ pagina_pdf: 19
 modificaciones:
 - Inciso modificado por el que aparece en el texto, por el número 1) del artículo único de la Ley Nº20.016 – D.O. 27.05.05.
 - Artículo sustituido por el que aparece en el texto, por el número 4) del artículo único de la Ley Nº 19.472 - D.O. 16.09.96.
-resumen: ''
-palabras_clave: []
+resumen: "Define como arquitectos, ingenieros civiles, ingenieros constructores y constructores civiles a quienes están legalmente habilitados, responsables en su ámbito; deben acreditar patente vigente en la comuna de residencia o trabajo."
+palabras_clave: ["arquitecto", "ingeniero civil", "constructor civil", "ingeniero constructor", "patente profesional", "responsabilidad profesional", "habilitación"]
 relaciones:
   cita: []
   cita_externa: []

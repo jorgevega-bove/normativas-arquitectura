@@ -8,8 +8,8 @@ vigencia: vigente
 version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: 77-78
 modificaciones: []
-resumen: ''
-palabras_clave: []
+resumen: "Propietario y arquitecto certifican en la declaración de término que la obra se ejecutó conforme a la declaración de inicio archivada y a la normativa, y que se presentan todos los antecedentes exigidos."
+palabras_clave: ["certificación", "término de ejecución", "arquitecto", "cumplimiento normativo", "declaración jurada"]
 relaciones:
   cita: []
   cita_externa: []

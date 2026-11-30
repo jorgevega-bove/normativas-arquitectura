@@ -8,8 +8,8 @@ vigencia: vigente
 version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: 571-572
 modificaciones: []
-resumen: ''
-palabras_clave: []
+resumen: "Transitorio del D.S. 10/2026: rige a los 60 días de publicado (solo solicitudes posteriores); las declaraciones juradas en zonas de catástrofe rigen desde la publicación. MINVU publica los formularios."
+palabras_clave: ["declaración jurada", "técnicas habilitantes", "catástrofe", "60 días", "formularios", "DS 10 2026", "transitorio"]
 relaciones:
   cita: []
   cita_externa: []

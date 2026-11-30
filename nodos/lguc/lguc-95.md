@@ -8,8 +8,8 @@ vigencia: vigente
 version: LGUC MINVU act. 21-10-2026 (incorpora Ley 21.826, D.O. 24.06.2026)
 pagina_pdf: 73
 modificaciones: []
-resumen: ''
-palabras_clave: []
+resumen: "La propuesta debe identificar los terrenos y diagnosticar normas, vialidad, factibilidad sanitaria, acceso por vía pública (categoría y ancho) y, si hay áreas de riesgo o protección, sus antecedentes."
+palabras_clave: ["factibilidad sanitaria", "conectividad vial", "diagnóstico", "empresa sanitaria", "ancho entre líneas oficiales", "áreas de riesgo", "normas urbanísticas especiales"]
 relaciones:
   cita: []
   cita_externa:

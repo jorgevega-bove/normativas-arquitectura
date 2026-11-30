@@ -9,8 +9,8 @@ version: LGUC MINVU act. 21-10-2026 (incorpora Ley 21.826, D.O. 24.06.2026)
 pagina_pdf: 107
 modificaciones:
 - Inciso agregado por número 1) del artículo 2° de la Ley N°20.772 – D.O. 05.09.14.
-resumen: ''
-palabras_clave: []
+resumen: "Las construcciones sin permiso pagan, al regularizarse, recargo de 50% del derecho municipal; si no regularizan, el juez cobra derechos recargados en 100% más multa. Pagado, se emite certificado y queda regularizada si cumple el Plan Regulador."
+palabras_clave: ["construcción sin permiso", "regularización", "obra clandestina", "recargo 50%", "recargo 100%", "multa", "certificado final", "Juzgado de Policía Local"]
 relaciones:
   cita:
   - lguc-166

@@ -11,8 +11,8 @@ version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '18'
 modificaciones:
 - Modificado por D.S. 75 – D.O. 25.06.01; por D.S. 13 – D.O. 28.02.22, modifica definición.
-resumen: ''
-palabras_clave: []
+resumen: "Obras que suprimen o agregan algo que afecta la estructura o las fachadas de una edificación existente, y las de restauración, rehabilitación o remodelación de ella."
+palabras_clave: ["alteración", "remodelación", "rehabilitación", "restauración", "modificación de edificio existente", "fachada", "estructura"]
 relaciones:
   cita: []
   cita_externa: []

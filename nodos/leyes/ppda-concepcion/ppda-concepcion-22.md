@@ -7,8 +7,8 @@ padre: ppda-concepcion-cap-3-sec-3-1
 vigencia: vigente
 version: BCN, versión única 17-DIC-2019
 modificaciones: []
-resumen: ''
-palabras_clave: []
+resumen: "La SEREMI de Vivienda focaliza al menos 20.000 subsidios de acondicionamiento térmico para viviendas existentes en 10 años, vía D.S. 255/2006 (PPPF) o D.S. 27/2016, con llamados especiales."
+palabras_clave: ["subsidio térmico", "acondicionamiento térmico", "20.000 subsidios", "PPPF", "D.S. 27", "mejoramiento de viviendas", "aislación", "SERVIU"]
 relaciones:
   cita: []
   cita_externa:

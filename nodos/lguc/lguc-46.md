@@ -10,8 +10,8 @@ pagina_pdf: 49
 modificaciones:
 - Inciso que fue reemplazado por el número 7) del artículo único de la Ley N°18.738 – D.O. 14.09.88, que pasó a ser inciso único por la Ley N°20.958 – D.O. 15.10.16.; Frase reemplazada por el número 12. del Artículo primero de la Ley N°21.078 – D.O. 15.02.18.
 - Incisos 1 y 3 derogados por el N°2 del artículo 1° de la Ley N°20.958 – D.O. 15.10.16, quedando como inciso único el que aparece en el texto.
-resumen: ''
-palabras_clave: []
+resumen: "En comunas sin plan regulador pueden estudiarse planes seccionales, aprobados conforme a los arts. 28 octies y 43."
+palabras_clave: ["plan seccional", "comuna sin plan regulador", "aprobación", "imagen objetivo"]
 relaciones:
   cita:
   - lguc-28-octies

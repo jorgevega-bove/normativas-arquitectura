@@ -8,8 +8,8 @@ vigencia: vigente
 version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '453'
 modificaciones: []
-resumen: ''
-palabras_clave: []
+resumen: "Los cimientos descansan en general sobre superficies horizontales; limita la inclinación entre zapatas a distinta profundidad (talud natural, máx. 45 grados) y los escalonamientos de zapatas continuas (0,45 m, pendiente máx. 30 grados)."
+palabras_clave: ["cimientos", "zapatas", "escalonamiento", "terreno en pendiente", "fundaciones", "talud", "45 grados"]
 relaciones:
   cita: []
   cita_externa: []

@@ -8,8 +8,8 @@ vigencia: vigente
 version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '437'
 modificaciones: []
-resumen: ''
-palabras_clave: []
+resumen: "El Presidente de la República puede prohibir el comercio de materiales que no cumplan y ordenar su decomiso, previo informe de la DITEC del Minvu, sin perjuicio de otras sanciones."
+palabras_clave: ["decomiso", "prohibición de materiales", "DITEC", "Minvu", "sanción", "materiales no conformes"]
 relaciones:
   cita: []
   cita_externa: []

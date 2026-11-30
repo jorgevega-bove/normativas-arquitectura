@@ -9,7 +9,7 @@ version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '556'
 modificaciones:
 - Artículo transitorio derogado por D.S. 109 – D.O. 04.06.15.
-resumen: ''
+resumen: "Derogado."
 palabras_clave: []
 relaciones:
   cita: []

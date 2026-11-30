@@ -11,8 +11,8 @@ version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '31'
 modificaciones:
 - Modificado por D.S. 14 – D.O. 22.02.18, agrega definición (vigente desde el 18.11.2020).
-resumen: ''
-palabras_clave: []
+resumen: "Conjunto de desplazamientos de personas y bienes, en modos motorizados o no motorizados, para acceder a actividades y lugares."
+palabras_clave: ["movilidad", "transporte", "desplazamientos", "modos no motorizados", "accesibilidad", "IMIV"]
 relaciones:
   cita: []
   cita_externa: []

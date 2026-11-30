@@ -9,7 +9,7 @@ version: LGUC MINVU act. 21-10-2026 (incorpora Ley 21.826, D.O. 24.06.2026)
 pagina_pdf: 50
 modificaciones:
 - Artículo modificado como aparece en el texto, por el número 9) del artículo único de la Ley Nº 18.738 - D.O. 14.09.88.; Artículo derogado por el número13. del Artículo primero de la Ley N°21.078 – D.O. 15.02.18.
-resumen: ''
+resumen: "Derogado."
 palabras_clave: []
 relaciones:
   cita: []

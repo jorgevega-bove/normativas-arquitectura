@@ -9,8 +9,8 @@ version: LGUC MINVU act. 21-10-2026 (incorpora Ley 21.826, D.O. 24.06.2026)
 pagina_pdf: 96
 modificaciones:
 - Inciso reemplazado por el que aparece en el texto, por el número 11) del artículo único de la Ley Nº 18.738 - D.O. 14.09.88.
-resumen: ''
-palabras_clave: []
+resumen: "Permite postergar hasta 3 meses permisos de subdivisión, loteo y construcción en sectores con estudios de modificación del plan regulador, prorrogables hasta 12 meses."
+palabras_clave: ["postergación de permisos", "congelamiento de permisos", "modificación del plan regulador", "plazo de 3 meses", "prórroga 12 meses", "SEREMI"]
 relaciones:
   cita: []
   cita_externa: []

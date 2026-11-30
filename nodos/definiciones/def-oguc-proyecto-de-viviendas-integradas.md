@@ -11,8 +11,8 @@ version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '486'
 modificaciones:
 - Modificado por D.S. 56 – D.O. 10-07-2019, incorpora definición.
-resumen: ''
-palabras_clave: []
+resumen: "Proyecto residencial que mejora la integración social urbana por tener viviendas para beneficiarios de programas habitacionales del Estado o el porcentaje mínimo del artículo 6.6.1."
+palabras_clave: ["viviendas integradas", "integración social", "subsidio habitacional", "proyecto inmobiliario", "artículo 6.6.1", "porcentaje mínimo"]
 relaciones:
   cita: [oguc-6.6.1]
   cita_externa: []

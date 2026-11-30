@@ -6,8 +6,8 @@ titulo: "TITULO VIII De los canjes y préstamos entre Museos"
 padre: ley-17288
 vigencia: vigente
 version: "BCN versión consolidada al 2026-10-17 (descargada 2026-11-30)"
-resumen: ""
-palabras_clave: []
+resumen: "Regula canjes y préstamos de colecciones entre museos del Estado, con privados, con el Congreso y la Corte Suprema, y con museos extranjeros."
+palabras_clave: ["canje", "préstamo", "museos", "colecciones", "comodato"]
 relaciones:
   cita: []
   cita_externa: []

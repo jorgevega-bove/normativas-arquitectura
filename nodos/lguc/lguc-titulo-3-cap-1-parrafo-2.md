@@ -13,8 +13,8 @@ hijos:
 - lguc-107
 - lguc-108
 - lguc-109
-resumen: ''
-palabras_clave: []
+resumen: "Conjuntos armónicos: artículos 107 a 109."
+palabras_clave: ["conjuntos armónicos", "proyecto conjunto", "conjunto habitacional", "normas especiales", "condominio"]
 relaciones: {}
 ---
 

@@ -8,8 +8,8 @@ vigencia: vigente
 version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '560'
 modificaciones: []
-resumen: ''
-palabras_clave: []
+resumen: "Transitorio del D.S. 50/2016: edificios existentes de uso público o que presten servicio a la comunidad deben adecuar su accesibilidad (art. 4.1.7) en 3 años; permiso a la DOM 180 días antes del vencimiento."
+palabras_clave: ["accesibilidad universal", "discapacidad", "ley 20.422", "edificio existente", "uso público", "3 años", "180 días", "art. 4.1.7", "DS 50 2016"]
 relaciones:
   cita: [ley-20422-28, oguc-4.1.7]
   cita_externa: []

@@ -11,8 +11,8 @@ version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '29'
 modificaciones:
 - Modificado por D.S. 75 – D.O. 05.06.01; por D.S. 217 – D.O. 20.02.02, sustituye definición.
-resumen: ''
-palabras_clave: []
+resumen: "Proceso de división del suelo, sea cual sea el número de predios, cuyo proyecto contempla abrir nuevas vías públicas y su urbanización."
+palabras_clave: ["loteo", "subdivisión", "urbanización", "apertura de calles", "división de suelo", "vías públicas"]
 relaciones:
   cita: []
   cita_externa: []

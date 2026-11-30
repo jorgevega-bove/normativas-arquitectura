@@ -15,8 +15,8 @@ modificaciones:
 - Modificado por D.S. 10 – D.O. 23.05.09; por D.S. 27 – D.O. 12.06.15, reemplaza inciso.
 - Modificado por D.S. 101 – D.O. 25.08.93; por D.S. 29 – D.O. 30.04.96; por D.S. 259 – 16.03.04; por D.S. 27 – D.O. 12.06.15, reemplaza inciso.
 - Modificado por D.S. 57 – D.O. 06.04.23, agrega nuevo inciso final.
-resumen: ''
-palabras_clave: []
+resumen: "Los IPT y sus modificaciones entran en vigencia al publicarse el acto promulgatorio y su ordenanza en el sitio electrónico del organismo, con aviso en prensa o radio y Diario Oficial; se archivan copias certificadas."
+palabras_clave: ["vigencia plan regulador", "entrada en vigencia", "publicación", "promulgación", "sitio electrónico", "archivo conservador de bienes raíces", "planos digitales", "texto refundido"]
 relaciones:
   cita: [lguc-28-septies]
   cita_externa: []

@@ -10,8 +10,8 @@ pagina_pdf: 84
 modificaciones:
 - Expresión reemplazada como aparece en el texto, por la letra a) del numeral 5) del artículo segundo de la Ley N°20.703 – D.O. 05.11.13
 - Artículo agregado por el número 1. del artículo único de la Ley Nº19.748 – D.O. 23.08.01, y modificado por la letra b) del numeral 5) del artículo segundo de la Ley N°20.703 – D.O. 05.11.13; reemplaza e incorpora expresión y elimina frase por letras a), b) y c) del número 9 del artículo 1 de la Ley N°21.718 – D.O. 29.11.24. (vigente desde el 14.01.25)
-resumen: ''
-palabras_clave: []
+resumen: "Obliga a revisar el cálculo estructural por un tercero independiente inscrito, en edificios de uso público y otros casos de la OGUC; el revisor responde solidariamente con el proyectista."
+palabras_clave: ["revisor de cálculo estructural", "revisión del cálculo", "ingeniero calculista", "proyecto estructural", "Instituto de la Construcción", "responsabilidad solidaria"]
 relaciones:
   cita: []
   cita_externa:

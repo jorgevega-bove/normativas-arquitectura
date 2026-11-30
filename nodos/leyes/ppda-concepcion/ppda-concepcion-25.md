@@ -7,8 +7,8 @@ padre: ppda-concepcion-cap-3-sec-3-2
 vigencia: vigente
 version: BCN, versión única 17-DIC-2019
 modificaciones: []
-resumen: ''
-palabras_clave: []
+resumen: "Estándares de viviendas nuevas: U máx. techo 0,33, muro 0,60, piso 0,60, puerta 1,70; R100; condensación; 5 ach a 50 Pa; ventilación; superficie máxima de ventanas por orientación y U; sobrecimiento con R100 mínimo 45."
+palabras_clave: ["vivienda nueva", "permiso de edificación", "transmitancia térmica", "porcentaje de ventanas", "orientación", "sobrecimiento", "aislación", "infiltración", "ventilación", "envolvente térmica"]
 relaciones:
   cita: []
   cita_externa:

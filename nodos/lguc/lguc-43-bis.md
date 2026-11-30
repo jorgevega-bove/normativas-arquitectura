@@ -9,8 +9,8 @@ version: LGUC MINVU act. 21-10-2026 (incorpora Ley 21.826, D.O. 24.06.2026)
 pagina_pdf: 46
 modificaciones:
 - Artículo 5 número 21 de la Ley N°21.807 – D.O. 16.02.26, agrega artículo.
-resumen: ''
-palabras_clave: []
+resumen: "Para planes comunales o seccionales en comunas con plan intercomunal o metropolitano, la SEREMI revisa el proyecto en 30 días; si lo objeta, el municipio puede adecuarlo o insistir, y el consejo regional lo aprueba por acuerdo fundado."
+palabras_clave: ["PRC con plan intercomunal", "informe SEREMI", "consejo regional", "acuerdo fundado", "resolución del gobernador", "límite urbano", "SII"]
 relaciones:
   cita:
   - lguc-28-octies

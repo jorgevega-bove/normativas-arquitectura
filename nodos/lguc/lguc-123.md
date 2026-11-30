@@ -8,8 +8,8 @@ vigencia: vigente
 version: LGUC MINVU act. 21-10-2026 (incorpora Ley 21.826, D.O. 24.06.2026)
 pagina_pdf: 104
 modificaciones: []
-resumen: ''
-palabras_clave: []
+resumen: "En propiedades que no cumplen el Plan Regulador y fueron parcialmente siniestradas, el DOM puede autorizar trabajos transitorios de emergencia por 6 meses, prorrogables una vez por otros 6; vencido, el alcalde puede ordenar demolición y desalojo."
+palabras_clave: ["siniestro", "incendio", "propiedad fuera de norma", "obras de emergencia", "trabajos transitorios", "demolición", "desalojo", "6 meses", "DOM"]
 relaciones:
   cita: []
   cita_externa: []

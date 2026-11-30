@@ -17,8 +17,8 @@ hijos:
 - lguc-69
 - lguc-70
 - lguc-71
-resumen: ''
-palabras_clave: []
+resumen: "Subdivisión y urbanización del suelo: artículos 65 a 71."
+palabras_clave: ["subdivisión", "loteo", "urbanización", "cesiones de terreno", "artículo 70", "subdividir predio", "urbanizar"]
 relaciones: {}
 ---
 

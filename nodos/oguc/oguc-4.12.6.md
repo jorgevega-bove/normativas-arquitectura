@@ -8,8 +8,8 @@ vigencia: vigente
 version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '364'
 modificaciones: []
-resumen: ''
-palabras_clave: []
+resumen: "Caballerizas y establos: 2,20 m por 1,30 m por animal, ancho mínimo 5 m (fila simple) u 8 m (doble fila), y salida directa a la calle de 2,50 m de ancho mínimo."
+palabras_clave: ["caballeriza", "establo", "dimensiones", "por animal", "fila doble", "salida a la calle", "2,50 m", "ancho mínimo"]
 relaciones:
   cita: []
   cita_externa: []

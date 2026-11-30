@@ -9,8 +9,8 @@ version: LGUC MINVU act. 21-10-2026 (incorpora Ley 21.826, D.O. 24.06.2026)
 pagina_pdf: 68
 modificaciones:
 - Artículo 5 número 35 letra a) y letra b) de la Ley N°21.807, incorpora frase y reemplaza palabra, respectivamente.
-resumen: ''
-palabras_clave: []
+resumen: "En un plan maestro de regeneración la DOM puede evaluar en un solo expediente permisos como desafectación de copropiedad, fusión, subdivisión y permisos de edificación y urbanización, sin exigir inscripciones previas para los permisos."
+palabras_clave: ["expediente único", "desafectación de copropiedad", "fusión", "subdivisión", "permiso de edificación", "Conservador de Bienes Raíces", "recepción definitiva", "plan maestro"]
 relaciones:
   cita: []
   cita_externa: []

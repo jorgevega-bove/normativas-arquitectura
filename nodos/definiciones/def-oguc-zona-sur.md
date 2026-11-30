@@ -11,8 +11,8 @@ version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '43'
 modificaciones:
 - Modificado por D.S. 94 – D.O. 18.06.08; por D.S. 57 – D.O. 06.04.23, sustituye definición.
-resumen: ''
-palabras_clave: []
+resumen: "Regiones de Ñuble, Biobío, La Araucanía, Los Ríos, Los Lagos, Aysén y Magallanes y la Antártica Chilena."
+palabras_clave: ["zona sur", "Ñuble", "Biobío", "Araucanía", "Los Lagos", "Aysén", "Magallanes", "macrozona"]
 relaciones:
   cita: []
   cita_externa: []

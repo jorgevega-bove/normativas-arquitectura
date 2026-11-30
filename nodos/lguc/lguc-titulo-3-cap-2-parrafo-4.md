@@ -19,8 +19,8 @@ hijos:
 - lguc-139
 - lguc-140
 - lguc-141
-resumen: ''
-palabras_clave: []
+resumen: "Obligaciones del urbanizador: artículos 134 a 141, incluido el 138 bis."
+palabras_clave: ["urbanizador", "obligaciones", "obras de urbanización", "garantía de urbanización", "promesa de venta", "cesión de terrenos", "aguas lluvias"]
 relaciones: {}
 ---
 

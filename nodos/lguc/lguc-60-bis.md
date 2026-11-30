@@ -10,8 +10,8 @@ pagina_pdf: 57
 modificaciones:
 - Artículo 5 número 28 de la Ley N°21.807- D.O. 16.02.26, incorpora artículo 60 bis. Incisos primero y segundo trasladados desde antiguo artículo 60.
 - Inciso agregado en el antiguo artículo 60 por el número 1) del artículo 5° - Ley N°21.202-D.O. 23.01.2020. Artículo 5 número 28 de la Ley N°21.807- D.O. 16.02.26, incorpora artículo 60 bis y traslada inciso desde antiguo artículo 60.
-resumen: ''
-palabras_clave: []
+resumen: "El plan regulador debe señalar inmuebles y zonas de conservación histórica (no se demuelen ni refaccionan sin autorización de la SEREMI) e incluir los humedales urbanos como áreas de protección de valor natural."
+palabras_clave: ["zona de conservación histórica", "ZCH", "inmueble de conservación histórica", "demolición", "humedal urbano", "protección natural", "patrimonio"]
 relaciones:
   cita:
   - lguc-36

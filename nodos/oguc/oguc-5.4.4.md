@@ -8,8 +8,8 @@ vigencia: vigente
 version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '434'
 modificaciones: []
-resumen: ''
-palabras_clave: []
+resumen: "Define las superficies sometidas a la acción del viento (planas, circulares, techos sucesivos), dirección horizontal hasta 45 grados de pendiente y remite a las normas oficiales de hormigón armado."
+palabras_clave: ["viento", "carga de viento", "techos", "superficie expuesta", "cálculo estructural", "shed", "pendiente de techo"]
 relaciones:
   cita: []
   cita_externa: []

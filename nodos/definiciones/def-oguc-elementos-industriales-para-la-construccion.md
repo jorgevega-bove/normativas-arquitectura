@@ -10,8 +10,8 @@ vigencia: vigente
 version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '26'
 modificaciones: []
-resumen: ''
-palabras_clave: []
+resumen: "Piezas prefabricadas para obras, como bloques de hormigón, de cal y arena, de yeso u otros materiales, puertas y ventanas."
+palabras_clave: ["prefabricados", "elementos industrializados", "bloques", "materiales de construcción", "puertas", "ventanas"]
 relaciones:
   cita: []
   cita_externa: []

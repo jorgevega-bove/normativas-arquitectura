@@ -8,8 +8,8 @@ vigencia: vigente
 version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '342'
 modificaciones: []
-resumen: ''
-palabras_clave: []
+resumen: "Talleres y habitaciones de cuidadores de teatros deben tener accesos independientes de los del público."
+palabras_clave: ["teatro", "taller", "cuidador", "acceso independiente", "espectadores"]
 relaciones:
   cita: []
   cita_externa: []

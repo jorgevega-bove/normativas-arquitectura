@@ -20,8 +20,8 @@ modificaciones:
 - Modificado por D.S. 8 – D.O. 06.09.17, reemplaza párrafo décimo cuarto e intercala párrafo décimo quinto.
 - Modificado por D.S. 8 – D.O. 06.09.17, reemplaza vocablo y guarismo.
 - Modificado por D.S. 75 – D.O. 25.06.01; por D.S. 37 – D.O. 21.03.2016, reemplaza artículo.
-resumen: ''
-palabras_clave: []
+resumen: "Instalación, mantención mensual y certificación periódica (cada 1 o 2 años según destino) de ascensores, montacargas y escaleras o rampas mecánicas: normas NCh, registro Ley 20.296, antecedentes de instalación y carpeta de ascensores."
+palabras_clave: ["ascensor", "montacargas", "escalera mecánica", "rampa mecánica", "certificación", "mantención", "NCh 440", "funicular", "Ley 20.296", "carpeta de ascensores", "transporte vertical"]
 relaciones:
   cita: [oguc-4.1.11, oguc-5.1.6, lguc-116, oguc-5.1.4, lguc-20, lguc-21]
   cita_externa: [NCh 440/1, NCh 440/2, NCh 3344/1, NCh 3344/2, NCh 3362, NCh 3365, NCh 3395]

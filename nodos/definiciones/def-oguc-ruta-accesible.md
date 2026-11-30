@@ -11,8 +11,8 @@ version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '38'
 modificaciones:
 - Modificado por D.S. 50 – D.O. 04.03.16; por D.S. 30 – D.O. 15.05.23, reemplaza definición.
-resumen: ''
-palabras_clave: []
+resumen: "Espacio libre y continuo, con dimensiones mínimas de la Ordenanza, para circular en vereda, espacio público o dentro de edificios, sin obstáculos ni gradas, de superficie estable y antideslizante."
+palabras_clave: ["ruta accesible", "accesibilidad universal", "circulación peatonal", "silla de ruedas", "sin barreras", "antideslizante", "vereda"]
 relaciones:
   cita: []
   cita_externa: []

@@ -9,8 +9,8 @@ version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '200'
 modificaciones:
 - Modificado por D.S. 75 – D.O. 25.06.01, agrega nuevo artículo; por D.S. 217 – D.O. 20.02.02, sustituye inciso 2º por nuevos incisos 2º y 3º.
-resumen: ''
-palabras_clave: []
+resumen: "En conjuntos armónicos en varios predios no rigen rasantes ni distanciamientos entre predios del proyecto y se puede redistribuir la capacidad de edificación; modificar exige aceptación de los demás propietarios."
+palabras_clave: ["conjunto armónico", "redistribuir constructibilidad", "rasantes", "distanciamientos", "varios predios", "modificación de proyecto", "propietarios", "capacidad máxima de edificación"]
 relaciones:
   cita: [oguc-2.6.9]
   cita_externa: []

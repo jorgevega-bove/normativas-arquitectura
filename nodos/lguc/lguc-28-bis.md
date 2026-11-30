@@ -9,8 +9,8 @@ version: LGUC MINVU act. 21-10-2026 (incorpora Ley 21.826, D.O. 24.06.2026)
 pagina_pdf: 29
 modificaciones:
 - Artículo agregado por el número 2) del Artículo 1°. - de la Ley N°20.791 – D.O. 29.10.14.
-resumen: ''
-palabras_clave: []
+resumen: "Los planos de detalle fijan trazados y anchos de espacios de utilidad pública de los planes reguladores sin modificarlos. Los elabora el municipio o la SEREMI, con informe en 15 días hábiles, y los aprueba el concejo o el consejo regional."
+palabras_clave: ["plano de detalle", "trazado vial", "ancho de calles", "utilidad pública", "declaratoria", "concejo municipal", "consejo regional"]
 relaciones:
   cita: []
   cita_externa: []

@@ -8,8 +8,8 @@ vigencia: vigente
 version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '437'
 modificaciones: []
-resumen: ''
-palabras_clave: []
+resumen: "Las normas se aplican de modo que estimulen el uso de materiales y elementos industriales de mejores características técnicas y económicas."
+palabras_clave: ["materiales de construcción", "innovación", "elementos industriales", "normas técnicas", "calidad"]
 relaciones:
   cita: []
   cita_externa: []

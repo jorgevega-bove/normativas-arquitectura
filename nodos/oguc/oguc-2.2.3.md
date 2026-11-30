@@ -9,8 +9,8 @@ version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '142'
 modificaciones:
 - Modificado por D.S. 75 – D.O. 25.06.01; por D.S. 10 – D.O. 17.12.20, reemplaza artículo (vigente desde el 05.05.2025).
-resumen: ''
-palabras_clave: []
+resumen: "Construir, reparar, ampliar o demoler edificios no obliga por sí solo a urbanizar el espacio público, salvo reponer daños y ejecutar las obras sanitarias y energéticas que el proyecto requiera."
+palabras_clave: ["obras de urbanización", "reposición de pavimentos", "infraestructura sanitaria", "infraestructura energética", "permiso de edificación", "espacio público", "daños a la vereda", "ampliación"]
 relaciones:
   cita: []
   cita_externa: []

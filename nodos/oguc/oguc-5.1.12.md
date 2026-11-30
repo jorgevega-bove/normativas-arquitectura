@@ -10,8 +10,8 @@ pagina_pdf: '406'
 modificaciones:
 - Modificado por D.S. 75 – D.O. 25.06.01, sustituye artículo.
 - Modificado por D.S. 177 – D.O. 25.01.03, agrega inciso 2º; por número 9. del D.S. 1 – D.O. 12.12.13, agrega texto; D.S. 1 de 2013, derogado por D.S. 33 – D.O. 08.04.14.
-resumen: ''
-palabras_clave: []
+resumen: "Para el coeficiente de constructibilidad se separa la superficie edificada sobre el terreno natural de la subterránea, que no cuenta, salvo unidades residenciales en subterráneo, cuya superficie útil sí cuenta."
+palabras_clave: ["coeficiente de constructibilidad", "subterráneo", "superficie edificada", "piso subterráneo", "departamento en subterráneo", "constructibilidad", "cálculo"]
 relaciones:
   cita: []
   cita_externa: []

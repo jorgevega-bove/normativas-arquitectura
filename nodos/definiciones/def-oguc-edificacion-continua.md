@@ -11,8 +11,8 @@ version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '24'
 modificaciones:
 - Modificado por D.S. 112 – D.O. 05.01.93, sustituye definición.
-resumen: ''
-palabras_clave: []
+resumen: "La emplazada desde los deslindes laterales opuestos o concurrentes de un predio, ocupando todo su frente, en el mismo plano de fachada de la edificación colindante y con la altura del IPT."
+palabras_clave: ["edificación continua", "construcción continua", "adosamiento", "deslindes laterales", "plano de fachada", "altura"]
 relaciones:
   cita: []
   cita_externa: []

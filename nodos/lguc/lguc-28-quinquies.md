@@ -11,8 +11,8 @@ modificaciones:
 - Artículo 5 número 7 de la Ley N°21.807 – D.O. 16.02.26, reemplaza expresión.
 - Artículo 5 número 7 de la Ley N°21.807 – D.O. 16.02.26, reemplaza expresión.
 - Artículo agregado por el número 3. del Artículo primero de la Ley N°21.078 – D.O. 15.02.18.
-resumen: ''
-palabras_clave: []
+resumen: "Donde no hay plan comunal ni seccional rige un régimen supletorio: altura máxima el promedio de la manzana (tope 10 pisos; 2 sin edificación, 4 en vivienda de interés público), densidad promedio, respeto del entorno y trama vial."
+palabras_clave: ["sin plan regulador", "normas supletorias", "altura máxima", "densidad", "territorio no planificado", "zona sin PRC", "nulidad del plan regulador", "límite urbano"]
 relaciones:
   cita: []
   cita_externa: []

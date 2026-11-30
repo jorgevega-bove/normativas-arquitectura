@@ -9,8 +9,8 @@ version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '535'
 modificaciones:
 - Modificado por D.S. 10 – D.O. 23.02.26, reemplaza frase.
-resumen: ''
-palabras_clave: []
+resumen: "Las reparaciones de edificaciones dañadas por catástrofe no cubiertas por el artículo anterior se tramitan con permiso de reparación o con declaración jurada de inicio de obra."
+palabras_clave: ["reparación", "catástrofe", "terremoto", "declaración jurada", "permiso de reparación", "daños", "zona afectada"]
 relaciones:
   cita: [oguc-5.1.4]
   cita_externa: []

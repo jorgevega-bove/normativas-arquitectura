@@ -8,8 +8,8 @@ vigencia: vigente
 version: LGUC MINVU act. 21-10-2026 (incorpora Ley 21.826, D.O. 24.06.2026)
 pagina_pdf: 119
 modificaciones: []
-resumen: ''
-palabras_clave: []
+resumen: "Dentro del plazo de demolición el propietario puede pedir reposición de la resolución y una nueva revisión del DOM, a su costa, asesorado por ingeniero o arquitecto designado por él."
+palabras_clave: ["reposición", "recurso contra demolición", "nueva revisión", "arquitecto del propietario", "plazo de demolición"]
 relaciones:
   cita: []
   cita_externa: []

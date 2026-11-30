@@ -7,8 +7,8 @@ padre: ppda-concepcion-cap-3-sec-1
 vigencia: vigente
 version: BCN, versión única 17-DIC-2019
 modificaciones: []
-resumen: ''
-palabras_clave: []
+resumen: "La SEREMI de Medio Ambiente, municipios y SERNAC publican mensualmente en sus sitios web los establecimientos con stock de leña seca NCh2907, según el registro de comerciantes."
+palabras_clave: ["leña seca", "registro de leñeros", "SERNAC", "información a la comunidad", "stock de leña"]
 relaciones:
   cita: []
   cita_externa:

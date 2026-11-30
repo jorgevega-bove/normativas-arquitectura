@@ -8,8 +8,8 @@ vigencia: vigente
 version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '570'
 modificaciones: []
-resumen: ''
-palabras_clave: []
+resumen: "Transitorio del D.S. 30/2023: la exigencia de servicios higiénicos del numeral 10 del art. 2.2.8 rige 24 meses después de su publicación."
+palabras_clave: ["servicios higiénicos", "baños", "art. 2.2.8", "24 meses", "DS 30 2023", "transitorio"]
 relaciones:
   cita: [oguc-2.2.8]
   cita_externa: []

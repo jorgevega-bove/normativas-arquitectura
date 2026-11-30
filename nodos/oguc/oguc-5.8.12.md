@@ -9,8 +9,8 @@ version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: 466-467
 modificaciones:
 - Modificado por D.S. 75 - D.O. 25.06.01, agrega artículo.
-resumen: ''
-palabras_clave: []
+resumen: "El constructor responde de que la demolición no dañe personas ni propiedades vecinas: cierros, apuntalamiento y otras obras provisorias. Los escombros van a lugares autorizados; el incumplimiento lo sanciona el Juzgado de Policía Local."
+palabras_clave: ["demolición", "constructor", "apuntalamiento", "escombros", "botadero", "vecinos", "Juzgado de Policía Local", "alzaprimas"]
 relaciones:
   cita: []
   cita_externa: []

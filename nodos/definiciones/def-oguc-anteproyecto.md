@@ -11,8 +11,8 @@ version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '18'
 modificaciones:
 - Modificado por D.S.142 – D.O. 08.10.03, agrega definición.
-resumen: ''
-palabras_clave: []
+resumen: "Presentación previa de un loteo, edificación o urbanización con los aspectos esenciales de las normas urbanísticas; una vez aprobado congela las condiciones urbanísticas durante el plazo de la OGUC."
+palabras_clave: ["anteproyecto", "aprobación de anteproyecto", "congelar normas", "vigencia de normas", "DOM", "permiso", "loteo"]
 relaciones:
   cita: []
   cita_externa: []

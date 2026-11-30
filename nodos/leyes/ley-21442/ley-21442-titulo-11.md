@@ -6,8 +6,8 @@ titulo: "TÍTULO XI DE LA MODIFICACIÓN, AMPLIACIÓN, SUBDIVISIÓN, FUSIÓN Y DE
 padre: ley-21442-articulo-primero
 vigencia: vigente
 version: "BCN versión consolidada al 2026-09-23 (descargada 2026-11-30)"
-resumen: ""
-palabras_clave: []
+resumen: "Modificación, ampliación, subdivisión, fusión y demolición de la copropiedad: solicitudes ante la DOM, cambio de destino, demolición y subdivisión."
+palabras_clave: ["modificar condominio", "ampliación", "subdivisión", "fusión", "demolición", "cambio de destino", "DOM"]
 relaciones:
   cita: []
   cita_externa: []

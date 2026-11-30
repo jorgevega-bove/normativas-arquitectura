@@ -10,8 +10,8 @@ pagina_pdf: 148
 origen: DFL 458 de 1975, artículos transitorios originales
 articulo_origen: Artículo 9
 modificaciones: []
-resumen: ''
-palabras_clave: []
+resumen: "Las tasas y porcentajes de los artículos 130 y 131 se mantienen mientras no los modifique el nuevo texto de la Ley de Rentas Municipales."
+palabras_clave: ["transitorio", "derechos municipales", "artículo 130", "artículo 131", "tasas", "rentas municipales"]
 relaciones:
   cita: []
   cita_externa: []

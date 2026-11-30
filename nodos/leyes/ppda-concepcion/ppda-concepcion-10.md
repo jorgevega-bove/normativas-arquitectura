@@ -7,8 +7,8 @@ padre: ppda-concepcion-cap-3-sec-1
 vigencia: vigente
 version: BCN, versión única 17-DIC-2019
 modificaciones: []
-resumen: ''
-palabras_clave: []
+resumen: "La SEREMI de Economía, con CORFO y SERCOTEC, solicita anualmente recursos desde los seis meses de vigencia para programas que promuevan combustibles sólidos de madera distintos a leña."
+palabras_clave: ["pellet", "combustibles derivados de la madera", "fomento", "CORFO", "SERCOTEC", "FNDR"]
 relaciones:
   cita: []
   cita_externa: []

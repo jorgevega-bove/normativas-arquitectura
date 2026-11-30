@@ -8,8 +8,8 @@ vigencia: vigente
 version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '379'
 modificaciones: []
-resumen: ''
-palabras_clave: []
+resumen: "Locales de trabajo con puertas de salida que abran hacia el exterior en número suficiente; industrias de más de dos pisos con escaleras que limiten el recorrido a 40 m."
+palabras_clave: ["evacuación", "puertas de salida", "industria", "escaleras", "40 m", "más de dos pisos", "lugar de trabajo"]
 relaciones:
   cita: []
   cita_externa: []

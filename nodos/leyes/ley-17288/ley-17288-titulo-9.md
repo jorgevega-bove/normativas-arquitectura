@@ -6,8 +6,8 @@ titulo: "TITULO IX Del Registro e Inscripciones"
 padre: ley-17288
 vigencia: vigente
 version: "BCN versión consolidada al 2026-10-17 (descargada 2026-11-30)"
-resumen: ""
-palabras_clave: []
+resumen: "Regula el registro e inscripción de museos y sus catálogos (art. 37)."
+palabras_clave: ["registro de museos", "catálogo", "inscripción", "museos"]
 relaciones:
   cita: []
   cita_externa: []

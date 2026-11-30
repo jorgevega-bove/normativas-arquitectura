@@ -8,8 +8,8 @@ vigencia: vigente
 version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '359'
 modificaciones: []
-resumen: ''
-palabras_clave: []
+resumen: "Centros comerciales cerrados con carga de ocupación superior a 1.000 personas requieren sistema automático de extinción de incendio y sistema de altavoces operable por bomberos."
+palabras_clave: ["extinción automática", "rociadores", "sprinklers", "altavoces", "megafonía", "mall", "1.000 personas", "bomberos"]
 relaciones:
   cita: []
   cita_externa: []

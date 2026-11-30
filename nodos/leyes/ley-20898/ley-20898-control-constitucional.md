@@ -6,8 +6,8 @@ titulo: Control preventivo de constitucionalidad (Tribunal Constitucional)
 padre: ley-20898
 vigencia: vigente
 version: BCN, versión vigente 01-MAR-2025 (última modificación Ley 21.725)
-resumen: ''
-palabras_clave: []
+resumen: "Certificado del Tribunal Constitucional (21-01-2016): no se pronuncia sobre los arts. 2, 3, 7, 8 y 10 del proyecto por no ser materias de ley orgánica constitucional."
+palabras_clave: ["Tribunal Constitucional", "control preventivo", "ley orgánica constitucional", "tramitación", "ley del mono"]
 relaciones:
   cita:
   - ley-20898-2

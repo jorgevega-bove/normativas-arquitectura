@@ -9,8 +9,8 @@ version: LGUC MINVU act. 21-10-2026 (incorpora Ley 21.826, D.O. 24.06.2026)
 pagina_pdf: 23
 modificaciones:
 - Artículo sustituido por el que aparece en el texto, por el número 8) del artículo único de la Ley Nº 19.472 - D.O. 16.09.96.
-resumen: ''
-palabras_clave: []
+resumen: "Las infracciones a la ley, OGUC e IPT las conoce el Juez de Policía Local; para personas jurídicas rige el art. 28 de la Ley 18.287 y, si se disuelven, se sigue contra sus representantes legales."
+palabras_clave: ["Juzgado de Policía Local", "competencia", "infracciones", "persona jurídica", "sanciones", "representante legal"]
 relaciones:
   cita: []
   cita_externa:

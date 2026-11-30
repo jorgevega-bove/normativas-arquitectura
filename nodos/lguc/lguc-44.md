@@ -9,8 +9,8 @@ version: LGUC MINVU act. 21-10-2026 (incorpora Ley 21.826, D.O. 24.06.2026)
 pagina_pdf: 47
 modificaciones:
 - Artículo modificado como aparece en el texto, por el número 5) del artículo único de la Ley Nº 18.738 - D.O. 14.09.88. Artículo 5 número 22 de la Ley N°21.807 – D. O. 16.02.26, suprime expresión.
-resumen: ''
-palabras_clave: []
+resumen: "El estudio, aprobación, revisión y modificación del Plan Regulador Comunal siguen esta ley y las normas del MINVU para confeccionar planes según la población y el rango regional de las comunas."
+palabras_clave: ["plan regulador comunal", "revisión", "modificación", "normas de confección", "población", "MINVU"]
 relaciones:
   cita: []
   cita_externa: []

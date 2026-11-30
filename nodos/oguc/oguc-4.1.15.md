@@ -9,8 +9,8 @@ version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '280'
 modificaciones:
 - Modificado por D.S. 157 – D.O. 17.10.02; por D.S. 183 – D.O. 22.03.05, reemplaza artículo.
-resumen: ''
-palabras_clave: []
+resumen: "Conjuntos de viviendas unifamiliares en extensión de hasta 3 pisos: 4 m entre fachadas con vano habitable, 2 m entre vano habitable y fachada ciega o cierro, 2 m entre vanos no habitables."
+palabras_clave: ["distanciamiento", "viviendas unifamiliares", "conjunto en extensión", "copropiedad", "condominio", "vanos", "fachadas", "casas"]
 relaciones:
   cita: []
   cita_externa: []

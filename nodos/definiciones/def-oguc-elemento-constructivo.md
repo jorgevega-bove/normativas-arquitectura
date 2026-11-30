@@ -11,8 +11,8 @@ version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '25'
 modificaciones:
 - Modificado por D.S. 87 – D.O. 09.09.04, agrega definición.
-resumen: ''
-palabras_clave: []
+resumen: "Conjunto de materiales dimensionados que cumplen una función definida, como muros, tabiques, ventanas, puertas o techumbres."
+palabras_clave: ["elemento constructivo", "muro", "tabique", "ventana", "puerta", "techumbre", "componente"]
 relaciones:
   cita: []
   cita_externa: []

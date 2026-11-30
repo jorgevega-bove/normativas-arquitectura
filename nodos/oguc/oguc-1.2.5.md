@@ -9,8 +9,8 @@ version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: 47-48
 modificaciones:
 - Modificado por D.S. 75 – D.O. 25.06.01, sustituye artículo.
-resumen: ''
-palabras_clave: []
+resumen: "Los revisores independientes responden subsidiariamente con el proyectista si su informe favorable acompaña la solicitud. No pueden actuar donde tengan otro rol (salvo vivienda única) y en recepciones informan la conformidad con el proyecto."
+palabras_clave: ["revisor independiente", "responsabilidad subsidiaria", "incompatibilidad", "edificio de uso público", "recepción final", "informe favorable", "RI"]
 relaciones:
   cita: [lguc-116-bis-a, oguc-3.1.9, oguc-5.1.17, oguc-1.2.9]
   cita_externa: []

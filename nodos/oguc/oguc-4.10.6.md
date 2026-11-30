@@ -8,8 +8,8 @@ vigencia: vigente
 version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '358'
 modificaciones: []
-resumen: ''
-palabras_clave: []
+resumen: "Vías de evacuación de centros comerciales cerrados: ancho libre mínimo 1,80 m; pasillo con locales a un costado, 2 m; con locales a ambos costados, 4 m."
+palabras_clave: ["centro comercial cerrado", "mall", "ancho de pasillo", "1,80 m", "2 m", "4 m", "galería", "vía de evacuación"]
 relaciones:
   cita: []
   cita_externa: []

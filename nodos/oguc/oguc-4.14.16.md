@@ -8,8 +8,8 @@ vigencia: vigente
 version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '380'
 modificaciones: []
-resumen: ''
-palabras_clave: []
+resumen: "Las normas del Capítulo rigen sin perjuicio de las leyes de higiene y seguridad del trabajo, el Código Sanitario y normas de organismos competentes (SEC, Defensa u otros)."
+palabras_clave: ["Código Sanitario", "SEC", "higiene del trabajo", "Ministerio de Defensa", "normas especiales", "industria", "seguridad laboral"]
 relaciones:
   cita: []
   cita_externa: []

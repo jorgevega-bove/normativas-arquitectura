@@ -9,8 +9,8 @@ version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: 80-81
 modificaciones:
 - Modificado por D.S. 29 – D.O. 14.02.26, agrega nuevo artículo 2.1.3. bis.
-resumen: ''
-palabras_clave: []
+resumen: "Los nuevos planes reguladores, sus actualizaciones y planes seccionales residenciales deben incluir normas, condiciones o incentivos para viviendas de interés público, evitando la segregación urbana, con participación ciudadana y cuota mínima."
+palabras_clave: ["vivienda de interés público", "integración social", "segregación urbana", "cuota de vivienda", "incentivos normativos", "plan regulador", "déficit habitacional", "participación ciudadana"]
 relaciones:
   cita: []
   cita_externa: []

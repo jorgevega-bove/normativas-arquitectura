@@ -8,8 +8,8 @@ vigencia: vigente
 version: LGUC MINVU act. 21-10-2026 (incorpora Ley 21.826, D.O. 24.06.2026)
 pagina_pdf: 15
 modificaciones: []
-resumen: ''
-palabras_clave: []
+resumen: "Cada municipalidad debe tener Director de Obras, profesional con título universitario e inscrito en el colegio profesional. En comunas de más de 40.000 hab. debe ser arquitecto o ingeniero civil; si falta, se contrata a un particular."
+palabras_clave: ["DOM", "director de obras", "municipalidad", "requisitos", "arquitecto", "ingeniero civil", "constructor civil", "40.000 habitantes"]
 relaciones:
   cita: []
   cita_externa: []

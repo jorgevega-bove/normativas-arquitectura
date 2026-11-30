@@ -8,8 +8,8 @@ vigencia: vigente
 version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '378'
 modificaciones: []
-resumen: ''
-palabras_clave: []
+resumen: "Puede exigirse un estudio de impacto ambiental previo (por envergadura, desechos, volumen almacenado o tránsito de vehículos); si hay impacto, el establecimiento va a zonas de actividades molestas, insalubres o peligrosas."
+palabras_clave: ["estudio de impacto ambiental", "industria", "impacto vial", "desechos", "actividades molestas", "Seremi Minvu", "SEC", "emplazamiento", "bodega"]
 relaciones:
   cita: []
   cita_externa: []

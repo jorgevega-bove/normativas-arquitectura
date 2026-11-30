@@ -11,8 +11,8 @@ version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '19'
 modificaciones:
 - Modificado por D.S. 75 – D.O. 25.06.01; por D.S. 68 – D.O. 31.12.09, reemplaza vocablo.
-resumen: ''
-palabras_clave: []
+resumen: "Superficie del territorio dentro del límite urbano, destinada al desarrollo de los centros poblados y sus actividades existentes y proyectadas por el instrumento de planificación territorial."
+palabras_clave: ["área urbana", "límite urbano", "zona urbana", "centro poblado", "instrumento de planificación territorial"]
 relaciones:
   cita: []
   cita_externa: []

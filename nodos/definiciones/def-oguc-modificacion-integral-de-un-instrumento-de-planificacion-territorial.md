@@ -11,8 +11,8 @@ version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '30'
 modificaciones:
 - Modificado por D.S. 29 – D.O. 14.02.26, agrega definición.
-resumen: ''
-palabras_clave: []
+resumen: "Reemplazo del IPT que deroga el anteriormente vigente."
+palabras_clave: ["modificación integral", "nuevo plan regulador", "reemplazo de IPT", "derogación de plan", "actualización PRC"]
 relaciones:
   cita: []
   cita_externa: []

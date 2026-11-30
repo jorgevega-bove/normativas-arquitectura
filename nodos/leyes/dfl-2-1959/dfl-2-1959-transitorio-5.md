@@ -6,8 +6,8 @@ titulo: "Artículo 5 transitorio"
 padre: dfl-2-1959-transitorios
 vigencia: vigente
 version: "BCN versión consolidada al 2020-02-24 (descargada 2026-11-30)"
-resumen: ""
-palabras_clave: []
+resumen: "Hasta que rija la nueva planta, las instituciones siguen pagando a sus empleados y ponen recursos a disposición de la Corporación; el personal de la ex Corporación de Inversiones se paga con el aporte del DFL 200."
+palabras_clave: ["remuneraciones", "planta", "financiamiento personal", "Superintendencia de Seguridad Social", "transitorio"]
 relaciones:
   cita: [dfl-2-1959-48, dfl-2-1959-5]
   cita_externa: ["DFL 200, art. 6"]

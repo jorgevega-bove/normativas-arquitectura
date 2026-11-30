@@ -6,8 +6,8 @@ titulo: "Artículo 1° transitorio"
 padre: ley-20958-transitorios
 vigencia: vigente
 version: "BCN versión consolidada al 2020-11-12 (descargada 2026-11-30)"
-resumen: ""
-palabras_clave: []
+resumen: "Los aportes al espacio público son exigibles 18 meses después de publicado el reglamento del art. 171 LGUC y las mitigaciones directas a los 30 meses; mientras tanto rigen los estudios de impacto sobre transporte urbano anteriores."
+palabras_clave: ["vigencia", "18 meses", "30 meses", "reglamento IMIV", "aportes", "mitigaciones", "EISTU", "gradualidad"]
 relaciones:
   cita: [oguc-2.4.3]
   cita_externa: ["Decreto 83"]

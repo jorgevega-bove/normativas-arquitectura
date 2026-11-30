@@ -11,8 +11,8 @@ version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '21'
 modificaciones:
 - Modificado por D.S. 75 – D.O. 25.06.01; por D.S. 217 – D.O. 20.02.02; por D.S. 115 – D.O. 03.08.02, sustituye definición.
-resumen: ''
-palabras_clave: []
+resumen: "Relación del número máximo de personas por metro cuadrado, usada entre otros para calcular los sistemas de evacuación según el destino del edificio o de sus sectores."
+palabras_clave: ["carga de ocupación", "aforo", "personas por m2", "evacuación", "salidas de emergencia", "destino"]
 relaciones:
   cita: []
   cita_externa: []

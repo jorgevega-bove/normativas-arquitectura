@@ -7,8 +7,8 @@ padre: ppda-concepcion-cap-9
 vigencia: vigente
 version: BCN, versión única 17-DIC-2019
 modificaciones: []
-resumen: ''
-palabras_clave: []
+resumen: "Medio Ambiente, SEREMI de Vivienda y municipios solicitarán recursos para estudios de áreas verdes existentes (consolidadas, eriazos, cobertura vegetal, especies) y el diseño de una red eficaz para ventilación y recreación."
+palabras_clave: ["estudio de áreas verdes", "sitios eriazos", "cobertura vegetal", "arborización", "ventilación", "red de áreas verdes"]
 relaciones:
   cita: []
   cita_externa: []

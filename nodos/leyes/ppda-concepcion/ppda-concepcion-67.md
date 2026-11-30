@@ -7,8 +7,8 @@ padre: ppda-concepcion-cap-6
 vigencia: vigente
 version: BCN, versión única 17-DIC-2019
 modificaciones: []
-resumen: ''
-palabras_clave: []
+resumen: "En 5 años el Ministerio de Transportes debe incorporar exigencias para reducir 60% el MP y 20% el NOx del transporte público de la zona, con incentivos a flotas limpias y postratamiento."
+palabras_clave: ["transporte público", "reducción de emisiones", "MP 60%", "NOx 20%", "Ministerio de Transportes", "flota limpia"]
 relaciones:
   cita: []
   cita_externa: []

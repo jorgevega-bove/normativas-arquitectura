@@ -11,8 +11,8 @@ version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '24'
 modificaciones:
 - Modificado por D.S. 50 – D.O. 04.03.16, agrega definición.
-resumen: ''
-palabras_clave: []
+resumen: "Actividad de concebir o proyectar desde el origen entornos, procesos, bienes, productos, servicios y herramientas para que puedan ser usados por todas las personas o en su mayor extensión posible."
+palabras_clave: ["diseño universal", "accesibilidad universal", "discapacidad", "movilidad reducida", "inclusión", "DUA"]
 relaciones:
   cita: []
   cita_externa: []

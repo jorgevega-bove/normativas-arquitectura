@@ -9,8 +9,8 @@ version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '482'
 modificaciones:
 - Modificado por D.S. 10 – D.O. 28.11.18, reemplaza artículo.
-resumen: ''
-palabras_clave: []
+resumen: "Las edificaciones que deben tener proyecto de telecomunicaciones según el reglamento del art. 7 quáter de la Ley 18.168 cumplirán las especificaciones técnicas de ese reglamento."
+palabras_clave: ["telecomunicaciones", "ITC", "infraestructura común", "Ley 18.168", "proyecto de telecomunicaciones", "cableado", "edificio"]
 relaciones:
   cita: [ley-18168-7-quater]
   cita_externa: []

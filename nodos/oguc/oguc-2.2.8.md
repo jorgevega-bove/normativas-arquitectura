@@ -14,8 +14,8 @@ modificaciones:
 - Modificado por D.S. 30 – D.O. 15.05.23, sustituye frase.
 - Modificado por D.S. 40 - D.O. 20.06.95; por D.S. 75 - D.O. 25.06.01; por D.S. 259 - D.O. 16.03.04.
 - Modificado por D.S. 50 - D.O. 04.03.16, reemplaza artículo.
-resumen: ''
-palabras_clave: []
+resumen: "Accesibilidad universal en espacios públicos nuevos o remodelados: ruta accesible (veredas mín. 1,20 m; plazas 2,00 m), rampas, huella podotáctil, mobiliario, baños en parques de 2 há o más y 1% de estacionamientos para discapacitados."
+palabras_clave: ["accesibilidad universal", "ruta accesible", "vereda", "rampa", "huella podotáctil", "espacio público", "discapacidad", "mobiliario urbano", "plaza", "parque", "estacionamiento discapacitados", "paso peatonal"]
 relaciones:
   cita: [oguc-4.1.7, oguc-2.1.31]
   cita_externa: []

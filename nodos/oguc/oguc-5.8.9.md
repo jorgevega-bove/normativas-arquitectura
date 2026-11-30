@@ -8,8 +8,8 @@ vigencia: vigente
 version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '465'
 modificaciones: []
-resumen: ''
-palabras_clave: []
+resumen: "El andamio debe mantenerse estable y en buen estado durante toda la obra, sin causar molestias o perjuicios a transeúntes ni a propiedades vecinas."
+palabras_clave: ["andamio", "mantención", "estabilidad", "transeúntes", "vecinos", "obra"]
 relaciones:
   cita: []
   cita_externa: []

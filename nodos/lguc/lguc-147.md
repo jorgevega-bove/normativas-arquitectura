@@ -8,8 +8,8 @@ vigencia: vigente
 version: LGUC MINVU act. 21-10-2026 (incorpora Ley 21.826, D.O. 24.06.2026)
 pagina_pdf: 118
 modificaciones: []
-resumen: ''
-palabras_clave: []
+resumen: "El incumplimiento de lo resuelto por el DOM se sanciona según arts. 20 y 21; el juez fija un último plazo para regularizar y luego ordena la clausura de la obra, alzable solo para subsanar las observaciones."
+palabras_clave: ["clausura de obra", "incumplimiento resolución DOM", "último plazo", "multa", "paralización", "regularizar infracción"]
 relaciones:
   cita:
   - lguc-20

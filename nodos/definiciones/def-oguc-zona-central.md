@@ -11,8 +11,8 @@ version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '42'
 modificaciones:
 - Modificado por D.S. 57 – D.O. 06.04.23; por D.S. 57 – D.O. 06.04.23, sustituye definición
-resumen: ''
-palabras_clave: []
+resumen: "Regiones de Valparaíso, Metropolitana de Santiago, del Libertador General Bernardo O'Higgins y del Maule."
+palabras_clave: ["zona central", "zonas climáticas", "Valparaíso", "Región Metropolitana", "O'Higgins", "Maule", "macrozona"]
 relaciones:
   cita: []
   cita_externa: []

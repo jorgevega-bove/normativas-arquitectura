@@ -11,8 +11,8 @@ version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '43'
 modificaciones:
 - Modificado por D.S. 75 – D.O. 25.06.01, agrega definición.
-resumen: ''
-palabras_clave: []
+resumen: "Vía vertical de evacuación protegida del fuego que permite desde cualquier nivel hasta la salida evacuar sin ser afectado por fuego, humo o gases."
+palabras_clave: ["ZVS", "escalera de emergencia", "escalera presurizada", "evacuación vertical", "zona segura", "humo", "incendio"]
 relaciones:
   cita: []
   cita_externa: []

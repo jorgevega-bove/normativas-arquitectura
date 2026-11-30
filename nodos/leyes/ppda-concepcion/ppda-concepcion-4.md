@@ -7,8 +7,8 @@ padre: ppda-concepcion-cap-3-sec-1
 vigencia: vigente
 version: BCN, versión única 17-DIC-2019
 modificaciones: []
-resumen: ''
-palabras_clave: []
+resumen: "Toda la leña comercializada en la zona del Plan debe cumplir la NCh2907 (leña seca) y su humedad se verifica según NCh2965; fiscaliza la SMA. Prevalece la norma de leña como combustible si es más exigente."
+palabras_clave: ["leña seca", "NCh2907", "NCh2965", "humedad", "comercio de leña", "zona saturada", "SMA"]
 relaciones:
   cita: []
   cita_externa:

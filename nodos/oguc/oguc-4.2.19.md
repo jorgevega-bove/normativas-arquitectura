@@ -9,8 +9,8 @@ version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '292'
 modificaciones:
 - Modificado por D.S. 75 – D.O. 25.06.01, agrega artículo.
-resumen: ''
-palabras_clave: []
+resumen: "Los pasillos o galerías de evacuación no pueden tener obstáculos en el ancho requerido, salvo elementos de seguridad en las paredes que reduzcan hasta 0,15 m."
+palabras_clave: ["obstáculos", "pasillo", "extintor", "gabinete", "ancho libre", "vía de evacuación"]
 relaciones:
   cita: []
   cita_externa: []

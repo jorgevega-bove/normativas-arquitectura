@@ -11,8 +11,8 @@ version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '39'
 modificaciones:
 - Modificado por D.S. 75 – D.O. 25.06.01, agrega definición.
-resumen: ''
-palabras_clave: []
+resumen: "Superficie edificada de uso común, calculada hasta el eje de los muros o la línea que la separa de la superficie útil."
+palabras_clave: ["superficie común", "áreas comunes", "bienes comunes", "copropiedad", "cálculo de superficie", "eje de muros"]
 relaciones:
   cita: []
   cita_externa: []

@@ -8,8 +8,8 @@ vigencia: vigente
 version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '362'
 modificaciones: []
-resumen: ''
-palabras_clave: []
+resumen: "Los lugares de lavado de vehículos deben tener instalaciones adecuadas de agua potable, desagüe y luz."
+palabras_clave: ["lavado de vehículos", "autolavado", "agua potable", "desagüe", "instalaciones", "lavacar"]
 relaciones:
   cita: []
   cita_externa: []

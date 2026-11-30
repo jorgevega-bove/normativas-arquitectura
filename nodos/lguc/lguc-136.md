@@ -8,8 +8,8 @@ vigencia: vigente
 version: LGUC MINVU act. 21-10-2026 (incorpora Ley 21.826, D.O. 24.06.2026)
 pagina_pdf: 109
 modificaciones: []
-resumen: ''
-palabras_clave: []
+resumen: "Mientras no estén ejecutadas las obras de urbanización no se puede enajenar ni prometer en venta lotes ni constituir comunidades; el DOM puede autorizar con garantía del art. 129, y el CBR exige certificado de urbanización."
+palabras_clave: ["venta de lotes", "loteo irregular", "urbanización pendiente", "promesa de venta", "certificado de urbanización", "garantía", "conservador de bienes raíces", "parcelaciones"]
 relaciones:
   cita:
   - lguc-129

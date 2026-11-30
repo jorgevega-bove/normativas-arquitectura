@@ -7,8 +7,8 @@ padre: ppda-concepcion-cap-4-sec-6-2
 vigencia: vigente
 version: BCN, versión única 17-DIC-2019
 modificaciones: []
-resumen: ''
-palabras_clave: []
+resumen: "El establecimiento existente que use compensación para cumplir su reducción debe incluir una propuesta de Programa de Compensación de Emisiones en su programa de reducción."
+palabras_clave: ["programa de compensación", "establecimiento existente", "reducción de emisiones", "PCE"]
 relaciones:
   cita: []
   cita_externa: []

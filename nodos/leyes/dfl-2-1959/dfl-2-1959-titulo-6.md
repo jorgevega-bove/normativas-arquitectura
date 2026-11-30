@@ -6,8 +6,8 @@ titulo: "TITULO VI De las viviendas campesinas"
 padre: dfl-2-1959
 vigencia: vigente
 version: "BCN versión consolidada al 2020-02-24 (descargada 2026-11-30)"
-resumen: ""
-palabras_clave: []
+resumen: "Título sobre viviendas campesinas: artículos 58 a 67, incluida la participación de las Juntas Provinciales de la Habitación Campesina, préstamos y conjuntos rurales."
+palabras_clave: ["vivienda campesina", "vivienda rural", "predio agrícola", "Junta Provincial de la Habitación Campesina", "trabajadores agrícolas"]
 relaciones:
   cita: []
   cita_externa: []

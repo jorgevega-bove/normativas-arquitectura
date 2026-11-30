@@ -11,8 +11,8 @@ version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '32'
 modificaciones:
 - Modificado por D.S. 173 – D.O. 12.03.97; por D.S. 75 – D.O. 25.06.01; por D.S. 259 – D.O. 16.03.04, sustituye definición.
-resumen: ''
-palabras_clave: []
+resumen: "Disposiciones técnicas de la LGUC, la OGUC y el plan regulador sobre subdivisión, loteo, urbanización o edificación: usos de suelo, constructibilidad, ocupación, alturas, adosamientos, rasantes, antejardines, ochavos."
+palabras_clave: ["normas urbanísticas", "coeficiente de constructibilidad", "ocupación de suelo", "altura máxima", "antejardín", "rasante", "adosamiento", "densidad"]
 relaciones:
   cita: []
   cita_externa: []

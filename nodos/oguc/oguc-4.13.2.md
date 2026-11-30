@@ -8,8 +8,8 @@ vigencia: vigente
 version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '367'
 modificaciones: []
-resumen: ''
-palabras_clave: []
+resumen: "Para el permiso de edificación de un terminal de locomoción colectiva se requiere certificado de informaciones previas (compatibilidad de uso de suelo) e informe previo favorable del Ministerio de Transportes."
+palabras_clave: ["permiso de edificación", "terminal de buses", "certificado de informaciones previas", "Ministerio de Transportes", "MTT", "uso de suelo", "informe favorable"]
 relaciones:
   cita: []
   cita_externa: []

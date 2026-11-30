@@ -11,8 +11,8 @@ version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '20'
 modificaciones:
 - Modificado por D.S. 75 – D.O. 25.06.01, agrega definición.
-resumen: ''
-palabras_clave: []
+resumen: "Lugar donde habita permanentemente un grupo de personas, generalmente con viviendas y construcciones complementarias."
+palabras_clave: ["asentamiento humano", "poblado", "localidad", "vivienda", "población"]
 relaciones:
   cita: []
   cita_externa: []

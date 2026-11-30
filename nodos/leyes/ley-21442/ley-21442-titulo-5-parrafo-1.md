@@ -6,8 +6,8 @@ titulo: "Párrafo 1° De los bienes de derecho exclusivo"
 padre: ley-21442-titulo-5
 vigencia: vigente
 version: "BCN versión consolidada al 2026-09-23 (descargada 2026-11-30)"
-resumen: ""
-palabras_clave: []
+resumen: "Bienes de derecho exclusivo (artículo 25)."
+palabras_clave: ["bienes exclusivos", "unidades", "propiedad exclusiva", "copropiedad"]
 relaciones:
   cita: []
   cita_externa: []

@@ -10,8 +10,8 @@ pagina_pdf: 155
 origen: Disposición transitoria de la ley N°20.582, D.O. 04.05.2012.
 articulo_origen: Artículo transitorio
 modificaciones: []
-resumen: ''
-palabras_clave: []
+resumen: "La Ley 20.582 rige también para las zonas de catástrofe de los DS 150 y 148 (2010-2011); los plazos de 2 años del artículo 116 bis D y del artículo 27 de la Ley 16.282 cuentan desde su publicación."
+palabras_clave: ["zona de catástrofe", "terremoto 2010", "reconstrucción", "116 bis D", "Ley 20.582", "plazo dos años", "DS 150"]
 relaciones:
   cita: []
   cita_externa:

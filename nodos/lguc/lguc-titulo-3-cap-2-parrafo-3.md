@@ -18,8 +18,8 @@ hijos:
 - lguc-131
 - lguc-132
 - lguc-133
-resumen: ''
-palabras_clave: []
+resumen: "Derechos municipales y garantías: artículos 126 a 133."
+palabras_clave: ["derechos municipales", "garantías", "boleta de garantía", "pago de derechos", "exención", "tasas", "permiso"]
 relaciones: {}
 ---
 

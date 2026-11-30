@@ -7,8 +7,8 @@ padre: ppda-concepcion-cap-4-sec-6-2
 vigencia: vigente
 version: BCN, versión única 17-DIC-2019
 modificaciones: []
-resumen: ''
-palabras_clave: []
+resumen: "Programa de Compensación de Emisiones (PCE) aprobado por la SEREMI: emisiones anuales, medidas medibles, verificables, adicionales y permanentes, ubicación en WGS84 y Gantt. Regula cesiones, razón 4:1 para MP grueso y ejemplos de medidas."
+palabras_clave: ["PCE", "programa de compensación", "medidas adicionales", "recambio de calefactores", "leña", "MP grueso", "SEIA", "cesión de emisiones"]
 relaciones:
   cita: []
   cita_externa: []

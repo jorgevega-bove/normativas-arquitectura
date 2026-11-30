@@ -8,8 +8,8 @@ vigencia: vigente
 version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '451'
 modificaciones: []
-resumen: ''
-palabras_clave: []
+resumen: "Techumbre de edificaciones de madera: peso propio menor a 80 kgf/m2, arriostrada con diagonales mínimas de 19 x 95 mm y pendiente mínima de 60% en zonas de nevazones, sin bolsones de nieve."
+palabras_clave: ["techumbre", "cubierta de madera", "pendiente 60%", "nieve", "arriostramiento", "cercha", "peso de techumbre"]
 relaciones:
   cita: []
   cita_externa: []

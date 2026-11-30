@@ -10,8 +10,8 @@ pagina_pdf: 161
 origen: Prorroga aplicación artículo 116 bis D) por Decreto N°67 – D.O. 03.07.2014.
 articulo_origen: Artículo único
 modificaciones: []
-resumen: ''
-palabras_clave: []
+resumen: "Prorroga por dos años desde el Decreto 67 la vigencia del artículo 116 bis D para las zonas de catástrofe de los DS 150 (2010) y 148 (2011)."
+palabras_clave: ["zona de catástrofe", "prórroga", "116 bis D", "Decreto 67", "reconstrucción", "dos años", "DS 150"]
 relaciones:
   cita: []
   cita_externa:

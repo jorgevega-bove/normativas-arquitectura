@@ -59,8 +59,8 @@ hijos:
 - lguc-transitorio-47
 - lguc-transitorio-48
 - lguc-transitorio-49
-resumen: ''
-palabras_clave: []
+resumen: "Artículos transitorios de la LGUC: 49 disposiciones del DFL 458 original y de leyes y decretos posteriores sobre regularizaciones, antenas, zonas de catástrofe, utilidad pública y aportes al espacio público."
+palabras_clave: ["transitorios", "disposiciones transitorias", "regularización", "ley del mono", "antenas", "zonas de catástrofe", "aportes al espacio público", "vigencia"]
 relaciones: {}
 ---
 

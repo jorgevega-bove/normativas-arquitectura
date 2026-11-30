@@ -9,8 +9,8 @@ version: LGUC MINVU act. 21-10-2026 (incorpora Ley 21.826, D.O. 24.06.2026)
 pagina_pdf: 101
 modificaciones:
 - Inciso agregado por el número 16 del artículo 1 de la Ley N°21.718 – D.O. 29.11.24. (vigente desde el 14.01.25)
-resumen: ''
-palabras_clave: []
+resumen: "Toda obra se ejecuta según los planos aprobados; las modificaciones posteriores se tramitan según la OGUC; la DOM informa observaciones por escrito; permite permisos simultáneos en salud, educación y deporte."
+palabras_clave: ["modificación de proyecto", "cambios en obra", "planos aprobados", "observaciones de la DOM", "permisos simultáneos", "ampliación", "establecimientos de salud"]
 relaciones:
   cita: []
   cita_externa: []

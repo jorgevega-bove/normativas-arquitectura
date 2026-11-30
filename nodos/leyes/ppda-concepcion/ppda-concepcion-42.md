@@ -7,8 +7,8 @@ padre: ppda-concepcion-cap-4-sec-5
 vigencia: vigente
 version: BCN, versión única 17-DIC-2019
 modificaciones: []
-resumen: ''
-palabras_clave: []
+resumen: "La SMA mantiene un registro actualizado de fuentes estacionarias de la zona con sus acreditaciones históricas; la SEREMI de Salud le entrega la información histórica en 2 meses desde la publicación."
+palabras_clave: ["registro de fuentes estacionarias", "SMA", "SEREMI de Salud", "acreditaciones históricas", "catastro"]
 relaciones:
   cita: []
   cita_externa: []

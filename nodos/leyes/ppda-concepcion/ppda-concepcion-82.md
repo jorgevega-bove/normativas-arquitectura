@@ -7,8 +7,8 @@ padre: ppda-concepcion-cap-7
 vigencia: vigente
 version: BCN, versión única 17-DIC-2019
 modificaciones: []
-resumen: ''
-palabras_clave: []
+resumen: "La SEREMI de Educación puede recomendar actividad física con menos desplazamiento y bajo techo, sin pérdida de subvención, o suspender las clases de Educación Física."
+palabras_clave: ["educación física", "colegios", "episodios críticos", "subvención escolar", "suspensión de clases"]
 relaciones:
   cita: []
   cita_externa: []

@@ -8,8 +8,8 @@ vigencia: vigente
 version: LGUC MINVU act. 21-10-2026 (incorpora Ley 21.826, D.O. 24.06.2026)
 pagina_pdf: 74
 modificaciones: []
-resumen: ''
-palabras_clave: []
+resumen: "Procedimiento para aprobar normas urbanísticas especiales: la SEREMI propone al alcalde, que informa y remite al concejo en 10 días hábiles; el concejo tiene 30 días hábiles y si no responde se tiene por aprobada; luego decreto alcaldicio."
+palabras_clave: ["normas urbanísticas especiales", "concejo municipal", "SEREMI MINVU", "decreto alcaldicio", "30 días hábiles", "evaluación ambiental estratégica", "habilitación normativa"]
 relaciones:
   cita: []
   cita_externa: []

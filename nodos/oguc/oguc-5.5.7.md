@@ -9,8 +9,8 @@ version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '438'
 modificaciones:
 - Modificado por D.S. 75 –D.O. 25.06.01, sustituye artículo.
-resumen: ''
-palabras_clave: []
+resumen: "Las normas técnicas oficiales citadas expresamente en la Ordenanza son obligatorias mientras no la contradigan; su cumplimiento es responsabilidad de los profesionales competentes y del propietario."
+palabras_clave: ["normas NCh", "normas técnicas oficiales", "obligatoriedad", "responsabilidad del profesional", "propietario", "normativa técnica"]
 relaciones:
   cita: []
   cita_externa: []

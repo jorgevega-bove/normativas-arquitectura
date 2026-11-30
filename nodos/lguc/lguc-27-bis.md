@@ -9,8 +9,8 @@ version: LGUC MINVU act. 21-10-2026 (incorpora Ley 21.826, D.O. 24.06.2026)
 pagina_pdf: 26
 modificaciones:
 - Agrega nuevo artículo por número 1 del Artículo único de la Ley N°21.763 – D.O. 03.09.25.
-resumen: ''
-palabras_clave: []
+resumen: "La Política Nacional considera las necesidades de las personas según sexo, edad o discapacidad, e impulsa espacios públicos seguros y accesibles con prevención situacional, visibilidad y seguridad."
+palabras_clave: ["espacio público seguro", "accesibilidad universal", "discapacidad", "género", "seguridad", "prevención situacional", "política nacional de desarrollo urbano"]
 relaciones:
   cita: []
   cita_externa: []

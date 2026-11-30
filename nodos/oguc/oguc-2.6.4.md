@@ -19,8 +19,8 @@ modificaciones:
 - Modificado por D.S. 143 – D.O. 18.08.07, intercala inciso.
 - Modificado por D.S. 103 – D.O. 11.07.07, reemplaza artículo.
 - Modificado por D.S. 10 – D.O. 23.05.09, reemplaza inciso.
-resumen: ''
-palabras_clave: []
+resumen: "Define cuándo un proyecto es Conjunto Armónico: por dimensión (terreno ≥2.500 m2, manzana completa o fusión predial) o por localización junto a Monumentos Nacionales o inmuebles de conservación histórica. Exige 10 m a deslindes."
+palabras_clave: ["conjunto armónico", "condiciones", "terreno 2.500 m2", "manzana", "fusión predial", "monumento nacional", "inmueble de conservación histórica", "distanciamiento"]
 relaciones:
   cita: [lguc-107, lguc-108, lguc-109, oguc-2.6.15, oguc-2.6.16, lguc-63]
   cita_externa: []

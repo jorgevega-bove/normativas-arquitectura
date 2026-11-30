@@ -8,8 +8,8 @@ vigencia: vigente
 version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '310'
 modificaciones: []
-resumen: ''
-palabras_clave: []
+resumen: "Buzones, tolvas y conductos de basura en F-60 como mínimo, con ventilación superior y lluvia de agua en la parte alta accionable desde el primer piso para controlar incendios."
+palabras_clave: ["ducto de basura", "shaft de basura", "buzón tolva", "descarga de basuras", "incendio", "F-60", "rociador", "residuos"]
 relaciones:
   cita: []
   cita_externa: []

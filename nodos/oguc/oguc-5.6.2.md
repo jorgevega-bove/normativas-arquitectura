@@ -10,8 +10,8 @@ pagina_pdf: 439-440
 modificaciones:
 - Modificado por D.S. 112 – D.O. 05.01.93, modifica inciso.
 - Modificado por D.S. 112 – D.O. 05.01.93, modifica inciso.
-resumen: ''
-palabras_clave: []
+resumen: "Muros de albañilería de ladrillo entre pilares y cadenas de hormigón; espesores mínimos (14 o 20 cm), mínimo 14 cm en ladrillo a máquina, aumento de 1/2 ladrillo sobre 4 m, vanos máximo 50% y reglas de machones."
+palabras_clave: ["albañilería", "espesor de muro", "ladrillo", "vanos", "machones", "pilares y cadenas", "albañilería confinada", "muro de ladrillo"]
 relaciones:
   cita: []
   cita_externa: []

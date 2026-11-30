@@ -11,8 +11,8 @@ version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '30'
 modificaciones:
 - Modificado por D.S. 75 – D.O. 25.06.01, agrega definición.
-resumen: ''
-palabras_clave: []
+resumen: "Edificio, conjunto o área declarada como tal según la Ley N° 17.288 mediante decreto del Ministerio de Educación."
+palabras_clave: ["monumento nacional", "MH", "monumento histórico", "patrimonio", "ley 17.288", "CMN", "zona típica"]
 relaciones:
   cita: []
   cita_externa: []

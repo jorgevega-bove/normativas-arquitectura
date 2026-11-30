@@ -12,8 +12,8 @@ modificaciones:
 - Modificado por 2.- del artículo único de la Ley N°20.884 – D.O. 19.12.15; Modificado por Artículo 45 de la Ley N°20.920 – D.O. 01.06.2016, agrega frase “de reciclaje o separación de residuos en origen”.
 - Modificado por 3.- del artículo único de la Ley N°20.884 – D.O. 19.12.15; reemplaza frase según número 4 del artículo 33 de la Ley N°21.744 – D.O. 23.05.25
 - Agrega literal j) por letra a) del artículo 65 de la Ley N°21.802, - D.O. 11.02.2026
-resumen: ''
-palabras_clave: []
+resumen: "El diseño de obras de urbanización y edificación debe cumplir los estándares de la Ordenanza General: vialidad, áreas verdes, rasantes, alturas, dimensiones mínimas, seguridad, habitabilidad, sanitarios, áreas de riesgo y prevención del delito."
+palabras_clave: ["estándares de diseño", "rasantes", "alturas", "cierros", "habitabilidad", "ventilación", "iluminación", "áreas de riesgo", "incombustibilidad", "asismicidad", "seguridad"]
 relaciones:
   cita: []
   cita_externa: []

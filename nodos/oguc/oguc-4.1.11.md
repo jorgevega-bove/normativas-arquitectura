@@ -10,8 +10,8 @@ pagina_pdf: 273-278
 modificaciones:
 - Modificado por D.S. 8 – D.O. 06.09.17, agrega nuevo inciso final.
 - Modificado por D.S. 75 – D.O. 25.06.01, por D.S. 37 – D.O. 21.03.16, reemplaza artículo.
-resumen: ''
-palabras_clave: []
+resumen: "Exigencias para ascensores, montacargas y escaleras o rampas mecánicas. Ascensor obligatorio desde 6 pisos en vivienda y 5 en otros usos (2 en hospitales y larga estadía); regula estudio de ascensores, cabina, caja, sala de máquinas y pozo."
+palabras_clave: ["ascensor", "montacargas", "escalera mecánica", "rampa mecánica", "estudio de ascensores", "cabina", "caja de ascensores", "sala de máquinas", "camilla", "dotación de ascensores"]
 relaciones:
   cita: [oguc-4.1.7, oguc-4.2.4, oguc-4.3.3]
   cita_externa: []

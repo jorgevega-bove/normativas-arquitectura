@@ -8,8 +8,8 @@ vigencia: vigente
 version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '227'
 modificaciones: []
-resumen: ''
-palabras_clave: []
+resumen: "Excepcionalmente SERVIU puede fijar exigencias de pavimentación distintas a este Capítulo, con autorización expresa de la Seremi Minvu, según las características de la región, centro poblado o barrio."
+palabras_clave: ["pavimentación", "SERVIU", "excepción", "Seremi de Vivienda", "exigencias distintas", "urbanización"]
 relaciones:
   cita: []
   cita_externa: []

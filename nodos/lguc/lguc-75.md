@@ -9,8 +9,8 @@ version: LGUC MINVU act. 21-10-2026 (incorpora Ley 21.826, D.O. 24.06.2026)
 pagina_pdf: 62
 modificaciones:
 - Palabra sustituida por el número 3) del Artículo Primero de la Ley N°20.958 – D.O. 15.10.16.
-resumen: ''
-palabras_clave: []
+resumen: "La OGUC regula las características técnicas mínimas de los planes seccionales de zonas de remodelación y el procedimiento para aprobarlos y aplicarlos."
+palabras_clave: ["plan seccional", "zona de remodelación", "OGUC", "características técnicas", "procedimiento de aprobación"]
 relaciones:
   cita: []
   cita_externa: []

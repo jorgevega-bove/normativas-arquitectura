@@ -8,8 +8,8 @@ vigencia: vigente
 version: LGUC MINVU act. 21-10-2026 (incorpora Ley 21.826, D.O. 24.06.2026)
 pagina_pdf: 72
 modificaciones: []
-resumen: ''
-palabras_clave: []
+resumen: "La SEREMI elabora la propuesta de normas especiales, de oficio o a solicitud del propietario público, tras un análisis de pertinencia de proyectos de vivienda de interés público o bienes públicos; exige informe favorable si hay amenazas."
+palabras_clave: ["análisis de pertinencia", "SEREMI", "solicitud", "rol de avalúo", "amenazas naturales", "informe de riesgo", "ley 21.364", "normas urbanísticas especiales"]
 relaciones:
   cita: []
   cita_externa:

@@ -10,8 +10,8 @@ pagina_pdf: '44'
 modificaciones:
 - Modificado por D.S. 27 – D.O. 12.06.15, agrega oración.
 - Modificado por D.S. 75 – D.O. 25.06.01, agrega artículo.
-resumen: ''
-palabras_clave: []
+resumen: "Las SEREMI mantienen a disposición pública sus pronunciamientos e interpretaciones de IPT (publicadas en web), los planos y ordenanzas de planes reguladores de la región y las circulares de la DDU."
+palabras_clave: ["SEREMI", "circulares DDU", "interpretaciones", "planes reguladores", "acceso a documentos", "transparencia"]
 relaciones:
   cita: []
   cita_externa: []

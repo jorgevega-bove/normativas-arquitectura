@@ -8,8 +8,8 @@ vigencia: vigente
 version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '355'
 modificaciones: []
-resumen: ''
-palabras_clave: []
+resumen: "Las instalaciones de agua potable fría y caliente de hospedaje deben permitir el funcionamiento simultáneo de al menos un tercio de los artefactos."
+palabras_clave: ["agua potable", "agua caliente", "funcionamiento simultáneo", "hotel", "artefactos sanitarios"]
 relaciones:
   cita: []
   cita_externa: []

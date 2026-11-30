@@ -10,8 +10,8 @@ vigencia: vigente
 version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '37'
 modificaciones: []
-resumen: ''
-palabras_clave: []
+resumen: "Conjunto de vías existentes que por su importancia para el transporte urbano pueden ser reconocidas como tales en los IPT."
+palabras_clave: ["red vial básica", "vías existentes", "transporte urbano", "vialidad", "IPT", "calles principales"]
 relaciones:
   cita: []
   cita_externa: []

@@ -11,8 +11,8 @@ version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '26'
 modificaciones:
 - Modificado por D.S. 75 – D.O. 25.06.01, sustituye definición.
-resumen: ''
-palabras_clave: []
+resumen: "Dimensión de la sección de un muro, medida transversalmente a su plano."
+palabras_clave: ["espesor de muro", "ancho de muro", "medición", "sección del muro", "muro"]
 relaciones:
   cita: []
   cita_externa: []

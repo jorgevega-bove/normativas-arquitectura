@@ -9,8 +9,8 @@ version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '378'
 modificaciones:
 - Modificado por D.S. 10 - D.O. 23.05.09, reemplaza expresión.
-resumen: ''
-palabras_clave: []
+resumen: "Los establecimientos industriales y de bodegaje solo pueden ubicarse donde lo fije el instrumento de planificación territorial o, en su defecto, donde determine el municipio con informe favorable de Seremi Minvu y Seremi de Salud."
+palabras_clave: ["emplazamiento industrial", "zonificación", "instrumento de planificación territorial", "Seremi Minvu", "Seremi de Salud", "industria", "bodega", "uso de suelo"]
 relaciones:
   cita: []
   cita_externa: []

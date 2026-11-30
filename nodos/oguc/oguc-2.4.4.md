@@ -12,8 +12,8 @@ modificaciones:
 - Modificado por D.S. 50 – D.O. 04.03.16, agrega expresión.
 - Modificado por número 8. del D.S. 1 – D.O. 12.12.13, intercala inciso; D.S. 1 de 2013, derogado por D.S. 33 – D.O. 08.04.14.
 - Modificado por D.S. 75 – D.O. 25.06.01, reemplaza artículo
-resumen: ''
-palabras_clave: []
+resumen: "Requisitos de accesos vehiculares por la acera: no interrumpir la ruta accesible; rebaje de solera máx. 14 m con cruce de 7,5 m; refugio peatonal de 2 m entre accesos; 6 m a la línea de detención y 10 m a la esquina."
+palabras_clave: ["acceso vehicular", "rebaje de solera", "entrada de autos", "garaje", "salida vehicular", "ruta accesible", "refugio peatonal", "esquina", "vereda", "solera"]
 relaciones:
   cita: []
   cita_externa: []

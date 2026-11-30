@@ -8,8 +8,8 @@ vigencia: vigente
 version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '572'
 modificaciones: []
-resumen: ''
-palabras_clave: []
+resumen: "Transitorio del D.S. 29/2026: la incorporación de normas para viviendas de interés público (ley 21.450) se exige a planes en trámite sin proceso de aprobación iniciado; otras exigencias nuevas no afectan trámites en curso."
+palabras_clave: ["vivienda de interés público", "ley 21.450", "planes reguladores", "instrumentos de planificación", "memoria explicativa", "participación ciudadana", "DS 29 2026"]
 relaciones:
   cita: [lguc-43, lguc-36, oguc-2.1.8, oguc-2.1.3-bis, oguc-2.1.13-ter, oguc-2.1.11]
   cita_externa: []

@@ -6,8 +6,8 @@ titulo: "TITULO IV De la radicación y medidas de emergencia"
 padre: dfl-2-1959
 vigencia: vigente
 version: "BCN versión consolidada al 2020-02-24 (descargada 2026-11-30)"
-resumen: ""
-palabras_clave: []
+resumen: "Título sobre radicación y medidas de emergencia: artículos 40 a 45."
+palabras_clave: ["radicación", "emergencia", "erradicación", "campamentos", "población callampa", "vivienda de emergencia"]
 relaciones:
   cita: []
   cita_externa: []

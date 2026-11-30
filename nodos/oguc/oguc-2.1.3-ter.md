@@ -9,8 +9,8 @@ version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '81'
 modificaciones:
 - Modificado por D.S. 29 – D.O. 14.02.26, agrega nuevo artículo 2.1.3. ter.
-resumen: ''
-palabras_clave: []
+resumen: "Los nuevos planes reguladores y planes seccionales, y sus modificaciones sustanciales, deben incorporar desde el diseño la mitigación y adaptación al cambio climático, evaluada por Evaluación Ambiental Estratégica favorable."
+palabras_clave: ["cambio climático", "evaluación ambiental estratégica", "EAE", "plan regulador", "mitigación", "adaptación", "ley 21.455"]
 relaciones:
   cita: [ley-19300-7-bis, ley-21455-43]
   cita_externa: []

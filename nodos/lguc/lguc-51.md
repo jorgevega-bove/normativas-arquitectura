@@ -9,8 +9,8 @@ version: LGUC MINVU act. 21-10-2026 (incorpora Ley 21.826, D.O. 24.06.2026)
 pagina_pdf: 50
 modificaciones:
 - Letra c) sustituida como aparece en el texto, por el número 4) del Artículo 1°. - de la Ley N°20.791 – D.0. 29.10.14.
-resumen: ''
-palabras_clave: []
+resumen: "Los trazados del plan comunal se materializan por expropiación, compra por licitación o directa (precio máximo la tasación de la DOM) o cesión de terrenos al urbanizar."
+palabras_clave: ["trazados", "expropiación", "compra directa", "cesiones", "vialidad", "plan regulador comunal", "tasación DOM"]
 relaciones:
   cita:
   - lguc-59

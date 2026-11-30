@@ -10,8 +10,8 @@ pagina_pdf: 152
 origen: Disposición de artículos transitorios de la Ley N°20.251, D.O. 04.03.08.
 articulo_origen: Artículo 2
 modificaciones: []
-resumen: ''
-palabras_clave: []
+resumen: "Regularización única, en 3 años, de ampliaciones de hasta 25 m2 en viviendas sociales, con declaración de dominio, especificaciones y croquis; DOM resuelve en 90 días y sin derechos municipales."
+palabras_clave: ["ampliación vivienda social", "25 m2", "regularización", "Ley 20.251", "croquis", "exención de derechos", "certificado de regularización", "ley del mono"]
 relaciones:
   cita: []
   cita_externa: []

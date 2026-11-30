@@ -7,8 +7,8 @@ padre: ppda-concepcion-cap-3-sec-3-4
 vigencia: vigente
 version: BCN, versión única 17-DIC-2019
 modificaciones: []
-resumen: ''
-palabras_clave: []
+resumen: "En doce meses el SERVIU, con apoyo de la SEREMI de Vivienda, refuerza la fiscalización de obras de subsidios de mejoramiento térmico de viviendas del Minvu, según disponibilidad presupuestaria."
+palabras_clave: ["fiscalización de obras", "SERVIU", "subsidios", "mejoramiento térmico", "acondicionamiento térmico"]
 relaciones:
   cita: []
   cita_externa: []

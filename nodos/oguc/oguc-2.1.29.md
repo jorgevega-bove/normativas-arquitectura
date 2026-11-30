@@ -14,8 +14,8 @@ modificaciones:
 - Modificado por D.S. 193 – D.O. 13.01.06; por D.S. 8 - D.O. 13.04.09, reemplaza inciso.
 - Modificado por D.S. 193 – D.O. 13.01.06; por D.S. 68 – D.O. 31.12.09; por D.S. 7 – D.O. 7 – D.O. 28.09.23, agrega frase.
 - Modificado por D.S. 217 – D.O. 20.02.02; por D.O. 19.03.02, rectifica D.S. 217; por D.S. 259 – D.O. 16.03.04, por D.S. 193 – D.O. 13.01.06; D.S. 7 – D.O. 28.09.23, elimina inciso final.
-resumen: ''
-palabras_clave: []
+resumen: "El uso Infraestructura abarca instalaciones y redes de transporte, sanitarias y energéticas; las redes y trazados siempre se admiten. Con proceso de transformación requieren calificación de la Seremi de Salud."
+palabras_clave: ["infraestructura", "transporte", "sanitaria", "energética", "redes y trazados", "planta de tratamiento", "aguas grises", "calificación industrial", "faja de protección"]
 relaciones:
   cita: [lguc-55, oguc-4.14.2]
   cita_externa: []

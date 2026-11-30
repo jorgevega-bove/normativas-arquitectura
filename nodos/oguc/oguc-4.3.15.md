@@ -9,8 +9,8 @@ version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: 309-310
 modificaciones:
 - Modificado por D.S. 75 – D.O. 25.06.01, sustituye artículo.
-resumen: ''
-palabras_clave: []
+resumen: "Ductos de humo salen verticalmente y sobrepasan la cubierta al menos 1,5 m (menos en viviendas unifamiliares). Ductos industriales F-60, sin madera a menos de 0,20 m ni a 0,60 m de un hogar."
+palabras_clave: ["chimenea", "ducto de humo", "caldera", "cubierta", "1,5 m", "F-60", "madera", "hogar"]
 relaciones:
   cita: []
   cita_externa: []

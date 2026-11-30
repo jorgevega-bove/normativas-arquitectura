@@ -8,8 +8,8 @@ vigencia: vigente
 version: LGUC MINVU act. 21-10-2026 (incorpora Ley 21.826, D.O. 24.06.2026)
 pagina_pdf: 24
 modificaciones: []
-resumen: ''
-palabras_clave: []
+resumen: "Notarios y Conservadores de Bienes Raíces que otorguen escrituras o inscripciones contra la ley u ordenanzas se suspenden hasta seis meses, decretados por la Corte de Apelaciones."
+palabras_clave: ["notario", "conservador de bienes raíces", "escrituras", "inscripciones", "suspensión", "sanción", "CBR"]
 relaciones:
   cita: []
   cita_externa: []

@@ -6,8 +6,8 @@ titulo: "Párrafo 2° De las definiciones"
 padre: ley-21442-titulo-1
 vigencia: vigente
 version: "BCN versión consolidada al 2026-09-23 (descargada 2026-11-30)"
-resumen: ""
-palabras_clave: []
+resumen: "Definiciones de la ley de copropiedad (artículo 2°)."
+palabras_clave: ["definiciones", "glosario copropiedad", "unidad", "bienes comunes", "condominio"]
 relaciones:
   cita: []
   cita_externa: []

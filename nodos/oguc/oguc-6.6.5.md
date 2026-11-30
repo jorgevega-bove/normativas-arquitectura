@@ -8,8 +8,8 @@ vigencia: vigente
 version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '515'
 modificaciones: []
-resumen: ''
-palabras_clave: []
+resumen: "La propuesta se consulta a los municipios (60 días, prorrogables 30) y luego el Ministro la aprueba o rechaza por resolución fundada, que se publica en el Diario Oficial y en el sitio del MINVU."
+palabras_clave: ["consulta municipal", "concejo municipal", "60 días", "resolución ministerial", "Diario Oficial", "viviendas integradas", "beneficios urbanísticos", "procedimiento"]
 relaciones:
   cita: []
   cita_externa: []

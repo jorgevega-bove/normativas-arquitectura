@@ -8,8 +8,8 @@ vigencia: vigente
 version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '487'
 modificaciones: []
-resumen: ''
-palabras_clave: []
+resumen: "En proyectos con usos no habitacionales (art. 165 LGUC) se distingue la superficie común habitacional, ligada a las viviendas, de la común no habitacional, que sirve a otros usos."
+palabras_clave: ["superficie común", "uso mixto", "habitacional", "no habitacional", "art. 165 LGUC", "bienes comunes", "vivienda económica"]
 relaciones:
   cita: [lguc-165]
   cita_externa: []

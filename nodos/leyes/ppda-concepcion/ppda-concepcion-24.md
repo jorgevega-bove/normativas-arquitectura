@@ -7,8 +7,8 @@ padre: ppda-concepcion-cap-3-sec-3-1
 vigencia: vigente
 version: BCN, versión única 17-DIC-2019
 modificaciones: []
-resumen: ''
-palabras_clave: []
+resumen: "Estándares mínimos del acondicionamiento térmico de viviendas existentes subsidiadas: U máx. techo 0,33, muro 0,60, piso ventilado 0,60, puerta 1,70; R100 (303/167/167); condensación; infiltración 5 ach a 50 Pa; ventilación mecánica."
+palabras_clave: ["transmitancia térmica", "aislación térmica", "R100", "condensación", "infiltraciones", "ventilación", "acondicionamiento térmico", "PSAT", "NCh1973", "envolvente térmica"]
 relaciones:
   cita:
   - ppda-concepcion-22

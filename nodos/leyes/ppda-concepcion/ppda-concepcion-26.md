@@ -7,8 +7,8 @@ padre: ppda-concepcion-cap-3-sec-3-2
 vigencia: vigente
 version: BCN, versión única 17-DIC-2019
 modificaciones: []
-resumen: ''
-palabras_clave: []
+resumen: "En seis meses la SEREMI de Vivienda implementa un programa de capacitación en eficiencia energética de la vivienda para profesionales públicos y privados, PSAT, EGIS, constructoras y contratistas."
+palabras_clave: ["capacitación", "eficiencia energética", "PSAT", "EGIS", "constructoras", "SEREMI de Vivienda"]
 relaciones:
   cita: []
   cita_externa: []

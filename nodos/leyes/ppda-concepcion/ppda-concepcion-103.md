@@ -7,8 +7,8 @@ padre: ppda-concepcion-cap-11
 vigencia: vigente
 version: BCN, versión única 17-DIC-2019
 modificaciones: []
-resumen: ''
-palabras_clave: []
+resumen: "Los organismos y servicios públicos determinan cada año los requerimientos para cumplir las medidas del decreto y solicitan el financiamiento necesario."
+palabras_clave: ["financiamiento", "servicios públicos", "medidas del plan", "presupuesto", "cumplimiento"]
 relaciones:
   cita: []
   cita_externa: []

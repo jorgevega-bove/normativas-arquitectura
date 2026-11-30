@@ -11,8 +11,8 @@ version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '20'
 modificaciones:
 - Modificado por D.S. 109 – D.O. 04.06.15; reemplaza definición.
-resumen: ''
-palabras_clave: []
+resumen: "Parte de una vía destinada a la circulación de vehículos motorizados y no motorizados."
+palabras_clave: ["calzada", "pista", "vía vehicular", "ciclovía", "tránsito de vehículos", "pavimento"]
 relaciones:
   cita: []
   cita_externa: []

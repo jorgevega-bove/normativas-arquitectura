@@ -11,8 +11,8 @@ modificaciones:
 - Modificado por D.S. 112 - D.O. 05.01.93; por D.S. 173 - D.O. 12.03.97; por D.S. 75 - D.O.25.06.01; por D.S. 217 - D.O. 20.02.02.
 - Modificado por D.S. 10 - D.O. 23.05.09, agrega inciso.
 - Modificado por D.S. 68 – D.O. 02.10.2026, agrega inciso final.
-resumen: ''
-palabras_clave: []
+resumen: "Exige permiso del Director de Obras Municipales para construir, reconstruir, reparar, alterar, ampliar o demoler y para obras menores; fija reglas de regularización anterior a 1959 y de reconstrucción tras catástrofe."
+palabras_clave: ["permiso de edificación", "permiso de obra menor", "DOM", "demolición", "regularización anterior a 1959", "reconstrucción", "catástrofe", "ampliación"]
 relaciones:
   cita: [oguc-5.1.4, lguc-60]
   cita_externa: []

@@ -9,8 +9,8 @@ version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '488'
 modificaciones:
 - Modificado por D.S. 45 – D.O. 05.04.01, agrega artículo 7.1.7.
-resumen: ''
-palabras_clave: []
+resumen: "En viviendas de 1 y 2 pisos de proyectos del art. 6.1.8 se puede proyectar la envolvente y estructura de una ampliación futura, pagando su derecho municipal con el permiso y dando aviso de inicio de obras a la DOM."
+palabras_clave: ["ampliación futura", "vivienda progresiva", "aviso de inicio de obras", "derechos municipales", "vivienda económica", "ley del mono"]
 relaciones:
   cita: [oguc-1.4.17]
   cita_externa: []

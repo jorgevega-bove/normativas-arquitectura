@@ -9,8 +9,8 @@ version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: 79-80
 modificaciones:
 - Modificado por D.S. 89 – D.O. 29.07.98; por D.S. 57 – D.O. 06.04.23; por D.S. 4 – D.O 06.02.26, reemplaza inciso final.
-resumen: ''
-palabras_clave: []
+resumen: "Enumera los IPT por ámbito de competencia: plan regulador intercomunal o metropolitano, comunal, seccional y límite urbano. Define las normas supletorias aplicables donde no hay plan regulador comunal o seccional."
+palabras_clave: ["instrumentos de planificación territorial", "IPT", "plan regulador", "plan seccional", "límite urbano", "normas supletorias", "art. 28 quinquies", "sin plan regulador"]
 relaciones:
   cita: [lguc-28-quinquies]
   cita_externa: []

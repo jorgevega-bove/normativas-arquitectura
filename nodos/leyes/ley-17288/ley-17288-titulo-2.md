@@ -6,8 +6,8 @@ titulo: "TITULO II"
 padre: ley-17288
 vigencia: vigente
 version: "BCN versión consolidada al 2026-10-17 (descargada 2026-11-30)"
-resumen: ""
-palabras_clave: []
+resumen: "Regula el Consejo de Monumentos Nacionales (arts. 2 a 8): composición, secretario, visitadores, quórum y sesiones, atribuciones, facultades y cooperación de las autoridades."
+palabras_clave: ["Consejo de Monumentos Nacionales", "CMN", "composición", "atribuciones", "sesiones", "secretario"]
 relaciones:
   cita: []
   cita_externa: []

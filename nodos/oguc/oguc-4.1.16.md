@@ -9,8 +9,8 @@ version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '280'
 modificaciones:
 - Modificado por D.S. 87 – D.O. 09.09.04, traslada antiguo artículo 4.1.6.
-resumen: ''
-palabras_clave: []
+resumen: "En edificios de 3 o más pisos, o con línea de edificación sobre la línea oficial, las aguas lluvias de cubiertas y terrazas deben canalizarse hasta el terreno sin derramarse sobre el espacio público o predios vecinos."
+palabras_clave: ["aguas lluvias", "bajadas de agua", "canaleta", "evacuación de aguas", "línea oficial", "cubierta", "vereda", "escurrimiento"]
 relaciones:
   cita: []
   cita_externa: []

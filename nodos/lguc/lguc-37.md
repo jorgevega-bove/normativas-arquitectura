@@ -9,8 +9,8 @@ version: LGUC MINVU act. 21-10-2026 (incorpora Ley 21.826, D.O. 24.06.2026)
 pagina_pdf: 41
 modificaciones:
 - Artículo modificado por el número 3) del artículo único de la Ley Nº 18.738 - D.O. 14.09.88; Frase reemplazada por el número 4) del Artículo 2° de la Ley N°21.074 – D.O. 15.02.18; Artículo reemplazado por el número 7. del Artículo primero de la Ley N°21.078 – D.O. 15.02.18.
-resumen: ''
-palabras_clave: []
+resumen: "Un grupo de municipalidades con relaciones intercomunales puede elaborar un anteproyecto de plan intercomunal con autorización de la SEREMI, que lo verifica en 60 días y, si es favorable, lo remite al gobierno regional."
+palabras_clave: ["PRI municipal", "asociación de municipalidades", "autorización SEREMI", "60 días", "gobierno regional", "iniciativa municipal"]
 relaciones:
   cita: []
   cita_externa: []

@@ -8,8 +8,8 @@ vigencia: vigente
 version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '310'
 modificaciones: []
-resumen: ''
-palabras_clave: []
+resumen: "Hogares de panaderías, fundiciones y similares a 1 m o más de muros medianeros; el caño de la chimenea separado 0,15 m del muro y relleno con material refractario."
+palabras_clave: ["panadería", "fundición", "hogar", "chimenea", "muro medianero", "material refractario", "horno"]
 relaciones:
   cita: []
   cita_externa: []

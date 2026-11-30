@@ -9,8 +9,8 @@ version: LGUC MINVU act. 21-10-2026 (incorpora Ley 21.826, D.O. 24.06.2026)
 pagina_pdf: 15
 modificaciones:
 - Artículo 5°, numeral 2 de la Ley N°21.807 – D.O. 16.02.26, reemplaza inciso primero
-resumen: ''
-palabras_clave: []
+resumen: "Municipios con Plan Regulador Comunal y centro urbano de más de 50.000 habitantes deben tener Asesor Urbanista (título de 10 semestres); informa favorablemente subdivisiones, loteos y conjuntos armónicos."
+palabras_clave: ["asesor urbanista", "plan regulador comunal", "loteo", "subdivisión", "conjunto armónico", "DOM", "municipalidad"]
 relaciones:
   cita: []
   cita_externa: []

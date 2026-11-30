@@ -6,8 +6,8 @@ titulo: "TITULO III Del ahorro para viviendas"
 padre: dfl-2-1959
 vigencia: vigente
 version: "BCN versión consolidada al 2020-02-24 (descargada 2026-11-30)"
-resumen: ""
-palabras_clave: []
+resumen: "Título sobre el ahorro para viviendas: artículos 25 a 39 (el 33 derogado)."
+palabras_clave: ["ahorro para vivienda", "cuotas de ahorro", "ahorro previo", "cuentas de ahorro", "DFL2"]
 relaciones:
   cita: []
   cita_externa: []

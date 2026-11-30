@@ -8,8 +8,8 @@ vigencia: vigente
 version: LGUC MINVU act. 21-10-2026 (incorpora Ley 21.826, D.O. 24.06.2026)
 pagina_pdf: 74
 modificaciones: []
-resumen: ''
-palabras_clave: []
+resumen: "La SEREMI elabora la propuesta específica con cuadros normativos y un esquema general (tipologías, volumetría, usos, vías, medidas de mitigación); el diseño definitivo se revisa en el permiso de edificación."
+palabras_clave: ["cuadro normativo", "esquema general", "volumetría", "permiso de edificación", "mitigación", "propuesta específica", "normas urbanísticas especiales"]
 relaciones:
   cita: []
   cita_externa: []

@@ -10,8 +10,8 @@ pagina_pdf: 165
 origen: Disposiciones de la Ley N°20.791 – D.O. 29.10.14.
 articulo_origen: Artículo 3
 modificaciones: []
-resumen: ''
-palabras_clave: []
+resumen: "Modificaciones de la Ley 20.791 a la Ley Orgánica Constitucional sobre Gobierno y Administración Regional (19.175)."
+palabras_clave: ["Ley 20.791", "Ley 19.175", "gobierno regional", "administración regional", "utilidad pública"]
 relaciones:
   cita: []
   cita_externa:

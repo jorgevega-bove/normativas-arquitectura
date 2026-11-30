@@ -10,8 +10,8 @@ pagina_pdf: '61'
 modificaciones:
 - Modificado por D.S. 217 – D.O. 20.02.02, reemplaza artículo.
 - Modificado por D.S. 10 – D.O. 23.05.09, agrega inciso 2°.
-resumen: ''
-palabras_clave: []
+resumen: "Las normas urbanísticas sobre superficie, deslindes, pendientes y niveles se aplican con el plano topográfico firmado, si se acompaña. Las fracciones desde 0,5 en coeficientes y parámetros se aproximan al entero superior."
+palabras_clave: ["levantamiento topográfico", "deslindes", "pendiente", "aproximación", "redondeo", "fracción 0,5", "superficie predial"]
 relaciones:
   cita: [oguc-1.2.2]
   cita_externa: []

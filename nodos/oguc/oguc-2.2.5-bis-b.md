@@ -8,8 +8,8 @@ vigencia: vigente
 version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '148'
 modificaciones: []
-resumen: ''
-palabras_clave: []
+resumen: "La obligación de ceder por densificación puede cumplirse con aporte en dinero equivalente al avalúo fiscal del terreno a ceder, o con estudios, proyectos, obras y medidas por igual valor (aportes reembolsables posibles)."
+palabras_clave: ["aporte en dinero", "avalúo fiscal", "aporte al espacio público", "AEP", "compensación de cesión", "obras en espacio público", "aportes reembolsables", "densificación"]
 relaciones:
   cita: [oguc-2.2.5-bis, lguc-179, lguc-185, lguc-186]
   cita_externa: []

@@ -8,8 +8,8 @@ vigencia: vigente
 version: LGUC MINVU act. 21-10-2026 (incorpora Ley 21.826, D.O. 24.06.2026)
 pagina_pdf: 78
 modificaciones: []
-resumen: ''
-palabras_clave: []
+resumen: "Los planes reguladores pueden variarse en agrupación, constructibilidad, alturas y tamaño de predio para proyectos de conjunto armónico, agrupaciones relacionadas que forman una unidad espacial distinta del sector."
+palabras_clave: ["conjunto armónico", "excepción al plan regulador", "constructibilidad", "altura", "subdivisión predial", "agrupación de construcciones", "normas urbanísticas"]
 relaciones:
   cita: []
   cita_externa: []

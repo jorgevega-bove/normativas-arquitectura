@@ -9,8 +9,8 @@ version: LGUC MINVU act. 21-10-2026 (incorpora Ley 21.826, D.O. 24.06.2026)
 pagina_pdf: 58
 modificaciones:
 - Intercala expresión por el número 2 del Artículo 5° - Ley N°21.202 – D.O. 23-01-20.
-resumen: ''
-palabras_clave: []
+resumen: "En áreas urbanas, las playas, riberas, humedales, ríos y lagos navegables (BNUP) se usan conforme al plan regulador; las concesiones de la Dirección del Litoral requieren informe favorable de la DOM."
+palabras_clave: ["playa", "ribera", "borde costero", "concesión marítima", "humedal", "BNUP", "Dirección del Litoral", "informe DOM"]
 relaciones:
   cita: []
   cita_externa: []

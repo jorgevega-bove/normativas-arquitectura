@@ -8,8 +8,8 @@ vigencia: vigente
 version: LGUC MINVU act. 21-10-2026 (incorpora Ley 21.826, D.O. 24.06.2026)
 pagina_pdf: 50
 modificaciones: []
-resumen: ''
-palabras_clave: []
+resumen: "Los SERVIU pueden proponer al MINVU, vía SEREMI, modificaciones a planes reguladores para sus proyectos; el MINVU las aprueba con informe municipal en 30 días, pudiendo resolver sin él si vence."
+palabras_clave: ["SERVIU", "proyectos habitacionales", "modificación de plan regulador", "informe municipal", "30 días", "MINVU"]
 relaciones:
   cita: []
   cita_externa: []

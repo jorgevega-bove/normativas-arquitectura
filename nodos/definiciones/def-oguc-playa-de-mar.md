@@ -11,8 +11,8 @@ version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '34'
 modificaciones:
 - Modificado por D.S. 89 – D.O. 29.07.98, agrega definición.
-resumen: ''
-palabras_clave: []
+resumen: "Extensión de tierra bañada y desocupada alternativamente por las olas hasta donde llegan en las más altas mareas."
+palabras_clave: ["playa", "borde costero", "marea", "litoral", "bien nacional de uso público", "costa"]
 relaciones:
   cita: []
   cita_externa: []

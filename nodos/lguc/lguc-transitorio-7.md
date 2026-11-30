@@ -10,8 +10,8 @@ pagina_pdf: 148
 origen: DFL 458 de 1975, artículos transitorios originales
 articulo_origen: Artículo 7
 modificaciones: []
-resumen: ''
-palabras_clave: []
+resumen: "Las menciones a los Servicios del MINVU se entienden referidas a las Divisiones con funciones análogas del decreto ley de reestructuración del Ministerio."
+palabras_clave: ["transitorio", "MINVU", "servicios", "divisiones", "reestructuración", "denominaciones"]
 relaciones:
   cita: []
   cita_externa: []

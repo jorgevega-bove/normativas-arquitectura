@@ -9,8 +9,8 @@ version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '201'
 modificaciones:
 - Modificado por D.S. 217 – D.O. 20.02.02, intercala inciso 3°.
-resumen: ''
-palabras_clave: []
+resumen: "En proyectos de conjunto armónico solo interviene el DOM, que verifica el cumplimiento de las condiciones, sin perjuicio de los revisores independientes."
+palabras_clave: ["conjunto armónico", "DOM", "revisor independiente", "tramitación", "permiso de edificación", "verificación"]
 relaciones:
   cita: []
   cita_externa: []

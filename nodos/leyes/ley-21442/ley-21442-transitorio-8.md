@@ -6,8 +6,8 @@ titulo: "Artículo 8° transitorio"
 padre: ley-21442-transitorios
 vigencia: vigente
 version: "BCN versión consolidada al 2026-09-23 (descargada 2026-11-30)"
-resumen: ""
-palabras_clave: []
+resumen: "La exigencia de estacionamientos del art. 60 para nuevos condominios de viviendas de interés público rige para permisos desde el 1 de enero de 2025, con excepciones; pueden rebajarse hasta 50% respecto del plan regulador."
+palabras_clave: ["estacionamientos", "viviendas de interés público", "1 de enero de 2025", "rebaja 50%", "plan regulador", "permiso de edificación"]
 relaciones:
   cita: [ley-21442-60]
   cita_externa: []

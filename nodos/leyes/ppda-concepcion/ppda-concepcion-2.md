@@ -7,8 +7,8 @@ padre: ppda-concepcion-cap-1
 vigencia: vigente
 version: BCN, versión única 17-DIC-2019
 modificaciones: []
-resumen: ''
-palabras_clave: []
+resumen: "Antecedentes del Plan: declaración de zona latente (MP10) y saturada (MP2,5), descripción de la zona, calidad del aire, metas (reducir MP2,5 en 44% y MP10 en 17%), inventario de emisiones y análisis de costos y beneficios."
+palabras_clave: ["zona saturada", "zona latente", "metas del plan", "inventario de emisiones", "leña", "AGIES", "Concepción Metropolitano", "calidad del aire"]
 relaciones:
   cita: []
   cita_externa:

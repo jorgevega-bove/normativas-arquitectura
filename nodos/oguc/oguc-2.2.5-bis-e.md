@@ -8,8 +8,8 @@ vigencia: vigente
 version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '150'
 modificaciones: []
-resumen: ''
-palabras_clave: []
+resumen: "Permite cumplir la cesión por densificación combinando terreno con aportes en dinero, estudios, proyectos, obras o medidas, según el artículo 179 LGUC."
+palabras_clave: ["cesión combinada", "aporte en dinero", "terreno", "obras y medidas", "aporte al espacio público", "densificación", "artículo 179 LGUC"]
 relaciones:
   cita: [oguc-2.2.5-bis, lguc-179]
   cita_externa: []

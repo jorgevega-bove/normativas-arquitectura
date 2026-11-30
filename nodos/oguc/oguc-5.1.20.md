@@ -9,8 +9,8 @@ version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: 410-411
 modificaciones:
 - Modificado por D.S. 173 - D.O. 12.03.97; por D.S. 75 - D.O. 25.06.01; por D.S. 217 - D.O. 20.02.02; por D.S. 10 - D.O. 311823 .05.09, reemplaza artículo.
-resumen: ''
-palabras_clave: []
+resumen: "El propietario debe avisar de inmediato a la DOM el cese de un profesional responsable y nombrar al reemplazante en 15 días, y suscribir el permiso en 15 días si cambia el dueño; si no, se paraliza la obra."
+palabras_clave: ["cambio de profesional", "cambio de arquitecto", "cambio de propietario", "reemplazo de constructor", "acta de avance", "15 días", "paralización", "desistimiento"]
 relaciones:
   cita: []
   cita_externa: []

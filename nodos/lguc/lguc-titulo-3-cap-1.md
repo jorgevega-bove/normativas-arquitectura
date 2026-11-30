@@ -13,8 +13,8 @@ hijos:
 - lguc-titulo-3-cap-1-parrafo-1
 - lguc-titulo-3-cap-1-parrafo-2
 - lguc-titulo-3-cap-1-parrafo-3
-resumen: ''
-palabras_clave: []
+resumen: "Normas de diseño: diseño de obras de urbanización y edificación, conjuntos armónicos, y edificios acogidos a la Ley de Propiedad Horizontal."
+palabras_clave: ["normas de diseño", "conjuntos armónicos", "propiedad horizontal", "copropiedad", "diseño de edificios", "urbanización"]
 relaciones: {}
 ---
 

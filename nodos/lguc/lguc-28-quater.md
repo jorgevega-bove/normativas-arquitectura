@@ -10,8 +10,8 @@ pagina_pdf: 30
 modificaciones:
 - Artículo 5 número 6 de la Ley N°21.807 – D.O. 16.02.26, reemplaza la letra d)
 - Artículo agregado por el número 3. del Artículo primero de la Ley N°21.078 – D.O. 15.02.18.
-resumen: ''
-palabras_clave: []
+resumen: "Los planes comunales deben cumplir estándares mínimos: áreas verdes y equipamiento por habitante, estacionamientos en el predio (vivienda: uno cada dos unidades salvo otro límite), trama vial continua y otros de la OGUC."
+palabras_clave: ["estándares urbanísticos", "áreas verdes", "equipamiento", "estacionamientos", "trama vial", "plan regulador comunal", "PRC", "un estacionamiento cada dos viviendas"]
 relaciones:
   cita: []
   cita_externa:

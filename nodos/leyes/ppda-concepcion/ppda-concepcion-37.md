@@ -7,8 +7,8 @@ padre: ppda-concepcion-cap-4-sec-5
 vigencia: vigente
 version: BCN, versión única 17-DIC-2019
 modificaciones: []
-resumen: ''
-palabras_clave: []
+resumen: "Las mediciones discretas de emisiones se avisan a la SMA con 15 días de anticipación (suspensión, hasta 2 días después) y sus resultados se reportan en máximo 60 días corridos."
+palabras_clave: ["medición discreta", "aviso a la SMA", "reporte de resultados", "plazo 60 días", "fuentes estacionarias"]
 relaciones:
   cita: []
   cita_externa: []

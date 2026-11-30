@@ -7,8 +7,8 @@ padre: ppda-concepcion-cap-7
 vigencia: vigente
 version: BCN, versión única 17-DIC-2019
 modificaciones: []
-resumen: ''
-palabras_clave: []
+resumen: "Quedan exentas de paralizar en episodios las calderas de calefacción distrital en proyectos inmobiliarios, las con MP hasta 25 mg/m3N, laboratorios, fuentes con gas de azufre hasta 50 ppmv y las con Plan de Ajuste Operacional aprobado."
+palabras_clave: ["exención episodios críticos", "calefacción distrital", "proyectos inmobiliarios", "Plan de Ajuste Operacional", "calderas", "25 mg/m3N", "gas"]
 relaciones:
   cita: []
   cita_externa: []

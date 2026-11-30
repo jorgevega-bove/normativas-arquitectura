@@ -9,8 +9,8 @@ version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: 129-130
 modificaciones:
 - Modificado por D.S. 217 - D.O. 20.02.02, elimina expresión.
-resumen: ''
-palabras_clave: []
+resumen: "Las viviendas pueden tener pequeños comercios, industria artesanal o actividad profesional mientras el destino principal sea habitacional; si superan la mitad de la superficie edificada deben cumplir el uso de suelo del IPT."
+palabras_clave: ["vivienda con comercio", "oficina en casa", "actividad profesional", "industria artesanal", "uso mixto", "destino habitacional", "50% superficie", "negocio en casa"]
 relaciones:
   cita: []
   cita_externa: []

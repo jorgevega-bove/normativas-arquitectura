@@ -9,8 +9,8 @@ version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: 239-241
 modificaciones:
 - Modificado por D.S. 87 – D.O. 09.09.04; por D.S. 192 – D.O. 04.01.06, reemplaza artículo.
-resumen: ''
-palabras_clave: []
+resumen: "Exige aislación acústica en elementos divisorios entre viviendas de edificios colectivos, continuas o pareadas: pisos 45 dB(A) y 75 dB de impacto, muros 45 dB(A). Se acredita con listado oficial MINVU o ensayo."
+palabras_clave: ["acústica", "aislación acústica", "muro medianero", "entrepiso", "departamentos", "viviendas pareadas", "ruido de impacto", "listado oficial soluciones constructivas", "45 dB"]
 relaciones:
   cita: []
   cita_externa: [NCh 2786, NCh 2785]

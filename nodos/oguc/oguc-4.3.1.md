@@ -9,8 +9,8 @@ version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '295'
 modificaciones:
 - Modificado por D.S. 75 – D.O. 25.06.01, reemplaza artículo.
-resumen: ''
-palabras_clave: []
+resumen: "Todo edificio debe cumplir normas mínimas de seguridad contra incendio según su destino (salvo rehabilitación con Estudio de Seguridad y art. 4.3.26). Define objetivos y protección pasiva y activa."
+palabras_clave: ["incendio", "seguridad contra incendio", "protección pasiva", "protección activa", "objetivos", "estudio de seguridad", "rehabilitación"]
 relaciones:
   cita: [oguc-4.3.26]
   cita_externa: []

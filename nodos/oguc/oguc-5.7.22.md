@@ -8,8 +8,8 @@ vigencia: vigente
 version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '459'
 modificaciones: []
-resumen: ''
-palabras_clave: []
+resumen: "La DOM puede aceptar otros procedimientos de fundación no especificados en el capítulo, justificados por el proyectista según las características del terreno."
+palabras_clave: ["fundaciones alternativas", "soluciones no normadas", "DOM", "proyectista", "terreno", "sistema de fundación"]
 relaciones:
   cita: []
   cita_externa: []

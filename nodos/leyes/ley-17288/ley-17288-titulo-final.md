@@ -6,8 +6,8 @@ titulo: "TITULO FINAL"
 padre: ley-17288
 vigencia: vigente
 version: "BCN versión consolidada al 2026-10-17 (descargada 2026-11-30)"
-resumen: ""
-palabras_clave: []
+resumen: "Disposiciones finales (arts. 46 a 54): deroga el DL 651, plazo del reglamento, caducidad de permisos y normas misceláneas ajenas a monumentos."
+palabras_clave: ["derogación", "reglamento", "disposiciones finales", "caducidad de permisos"]
 relaciones:
   cita: []
   cita_externa: []

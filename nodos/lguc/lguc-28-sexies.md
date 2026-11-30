@@ -9,8 +9,8 @@ version: LGUC MINVU act. 21-10-2026 (incorpora Ley 21.826, D.O. 24.06.2026)
 pagina_pdf: 32
 modificaciones:
 - Artículo agregado por el número 3. del Artículo primero de la Ley N°21.078 – D.O. 15.02.18; Artículo 5 número 8 de la Ley N°21.807 – D.O. 16.02.26, sustituye el artículo 28 sexies
-resumen: ''
-palabras_clave: []
+resumen: "Los instrumentos de planificación deben actualizarse: el organismo encargado elabora un informe bienal de monitoreo con indicadores, concluye si se requiere actualizar y lo publica en el último trimestre del año."
+palabras_clave: ["actualización", "informe bienal", "monitoreo", "indicadores de seguimiento", "plan regulador desactualizado", "probidad", "SEREMI"]
 relaciones:
   cita:
   - lguc-28-undecies

@@ -8,8 +8,8 @@ vigencia: vigente
 version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: 537-538
 modificaciones: []
-resumen: ''
-palabras_clave: []
+resumen: "Ningún edificio se habita sin recepción definitiva; en catástrofe la DOM puede autorizar excepcionalmente habitar viviendas de interés público de planes de reconstrucción, previa inspección y acta, sin contravenciones."
+palabras_clave: ["habitar sin recepción", "ocupación", "reconstrucción", "vivienda de interés público", "SERVIU", "recepción definitiva", "acta de estado"]
 relaciones:
   cita: []
   cita_externa: []

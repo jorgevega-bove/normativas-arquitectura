@@ -8,8 +8,8 @@ vigencia: vigente
 version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: 447-448
 modificaciones: []
-resumen: ''
-palabras_clave: []
+resumen: "Vigas principales de madera perpendiculares a las viguetas, con escuadrías mínimas según especie, luz del entramado y de la viga; reglas de aumento de sección con sobrecargas entre 150 y 300 kgf/m2."
+palabras_clave: ["vigas maestras", "escuadrías", "madera", "luz de viga", "sobrecarga", "vigas principales", "entramado"]
 relaciones:
   cita: []
   cita_externa: []

@@ -18,8 +18,8 @@ modificaciones:
 - Modificado por D.S. 57 – D.O. 06.04.23, reemplaza inciso sexto.
 - Modificado por D.S. 57 – D.O. 06.04.23, reemplaza inciso séptimo.
 - Modificado por D.S. 217 – D.O. 20.02.02, por D.S. 33 – D.O. 20.04.02; por D.S. 259 – D.O. 16.03.04; por D.S. 57 – D.O. 06.04.23, elimina inciso.
-resumen: ''
-palabras_clave: []
+resumen: "Regula las enmiendas al PRC del art. 45 LGUC, elaboradas por el municipio y aprobadas por el Concejo y promulgadas por decreto alcaldicio: equipamiento vecinal, trazados de vías locales, fusión de zonas y otros ajustes."
+palabras_clave: ["enmienda plan regulador", "art. 45 LGUC", "equipamiento vecinal", "concejo municipal", "decreto alcaldicio", "ajuste de trazados", "fusión de zonas"]
 relaciones:
   cita: [lguc-45, oguc-2.1.13-bis, ley-19300-7-bis, oguc-2.5.4, oguc-2.6.3, oguc-2.7.1, oguc-2.1.18, lguc-43, lguc-28-octies, lguc-28-septies]
   cita_externa: []

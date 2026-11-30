@@ -11,8 +11,8 @@ modificaciones:
 - Modificado por D.S. 50 – D.O. 04.03.16, reemplaza frase.
 - Modificado por D.S. 50 – D.O. 04.03.16, reemplaza inciso.
 - Modificado por D.S. 75 – D.O. 25.06.01, agrega nuevo artículo.
-resumen: ''
-palabras_clave: []
+resumen: "Aberturas, escaleras, balcones, terrazas y ventanas a más de 1 m del suelo requieren baranda o antepecho de 0,95 m mínimo (0,85 m en escaleras) y resistencia de 50 kg/m (100 kg/m en uso público); separación máxima de 0,125 m."
+palabras_clave: ["baranda", "antepecho", "pasamanos", "balcón", "terraza", "barandilla", "altura de baranda", "esfera 12,5 cm", "caída"]
 relaciones:
   cita: []
   cita_externa: []

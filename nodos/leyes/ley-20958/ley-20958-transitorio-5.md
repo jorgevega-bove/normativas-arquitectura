@@ -6,8 +6,8 @@ titulo: "Artículo 5° transitorio"
 padre: ley-20958-transitorios
 vigencia: vigente
 version: "BCN versión consolidada al 2020-11-12 (descargada 2026-11-30)"
-resumen: ""
-palabras_clave: []
+resumen: "El proyecto de reglamento del art. 171 LGUC se publica y somete a consulta pública por treinta días; debe dictarse dentro de seis meses desde la publicación de la ley."
+palabras_clave: ["reglamento", "consulta pública", "plazo", "seis meses", "informe de mitigación", "MTT", "Minvu"]
 relaciones:
   cita: [lguc-171]
   cita_externa: []

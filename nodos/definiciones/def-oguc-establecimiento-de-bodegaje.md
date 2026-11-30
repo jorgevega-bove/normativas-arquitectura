@@ -10,8 +10,8 @@ vigencia: vigente
 version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '26'
 modificaciones: []
-resumen: ''
-palabras_clave: []
+resumen: "Lugar destinado al acopio de insumos o productos."
+palabras_clave: ["bodega", "bodegaje", "almacenamiento", "acopio", "actividad productiva", "galpón"]
 relaciones:
   cita: []
   cita_externa: []

@@ -8,8 +8,8 @@ vigencia: vigente
 version: LGUC MINVU act. 21-10-2026 (incorpora Ley 21.826, D.O. 24.06.2026)
 pagina_pdf: 118
 modificaciones: []
-resumen: ''
-palabras_clave: []
+resumen: "El alcalde, a petición del DOM, puede ordenar demoler a costa del propietario obras disconformes con la ley o OGUC, fuera de la línea de cierro o en bien nacional de uso público, insalubres, ruinosas, o provisorias no demolidas a tiempo."
+palabras_clave: ["demolición", "orden de demolición", "obra ilegal", "línea de cierro", "ruina", "obra clandestina", "alcalde", "bien nacional de uso público"]
 relaciones:
   cita:
   - lguc-121

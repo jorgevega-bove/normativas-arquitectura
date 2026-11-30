@@ -9,8 +9,8 @@ version: LGUC MINVU act. 21-10-2026 (incorpora Ley 21.826, D.O. 24.06.2026)
 pagina_pdf: 52
 modificaciones:
 - Artículo 5 número 26 de la Ley N°21.807 – D.O. 16.02.26, agrega artículo.
-resumen: ''
-palabras_clave: []
+resumen: "En localidades con solo límite urbano, la DOM aplica supletoriamente los criterios de clasificación vial de la OGUC (anchos de calzada y distancia entre líneas oficiales) y los consigna en el certificado de informaciones previas."
+palabras_clave: ["clasificación vial", "límite urbano", "DOM", "certificado de informaciones previas", "CIP", "línea oficial", "ancho de calzada"]
 relaciones:
   cita: []
   cita_externa: []

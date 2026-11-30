@@ -8,8 +8,8 @@ vigencia: vigente
 version: LGUC MINVU act. 21-10-2026 (incorpora Ley 21.826, D.O. 24.06.2026)
 pagina_pdf: 121
 modificaciones: []
-resumen: ''
-palabras_clave: []
+resumen: "La Alcaldía puede clausurar establecimientos o locales comerciales o industriales que contravengan la ley, la OGUC o las ordenanzas locales."
+palabras_clave: ["clausura", "local comercial", "patente", "alcaldía", "infracción", "ordenanza local"]
 relaciones:
   cita: []
   cita_externa: []

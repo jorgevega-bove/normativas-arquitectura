@@ -10,8 +10,8 @@ pagina_pdf: 503-506
 modificaciones:
 - Modificado por D.S. 30 – D.O. 15.05.23, sustituye guarismo.
 - Modificado por D.S. 50 – D.O. 04.03.16, agrega artículo.
-resumen: ''
-palabras_clave: []
+resumen: "Viviendas de programas MINVU para personas con discapacidad: accesibles hasta la puerta y, si usan silla de ruedas, con giro de 1,50 m, puertas de 0,80 m, pasillos de 0,90 m, baño, cocina y comandos con medidas específicas."
+palabras_clave: ["discapacidad", "silla de ruedas", "accesibilidad universal", "vivienda accesible", "giro 1,50 m", "baño accesible", "ducha", "programas habitacionales", "ancho de puertas"]
 relaciones:
   cita: [oguc-4.1.7]
   cita_externa: []

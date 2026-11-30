@@ -8,8 +8,8 @@ vigencia: vigente
 version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '515'
 modificaciones: []
-resumen: ''
-palabras_clave: []
+resumen: "Los beneficios de viviendas integradas no se acumulan con otros (fusión de terrenos, conjunto armónico); el titular debe indicar en su solicitud que se acoge y la DOM lo consigna en permisos y recepciones."
+palabras_clave: ["incompatibilidad de beneficios", "conjunto armónico", "fusión de terrenos", "viviendas integradas", "permiso de edificación", "recepción", "solicitud DOM"]
 relaciones:
   cita: []
   cita_externa: []

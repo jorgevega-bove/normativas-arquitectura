@@ -8,8 +8,8 @@ vigencia: vigente
 version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '139'
 modificaciones: []
-resumen: ''
-palabras_clave: []
+resumen: "Los decretos supremos de Zonas de Remodelación y de Construcción Obligatoria pueden fijar cesiones menores a las de los arts. 2.2.5 y 6.2.1."
+palabras_clave: ["zona de remodelación", "zona de construcción obligatoria", "cesiones", "superficie de cesión", "decreto supremo", "rebaja de cesión"]
 relaciones:
   cita: [oguc-2.2.5, oguc-6.2.1]
   cita_externa: []

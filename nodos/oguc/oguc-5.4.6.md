@@ -8,8 +8,8 @@ vigencia: vigente
 version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '435'
 modificaciones: []
-resumen: ''
-palabras_clave: []
+resumen: "Cada edificio se construye como cuerpo aislado con muros propios; si la acción sísmica es horizontal no puede formar un solo cuerpo con vecinos, salvo cálculo expreso para vibrar en conjunto."
+palabras_clave: ["junta sísmica", "edificio aislado", "muro medianero", "vecino", "sismo", "adosamiento estructural", "separación entre edificios"]
 relaciones:
   cita: []
   cita_externa: []

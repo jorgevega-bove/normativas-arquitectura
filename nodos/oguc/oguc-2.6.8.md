@@ -9,8 +9,8 @@ version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '195'
 modificaciones:
 - Modificado por D.S. 128 – D.O. 02.11.96, reemplaza artículo; por D.S. 103 – D.O. 11.07.07, reemplaza expresión.
-resumen: ''
-palabras_clave: []
+resumen: "En caso de fusión de terrenos, los incrementos de constructibilidad de los Conjuntos Armónicos ya incluyen el 30% de aumento que otorga el art. 63 del DFL 458 (LGUC)."
+palabras_clave: ["fusión de terrenos", "conjunto armónico", "constructibilidad", "30%", "artículo 63 LGUC", "bonificación no acumulable"]
 relaciones:
   cita: [oguc-2.6.5, oguc-2.6.6, oguc-2.6.7, lguc-63]
   cita_externa: []

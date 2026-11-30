@@ -9,8 +9,8 @@ version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '429'
 modificaciones:
 - Modificado por D.S. 14 – D.O. 30.03.94; por D.S. 29 – D.O. 30.04.96; por D.S. 75 – D.O. 25.06.01, reemplaza artículo.
-resumen: ''
-palabras_clave: []
+resumen: "Define las nueve clases de construcción A a I según material y estructura soportante (acero, hormigón, albañilería, madera, adobe, prefabricados) y tipo de entrepiso."
+palabras_clave: ["clases de construcción", "acero", "hormigón armado", "albañilería", "madera", "adobe", "prefabricado", "estructura soportante", "clase A"]
 relaciones:
   cita: []
   cita_externa: []

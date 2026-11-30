@@ -13,8 +13,8 @@ hijos:
 - lguc-titulo-2-cap-6-parrafo-1
 - lguc-titulo-2-cap-6-parrafo-2
 - lguc-titulo-2-cap-6-parrafo-3
-resumen: ''
-palabras_clave: []
+resumen: "Renovación urbana: zonas de remodelación, zonas de construcción obligatoria y saneamiento de poblaciones."
+palabras_clave: ["renovación urbana", "zona de remodelación", "construcción obligatoria", "saneamiento de poblaciones", "regeneración"]
 relaciones: {}
 ---
 

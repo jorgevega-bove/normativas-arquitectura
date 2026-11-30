@@ -11,8 +11,8 @@ modificaciones:
 - Modificado por D.S. 182 – D.O. 03.01.95, reemplaza Nº2 de artículo 7.3.3.
 - Modificado por D.S. 259 – D.O. 16.03.04, agrega párrafo.
 - Modificado por D.S. 143 – D.O. 27.09.03, reemplaza artículo.
-resumen: ''
-palabras_clave: []
+resumen: "Urbanización mínima de conjuntos de viviendas en área rural: agua potable, alcantarillado (red, fosa séptica o planta, con excepciones desde 300 o 1000 m2), aguas lluvia, pavimentación del art. 3.2.5 y electricidad."
+palabras_clave: ["área rural", "urbanización mínima", "agua potable rural", "fosa séptica", "alcantarillado", "planta de tratamiento", "electricidad", "conjunto de viviendas", "1000 m2"]
 relaciones:
   cita: [oguc-3.2.5]
   cita_externa: []

@@ -15,8 +15,8 @@ hijos:
 - ppda-concepcion-50
 - ppda-concepcion-51
 - ppda-concepcion-52
-resumen: ''
-palabras_clave: []
+resumen: "Grandes establecimientos industriales (artículos 47 a 52): definición, caracterización, meta de reducción de MP, plan de reducción, equivalencias y seguimiento anual."
+palabras_clave: ["grandes establecimientos", "reducción de MP", "plan de reducción", "equivalencia MP2,5"]
 relaciones: {}
 ---
 

@@ -8,8 +8,8 @@ vigencia: vigente
 version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '567'
 modificaciones: []
-resumen: ''
-palabras_clave: []
+resumen: "Transitorio del D.S. 14/2018: sus modificaciones rigen a 18 o 30 meses del reglamento del art. 171 LGUC (según numeral); los primeros planes de inversiones en movilidad requieren consulta pública de 30 días."
+palabras_clave: ["plan de inversiones", "movilidad", "espacio público", "consulta pública", "18 meses", "30 meses", "DS 14 2018", "transitorio"]
 relaciones:
   cita: [lguc-171, oguc-2.8.3, oguc-1.1.1, oguc-2.8.1, oguc-2.8.2]
   cita_externa: []

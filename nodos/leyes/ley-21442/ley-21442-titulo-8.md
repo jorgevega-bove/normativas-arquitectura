@@ -6,8 +6,8 @@ titulo: "TÍTULO VIII FÓRMULAS DE RESOLUCIÓN DE CONFLICTOS"
 padre: ley-21442-articulo-primero
 vigencia: vigente
 version: "BCN versión consolidada al 2026-09-23 (descargada 2026-11-30)"
-resumen: ""
-palabras_clave: []
+resumen: "Fórmulas de resolución de conflictos en la copropiedad: judicial, arbitraje y extrajudicial."
+palabras_clave: ["conflictos de copropiedad", "arbitraje", "juzgado de policía local", "mediación", "condominio"]
 relaciones:
   cita: []
   cita_externa: []

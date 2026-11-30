@@ -11,8 +11,8 @@ modificaciones:
 - Modificado por D.S. 25 – D.O. 21.11.12, reemplaza expresión.
 - Modificado por D.S. 193 – D.O. 13.01.06, reemplaza numeral.
 - Modificado por D.S. 112 – D.O. 05.01.93; por D.S. 75 – D.O. 25.06.01, reemplaza artículo.
-resumen: ''
-palabras_clave: []
+resumen: "Permite construcciones que comuniquen inmuebles a ambos lados de una vía pública (pasarela) con permiso municipal: altura libre mínima 4,50 m, sin apoyos en el espacio público y ancho máximo 50% entre líneas oficiales."
+palabras_clave: ["pasarela", "puente entre edificios", "paso sobre calle", "vía pública", "altura libre 4,50 m", "concesión municipal", "conexión aérea"]
 relaciones:
   cita: []
   cita_externa: []

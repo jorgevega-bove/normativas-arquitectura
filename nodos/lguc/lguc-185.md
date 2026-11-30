@@ -8,8 +8,8 @@ vigencia: vigente
 version: LGUC MINVU act. 21-10-2026 (incorpora Ley 21.826, D.O. 24.06.2026)
 pagina_pdf: 143
 modificaciones: []
-resumen: ''
-palabras_clave: []
+resumen: "Si el costo aprobado de una obra propuesta en vez del aporte excede el aporte que corresponde enterar, el excedente puede acogerse a aportes reembolsables."
+palabras_clave: ["aportes reembolsables", "excedente", "obra en vez del aporte", "plan de inversiones", "convenio", "reembolso"]
 relaciones:
   cita:
   - lguc-179

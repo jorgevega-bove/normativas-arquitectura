@@ -10,8 +10,8 @@ pagina_pdf: 165
 origen: Disposiciones de la Ley N°20.791 – D.O. 29.10.14.
 articulo_origen: Artículo 2
 modificaciones: []
-resumen: ''
-palabras_clave: []
+resumen: "Modificaciones de la Ley 20.791 a la Ley Orgánica Constitucional de Municipalidades (18.695)."
+palabras_clave: ["Ley 20.791", "Ley 18.695", "municipalidades", "LOC municipalidades", "utilidad pública"]
 relaciones:
   cita: []
   cita_externa:

@@ -6,8 +6,8 @@ titulo: "Artículo 3° transitorio"
 padre: ley-21442-transitorios
 vigencia: vigente
 version: "BCN versión consolidada al 2026-09-23 (descargada 2026-11-30)"
-resumen: ""
-palabras_clave: []
+resumen: "Condominios de viviendas sociales no organizados pueden postular a programas fiscales (art. 68) con la firma de copropietarios que representen al menos la mitad de los derechos, incluso por poder de arrendatario u ocupante."
+palabras_clave: ["viviendas sociales", "programas fiscales", "mejoramiento de condominios", "firma de copropietarios", "poder", "transitorio"]
 relaciones:
   cita: [ley-21442-68, ley-21442-73]
   cita_externa: []

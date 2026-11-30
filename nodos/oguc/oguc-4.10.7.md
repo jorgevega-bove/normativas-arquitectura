@@ -8,8 +8,8 @@ vigencia: vigente
 version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '358'
 modificaciones: []
-resumen: ''
-palabras_clave: []
+resumen: "Desde cualquier punto de una galería de centro comercial deben existir 2 vías de evacuación independientes; los pasillos sin salida no pueden tener una profundidad superior a 4 veces su ancho."
+palabras_clave: ["galería", "centro comercial", "dos vías de evacuación", "pasillo sin salida", "fondo de saco", "mall", "evacuación"]
 relaciones:
   cita: []
   cita_externa: []

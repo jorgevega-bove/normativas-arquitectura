@@ -8,8 +8,8 @@ vigencia: vigente
 version: LGUC MINVU act. 21-10-2026 (incorpora Ley 21.826, D.O. 24.06.2026)
 pagina_pdf: 143
 modificaciones: []
-resumen: ''
-palabras_clave: []
+resumen: "El aporte reembolsable se formaliza en convenio con la municipalidad que fija las obras y costo, el valor y plazo de devolución (máx. 15 años) y la forma de pago, en dinero o pagarés reajustables."
+palabras_clave: ["aportes reembolsables", "convenio", "municipalidad", "15 años", "devolución", "pagaré reajustable", "reembolso"]
 relaciones:
   cita: []
   cita_externa: []

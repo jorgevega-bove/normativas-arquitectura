@@ -9,8 +9,8 @@ version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '121'
 modificaciones:
 - Modificado por D.S. 112 – D.O. 05.01.93.
-resumen: ''
-palabras_clave: []
+resumen: "Aprobar o modificar un límite urbano exige memoria explicativa, descripción de la poligonal y plano, con el mismo trámite del PRC e informe de la Seremi de Agricultura en 15 días (vencido, sin observaciones)."
+palabras_clave: ["límite urbano", "poligonal", "seremi agricultura", "ampliación límite urbano", "modificación límite urbano", "informe agricultura"]
 relaciones:
   cita: []
   cita_externa: []

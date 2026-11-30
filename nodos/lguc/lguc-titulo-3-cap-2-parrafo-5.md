@@ -16,8 +16,8 @@ hijos:
 - lguc-144-bis
 - lguc-145
 - lguc-145-bis
-resumen: ''
-palabras_clave: []
+resumen: "Inspecciones y recepciones de obras: artículos 142 a 145 bis (incluidos 144 bis y 145 bis)."
+palabras_clave: ["recepción definitiva", "recepción final", "inspección de obras", "recepción parcial", "certificado de recepción", "DOM", "bomberos"]
 relaciones: {}
 ---
 

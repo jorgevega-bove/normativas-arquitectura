@@ -9,8 +9,8 @@ version: LGUC MINVU act. 21-10-2026 (incorpora Ley 21.826, D.O. 24.06.2026)
 pagina_pdf: 103
 modificaciones:
 - Artículo modificado como aparece en el texto, por el número 9) del Artículo 1° de la Ley N°20.791 – D.O. 29.10.14.
-resumen: ''
-palabras_clave: []
+resumen: "Permite a la DOM autorizar obras en terrenos afectos a expropiación (art. 59) si el propietario renuncia por escritura pública a indemnización; se fija el valor y plazo, y la renuncia se inscribe."
+palabras_clave: ["terreno afecto a expropiación", "renuncia a indemnización", "línea oficial", "construcción en franja afecta", "utilidad pública", "escritura pública", "demolición"]
 relaciones:
   cita:
   - lguc-59

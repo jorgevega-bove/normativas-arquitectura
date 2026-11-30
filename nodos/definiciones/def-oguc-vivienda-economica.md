@@ -10,8 +10,8 @@ vigencia: vigente
 version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '485'
 modificaciones: []
-resumen: ''
-palabras_clave: []
+resumen: "Vivienda construida según el DFL 2 de 1959, por ex Corporaciones o SERVIU, o edificios rehabilitados convertidos en vivienda, con superficie edificada hasta 140 m2."
+palabras_clave: ["vivienda económica", "DFL 2", "140 m2", "SERVIU", "vivienda social", "rehabilitación", "beneficios tributarios"]
 relaciones:
   cita: []
   cita_externa: []

@@ -8,8 +8,8 @@ vigencia: vigente
 version: LGUC MINVU act. 21-10-2026 (incorpora Ley 21.826, D.O. 24.06.2026)
 pagina_pdf: 118
 modificaciones: []
-resumen: ''
-palabras_clave: []
+resumen: "Recibida la denuncia, el DOM reconoce la obra y propone medidas; la Alcaldía fija al propietario un plazo prudencial para demoler la parte que amenaza derrumbarse."
+palabras_clave: ["obra ruinosa", "reconocimiento de la obra", "plazo de demolición", "alcaldía", "denuncia", "derrumbe"]
 relaciones:
   cita: []
   cita_externa: []

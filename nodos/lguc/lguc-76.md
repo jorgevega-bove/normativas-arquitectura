@@ -8,8 +8,8 @@ vigencia: vigente
 version: LGUC MINVU act. 21-10-2026 (incorpora Ley 21.826, D.O. 24.06.2026)
 pagina_pdf: 62
 modificaciones: []
-resumen: ''
-palabras_clave: []
+resumen: "Las municipalidades con plan regulador pueden declarar zonas de construcción obligatoria: los dueños de sitios eriazos o inmuebles ruinosos o insalubres deben edificar en el plazo fijado, con impuesto progresivo adicional si no."
+palabras_clave: ["zona de construcción obligatoria", "sitio eriazo", "inmueble ruinoso", "impuesto adicional", "plazo de edificación", "seis meses"]
 relaciones:
   cita:
   - lguc-74

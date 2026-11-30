@@ -8,8 +8,8 @@ vigencia: vigente
 version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '456'
 modificaciones: []
-resumen: ''
-palabras_clave: []
+resumen: "Cimientos de pilares en terrenos sueltos llevan amarras horizontales de hormigón armado en dos direcciones, capaces de transmitir al menos 10% de la carga vertical del apoyo más cargado."
+palabras_clave: ["amarras", "pilares", "terreno suelto", "vigas de fundación", "zapatas aisladas", "hormigón armado", "10% de la carga"]
 relaciones:
   cita: []
   cita_externa: []

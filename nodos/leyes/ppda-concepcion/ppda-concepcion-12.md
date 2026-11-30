@@ -7,8 +7,8 @@ padre: ppda-concepcion-cap-3-sec-2
 vigencia: vigente
 version: BCN, versión única 17-DIC-2019
 modificaciones: []
-resumen: ''
-palabras_clave: []
+resumen: "Desde la vigencia del Plan se prohíben en la zona las chimeneas de hogar abierto y quemar en calefactores y cocinas combustibles distintos a leña, briquetas o pellets (carbón, maderas impregnadas, residuos); fiscaliza SEREMI de Salud."
+palabras_clave: ["chimenea", "hogar abierto", "prohibición de chimeneas", "estufa a leña", "carbón", "leña impregnada", "fogón", "SEREMI de Salud"]
 relaciones:
   cita: []
   cita_externa: []

@@ -9,8 +9,8 @@ version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '355'
 modificaciones:
 - Modificado por D.S. 75 - D.O. 25.06.01, reemplaza artículo.
-resumen: ''
-palabras_clave: []
+resumen: "Establecimientos de más de 18 habitaciones en la zona central o sur del país deben tener calefacción que mantenga 16 °C interiores como mínimo."
+palabras_clave: ["calefacción", "hotel", "16 °C", "zona sur", "zona central", "temperatura mínima"]
 relaciones:
   cita: []
   cita_externa: []

@@ -8,8 +8,8 @@ vigencia: vigente
 version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '224'
 modificaciones: []
-resumen: ''
-palabras_clave: []
+resumen: "Las redes de telecomunicaciones de una urbanización, si se consultan, son de cargo del urbanizador y siguen las normas aprobadas por Transportes y Telecomunicaciones a proposición de Subtel."
+palabras_clave: ["telecomunicaciones", "redes", "urbanizador", "Subtel", "cableado", "fibra óptica"]
 relaciones:
   cita: []
   cita_externa: []

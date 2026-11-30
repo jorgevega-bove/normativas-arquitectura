@@ -8,8 +8,8 @@ vigencia: vigente
 version: LGUC MINVU act. 21-10-2026 (incorpora Ley 21.826, D.O. 24.06.2026)
 pagina_pdf: 78
 modificaciones: []
-resumen: ''
-palabras_clave: []
+resumen: "Los Asesores Urbanistas pueden autorizar excepciones a la ordenanza local en conjuntos armónicos si no se afectan espacios públicos, línea de edificación, destino ni asoleamiento de colindantes; dudas se consultan a la Seremi."
+palabras_clave: ["conjunto armónico", "excepción", "asesor urbanista", "línea de edificación", "asoleamiento", "SEREMI", "ordenanza local"]
 relaciones:
   cita: []
   cita_externa: []

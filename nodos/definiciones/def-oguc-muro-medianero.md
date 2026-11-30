@@ -10,8 +10,8 @@ vigencia: vigente
 version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '31'
 modificaciones: []
-resumen: ''
-palabras_clave: []
+resumen: "Muro que pertenece en común a los dueños de dos predios colindantes."
+palabras_clave: ["medianero", "medianería", "muro común", "deslinde", "predios colindantes", "vecino"]
 relaciones:
   cita: []
   cita_externa: []

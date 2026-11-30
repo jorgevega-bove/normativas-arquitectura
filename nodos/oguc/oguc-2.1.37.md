@@ -8,8 +8,8 @@ vigencia: vigente
 version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '137'
 modificaciones: []
-resumen: ''
-palabras_clave: []
+resumen: "Los IPT deben preferir usos de suelo mixtos y reservar los exclusivos a casos de excepción; en predios con frente a vías expresas o troncales, admitir preferentemente dos o más tipos de uso."
+palabras_clave: ["uso mixto", "usos de suelo mixtos", "uso exclusivo", "vía expresa", "vía troncal", "instrumentos de planificación"]
 relaciones:
   cita: []
   cita_externa: []

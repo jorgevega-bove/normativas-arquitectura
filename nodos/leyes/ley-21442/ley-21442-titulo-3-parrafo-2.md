@@ -6,8 +6,8 @@ titulo: "Párrafo 2° Del primer reglamento de copropiedad"
 padre: ley-21442-titulo-3
 vigencia: vigente
 version: "BCN versión consolidada al 2026-09-23 (descargada 2026-11-30)"
-resumen: ""
-palabras_clave: []
+resumen: "Primer reglamento de copropiedad (artículo 9°)."
+palabras_clave: ["primer reglamento", "reglamento de copropiedad", "inmobiliaria", "primer administrador"]
 relaciones:
   cita: []
   cita_externa: []

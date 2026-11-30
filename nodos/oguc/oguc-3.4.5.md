@@ -9,8 +9,8 @@ version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '234'
 modificaciones:
 - Modificado por D.S. 112 - D.O. 05.01.93; por D.S. 75 - D.O. 25.06.01; por D.S. 99 - D.O. 06.09.08, reemplaza artículo.
-resumen: ''
-palabras_clave: []
+resumen: "Con la recepción definitiva de la urbanización, las superficies cedidas (calles, pasajes, áreas verdes) pasan al dominio nacional de uso público y los terrenos de equipamiento al dominio municipal."
+palabras_clave: ["cesión gratuita", "bien nacional de uso público", "dominio municipal", "áreas verdes", "calles", "equipamiento", "recepción definitiva", "traspaso de dominio"]
 relaciones:
   cita: [lguc-135]
   cita_externa: []

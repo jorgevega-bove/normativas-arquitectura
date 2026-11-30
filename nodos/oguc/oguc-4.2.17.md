@@ -9,8 +9,8 @@ version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '292'
 modificaciones:
 - Modificado por D.S. 75 – D.O. 25.06.01, agrega artículo.
-resumen: ''
-palabras_clave: []
+resumen: "Pasillos en fondo de saco respecto de la escalera de evacuación: las puertas de las unidades no pueden estar a más de 10 m de la escalera, salvo pasillo protegido contra el fuego (art. 4.3.27)."
+palabras_clave: ["fondo de saco", "pasillo sin salida", "escalera de evacuación", "10 m", "pasillo protegido", "evacuación"]
 relaciones:
   cita: [oguc-4.3.27]
   cita_externa: []

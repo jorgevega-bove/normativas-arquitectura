@@ -9,8 +9,8 @@ version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: 248-273
 modificaciones:
 - Modificado por D.S. 15 – D.O. 27.05.24, reemplaza los artículos 4.1.10. y 4.1.10. Bis. (vigente desde 28.11.25.)
-resumen: ''
-palabras_clave: []
+resumen: "Exigencias de acondicionamiento térmico de la envolvente en uso residencial y equipamiento de educación y salud: transmitancia o resistencia térmica por zona, condensación, infiltración de aire y ventilación, y cómo acreditarlas."
+palabras_clave: ["acondicionamiento térmico", "envolvente térmica", "aislación térmica", "transmitancia térmica", "zona térmica", "condensación", "ventilación", "infiltración de aire", "NCh 3308", "reglamentación térmica"]
 relaciones:
   cita: [oguc-2.1.25, oguc-2.1.33]
   cita_externa: [NCh 1079, NCh 2251, NCh 851, NCh 3076/1, NCh 3076/2, NCh 853, NCh 3117, NCh 3137/1, NCh 3137/2, NCh 1973, NCh 3295, NCh 3296, NCh 3297, NCh 3308, NCh 3309]

@@ -9,8 +9,8 @@ version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: 427-428
 modificaciones:
 - Modificado por D.S. 75 – D.O. 25.06.01, agrega artículo.
-resumen: ''
-palabras_clave: []
+resumen: "Edificios con carga de ocupación de 100 o más personas entregan al Cuerpo de Bomberos, tras la recepción, un plano con grifos, accesos y evacuación; Bomberos puede inspeccionar instalaciones de emergencia y grifos."
+palabras_clave: ["Bomberos", "plano de evacuación", "grifos", "carga de ocupación 100 personas", "instalaciones de emergencia", "inspección de bomberos", "vías de evacuación"]
 relaciones:
   cita: []
   cita_externa: []

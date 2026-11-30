@@ -11,8 +11,8 @@ version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '43'
 modificaciones:
 - Modificado por D.S. 89 – D.O. 29.07.98, agrega definición.
-resumen: ''
-palabras_clave: []
+resumen: "Área de tierra firme de ancho variable, mínimo 80 m desde la línea de la playa, con condiciones especiales de uso del suelo para proteger el ecosistema costero."
+palabras_clave: ["protección costera", "80 metros", "borde costero", "línea de playa", "ecosistema", "litoral", "uso de suelo"]
 relaciones:
   cita: []
   cita_externa: []

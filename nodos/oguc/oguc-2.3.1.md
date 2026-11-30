@@ -12,8 +12,8 @@ modificaciones:
 - Modificado por D.S. 75 – D.O. 25.06.01, agrega nuevo artículo.
 - Modificado por D.S. 284 – D.O. 20.12.06, agrega inciso cuarto.
 - Modificado por D.S. 284 – D.O. 20.12.06, reemplaza inciso quinto.
-resumen: ''
-palabras_clave: []
+resumen: "La red vial pública la define el instrumento de planificación (trazado y ancho entre líneas oficiales); permite asimilar vías existentes y fija criterios supletorios. Solo son franjas afectas las vías graficadas en el plan."
+palabras_clave: ["red vial", "línea oficial", "ancho de calle", "asimilación de vías", "utilidad pública", "plan regulador", "certificado de informaciones previas", "vialidad", "afectación a vía"]
 relaciones:
   cita: [oguc-2.3.2, oguc-2.3.3, oguc-2.1.36, lguc-59]
   cita_externa: []

@@ -9,8 +9,8 @@ version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: 293-294
 modificaciones:
 - Modificado por D.S. 75 – D.O. 25.06.01; por D.S. 217 – D.O. 20.02.02, sustituye expresión.
-resumen: ''
-palabras_clave: []
+resumen: "Puertas giratorias o deslizantes que sirvan a 10 o más ocupantes no son puertas de escape, salvo que sus hojas se abatan en el sentido de evacuación con fuerza manual no superior a 14 kg."
+palabras_clave: ["puerta giratoria", "puerta corredera", "puerta deslizante", "puerta de escape", "14 kg", "evacuación", "automática"]
 relaciones:
   cita: []
   cita_externa: []

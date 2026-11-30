@@ -11,8 +11,8 @@ version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '24'
 modificaciones:
 - Modificado por D.S. 112 – D.O. 05.01.93, sustituye definición.
-resumen: ''
-palabras_clave: []
+resumen: "Edificación separada de los deslindes, a las distancias que resulten de aplicar las rasantes y distanciamientos del instrumento de planificación territorial o, en su defecto, de la OGUC."
+palabras_clave: ["edificación aislada", "sistema de agrupamiento", "distanciamiento", "rasante", "separación de deslindes", "casa aislada", "pareada"]
 relaciones:
   cita: []
   cita_externa: []

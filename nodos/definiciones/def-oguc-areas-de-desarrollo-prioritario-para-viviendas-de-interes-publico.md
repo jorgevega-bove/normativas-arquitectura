@@ -11,8 +11,8 @@ version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '19'
 modificaciones:
 - Modificado por D.S. 29 – D.O. 14.02.26, agrega definición.
-resumen: ''
-palabras_clave: []
+resumen: "Norma de resguardo con que los planes reguladores intercomunales o metropolitanos identifican áreas urbanas para integración social en torno a infraestructura pública y promover vivienda de interés público (art. 27 LGUC)."
+palabras_clave: ["desarrollo prioritario", "vivienda de interés público", "integración social", "plan regulador intercomunal", "plan regulador metropolitano", "artículo 27", "norma de resguardo"]
 relaciones:
   cita: [lguc-27]
   cita_externa: []

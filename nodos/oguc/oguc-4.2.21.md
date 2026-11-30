@@ -9,8 +9,8 @@ version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '292'
 modificaciones:
 - Modificado por D.S. 75 – D.O. 25.06.01, agrega artículo.
-resumen: ''
-palabras_clave: []
+resumen: "Rampas mecánicas y pasillos móviles pueden ser parte de una vía de evacuación si no los usan carros de mercadería, tienen parada manual señalizada y se conectan a detección y alarma automáticas."
+palabras_clave: ["rampa mecánica", "pasillo móvil", "escalera mecánica", "evacuación", "parada de emergencia", "alarma"]
 relaciones:
   cita: []
   cita_externa: []

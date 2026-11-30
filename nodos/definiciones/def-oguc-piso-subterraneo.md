@@ -11,8 +11,8 @@ version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '34'
 modificaciones:
 - Modificado por D.S. 75 – D.O. 25.06.01, agrega definición.
-resumen: ''
-palabras_clave: []
+resumen: "Nivel cuyos paramentos exteriores están bajo el terreno circundante; también el que emerge menos del 50% de la superficie total de sus paramentos exteriores."
+palabras_clave: ["subterráneo", "subsuelo", "sótano", "50%", "piso enterrado", "nivel bajo suelo natural"]
 relaciones:
   cita: []
   cita_externa: []

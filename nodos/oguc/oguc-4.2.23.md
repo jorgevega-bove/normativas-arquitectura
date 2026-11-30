@@ -9,8 +9,8 @@ version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '293'
 modificaciones:
 - Modificado por D.S. 75 – D.O. 25.06.01, agrega artículo.
-resumen: ''
-palabras_clave: []
+resumen: "En puertas de escape, el ancho mínimo requerido se cumple sumando los anchos libres de cada puerta, sin ser inferior al ancho mínimo de los pasillos que las sirven."
+palabras_clave: ["puerta de escape", "ancho libre", "ancho de puertas", "suma de anchos", "salidas", "evacuación"]
 relaciones:
   cita: [oguc-4.2.5]
   cita_externa: []

@@ -9,8 +9,8 @@ version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '67'
 modificaciones:
 - Modificado por D.S. 142 – D.O. 08.10.03, agrega nuevo artículo.
-resumen: ''
-palabras_clave: []
+resumen: "La DOM debe exhibir 60 días en su acceso la nómina de anteproyectos, subdivisiones y permisos otorgados, con sus datos mínimos, e informar al Concejo Municipal y juntas de vecinos."
+palabras_clave: ["nómina de permisos", "transparencia", "publicidad", "concejo municipal", "juntas de vecinos", "permisos otorgados"]
 relaciones:
   cita: [lguc-116]
   cita_externa: []

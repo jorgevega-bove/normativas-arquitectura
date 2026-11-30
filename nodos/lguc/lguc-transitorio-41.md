@@ -10,8 +10,8 @@ pagina_pdf: 165
 origen: Disposiciones de la Ley N°20.791 – D.O. 29.10.14.
 articulo_origen: Artículo transitorio
 modificaciones: []
-resumen: ''
-palabras_clave: []
+resumen: "Declara de utilidad pública terrenos destinados por planes a circulaciones, plazas y parques antes de las Leyes 19.939 y 20.331; SEREMI o municipio pueden dejarlas sin efecto en 6 meses y fijar nuevas normas en 3 meses."
+palabras_clave: ["utilidad pública", "caducidad", "vías", "plazas", "parques", "desafectación", "Ley 20.791", "normas urbanísticas", "decreto alcaldicio", "seis meses"]
 relaciones:
   cita: []
   cita_externa: []

@@ -20,8 +20,8 @@ hijos:
 - lguc-62
 - lguc-63
 - lguc-64
-resumen: ''
-palabras_clave: []
+resumen: "Uso del suelo urbano: artículos 57 a 64 (incluidos 59 bis y 60 bis)."
+palabras_clave: ["uso de suelo", "suelo urbano", "declaratoria de utilidad pública", "congelamiento", "plan regulador", "zonificación"]
 relaciones: {}
 ---
 

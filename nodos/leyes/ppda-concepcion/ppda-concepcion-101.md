@@ -7,8 +7,8 @@ padre: ppda-concepcion-cap-11
 vigencia: vigente
 version: BCN, versión única 17-DIC-2019
 modificaciones: []
-resumen: ''
-palabras_clave: []
+resumen: "El decreto entra en vigencia el día de su publicación en el Diario Oficial."
+palabras_clave: ["entrada en vigencia", "Diario Oficial", "publicación", "vigencia del plan"]
 relaciones:
   cita: []
   cita_externa: []

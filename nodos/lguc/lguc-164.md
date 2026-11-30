@@ -8,8 +8,8 @@ vigencia: vigente
 version: LGUC MINVU act. 21-10-2026 (incorpora Ley 21.826, D.O. 24.06.2026)
 pagina_pdf: 124
 modificaciones: []
-resumen: ''
-palabras_clave: []
+resumen: "Las subdivisiones, urbanizaciones y obras para viviendas económicas se rigen por la ley y su Ordenanza General."
+palabras_clave: ["vivienda económica", "subdivisión", "urbanización", "OGUC", "DFL 2"]
 relaciones:
   cita: []
   cita_externa: []

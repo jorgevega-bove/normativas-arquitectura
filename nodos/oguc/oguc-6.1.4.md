@@ -9,8 +9,8 @@ version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '486'
 modificaciones:
 - Modificado por D.S. 112 – D.O. 05.01.93, reemplaza enunciado artículo 7.1.4.
-resumen: ''
-palabras_clave: []
+resumen: "El Director de Obras certifica el carácter de vivienda social y la tasa sumando el avalúo fiscal del terreno y el valor de construcción según la tabla de costos unitarios del MINVU."
+palabras_clave: ["vivienda social", "tasación", "certificado DOM", "avalúo fiscal", "tabla de costos unitarios", "400 UF", "valor de construcción"]
 relaciones:
   cita: [lguc-127]
   cita_externa: []

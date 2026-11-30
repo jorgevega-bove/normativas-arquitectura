@@ -8,8 +8,8 @@ vigencia: vigente
 version: LGUC MINVU act. 21-10-2026 (incorpora Ley 21.826, D.O. 24.06.2026)
 pagina_pdf: 105
 modificaciones: []
-resumen: ''
-palabras_clave: []
+resumen: "El Minvu publica cada año una tabla de costos unitarios por m2 que los DOM reajustan trimestralmente con el Índice de Costo de Edificación; alteraciones, obras menores y demoliciones pagan según presupuesto fijado por el DOM."
+palabras_clave: ["tabla de costos unitarios", "presupuesto de obra", "índice de costo de edificación", "derechos municipales", "reajuste trimestral", "obras menores", "demolición"]
 relaciones:
   cita: []
   cita_externa: []

@@ -8,8 +8,8 @@ vigencia: vigente
 version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '378'
 modificaciones: []
-resumen: ''
-palabras_clave: []
+resumen: "El instrumento de planificación o el DOM pueden exigir en los deslindes de industrias dispositivos contra ruidos, vapores y salpicaduras, y distanciamientos mayores a los de la Ordenanza."
+palabras_clave: ["deslindes", "ruidos", "vapores", "industria", "distanciamiento", "DOM", "mitigación", "vecinos"]
 relaciones:
   cita: []
   cita_externa: []

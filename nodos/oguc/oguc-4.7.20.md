@@ -8,8 +8,8 @@ vigencia: vigente
 version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '345'
 modificaciones: []
-resumen: ''
-palabras_clave: []
+resumen: "Prohíbe pasillos que generen corrientes de tránsito encontradas e instalaciones (quioscos, mostradores, mamparas) que entorpezcan la desocupación en incendio o pánico."
+palabras_clave: ["evacuación", "quioscos", "mostradores", "obstrucciones", "teatro", "pánico", "vías de escape"]
 relaciones:
   cita: []
   cita_externa: []

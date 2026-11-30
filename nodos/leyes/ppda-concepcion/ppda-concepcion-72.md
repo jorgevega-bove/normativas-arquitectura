@@ -7,8 +7,8 @@ padre: ppda-concepcion-cap-6
 vigencia: vigente
 version: BCN, versión única 17-DIC-2019
 modificaciones: []
-resumen: ''
-palabras_clave: []
+resumen: "En 12 meses la SEREMI de Transportes elabora un programa de control de emisiones del transporte de carga y reporta anualmente antigüedad máxima (DS 300/1994), revisiones técnicas y opacidad."
+palabras_clave: ["transporte de carga", "camiones", "antigüedad máxima", "revisión técnica", "opacidad", "DS 300"]
 relaciones:
   cita: []
   cita_externa:

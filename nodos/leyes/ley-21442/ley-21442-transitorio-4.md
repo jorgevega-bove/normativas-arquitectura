@@ -6,8 +6,8 @@ titulo: "Artículo 4° transitorio"
 padre: ley-21442-transitorios
 vigencia: vigente
 version: "BCN versión consolidada al 2026-09-23 (descargada 2026-11-30)"
-resumen: ""
-palabras_clave: []
+resumen: "Los planes de emergencia y de evacuación (art. 40 de la ley y art. 144 LGUC) se elaboran y actualizan según la Norma Técnica que oficialice el Minvu."
+palabras_clave: ["plan de emergencia", "plan de evacuación", "norma técnica Minvu", "artículo 144 LGUC", "transitorio"]
 relaciones:
   cita: [ley-21442-40, lguc-144]
   cita_externa: []

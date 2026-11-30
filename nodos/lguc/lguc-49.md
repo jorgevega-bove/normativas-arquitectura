@@ -8,8 +8,8 @@ vigencia: vigente
 version: LGUC MINVU act. 21-10-2026 (incorpora Ley 21.826, D.O. 24.06.2026)
 pagina_pdf: 50
 modificaciones: []
-resumen: ''
-palabras_clave: []
+resumen: "Las municipalidades obligadas a tener plan comunal pueden designar una comisión asesora con representantes municipales y particulares, ad honorem y voluntaria para los particulares, y pedir funcionarios públicos para integrarla."
+palabras_clave: ["comisión asesora", "plan regulador comunal", "ad honorem", "participación", "municipalidad"]
 relaciones:
   cita: []
   cita_externa: []

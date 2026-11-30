@@ -8,8 +8,8 @@ vigencia: vigente
 version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '15'
 modificaciones: []
-resumen: ''
-palabras_clave: []
+resumen: "Decreto 47 de 1992 del MINVU, que fija el nuevo texto de la Ordenanza General de Urbanismo y Construcciones y reemplaza la Ordenanza General de Construcciones y Urbanización."
+palabras_clave: ["decreto 47", "OGUC", "promulgación", "1992", "nueva ordenanza", "MINVU"]
 relaciones:
   cita: [lguc-168, ley-16391-2]
   cita_externa: []

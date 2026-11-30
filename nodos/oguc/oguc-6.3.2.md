@@ -9,8 +9,8 @@ version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '500'
 modificaciones:
 - Modificado por D.S. 10 – D.O. 17.12.20, intercala término (vigente desde el 05.05.2025).
-resumen: ''
-palabras_clave: []
+resumen: "Las sanitarias y demás empresas de servicios no pueden exigir más que las normas mínimas de urbanización del título 6; el urbanizador mantiene las obligaciones de los arts. 134 a 136 LGUC."
+palabras_clave: ["empresas sanitarias", "urbanización mínima", "exigencias", "urbanizador", "art. 134 LGUC", "concesionarias", "loteador"]
 relaciones:
   cita: [lguc-134, lguc-135, lguc-136]
   cita_externa: []

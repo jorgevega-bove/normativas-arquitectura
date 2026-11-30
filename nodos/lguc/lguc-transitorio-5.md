@@ -10,8 +10,8 @@ pagina_pdf: 147
 origen: DFL 458 de 1975, artículos transitorios originales
 articulo_origen: Artículo 5
 modificaciones: []
-resumen: ''
-palabras_clave: []
+resumen: "Plazo de un año desde la publicación de la ley para regularizar construcciones o ampliaciones sin permiso de hasta 60 m2, con planos, croquis y certificados, pagando el 50% de los derechos."
+palabras_clave: ["regularización", "construcción sin permiso", "60 m2", "50% derechos municipales", "Colegio de Arquitectos", "transitorio", "ley del mono"]
 relaciones:
   cita: []
   cita_externa: []

@@ -10,8 +10,8 @@ pagina_pdf: 197-198
 modificaciones:
 - Modificado por D.S. 94 - D.O. 18.06.08, reemplaza expresiones en cuadro; por D.S. 57 – D.O. 06.04.23, reemplaza tabla.
 - Modificado por D.S. 75 – D.O. 25.06.01, agrega nuevo artículo.
-resumen: ''
-palabras_clave: []
+resumen: "Procedimiento para calcular la sombra proyectada: plano horizontal o paralelo a la pendiente (si supera 10%), solo orientaciones sur, oriente y poniente, con ángulos por grupo de regiones (sur 63°/57°/51°; oriente y poniente 28°/26°/24°)."
+palabras_clave: ["cálculo de sombra", "ángulos de sombra", "pendiente 10%", "orientación sur", "regiones", "asoleamiento", "rasantes", "planta ortogonal", "tabla de sombras"]
 relaciones:
   cita: []
   cita_externa: []

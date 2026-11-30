@@ -9,8 +9,8 @@ version: LGUC MINVU act. 21-10-2026 (incorpora Ley 21.826, D.O. 24.06.2026)
 pagina_pdf: 11
 modificaciones:
 - Incorpora por el Artículo 88 numeral 1 de la Ley N°21.770 – D.O. 29.09.25.
-resumen: ''
-palabras_clave: []
+resumen: "Permite que la OGUC fije casos en que una técnica habilitante (p. ej. declaración o aviso) sustituya a permisos o autorizaciones de la ley, si basta para proteger su objeto, según la Ley Marco de Autorizaciones Sectoriales."
+palabras_clave: ["técnicas habilitantes", "alternativa al permiso", "autorizaciones sectoriales", "simplificación de trámites", "permisos", "Ley Marco de Autorizaciones Sectoriales"]
 relaciones:
   cita:
   - lguc-9

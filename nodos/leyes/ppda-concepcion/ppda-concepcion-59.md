@@ -7,8 +7,8 @@ padre: ppda-concepcion-cap-4-sec-7
 vigencia: vigente
 version: BCN, versión única 17-DIC-2019
 modificaciones: []
-resumen: ''
-palabras_clave: []
+resumen: "Grupos electrógenos nuevos con motor diésel deben cumplir límites de CO, HC, NOx y MP (Tablas 28-33) desde 2023 y más estrictos desde 2026, según cilindrada y potencia, con certificación ISO 8178 o medición en terreno US-EPA."
+palabras_clave: ["grupo electrógeno", "generador", "motor diésel", "límites de emisión", "NOx", "MP", "ISO 8178", "certificado de origen", "2023", "2026"]
 relaciones:
   cita: []
   cita_externa: []

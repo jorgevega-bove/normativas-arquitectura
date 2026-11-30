@@ -8,8 +8,8 @@ vigencia: vigente
 version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: 339-340
 modificaciones: []
-resumen: ''
-palabras_clave: []
+resumen: "Los patios o espacios libres laterales de teatros pueden tener ancho constante o creciente hacia la calle, con piso en un solo plano y rejas que se puedan mantener abiertas durante las funciones."
+palabras_clave: ["teatro", "patio lateral", "espacio libre", "reja", "salida a calle", "sala de espectáculos"]
 relaciones:
   cita: []
   cita_externa: []

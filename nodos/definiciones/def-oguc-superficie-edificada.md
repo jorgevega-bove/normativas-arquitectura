@@ -11,8 +11,8 @@ version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '40'
 modificaciones:
 - Modificado por D.S. 75 – D.O. 25.06.01, agrega definición.
-resumen: ''
-palabras_clave: []
+resumen: "Superficie de una construcción medida horizontalmente por pisos hasta la cara exterior de los muros perimetrales, sin incluir vacíos, ductos verticales ni escaleras de evacuación."
+palabras_clave: ["superficie edificada", "metros cuadrados construidos", "m² construidos", "cálculo de superficie", "constructibilidad", "superficie útil"]
 relaciones:
   cita: []
   cita_externa: []

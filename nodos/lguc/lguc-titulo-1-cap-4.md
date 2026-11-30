@@ -17,8 +17,8 @@ hijos:
 - lguc-24
 - lguc-25
 - lguc-26
-resumen: ''
-palabras_clave: []
+resumen: "Sanciones: artículos 20 a 26 de la LGUC."
+palabras_clave: ["sanciones", "multas", "infracciones", "responsabilidad", "clausura", "juzgado de policía local"]
 relaciones: {}
 ---
 

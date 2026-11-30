@@ -9,8 +9,8 @@ version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: 61-62
 modificaciones:
 - Modificado por D.S. 217 – D.O. 20.02.02, reemplaza expresión.
-resumen: ''
-palabras_clave: []
+resumen: "La DOM resuelve permisos en 30 días y anteproyectos en 15; con informe favorable de revisor independiente o arquitecto el plazo de permiso baja a 15 días. Permisos múltiples van en un solo expediente."
+palabras_clave: ["plazo de permiso", "plazo DOM", "30 días", "15 días", "anteproyecto", "revisor independiente", "expediente único", "aprobación de permiso"]
 relaciones:
   cita: []
   cita_externa: []

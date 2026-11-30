@@ -9,8 +9,8 @@ version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '199'
 modificaciones:
 - Modificado por D.S. 75 – D.O. 25.06.01, agrega nuevo artículo; por D.S. 103 – D.O. 11.07.07, reemplaza artículo.
-resumen: ''
-palabras_clave: []
+resumen: "Un conjunto armónico puede dividirse en partes (predios de al menos 2.500 m2) o emplazarse en 2 o más predios colindantes con solicitud firmada por todos los dueños, plano de emplazamiento, servidumbres y registro especial de la DOM."
+palabras_clave: ["conjunto armónico", "varios predios", "predios colindantes", "2.500 m2", "subdivisión", "servidumbres de paso", "permiso de edificación", "registro DOM", "normas urbanísticas"]
 relaciones:
   cita: [oguc-2.6.4, oguc-2.1.21]
   cita_externa: []

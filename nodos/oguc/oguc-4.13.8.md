@@ -8,8 +8,8 @@ vigencia: vigente
 version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '374'
 modificaciones: []
-resumen: ''
-palabras_clave: []
+resumen: "Los depósitos de vehículos pueden contener terminales de vehículos en su interior, cumpliendo la normativa general o específica aplicable."
+palabras_clave: ["depósito de vehículos", "terminal de vehículos", "terminal de buses", "locomoción colectiva", "compatibilidad"]
 relaciones:
   cita: []
   cita_externa: []

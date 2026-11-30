@@ -9,8 +9,8 @@ version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '63'
 modificaciones:
 - Modificado por D.S. 115 – D.O. 03.08.02, agrega inciso 3º.
-resumen: ''
-palabras_clave: []
+resumen: "Las modificaciones al proyecto después del permiso se tramitan según arts. 3.1.9 y 5.1.17. En edificios de uso público exigen informe favorable de revisor independiente y de revisor de cálculo estructural."
+palabras_clave: ["modificación de proyecto", "cambios en obra", "revisor independiente", "revisor de cálculo", "edificio de uso público", "permiso modificado"]
 relaciones:
   cita: [oguc-3.1.9, oguc-5.1.17]
   cita_externa: []

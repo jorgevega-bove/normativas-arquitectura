@@ -8,8 +8,8 @@ vigencia: vigente
 version: LGUC MINVU act. 21-10-2026 (incorpora Ley 21.826, D.O. 24.06.2026)
 pagina_pdf: 119
 modificaciones: []
-resumen: ''
-palabras_clave: []
+resumen: "Vencido el plazo o rechazada la reposición, la Alcaldía manda demoler la obra ruinosa sin más trámite, a cuenta del propietario, con fuerza pública y previo desalojo de ocupantes."
+palabras_clave: ["demolición forzosa", "fuerza pública", "desalojo", "obra ruinosa", "a costa del propietario", "alcaldía"]
 relaciones:
   cita:
   - lguc-150

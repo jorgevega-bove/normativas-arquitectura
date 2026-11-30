@@ -11,8 +11,8 @@ version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '34'
 modificaciones:
 - Modificado por D.S. 177 – D.O. 25.01.03, agrega definición.
-resumen: ''
-palabras_clave: []
+resumen: "Piso destinado exclusivamente a las instalaciones del edificio: ventilaciones, aire acondicionado, extractores, estanques y maquinaria de ascensores."
+palabras_clave: ["piso mecánico", "sala de máquinas", "instalaciones", "altura de edificación", "cómputo de pisos", "ascensores"]
 relaciones:
   cita: []
   cita_externa: []

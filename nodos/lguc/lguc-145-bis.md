@@ -9,8 +9,8 @@ version: LGUC MINVU act. 21-10-2026 (incorpora Ley 21.826, D.O. 24.06.2026)
 pagina_pdf: 117
 modificaciones:
 - Incorpora artículo por número 23 del artículo 1 de la Ley N°21.718 – D.O. 29.11.24. (vigente desde el 14.01.25)
-resumen: ''
-palabras_clave: []
+resumen: "Para obras del Estado exentas de permiso (art. 116), antes de su recepción el servicio debe informar a la DOM cómo cumplió el art. 70 y las mitigaciones directas."
+palabras_clave: ["obras del Estado", "infraestructura pública", "mitigación", "recepción de obras", "art. 70", "informe a la DOM"]
 relaciones:
   cita:
   - lguc-116

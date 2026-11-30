@@ -6,8 +6,8 @@ titulo: Promulgación y toma de razón
 padre: ppda-concepcion
 vigencia: vigente
 version: BCN, versión única 17-DIC-2019
-resumen: ''
-palabras_clave: []
+resumen: "Fórmula de promulgación y toma de razón del decreto, firmada por la Presidenta y los ministros, con transcripción de la Subsecretaria (S) del Medio Ambiente."
+palabras_clave: ["promulgación", "toma de razón", "firma", "publicación"]
 relaciones:
   cita: []
   cita_externa: []

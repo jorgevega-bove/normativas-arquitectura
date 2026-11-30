@@ -9,8 +9,8 @@ version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '537'
 modificaciones:
 - Modificado por D.S. 10 – D.O. 23.02.26, reemplaza frase.
-resumen: ''
-palabras_clave: []
+resumen: "Las recepciones o declaraciones juradas de término de obra en zonas de catástrofe no requieren pronunciamiento de otros organismos, salvo modificación de cauces (art. 116 bis D LGUC)."
+palabras_clave: ["recepción", "declaración jurada de término", "catástrofe", "otros organismos", "cauces", "sin autorizaciones"]
 relaciones:
   cita: [lguc-116-bis-d]
   cita_externa: []

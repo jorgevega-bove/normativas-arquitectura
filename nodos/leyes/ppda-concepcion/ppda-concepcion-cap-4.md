@@ -16,8 +16,8 @@ hijos:
 - ppda-concepcion-cap-4-sec-5
 - ppda-concepcion-cap-4-sec-6
 - ppda-concepcion-cap-4-sec-7
-resumen: ''
-palabras_clave: []
+resumen: "Control de emisiones de fuentes estacionarias: material particulado, SO2, NOx, centrales termoeléctricas, disposiciones generales, grandes establecimientos con compensación de emisiones y grupos electrógenos."
+palabras_clave: ["fuentes estacionarias", "calderas", "hornos", "industria", "compensación de emisiones", "grupos electrógenos", "termoeléctricas"]
 relaciones: {}
 ---
 

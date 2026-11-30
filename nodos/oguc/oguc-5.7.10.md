@@ -8,8 +8,8 @@ vigencia: vigente
 version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '455'
 modificaciones: []
-resumen: ''
-palabras_clave: []
+resumen: "Presiones admisibles de terreno para cimientos continuos según su naturaleza (roca 20 a 25 kg/cm2, arena fina 0,5 a 1, fango 0), con rebaja de 20% en apoyos aislados y alza de 20% con viento y sismo."
+palabras_clave: ["presión admisible", "tensión admisible", "capacidad de suelo", "mecánica de suelos", "roca", "arcilla", "arena", "cimientos continuos", "kg/cm2"]
 relaciones:
   cita: []
   cita_externa: []

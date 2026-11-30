@@ -8,8 +8,8 @@ vigencia: vigente
 version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: 553-554
 modificaciones: []
-resumen: ''
-palabras_clave: []
+resumen: "Transitorio del D.S. 177/2003: por seis meses los municipios pueden aplicar las clases de equipamiento de sus planes aunque difieran del art. 2.1.33; luego rige ese artículo."
+palabras_clave: ["clases de equipamiento", "art. 2.1.33", "seis meses", "plan regulador", "enmienda", "DS 177 2003", "transitorio"]
 relaciones:
   cita: [oguc-2.1.33, oguc-2.1.13, oguc-2.1.1]
   cita_externa: []

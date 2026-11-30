@@ -9,8 +9,8 @@ version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '117'
 modificaciones:
 - Modificado por D.S. 29 – D.O. 14.02.26, agrega nuevo artículo 2.1.13. ter.
-resumen: ''
-palabras_clave: []
+resumen: "Cuando la actualización del PRC se hace por enmienda, la Seremi Minvu informa en 30 días sobre integración social; puede observar (20 días para subsanar) y el proyecto solo se promulga con su informe favorable."
+palabras_clave: ["enmienda plan regulador", "actualización PRC", "seremi minvu", "informe favorable", "integración social", "plazo 30 días"]
 relaciones:
   cita: [lguc-28-sexies, oguc-2.1.13]
   cita_externa: []

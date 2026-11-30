@@ -8,8 +8,8 @@ vigencia: vigente
 version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '48'
 modificaciones: []
-resumen: ''
-palabras_clave: []
+resumen: "Los constructores responden por fallas, errores o defectos de la construcción, incluidas obras de subcontratistas y materiales defectuosos, sin perjuicio de acciones contra proveedores."
+palabras_clave: ["responsabilidad del constructor", "defectos", "subcontratistas", "materiales defectuosos", "fallas constructivas"]
 relaciones:
   cita: []
   cita_externa: []

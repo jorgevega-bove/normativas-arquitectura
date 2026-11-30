@@ -9,8 +9,8 @@ version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '427'
 modificaciones:
 - Modificado por D.S. 173 – D.O. 12.03.97; por D.S. 75 – D.O. 25.06.01, reemplaza artículo.
-resumen: ''
-palabras_clave: []
+resumen: "Las variaciones menores respecto del proyecto aprobado (detalles constructivos, instalaciones, terminaciones) se aprueban junto con la recepción definitiva, en resolución simultánea al certificado."
+palabras_clave: ["variaciones menores", "modificaciones menores", "cambios en obra", "recepción definitiva", "planos actualizados", "as built", "terminaciones"]
 relaciones:
   cita: []
   cita_externa: []

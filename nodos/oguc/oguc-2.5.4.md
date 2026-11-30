@@ -9,8 +9,8 @@ version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '182'
 modificaciones:
 - Modificado por D.S. 75 – D.O. 25.06.01, reemplaza artículo.
-resumen: ''
-palabras_clave: []
+resumen: "El plan regulador puede fijar la longitud del ochavo; si no, el DOM la fija entre 4 y 8 m y la consigna en el CIP; si nada se dice, son 4 m."
+palabras_clave: ["ochavo", "largo del ochavo", "chaflán", "esquina", "4 m", "DOM", "certificado de informaciones previas", "sitio esquina"]
 relaciones:
   cita: []
   cita_externa: []

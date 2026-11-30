@@ -9,8 +9,8 @@ version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '113'
 modificaciones:
 - Modificado por D.S. 57 – D.O. 06.04.23, reemplaza vocablos.
-resumen: ''
-palabras_clave: []
+resumen: "Desde el inicio del anteproyecto de PRC, el municipio debe pedir asesoría técnica a las Seremi de Vivienda y Urbanismo y de Medio Ambiente para uniformar criterios antes de enviar el anteproyecto."
+palabras_clave: ["plan regulador comunal", "asesoría técnica", "seremi minvu", "seremi medio ambiente", "anteproyecto PRC"]
 relaciones:
   cita: []
   cita_externa: []

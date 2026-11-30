@@ -9,8 +9,8 @@ version: LGUC MINVU act. 21-10-2026 (incorpora Ley 21.826, D.O. 24.06.2026)
 pagina_pdf: 75
 modificaciones:
 - Incorpora Capitulo IX y los artículos 92, 93, 94, 95, 96, 97, 98 y 99, por numeral 36 del Artículo 5° de la Ley N”21.807 – D.O. 16-02-2026
-resumen: ''
-palabras_clave: []
+resumen: "El decreto alcaldicio de normas urbanísticas especiales fija su vigencia y se publica en el Diario Oficial; el permiso debe pedirse dentro del plazo y la recepción se rige por esas normas, que se extinguen con ella."
+palabras_clave: ["normas urbanísticas especiales", "decreto alcaldicio", "Diario Oficial", "permiso de edificación", "recepción definitiva", "vigencia", "Conservador de Bienes Raíces"]
 relaciones:
   cita: []
   cita_externa: []

@@ -8,8 +8,8 @@ vigencia: vigente
 version: LGUC MINVU act. 21-10-2026 (incorpora Ley 21.826, D.O. 24.06.2026)
 pagina_pdf: 127
 modificaciones: []
-resumen: ''
-palabras_clave: []
+resumen: "Define crecimiento urbano por extensión (nuevo suelo urbanizado por loteo) y por densificación (mayor intensidad de ocupación del suelo); aplica dentro y fuera de los límites urbanos autorizados."
+palabras_clave: ["crecimiento por extensión", "densificación", "loteo", "límite urbano", "definición", "ley de aportes al espacio público"]
 relaciones:
   cita: []
   cita_externa: []

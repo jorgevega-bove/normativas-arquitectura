@@ -9,8 +9,8 @@ version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '56'
 modificaciones:
 - Modificado por D.S. 217 – D.O. 20.02.02, reemplaza artículo.
-resumen: ''
-palabras_clave: []
+resumen: "La DOM debe entregar a los interesados el formulario único nacional del Minvu para cada trámite, con la lista de antecedentes exigidos."
+palabras_clave: ["formulario único nacional", "formularios", "antecedentes", "solicitud", "trámite DOM"]
 relaciones:
   cita: []
   cita_externa: []

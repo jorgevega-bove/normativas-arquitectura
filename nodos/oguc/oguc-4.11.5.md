@@ -8,8 +8,8 @@ vigencia: vigente
 version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '361'
 modificaciones: []
-resumen: ''
-palabras_clave: []
+resumen: "Los centros de reparación automotor se aíslan de predios vecinos con muros cortafuego y medios contra incendio, salvo que no haya edificios colindantes a 6 m o menos; si luego se edifica más cerca, debe cumplirse."
+palabras_clave: ["taller automotriz", "centro de reparación", "muro cortafuego", "6 m", "colindantes", "incendio", "mecánica"]
 relaciones:
   cita: []
   cita_externa: []

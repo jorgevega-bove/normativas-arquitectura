@@ -10,8 +10,8 @@ pagina_pdf: '550'
 modificaciones:
 - Disposición Transitoria agregada a esta Ordenanza por el Artículo primero del D.S. 33 – D.O. 30.09.2024
 - Reemplaza guarismo mediante D.S. 02 – D.O. 16.03.2026
-resumen: ''
-palabras_clave: []
+resumen: "Los permisos de construcción vigentes que no han iniciado obras se prorrogan por 30 meses adicionales (D.S. 33/2024)."
+palabras_clave: ["prórroga de permiso", "caducidad", "permiso vigente", "obras no iniciadas", "30 meses", "vigencia de permiso"]
 relaciones:
   cita: []
   cita_externa: []

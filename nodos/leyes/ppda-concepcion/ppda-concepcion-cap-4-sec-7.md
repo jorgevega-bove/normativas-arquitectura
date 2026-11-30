@@ -12,8 +12,8 @@ hijos:
 - ppda-concepcion-59
 - ppda-concepcion-60
 - ppda-concepcion-61
-resumen: ''
-palabras_clave: []
+resumen: "Control de emisiones de grupos electrógenos (artículos 59 a 61): límites de emisión, mantenciones y relación con una eventual norma nacional."
+palabras_clave: ["grupos electrógenos", "generadores", "motores diésel", "límites de emisión", "mantención"]
 relaciones: {}
 ---
 

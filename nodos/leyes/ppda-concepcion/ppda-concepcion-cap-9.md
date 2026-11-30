@@ -14,8 +14,8 @@ hijos:
 - ppda-concepcion-90
 - ppda-concepcion-91
 - ppda-concepcion-92
-resumen: ''
-palabras_clave: []
+resumen: "Generación de áreas verdes y ciclovías (artículos 88 a 92): arborización urbana, índice de áreas verdes por habitante, exigencias a proyectos inmobiliarios, estudios y 50 km de ciclovías."
+palabras_clave: ["áreas verdes", "arborización", "ciclovías", "proyectos inmobiliarios", "m2 por habitante", "plazas y parques"]
 relaciones: {}
 ---
 

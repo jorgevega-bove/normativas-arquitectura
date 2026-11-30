@@ -9,8 +9,8 @@ version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: 198-199
 modificaciones:
 - Modificado por D.S. 75 – D.O. 25.06.01, agrega nuevo artículo.
-resumen: ''
-palabras_clave: []
+resumen: "Contenido del plano comparativo de sombras: planta del volumen teórico a la izquierda y del proyecto a la derecha, escala 1:250 o 1:500, con medidas, superficies, variaciones y pendiente promedio."
+palabras_clave: ["plano comparativo de sombras", "sombra", "volumen teórico", "escala 1:250", "rasantes", "planos", "expediente de permiso", "pendiente promedio"]
 relaciones:
   cita: []
   cita_externa: []

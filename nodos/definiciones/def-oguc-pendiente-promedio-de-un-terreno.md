@@ -11,8 +11,8 @@ version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '33'
 modificaciones:
 - Modificado por D.S. 217 – D.O. 20.02.02, agrega definición.
-resumen: ''
-palabras_clave: []
+resumen: "Porcentaje de inclinación del terreno respecto al plano horizontal, calculado con un método geográfico o geométrico generalmente aceptado."
+palabras_clave: ["pendiente", "inclinación del terreno", "topografía", "talud", "cálculo de pendiente", "terreno en ladera"]
 relaciones:
   cita: []
   cita_externa: []

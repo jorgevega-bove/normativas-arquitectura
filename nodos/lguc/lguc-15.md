@@ -9,8 +9,8 @@ version: LGUC MINVU act. 21-10-2026 (incorpora Ley 21.826, D.O. 24.06.2026)
 pagina_pdf: 17
 modificaciones:
 - Artículo sustituido por el que aparece en el texto, por el número 3) del artículo único de la Ley Nº 19.472 - D.O. 16.09.96.
-resumen: ''
-palabras_clave: []
+resumen: "Si el Minvu (DDU) o las Seremi conocen que un funcionario infringió la ley, la OGUC o los IPT, deben pedir a Contraloría un sumario administrativo e informar al alcalde y al concejo. Cualquiera puede denunciar."
+palabras_clave: ["sumario administrativo", "denuncia contra funcionario", "Contraloría", "DDU", "SEREMI", "infracción funcionaria", "responsabilidad"]
 relaciones:
   cita: []
   cita_externa: []

@@ -11,8 +11,8 @@ version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '35'
 modificaciones:
 - Modificado por D.S. 75 – D.O. 25.06.01, agrega definición.
-resumen: ''
-palabras_clave: []
+resumen: "Nivel inmediatamente sobre el suelo natural (o resultante si es más bajo), o bajo él si está enterrado menos del 50% de sus paramentos y no es subterráneo."
+palabras_clave: ["primer piso", "piso cero", "nivel de acceso", "planta baja", "subterráneo", "suelo natural"]
 relaciones:
   cita: []
   cita_externa: []

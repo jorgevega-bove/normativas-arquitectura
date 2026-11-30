@@ -9,8 +9,8 @@ version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '309'
 modificaciones:
 - Modificado por D.S. 75 – D.O. 25.06.01, reemplaza inciso 2º.
-resumen: ''
-palabras_clave: []
+resumen: "Muros cortafuego: sobresalen 0,50 m sobre la cubierta y 0,20 m de aleros combustibles; solo admiten vanos de circulación horizontal con cierre automático F-60; ductos que los atraviesan, con cierre automático."
+palabras_clave: ["muro cortafuego", "cortafuegos", "medianero", "cubierta", "puertas cortafuego", "F-60", "ductos", "propagación del fuego", "alero"]
 relaciones:
   cita: [oguc-4.3.3]
   cita_externa: []

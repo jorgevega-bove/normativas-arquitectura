@@ -11,8 +11,8 @@ version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '29'
 modificaciones:
 - Modificado por D.S. 89 – D.O. 29.07.98, agrega definición.
-resumen: ''
-palabras_clave: []
+resumen: "Deslinde superior de la playa hasta donde llegan las olas en las más altas mareas, que sobrepasa tierra adentro la línea de pleamar máxima."
+palabras_clave: ["línea de playa", "borde costero", "pleamar", "marea", "deslinde de playa", "costa"]
 relaciones:
   cita: []
   cita_externa: []

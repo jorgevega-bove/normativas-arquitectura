@@ -9,8 +9,8 @@ version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '223'
 modificaciones:
 - Modificado por D.S. 4 – D.O. 07.03.94, reemplaza expresión inciso 1º.
-resumen: ''
-palabras_clave: []
+resumen: "Las redes y obras de agua potable, alcantarillado y aguas lluvias de una urbanización son de cargo del urbanizador y siguen las normas del MOP y la SISS, el Código Sanitario y la Ley General de Servicios Sanitarios."
+palabras_clave: ["agua potable", "alcantarillado", "aguas lluvias", "redes sanitarias", "urbanizador", "SISS", "Código Sanitario", "servicios sanitarios"]
 relaciones:
   cita: []
   cita_externa: []

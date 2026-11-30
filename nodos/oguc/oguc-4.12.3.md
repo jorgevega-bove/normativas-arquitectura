@@ -9,8 +9,8 @@ version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '363'
 modificaciones:
 - Modificado por D.S. 75 – D.O. 25.06.01, sustituye artículo
-resumen: ''
-palabras_clave: []
+resumen: "La altura mínima libre de establos y caballerizas es de 3 m."
+palabras_clave: ["caballeriza", "establo", "altura libre", "3 m", "altura mínima", "animales"]
 relaciones:
   cita: []
   cita_externa: []

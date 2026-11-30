@@ -11,8 +11,8 @@ version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '38'
 modificaciones:
 - Modificado por D.S. 173 – D.O. 12.03.01; por D.S. 75 – D.O. 25.06.01, sustituye definición.
-resumen: ''
-palabras_clave: []
+resumen: "Profesional competente inscrito en el Registro del Minvu que verifica e informa a la DOM que anteproyectos, proyectos y obras cumplen la normativa; puede ser persona jurídica."
+palabras_clave: ["revisor independiente", "RI", "DOM", "revisión de proyecto", "Registro Minvu", "verificación normativa"]
 relaciones:
   cita: []
   cita_externa: []

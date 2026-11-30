@@ -8,8 +8,8 @@ vigencia: vigente
 version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: 517-518
 modificaciones: []
-resumen: ''
-palabras_clave: []
+resumen: "Antecedentes mínimos de la propuesta de plan regulador comunal o seccional en catástrofe: memoria explicativa con estudio de riesgo, ordenanza local y planos con las firmas indicadas."
+palabras_clave: ["catástrofe", "plan regulador comunal", "memoria explicativa", "estudio de riesgo", "ordenanza local", "planos", "plan seccional", "mapas de amenaza"]
 relaciones:
   cita: []
   cita_externa: []

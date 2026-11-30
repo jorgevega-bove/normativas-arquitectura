@@ -10,8 +10,8 @@ pagina_pdf: '196'
 modificaciones:
 - Modificado por D.S. 177 – D.O. 25.01.03, intercala inciso 2º.
 - Modificado por D.S. 75 – D.O. 25.06.01, agrega nuevo artículo.
-resumen: ''
-palabras_clave: []
+resumen: "Las edificaciones aisladas pueden sobrepasar opcionalmente las rasantes si su sombra sobre los vecinos no supera la del volumen teórico edificable, con un plano comparativo; la DOM no revisa los cálculos."
+palabras_clave: ["rasantes", "sombra proyectada", "volumen teórico", "edificación aislada", "superar rasante", "plano comparativo de sombras", "retranqueo", "asoleamiento"]
 relaciones:
   cita: [oguc-2.6.3, oguc-2.6.14]
   cita_externa: []

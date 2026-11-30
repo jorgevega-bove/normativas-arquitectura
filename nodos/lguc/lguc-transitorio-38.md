@@ -11,8 +11,8 @@ origen: Disposiciones de la Ley N°20.791 – D.O. 29.10.14.
 articulo_origen: Artículo 1
 modificaciones:
 - Ver Ley N°20.791 completa en www.minvu.cl.
-resumen: ''
-palabras_clave: []
+resumen: "Modificaciones de la Ley 20.791 a la LGUC: incisos en el artículo 28, nuevo 28 bis, cambios en los artículos 46, 51 letra c), 59, nuevo 59 bis, 88, 99, 121 y 122."
+palabras_clave: ["Ley 20.791", "afectaciones de utilidad pública", "artículo 59", "28 bis", "59 bis", "121", "122", "modificación LGUC"]
 relaciones:
   cita: []
   cita_externa:

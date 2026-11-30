@@ -11,8 +11,8 @@ version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '35'
 modificaciones:
 - Modificado por D.S. 193 – D.0. 13.01.06, agrega definición.
-resumen: ''
-palabras_clave: []
+resumen: "Inmueble no habitado permanentemente desatendido, por falta de cierros, protecciones, aseo o mantención, u otras circunstancias de abandono o deterioro que afecten su entorno inmediato."
+palabras_clave: ["propiedad abandonada", "inmueble abandonado", "sitio eriazo", "deterioro", "falta de cierro", "mantención"]
 relaciones:
   cita: []
   cita_externa: []

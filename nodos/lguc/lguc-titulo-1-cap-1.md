@@ -18,8 +18,8 @@ hijos:
 - lguc-5
 - lguc-6
 - lguc-7
-resumen: ''
-palabras_clave: []
+resumen: "Normas de competencia de la LGUC, en los artículos 1 a 7 (incluido el 2 bis)."
+palabras_clave: ["competencia", "MINVU", "SEREMI", "DOM", "artículo 1", "atribuciones", "ordenanza general"]
 relaciones: {}
 ---
 

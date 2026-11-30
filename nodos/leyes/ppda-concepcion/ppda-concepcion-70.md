@@ -7,8 +7,8 @@ padre: ppda-concepcion-cap-6
 vigencia: vigente
 version: BCN, versión única 17-DIC-2019
 modificaciones: []
-resumen: ''
-palabras_clave: []
+resumen: "La SEREMI de Transportes pide a las plantas de revisión técnica de la zona informar semestralmente cuántos vehículos revisan y su cumplimiento de límites de emisión."
+palabras_clave: ["revisión técnica", "informe semestral", "SEREMI de Transportes", "límites de emisión", "vehículos"]
 relaciones:
   cita: []
   cita_externa: []

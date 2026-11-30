@@ -9,8 +9,8 @@ version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '288'
 modificaciones:
 - Modificado por D.S. 75 – D.O. 25.06.01, agrega nuevo artículo.
-resumen: ''
-palabras_clave: []
+resumen: "Ascensores, escaleras mecánicas, rampas mecánicas y pasillos móviles no se consideran vías de evacuación, salvo las excepciones del artículo 4.2.21."
+palabras_clave: ["ascensor", "escalera mecánica", "vías de evacuación", "pasillo móvil", "evacuación"]
 relaciones:
   cita: [oguc-4.2.21]
   cita_externa: []

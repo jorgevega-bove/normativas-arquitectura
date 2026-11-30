@@ -9,8 +9,8 @@ version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: 493-498
 modificaciones:
 - Modificada por D.S. 21 – D.O. 26.09.25, reemplaza artículo.
-resumen: ''
-palabras_clave: []
+resumen: "Condominios de densificación predial (Ley 21.442 art. 79): hasta 3 o 4 viviendas nuevas (hasta 12 con programa MINVU) en predios de 100 m2 o más, con normas propias de altura, adosamiento, distanciamientos, patio y estacionamientos."
+palabras_clave: ["densificación predial", "condominio tipo A", "Ley 21.442", "copropiedad", "vivienda adicional", "adosamiento", "patio mínimo", "antejardín", "estacionamientos", "segunda vivienda"]
 relaciones:
   cita: [ley-21442-79, oguc-2.3.3, oguc-2.1.26, oguc-4.1.1, oguc-2.1.17, ley-21442-80, ley-21442-60, oguc-2.4.2, oguc-2.6.2, oguc-2.6.17, oguc-6.4.2, oguc-5.1.4, oguc-5.1.6, oguc-5.1.25, oguc-2.2.4]
   cita_externa: []

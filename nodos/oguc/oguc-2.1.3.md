@@ -11,8 +11,8 @@ modificaciones:
 - Modificado por D.S. 57 – D.O. 06.04.23, reemplaza vocablo “acción” por “competencia”.
 - Modificado por D.S. 112 – D.O. 05.01.93; por D.S. 101 – D.O. 22.12.93; por D.S. 89 –D.O. 29.07.98; por D.S. 103 – D.O. 11.07.2007; por D.S. N°57 – D.O. 06.04.23, reemplaza expresión.
 - Modificado por D.S. 57 – D.O. 06.04.23, agrega nuevo inciso final.
-resumen: ''
-palabras_clave: []
+resumen: "Cada IPT se elabora según su ámbito de competencia; en territorios no planificados puede fijar disposiciones transitorias supletorias del otro nivel, que caducan al entrar en vigencia el instrumento propio y no obligan al nuevo."
+palabras_clave: ["instrumentos de planificación territorial", "ámbito de competencia", "disposiciones transitorias", "normas supletorias", "plan intercomunal", "plan comunal", "territorio no planificado"]
 relaciones:
   cita: [lguc-28-quinquies]
   cita_externa: []

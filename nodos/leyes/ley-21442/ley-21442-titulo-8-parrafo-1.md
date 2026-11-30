@@ -6,8 +6,8 @@ titulo: "Párrafo 1° De la resolución judicial"
 padre: ley-21442-titulo-8
 vigencia: vigente
 version: "BCN versión consolidada al 2026-09-23 (descargada 2026-11-30)"
-resumen: ""
-palabras_clave: []
+resumen: "Resolución judicial de conflictos de copropiedad (artículos 44 y 45)."
+palabras_clave: ["juzgado de policía local", "tribunales", "conflictos", "resolución judicial", "condominio"]
 relaciones:
   cita: []
   cita_externa: []

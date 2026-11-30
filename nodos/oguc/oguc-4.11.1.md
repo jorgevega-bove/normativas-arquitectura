@@ -8,8 +8,8 @@ vigencia: vigente
 version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '361'
 modificaciones: []
-resumen: ''
-palabras_clave: []
+resumen: "Edificios de estacionamiento: acceso de vehículos a pisos por montacargas o rampa de pendiente máxima 20%, y altura libre mínima de 2,20 m por piso."
+palabras_clave: ["edificio de estacionamiento", "estacionamientos", "rampa vehicular", "pendiente 20%", "altura libre", "2,20 m", "montacargas", "parking"]
 relaciones:
   cita: []
   cita_externa: []

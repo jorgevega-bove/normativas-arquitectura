@@ -10,8 +10,8 @@ pagina_pdf: '359'
 modificaciones:
 - Modificado por D.S.217 – D.O. 20.02.02, sustituye guarismo.
 - Modificado por D.S. 75 – D.O. 25.06.01, agrega artículo, por D.S. 50 – D.O. 04.03.16, reemplaza guarismo.
-resumen: ''
-palabras_clave: []
+resumen: "Con carros de mercadería, el paso por cajas no es vía de evacuación y se intercalan salidas cada 40 m máx.; sin carros, las cajas pueden ser salida con ancho libre mínimo de 0,90 m."
+palabras_clave: ["cajas registradoras", "supermercado", "carros", "salidas de evacuación", "40 m", "0,90 m", "silla de ruedas", "comercio"]
 relaciones:
   cita: []
   cita_externa: []

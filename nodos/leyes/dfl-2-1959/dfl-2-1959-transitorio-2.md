@@ -6,8 +6,8 @@ titulo: "Artículo 2 transitorio"
 padre: dfl-2-1959-transitorios
 vigencia: vigente
 version: "BCN versión consolidada al 2020-02-24 (descargada 2026-11-30)"
-resumen: ""
-palabras_clave: []
+resumen: "Deudas hipotecarias anteriores con la Corporación de la Vivienda de hasta 10.000 pesos pueden cancelarse con 50% de rebaja, y las de 10.000 a 20.000 con rebaja de 5.000 pesos, si se pagan antes del 31 de diciembre de 1959."
+palabras_clave: ["rebaja deuda", "prepago", "mutuos anteriores", "Corporación de la Vivienda", "31 diciembre 1959", "transitorio"]
 relaciones:
   cita: []
   cita_externa: []

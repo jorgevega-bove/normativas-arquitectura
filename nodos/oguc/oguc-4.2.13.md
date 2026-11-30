@@ -9,8 +9,8 @@ version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '290'
 modificaciones:
 - Modificado por D.S. 75 – D.O. 25.06.01, agrega artículo.
-resumen: ''
-palabras_clave: []
+resumen: "Distancia máxima de 40 m desde la puerta de un departamento, oficina o local hasta la escalera de evacuación en pisos distintos al de salida; 60 m con rociadores automáticos y Estudio de Seguridad."
+palabras_clave: ["distancia a escalera", "recorrido de evacuación", "40 m", "60 m", "rociadores", "sprinklers", "estudio de seguridad"]
 relaciones:
   cita: [oguc-4.2.17]
   cita_externa: []

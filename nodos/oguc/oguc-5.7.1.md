@@ -9,8 +9,8 @@ version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '453'
 modificaciones:
 - Modificado por D.S. 112 – D.O. 05.01.93, agrega coma en inciso 1º.
-resumen: ''
-palabras_clave: []
+resumen: "Los edificios definitivos tienen fundaciones de hormigón armado, albañilería, pilotes u hormigón, sobre el terreno o sobre pilares; el pilotaje de madera queda 0,30 m bajo la cota mínima de la napa."
+palabras_clave: ["fundaciones", "cimientos", "pilotes", "napa freática", "hormigón armado", "pilotaje de madera", "cimentación"]
 relaciones:
   cita: []
   cita_externa: []

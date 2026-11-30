@@ -9,8 +9,8 @@ version: LGUC MINVU act. 21-10-2026 (incorpora Ley 21.826, D.O. 24.06.2026)
 pagina_pdf: 47
 modificaciones:
 - Artículo 5 número 21 de la Ley N°21.807 – D. O.26.02.26, agrega artículo.
-resumen: ''
-palabras_clave: []
+resumen: "En comunas sin plan intercomunal, el plan comunal o seccional aprobado por el concejo se promulga por decreto alcaldicio y va a Contraloría para toma de razón, que se pronuncia en 3 meses, prorrogables un mes."
+palabras_clave: ["promulgación PRC", "decreto alcaldicio", "Contraloría", "toma de razón", "3 meses", "concejo municipal", "EAE"]
 relaciones:
   cita:
   - lguc-28-octies

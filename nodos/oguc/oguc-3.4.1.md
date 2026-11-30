@@ -17,8 +17,8 @@ modificaciones:
 - Modificado por D.S. 75 - D.O. 25.06.01, agrega inciso 4º.
 - Modificado por D.S. 99 - D.O. 06.09.08, agrega inciso.
 - Modificado por D.S. 10 – D.O. 28.11.18, agrega nuevo inciso.
-resumen: ''
-palabras_clave: []
+resumen: "Antecedentes para solicitar la recepción definitiva total o parcial de obras de urbanización: solicitud, certificados de SERVIU, sanitarias, electricidad, gas, ornato, Registro de Proyectos Inmobiliarios y ejecución de medidas del IMIV."
+palabras_clave: ["recepción definitiva", "urbanización", "recepción parcial", "certificados de ejecución", "SERVIU", "loteo", "Registro de Proyectos Inmobiliarios", "obras de urbanización"]
 relaciones:
   cita: [oguc-2.2.4, ley-18168-7-quater, lguc-118]
   cita_externa: []

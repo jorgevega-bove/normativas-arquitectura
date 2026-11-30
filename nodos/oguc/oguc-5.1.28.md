@@ -9,8 +9,8 @@ version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: 417-419
 modificaciones:
 - Modificado por D.S. 28 – D.O. 23.01.26, agrega nuevo artículo 5.1.28.
-resumen: ''
-palabras_clave: []
+resumen: "El MINVU puede autorizar proyectos tipo, de vivienda o equipamiento vecinal no industrializados y de viviendas industrializadas, ante SEREMI o ministerio, con aprobación previa, planos y especificaciones técnicas."
+palabras_clave: ["proyecto tipo", "vivienda industrializada", "vivienda prefabricada", "planos tipo", "autorización MINVU", "equipamiento vecinal", "vivienda modular"]
 relaciones:
   cita: [oguc-5.1.7, oguc-5.1.25, oguc-4.1.11, oguc-5.1.6, oguc-7.2.3]
   cita_externa: []

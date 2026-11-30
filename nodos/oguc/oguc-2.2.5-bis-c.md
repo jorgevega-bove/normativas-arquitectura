@@ -8,8 +8,8 @@ vigencia: vigente
 version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '149'
 modificaciones: []
-resumen: ''
-palabras_clave: []
+resumen: "Tope de cesiones o aportes por densificación: 44% del terreno original o su avalúo fiscal, acumulativo por terreno; fija el criterio de mismo predio, ajuste por beneficios de constructibilidad y regla de conjunto armónico en varios predios."
+palabras_clave: ["tope 44%", "cesión acumulativa", "avalúo fiscal", "conjunto armónico", "mismo terreno", "beneficios urbanísticos", "aporte al espacio público", "densificación", "fusión", "subdivisión"]
 relaciones:
   cita: [oguc-2.2.5-bis, oguc-2.2.5-bis-b]
   cita_externa: []

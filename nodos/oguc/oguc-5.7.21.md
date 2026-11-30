@@ -8,8 +8,8 @@ vigencia: vigente
 version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: 458-459
 modificaciones: []
-resumen: ''
-palabras_clave: []
+resumen: "Pilotes de madera de calidad aceptada y siempre bajo agua; pilotes de hormigón armado de máximo 15 m, de mayor largo por partes, sin trasladarse antes de 28 días; pilotes de acero según normas de metales."
+palabras_clave: ["pilotes de madera", "pilotes de hormigón", "15 m", "28 días", "pilotes de acero", "fundaciones", "pilotaje"]
 relaciones:
   cita: []
   cita_externa: []

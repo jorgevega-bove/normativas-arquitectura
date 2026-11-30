@@ -8,8 +8,8 @@ vigencia: vigente
 version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '367'
 modificaciones: []
-resumen: ''
-palabras_clave: []
+resumen: "Define terminales de locomoción colectiva urbana (terminales y depósitos de vehículos, estaciones de intercambio modal, terminales externos). Sus edificaciones cumplen normas de uso público, habitabilidad y seguridad."
+palabras_clave: ["terminal de buses", "locomoción colectiva", "transporte público", "depósito de vehículos", "estación de intercambio modal", "terminal externo", "edificio de uso público"]
 relaciones:
   cita: []
   cita_externa: []

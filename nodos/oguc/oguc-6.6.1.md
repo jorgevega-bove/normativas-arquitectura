@@ -8,8 +8,8 @@ vigencia: vigente
 version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '509'
 modificaciones: []
-resumen: ''
-palabras_clave: []
+resumen: "El MINVU puede, por resolución, dar beneficios de normas urbanísticas en polígonos a proyectos de viviendas integradas: FSEV, Programa de Integración Social y Territorial, u otros con al menos 20% de viviendas con subsidio."
+palabras_clave: ["viviendas integradas", "integración social", "beneficios urbanísticos", "polígono", "DS 49", "DS 19", "subsidio", "20% viviendas", "vulnerables"]
 relaciones:
   cita: []
   cita_externa: []

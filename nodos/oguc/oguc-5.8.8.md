@@ -8,8 +8,8 @@ vigencia: vigente
 version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '465'
 modificaciones: []
-resumen: ''
-palabras_clave: []
+resumen: "Los andamios fijos en vías públicas dejan libre 2,50 m de altura, tienen primer piso entablado con borde de 0,30 m y ancho máximo igual al de la acera menos 0,50 m. Sobre 12 m o cargas pesadas exigen planos y cálculos."
+palabras_clave: ["andamio", "andamiaje", "2,50 m", "acera", "tablones", "contravientos", "planos tipo", "12 m", "seguridad"]
 relaciones:
   cita: []
   cita_externa: []

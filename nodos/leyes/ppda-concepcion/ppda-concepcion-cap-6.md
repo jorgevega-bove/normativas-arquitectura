@@ -16,8 +16,8 @@ hijos:
 - ppda-concepcion-70
 - ppda-concepcion-71
 - ppda-concepcion-72
-resumen: ''
-palabras_clave: []
+resumen: "Control de emisiones del transporte (artículos 66 a 72): recambio de buses, reducción de emisiones del transporte público, opacidad, revisión técnica, gestión del transporte urbano y transporte de carga."
+palabras_clave: ["transporte", "buses", "revisión técnica", "opacidad", "transporte de carga", "transporte público", "emisiones vehiculares"]
 relaciones: {}
 ---
 

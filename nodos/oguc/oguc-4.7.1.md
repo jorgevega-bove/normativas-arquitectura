@@ -9,8 +9,8 @@ version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '339'
 modificaciones:
 - Modificado por D.S. 50 – D.O. 04.03.16, reemplaza expresiones.
-resumen: ''
-palabras_clave: []
+resumen: "Accesos a calle de teatros y locales de reunión pública según cabida: más de 1.000 personas, dos calles de 12 m o una más espacio libre; 500 a 1.000, acceso principal más patio de 2,60 m; menos de 500, calle o espacio de 9 m."
+palabras_clave: ["teatro", "cine", "auditorio", "sala de espectáculos", "reunión pública", "acceso a calle", "cabida", "patio lateral", "evacuación"]
 relaciones:
   cita: []
   cita_externa: [NCh 935/1]

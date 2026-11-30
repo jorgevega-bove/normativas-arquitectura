@@ -7,8 +7,8 @@ padre: ppda-concepcion-cap-4-sec-5
 vigencia: vigente
 version: BCN, versión única 17-DIC-2019
 modificaciones: []
-resumen: ''
-palabras_clave: []
+resumen: "Las emisiones medidas se corrigen por oxígeno: calderas 3% (gas y líquidos) o 6% (sólidos); hornos 8% vidrio, 10% cemento, 11% cal; referidas a 25 ºC y 1 atm."
+palabras_clave: ["corrección por oxígeno", "medición de emisiones", "calderas", "hornos", "chimenea", "condiciones normales"]
 relaciones:
   cita: []
   cita_externa: []

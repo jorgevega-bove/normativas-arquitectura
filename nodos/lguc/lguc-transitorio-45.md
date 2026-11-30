@@ -11,8 +11,8 @@ origen: Disposiciones transitorias de la Ley N°20.958 – D.O. 15.10.2016. Apor
 articulo_origen: Artículo segundo
 modificaciones:
 - Frase reemplazada por el número 2 del Artículo único de la Ley N°21.284 - D.O. 12.11.20.
-resumen: ''
-palabras_clave: []
+resumen: "Sin plan de inversiones, el municipio cobra los aportes en dinero pero solo puede usar un tercio para elaborar el plan; tras otros dos años puede pagar expropiaciones del artículo 59 o proyectos del plan intercomunal."
+palabras_clave: ["aportes al espacio público", "plan de inversiones", "movilidad", "un tercio", "expropiaciones", "artículo 59", "plan intercomunal", "Ley 20.958"]
 relaciones:
   cita: []
   cita_externa: []

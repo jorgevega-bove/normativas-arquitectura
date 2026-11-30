@@ -6,8 +6,8 @@ titulo: "Párrafo 3° De la reclamación y su procedimiento"
 padre: ley-21442-titulo-14
 vigencia: vigente
 version: "BCN versión consolidada al 2026-09-23 (descargada 2026-11-30)"
-resumen: ""
-palabras_clave: []
+resumen: "Reclamación contra administradores y su procedimiento ante la SEREMI (artículos 90 a 96)."
+palabras_clave: ["reclamación", "procedimiento sancionatorio", "SEREMI", "recursos", "prescripción", "administrador"]
 relaciones:
   cita: []
   cita_externa: []

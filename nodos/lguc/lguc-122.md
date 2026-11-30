@@ -9,8 +9,8 @@ version: LGUC MINVU act. 21-10-2026 (incorpora Ley 21.826, D.O. 24.06.2026)
 pagina_pdf: 103
 modificaciones:
 - Inciso incorporado por el número 4. Del artículo 1°. - de la Ley N°19.939 – D.O. 13.02.04, y sustituida por el que aparece en el texto, por el número 10) del Artículo 1°.- de la Ley N°20.791 – D.O. 29.10.14.
-resumen: ''
-palabras_clave: []
+resumen: "En los antejardines fijados por planes reguladores solo se permiten las construcciones que la OGUC o el plan admitan expresamente; pueden autorizarse construcciones provisorias (art. 124)."
+palabras_clave: ["antejardín", "construcciones en antejardín", "plan regulador", "construcción provisoria", "cierre del antejardín", "estacionamiento en antejardín"]
 relaciones:
   cita:
   - lguc-124

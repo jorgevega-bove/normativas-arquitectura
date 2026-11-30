@@ -9,8 +9,8 @@ version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '235'
 modificaciones:
 - Modificado por D.S. 61 – D.O. 28.04.04, agrega artículo.
-resumen: ''
-palabras_clave: []
+resumen: "Las promesas de compraventa de viviendas, locales u oficinas de inmobiliarias deben cumplir el art. 138 bis LGUC; los anticipos se caucionan con boleta o póliza irrevocable por el monto entregado, vigente 60 días más que el plazo."
+palabras_clave: ["promesa de compraventa", "anticipo", "boleta de garantía", "póliza de seguro", "inmobiliaria", "promitente comprador", "notario", "artículo 138 bis"]
 relaciones:
   cita: [lguc-138-bis]
   cita_externa: []

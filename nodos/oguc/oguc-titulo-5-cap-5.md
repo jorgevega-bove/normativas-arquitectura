@@ -8,8 +8,8 @@ nombre: MATERIALES DE CONSTRUCCIÓN
 vigencia: vigente
 version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: 437-438
-resumen: ''
-palabras_clave: []
+resumen: "Capítulo sobre materiales de construcción (arts. 5.5.1 a 5.5.7)."
+palabras_clave: ["materiales de construcción", "materiales", "calidad de materiales", "hormigón", "acero", "albañilería", "madera"]
 hijos: [oguc-5.5.1, oguc-5.5.2, oguc-5.5.3, oguc-5.5.4, oguc-5.5.5, oguc-5.5.6, oguc-5.5.7]
 ---
 

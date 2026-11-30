@@ -10,8 +10,8 @@ pagina_pdf: 156
 origen: Disposiciones transitorias de la ley N°20.599, D.O. 11.06.2012.
 articulo_origen: Artículo 3
 modificaciones: []
-resumen: ''
-palabras_clave: []
+resumen: "Subtel o el organismo que la reemplace tiene 12 meses desde la publicación de la Ley 20.599 para cumplir lo dispuesto en el inciso tercero del artículo 7 de la Ley General de Telecomunicaciones."
+palabras_clave: ["telecomunicaciones", "Subtel", "artículo 7 ley 18.168", "12 meses", "Ley 20.599", "antenas", "plazo"]
 relaciones:
   cita: []
   cita_externa:

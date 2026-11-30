@@ -9,8 +9,8 @@ version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '421'
 modificaciones:
 - Modificado por D.S. 173 – D.O. 12.03.97; por D.S. 75 – D.O. 25.06.01, sustituye artículo.
-resumen: ''
-palabras_clave: []
+resumen: "Los funcionarios de la DOM, el revisor independiente y el inspector técnico tienen libre acceso a las obras para verificar el cumplimiento de la normativa."
+palabras_clave: ["acceso a obras", "inspector técnico", "ITO", "inspección de obra", "revisor independiente", "fiscalizador"]
 relaciones:
   cita: []
   cita_externa: []

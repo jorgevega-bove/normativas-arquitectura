@@ -6,8 +6,8 @@ titulo: "TÍTULO V DE LOS BIENES DE LA COPROPIEDAD"
 padre: ley-21442-articulo-primero
 vigencia: vigente
 version: "BCN versión consolidada al 2026-09-23 (descargada 2026-11-30)"
-resumen: ""
-palabras_clave: []
+resumen: "Bienes de la copropiedad: bienes de derecho exclusivo, bienes comunes, su uso y el uso y goce exclusivo de bienes comunes."
+palabras_clave: ["bienes comunes", "bienes exclusivos", "uso y goce exclusivo", "copropiedad", "áreas comunes"]
 relaciones:
   cita: []
   cita_externa: []

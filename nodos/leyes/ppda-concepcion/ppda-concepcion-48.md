@@ -7,8 +7,8 @@ padre: ppda-concepcion-cap-4-sec-6-1
 vigencia: vigente
 version: BCN, versión única 17-DIC-2019
 modificaciones: []
-resumen: ''
-palabras_clave: []
+resumen: "La SEREMI publica en 12 meses la resolución que lista los grandes establecimientos existentes; estos reportan en 9 meses sus fuentes, controles, ciclo y mediciones. Los omitidos se tratan como nuevos y deben compensar."
+palabras_clave: ["grandes establecimientos", "caracterización de fuentes", "reporte a la SEREMI", "compensación de emisiones", "listado"]
 relaciones:
   cita: []
   cita_externa: []

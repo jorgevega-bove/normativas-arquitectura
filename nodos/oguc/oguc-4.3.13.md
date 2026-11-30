@@ -9,8 +9,8 @@ version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '309'
 modificaciones:
 - Modificado por D.S. 75 – D.O. 25.06.01, reemplaza inciso 2º.
-resumen: ''
-palabras_clave: []
+resumen: "Edificios con aire acondicionado central deben tener detectores de humo en los ductos principales que desconecten el sistema, y un tablero de desconexión junto al tablero eléctrico general."
+palabras_clave: ["aire acondicionado", "detector de humo", "ductos", "climatización central", "tablero eléctrico", "incendio"]
 relaciones:
   cita: []
   cita_externa: []

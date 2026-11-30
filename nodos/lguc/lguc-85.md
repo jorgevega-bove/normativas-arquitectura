@@ -9,8 +9,8 @@ version: LGUC MINVU act. 21-10-2026 (incorpora Ley 21.826, D.O. 24.06.2026)
 pagina_pdf: 65
 modificaciones:
 - Artículo agregado por el numeral 4 del Artículo tercero de la Ley N°21.450 – D.O. 27.05.22.
-resumen: ''
-palabras_clave: []
+resumen: "La municipalidad puede vender en subasta los terrenos sobrantes de expropiaciones o dar opción de compra a propietarios colindantes, con precio fijado por la DOM sobre el valor expropiado reajustado al valor comercial."
+palabras_clave: ["terrenos sobrantes", "retazos", "subasta pública", "colindantes", "precio DOM", "expropiación"]
 relaciones:
   cita: []
   cita_externa: []

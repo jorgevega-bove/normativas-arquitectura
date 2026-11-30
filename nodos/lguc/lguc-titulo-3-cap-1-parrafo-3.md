@@ -17,8 +17,8 @@ hijos:
 - lguc-113
 - lguc-114
 - lguc-115
-resumen: ''
-palabras_clave: []
+resumen: "Edificios y viviendas acogidos a la Ley de Propiedad Horizontal: artículos 110 a 115."
+palabras_clave: ["propiedad horizontal", "copropiedad", "condominio", "edificios de departamentos", "copropiedad inmobiliaria"]
 relaciones: {}
 ---
 

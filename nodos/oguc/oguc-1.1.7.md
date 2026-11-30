@@ -8,8 +8,8 @@ vigencia: vigente
 version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '44'
 modificaciones: []
-resumen: ''
-palabras_clave: []
+resumen: "Las DOM deben dar acceso a cualquier persona a los documentos públicos vinculados a la LGUC, la OGUC o los IPT (oficios, actas, resoluciones); las copias son de cargo del solicitante."
+palabras_clave: ["acceso a documentos", "DOM", "transparencia", "copias", "expediente", "información pública", "probidad"]
 relaciones:
   cita: []
   cita_externa: []

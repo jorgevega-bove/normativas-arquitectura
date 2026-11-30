@@ -7,8 +7,8 @@ padre: ppda-concepcion-cap-10-sec-1
 vigencia: vigente
 version: BCN, versión única 17-DIC-2019
 modificaciones: []
-resumen: ''
-palabras_clave: []
+resumen: "En 12 meses la SEREMI de Salud, con el Minsal y Medio Ambiente, desarrolla indicadores de morbilidad y mortalidad para seguir los efectos en salud atribuidos a las medidas del Plan."
+palabras_clave: ["indicadores de salud", "morbilidad", "mortalidad", "SEREMI de Salud", "seguimiento"]
 relaciones:
   cita: []
   cita_externa: []

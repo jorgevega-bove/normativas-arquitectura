@@ -10,8 +10,8 @@ pagina_pdf: 151
 origen: Disposición de artículos transitorios de la Ley N°20.251, D.O. 04.03.08.
 articulo_origen: Artículo 1
 modificaciones: []
-resumen: ''
-palabras_clave: []
+resumen: "Regularización simplificada, en 3 años, de viviendas sociales o de hasta 520 UF sin recepción, con permiso y recepción simultáneos; no en zonas de riesgo, DOM resuelve en 90 días, derechos rebajados al menos 50%."
+palabras_clave: ["regularización", "vivienda social", "520 UF", "Ley 20.251", "ley del mono", "permiso y recepción simultáneos", "certificado de regularización", "zona de riesgo"]
 relaciones:
   cita: []
   cita_externa:

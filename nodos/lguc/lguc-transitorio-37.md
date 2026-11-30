@@ -10,8 +10,8 @@ pagina_pdf: 164
 origen: Disposiciones de la Ley N°20.772, D.O. 05.09.2014. Modifica Ley N°20.671, con objeto de suprimir el Límite Máximo para Regularizar Ampliaciones en Viviendas Sociales, siempre que la superficie edificada total, no exceda de noventa metros cuadrados.
 articulo_origen: Artículo transitorio
 modificaciones: []
-resumen: ''
-palabras_clave: []
+resumen: "El plazo de dos años del artículo 1 de la Ley 20.671 se cuenta desde la publicación de la Ley 20.772."
+palabras_clave: ["Ley 20.772", "Ley 20.671", "plazo dos años", "regularización", "ampliación vivienda social", "transitorio"]
 relaciones:
   cita: []
   cita_externa:

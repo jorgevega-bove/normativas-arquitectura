@@ -8,8 +8,8 @@ vigencia: vigente
 version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '335'
 modificaciones: []
-resumen: ''
-palabras_clave: []
+resumen: "Puertas de recintos docentes y de hogares: no correderas, abren hacia afuera, ancho mínimo según nivel (0,80 o 0,90 m) y dos salidas distantes 5 m si el recinto supera 60 m2. Reglas de salidas en dormitorios de hogares."
+palabras_clave: ["puertas", "sala de clases", "dos salidas", "60 m2", "puerta corredera", "dormitorio", "colegio", "ancho de puerta"]
 relaciones:
   cita: []
   cita_externa: []

@@ -8,8 +8,8 @@ vigencia: vigente
 version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '443'
 modificaciones: []
-resumen: ''
-palabras_clave: []
+resumen: "Tabiques de albañilería de ladrillo de 0,12 m mínimo; menores con amarras de fierro cada 0,50 m y longitud máxima de 25 veces el espesor; tabiques de bloques de vidrio de 10 cm solo para luz y peso propio."
+palabras_clave: ["tabique de ladrillo", "bloques de vidrio", "espesor mínimo 12 cm", "albañilería", "tabiquería", "amarras"]
 relaciones:
   cita: []
   cita_externa: []

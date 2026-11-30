@@ -9,8 +9,8 @@ version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '457'
 modificaciones:
 - Modificado por D.S. 75 – D.O. 25.06.01, reemplaza artículo.
-resumen: ''
-palabras_clave: []
+resumen: "En obras sin proyecto de estructuras (art. 5.1.7) la DOM puede exigir un reconocimiento de suelo si se desconocen sus condiciones geológicas e hidrológicas, costeado por el propietario."
+palabras_clave: ["estudio de suelos", "mecánica de suelos", "reconocimiento de suelo", "DOM", "sin proyecto de cálculo", "propietario", "fundación"]
 relaciones:
   cita: [oguc-5.1.7]
   cita_externa: []

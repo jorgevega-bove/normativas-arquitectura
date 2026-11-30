@@ -8,8 +8,8 @@ vigencia: vigente
 version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: 225-226
 modificaciones: []
-resumen: ''
-palabras_clave: []
+resumen: "Ordena de menor a mayor calidad los pavimentos de calzadas en urbanizaciones de viviendas sociales y cooperativas: asfalto en frío, articulados, asfalto en caliente y hormigón vibrado."
+palabras_clave: ["pavimento de calzada", "viviendas sociales", "cooperativas de viviendas", "asfalto", "hormigón", "pavimento articulado", "calidad de pavimentos"]
 relaciones:
   cita: []
   cita_externa: []

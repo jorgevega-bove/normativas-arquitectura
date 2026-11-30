@@ -11,8 +11,8 @@ modificaciones:
 - Modificado por D.S. 115 – D.O. 03.08.02, agrega Nº10.
 - Modificado por D.S. 75 – D.O. 25.06.01; por D.S. 217 – D.O. 20.02.02; por D.S. 115 – D.O. 03.08.02, para ser Nº11.
 - Modificado por D.S. 75 – D.O. 25.06.01, reemplaza mención.
-resumen: ''
-palabras_clave: []
+resumen: "El constructor debe mantener actualizado el Libro de Obras (hojas numeradas con dos copias), con datos mínimos del proyecto y profesionales; el original se entrega a la DOM en la recepción definitiva total."
+palabras_clave: ["libro de obras", "constructor", "anotaciones", "recepción definitiva", "cambio de propietario", "cambio de profesional", "bitácora de obra"]
 relaciones:
   cita: [oguc-5.1.20]
   cita_externa: []

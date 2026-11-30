@@ -6,8 +6,8 @@ titulo: "TITULO X"
 padre: ley-17288
 vigencia: vigente
 version: "BCN versión consolidada al 2026-10-17 (descargada 2026-11-30)"
-resumen: ""
-palabras_clave: []
+resumen: "Contiene las sanciones y el procedimiento (arts. 38 a 44): delitos de daño y apropiación de monumentos, responsabilidad de funcionarios, denuncia de obra nueva, acción popular y aplicación de multas."
+palabras_clave: ["sanciones", "delitos contra monumentos", "multas", "acción popular", "obra nueva", "infracciones"]
 relaciones:
   cita: []
   cita_externa: []

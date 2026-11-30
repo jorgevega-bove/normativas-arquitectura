@@ -11,8 +11,8 @@ version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '19'
 modificaciones:
 - Modificado por D.S. 14 – D.O. 30.09.19, agrega definición.
-resumen: ''
-palabras_clave: []
+resumen: "Superficie del predio que resta una vez aplicado el coeficiente de ocupación de suelo."
+palabras_clave: ["área libre", "superficie libre", "coeficiente de ocupación de suelo", "patio", "terreno no construido"]
 relaciones:
   cita: []
   cita_externa: []

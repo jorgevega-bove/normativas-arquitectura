@@ -8,8 +8,8 @@ vigencia: vigente
 version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '335'
 modificaciones: []
-resumen: ''
-palabras_clave: []
+resumen: "Todas las puertas del capítulo de locales escolares tienen un vano de altura mínima de 2 m."
+palabras_clave: ["puerta", "altura de puerta", "2 m", "colegio", "local escolar"]
 relaciones:
   cita: []
   cita_externa: []

@@ -8,8 +8,8 @@ vigencia: vigente
 version: LGUC MINVU act. 21-10-2026 (incorpora Ley 21.826, D.O. 24.06.2026)
 pagina_pdf: 119
 modificaciones: []
-resumen: ''
-palabras_clave: []
+resumen: "Los reclamos contra demoliciones se presentan ante el Juzgado de Letras civil de turno del lugar del inmueble y se tramitan como juicio sumario."
+palabras_clave: ["reclamación", "tribunal competente", "juicio sumario", "demolición", "juzgado civil"]
 relaciones:
   cita: []
   cita_externa: []

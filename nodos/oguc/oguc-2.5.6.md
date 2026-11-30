@@ -9,8 +9,8 @@ version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '183'
 modificaciones:
 - Modificado por D.S. 75 – D.O. 25.06.01, reemplaza artículo.
-resumen: ''
-palabras_clave: []
+resumen: "En la acera exterior al ochavo no puede haber elementos que obstruyan la visual a nivel de primer piso; el ochavo puede suprimirse en cruces de vías troncales o superiores, o con calles de 15 m o más."
+palabras_clave: ["ochavo", "visibilidad", "esquina", "acera", "supresión de ochavo", "vía troncal", "obstrucción visual", "mobiliario urbano"]
 relaciones:
   cita: []
   cita_externa: []

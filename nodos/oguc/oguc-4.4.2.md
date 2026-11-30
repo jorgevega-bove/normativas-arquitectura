@@ -10,8 +10,8 @@ pagina_pdf: 317-318
 modificaciones:
 - Modificado por D.S. 75 – D.O. 25.06.01, reemplaza inciso 1º.
 - Modificado por D.S. 75 – D.O. 25.06.01, eliminación inciso.
-resumen: ''
-palabras_clave: []
+resumen: "Consultorios y policlínicos: salas de espera, atención, médicos, farmacia y baños separados; terminaciones impermeables y lavables en curaciones y baños (zócalo 2 m); ventilación, desagüe y estanque para 24 horas."
+palabras_clave: ["consultorio", "policlínico", "sala de curaciones", "terminaciones sanitarias", "estanque de agua", "ventilación", "centro médico"]
 relaciones:
   cita: []
   cita_externa: []

@@ -8,8 +8,8 @@ vigencia: vigente
 version: LGUC MINVU act. 21-10-2026 (incorpora Ley 21.826, D.O. 24.06.2026)
 pagina_pdf: 42
 modificaciones: []
-resumen: ''
-palabras_clave: []
+resumen: "Las SEREMI de Vivienda califican qué áreas quedan sujetas a planificación intercomunal y qué comunas deben esperar la aprobación previa del plan intercomunal para hacer su plan comunal."
+palabras_clave: ["SEREMI", "áreas intercomunales", "calificación", "plan regulador comunal", "aprobación previa"]
 relaciones:
   cita: []
   cita_externa: []

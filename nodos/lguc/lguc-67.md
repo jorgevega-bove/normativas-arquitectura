@@ -10,8 +10,8 @@ pagina_pdf: 59
 modificaciones:
 - Inciso modificado por letras a) y b) del número 3) del artículo segundo de la Ley N°20.703 – D.0. 05.11.13.; inciso sustituido por el número 5 del artículo 1 de la Ley N°21.718 – D.O. 29.11.24. (vigente desde el 14.01.25)
 - Inciso agregado por la letra c) del número 3) del artículo segundo de la Ley N°20.703 – D.O. 05.11.13.
-resumen: ''
-palabras_clave: []
+resumen: "Los proyectos de subdivisión, loteo, urbanización, fusión o modificación de deslindes deben ajustarse a los trazados del plan regulador y llevar firma de profesional competente; no pueden afectar a terceros ni BNUP."
+palabras_clave: ["subdivisión", "fusión", "rectificación de deslindes", "firma de profesional", "deslindes", "Conservador de Bienes Raíces", "plano de subdivisión"]
 relaciones:
   cita: []
   cita_externa: []

@@ -7,8 +7,8 @@ padre: ppda-concepcion-cap-9
 vigencia: vigente
 version: BCN, versión única 17-DIC-2019
 modificaciones: []
-resumen: ''
-palabras_clave: []
+resumen: "En 24 meses la SEREMI de Medio Ambiente, con municipios y CONAF, diseña un programa de arborización urbana de al menos 20.000 ejemplares en 10 años y lo propone al Gobierno Regional del Biobío."
+palabras_clave: ["arborización urbana", "árboles", "20.000 ejemplares", "áreas verdes", "CONAF", "plantación"]
 relaciones:
   cita: []
   cita_externa: []

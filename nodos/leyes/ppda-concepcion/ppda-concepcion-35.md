@@ -7,8 +7,8 @@ padre: ppda-concepcion-cap-4-sec-5
 vigencia: vigente
 version: BCN, versión única 17-DIC-2019
 modificaciones: []
-resumen: ''
-palabras_clave: []
+resumen: "A 48 meses de vigencia se prohíben las emisiones de NOx, SO2 y partículas no encauzadas por chimenea o ducto en fuentes estacionarias industriales; programa de encauzamiento en 12 meses y exenciones por umbral o inviabilidad."
+palabras_clave: ["emisiones fugitivas", "encauzamiento a chimenea", "fuentes estacionarias", "establecimientos industriales", "compensación de emisiones", "48 meses"]
 relaciones:
   cita: []
   cita_externa: []

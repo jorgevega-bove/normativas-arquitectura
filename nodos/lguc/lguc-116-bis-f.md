@@ -10,8 +10,8 @@ pagina_pdf: 88
 modificaciones:
 - Reemplaza expresión por número 11 del Artículo 1 de la Ley 21.718 – D.O. 24.11.24. (vigente desde el 30.05.25); elimina frase según número 4. del Artículo 88 de la Ley N°21.770 – D.O. 29.09.25.
 - Artículo agregado por la letra b) del artículo 1°.- de la Ley N°20.599 - D.O. 11.06.12. Su artículo 2° introduce modificaciones en la Ley N°18.168, General de Telecomunicaciones. Su artículo 3° crea fondo concursable para desarrollo, investigaciones de sistemas radiantes de telecomunicaciones Sus disposiciones transitorias contienen 5 artículos.
-resumen: ''
-palabras_clave: []
+resumen: "Torres de antenas de más de 12 m exigen permiso de instalación de la DOM, con requisitos de diseño, notificación a vecinos y distanciamientos; municipios fijan zonas preferentes en espacio público."
+palabras_clave: ["torre de antena sobre 12 metros", "permiso de instalación", "antena celular", "zonas preferentes", "distanciamiento", "vecinos", "concesionario"]
 relaciones:
   cita:
   - lguc-130

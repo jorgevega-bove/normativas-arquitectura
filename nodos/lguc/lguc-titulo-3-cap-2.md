@@ -19,8 +19,8 @@ hijos:
 - lguc-titulo-3-cap-2-parrafo-6
 - lguc-titulo-3-cap-2-parrafo-7
 - lguc-titulo-3-cap-2-parrafo-8
-resumen: ''
-palabras_clave: []
+resumen: "Ejecución de obras de urbanización, edificación e instalaciones: permisos, autorizaciones especiales, derechos y garantías, urbanizador, recepciones, paralización, demoliciones y seguridad de edificios."
+palabras_clave: ["ejecución de obras", "permisos", "recepción final", "paralización de obras", "demolición", "derechos municipales", "DOM", "urbanizador"]
 relaciones: {}
 ---
 

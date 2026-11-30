@@ -7,8 +7,8 @@ padre: ppda-concepcion-cap-4-sec-2
 vigencia: vigente
 version: BCN, versión única 17-DIC-2019
 modificaciones: []
-resumen: ''
-palabras_clave: []
+resumen: "Límites de emisión de SO2 para calderas y hornos (vidrio, cemento y cal), con plazos de 36 y 60 meses para existentes; exime combustibles de bajo azufre, biomasa no tratada, calderas con menos de 30% de horas anuales y termoeléctricas."
+palabras_clave: ["SO2", "dióxido de azufre", "calderas", "hornos", "límite de emisión", "fuentes estacionarias", "exenciones"]
 relaciones:
   cita: []
   cita_externa:

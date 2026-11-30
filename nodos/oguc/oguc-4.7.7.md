@@ -9,8 +9,8 @@ version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '342'
 modificaciones:
 - Modificado por D.S. 50 – D.O. 04.03.16, agrega inciso.
-resumen: ''
-palabras_clave: []
+resumen: "Escenarios y camarines tienen acceso independiente al del público y solo comunican con la sala por la boca del escenario. El escenario debe ser accesible por rampa de 0,90 m y 10% o elevador."
+palabras_clave: ["escenario", "camarín", "rampa", "accesibilidad", "teatro", "boca de escenario", "discapacidad"]
 relaciones:
   cita: []
   cita_externa: []

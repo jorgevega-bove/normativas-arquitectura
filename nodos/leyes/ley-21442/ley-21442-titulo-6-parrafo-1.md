@@ -6,8 +6,8 @@ titulo: "Párrafo 1° Del cobro de los gastos comunes"
 padre: ley-21442-titulo-6
 vigencia: vigente
 version: "BCN versión consolidada al 2026-09-23 (descargada 2026-11-30)"
-resumen: ""
-palabras_clave: []
+resumen: "Cobro de los gastos comunes (artículos 31 a 38)."
+palabras_clave: ["gastos comunes", "cobro", "morosidad", "copropietarios", "condominio"]
 relaciones:
   cita: []
   cita_externa: []

@@ -8,8 +8,8 @@ vigencia: vigente
 version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '437'
 modificaciones: []
-resumen: ''
-palabras_clave: []
+resumen: "Prohíbe emplear materiales y elementos industriales de construcción que no cumplan las condiciones y calidades que exige la Ordenanza."
+palabras_clave: ["materiales prohibidos", "calidad de materiales", "elementos industriales", "incumplimiento", "construcción"]
 relaciones:
   cita: []
   cita_externa: []

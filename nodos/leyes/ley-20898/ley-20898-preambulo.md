@@ -6,8 +6,8 @@ titulo: Preámbulo
 padre: ley-20898
 vigencia: vigente
 version: BCN, versión vigente 01-MAR-2025 (última modificación Ley 21.725)
-resumen: ''
-palabras_clave: []
+resumen: "Encabezado de la ley que establece un procedimiento simplificado para regularizar viviendas de autoconstrucción; indica su origen en mociones de senadores."
+palabras_clave: ["preámbulo", "ley del mono", "mociones", "autoconstrucción", "encabezado"]
 relaciones:
   cita: []
   cita_externa: []

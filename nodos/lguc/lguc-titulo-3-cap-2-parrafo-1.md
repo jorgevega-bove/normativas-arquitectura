@@ -29,8 +29,8 @@ hijos:
 - lguc-119
 - lguc-119-bis
 - lguc-120
-resumen: ''
-palabras_clave: []
+resumen: "Permisos: artículos 116 a 120, incluidos los 116 bis A a I, 118 bis, ter y quáter, y 119 bis."
+palabras_clave: ["permiso de edificación", "permiso de obra", "DOM", "revisor independiente", "revisor estructural", "ITO", "antenas", "artículo 116"]
 relaciones: {}
 ---
 

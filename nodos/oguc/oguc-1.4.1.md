@@ -13,8 +13,8 @@ modificaciones:
 - Modificado por D.S. 13 – D.O. 28.02.22, agrega nuevo inciso cuarto.
 - Modificado por D.S. 29 – D.O. 14.02.26, intercala inciso quinto.
 - Modificado por D.S. 103 – D.O. 11.07.07, agrega inciso.
-resumen: ''
-palabras_clave: []
+resumen: "Toda construcción, reconstrucción, reparación, alteración, ampliación o demolición requiere permiso de la DOM, que lo otorga si se cumple el IPT, LGUC y OGUC. Aprueba el uso o destino; permite tramitación electrónica."
+palabras_clave: ["permiso de edificación", "permiso de construcción", "DOM", "cambio de destino", "demolición", "ampliación", "tramitación electrónica", "viviendas de interés público", "permiso de obra"]
 relaciones:
   cita: [lguc-116, lguc-27, lguc-34, lguc-45, lguc-183, lguc-184]
   cita_externa: []

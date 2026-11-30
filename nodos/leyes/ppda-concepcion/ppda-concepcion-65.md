@@ -7,8 +7,8 @@ padre: ppda-concepcion-cap-5
 vigencia: vigente
 version: BCN, versión única 17-DIC-2019
 modificaciones: []
-resumen: ''
-palabras_clave: []
+resumen: "CONAF y el SAG realizan un plan de difusión con charlas y material sobre las prohibiciones del uso del fuego del artículo 63."
+palabras_clave: ["difusión", "prohibición del fuego", "CONAF", "SAG", "charlas", "quemas agrícolas"]
 relaciones:
   cita:
   - ppda-concepcion-63

@@ -8,8 +8,8 @@ vigencia: vigente
 version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '334'
 modificaciones: []
-resumen: ''
-palabras_clave: []
+resumen: "Las salas cunas en pisos superiores al terreno natural deben tener un sistema de evacuación de emergencia hacia una zona de seguridad del local."
+palabras_clave: ["sala cuna", "evacuación", "zona de seguridad", "piso superior", "emergencia", "jardín infantil"]
 relaciones:
   cita: []
   cita_externa: []

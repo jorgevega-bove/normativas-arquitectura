@@ -11,8 +11,8 @@ version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '41'
 modificaciones:
 - Modificado por D.S. 270 – D.O. 06.03.04, agrega definición.
-resumen: ''
-palabras_clave: []
+resumen: "Inmueble para la llegada y salida controlada de vehículos de locomoción colectiva urbana, de distinto tipo según sus funciones y las normas del Ministerio de Transportes."
+palabras_clave: ["terminal de buses", "locomoción colectiva", "transporte público", "micros", "terminal urbano", "MTT"]
 relaciones:
   cita: []
   cita_externa: []

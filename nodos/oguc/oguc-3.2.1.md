@@ -8,8 +8,8 @@ vigencia: vigente
 version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '223'
 modificaciones: []
-resumen: ''
-palabras_clave: []
+resumen: "Las obras de urbanización deben ajustarse estrictamente a los planos, especificaciones y antecedentes aprobados por los organismos técnicos y la DOM."
+palabras_clave: ["obras de urbanización", "planos aprobados", "especificaciones técnicas", "urbanizador", "ejecución de obras"]
 relaciones:
   cita: []
   cita_externa: []

@@ -11,8 +11,8 @@ version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '35'
 modificaciones:
 - Modificado por D.S. 217 – D.O. 20.02.02, agrega definición.
-resumen: ''
-palabras_clave: []
+resumen: "Término genérico para sitios, lotes, macrolotes, terrenos, parcelas y fundos, públicos o privados, excluidos los bienes nacionales de uso público."
+palabras_clave: ["predio", "sitio", "terreno", "parcela", "lote", "macrolote", "propiedad"]
 relaciones:
   cita: []
   cita_externa: []

@@ -9,8 +9,8 @@ version: LGUC MINVU act. 21-10-2026 (incorpora Ley 21.826, D.O. 24.06.2026)
 pagina_pdf: 11
 modificaciones:
 - Párrafo modificado por el que aparece en el texto, por el número 1) del artículo segundo de la Ley N°20.703 – D.O. 05.11.13.
-resumen: ''
-palabras_clave: []
+resumen: "La legislación urbanística se estructura en tres niveles: Ley General (principios y atribuciones), Ordenanza General (reglamento y procedimientos) y Normas Técnicas, que deben publicarse gratis en internet."
+palabras_clave: ["jerarquía normativa", "LGUC", "OGUC", "ordenanza general", "normas técnicas", "niveles de la legislación", "ley general"]
 relaciones:
   cita: []
   cita_externa: []

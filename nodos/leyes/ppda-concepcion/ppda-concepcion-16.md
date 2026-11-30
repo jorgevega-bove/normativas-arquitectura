@@ -7,8 +7,8 @@ padre: ppda-concepcion-cap-3-sec-2
 vigencia: vigente
 version: BCN, versión única 17-DIC-2019
 modificaciones: []
-resumen: ''
-palabras_clave: []
+resumen: "A tres años de oficializada la norma técnica sobre estándares mínimos para cocinas a leña, se prohíben las cocinas a leña que no la cumplan."
+palabras_clave: ["cocina a leña", "norma técnica", "estándares mínimos", "prohibición", "tres años"]
 relaciones:
   cita: []
   cita_externa: []

@@ -8,8 +8,8 @@ vigencia: vigente
 version: LGUC MINVU act. 21-10-2026 (incorpora Ley 21.826, D.O. 24.06.2026)
 pagina_pdf: 136
 modificaciones: []
-resumen: ''
-palabras_clave: []
+resumen: "Los planes comunales e intercomunales de inversiones en movilidad y espacio público se actualizan al menos cada 10 años y con cada nuevo instrumento de planificación, por el mismo procedimiento."
+palabras_clave: ["actualización de planes", "10 años", "plan de inversiones", "movilidad", "espacio público", "PIIMEP"]
 relaciones:
   cita: []
   cita_externa: []

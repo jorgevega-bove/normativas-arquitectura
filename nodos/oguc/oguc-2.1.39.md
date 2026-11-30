@@ -8,8 +8,8 @@ vigencia: vigente
 version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '138'
 modificaciones: []
-resumen: ''
-palabras_clave: []
+resumen: "Procedimiento para que un municipio con PRC fije una Zona de Remodelación: Plan Seccional, consulta a Intendente e instituciones fiscales (60 días), decreto supremo del Minvu y publicación en el Diario Oficial."
+palabras_clave: ["zona de remodelación", "plan seccional", "decreto supremo", "municipalidad", "Diario Oficial", "Servicio de Impuestos Internos", "art. 74 LGUC"]
 relaciones:
   cita: [oguc-2.1.15, lguc-74]
   cita_externa: []

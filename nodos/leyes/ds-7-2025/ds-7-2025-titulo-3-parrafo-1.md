@@ -6,8 +6,8 @@ titulo: "Párrafo 1° De las asambleas de copropietarios"
 padre: ds-7-2025-titulo-3
 vigencia: vigente
 version: "BCN versión consolidada al 2025-01-09 (descargada 2026-11-30)"
-resumen: ""
-palabras_clave: []
+resumen: "Regula las asambleas de copropietarios en los artículos 11 a 17."
+palabras_clave: ["asamblea de copropietarios", "junta de copropietarios", "asamblea ordinaria", "asamblea extraordinaria", "condominio"]
 relaciones:
   cita: []
   cita_externa: []

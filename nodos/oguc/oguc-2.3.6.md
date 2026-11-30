@@ -9,8 +9,8 @@ version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '172'
 modificaciones:
 - Modificado por D.S. 75 – D.O. 25.06.01; por D.S. 259 – D.O. 16.03.04, reemplaza inciso 2º.
-resumen: ''
-palabras_clave: []
+resumen: "En zona urbana todo lote de subdivisión o loteo debe tener acceso a vía pública vehicular; los predios interiores pueden acceder por servidumbre de tránsito con estándar de pasaje y obras de urbanización."
+palabras_clave: ["acceso a vía pública", "predio interior", "servidumbre de tránsito", "lote", "subdivisión", "loteo", "predio sin frente", "urbanización", "acceso vehicular"]
 relaciones:
   cita: [oguc-2.3.3, lguc-134]
   cita_externa: []

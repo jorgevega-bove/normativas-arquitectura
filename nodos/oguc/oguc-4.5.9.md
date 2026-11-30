@@ -9,8 +9,8 @@ version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: 332-333
 modificaciones:
 - Modificado por D.S. 85 – D.O. 25.08.93, reemplaza expresión en cuadro inserto en inciso 1º.
-resumen: ''
-palabras_clave: []
+resumen: "Ancho libre mínimo de circulaciones horizontales en locales escolares y hogares estudiantiles (p. ej. 0,90 a 2,40 m más 0,15 m por cada 30 alumnos). Barandas exteriores de 0,90 m no escalables ni usables como asiento."
+palabras_clave: ["pasillo", "circulación horizontal", "ancho de pasillo", "baranda", "evacuación", "colegio", "corredor"]
 relaciones:
   cita: []
   cita_externa: []

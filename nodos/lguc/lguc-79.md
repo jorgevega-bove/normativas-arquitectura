@@ -8,8 +8,8 @@ vigencia: vigente
 version: LGUC MINVU act. 21-10-2026 (incorpora Ley 21.826, D.O. 24.06.2026)
 pagina_pdf: 63
 modificaciones: []
-resumen: ''
-palabras_clave: []
+resumen: "Las municipalidades deben desarrollar las acciones de rehabilitación y saneamiento de poblaciones deterioradas o insalubres, coordinadas con los planes del MINVU."
+palabras_clave: ["rehabilitación", "saneamiento", "poblaciones deterioradas", "barrios insalubres", "municipalidad"]
 relaciones:
   cita: []
   cita_externa: []

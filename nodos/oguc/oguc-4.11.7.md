@@ -8,8 +8,8 @@ vigencia: vigente
 version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '361'
 modificaciones: []
-resumen: ''
-palabras_clave: []
+resumen: "Los boxes de edificios de estacionamiento deben tener ventilación natural o mecánica suficiente y pavimento resistente."
+palabras_clave: ["boxes", "estacionamiento", "ventilación", "pavimento", "ventilación mecánica", "garaje"]
 relaciones:
   cita: []
   cita_externa: []

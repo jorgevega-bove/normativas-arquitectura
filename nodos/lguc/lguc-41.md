@@ -11,8 +11,8 @@ modificaciones:
 - Reemplaza término por el texto, letra a) del número 3 del artículo tercero de la Ley N°21.450 – D.O. 27.05.22.
 - Incorpora inciso final por letra b) del artículo tercero de la Ley N°21.450 – D.O. 27.05.22.
 - Artículo 5 número 18 de la Ley N°21.807 – D.O. 16.02.26, incorpora inciso final.
-resumen: ''
-palabras_clave: []
+resumen: "La planificación comunal se hace por el Plan Regulador Comunal (uso de suelo, equipamiento, vialidad, límite urbano, densidades). Larga estadía de adultos mayores, jardines infantiles y deporte barrial se admiten en zonas residenciales."
+palabras_clave: ["plan regulador comunal", "PRC", "uso de suelo", "zonificación", "densidad", "jardín infantil", "sala cuna", "adulto mayor", "usos complementarios a la vivienda"]
 relaciones:
   cita: []
   cita_externa: []

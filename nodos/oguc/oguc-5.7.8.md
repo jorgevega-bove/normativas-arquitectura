@@ -9,8 +9,8 @@ version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '454'
 modificaciones:
 - Modificado por D.S. 75 – D.O. 25.06.01, sustituye inciso 3º.
-resumen: ''
-palabras_clave: []
+resumen: "Las zarpas de fundación pueden sobresalir de la línea oficial si su nivel superior queda a 1 m bajo la acera y su ancho no pasa de un quinto de esa profundidad; el proyectista puede apartarse bajo su responsabilidad."
+palabras_clave: ["zarpas", "línea oficial", "acera", "fundación bajo vereda", "1 m de profundidad", "cimientos", "libro de obras"]
 relaciones:
   cita: []
   cita_externa: []

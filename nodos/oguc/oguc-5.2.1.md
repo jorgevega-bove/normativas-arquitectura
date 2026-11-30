@@ -9,8 +9,8 @@ version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '421'
 modificaciones:
 - Modificado por D.S. 173 – D.O. 12.03.97; por D.S. 29 – D.O. 14.02.26, agrega frase.
-resumen: ''
-palabras_clave: []
+resumen: "Corresponde a la DOM fiscalizar toda construcción de su comuna y comprobar el destino de los edificios, incluidas las viviendas de interés público singularizadas en permisos y recepciones."
+palabras_clave: ["fiscalización", "DOM", "destino de edificios", "vivienda de interés público", "inspección municipal", "fiscalizar obras"]
 relaciones:
   cita: [lguc-184-bis]
   cita_externa: []

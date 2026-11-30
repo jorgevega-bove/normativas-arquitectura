@@ -9,8 +9,8 @@ version: LGUC MINVU act. 21-10-2026 (incorpora Ley 21.826, D.O. 24.06.2026)
 pagina_pdf: 65
 modificaciones:
 - Artículo agregado por el numeral 5 del Artículo tercero de la Ley N°21.450 – D.O. 27.05.22.
-resumen: ''
-palabras_clave: []
+resumen: "En expropiaciones parciales se descuenta de la indemnización el mayor valor que adquiera la parte no expropiada por las inversiones del Estado o por el plan que declaró la utilidad pública."
+palabras_clave: ["expropiación parcial", "indemnización", "plusvalía", "mayor valor", "utilidad pública"]
 relaciones:
   cita: []
   cita_externa: []

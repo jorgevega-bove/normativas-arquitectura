@@ -11,8 +11,8 @@ version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '21'
 modificaciones:
 - Modificado por D.S. 75 – D.O. 25.06.01, agrega definición.
-resumen: ''
-palabras_clave: []
+resumen: "Margen volumétrico máximo construible en un predio al aplicar línea de edificación, rasantes, distanciamientos, alturas, ocupación, constructibilidad, densidad y demás normas, con sus beneficios especiales."
+palabras_clave: ["capacidad máxima de edificación", "volumen teórico", "cabida", "envolvente", "rasante", "constructibilidad", "densidad", "distanciamiento"]
 relaciones:
   cita: []
   cita_externa: []

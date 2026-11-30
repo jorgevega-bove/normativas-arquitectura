@@ -8,8 +8,8 @@ vigencia: vigente
 version: LGUC MINVU act. 21-10-2026 (incorpora Ley 21.826, D.O. 24.06.2026)
 pagina_pdf: 51
 modificaciones: []
-resumen: ''
-palabras_clave: []
+resumen: "Define límite urbano como la línea imaginaria que separa las áreas urbanas y de extensión urbana de los centros poblados del resto del área comunal."
+palabras_clave: ["límite urbano", "área urbana", "extensión urbana", "centro poblado", "área rural"]
 relaciones:
   cita: []
   cita_externa: []

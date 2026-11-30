@@ -9,8 +9,8 @@ version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '408'
 modificaciones:
 - Modificado por D.S. 75 – D.O. 25.06.01, sustituye artículo.
-resumen: ''
-palabras_clave: []
+resumen: "Pagados los derechos, en 3 días hábiles se entrega al interesado el cartón del permiso, boleta y legajo; el cartón se exhibe en la obra, y el constructor mantiene en ella legajo, Libro de Obras y control de calidad."
+palabras_clave: ["cartón del permiso", "letrero de obra", "boleta de permiso", "libro de obras", "legajo de antecedentes", "constructor", "entrega del permiso", "3 días hábiles"]
 relaciones:
   cita: [oguc-5.2.6]
   cita_externa: []

@@ -8,8 +8,8 @@ vigencia: vigente
 version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '204'
 modificaciones: []
-resumen: ''
-palabras_clave: []
+resumen: "Los propietarios deben revocar, limpiar o pintar fachadas y medianeras que hayan quedado al descubierto cuando la autoridad local lo ordene por razones de ornato."
+palabras_clave: ["ornato", "pintar fachada", "revoque", "medianera al descubierto", "mantención de fachadas", "orden municipal"]
 relaciones:
   cita: []
   cita_externa: []

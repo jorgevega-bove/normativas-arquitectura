@@ -11,8 +11,8 @@ version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '38'
 modificaciones:
 - Modificado por D.S. 115 – D.O. 03.08.02, agrega definición.
-resumen: ''
-palabras_clave: []
+resumen: "Ingeniero civil o arquitecto inscrito en el registro del MINVU que revisa el proyecto de cálculo estructural; también la persona jurídica que actúa mediante uno de ellos."
+palabras_clave: ["revisor de cálculo estructural", "revisor de cálculo", "proyecto estructural", "ingeniero civil", "registro MINVU", "revisión estructural"]
 relaciones:
   cita: []
   cita_externa: []

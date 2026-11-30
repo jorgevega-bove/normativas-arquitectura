@@ -10,8 +10,8 @@ version: BCN, versión única 17-DIC-2019
 modificaciones: []
 hijos:
 - ppda-concepcion-28
-resumen: ''
-palabras_clave: []
+resumen: "Fiscalización y capacitación de los programas de mejoramiento térmico (artículo 28)."
+palabras_clave: ["fiscalización", "capacitación", "mejoramiento térmico", "programas"]
 relaciones: {}
 ---
 

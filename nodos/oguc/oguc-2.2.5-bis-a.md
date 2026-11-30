@@ -8,8 +8,8 @@ vigencia: vigente
 version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '148'
 modificaciones: []
-resumen: ''
-palabras_clave: []
+resumen: "Los proyectos en sitios de condominios tipo B ya acogidos, o en lotes de un loteo recibido, que aumenten la intensidad de ocupación del suelo se consideran densificación y deben ceder o aportar."
+palabras_clave: ["densificación", "condominio tipo B", "lote de loteo", "cesión", "aporte al espacio público", "intensidad de ocupación", "nuevos proyectos en lote"]
 relaciones:
   cita: [oguc-2.2.5-bis-b]
   cita_externa: []

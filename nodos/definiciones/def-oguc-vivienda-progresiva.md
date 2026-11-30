@@ -10,8 +10,8 @@ vigencia: vigente
 version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '485'
 modificaciones: []
-resumen: ''
-palabras_clave: []
+resumen: "Vivienda definida en el D.S. Nº 140 del Minvu de 1990."
+palabras_clave: ["vivienda progresiva", "DS 140", "ampliación", "vivienda básica", "Minvu", "vivienda social"]
 relaciones:
   cita: []
   cita_externa: []

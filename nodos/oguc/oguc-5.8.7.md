@@ -8,8 +8,8 @@ vigencia: vigente
 version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '464'
 modificaciones: []
-resumen: ''
-palabras_clave: []
+resumen: "La obra se aísla de la vía pública con cierro provisional de al menos 2 m, ubicable sobre la acera dentro de ciertos límites. La DOM puede exigir paso peatonal protegido y techo protector si el edificio supera dos pisos."
+palabras_clave: ["cierro provisional", "cerco de obra", "2 m", "acera", "paso peatonal", "techo protector", "línea oficial", "faena"]
 relaciones:
   cita: []
   cita_externa: []

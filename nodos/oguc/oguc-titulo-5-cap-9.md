@@ -11,8 +11,8 @@ pagina_pdf: 469-482
 modificaciones:
 - (epígrafe «Instalaciones domiciliarias de agua potable, alcantarillado de aguas servidas e instalaciones de aguas grises») Modificado por D.S. 10 – D.O. 17.12.20, reemplaza epígrafe (vigente desde el 05.05.2025).
 - (epígrafe «Ascensores, montacargas y escaleras o rampas mecánicas») Modificado por D.S. 37 - D.O. 21.03.16, reemplaza epígrafe.
-resumen: ''
-palabras_clave: []
+resumen: "Capítulo sobre instalaciones domiciliarias y pavimentación de calzadas interiores: agua potable, alcantarillado, electricidad, gas, calefacción, ascensores y telecomunicaciones (arts. 5.9.1 a 5.9.7)."
+palabras_clave: ["instalaciones domiciliarias", "agua potable", "alcantarillado", "electricidad", "gas", "calefacción central", "ascensores", "telecomunicaciones"]
 hijos: [oguc-5.9.1, oguc-5.9.2, oguc-5.9.3, oguc-5.9.4, oguc-5.9.5, oguc-5.9.6, oguc-5.9.7]
 ---
 

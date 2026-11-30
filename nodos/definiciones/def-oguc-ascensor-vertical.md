@@ -11,8 +11,8 @@ version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '20'
 modificaciones:
 - Modificado por D.S. 37 – D.O. 21.03.16, agrega definición.
-resumen: ''
-palabras_clave: []
+resumen: "Ascensor que se desplaza a lo largo de rieles guía verticales."
+palabras_clave: ["ascensor vertical", "ascensor", "elevador", "rieles guía"]
 relaciones:
   cita: []
   cita_externa: []

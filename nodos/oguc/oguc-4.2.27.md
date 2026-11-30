@@ -9,8 +9,8 @@ version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '293'
 modificaciones:
 - Modificado por D.S. 75 – D.O. 25.06.01, agrega artículo.
-resumen: ''
-palabras_clave: []
+resumen: "Las puertas de escape deben abrir desde el interior sin llaves ni mecanismos que requieran esfuerzo o conocimiento especial."
+palabras_clave: ["puerta de escape", "cerradura", "llave", "apertura interior", "antipánico", "evacuación"]
 relaciones:
   cita: []
   cita_externa: []

@@ -8,8 +8,8 @@ vigencia: vigente
 version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '77'
 modificaciones: []
-resumen: ''
-palabras_clave: []
+resumen: "Si las modificaciones hacen que el proyecto deje de poder habilitarse por declaración jurada, la ejecución se detiene hasta obtener permiso de edificación."
+palabras_clave: ["modificación", "cambio de régimen", "permiso de edificación", "paralización", "declaración jurada"]
 relaciones:
   cita: []
   cita_externa: []

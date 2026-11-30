@@ -10,8 +10,8 @@ pagina_pdf: '17'
 modificaciones:
 - Modificado por D.S. 14 – D.O. 22.02.18, agrega inciso.
 - Modificado por D.S. 75 – D.O. 25.06.01; por D.S. 14 – D.O. 30.09.19, intercala expresión.
-resumen: ''
-palabras_clave: []
+resumen: "Fija el objeto de la Ordenanza (procedimiento, planificación, urbanización y construcción), el cómputo de plazos (corridos salvo que se diga hábiles; prórroga si vence en día inhábil) y la facultad del Minvu de proponer modificaciones."
+palabras_clave: ["objeto de la ordenanza", "OGUC", "plazos", "días hábiles", "días corridos", "LGUC", "reglamento"]
 relaciones:
   cita: []
   cita_externa: []

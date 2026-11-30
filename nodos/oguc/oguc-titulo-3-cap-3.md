@@ -8,8 +8,8 @@ nombre: DE LAS GARANTÍAS DE LAS OBRAS
 vigencia: vigente
 version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '229'
-resumen: ''
-palabras_clave: []
+resumen: "Garantías de las obras de urbanización (art. 3.3.1)."
+palabras_clave: ["garantías", "boleta de garantía", "obras de urbanización", "ejecución simultánea", "caución"]
 hijos: [oguc-3.3.1]
 ---
 

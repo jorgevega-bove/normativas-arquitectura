@@ -7,8 +7,8 @@ padre: ppda-concepcion-cap-4-sec-6-1
 vigencia: vigente
 version: BCN, versión única 17-DIC-2019
 modificaciones: []
-resumen: ''
-palabras_clave: []
+resumen: "Cada junio la SMA notifica a cada gran establecimiento su cumplimiento de la reducción y revisa emisiones reportadas; en agosto informa a la SEREMI el estado por establecimiento y sector."
+palabras_clave: ["fiscalización SMA", "informe anual", "cumplimiento de reducción", "grandes establecimientos", "emisiones reportadas"]
 relaciones:
   cita:
   - ppda-concepcion-49

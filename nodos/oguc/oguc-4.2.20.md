@@ -9,8 +9,8 @@ version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '292'
 modificaciones:
 - Modificado por D.S. 75 – D.O. 25.06.01, agrega artículo.
-resumen: ''
-palabras_clave: []
+resumen: "Las rampas de evacuación se dimensionan como pasillos y tienen pendiente máxima de 12%, sin perjuicio de las condiciones de accesibilidad del artículo 4.1.7."
+palabras_clave: ["rampa", "pendiente", "12%", "evacuación", "accesibilidad", "rampa de evacuación"]
 relaciones:
   cita: [oguc-4.1.7]
   cita_externa: []

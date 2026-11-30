@@ -11,8 +11,8 @@ version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '34'
 modificaciones:
 - Modificado por D.S. 14 – D.O. 22.02.18, agrega definición (vigente desde el 18.11.2020).
-resumen: ''
-palabras_clave: []
+resumen: "Instrumento comunal o intercomunal con cartera priorizada de proyectos y obras de movilidad y espacio público (áreas verdes, aceras, ciclovías, luminarias, paraderos, mobiliario, etc.) asociado a los IPT."
+palabras_clave: ["PIIMEP", "plan de inversiones", "espacio público", "movilidad", "ciclovías", "aceras", "mobiliario urbano"]
 relaciones:
   cita: []
   cita_externa: []

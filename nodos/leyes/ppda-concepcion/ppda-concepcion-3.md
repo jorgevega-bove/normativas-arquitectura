@@ -7,8 +7,8 @@ padre: ppda-concepcion-cap-2
 vigencia: vigente
 version: BCN, versión única 17-DIC-2019
 modificaciones: []
-resumen: ''
-palabras_clave: []
+resumen: "Definiciones del Plan: combustibles y artefactos a leña, calderas, fuentes estacionarias, normas NCh, transmitancia térmica U, R100, vivienda nueva y existente (permiso o anteproyecto ingresado hasta 12 meses desde la vigencia)."
+palabras_clave: ["definiciones", "vivienda nueva", "vivienda existente", "transmitancia térmica", "R100", "calefactor", "leña seca", "NCh", "glosario"]
 relaciones:
   cita: []
   cita_externa:

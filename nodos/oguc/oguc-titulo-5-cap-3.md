@@ -8,8 +8,8 @@ nombre: CLASIFICACIÓN DE LAS CONSTRUCCIONES
 vigencia: vigente
 version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: 429-430
-resumen: ''
-palabras_clave: []
+resumen: "Capítulo sobre clasificación de las construcciones (arts. 5.3.1 y 5.3.2)."
+palabras_clave: ["clasificación de las construcciones", "tipos de construcción", "estructura predominante", "categoría de edificación", "derechos municipales"]
 hijos: [oguc-5.3.1, oguc-5.3.2]
 ---
 

@@ -10,8 +10,8 @@ pagina_pdf: 147
 origen: DFL 458 de 1975, artículos transitorios originales
 articulo_origen: Artículo 4
 modificaciones: []
-resumen: ''
-palabras_clave: []
+resumen: "Las disposiciones técnicas de la ley anterior que la nueva ley remite a la Ordenanza General siguen vigentes hasta que ésta se apruebe."
+palabras_clave: ["transitorio", "disposiciones técnicas", "ley anterior", "ordenanza general", "vigencia"]
 relaciones:
   cita: []
   cita_externa: []

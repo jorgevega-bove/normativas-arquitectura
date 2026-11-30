@@ -8,8 +8,8 @@ vigencia: vigente
 version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '127'
 modificaciones: []
-resumen: ''
-palabras_clave: []
+resumen: "La altura máxima de los IPT se expresa en metros; si solo se fijó en pisos, equivale a 3,50 m por piso. Las construcciones de uno o dos pisos pueden tener mansarda de un piso dentro de los límites del plan."
+palabras_clave: ["altura máxima", "altura de edificación", "pisos", "3,50 m", "mansarda", "rasante", "constructibilidad", "altura en metros"]
 relaciones:
   cita: []
   cita_externa: []

@@ -9,8 +9,8 @@ version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '313'
 modificaciones:
 - Modificado por D.S. 75 – D.O. 25.06.01, agrega artículo.
-resumen: ''
-palabras_clave: []
+resumen: "No requieren protección contra fuego edificaciones de un piso no combustibles, de equipamiento, con menos de 100 personas, carga combustible bajo 250 MJ/m2, a 4 m de deslindes y ocupantes autovalentes."
+palabras_clave: ["exención incendio", "un piso", "equipamiento", "carga combustible", "250 MJ/m2", "100 personas", "protección contra fuego", "no combustible"]
 relaciones:
   cita: []
   cita_externa: []

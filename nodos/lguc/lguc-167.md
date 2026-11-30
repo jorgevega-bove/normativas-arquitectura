@@ -8,8 +8,8 @@ vigencia: vigente
 version: LGUC MINVU act. 21-10-2026 (incorpora Ley 21.826, D.O. 24.06.2026)
 pagina_pdf: 126
 modificaciones: []
-resumen: ''
-palabras_clave: []
+resumen: "El SII supervigila que las viviendas económicas mantengan sus requisitos y puede dejar sin efecto o caducar sus beneficios por infracciones, con multa; se apela ante la Seremi Minvu en 30 días desde la notificación."
+palabras_clave: ["vivienda económica", "Servicio de Impuestos Internos", "SII", "caducidad de beneficios", "DFL 2", "apelación 30 días", "franquicias tributarias"]
 relaciones:
   cita:
   - lguc-18

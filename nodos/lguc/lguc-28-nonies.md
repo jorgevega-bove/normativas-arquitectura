@@ -11,8 +11,8 @@ modificaciones:
 - Artículo 5 número 11 letra a) de la Ley N°21.807 – D.O. 16.02.26, reemplaza inciso segundo.
 - Artículo agregado por el número 4. del Artículo primero de la Ley N°21.078 – D.O. 15.02.18.
 - Artículo 5 número 11 letra b) de la Ley N°21.807 – D.O. 16.02.26, agrega inciso final.
-resumen: ''
-palabras_clave: []
+resumen: "Los particulares solo pueden proponer o modificar instrumentos de planificación por presentación formal (derecho de petición) y aportar estudios que cumplan requisitos; incumplir es grave vulneración de la probidad administrativa."
+palabras_clave: ["particulares", "derecho de petición", "modificación de plan regulador", "estudios técnicos", "probidad", "propuesta privada", "memoria explicativa"]
 relaciones:
   cita: []
   cita_externa:

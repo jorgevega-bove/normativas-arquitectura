@@ -11,8 +11,8 @@ version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '22'
 modificaciones:
 - Modificado por D.S. 75 – D.O. 25.06.01, agrega definición.
-resumen: ''
-palabras_clave: []
+resumen: "Obras de edificación o de urbanización."
+palabras_clave: ["construcción", "edificación", "urbanización", "obras"]
 relaciones:
   cita: []
   cita_externa: []

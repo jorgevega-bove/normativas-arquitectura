@@ -8,8 +8,8 @@ vigencia: vigente
 version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: 431-432
 modificaciones: []
-resumen: ''
-palabras_clave: []
+resumen: "Pesos unitarios para avaluar el peso propio de materiales (kg/m3: hormigón armado 2.400, acero 7.850, albañilería, maderas), cubiertas (kg/m2) y nieve suelta 125 kg/m3."
+palabras_clave: ["peso propio", "cargas permanentes", "peso de materiales", "densidad", "hormigón armado", "cubierta", "nieve", "cálculo estructural"]
 relaciones:
   cita: []
   cita_externa: []

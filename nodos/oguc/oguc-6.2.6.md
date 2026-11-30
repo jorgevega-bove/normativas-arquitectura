@@ -8,8 +8,8 @@ vigencia: vigente
 version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '492'
 modificaciones: []
-resumen: ''
-palabras_clave: []
+resumen: "En sitios remanentes de loteos DFL 2 recibidos, menores al mínimo del IPT, pueden construirse viviendas no económicas cumpliendo las demás normas del IPT, sin perjuicio del art. 19 del DFL 2."
+palabras_clave: ["sitio remanente", "loteo DFL 2", "vivienda no económica", "subdivisión mínima", "recepción municipal"]
 relaciones:
   cita: [dfl-2-1959-19]
   cita_externa: []

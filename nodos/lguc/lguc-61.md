@@ -8,8 +8,8 @@ vigencia: vigente
 version: LGUC MINVU act. 21-10-2026 (incorpora Ley 21.826, D.O. 24.06.2026)
 pagina_pdf: 57
 modificaciones: []
-resumen: ''
-palabras_clave: []
+resumen: "El cambio de uso de suelo se tramita como modificación del plan regulador; la desafectación de bienes nacionales de uso público también, y su decreto inscribe el predio a nombre del SERVIU."
+palabras_clave: ["cambio de uso de suelo", "desafectación", "BNUP", "modificación del plan regulador", "SERVIU", "inscripción de dominio"]
 relaciones:
   cita: []
   cita_externa: []

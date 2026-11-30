@@ -9,8 +9,8 @@ version: LGUC MINVU act. 21-10-2026 (incorpora Ley 21.826, D.O. 24.06.2026)
 pagina_pdf: 116
 modificaciones:
 - Artículo 1° numeral 21 de la Ley N°21.718 – D.O. 29.11.24, agrega artículo 119 bis. Vigente desde 23.04.26 en conformidad artículo tercero transitorio de la Ley N°21.718, que dispuso que las enmiendas relativas a los artículos 119 bis, 144 bis, 145 y 146 de la LGUC entrarán en vigencia una vez publicada en el Diario Oficial la modificación a la OGUC, lo que se concretó mediante el Decreto 10 – D.O. 23.02.26.
-resumen: ''
-palabras_clave: []
+resumen: "Terminadas las obras hechas con declaración jurada de inicio, se presenta declaración jurada de término firmada por el arquitecto; su archivo, sin derechos municipales, equivale a recepción definitiva."
+palabras_clave: ["declaración jurada de término de ejecución", "término de obras", "equivalente a recepción definitiva", "archivo", "sin derechos municipales", "arquitecto"]
 relaciones:
   cita:
   - lguc-119-bis

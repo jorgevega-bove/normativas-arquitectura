@@ -7,8 +7,8 @@ padre: ppda-concepcion-cap-7
 vigencia: vigente
 version: BCN, versión única 17-DIC-2019
 modificaciones: []
-resumen: ''
-palabras_clave: []
+resumen: "Medidas por nivel de episodio: en alerta, prohíbe humos visibles de leña de 18:00 a 00:00; en preemergencia, de 18:00 a 06:00 y detiene calderas de más de 20 MW; en emergencia, humos de leña 24 horas. Salud y SMA fiscalizan."
+palabras_clave: ["prohibición de leña", "humos visibles", "calderas 20 MW", "hornos tradicionales chilenos", "alerta ambiental", "preemergencia", "emergencia", "calefactor a leña", "leña"]
 relaciones:
   cita: []
   cita_externa: []

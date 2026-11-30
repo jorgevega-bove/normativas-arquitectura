@@ -9,8 +9,8 @@ version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '491'
 modificaciones:
 - Modificado por D.S. 171 – D.O. 17.01.97, al artículo 7.2.2.
-resumen: ''
-palabras_clave: []
+resumen: "En conjuntos de viviendas sociales, progresivas e infraestructura sanitaria se construye el equipamiento comunitario mínimo del MINVU en los terrenos cedidos, salvo densificaciones de una vivienda más y zonas de remodelación."
+palabras_clave: ["equipamiento comunitario", "vivienda social", "cesiones", "estándares MINVU", "conjunto habitacional", "densificación"]
 relaciones:
   cita: [oguc-2.2.5]
   cita_externa: []

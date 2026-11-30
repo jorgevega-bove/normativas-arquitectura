@@ -8,8 +8,8 @@ vigencia: vigente
 version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: 441-442
 modificaciones: []
-resumen: ''
-palabras_clave: []
+resumen: "Cadenas de hormigón armado a nivel de suelos y techumbre ligadas a pilares: armaduras mínimas, ancho y alto, empalmes de 40 diámetros, distancia máxima de 5 m; dinteles con apoyo mínimo de 0,30 m y hormigón de 255 kg/m3."
+palabras_clave: ["cadenas", "dinteles", "hormigón armado", "albañilería confinada", "armadura", "viga de amarre", "vanos de puertas y ventanas"]
 relaciones:
   cita: []
   cita_externa: []

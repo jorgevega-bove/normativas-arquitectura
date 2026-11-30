@@ -11,8 +11,8 @@ version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '19'
 modificaciones:
 - Modificado por D.S. 75 – D.O. 25.06.01, sustituye definición.
-resumen: ''
-palabras_clave: []
+resumen: "Conjunto o serie de arcos de una construcción."
+palabras_clave: ["arcada", "arquería", "arcos", "galería", "pórtico"]
 relaciones:
   cita: []
   cita_externa: []

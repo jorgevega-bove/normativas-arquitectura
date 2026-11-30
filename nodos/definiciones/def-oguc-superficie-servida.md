@@ -11,8 +11,8 @@ version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '40'
 modificaciones:
 - Modificado por D.S. 75 – D.O. 25.06.01, agrega definición.
-resumen: ''
-palabras_clave: []
+resumen: "Superficie útil que se sirve de los sistemas de evacuación."
+palabras_clave: ["superficie servida", "evacuación", "superficie útil", "área servida", "vías de escape"]
 relaciones:
   cita: []
   cita_externa: []

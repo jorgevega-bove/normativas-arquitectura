@@ -8,8 +8,8 @@ vigencia: vigente
 version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '357'
 modificaciones: []
-resumen: ''
-palabras_clave: []
+resumen: "En un centro comercial con áreas de distintos destinos, cada área se considera por separado para calcular la carga de ocupación."
+palabras_clave: ["centro comercial", "mall", "carga de ocupación", "destinos", "usos mixtos", "aforo"]
 relaciones:
   cita: []
   cita_externa: []

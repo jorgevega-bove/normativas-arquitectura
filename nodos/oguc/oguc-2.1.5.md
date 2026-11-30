@@ -9,8 +9,8 @@ version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: 88-90
 modificaciones:
 - Modificado por D.S. 57 – D.O. 06.04.23, reemplaza artículo incluido el epígrafe.
-resumen: ''
-palabras_clave: []
+resumen: "La elaboración o modificación de planes reguladores parte con una imagen objetivo (resumen ejecutivo y planos) con diagnóstico, objetivos y alternativas, sometida a consulta y acuerdo; si cambia el límite urbano se informa al SII."
+palabras_clave: ["imagen objetivo", "resumen ejecutivo", "plan regulador", "alternativas de estructuración", "participación ciudadana", "límite urbano", "Servicio de Impuestos Internos", "diagnóstico territorial"]
 relaciones:
   cita: []
   cita_externa: []

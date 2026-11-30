@@ -7,8 +7,8 @@ padre: ppda-concepcion-cap-3-sec-2
 vigencia: vigente
 version: BCN, versión única 17-DIC-2019
 modificaciones: []
-resumen: ''
-palabras_clave: []
+resumen: "En seis meses la SEREMI de Energía diseña una campaña comunicacional anual sobre el buen uso de la biomasa en calefactores."
+palabras_clave: ["campaña comunicacional", "buen uso de la leña", "biomasa", "SEREMI de Energía", "calefactores"]
 relaciones:
   cita: []
   cita_externa: []

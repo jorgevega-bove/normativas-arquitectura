@@ -9,8 +9,8 @@ version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '437'
 modificaciones:
 - Modificado por D.S. 177 – D.O. 25.01.03, reemplaza inciso 2º.
-resumen: ''
-palabras_clave: []
+resumen: "Los materiales de construcción deben cumplir las normas oficiales vigentes; su control de calidad es obligatorio y lo hacen laboratorios inscritos en el Registro Oficial del Minvu (D.S. 10 de 2002)."
+palabras_clave: ["control de calidad", "laboratorio", "ensayo de materiales", "registro oficial de laboratorios", "normas técnicas", "materiales de construcción", "Minvu"]
 relaciones:
   cita: []
   cita_externa: []

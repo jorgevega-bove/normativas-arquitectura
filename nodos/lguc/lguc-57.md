@@ -8,8 +8,8 @@ vigencia: vigente
 version: LGUC MINVU act. 21-10-2026 (incorpora Ley 21.826, D.O. 24.06.2026)
 pagina_pdf: 55
 modificaciones: []
-resumen: ''
-palabras_clave: []
+resumen: "El uso del suelo urbano se rige por los planes reguladores y las construcciones deben ser concordantes con él."
+palabras_clave: ["uso de suelo", "plan regulador", "zonificación", "área urbana", "usos permitidos"]
 relaciones:
   cita: []
   cita_externa: []

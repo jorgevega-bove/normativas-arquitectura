@@ -11,7 +11,7 @@ origen: Disposición de artículos transitorios de la Ley N°20.251, D.O. 04.03.
 articulo_origen: Artículo 3
 modificaciones:
 - Artículo derogado por el artículo 4°.- de la Ley 20.582 – D.O. 04.05.12.
-resumen: ''
+resumen: "Derogado."
 palabras_clave: []
 relaciones:
   cita: []

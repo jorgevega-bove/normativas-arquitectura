@@ -6,8 +6,8 @@ titulo: "TITULO II De los beneficios, franquicias y exenciones para las \"Vivien
 padre: dfl-2-1959
 vigencia: vigente
 version: "BCN versión consolidada al 2020-02-24 (descargada 2026-11-30)"
-resumen: ""
-palabras_clave: []
+resumen: "Título sobre beneficios, franquicias y exenciones de las viviendas económicas: artículos 8 a 24, con varios derogados (8 a 11 y 22)."
+palabras_clave: ["beneficios", "franquicias", "exenciones", "vivienda económica", "DFL2", "exención tributaria", "contribuciones"]
 relaciones:
   cita: []
   cita_externa: []

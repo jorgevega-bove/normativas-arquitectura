@@ -9,8 +9,8 @@ version: LGUC MINVU act. 21-10-2026 (incorpora Ley 21.826, D.O. 24.06.2026)
 pagina_pdf: 61
 modificaciones:
 - Artículo 5 número 29 de la Ley N°21.807 – D.O. 16.02.26, reemplaza artículo.
-resumen: ''
-palabras_clave: []
+resumen: "Las municipalidades con plan regulador, o la SEREMI, pueden fijar zonas de remodelación mediante un plan seccional que define nuevas normas; admite renovar sectores obsoletos, incentiva reconversión e incluye vivienda de interés público."
+palabras_clave: ["zona de remodelación", "plan seccional", "renovación urbana", "obsolescencia", "vivienda de interés público", "zona de interés público", "reconversión"]
 relaciones:
   cita: []
   cita_externa: []

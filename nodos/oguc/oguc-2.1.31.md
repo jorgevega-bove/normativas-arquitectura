@@ -13,8 +13,8 @@ modificaciones:
 - Modificado por letra b) del número 4. del D.S. 1 – D.O. 12.12.13, intercala inciso; D.S. 1 del 2013 derogado por D.S. 33 – D.O. 08.04.14.
 - Modificado por D.S. 217 - D.O. 20.02.02; por D.O. 19.03.02, rectifica D.S. 217; por D.S. 66 - D.O. 01.04.03, reemplaza artículo.
 - Modificado por letra c) del número 4.del D.S. 1 – D.O. 12.12.13, intercala inciso; D.S. 1 del 2013, derogado por D.S. 33 – D.O. 08.04.14.
-resumen: ''
-palabras_clave: []
+resumen: "El uso Área Verde (no bien nacional de uso público) admite edificios de uso público o complementarios hasta 20% del predio destinado a área verde; autoriza la DOM o la Seremi Minvu. Solo cambia de uso modificando el IPT."
+palabras_clave: ["área verde", "área verde privada", "20%", "edificios complementarios", "equipamiento deporte", "parque privado", "autorización DOM", "seremi minvu", "cambio de uso"]
 relaciones:
   cita: []
   cita_externa: []

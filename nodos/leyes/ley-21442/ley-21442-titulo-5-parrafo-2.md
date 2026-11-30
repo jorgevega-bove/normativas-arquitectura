@@ -6,8 +6,8 @@ titulo: "Párrafo 2° De los bienes comunes"
 padre: ley-21442-titulo-5
 vigencia: vigente
 version: "BCN versión consolidada al 2026-09-23 (descargada 2026-11-30)"
-resumen: ""
-palabras_clave: []
+resumen: "Bienes comunes (artículo 26)."
+palabras_clave: ["bienes comunes", "espacios comunes", "áreas comunes", "copropiedad"]
 relaciones:
   cita: []
   cita_externa: []

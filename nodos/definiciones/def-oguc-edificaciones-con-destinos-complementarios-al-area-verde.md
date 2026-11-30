@@ -11,8 +11,8 @@ version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '25'
 modificaciones:
 - Modificado por D.S. 10 – D.O. 23.05.09, agrega definición; por D.S. 10 – D.O. 23.02.26. reemplaza definición. (vigente desde 25.04.26.)
-resumen: ''
-palabras_clave: []
+resumen: "Construcciones complementarias a la recreación en áreas verdes (sombreaderos, pérgolas, miradores, juegos, servicios higiénicos, pañoles, paisajismo) y transitorias como quioscos."
+palabras_clave: ["área verde", "plaza", "parque", "quiosco", "pérgola", "mobiliario urbano", "equipamiento recreativo"]
 relaciones:
   cita: []
   cita_externa: []

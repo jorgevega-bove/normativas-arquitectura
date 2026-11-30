@@ -6,8 +6,8 @@ titulo: "Artículo 15 transitorio"
 padre: dfl-2-1959-transitorios
 vigencia: vigente
 version: "BCN versión consolidada al 2020-02-24 (descargada 2026-11-30)"
-resumen: ""
-palabras_clave: []
+resumen: "Autoriza al Consejo del Servicio de Seguro Social a escriturar la venta de casas asignadas antes del 30.7.1959 a personal secundario o de servicios menores que luego se afilió a la Caja de Empleados Públicos y Periodistas."
+palabras_clave: ["venta de casas", "Servicio de Seguro Social", "personal de servicios menores", "escrituras", "asignación", "transitorio"]
 relaciones:
   cita: [dfl-2-1959-79]
   cita_externa: []

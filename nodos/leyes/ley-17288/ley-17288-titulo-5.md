@@ -6,8 +6,8 @@ titulo: "TITULO V De los Monumentos Arqueológicos y Paleontológicos, de las Ex
 padre: ley-17288
 vigencia: vigente
 version: "BCN versión consolidada al 2026-10-17 (descargada 2026-11-30)"
-resumen: ""
-palabras_clave: []
+resumen: "Regula monumentos arqueológicos y paleontológicos (arts. 21 a 28): propiedad estatal, excavaciones y permisos, extranjeros, destino de hallazgos, aviso de hallazgos fortuitos e intervenciones menores."
+palabras_clave: ["arqueología", "paleontología", "excavaciones", "hallazgo fortuito", "intervención menor", "permiso CMN", "yacimientos"]
 relaciones:
   cita: []
   cita_externa: []

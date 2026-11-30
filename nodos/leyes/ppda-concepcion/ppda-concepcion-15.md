@@ -7,8 +7,8 @@ padre: ppda-concepcion-cap-3-sec-2
 vigencia: vigente
 version: BCN, versión única 17-DIC-2019
 modificaciones: []
-resumen: ''
-palabras_clave: []
+resumen: "Desde el quinto año de vigencia se prohíbe el uso de salamandras, calefactores hechizos y calefactores de cámara simple que quemen leña o derivados de la madera; fiscaliza la SEREMI de Salud."
+palabras_clave: ["salamandra", "calefactor hechizo", "cámara simple", "prohibición", "estufa a leña", "quinto año"]
 relaciones:
   cita: []
   cita_externa: []

@@ -10,8 +10,8 @@ pagina_pdf: 39
 modificaciones:
 - Agrega frase como aparece en el texto, por letra a) del número 2 del artículo tercero de la Ley N°21.450 – D.O. 27.05.22
 - Intercala incisos como aparece en el texto, por letra b) del número 2 del artículo tercero de la Ley N°21.450 – D.O. 27.05.22.; Artículo 5 número 14 la letra a) de la Ley N°21.807 – D.O. 16.02.26, intercala la expresión.
-resumen: ''
-palabras_clave: []
+resumen: "La planificación intercomunal regula unidades urbanas de varias comunas mediante el Plan Regulador Intercomunal; sobre 500.000 hab. es área metropolitana. Pueden fijar incentivos condicionados a vivienda de interés público y densidades mínimas."
+palabras_clave: ["plan regulador intercomunal", "PRI", "plan regulador metropolitano", "PRMS", "área metropolitana", "500.000 habitantes", "incentivos", "vivienda de interés público", "densidad mínima"]
 relaciones:
   cita: []
   cita_externa: []

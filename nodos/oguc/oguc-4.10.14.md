@@ -8,8 +8,8 @@ vigencia: vigente
 version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '360'
 modificaciones: []
-resumen: ''
-palabras_clave: []
+resumen: "Donde se usen carros, debe haber espacio suficiente para almacenarlos sin reducir los anchos mínimos de las vías de evacuación."
+palabras_clave: ["carros", "supermercado", "almacenamiento de carros", "vías de evacuación", "ancho mínimo", "comercio"]
 relaciones:
   cita: []
   cita_externa: []

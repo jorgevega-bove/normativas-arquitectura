@@ -11,8 +11,8 @@ version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '21'
 modificaciones:
 - Modificado por D.S. 109 – D.O. 04.06-15; por D.S. 30 – D.O. 15.05.23, reemplaza vocablo.
-resumen: ''
-palabras_clave: []
+resumen: "No define el término: remite al DFL 1 de 2007 (Ley de Tránsito) o la norma que lo modifique o reemplace."
+palabras_clave: ["ciclovía", "ciclopista", "bicicleta", "ley de tránsito", "vía ciclista"]
 relaciones:
   cita: []
   cita_externa: []

@@ -11,8 +11,8 @@ modificaciones:
 - Artículo 5 número 15 letra a) de la Ley N°21.807 -D.O. 16.02.26, reemplaza letra a)
 - Agrega frase como aparece en el texto, por el número 1 del artículo 33 de la Ley N°21.744 – D.O. 23.05.25. Artículo 5 número 15 letra b) de la Ley N°21.807 -D.O. 16.02.26, incorpora frase final.
 - Inciso reemplazado por el número 5. del Artículo primero de la Ley N°21.078 – D.O. 15.02.18.
-resumen: ''
-palabras_clave: []
+resumen: "El Plan Regulador Intercomunal se compone de memoria explicativa (con indicadores de seguimiento), ordenanza y planos (zonificación, vialidad, riesgo, límite de extensión urbana, densidades), como un solo cuerpo normativo."
+palabras_clave: ["componentes del PRI", "memoria explicativa", "ordenanza", "planos", "zonificación", "extensión urbana", "densidades"]
 relaciones:
   cita:
   - lguc-28-sexies

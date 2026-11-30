@@ -10,8 +10,8 @@ pagina_pdf: 135
 modificaciones:
 - 'Intercala frases: “y seguridad”; “y de la Subsecretaría de Prevención del Delito” por letra b) del artículo 65 de la Ley N°21.802 – D.O. 11.02.2026'
 - Inciso agregado por el número 7) del Artículo Tercero de la Ley N°21.558 – D.O. 25.04.23.
-resumen: ''
-palabras_clave: []
+resumen: "Cada municipio elabora un plan comunal de inversiones en infraestructura de movilidad y espacio público con cartera priorizada de proyectos, aprobado por el concejo y promulgado por el alcalde; se puede financiar con otros recursos del Estado."
+palabras_clave: ["plan comunal de inversiones", "movilidad", "espacio público", "concejo municipal", "cartera de proyectos", "aportes", "PIIMEP"]
 relaciones:
   cita:
   - lguc-175

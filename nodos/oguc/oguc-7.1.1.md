@@ -8,8 +8,8 @@ vigencia: vigente
 version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '517'
 modificaciones: []
-resumen: ''
-palabras_clave: []
+resumen: "En zonas de catástrofe pueden aprobarse planes reguladores o sus modificaciones por decreto supremo MINVU con procedimiento simplificado; solicitud dentro de 2 años (prorrogable por igual período) y sin otros pronunciamientos."
+palabras_clave: ["catástrofe", "zona afectada", "plan regulador", "reconstrucción", "procedimiento simplificado", "decreto supremo", "2 años", "terremoto", "plan seccional"]
 relaciones:
   cita: []
   cita_externa: []

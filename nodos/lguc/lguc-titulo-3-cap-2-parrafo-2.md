@@ -15,8 +15,8 @@ hijos:
 - lguc-123
 - lguc-124
 - lguc-125
-resumen: ''
-palabras_clave: []
+resumen: "Autorizaciones especiales para edificación: artículos 121 a 125."
+palabras_clave: ["autorizaciones especiales", "edificación", "construcción en zonas afectas", "permisos especiales", "DOM"]
 relaciones: {}
 ---
 

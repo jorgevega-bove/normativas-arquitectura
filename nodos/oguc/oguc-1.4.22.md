@@ -9,8 +9,8 @@ version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: 67-68
 modificaciones:
 - Modificación D.S. 57 – D.O. 06.04.23, agrega nuevo artículo.
-resumen: ''
-palabras_clave: []
+resumen: "Las DOM y SEREMI deben enviar cada mes, hasta el día 15, al sistema en línea del Minvu la información de solicitudes y aprobaciones de anteproyectos, permisos, loteos, modificaciones y recepciones."
+palabras_clave: ["reporte mensual", "sistema de información", "permisos", "recepciones", "estado de tramitación", "DDU", "28 undecies"]
 relaciones:
   cita: [lguc-28-undecies]
   cita_externa: []

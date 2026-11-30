@@ -12,8 +12,8 @@ modificaciones:
 - Modificado por D.S. 217 – D.O. 20.02.02, reemplaza número 3.
 - Modificado por D.S. 217 – D.O. 20.02.02, reemplaza número 5.
 - Modificado por D.S. 173 – D.O. 12.03.97; por D.S. 75 – D.O. 25.06.01, sustituye artículo.
-resumen: ''
-palabras_clave: []
+resumen: "Procedimiento para calcular los derechos municipales del art. 130 LGUC: tabla de costos MINVU, descuentos de 10% a 50% por unidades repetidas, facilidades de pago y rebaja de 30% con revisor independiente."
+palabras_clave: ["derechos municipales", "costo del permiso", "tabla de costos unitarios", "unidades repetidas", "descuento", "giro de ingresos municipales", "revisor independiente 30%", "pago del permiso"]
 relaciones:
   cita: [lguc-130, lguc-127, lguc-131, lguc-128]
   cita_externa: []

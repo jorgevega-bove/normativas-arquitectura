@@ -8,8 +8,8 @@ vigencia: vigente
 version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: 455-456
 modificaciones: []
-resumen: ''
-palabras_clave: []
+resumen: "Cimientos con cadena longitudinal de hormigón armado si la fatiga del terreno es menor a 2 kg/cm2, con armadura mínima de 2,8 cm2 (1 piso) hasta 11 cm2 (4 pisos)."
+palabras_clave: ["cadena de cimentación", "armadura mínima", "terreno blando", "fundaciones", "número de pisos", "viga de fundación"]
 relaciones:
   cita: []
   cita_externa: []

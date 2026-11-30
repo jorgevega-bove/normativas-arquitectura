@@ -11,8 +11,8 @@ version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '38'
 modificaciones:
 - Modificado por D.S. 50 – D.O. 04.03.16; por D.S. 30 – D.O. 15.05.23, reemplaza definición.
-resumen: ''
-palabras_clave: []
+resumen: "Símbolo gráfico según NCh 3180: silueta de persona en silla de ruedas, blanca sobre fondo azul Pantone 294C, que identifica zonas adaptadas o reservadas a personas con discapacidad."
+palabras_clave: ["SIA", "símbolo de accesibilidad", "NCh 3180", "silla de ruedas", "señalética", "estacionamiento accesible", "Pantone 294C"]
 relaciones:
   cita: []
   cita_externa: [NCh 3180]

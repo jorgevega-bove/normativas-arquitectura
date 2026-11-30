@@ -9,8 +9,8 @@ version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '314'
 modificaciones:
 - Modificado por D.S. 75 – D.O. 25.06.01, agrega artículo.
-resumen: ''
-palabras_clave: []
+resumen: "Exige grifo contra incendio conectado a red pública y accesible a Bomberos en cines, teatros, discotecas (más de 1.000 personas), recintos deportivos (2.000), comercio o estacionamiento (3.000), hospitales y colegios (2.000), y grandes edificios."
+palabras_clave: ["grifo", "hidrante", "red pública", "bomberos", "cines", "teatros", "discotecas", "carga de ocupación", "10.000 m2", "red húmeda"]
 relaciones:
   cita: []
   cita_externa: []

@@ -9,8 +9,8 @@ version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '354'
 modificaciones:
 - Modificado por D.S. 75 – D.O. 25.06.01, sustituye artículo.
-resumen: ''
-palabras_clave: []
+resumen: "Baños y servicios higiénicos de hospedaje con pavimento y zócalo impermeables hasta 1,20 m y paredes pintadas al óleo o con material lavable."
+palabras_clave: ["baño", "zócalo impermeable", "hotel", "terminaciones", "revestimiento lavable"]
 relaciones:
   cita: []
   cita_externa: []

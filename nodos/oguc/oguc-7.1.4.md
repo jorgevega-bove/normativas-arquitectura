@@ -8,8 +8,8 @@ vigencia: vigente
 version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '519'
 modificaciones: []
-resumen: ''
-palabras_clave: []
+resumen: "Antecedentes mínimos de la modificación de un plan regulador intercomunal o metropolitano en catástrofe: memoria explicativa con estudio de riesgos, ordenanza y planos firmados por las autoridades indicadas."
+palabras_clave: ["catástrofe", "plan regulador intercomunal", "plan regulador metropolitano", "memoria explicativa", "estudio de riesgos", "planos", "ordenanza", "PRI", "PRMS"]
 relaciones:
   cita: []
   cita_externa: []

@@ -6,8 +6,8 @@ titulo: "\"TITULO I De los monumentos nacionales."
 padre: ley-17288
 vigencia: vigente
 version: "BCN versión consolidada al 2026-10-17 (descargada 2026-11-30)"
-resumen: ""
-palabras_clave: []
+resumen: "Define qué son los monumentos nacionales y quedan bajo tuición del Consejo de Monumentos Nacionales (art. 1)."
+palabras_clave: ["monumentos nacionales", "definición", "patrimonio", "tuición", "CMN"]
 relaciones:
   cita: []
   cita_externa: []

@@ -11,8 +11,8 @@ version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '22'
 modificaciones:
 - Modificado por D.S. 175 – D.O. 12.03.97; por D.S. 75 – D.O. 25.06.01; por D.S. 183 – D.O. 22.03.05 reemplaza definición.
-resumen: ''
-palabras_clave: []
+resumen: "Obras de edificación ejecutadas junto con la subdivisión y urbanización, con permisos y recepciones conjuntos; incluye loteos con urbanización garantizada si las edificaciones se habilitan independientemente."
+palabras_clave: ["construcción simultánea", "loteo con construcción simultánea", "urbanización garantizada", "subdivisión", "recepción conjunta", "venta de casas"]
 relaciones:
   cita: []
   cita_externa: []

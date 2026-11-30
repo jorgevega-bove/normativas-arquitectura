@@ -10,8 +10,8 @@ vigencia: vigente
 version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '486'
 modificaciones: []
-resumen: ''
-palabras_clave: []
+resumen: "Etapa inicial de un proyecto de vivienda social: unidad sanitaria con cocina y baño (inodoro, lavamanos, ducha) en sitio de al menos 100 m² (un piso) o 60 m² (dos o más pisos)."
+palabras_clave: ["infraestructura sanitaria", "vivienda social", "caseta sanitaria", "vivienda progresiva", "baño y cocina", "sitio mínimo"]
 relaciones:
   cita: []
   cita_externa: []

@@ -8,8 +8,8 @@ vigencia: vigente
 version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '70'
 modificaciones: []
-resumen: ''
-palabras_clave: []
+resumen: "La resolución que aprueba el IMIV vigencia 3 años; con permiso se extiende hasta 10 años totales para pedir la recepción definitiva, tras lo cual se exige nuevo informe. No aplica a etapas ya mitigadas y recepcionadas."
+palabras_clave: ["vigencia IMIV", "informe de mitigación", "3 años", "10 años", "recepción definitiva", "aportes al espacio público", "mitigaciones"]
 relaciones:
   cita: [lguc-172]
   cita_externa: []

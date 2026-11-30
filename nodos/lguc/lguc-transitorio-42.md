@@ -10,8 +10,8 @@ pagina_pdf: 166
 origen: Prorroga vigencia artículo 116 Bis D) por Decreto N°7 – D.O. 29.03.2016. En relación a las Zonas afectadas por catástrofe de acuerdo al Decreto Supremo N°918 (Interior), de 2014. (En Regiones de Arica, Parinacota y Tarapacá afectadas por sismo)
 articulo_origen: Artículo único
 modificaciones: []
-resumen: ''
-palabras_clave: []
+resumen: "Prorroga dos años el artículo 116 bis D para las zonas de catástrofe del DS 918 de 2014 (sismo en Arica, Parinacota y Tarapacá)."
+palabras_clave: ["zona de catástrofe", "sismo norte", "Arica", "Parinacota", "Tarapacá", "116 bis D", "prórroga", "Decreto 7"]
 relaciones:
   cita: []
   cita_externa:

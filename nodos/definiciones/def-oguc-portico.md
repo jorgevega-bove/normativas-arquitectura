@@ -11,8 +11,8 @@ version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '35'
 modificaciones:
 - Modificado por D.S. 75 – D.O. 25.06.01, sustituye definición.
-resumen: ''
-palabras_clave: []
+resumen: "Circulación cubierta o galería con arcadas o columnas a lo largo de un muro de fachada."
+palabras_clave: ["pórtico", "arcada", "galería", "recova", "soportal", "circulación cubierta"]
 relaciones:
   cita: []
   cita_externa: []

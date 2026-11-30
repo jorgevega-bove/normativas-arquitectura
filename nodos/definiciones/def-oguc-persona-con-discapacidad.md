@@ -11,8 +11,8 @@ version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '33'
 modificaciones:
 - Modificado por D.S. 40 – D.O. 20.06.95; por D.S. 259 – D.O. 16.03.04; por D.S. 50 – D.O. 04.03.16, sustituye definición.
-resumen: ''
-palabras_clave: []
+resumen: "Persona con deficiencias físicas, mentales, intelectuales o sensoriales, temporales o permanentes, que al interactuar con barreras del entorno ve restringida su participación plena en igualdad de condiciones."
+palabras_clave: ["discapacidad", "accesibilidad universal", "movilidad reducida", "PcD", "barreras", "inclusión"]
 relaciones:
   cita: []
   cita_externa: []

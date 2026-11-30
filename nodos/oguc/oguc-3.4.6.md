@@ -10,8 +10,8 @@ pagina_pdf: 234-235
 modificaciones:
 - Modificado por D.S. 99 - D.O. 06.09.08, reemplaza inciso; por D.S. 21 - D.O. 24.11.17, elimina expresión.
 - Modificado por D.S. 75 - D.O. 25.06.01, reemplaza artículo 3.4.6. y elimina artículo 3.4.7.
-resumen: ''
-palabras_clave: []
+resumen: "Notarios y Conservadores no pueden autorizar ni inscribir transferencias de lotes sin la autorización expresa del DOM en el plano de loteo (obras ejecutadas o garantizadas). Las subdivisiones no están afectas."
+palabras_clave: ["transferencia de lotes", "venta de lotes", "notario", "Conservador de Bienes Raíces", "plano de loteo", "autorización del DOM", "inscripción", "subdivisión"]
 relaciones:
   cita: []
   cita_externa: []

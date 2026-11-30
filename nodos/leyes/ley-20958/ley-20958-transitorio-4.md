@@ -6,8 +6,8 @@ titulo: "Artículo 4° transitorio"
 padre: ley-20958-transitorios
 vigencia: vigente
 version: "BCN versión consolidada al 2020-11-12 (descargada 2026-11-30)"
-resumen: ""
-palabras_clave: []
+resumen: "Los primeros planes comunales e intercomunales de inversiones en movilidad y espacio público se someten a consulta pública por treinta días antes de su aprobación."
+palabras_clave: ["consulta pública", "30 días", "plan de inversiones", "participación ciudadana", "movilidad"]
 relaciones:
   cita: []
   cita_externa: []

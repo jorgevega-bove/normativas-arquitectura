@@ -10,8 +10,8 @@ pagina_pdf: 552-553
 modificaciones:
 - Modificado por el número 1. del artículo 2, del D.S. 177 – D.O. 25.01.03.
 - Derogado por el número 2. del artículo 2, del D.S. 177 – D.O. 25.01.03.
-resumen: ''
-palabras_clave: []
+resumen: "Transitorio del D.S. 33/2002: el nuevo procedimiento de aprobación de planes reguladores comunales rige para los que inicien su tramitación desde su publicación; régimen especial para los ya iniciados."
+palabras_clave: ["plan regulador comunal", "procedimiento de aprobación", "art. 2.1.11", "SEREMI", "informe técnico", "DS 33 2002", "transitorio"]
 relaciones:
   cita: [oguc-2.1.11]
   cita_externa: []

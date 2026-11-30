@@ -7,8 +7,8 @@ padre: ppda-concepcion-cap-3-sec-2
 vigencia: vigente
 version: BCN, versión única 17-DIC-2019
 modificaciones: []
-resumen: ''
-palabras_clave: []
+resumen: "A 24 meses de la vigencia se prohíbe el uso de calefactores a leña en comercios, dependencias del Estado, edificios municipales y cualquier local u oficina no habitacional de la zona; fiscaliza SEREMI de Salud."
+palabras_clave: ["calefactores a leña", "prohibición", "comercio", "oficinas", "edificios públicos", "uso no habitacional", "leña"]
 relaciones:
   cita: []
   cita_externa: []

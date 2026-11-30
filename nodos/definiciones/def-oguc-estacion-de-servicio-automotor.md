@@ -11,8 +11,8 @@ version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '26'
 modificaciones:
 - Modificado por D.S. 75 – D.O. 25.06.01; por D.S. 217 – D.O. 20.02.02, deroga definición anterior al D.S. 75.
-resumen: ''
-palabras_clave: []
+resumen: "Lugar de lavado y lubricación de automóviles, con o sin venta minorista de combustibles líquidos."
+palabras_clave: ["bencinera", "gasolinera", "servicentro", "lavado de autos", "combustible", "estación de servicio"]
 relaciones:
   cita: []
   cita_externa: []

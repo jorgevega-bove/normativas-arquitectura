@@ -8,8 +8,8 @@ vigencia: vigente
 version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '457'
 modificaciones: []
-resumen: ''
-palabras_clave: []
+resumen: "Las fundaciones de maquinarias que generan vibraciones se construyen aisladas para no transmitir vibraciones al edificio ni a construcciones vecinas."
+palabras_clave: ["vibraciones", "maquinaria", "fundación aislada", "equipos", "ruido y vibración", "construcciones vecinas"]
 relaciones:
   cita: []
   cita_externa: []

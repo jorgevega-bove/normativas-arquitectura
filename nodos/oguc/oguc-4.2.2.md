@@ -9,8 +9,8 @@ version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '283'
 modificaciones:
 - Modificado por D.S. 75 – D.O. 25.06.01, agrega artículo.
-resumen: ''
-palabras_clave: []
+resumen: "Para autorizar un cambio de destino, con o sin obras, se debe adjuntar informe de profesional competente que acredite el cumplimiento del Capítulo para el nuevo destino, salvo carga de ocupación menor a 30 personas."
+palabras_clave: ["cambio de destino", "informe profesional", "evacuación", "carga de ocupación", "30 personas", "DOM", "permiso"]
 relaciones:
   cita: []
   cita_externa: []

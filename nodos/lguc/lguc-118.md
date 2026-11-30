@@ -13,8 +13,8 @@ modificaciones:
 - Artículo 1° numeral 6 letra c) de la Ley N°21.826 – D.O. 24.06.26, incorpora nuevo inciso tercero, pasando el anterior inciso tercero a ser cuarto.
 - Artículo 1° numeral 6 letra d) de la Ley N°21.826 – D.O. 24.06.26, reemplaza frase en el inciso tercero que pasa a ser inciso cuarto.
 - Reemplaza artículo por el número 12 del Artículo 1 de la Ley N°21.718 – D.O. 24.11.24. (vigente desde el 30.05.25)
-resumen: ''
-palabras_clave: []
+resumen: "La DOM tiene 25 días hábiles para pronunciarse sobre permisos de construcción (15 con revisor independiente; 50 o 30 si carga de ocupación sobre 1.000; 15 obras menores); vencido, rige silencio negativo."
+palabras_clave: ["plazo de la DOM", "25 días hábiles", "silencio administrativo negativo", "admisibilidad", "permiso de obra menor", "revisor independiente", "carga de ocupación"]
 relaciones:
   cita:
   - lguc-116-bis

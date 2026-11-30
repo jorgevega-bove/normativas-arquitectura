@@ -8,8 +8,8 @@ vigencia: vigente
 version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '556'
 modificaciones: []
-resumen: ''
-palabras_clave: []
+resumen: "Transitorio del D.S. 10/2009: los cambios al art. 2.3.3 rigen 180 días tras su publicación. Contraloría entiende \"áreas de riesgo\" del art. 2.1.10 como \"áreas restringidas al desarrollo urbano\"."
+palabras_clave: ["art. 2.3.3", "180 días", "áreas restringidas", "áreas de riesgo", "Contraloría", "DS 10 2009", "transitorio"]
 relaciones:
   cita: [oguc-2.3.3, oguc-2.1.10, oguc-2.1.17]
   cita_externa: []

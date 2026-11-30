@@ -8,8 +8,8 @@ vigencia: vigente
 version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '76'
 modificaciones: []
-resumen: ''
-palabras_clave: []
+resumen: "Las obras deben ejecutarse conforme a la declaración jurada en 3 años desde su archivo, o se debe presentar una nueva. El constructor mantiene Libro de Obras y control de calidad, que se entregan con la declaración de término."
+palabras_clave: ["plazo 3 años", "libro de obras", "control de calidad", "ITO", "constructor", "declaración de término", "reclamos"]
 relaciones:
   cita: [oguc-1.6.3, oguc-1.2.7, oguc-1.2.9, oguc-5.1.22]
   cita_externa: []

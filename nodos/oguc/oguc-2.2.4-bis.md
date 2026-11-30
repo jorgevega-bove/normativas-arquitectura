@@ -9,8 +9,8 @@ version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '144'
 modificaciones:
 - Modificado por D.S. 14 – D.O. 22.02.18, agrega artículo (vigente desde el 18.11.2020).
-resumen: ''
-palabras_clave: []
+resumen: "Estándares mínimos de conexión vial para proyectos desvinculados de la vialidad: en área rural, vía en tierra estabilizada con evacuación de aguas lluvia (puede ser servidumbre); en área urbana, pavimento frente al predio hasta 7 m de calzada."
+palabras_clave: ["conexión vial", "servidumbre de tránsito", "área rural", "predio interior", "pavimento", "calzada", "aguas lluvia", "mitigación vial", "IMIV", "acceso a vía pública"]
 relaciones:
   cita: [lguc-55, oguc-1.5.1, oguc-2.2.4]
   cita_externa: []

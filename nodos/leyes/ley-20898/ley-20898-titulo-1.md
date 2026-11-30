@@ -12,8 +12,8 @@ hijos:
 - ley-20898-1
 - ley-20898-2
 - ley-20898-3
-resumen: ''
-palabras_clave: []
+resumen: "Agrupa los artículos 1 a 3 sobre regularización de viviendas: requisitos, solicitud y procedimiento, y el régimen para viviendas de hasta 140 m2."
+palabras_clave: ["ley del mono", "regularización de viviendas", "requisitos", "90 m2", "140 m2", "autoconstrucción"]
 relaciones: {}
 ---
 

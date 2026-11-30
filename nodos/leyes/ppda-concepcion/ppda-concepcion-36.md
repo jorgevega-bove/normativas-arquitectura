@@ -7,8 +7,8 @@ padre: ppda-concepcion-cap-4-sec-5
 vigencia: vigente
 version: BCN, versión única 17-DIC-2019
 modificaciones: []
-resumen: ''
-palabras_clave: []
+resumen: "Las fuentes estacionarias deben acreditar sus emisiones con métodos oficializados por la SMA y laboratorios autorizados por ella; la SMA debe oficializar los métodos antes de 6 meses desde la publicación."
+palabras_clave: ["acreditación de emisiones", "fuentes estacionarias", "métodos de medición", "laboratorios autorizados", "SMA"]
 relaciones:
   cita: []
   cita_externa: []

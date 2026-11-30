@@ -16,8 +16,8 @@ hijos:
 - lguc-54
 - lguc-55
 - lguc-56
-resumen: ''
-palabras_clave: []
+resumen: "Límites urbanos: artículos 52 a 56 (incluido el 53 bis)."
+palabras_clave: ["límite urbano", "extensión urbana", "área urbana", "área rural", "construcciones fuera del límite urbano", "subdivisión predial rural"]
 relaciones: {}
 ---
 

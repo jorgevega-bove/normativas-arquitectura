@@ -10,8 +10,8 @@ pagina_pdf: '345'
 modificaciones:
 - Modificado por D.S. 40 – D.O. 20.06.95, reemplaza expresión en Nº4.
 - Modificado por D.S. 40 – D.O. 20.06.95, por D.S. 50 – D.O. 04.03.16, reemplaza expresión.
-resumen: ''
-palabras_clave: []
+resumen: "Servicios higiénicos de teatros y locales de reunión por piso y según capacidad (inodoro cada 125 y urinario cada 70 hasta 1.000 personas), lavamanos y un baño de discapacidad más uno cada 200 personas."
+palabras_clave: ["baños", "inodoros", "urinarios", "teatro", "dotación sanitaria", "baño de discapacidad", "lavamanos", "camarines"]
 relaciones:
   cita: [oguc-4.1.7]
   cita_externa: []

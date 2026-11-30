@@ -10,8 +10,8 @@ pagina_pdf: 149
 origen: Disposición transitoria de la ley Nº19.864, D.O. 08.04.03
 articulo_origen: Artículo transitorio
 modificaciones: []
-resumen: ''
-palabras_clave: []
+resumen: "Regularización de jardines infantiles construidos antes de agosto de 2001, con o sin permiso y sin recepción, en 2 años, mediante permiso y recepción simultáneos; exige informe estructural y seguridad contra incendio; DOM resuelve en 90 días."
+palabras_clave: ["jardín infantil", "regularización", "recepción final", "parvularia", "sala cuna", "permiso y recepción simultáneos", "Ley 19.864", "90 días"]
 relaciones:
   cita: []
   cita_externa:

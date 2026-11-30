@@ -13,8 +13,8 @@ modificaciones:
 - 'Prorroga aplicación art. 116 Bis D) por Decreto N°7 por dos años desde su publicación D.O: 29.03.16. (ver transitorios)'
 - Prorroga aplicación art. 116 Bis D) por Decreto N°10 por dos años desde su publicación D.O. 06.04.16. (ver transitorios)
 - Artículo reemplazado por el que aparece en el texto, por el artículo 1°.- de la Ley 20.582 – D.O. 04.05.12 Su artículo 2°. - introduce enmiendas en el decreto ley N°1.305, de 1976, del MINVU, que reestructura y regionaliza el MINVU. Su artículo 3°. - introduce modificaciones en el Título I de la Ley N°16.282, que fija disposiciones para el caso de sismos o catástrofes, cuyo texto refundido, coordinado y sistematizado se encuentra fijado por D.S. 104, de 1977, del Ministerio del Interior.
-resumen: ''
-palabras_clave: []
+resumen: "Zonas afectadas por catástrofe: la OGUC puede fijar procedimientos simplificados de permiso y recepción; la SEREMI puede otorgarlos si la DOM no responde u obra a más de 30 km; vigencia de 2 años."
+palabras_clave: ["zona de catástrofe", "reconstrucción", "permiso simplificado", "SEREMI MINVU", "regularización", "vivienda social 520 UF", "terremoto", "proyecto de interés público"]
 relaciones:
   cita:
   - lguc-118

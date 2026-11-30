@@ -9,8 +9,8 @@ version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '482'
 modificaciones:
 - Modificado por D.S. 29 – D.O. 30.04.96; por D.S. 75 – D.O. 25.06.01; por D.S. 217 – D.O. 20.02.02, reemplaza artículo.
-resumen: ''
-palabras_clave: []
+resumen: "Los pavimentos de calzadas vehiculares en predios privados, con o sin copropiedad, se ejecutan según las normas técnicas oficiales; el arquitecto puede modificarlas si asegura resistencia y durabilidad similares."
+palabras_clave: ["pavimento", "calzada", "predio privado", "copropiedad", "condominio", "normas técnicas", "accesos vehiculares"]
 relaciones:
   cita: []
   cita_externa: []

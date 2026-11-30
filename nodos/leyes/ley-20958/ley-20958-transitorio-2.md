@@ -6,8 +6,8 @@ titulo: "Artículo 2° transitorio"
 padre: ley-20958-transitorios
 vigencia: vigente
 version: "BCN versión consolidada al 2020-11-12 (descargada 2026-11-30)"
-resumen: ""
-palabras_clave: []
+resumen: "Si no hay plan comunal de inversiones al exigirse los aportes, el municipio cobra pero solo puede usar hasta un tercio en elaborar el plan; tras otros dos años puede pagar expropiaciones o usar el plan intercomunal."
+palabras_clave: ["aportes", "plan comunal de inversiones", "un tercio", "expropiaciones", "plazo", "municipio"]
 relaciones:
   cita: [lguc-59]
   cita_externa: []

@@ -8,8 +8,8 @@ vigencia: vigente
 version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '308'
 modificaciones: []
-resumen: ''
-palabras_clave: []
+resumen: "Edificios de 7 o más pisos y locales de reunión para 300 o más personas: alumbrado de emergencia independiente de la red (F-60); además espacio para empalmes eléctricos F-120 en 7 o más pisos, reunión, comercio e industria."
+palabras_clave: ["alumbrado de emergencia", "luz de emergencia", "empalmes eléctricos", "F-60", "F-120", "7 pisos", "locales de reunión", "corte eléctrico"]
 relaciones:
   cita: []
   cita_externa: []

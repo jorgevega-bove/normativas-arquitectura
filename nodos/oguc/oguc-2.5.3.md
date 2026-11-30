@@ -8,8 +8,8 @@ vigencia: vigente
 version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '182'
 modificaciones: []
-resumen: ''
-palabras_clave: []
+resumen: "En las esquinas que determine el IPT, muros de fachada y cierros en la línea oficial forman ochavos perpendiculares a la bisectriz del ángulo de la línea oficial."
+palabras_clave: ["ochavo", "esquina", "chaflán", "cierro", "línea oficial", "fachada", "sitio esquina", "bisectriz"]
 relaciones:
   cita: []
   cita_externa: []

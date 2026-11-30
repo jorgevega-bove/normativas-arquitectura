@@ -8,8 +8,8 @@ vigencia: vigente
 version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '454'
 modificaciones: []
-resumen: ''
-palabras_clave: []
+resumen: "Las zarpas de cimientos de hormigón sin armar o de mampostería no pueden tener un ancho mayor que la mitad de su altura."
+palabras_clave: ["zarpa", "cimiento", "hormigón sin armar", "mampostería", "sobreancho", "fundaciones"]
 relaciones:
   cita: []
   cita_externa: []

@@ -7,8 +7,8 @@ padre: ppda-concepcion-cap-4-sec-6-1
 vigencia: vigente
 version: BCN, versión única 17-DIC-2019
 modificaciones: []
-resumen: ''
-palabras_clave: []
+resumen: "En 24 meses los grandes establecimientos existentes presentan a la SEREMI un Plan de Reducción de Emisiones (medidas, emisiones estimadas, cronograma); ella aprueba, observa o rechaza en 6 meses, con plazos de correcciones."
+palabras_clave: ["plan de reducción de emisiones", "grandes establecimientos", "SEREMI Medio Ambiente", "cronograma", "aprobación"]
 relaciones:
   cita:
   - ppda-concepcion-49

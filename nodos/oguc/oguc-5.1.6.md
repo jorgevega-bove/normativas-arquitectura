@@ -32,8 +32,8 @@ modificaciones:
 - Modificada por D.S. 14 – D.O. 22.02.18, agrega inciso (vigente a partir del 18.11.2021, según D.S. 16 – D.O. 18.11.2020).
 - Modificado por D.S. 28 – D.O. 23.01.26, incorpora nuevos incisos finales.
 - Modificado por D.S. 10 – D.O. 23.02.26, agrega nuevo inciso final. (vigente a partir del 25.04.2026.)
-resumen: ''
-palabras_clave: []
+resumen: "Documentos para el permiso de obra nueva: solicitud, CIP, planos, cuadro de superficies, cálculo estructural, especificaciones, topografía e informes de revisores; regla simplificada para proyectos menores."
+palabras_clave: ["permiso de edificación", "obra nueva", "expediente", "planos de arquitectura", "cuadro de superficies", "especificaciones técnicas", "certificado de informaciones previas", "cálculo estructural"]
 relaciones:
   cita: [lguc-27, lguc-34, lguc-45, lguc-183, lguc-184, oguc-2.6.11, oguc-5.1.7, oguc-4.1.10, oguc-5.9.5, oguc-4.1.7, oguc-2.1.7-bis, lguc-55, ley-19880-64, oguc-5.1.28, lguc-130, oguc-1.6.3, oguc-2.2.5-bis]
   cita_externa: []

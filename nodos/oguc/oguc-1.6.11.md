@@ -8,8 +8,8 @@ vigencia: vigente
 version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '77'
 modificaciones: []
-resumen: ''
-palabras_clave: []
+resumen: "Terminadas las obras habilitadas por declaración jurada, el propietario presenta la declaración jurada de término de ejecución, en formulario Minvu firmado por propietario y el arquitecto que firmó el inicio."
+palabras_clave: ["declaración jurada de término", "término de obras", "formulario Minvu", "arquitecto", "propietario", "recepción final"]
 relaciones:
   cita: [oguc-1.6.3, oguc-1.6.10]
   cita_externa: []

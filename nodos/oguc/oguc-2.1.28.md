@@ -11,8 +11,8 @@ modificaciones:
 - Modificado por D.S. 193 - D.O. 13.01.06, sustituye palabra.
 - Modificado por D.S. 193 - D.O. 13.01.06; por D.S. 7 – D.O. 28.09.23, eliminase frase.
 - Modificado por D.S. 68 – D.O. 31.12.09; por D.S. 7 – D.O. 28.09.23, elimina palabra.
-resumen: ''
-palabras_clave: []
+resumen: "El uso Actividades Productivas abarca industrias e instalaciones de impacto similar; la Seremi de Salud las califica (inofensiva a peligrosa) y las inofensivas se asimilan a equipamiento comercio o servicios."
+palabras_clave: ["actividades productivas", "industria", "bodega", "calificación industrial", "inofensiva", "molesta", "peligrosa", "seremi de salud", "taller", "galpón"]
 relaciones:
   cita: [oguc-4.14.2]
   cita_externa: []

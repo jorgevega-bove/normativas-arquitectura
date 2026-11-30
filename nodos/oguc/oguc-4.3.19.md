@@ -10,8 +10,8 @@ pagina_pdf: '310'
 modificaciones:
 - Modificado por D.S. 217 – D.O. 20.02.02, reemplaza inciso 1º.
 - Modificado por D.S. 75 – D.O. 25.06.01. reemplaza artículo.
-resumen: ''
-palabras_clave: []
+resumen: "Ductos de ventilación entre unidades independientes con resistencia al fuego de la mitad de la de los muros exteriores y sin instalaciones; ductos de campanas e industriales con registros para limpiar grasa."
+palabras_clave: ["ducto de ventilación", "campana de cocina", "shaft", "extracción", "grasa", "restaurante", "registro de limpieza", "resistencia al fuego"]
 relaciones:
   cita: []
   cita_externa: []

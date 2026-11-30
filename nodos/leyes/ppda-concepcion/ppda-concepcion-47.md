@@ -7,8 +7,8 @@ padre: ppda-concepcion-cap-4-sec-6-1
 vigencia: vigente
 version: BCN, versión única 17-DIC-2019
 modificaciones: []
-resumen: ''
-palabras_clave: []
+resumen: "Define gran establecimiento: establecimientos industriales de un mismo titular o próximos, bajo control operacional único, cuyas fuentes suman 20 t/año de MP o 300 t/año de SO2. Distingue existentes y nuevos (12 meses)."
+palabras_clave: ["gran establecimiento", "establecimiento industrial", "20 t/año MP", "300 t/año SO2", "Tabla 25", "definición"]
 relaciones:
   cita: []
   cita_externa: []

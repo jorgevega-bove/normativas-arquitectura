@@ -8,8 +8,8 @@ vigencia: vigente
 version: LGUC MINVU act. 21-10-2026 (incorpora Ley 21.826, D.O. 24.06.2026)
 pagina_pdf: 127
 modificaciones: []
-resumen: ''
-palabras_clave: []
+resumen: "Establece los principios de las mitigaciones y aportes: universalidad (todo proyecto inmobiliario), proporcionalidad a las externalidades generadas y predictibilidad con métodos y plazos objetivos."
+palabras_clave: ["mitigaciones", "aportes al espacio público", "principios", "universalidad", "proporcionalidad", "predictibilidad", "proyectos inmobiliarios", "EISTU"]
 relaciones:
   cita: []
   cita_externa: []

@@ -10,8 +10,8 @@ vigencia: vigente
 version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '20'
 modificaciones: []
-resumen: ''
-palabras_clave: []
+resumen: "Vía vehicular de cualquier tipo que comunica con otras vías e incluye calzadas y aceras entre dos propiedades privadas, dos espacios públicos, o uno de cada tipo."
+palabras_clave: ["calle", "vía vehicular", "calzada", "acera", "espacio público", "vía local"]
 relaciones:
   cita: []
   cita_externa: []

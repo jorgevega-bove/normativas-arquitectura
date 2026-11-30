@@ -10,8 +10,8 @@ pagina_pdf: '46'
 modificaciones:
 - Modificado por D.S. 75 – D.O. 25.06.01, sustituye artículo.
 - Modificado por D.S. 115 – D.O. 03.08.02, agrega inciso.
-resumen: ''
-palabras_clave: []
+resumen: "Los profesionales deben acreditar su calidad ante la DOM al pedir permisos (patente al día o certificado de título); también el constructor antes de iniciar obras, y los revisores con certificado de inscripción vigente."
+palabras_clave: ["acreditar profesional", "patente profesional", "revisor independiente", "revisor de cálculo", "constructor", "registro", "permiso de edificación"]
 relaciones:
   cita: [lguc-18]
   cita_externa: []

@@ -10,8 +10,8 @@ version: BCN, versión única 17-DIC-2019
 modificaciones: []
 hijos:
 - ppda-concepcion-29
-resumen: ''
-palabras_clave: []
+resumen: "Control de emisiones de material particulado de fuentes estacionarias (artículo 29)."
+palabras_clave: ["material particulado", "MP", "límites de emisión", "fuentes estacionarias"]
 relaciones: {}
 ---
 

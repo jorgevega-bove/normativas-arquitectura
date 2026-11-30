@@ -9,8 +9,8 @@ version: LGUC MINVU act. 21-10-2026 (incorpora Ley 21.826, D.O. 24.06.2026)
 pagina_pdf: 65
 modificaciones:
 - Artículo reemplazado por el que aparece en el texto, por el número 2. del artículo 1º.- de la Ley Nº19.939 D.O. 13.02.04.
-resumen: ''
-palabras_clave: []
+resumen: "Las expropiaciones municipales por declaratoria de utilidad pública se rigen por el DL 2.186 (Ley Orgánica de Procedimiento de Expropiaciones)."
+palabras_clave: ["expropiación", "DL 2.186", "utilidad pública", "procedimiento de expropiaciones", "municipalidad"]
 relaciones:
   cita: []
   cita_externa:

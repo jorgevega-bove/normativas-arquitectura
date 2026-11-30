@@ -6,8 +6,8 @@ titulo: "Párrafo 1° De las infracciones"
 padre: ley-21442-titulo-14
 vigencia: vigente
 version: "BCN versión consolidada al 2026-09-23 (descargada 2026-11-30)"
-resumen: ""
-palabras_clave: []
+resumen: "Infracciones de los administradores de condominios (artículo 87)."
+palabras_clave: ["infracciones", "administrador de condominio", "incumplimientos"]
 relaciones:
   cita: []
   cita_externa: []

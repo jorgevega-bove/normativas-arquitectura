@@ -7,8 +7,8 @@ padre: ppda-concepcion-cap-8
 vigencia: vigente
 version: BCN, versión única 17-DIC-2019
 modificaciones: []
-resumen: ''
-palabras_clave: []
+resumen: "En 12 meses la SEREMI de Medio Ambiente, con el Gobierno Regional, implementa programas de gestión ambiental local, educación ambiental y calidad del aire, certificación ambiental escolar y difusión de medidas del Plan."
+palabras_clave: ["educación ambiental", "difusión", "Planes Comunales de Educación para el Desarrollo Sustentable", "SNCAE", "calidad del aire", "programas"]
 relaciones:
   cita: []
   cita_externa: []

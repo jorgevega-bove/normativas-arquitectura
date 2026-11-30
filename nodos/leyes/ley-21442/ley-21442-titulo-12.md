@@ -6,8 +6,8 @@ titulo: "TÍTULO XII DE LOS CONDOMINIOS DE VIVIENDAS DE INTERÉS PÚBLICO"
 padre: ley-21442-articulo-primero
 vigencia: vigente
 version: "BCN versión consolidada al 2026-09-23 (descargada 2026-11-30)"
-resumen: ""
-palabras_clave: []
+resumen: "Condominios de viviendas de interés público: disposiciones especiales y densificación predial."
+palabras_clave: ["vivienda de interés público", "condominios sociales", "vivienda social", "densificación predial", "subsidio"]
 relaciones:
   cita: []
   cita_externa: []

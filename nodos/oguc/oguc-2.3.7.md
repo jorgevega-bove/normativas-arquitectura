@@ -10,8 +10,8 @@ pagina_pdf: '172'
 modificaciones:
 - Modificado por D.S. 109 – D.O. 04.06.15, reemplaza frase.
 - Modificado por D.S. 75 – D.O. 25.06.01, reemplaza artículo.
-resumen: ''
-palabras_clave: []
+resumen: "Las Seremi Minvu consideran como indicativo el Manual de Vialidad Urbana (DS 827/2008) al estudiar vialidad de PRI; los PRI pueden fijar condiciones de diseño a planes comunales para sus vías."
+palabras_clave: ["manual de vialidad urbana", "DS 827", "Seremi", "vialidad intercomunal", "plan regulador intercomunal", "diseño de vías", "recomendaciones"]
 relaciones:
   cita: []
   cita_externa: []

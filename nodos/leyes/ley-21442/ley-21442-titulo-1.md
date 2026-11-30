@@ -6,8 +6,8 @@ titulo: "\"TÍTULO I DEL RÉGIMEN DE COPROPIEDAD INMOBILIARIA"
 padre: ley-21442-articulo-primero
 vigencia: vigente
 version: "BCN versión consolidada al 2026-09-23 (descargada 2026-11-30)"
-resumen: ""
-palabras_clave: []
+resumen: "Régimen de copropiedad inmobiliaria: naturaleza jurídica y clasificación de los condominios, y definiciones."
+palabras_clave: ["régimen de copropiedad", "condominios", "definiciones", "clasificación de condominios", "copropiedad inmobiliaria"]
 relaciones:
   cita: []
   cita_externa: []

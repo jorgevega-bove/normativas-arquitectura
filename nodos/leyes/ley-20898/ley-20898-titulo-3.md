@@ -12,8 +12,8 @@ hijos:
 - ley-20898-9
 - ley-20898-10
 - ley-20898-11
-resumen: ''
-palabras_clave: []
+resumen: "Agrupa los artículos 9 a 11 sobre regularización de viviendas financiadas con subsidios por el terremoto y tsunami del 27 de febrero de 2010."
+palabras_clave: ["terremoto 2010", "27F", "subsidios", "SERVIU", "regularización", "damnificados"]
 relaciones: {}
 ---
 

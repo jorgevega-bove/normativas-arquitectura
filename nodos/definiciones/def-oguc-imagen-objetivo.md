@@ -11,8 +11,8 @@ version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '28'
 modificaciones:
 - Modificado por D.S. 57 – D.O. 06.04.23, agrega definición.
-resumen: ''
-palabras_clave: []
+resumen: "Propuesta de desarrollo urbano del territorio a planificar para cumplir los objetivos de planificación; su contenido y procedimiento están en el artículo 2.1.5 de la Ordenanza."
+palabras_clave: ["imagen objetivo", "plan regulador", "planificación urbana", "PRC", "modificación de plan", "artículo 2.1.5"]
 relaciones:
   cita: [oguc-2.1.5]
   cita_externa: []

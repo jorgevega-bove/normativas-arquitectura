@@ -10,8 +10,8 @@ vigencia: vigente
 version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '33'
 modificaciones: []
-resumen: ''
-palabras_clave: []
+resumen: "Superficie sin construcción dentro de una propiedad, destinada al uso de sus ocupantes."
+palabras_clave: ["patio", "jardín", "espacio libre", "patio interior", "área libre", "terreno sin construir"]
 relaciones:
   cita: []
   cita_externa: []

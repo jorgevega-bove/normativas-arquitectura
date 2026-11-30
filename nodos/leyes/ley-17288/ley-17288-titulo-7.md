@@ -6,8 +6,8 @@ titulo: "TITULO VII De los Santuarios de la Naturaleza e Investigaciones Cientí
 padre: ley-17288
 vigencia: vigente
 version: "BCN versión consolidada al 2026-10-17 (descargada 2026-11-30)"
-resumen: ""
-palabras_clave: []
+resumen: "Trata los santuarios de la naturaleza (art. 31) y la entrega de holotipos al Museo de Historia Natural (art. 32)."
+palabras_clave: ["santuario de la naturaleza", "holotipos", "investigación científica", "Medio Ambiente"]
 relaciones:
   cita: []
   cita_externa: []
