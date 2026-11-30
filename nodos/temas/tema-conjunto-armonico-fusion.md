@@ -1,0 +1,93 @@
+---
+id: tema-conjunto-armonico-fusion
+tipo: tema
+fuente: práctica
+titulo: "Conjunto armónico y beneficio por fusión de predios"
+resumen: "Entrada para el conjunto armónico (condiciones de dimensión y localización, aumentos de constructibilidad y altura, proyectos en varios predios) y el +30% de constructibilidad por fusión (art. 63 LGUC). GENERADO."
+palabras_clave: [conjunto armónico, conjunto armonico, fusión, fusionar terrenos, fusión predial, unir terrenos, artículo 63, 30% más de constructibilidad, 2.500 m2, manzana completa, condición de dimensión, condición de localización, bonificación, premio de constructibilidad, más altura, 25% de altura, proyecto en dos predios, monumento nacional contiguo]
+relaciones: {}
+---
+
+> Nodo de navegación. GENERADO, no es texto oficial: indica qué nodos leer; la respuesta debe citar los nodos literales.
+
+## Qué abarca
+
+Cuándo un proyecto califica como conjunto armónico (por dimensión o por localización junto a un monumento o inmueble de conservación histórica), qué requisitos de vía y espacio público debe cumplir, cuánto puede aumentar la constructibilidad y la altura, cómo se tramitan proyectos en dos o más predios y qué beneficio da la fusión de terrenos. Responde preguntas como "si fusiono dos lotes, ¿cuánto más puedo construir?" o "¿mi terreno de 3.000 m² puede acogerse a conjunto armónico?".
+
+No abarca el trámite de fusión en sí (→ [[tramite-fusion-predial]] y [[tema-subdivision-loteo-urbanizacion]]) ni el cálculo general de coeficientes (→ [[tema-constructibilidad-ocupacion-densidad]]). Los coeficientes y alturas base los fija el plan regulador (fuera del grafo); el PRC puede reducir los incrementos en zonas de conservación histórica.
+
+## Normas principales
+
+**LGUC**
+1. [[lguc-63]] — Fusión: +30% del coeficiente de constructibilidad; con 2.500 m² o más, acceso a los beneficios del conjunto armónico.
+2. [[lguc-107]] — El plan regulador puede variarse en agrupamiento, constructibilidad, alturas y tamaño predial para conjuntos armónicos.
+3. [[lguc-108]] y [[lguc-109]] — Excepciones a la ordenanza local en conjuntos armónicos; la OGUC fija las condiciones mínimas.
+
+**OGUC — conjunto armónico**
+4. [[oguc-2.6.4]] — Condiciones: dimensión (2.500 m², manzana existente o fusión de 2.500 m²) o localización y ampliación (monumento o inmueble de conservación histórica en el mismo predio o contiguo); requisitos de frente a vía de 20 m (calzada de 14 m desde 5.000 m²) y mejoramiento del espacio público.
+5. [[oguc-2.6.5]] — Aumento de constructibilidad por dimensión: hasta 50% (terreno o manzana) o 30% (fusión); inciso agregado por el D.S. 68.
+6. [[oguc-2.6.7]] — Aumento por localización y ampliación.
+7. [[oguc-2.6.8]] — En fusiones, los incrementos ya incluyen el 30% del art. 63 LGUC (no se suman).
+8. [[oguc-2.6.9]] — Aumento de altura hasta 25% (hasta 50% con condiciones copulativas).
+9. [[oguc-2.6.10]] — Los aumentos no liberan de rasantes, distanciamientos ni de los otros coeficientes ya incrementados.
+10. [[oguc-2.6.15]] — División del conjunto armónico en partes (predios de al menos 2.500 m²) o emplazamiento en varios predios colindantes con solicitud de todos los propietarios.
+11. [[oguc-2.6.16]] — En varios predios no rigen rasantes ni distanciamientos entre ellos y se puede redistribuir la capacidad de edificación.
+12. [[oguc-2.6.18]] — Solo interviene la DOM (sin perjuicio del revisor independiente).
+13. [[oguc-2.6.19]] — El PRC puede reducir hasta 25% los incrementos en zonas de conservación histórica; ver [[oguc-anexo-ds-103-2007]].
+14. [[oguc-2.6.6]] — Suprimido por el D.S. 68; no citarlo como vigente.
+15. [[oguc-6.6.7]] — Los beneficios de viviendas integradas no se acumulan con fusión ni conjunto armónico.
+
+**OGUC — fusión**
+16. [[oguc-3.1.3]] — Trámite de fusión: solicitud con declaración de dominio y plano; la DOM la aprueba sin más trámite; anteproyectos en predios por fusionar.
+17. [[lguc-182]] — Si el beneficio aumenta la constructibilidad, el avalúo para el aporte al espacio público sube en la misma proporción.
+
+## Definiciones
+
+[[def-oguc-manzana]] · [[def-oguc-coeficiente-de-constructibilidad]] · [[def-oguc-predio]] · [[def-oguc-lote]] · [[def-oguc-monumento-nacional]] · [[def-oguc-inmueble-de-conservacion-historica]] · [[def-oguc-zona-de-conservacion-historica]]
+
+## Circulares DDU
+
+Transcritas:
+- [[ddu-esp-03-08]] — El +30% por fusión no permite aumentar la densidad máxima del plan.
+
+No transcritas (materia según índice):
+- [[ddu-496]] — Aplicación del art. 2.6.4 en casos que indica; deja sin efecto la DDU-esp. 35/2007 (materia según índice).
+- [[ddu-453]] — Arts. 2.6.4 y 2.6.18; conjunto armónico (materia según índice).
+- [[ddu-346]] — Inciso 1° del art. 2.6.15 (materia según índice).
+- [[ddu-365]] — Arts. 2.6.3, 2.6.15 y 2.6.16 para permisos en dos o más predios (materia según índice).
+- [[ddu-291]] — Art. 5.1.18 cuando el proyecto es conjunto armónico (materia según índice).
+- [[ddu-161]] — Improcedencia de acoger a conjunto armónico una obra con recepción definitiva (materia según índice).
+- [[ddu-320]] — Aumento de constructibilidad por fusión (art. 63 LGUC) (materia según índice).
+- [[ddu-124]] — Artículo 63 de la LGUC; fusión de terrenos, propietario (materia según índice).
+- [[ddu-407]] — Anteproyecto en predios por fusionar con edificaciones recibidas o permisos vigentes; efectos de la fusión (materia según índice).
+- [[ddu-368]] — Fusión y subdivisión simultánea (materia según índice).
+- [[ddu-esp-14-07]] — Art. 2.6.4: concepto de "manzana existente" (materia según índice).
+- [[ddu-esp-04-09]] — Condiciones para acogerse a conjunto armónico (materia según índice).
+- [[ddu-esp-11-09]] — Requisito de la vía que enfrenta el conjunto armónico (art. 2.6.4) (materia según índice).
+- [[ddu-esp-01-15]] — Condición de dimensión cuando el predio está en dos zonas con distinta superficie predial mínima (materia según índice).
+- [[ddu-esp-05-08]] — Art. 2.6.9: alturas (materia según índice).
+- [[ddu-esp-89-07]], [[ddu-esp-43-07]] y [[ddu-esp-01-08]] — Arts. 2.6.15 y 2.6.16: división en partes y proyectos en dos o más predios (materia según índice).
+- [[ddu-esp-20-08]] — Improcedencia de acoger loteos con construcción simultánea a conjunto armónico (materia según índice).
+- [[ddu-esp-19-10]] — Art. 2.6.15 para cumplir la cuota de estacionamientos en copropiedad (materia según índice).
+- [[ddu-esp-95-07]] — Modificación de proyecto de conjunto armónico sobre varios predios (materia según índice).
+- [[ddu-esp-03-09]] — Aplicación del art. 63 LGUC (materia según índice).
+- [[ddu-esp-88-07]] y [[ddu-esp-08-10]] — Anteproyecto en predio que requiere fusión y subdivisión; concepto de propietario (materia según índice).
+- [[ddu-esp-07-09]] — Requisitos de la "condición de uso" del art. 2.6.4 (materia según índice).
+
+## Trámites relacionados
+
+- [[tramite-fusion-predial]] — Aprobación de la fusión por la DOM.
+- [[tramite-anteproyecto-edificacion-obra-nueva]] y [[tramite-permiso-edificacion-obra-nueva]] — Solicitud del permiso acogido a conjunto armónico.
+- [[tramite-modificacion-proyecto]] — Modificaciones de proyectos acogidos (art. 5.1.18).
+
+## Temas relacionados
+
+[[tema-constructibilidad-ocupacion-densidad]] · [[tema-altura-edificacion]] · [[tema-rasantes]] · [[tema-subdivision-loteo-urbanizacion]] · [[tema-monumentos-zonas-tipicas]] · [[tema-aportes-espacio-publico-imiv]] · [[tema-sistemas-agrupamiento]]
+
+## Advertencias
+
+- **D.S. 68 (D.O. 02.10.2026):** modificó los arts. 2.6.4 (sustituyó el literal a) de la condición de dimensión, eliminó la "condición de uso" y cambió el requisito de la vía), 2.6.5, 2.6.7, 2.6.9 y 2.6.19. El texto cargado de [[oguc-2.6.4]] aún muestra 2.500 m² en el literal sustituido y se está verificando contra el decreto: confirmar la superficie vigente antes de responder.
+- **Circulares anteriores al D.S. 68:** la DDU-esp. 07/2009 trata la "condición de uso", que el D.S. 68 eliminó; las demás circulares sobre 2.6.4 a 2.6.9 pueden estar desactualizadas.
+- **Fusión ≠ más densidad:** el beneficio del [[lguc-63]] es de constructibilidad ([[ddu-esp-03-08]]).
+- **No acumulación:** en fusiones, el aumento del conjunto armónico ya incluye el 30% ([[oguc-2.6.8]]); viviendas integradas no se acumulan ([[oguc-6.6.7]]).
+- **Dependencia del plan regulador:** los incrementos son sobre las normas del PRC, que puede reducirlos en zonas de conservación histórica ([[oguc-2.6.19]]).

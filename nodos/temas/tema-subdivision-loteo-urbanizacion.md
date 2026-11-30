@@ -1,0 +1,138 @@
+---
+id: tema-subdivision-loteo-urbanizacion
+tipo: tema
+fuente: práctica
+titulo: "Subdivisión, loteo, fusión y obras de urbanización"
+resumen: "Entrada para dividir predios: subdivisión, loteo con urbanización, divisiones afectas, cesiones del art. 70 LGUC, urbanizador, garantías, recepción de urbanización y subdivisión rural. GENERADO."
+palabras_clave: [subdivisión, subdividir, dividir terreno, lotear, loteo, loteo con construcción simultánea, urbanización, urbanizar, obras de urbanización, cesiones, cesión gratuita, artículo 70, 44%, áreas verdes de cesión, fusión, fusionar terrenos, división afecta, utilidad pública, superficie predial mínima, lote mínimo, frente predial, garantía de urbanización, recepción de urbanización, venta de lotes, parcela, subdivisión rural, artículo 55, D.L. 3.516, urbanización voluntaria, D.S. 5 de 2025, pasaje, acceso a vía pública]
+relaciones: {}
+---
+
+> Nodo de navegación. GENERADO, no es texto oficial: indica qué nodos leer; la respuesta debe citar los nodos literales.
+
+## Qué abarca
+
+Cómo se divide o fusiona el suelo urbano y cuándo hay que urbanizar: casos del art. 65 LGUC (subdivisión sin obras, loteo, urbanización de loteos existentes, divisiones afectas a utilidad pública), cesiones gratuitas, obligaciones del urbanizador (pavimentación, redes, plantaciones), garantías para vender lotes antes de urbanizar, recepción de las obras y transferencia de lotes; además, subdivisión y construcción fuera del límite urbano. Responde preguntas como "¿puedo subdividir mi terreno en dos?", "¿cuánto debo ceder en un loteo?" o "¿puedo vender lotes antes de terminar la urbanización?".
+
+No abarca la superficie predial mínima de cada zona (la fija el plan regulador → CIP), la copropiedad tipo B (→ [[tema-copropiedad]]) ni los aportes por densificación (→ [[tema-aportes-espacio-publico-imiv]]). El beneficio de constructibilidad de la fusión está en [[tema-conjunto-armonico-fusion]].
+
+## Normas principales
+
+**LGUC**
+1. [[lguc-65]] — Los cuatro casos del proceso de subdivisión y urbanización.
+2. [[lguc-70]] — Cesiones gratuitas en toda urbanización (circulación, áreas verdes, deporte y equipamiento), hasta 44% del terreno.
+3. [[lguc-134]] — Obligaciones del urbanizador: pavimentos, plantaciones, redes sanitarias, energéticas y de aguas lluvia, defensas del terreno.
+4. [[lguc-136]] — No se enajenan ni prometen lotes ni se constituyen comunidades sin urbanización ejecutada o garantizada.
+5. [[lguc-129]] — Garantía del total de las obras de urbanización para vender lotes antes de urbanizar.
+6. [[lguc-135]] — Con la recepción, calles y áreas verdes pasan al dominio nacional de uso público.
+7. [[lguc-68]] — Los lotes deben tener acceso a espacio de uso público y cumplir la superficie mínima.
+8. [[lguc-67]] y [[lguc-66]] — Ajuste a los trazados y normas del plan regulador y de la ordenanza local.
+9. [[lguc-69]] — El plano aprobado se incorpora al plan regulador.
+10. [[lguc-55]] — Fuera del límite urbano no se subdivide para poblaciones ni se urbaniza ni se construye, salvo las excepciones (autorizaciones de SEREMI y SAG).
+11. [[lguc-140]] — Subdivisión excepcional en lotes de 2 ha o más frente a calles existentes sin urbanizar.
+12. [[lguc-63]] — Fusión de terrenos y su beneficio de constructibilidad.
+13. [[lguc-138]] y [[lguc-139]] — Delito de vender o prometer lotes sin urbanización garantizada.
+14. [[lguc-126]] y [[lguc-130]] — Derechos municipales de subdivisión y loteo (2% del avalúo fiscal).
+15. [[lguc-117]] — Postergación de permisos de subdivisión y loteo por estudios del plan regulador.
+16. [[lguc-59]] y [[lguc-59-bis]] — Terrenos afectos a utilidad pública.
+17. [[lguc-71]] — Subdivisión y loteo de terrenos fiscales.
+18. [[lguc-116]] — La urbanización y la subdivisión requieren permiso de la DOM.
+
+**OGUC — Título 2, Capítulo 2 (normas de urbanización)**
+- [[oguc-2.2.4]] — Casos en que el propietario debe urbanizar (loteos, divisiones afectas, copropiedad con predio afecto) y cesiones de franjas afectas.
+- [[oguc-2.2.2]] — Subdivisión sin obligación de urbanizar.
+- [[oguc-2.2.1]] — Concepto de urbanización y sus dos gestiones.
+- [[oguc-2.2.5]] — Tabla de cesiones por densidad (áreas verdes, equipamiento, circulación).
+- [[oguc-2.2.3]] — Edificar no obliga por sí solo a urbanizar el espacio público.
+- [[oguc-2.2.4-bis]] — Estándares mínimos de conexión vial de proyectos desvinculados de la vialidad.
+- [[oguc-2.2.6]], [[oguc-2.2.7]], [[oguc-2.2.9]] — Terrenos cedidos para equipamiento; inscripción; incorporación al PRC.
+- [[oguc-2.2.10]] — Urbanización mínima de subdivisiones y loteos en área rural.
+- [[oguc-2.2.8]] — Accesibilidad universal en espacios públicos nuevos.
+
+**OGUC — Título 2, otros**
+- [[oguc-2.1.20]] — Superficie predial mínima cuando el IPT no la fija o en zonas de riesgo y pendiente.
+- [[oguc-2.1.19]] — Subdivisión y edificación fuera del límite urbano (0,5 ha, SAG).
+- [[oguc-2.3.6]] — Todo lote debe tener acceso a vía pública; servidumbres para predios interiores.
+- [[oguc-2.3.3]] y [[oguc-2.3.4]] — Pasajes y anchos mínimos de vías en urbanizaciones.
+
+**OGUC — Título 3 (de la urbanización)**
+- [[oguc-3.1.1]] — Subdivisión, loteo y urbanización requieren permiso de la DOM.
+- [[oguc-3.1.2]] — Antecedentes de la subdivisión.
+- [[oguc-3.1.3]] — Fusión de terrenos.
+- [[oguc-3.1.4]] y [[oguc-3.1.5]] — Anteproyecto y permiso de loteo y urbanización.
+- [[oguc-3.1.6]] — Urbanización de terrenos afectos y división de predios afectos.
+- [[oguc-3.1.7]] — Subdivisión y urbanización fuera del límite urbano.
+- [[oguc-3.1.8]] — Otorgamiento y plazo del permiso.
+- [[oguc-3.1.9]] — Modificación de proyectos de urbanización.
+- [[oguc-3.2.1]] a [[oguc-3.2.11]] — Ejecución de las obras: redes ([[oguc-3.2.2]], [[oguc-3.2.3]], [[oguc-3.2.4]]), pavimentación ([[oguc-3.2.5]] a [[oguc-3.2.9]]), canales ([[oguc-3.2.10]]) y plantaciones ([[oguc-3.2.11]]).
+- [[oguc-3.3.1]] — Garantías de obras de urbanización pendientes.
+- [[oguc-3.4.1]], [[oguc-3.4.1-bis]], [[oguc-3.4.2]], [[oguc-3.4.3]] — Recepción definitiva de la urbanización.
+- [[oguc-3.4.5]] y [[oguc-3.4.6]] — Traspaso de cesiones; notarios y conservadores no inscriben lotes sin autorización de la DOM.
+- [[oguc-3.4.4]] — Apertura de calles y otras gestiones.
+- [[oguc-1.4.18]] — Postergación de permisos de subdivisión y loteo.
+- [[oguc-1.4.17]] — Caducidad de permisos.
+
+**OGUC — Título 6 (viviendas económicas)**
+- [[oguc-6.2.4]] — Subdivisión de predios con vivienda económica o social sin aplicar el IPT.
+- [[oguc-6.2.5]] — Loteos DFL 2 con construcción simultánea.
+- [[oguc-6.3.1]] a [[oguc-6.3.4]] — Urbanización mínima de viviendas sociales y en área rural.
+
+## Definiciones
+
+[[def-oguc-subdivision-de-terrenos]] · [[def-oguc-loteo-de-terrenos]] · [[def-oguc-urbanizar]] · [[def-oguc-lote]] · [[def-oguc-predio]] · [[def-oguc-saldo-predial]] · [[def-oguc-predio-remanente]] · [[def-oguc-construccion-simultanea]] · [[def-oguc-crecimiento-urbano-por-extension]] · [[def-oguc-area-urbana]] · [[def-oguc-area-rural]] · [[def-oguc-limite-urbano]] · [[def-oguc-manzana]] · [[def-oguc-pasaje]] · [[def-oguc-densidad-bruta]] · [[def-oguc-area-verde-publica]] · [[def-oguc-equipamiento]]
+
+## Circulares DDU
+
+No transcritas (materia según índice):
+- [[ddu-547]] — Instrucciones sobre el D.S. 5/2025 (urbanizaciones voluntarias): tipos de permisos de urbanización y casos en que es obligatorio urbanizar; deja sin efecto y modifica circulares (materia según índice).
+- [[ddu-548]] — Formularios de urbanización, subdivisión y fusión actualizados por el D.S. 5/2025 (materia según índice).
+- [[ddu-549]] — Modifica la DDU-esp. 22/2007, la DDU 504 y la DDU 547 (franjas afectas a utilidad pública, subdivisión) (materia según índice).
+- [[ddu-528]] — Tratamiento del espacio público: loteos, divisiones afectas y urbanizaciones voluntarias (materia según índice).
+- [[ddu-536]] — Obligaciones del urbanizador y art. 15 Ley 20.234: instrucciones contra los "loteos brujos" (materia según índice).
+- [[ddu-504]] — Recepción de edificaciones en loteos con construcción simultánea con urbanización garantizada (materia según índice).
+- [[ddu-502]] — Art. 129 LGUC: carta de resguardo en urbanizaciones del SERVIU (materia según índice).
+- [[ddu-509]] — Saneamiento y regularización de loteos (Ley 20.234) (materia según índice).
+- [[ddu-464]] y [[ddu-esp-42-07]] — Inciso 3° del art. 136 LGUC (materia según índice).
+- [[ddu-455]] — Recapitulación sobre el art. 55 LGUC y el D.L. 3.516 (predios rústicos y construcción rural) (materia según índice).
+- [[ddu-417]] — Aplicación del art. 55 LGUC (materia según índice).
+- [[ddu-435]] — Accesibilidad en autorizaciones del art. 55 y art. 2.2.4 bis (materia según índice).
+- [[ddu-267]] — Dictamen CGR sobre subdivisión en área rural dentro de los planes metropolitanos (materia según índice).
+- [[ddu-389]] — Avalúo fiscal para derechos de subdivisión y loteo (materia según índice).
+- [[ddu-377]] — Aplicación del art. 140 LGUC (materia según índice).
+- [[ddu-368]] — Fusión y subdivisión simultánea (materia según índice).
+- [[ddu-343]] — Improcedencia de ceder (art. 70) en un predio distinto del loteado (materia según índice).
+- [[ddu-299]] — Plazo de entrega de permisos de subdivisión y loteo pagados los derechos (materia según índice).
+- [[ddu-444]] y [[ddu-471]] — Postergación de permisos (art. 117 LGUC) (materia según índice).
+- [[ddu-241]] — Art. 134 LGUC: obras de urbanización para ciclovías (materia según índice).
+- [[ddu-082]] y [[ddu-185]] — Subdivisión de terrenos de sucesiones y sociedad conyugal (materia según índice).
+- [[ddu-esp-22-07]] — Art. 2.2.4 N° 3: franjas afectas a utilidad pública y subdivisión; modificada por la DDU 549 (materia según índice).
+- [[ddu-esp-48-09]] — Art. 70 LGUC y 2.2.5: obligación de ceder en toda urbanización y loteo (materia según índice).
+- [[ddu-esp-55-09]] — Arts. 2.2.4 y 3.2.11: plantaciones y obras de ornato (materia según índice).
+- [[ddu-esp-59-09]] — Subdivisión de predios con edificaciones (materia según índice).
+- [[ddu-esp-17-09]] — Normas aplicables a terrenos cedidos para equipamiento en zona residencial exclusiva (materia según índice).
+- [[ddu-esp-43-09]] — Cesiones para equipamiento en loteos con construcción simultánea y loteos DFL 2 (materia según índice).
+- [[ddu-esp-79-07]] — Áreas verdes de cesión en franjas de servidumbre de redes (materia según índice).
+- [[ddu-esp-08-10]] — Concepto de "propietario" en subdivisión y fusión simultánea (art. 3.1.3) (materia según índice).
+- [[ddu-esp-88-07]] — Anteproyecto en predio que requiere fusionarse y subdividirse (materia según índice).
+- [[ddu-esp-02-07]] y [[ddu-esp-62-09]] — Art. 55 LGUC y 2.1.19: construcción en área rural; viviendas hasta 1.000 UF fuera del límite urbano (materia según índice).
+
+## Trámites relacionados
+
+- [[tramite-subdivision-predial]] — Subdivisión sin obras de urbanización.
+- [[tramite-loteo]] — Anteproyecto y permiso de loteo y urbanización.
+- [[tramite-fusion-predial]] — Fusión de terrenos.
+- [[tramite-garantia-obras-urbanizacion]] — Garantizar obras para vender o recibir edificaciones.
+- [[tramite-recepcion-obras-urbanizacion]] — Recepción definitiva de la urbanización.
+- [[tramite-certificado-informaciones-previas]] — Superficie predial mínima, afectaciones y vialidad del predio.
+
+## Temas relacionados
+
+[[tema-copropiedad]] · [[tema-conjunto-armonico-fusion]] · [[tema-aportes-espacio-publico-imiv]] · [[tema-vivienda-economica-dfl2]] · [[tema-areas-riesgo]] · [[tema-constructibilidad-ocupacion-densidad]] · [[tema-plazos-silencio-administrativo]] · [[tema-accesibilidad-universal]]
+
+## Advertencias
+
+- **OGUC desactualizada en urbanización:** el texto cargado no incluye el D.S. 5/2025 (urbanizaciones voluntarias, vigente desde el 22-06-2026), que modificó los arts. 2.2.4, 3.1.1, 3.1.5, 3.1.8, 3.3.1 y 3.4.1, creó un nuevo art. 2.2.4 Bis y renumeró el anterior como 2.2.4 Bis A (lectura directa de PDF: DDU 547, p. 1, 3, 14 y 20). Lo que diga [[oguc-2.2.4-bis]] puede corresponder hoy al 2.2.4 Bis A. Leer la [[ddu-547]] antes de responder.
+- **Plazo del permiso:** el art. [[oguc-3.1.8]] fija 30 días; la LGUC fija 25 días hábiles para permisos de construcción ([[lguc-118]]) y no hay circular leída que resuelva cuál aplica a subdivisiones (ver [[tramite-subdivision-predial]]).
+- **Dependencia del IPT:** superficie predial mínima, frente mínimo, vialidad y afectaciones de utilidad pública se leen en el CIP y el plan regulador ([[oguc-1.4.4]]).
+- **D.S. 68:** modificó las definiciones de área urbana, área rural y límites ([[def-oguc-area-urbana]], [[def-oguc-area-rural]], [[def-oguc-limite-urbano]]).
+- **No cargadas:** D.L. 3.516 (predios rústicos), Ley 20.234 (loteos irregulares) y las normas técnicas de los servicios que aprueban las redes.
