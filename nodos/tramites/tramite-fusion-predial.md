@@ -3,12 +3,12 @@ id: tramite-fusion-predial
 tipo: tramite
 fuente: práctica
 titulo: "Fusión predial (y subdivisión y fusión simultánea)"
-version: "LGUC act. 21-10-2026; OGUC marzo 2026 + D.S. 68"
-resumen: "Cómo unir dos o más predios en uno ante la DOM: solicitud con declaración de dominio y plano firmado por propietario y arquitecto; la DOM aprueba sin más trámite (15 días hábiles según art. 118 LGUC); da 30 % más de constructibilidad y, sobre 2.500 m², acceso a conjunto armónico; incluye la subdivisión y fusión simultánea. GENERADO, no es texto oficial."
+version: "LGUC act. 21-10-2026; OGUC marzo 2026 + D.S. 5/2025 + D.S. 68, cotejada con LeyChile 2026-10-02"
+resumen: "Cómo unir dos o más predios en uno ante la DOM: solicitud con declaración de dominio y plano firmado por propietario y arquitecto; la DOM aprueba sin más trámite (15 días hábiles según art. 118 LGUC); da 30 % más de constructibilidad y, desde 2.500 m², acceso a conjunto armónico (cuyas obras de vía y espacio público se tramitan con permiso de urbanización del art. 3.1.6); incluye la subdivisión y fusión simultánea. GENERADO, no es texto oficial."
 palabras_clave: [fusión, fusionar predios, unir terrenos, juntar sitios, fusión de lotes, subdivisión y fusión simultánea, plano de fusión, formulario 4.1.2, formulario 4.1.3, beneficio de fusión, 30% constructibilidad, conjunto armónico, archivo conservador, rectificación de deslindes]
 ante: actor-dom
 relaciones:
-  fundamento: [oguc-3.1.3, lguc-63, lguc-67, lguc-118, lguc-130, lguc-12, ddu-368, ddu-esp-08-10, ddu-320, ddu-esp-03-09, ddu-124, ddu-135, ddu-407, ddu-esp-88-07, ddu-500, ddu-300, ddu-442]
+  fundamento: [oguc-3.1.3, oguc-2.6.4, oguc-3.1.6, oguc-3.1.8, lguc-63, lguc-67, lguc-118, lguc-130, lguc-12, ddu-368, ddu-esp-08-10, ddu-320, ddu-esp-03-09, ddu-124, ddu-135, ddu-407, ddu-esp-88-07, ddu-500, ddu-300, ddu-442]
   requiere: [doc-declaracion-dominio, doc-plano-fusion]
   usa_formulario: [form-4.1.2, form-4.1.3]
   alternativa: [tramite-subdivision-predial]
@@ -24,7 +24,7 @@ La aprobación por la DOM de la unión de dos o más terrenos en uno solo, que l
 ## Cuándo aplica
 
 - Cuando el propietario de dos o más lotes quiere un predio único, por ejemplo para un proyecto de edificación [[oguc-3.1.3]].
-- **Beneficio:** la fusión aumenta en 30 % el coeficiente de constructibilidad; si resultan 2.500 m² o más, se puede optar a los beneficios de "conjunto armónico" [[lguc-63]]. Circulares sobre este beneficio (materia según índice) [[ddu-320]] [[ddu-esp-03-09]] [[ddu-124]] [[ddu-500]].
+- **Beneficio:** la fusión aumenta en 30 % el coeficiente de constructibilidad; si resultan 2.500 m² o más, se puede optar a los beneficios de "conjunto armónico" [[lguc-63]] [[oguc-2.6.4]]. El conjunto armónico exige además enfrentar en al menos 20 m una vía de al menos 20 m entre líneas oficiales (con calzada de 14 m desde 5.000 m², ensanchándola en el terreno propio si falta) y, si hay plano de detalle municipal, mejorar el espacio público que enfrenta; esas obras se tramitan con el permiso de urbanización del art. 3.1.6 y deben ejecutarse y recibirse antes o junto con la edificación [[oguc-2.6.4]] [[oguc-3.1.6]] → [[tema-conjunto-armonico-fusion]]. Circulares sobre este beneficio (materia según índice) [[ddu-320]] [[ddu-esp-03-09]] [[ddu-124]] [[ddu-500]].
 - **Anteproyecto en varios predios:** no se necesita fusionar para aprobar el anteproyecto; la resolución deja la obligación de fusionar antes o junto con el permiso, y es requisito para otorgarlo que la fusión esté perfeccionada [[oguc-3.1.3]]. Circulares (materia según índice) [[ddu-407]] [[ddu-esp-88-07]].
 
 ## Quién lo presenta y ante quién
@@ -51,7 +51,7 @@ El propietario de los lotes, que declara bajo su exclusiva responsabilidad ser s
 
 ## Plazos
 
-- **15 días hábiles** para las autorizaciones de fusión [[lguc-118]]; vencido el plazo procede el silencio negativo [[lguc-118]].
+- **15 días hábiles** para las autorizaciones de fusión [[lguc-118]]; vencido el plazo procede el silencio negativo [[lguc-118]]. El plazo de 30 días del art. 3.1.8 OGUC se refiere a "las solicitudes de permisos" del capítulo; la fusión se aprueba "sin más trámite" y la ley le fija un plazo propio [[oguc-3.1.8]] [[oguc-3.1.3]].
 
 ## Costos o derechos
 
@@ -71,7 +71,7 @@ Reclamo ante la SEREMI de Vivienda y Urbanismo [[lguc-12]] y silencio negativo [
 
 ## Fundamento
 
-LGUC: [[lguc-12]], [[lguc-63]], [[lguc-67]], [[lguc-118]], [[lguc-130]]. OGUC: [[oguc-3.1.3]].
+LGUC: [[lguc-12]], [[lguc-63]], [[lguc-67]], [[lguc-118]], [[lguc-130]]. OGUC: [[oguc-2.6.4]], [[oguc-3.1.3]], [[oguc-3.1.6]], [[oguc-3.1.8]].
 DDU (materia según índice): [[ddu-368]], [[ddu-esp-08-10]], [[ddu-320]], [[ddu-esp-03-09]], [[ddu-124]], [[ddu-135]], [[ddu-407]], [[ddu-esp-88-07]], [[ddu-500]], [[ddu-300]], [[ddu-442]].
 
 ## Vacíos conocidos

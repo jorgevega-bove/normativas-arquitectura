@@ -8,7 +8,7 @@ resumen: "Permiso del art. 5.1.4 N° 3 OGUC para alterar (incluye restauración,
 palabras_clave: [permiso de alteración, alteración, remodelación, rehabilitación, restauración, reparación, reconstrucción, reconstruir, reforzamiento estructural, cambio de techumbre, muro soportante, intervención edificio existente, inmueble de conservación histórica, monumento nacional, formulario 2-3.3, formulario 2-3.4, formulario 2-3.5, declaración jurada alteración]
 ante: actor-dom
 relaciones:
-  fundamento: [lguc-116, lguc-116-bis, lguc-118, lguc-118-bis, lguc-12, lguc-119, lguc-119-bis, lguc-120, lguc-130, lguc-144, lguc-60-bis, oguc-1.1.1, oguc-1.1.3, oguc-1.2.1, oguc-1.4.1, oguc-1.4.2, oguc-1.4.3, oguc-1.4.9, oguc-1.4.10, oguc-1.4.11, oguc-1.4.17, oguc-1.6.3, oguc-1.6.5, oguc-4.1.11, oguc-5.1.4, oguc-5.1.6, oguc-5.1.7, oguc-5.1.14, oguc-5.1.16, oguc-5.1.19, oguc-5.1.25, oguc-5.9.5, def-oguc-alteracion, def-oguc-reparacion, def-oguc-reconstruccion-de-una-edificacion, def-oguc-restauracion-de-un-inmueble, def-oguc-rehabilitacion-de-un-inmueble, def-oguc-remodelacion-de-un-inmueble, def-oguc-obra-menor, ddu-542, ddu-431, ddu-446, ddu-451, ddu-503]
+  fundamento: [lguc-116, lguc-116-bis, lguc-118, lguc-118-bis, lguc-12, lguc-119, lguc-119-bis, lguc-120, lguc-130, lguc-144, lguc-60-bis, oguc-1.1.1, oguc-1.1.3, oguc-1.2.1, oguc-1.4.1, oguc-1.4.2, oguc-1.4.3, oguc-1.4.9, oguc-1.4.10, oguc-1.4.11, oguc-1.4.17, oguc-1.6.3, oguc-1.6.5, oguc-4.1.11, oguc-5.1.4, oguc-5.1.6, oguc-5.1.7, oguc-5.1.14, oguc-5.1.16, oguc-5.1.19, oguc-5.1.25, oguc-5.9.5, def-oguc-alteracion, def-oguc-reparacion, def-oguc-reconstruccion-de-una-edificacion, def-oguc-restauracion-de-un-inmueble, def-oguc-rehabilitacion-de-un-inmueble, def-oguc-remodelacion-de-un-inmueble, def-oguc-obra-menor, ddu-542, ddu-431, ddu-446, ddu-451, ddu-503, oguc-7.2.3]
   requiere: [doc-declaracion-dominio, doc-certificado-informaciones-previas, doc-planos-arquitectura, doc-especificaciones-tecnicas, doc-presupuesto-obras, doc-proyecto-calculo-estructural, doc-informe-revisor-calculo-estructural, doc-carpeta-ascensores, doc-informe-revisor-independiente, doc-patente-profesional, doc-autorizacion-consejo-monumentos-nacionales, doc-autorizacion-seremi-conservacion-historica]
   usa_formulario: [form-2-3.3, form-2-3.4, form-2-3.5, form-2-1.3, form-2-1.4, form-2.1.2.1.3, form-2.1.2.1.4, form-2.1.2.1.5, form-15-1, form-7-ine, form-18]
   alternativa: [tramite-declaracion-jurada-inicio-obras]
@@ -92,14 +92,14 @@ Silencio negativo ([[form-18]]) [[lguc-118]]; reclamo ante la SEREMI en 30 días
 ## Casos especiales
 
 - **Edificios ligados a monumentos o conservación histórica:** solo restauración, rehabilitación o remodelación exigen autorización del CMN o SEREMI según el texto del art. 5.1.4 N° 3 [[oguc-5.1.4]]; la ley dispone que los edificios en inmuebles o zonas de conservación histórica no pueden demolerse ni refaccionarse sin autorización previa de la SEREMI [[lguc-60-bis]]. Autorización previa del CMN en monumentos y zonas típicas → [[tramite-intervencion-monumento-nacional]] [[actor-consejo-monumentos-nacionales]].
-- **Reconstrucción por catástrofe:** régimen especial del art. 116 bis D y art. 5.1.4 de la época (lectura directa de PDF: DDU 431, p. 2) [[ddu-431]]; la reconstrucción de viviendas dañadas en zonas de catástrofe vigentes va por DJ del art. 7.2.3 (lectura directa de PDF: DDU 542, p. 5) [[ddu-542]].
+- **Reconstrucción por catástrofe:** régimen especial del art. 116 bis D y art. 5.1.4 de la época (lectura directa de PDF: DDU 431, p. 2) [[ddu-431]]; la reconstrucción de viviendas dañadas en zonas de catástrofe vigentes, fuera de áreas afectas, de riesgo, de restricción y de protección, va por DJ según el párrafo final del N° 2 del art. 7.2.3 [[oguc-7.2.3]] (lectura directa de PDF: DDU 542, p. 5) [[ddu-542]] → [[tema-catastrofe-reconstruccion]].
 - **Edificaciones colectivas de vivienda social:** alteración y ampliación, ver circular (materia según índice) [[ddu-503]].
 - **Anteproyecto:** puede pedirse para alteración y reconstrucción [[oguc-1.4.11]] → [[tramite-anteproyecto-edificacion-obra-nueva]].
 
 ## Fundamento
 
 LGUC: [[lguc-12]], [[lguc-60-bis]], [[lguc-116]], [[lguc-116-bis]], [[lguc-118]], [[lguc-118-bis]], [[lguc-119]], [[lguc-119-bis]], [[lguc-120]], [[lguc-130]].
-OGUC: [[oguc-1.2.1]], [[oguc-1.4.2]], [[oguc-1.4.4]], [[oguc-1.4.9]], [[oguc-1.4.10]], [[oguc-1.4.11]], [[oguc-1.4.17]], [[oguc-1.6.3]], [[oguc-4.1.11]], [[oguc-5.1.1]], [[oguc-5.1.4]], [[oguc-5.1.6]], [[oguc-5.1.14]], [[oguc-5.1.16]], [[oguc-5.1.19]], [[oguc-5.1.25]], [[oguc-5.9.5]]; definiciones citadas en "Qué es".
+OGUC: [[oguc-1.2.1]], [[oguc-1.4.2]], [[oguc-1.4.4]], [[oguc-1.4.9]], [[oguc-1.4.10]], [[oguc-1.4.11]], [[oguc-1.4.17]], [[oguc-1.6.3]], [[oguc-4.1.11]], [[oguc-5.1.1]], [[oguc-5.1.4]], [[oguc-5.1.6]], [[oguc-5.1.14]], [[oguc-5.1.16]], [[oguc-5.1.19]], [[oguc-5.1.25]], [[oguc-5.9.5]], [[oguc-7.2.3]]; definiciones citadas en "Qué es".
 DDU leídas del PDF: [[ddu-542]], [[ddu-431]]. Solo materia según índice: [[ddu-446]], [[ddu-451]], [[ddu-503]].
 
 ## Vacíos conocidos

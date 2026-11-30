@@ -70,7 +70,7 @@ No transcritas (materia según índice):
 - [[ddu-395]] — Art. 4.1.7 numeral 1: extensión de la ruta accesible; complementa DDU 351 (materia según índice).
 - [[ddu-402]] — Art. 4.1.7: rampas de acceso en edificios; complementa DDU 351 (materia según índice).
 - [[ddu-373]] — Arts. 6.1.8 y 4.1.7: viviendas económicas, superficie de patio (materia según índice).
-- [[ddu-435]] — Condiciones de accesibilidad en autorizaciones del art. 55 LGUC y art. 2.2.4 bis (materia según índice).
+- [[ddu-435]] — Condiciones de accesibilidad en autorizaciones del art. 55 LGUC y art. 2.2.4 bis, hoy 2.2.4 Bis A (materia según índice).
 - [[ddu-137]] — Diseño, accesibilidad y habilitación de edificios de uso público y colectivos existentes (D.S. 201/98 y D.S. 32/02) (materia según índice).
 - [[ddu-115]] — Normas para personas con discapacidad en edificios con afluencia de público según D.S. 32 (materia según índice).
 - [[ddu-esp-36-07]] — Aplicación del art. 2.4.2 en materia de discapacidad (materia según índice).

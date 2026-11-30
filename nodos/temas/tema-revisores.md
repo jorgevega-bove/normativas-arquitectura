@@ -28,7 +28,7 @@ No abarca los plazos generales de la DOM (→ [[tema-plazos-silencio-administrat
 7. [[oguc-5.1.14]] — Reducción de 30% de los derechos con informe favorable.
 8. [[oguc-5.2.5]] — Recepción: informe del revisor obligatorio en edificios de uso público; con informe favorable la DOM revisa solo lo urbanístico; en vivienda puede informar el arquitecto proyectista.
 9. [[lguc-144]] — Informe del revisor (si lo hubo) en la solicitud de recepción.
-10. [[oguc-3.1.8]] — Permisos de urbanización: plazo de 15 días y omisión de verificación si el proyecto se ajusta al anteproyecto.
+10. [[oguc-3.1.8]] — Permisos de subdivisión, loteo y urbanización: plazo de 15 días y rebaja de 30% de derechos con revisor independiente. El D.S. 5/2025 eliminó el inciso que obligaba a la DOM a omitir la verificación si el revisor declaraba que el proyecto se ajustaba al anteproyecto.
 11. [[oguc-5.2.3]] y [[lguc-142]] — Libre acceso del revisor a la obra.
 12. [[oguc-5.1.20]] — Cambio de los profesionales responsables, incluido el revisor.
 13. [[oguc-1.2.1]] — Acreditación de la calidad profesional ante la DOM.
@@ -83,7 +83,7 @@ No transcritas (materia según índice):
 ## Advertencias
 
 - **Responsabilidad del revisor independiente (discrepancia: [[lguc-116-bis]] vs [[oguc-1.2.5]]):** la ley dice que es solidariamente responsable con el arquitecto; la OGUC sigue diciendo subsidiariamente. Prima la ley.
-- **Remisiones a "116 bis A)":** los arts. [[oguc-1.4.7]], [[oguc-1.2.5]] y [[oguc-3.1.8]] remiten a incisos del art. 116 bis A) LGUC para la omisión de verificación y la excepción de una vivienda; en el texto vigente cargado, [[lguc-116-bis-a]] trata del revisor de cálculo. Verificar la remisión antes de citar.
+- **Remisiones a "116 bis A)":** los arts. [[oguc-1.4.7]] y [[oguc-1.2.5]] remiten a incisos del art. 116 bis A) LGUC para la omisión de verificación y la excepción de una vivienda; en el texto vigente cargado, [[lguc-116-bis-a]] trata del revisor de cálculo. Verificar la remisión antes de citar.
 - **Plazos:** [[oguc-1.4.10]] dice que con revisor el plazo es 15 días (corridos); [[lguc-118]] dice 15 días hábiles. Prima la ley.
 - **Formato tipo obligatorio:** desde la Ley 21.718, un informe que no siga el formato tipo es causal de rechazo del ingreso ([[lguc-116-bis]]); los formularios vigentes son los de las DDU 514 y 545.
 - **Edificio de uso público:** la obligatoriedad depende de esa calificación ([[def-oguc-edificio-de-uso-publico]]); en proyectos mixtos el revisor puede informar solo la parte de uso público ([[oguc-1.2.5]]).

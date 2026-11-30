@@ -3,12 +3,12 @@ id: tramite-garantia-obras-urbanizacion
 tipo: tramite
 fuente: práctica
 titulo: "Garantía de obras de urbanización pendientes (certificado de urbanización garantizada)"
-version: "LGUC act. 21-10-2026; OGUC marzo 2026 + D.S. 68 (sin D.S. 5/2025); DDU 504 y 547 leídas del PDF"
-resumen: "Cómo garantizar ante la DOM las obras de urbanización pendientes de un loteo o división afecta (boleta bancaria, póliza o valores hipotecarios por el monto total) para vender lotes antes de terminarlas: la DOM fija plazo, emite certificado de urbanización garantizada y, en loteos con construcción simultánea, puede recibir las viviendas si pueden habilitarse independientemente. GENERADO, no es texto oficial."
-palabras_clave: [garantía de urbanización, urbanización garantizada, boleta bancaria, póliza de seguro, vender lotes antes de urbanizar, certificado de urbanización garantizada, obras pendientes, loteo con construcción simultánea, recepción de viviendas con urbanización pendiente, formulario 3.1.4.1, artículo 136, artículo 129]
+version: "LGUC act. 21-10-2026; OGUC marzo 2026 + D.S. 5/2025 (vigente 22.06.2026) + D.S. 68, cotejada con LeyChile 2026-10-02; DDU 504 y 547 leídas del PDF"
+resumen: "Cómo garantizar ante la DOM las obras de urbanización pendientes de un loteo, división afecta o predio afecto en copropiedad (boleta bancaria, póliza o valores hipotecarios por el monto total) para vender lotes antes de terminarlas: la DOM fija plazo, emite certificado de urbanización garantizada y, en loteos con construcción simultánea, puede recibir las viviendas si pueden habilitarse independientemente; no procede en urbanizaciones voluntarias (D.S. 5/2025). GENERADO, no es texto oficial."
+palabras_clave: [garantía de urbanización, urbanización voluntaria sin garantía, urbanización garantizada, boleta bancaria, póliza de seguro, vender lotes antes de urbanizar, certificado de urbanización garantizada, obras pendientes, loteo con construcción simultánea, recepción de viviendas con urbanización pendiente, formulario 3.1.4.1, artículo 136, artículo 129]
 ante: actor-dom
 relaciones:
-  fundamento: [lguc-129, lguc-136, lguc-140, lguc-144, lguc-116, oguc-3.3.1, oguc-3.4.3, oguc-3.4.6, oguc-2.2.4, oguc-5.2.6, def-oguc-construccion-simultanea, ddu-504, ddu-547, ddu-502, ddu-esp-42-07, ddu-464, ddu-377]
+  fundamento: [lguc-129, lguc-136, lguc-140, lguc-144, lguc-116, oguc-3.3.1, oguc-3.4.3, oguc-3.4.6, oguc-2.2.4, oguc-2.2.4-bis, oguc-5.2.6, def-oguc-construccion-simultanea, ddu-504, ddu-547, ddu-502, ddu-esp-42-07, ddu-464, ddu-377]
   requiere: [doc-garantia-urbanizacion, doc-proyectos-urbanizacion]
   usa_formulario: [form-3.1.4.1]
   alternativa: [tramite-recepcion-obras-urbanizacion]
@@ -23,7 +23,8 @@ Mientras no estén ejecutadas las obras de urbanización de un loteo o subdivisi
 
 ## Cuándo aplica
 
-- Loteos y divisiones afectas con obras de urbanización pendientes [[lguc-136]] [[oguc-3.4.3]]. La DDU 547 precisa que también procede en la urbanización de predios afectos en copropiedad, y que **no** procede en urbanizaciones voluntarias desvinculadas de la división del suelo (lectura directa de PDF: DDU 547, p. 13 y 18) [[ddu-547]].
+- Loteos, divisiones afectas y demás casos del art. 2.2.4 (urbanización de predios afectos en copropiedad) con obras de urbanización pendientes [[lguc-136]] [[oguc-3.4.3]] [[oguc-2.2.4]] (lectura directa de PDF: DDU 547, p. 13 y 18) [[ddu-547]].
+- **No procede** el certificado de urbanización garantizada en las **urbanizaciones voluntarias** del art. 2.2.4 Bis [[oguc-3.3.1]]. La garantía que se exige en la urbanización voluntaria del espacio público es otra: cubre la buena ejecución de las obras durante su plazo [[oguc-2.2.4-bis]] → [[tramite-urbanizacion-voluntaria]].
 - **Loteos con construcción simultánea y loteos D.F.L. 2:** la DOM puede autorizar garantizar las obras pendientes siempre que las edificaciones estén ejecutadas y puedan habilitarse independientemente [[oguc-3.3.1]] [[def-oguc-construccion-simultanea]].
 - Es facultativa para la DOM ("acepten") [[oguc-3.3.1]].
 
@@ -46,7 +47,7 @@ El propietario o urbanizador, ante la DOM [[oguc-3.3.1]] [[actor-propietario]] [
 
 1. Presentar proyecto, presupuesto y garantía [[oguc-3.3.1]].
 2. La DOM fija un **plazo de ejecución**; vencido, hace efectivas las garantías [[oguc-3.3.1]]. Bancos y aseguradoras pagan con el solo certificado de la DOM de que las obras no se ejecutaron y el plazo venció [[lguc-129]].
-3. La DOM posterga la recepción de la urbanización y emite el **certificado de urbanización garantizada**, estampando en el plano de loteo la autorización para transferir los lotes [[oguc-3.4.3]] [[oguc-3.4.6]].
+3. La DOM posterga la recepción de la urbanización y emite el **certificado de urbanización garantizada**, estampando en el plano de loteo o de división afecta la autorización para transferir los lotes [[oguc-3.4.3]] [[oguc-3.4.6]].
 4. Durante el plazo, a medida que se ejecutan obras, se puede pedir **reemplazar** la garantía por el monto real pendiente, previa recepción definitiva parcial de lo ejecutado [[oguc-3.3.1]] [[lguc-144]].
 5. Si por fuerza mayor o caso fortuito el plazo no alcanza, se puede pedir un **nuevo plazo** entregando nuevas garantías por lo pendiente [[oguc-3.3.1]].
 6. Terminadas las obras → [[tramite-recepcion-obras-urbanizacion]].
@@ -75,11 +76,10 @@ Reclamo ante la SEREMI de Vivienda y Urbanismo [[lguc-12]].
 ## Fundamento
 
 LGUC: [[lguc-12]], [[lguc-116]], [[lguc-129]], [[lguc-130]], [[lguc-136]], [[lguc-140]], [[lguc-144]].
-OGUC: [[def-oguc-construccion-simultanea]], [[oguc-2.2.4]], [[oguc-3.3.1]], [[oguc-3.4.3]], [[oguc-3.4.6]], [[oguc-5.2.6]].
+OGUC: [[def-oguc-construccion-simultanea]], [[oguc-2.2.4]], [[oguc-2.2.4-bis]], [[oguc-3.3.1]], [[oguc-3.4.3]], [[oguc-3.4.6]], [[oguc-5.2.6]].
 DDU: [[ddu-504]] y [[ddu-547]] (lectura directa del PDF); materia según índice: [[ddu-502]], [[ddu-esp-42-07]], [[ddu-464]], [[ddu-377]].
 
 ## Vacíos conocidos
 
 - La LGUC y la OGUC no definen cuándo una edificación "puede habilitarse independientemente"; la DDU 504 deja la ponderación a la DOM con criterios mínimos (p. 4).
 - No hay plazo legal específico para que la DOM se pronuncie sobre la solicitud de garantía.
-- El art. 3.3.1 cargado no tiene el inciso final que agregó el D.S. 5/2025 (exclusión de las urbanizaciones voluntarias) (lectura directa de PDF: DDU 547, p. 13) [[ddu-547]].

@@ -138,7 +138,6 @@ DDU (no transcritas): [[ddu-521]] (lectura directa del PDF, 22 p.), [[ddu-542]] 
 
 ## Vacíos conocidos
 
-- **Texto incompleto en el grafo:** el nodo [[ley-20898-1]] dice "resistencia al fuego a lo menos F-" (marcado como errata); la DDU 521 transcribe **F-15** (lectura directa de PDF: DDU 521, p. 11) [[ddu-521]]. Hay que revisar la fuente BCN.
 - La fecha exacta de publicación de la ley (04-02-2016) no está en el nodo literal; se tomó de la DDU 521.
 - La DDU 521 no está transcrita; tampoco la DDU 447 (Ley 20.958) que define el cálculo del aporte para la modalidad 2.
 - El grafo no contiene la Ley 21.725 como norma propia; sus cambios solo se ven incorporados en el texto consolidado de la Ley 20.898.

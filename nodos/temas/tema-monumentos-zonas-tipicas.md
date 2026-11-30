@@ -86,4 +86,3 @@ No transcritas (materia según índice):
 - **La autorización es previa:** la del CMN se obtiene antes de ejecutar ([[ley-17288-30]]); las obras iniciadas sin ella se denuncian como obra nueva ([[ds-223-2016-29]]).
 - **Obras sin permiso municipal:** aunque una obra no requiera permiso de la DOM ([[oguc-5.1.2]]), en zona típica la mera conservación igual requiere autorización del CMN ([[ley-17288-30]]).
 - **Dependencia del IPT y de la declaratoria:** las reglas de cada zona están en su decreto, en los lineamientos de intervención del CMN o en el PRC, fuera del grafo.
-- **Texto truncado:** [[ley-17288-11]] termina incompleto en la descarga BCN ("…museoló"); revisar la fuente antes de citarlo literalmente.

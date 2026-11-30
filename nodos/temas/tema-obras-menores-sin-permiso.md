@@ -4,7 +4,7 @@ tipo: tema
 fuente: práctica
 titulo: "Obras menores, obras que no requieren permiso y declaraciones juradas"
 resumen: "Obras sin permiso (art. 5.1.2), permiso de obra menor (hasta 100 m² acumulados), ampliación de vivienda social y casos de declaración jurada de inicio. GENERADO, no es texto oficial."
-palabras_clave: [obra menor, obras menores, permiso de obra menor, ampliación hasta 100 m2, 100 m2 acumulados, ampliar casa, agrandar la casa, sin permiso, no requiere permiso, obras exentas, remodelación interior, tabiques, botar un tabique, pérgola, quincho, toldo, piscina, paneles solares, obras de mantención, declaración jurada, declaración jurada de inicio, técnica habilitante, ampliación vivienda social, 520 UF, artículo 5.1.2, artículo 5.1.4, artículo 1.6.3, D.S. 10]
+palabras_clave: [obra menor, ampliación vivienda social por declaración jurada, obras menores, permiso de obra menor, ampliación hasta 100 m2, 100 m2 acumulados, ampliar casa, agrandar la casa, sin permiso, no requiere permiso, obras exentas, remodelación interior, tabiques, botar un tabique, pérgola, quincho, toldo, piscina, paneles solares, obras de mantención, declaración jurada, declaración jurada de inicio, técnica habilitante, ampliación vivienda social, 520 UF, artículo 5.1.2, artículo 5.1.4, artículo 1.6.3, D.S. 10]
 relaciones: {}
 ---
 
@@ -20,7 +20,8 @@ No abarca los cierros, piscinas, antenas y otros elementos exteriores en detalle
 
 **OGUC**
 1. [[oguc-5.1.2]] — Obras que no requieren permiso: interiores no estructurales (con expediente posterior, salvo viviendas), elementos exteriores sobrepuestos sin cimientos, cierros, mantención, instalaciones adicionales y paneles solares, piscinas privadas a más de 1,5 m del deslinde, antenas con aviso, jardinería, fotovoltaica de autoconsumo, contenedores de reciclaje, destinos complementarios al área verde; no exime de cumplir las normas.
-2. [[oguc-5.1.4]] — Permiso de obra menor: ampliación hasta 100 m² (N° 1 A), otras obras menores (N° 1 B), ampliación de vivienda social (N° 2 A); antecedentes y plazo de 15 días; casos que van por declaración jurada.
+2. [[oguc-5.1.4]] — Permiso de obra menor: ampliación hasta 100 m² (N° 1 A), otras obras menores (N° 1 B), ampliación de vivienda social (N° 2 A); antecedentes y plazo de 15 días; casos que van por declaración jurada (en el N° 2, el párrafo de declaración jurada cierra la letra A, ampliaciones de vivienda social; no la B, regularización anterior a 1959).
+- [[oguc-5.1.1]] — Regla general de permiso, "sin perjuicio" de las excepciones sin permiso y de las obras habilitadas con otras técnicas habilitantes alternativas (frase del D.S. 10 que la versión MINVU omitía).
 3. [[oguc-1.6.3]] — Casos de declaración jurada de inicio de obras: los que indican los arts. 5.1.4 y 5.1.6 y 7.2.3, edificaciones complementarias al área verde y piscinas a 1,5 m o menos del deslinde.
 4. [[oguc-1.6.1]] y [[oguc-1.6.2]] — Qué es la técnica habilitante alternativa y la declaración jurada.
 5. [[oguc-1.6.4]], [[oguc-1.6.5]] y [[oguc-1.6.6]] — Formulario, antecedentes (incluye piscinas junto al deslinde) y archivo previo pago de derechos.
@@ -82,7 +83,8 @@ No transcritas (materia según índice):
 
 ## Advertencias
 
-- **D.S. 10 de 2025 (D.O. 23.02.2026, vigente desde el 25-04-2026):** incorporó el Capítulo 6 del Título 1 (declaraciones juradas) y modificó los arts. 5.1.2 y 5.1.4. Las DDU anteriores sobre obras sin permiso pueden estar superadas; la DDU 542 es la instrucción vigente.
+- **D.S. 10 de 2025 (D.O. 23.02.2026, vigente desde el 25-04-2026):** incorporó el Capítulo 6 del Título 1 (declaraciones juradas) y modificó los arts. 5.1.1, 5.1.2 y 5.1.4. Las DDU anteriores sobre obras sin permiso pueden estar superadas; la DDU 542 es la instrucción vigente.
+- **Texto del art. 5.1.4 corregido (2026-11-30):** la versión MINVU de marzo de 2026 ponía el párrafo de declaración jurada al final de la letra B del N° 2; el texto cargado ya lo ubica, como el Diario Oficial y la DDU 542, al final de la letra A: las **ampliaciones de vivienda social, progresiva e infraestructura sanitaria** fuera de áreas afectas, de riesgo, de restricción o de protección van por declaración jurada, y la regularización anterior a 1959 sigue con permiso ([[oguc-5.1.4]]).
 - **La obra menor no pasó a declaración jurada:** una ampliación de vivienda común sigue con permiso de obra menor; la declaración jurada procede solo en los casos del [[oguc-1.6.3]] (según el nodo [[tramite-permiso-obra-menor]], el índice de formularios MINVU sugiere lo contrario y es engañoso).
 - **100 m² acumulados:** la definición de obra menor cuenta las ampliaciones sucesivas ([[def-oguc-obra-menor]]).
 - **Plazo:** 15 días en [[oguc-5.1.4]] (corridos por [[oguc-1.1.1]]) frente a 15 días hábiles en [[lguc-118]] (discrepancia: [[lguc-118]] vs [[oguc-5.1.4]]); prima la ley.

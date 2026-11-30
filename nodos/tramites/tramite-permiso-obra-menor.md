@@ -3,7 +3,7 @@ id: tramite-permiso-obra-menor
 tipo: tramite
 fuente: práctica
 titulo: "Permiso de obra menor (ampliación hasta 100 m², modificaciones sin alterar estructura, ampliación de vivienda social) y obras que no requieren permiso"
-version: "LGUC act. 21-10-2026 (incl. Ley 21.826, D.O. 24.06.2026); OGUC marzo 2026 + D.S. 10 de 2025 (vigente 25.04.2026) + D.S. 68 (D.O. 02.10.2026)"
+version: "LGUC act. 21-10-2026 (incl. Ley 21.826, D.O. 24.06.2026); OGUC marzo 2026 + D.S. 10 de 2025 (vigente 25.04.2026, texto corregido según el D.O.) + D.S. 68 (D.O. 02.10.2026), cotejada con LeyChile 2026-10-02"
 resumen: "Cómo ampliar una edificación con recepción definitiva hasta 100 m², modificarla sin tocar la estructura o ampliar una vivienda social con el permiso simplificado del art. 5.1.4 OGUC: antecedentes, plazo de 15 días, derechos, casos que deben ir por declaración jurada y obras del art. 5.1.2 que no necesitan permiso. GENERADO, no es texto oficial."
 palabras_clave: [obra menor, permiso de obra menor, ampliación hasta 100 m2, ampliar casa, agrandar la casa, ampliación vivienda, modificación sin alterar estructura, remodelación interior, tabiques, ampliación vivienda social, vivienda progresiva, 520 UF, obras sin permiso, artículo 5.1.2, artículo 5.1.4, formulario 1-1.1, formulario 1-1.2, formulario 1-1.3, declaración jurada obra menor, pérgola, piscina, paneles solares]
 ante: actor-dom
@@ -20,7 +20,7 @@ relaciones:
 
 ## Qué es
 
-Es un permiso de edificación con procedimiento simplificado que otorga la DOM para obras menores [[oguc-5.1.1]] [[oguc-5.1.4]]. "Obra menor" son las obras al interior o en la fachada de una edificación existente que no alteran su estructura e implican aumento o disminución de la carga de ocupación, cambio de destino o modificación del destino o actividad, y las ampliaciones que se ejecuten por una sola vez o en forma sucesiva hasta un máximo de 100 m² de superficie ampliada [[def-oguc-obra-menor]].
+Es un permiso de edificación con procedimiento simplificado que otorga la DOM para obras menores [[oguc-5.1.1]] [[oguc-5.1.4]]. El art. 5.1.1 exige permiso para las obras menores "sin perjuicio de las excepciones" en que no se requiere permiso y de aquellas que se habilitan con otras técnicas habilitantes alternativas (declaración jurada) [[oguc-5.1.1]]. "Obra menor" son las obras al interior o en la fachada de una edificación existente que no alteran su estructura e implican aumento o disminución de la carga de ocupación, cambio de destino o modificación del destino o actividad, y las ampliaciones que se ejecuten por una sola vez o en forma sucesiva hasta un máximo de 100 m² de superficie ampliada [[def-oguc-obra-menor]].
 
 El art. 5.1.4 OGUC distingue tres permisos de obra menor [[oguc-5.1.4]]:
 
@@ -110,7 +110,7 @@ Silencio administrativo negativo ([[form-18]]) vencido el plazo [[lguc-118]]; re
 - **Declaración jurada obligatoria (no optativa)** en lugar de permiso, siempre que la obra no se emplace en áreas afectas a utilidad pública, de riesgo, zonas/franjas/radios de restricción ni áreas de protección de recursos de valor natural o patrimonial cultural [[oguc-5.1.4]] [[oguc-1.6.3]]:
   - Obras menores del N° 1 financiadas con subsidio del D.S. 10 de 2015 (Habitabilidad Rural), tipología construcción en sitio del residente [[oguc-5.1.4]].
   - **Ampliaciones** calificadas como obra menor de edificaciones de **equipamiento** (no salud ni educación), con carga de ocupación de la ampliación ≤ 100 personas **y con informe favorable de revisor independiente** [[oguc-5.1.4]]. Si no hay revisor independiente, corresponde tramitar permiso (lectura directa de PDF: DDU 542, p. 6-7) [[ddu-542]] → [[form-15-1]].
-  - **Ampliaciones de vivienda social, progresiva e infraestructura sanitaria** (N° 2 A) [[oguc-5.1.4]]; la DDU 542 asigna el párrafo final del N° 2 a la letra A (lectura directa de PDF: DDU 542, p. 4) [[ddu-542]].
+  - **Ampliaciones de vivienda social, progresiva e infraestructura sanitaria** (N° 2 A): el párrafo de declaración jurada es el final del literal A del N° 2 [[oguc-5.1.4]], como también lo lee la DDU 542 (lectura directa de PDF: DDU 542, p. 4) [[ddu-542]].
   Los requisitos de emplazamiento se refieren al lugar de la obra, no a todo el predio; pero si la obra genera obligación de ceder un área afecta a utilidad pública no puede ir por DJ (lectura directa de PDF: DDU 542, p. 6) [[ddu-542]]. Se usan [[form-1.1.2.1.1]] o [[form-1.1.2.1.3]] con los mismos antecedentes del permiso [[oguc-1.6.5]] → [[tramite-declaracion-jurada-inicio-obras]].
 - **Obras que no requieren permiso (art. 5.1.2)** [[oguc-5.1.2]]:
   1. Obras no estructurales al interior o en la fachada (instalaciones, tabiques no soportantes) sin ampliar superficie ni cambiar carga de ocupación, destino o actividad. Al terminar, salvo en vivienda, se presenta a la DOM un expediente firmado por propietario y arquitecto con planos, especificaciones técnicas, planos de instalaciones con sus certificados, informe del arquitecto (normativa aplicable, que no altera la estructura y que se ejecutó conforme al proyecto) y patente del arquitecto; la DOM lo archiva si está completo o lo rechaza con comprobante, sin acta de observaciones. Este expediente sigue vigente con el régimen de declaraciones juradas (lectura directa de PDF: DDU 542, p. 3) [[ddu-542]].
@@ -141,7 +141,6 @@ DDU leídas del PDF: [[ddu-542]], [[ddu-147]]. Solo materia según índice: [[dd
 
 - **520 UF:** la OGUC no reglamentó las ampliaciones de viviendas de hasta 520 UF del art. 166 LGUC; el formulario [[form-1-1.3]] las menciona según el índice MINVU. No hay en el grafo una circular leída que lo resuelva (las DDU-Esp. 12-09 y 22-10 tratan el art. 166 según su materia).
 - **Plazo:** 15 días corridos (OGUC) vs 15 días hábiles (LGUC, Ley 21.826); sin circular que lo aclare.
-- **Párrafo final del N° 2 del art. 5.1.4:** está ubicado después de la letra B (regularización anterior a 1959) y dice "el presente literal"; solo la DDU 542 aclara que se refiere a la letra A.
 - **Radicación:** el inciso del art. 6.2.9 que citan los formularios 1-1.5, 1-3.3 y 1-5.4 ya no trata de radicación; falta circular que diga si esos formularios siguen vigentes.
 - **Remisión interna desactualizada:** el art. 5.1.4 N° 2 A remite al "inciso final del artículo 5.2.6" para la recepción de vivienda social, pero el inciso sobre recepción de obras menores ya no es el último del art. 5.2.6 [[oguc-5.2.6]]; se entiende referido al inciso de obras menores (práctica, sin norma).
 - **Firmante en vivienda social:** el art. 5.1.4 N° 2 A pide informe del "arquitecto", pero el art. 166 LGUC habla del "profesional competente", y así lo recoge el formulario [[form-1-1.3]] (discrepancia: [[oguc-5.1.4]] vs [[lguc-166]]); prima la ley.

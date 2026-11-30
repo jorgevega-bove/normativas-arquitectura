@@ -3,13 +3,13 @@ id: tramite-copropiedad-inmobiliaria
 tipo: tramite
 fuente: práctica
 titulo: "Acoger un condominio al régimen de copropiedad inmobiliaria (certificado de copropiedad, Ley 21.442)"
-version: "Ley 21.442 BCN consolidada al 23-09-2026; D.S. 7/2025 (reglamento) BCN al 09-01-2025; OGUC marzo 2026 + D.S. 68"
+version: "Ley 21.442 BCN consolidada al 23-09-2026; D.S. 7/2025 (reglamento) BCN al 09-01-2025; OGUC marzo 2026 + D.S. 5/2025 + D.S. 68, cotejada con LeyChile 2026-10-02"
 resumen: "Cómo obtener de la DOM el certificado que acoge un edificio o conjunto al régimen de copropiedad (condominio tipo A de unidades en terreno común, o tipo B de sitios urbanizados): primer reglamento por escritura pública inscrito en el Conservador, planos de copropiedad, cumplimiento de exigencias urbanas de la Ley 21.442; plazo de 30 días corridos; archivo de planos y certificado en el Conservador. GENERADO, no es texto oficial."
 palabras_clave: [copropiedad inmobiliaria, ley 21.442, condominio, certificado de copropiedad, acoger a copropiedad, ley de copropiedad, condominio tipo A, condominio tipo B, sitios urbanizados, departamentos, venta por unidades, reglamento de copropiedad, planos de copropiedad, D.S. 7 de 2025, formulario 5.6, ex ley 19.537, plan de emergencia, bienes comunes]
 ante: actor-dom
 relaciones:
-  fundamento: [ley-21442-1, ley-21442-2, ley-21442-9, ley-21442-40, ley-21442-48, ley-21442-49, ley-21442-50, ley-21442-52, ley-21442-53, ley-21442-54, ley-21442-55, ley-21442-56, ley-21442-57, ley-21442-58, ley-21442-59, ley-21442-60, ds-7-2025-1, ds-7-2025-41, ds-7-2025-42, lguc-118-bis, lguc-118-ter, lguc-118-quater, lguc-130, lguc-136, lguc-138-bis, lguc-55, oguc-2.2.4, oguc-3.4.1, ley-20898-14, ddu-547, ddu-192, ddu-130, ddu-353, ddu-158, ddu-358, ddu-375, ddu-381, ddu-204, ddu-178, ddu-esp-33-07, ddu-esp-65-07, ddu-282, ddu-403, ddu-396]
-  requiere: [doc-reglamento-copropiedad, doc-planos-copropiedad, doc-plan-emergencia]
+  fundamento: [ley-21442-1, ley-21442-2, ley-21442-9, ley-21442-40, ley-21442-48, ley-21442-49, ley-21442-50, ley-21442-52, ley-21442-53, ley-21442-54, ley-21442-55, ley-21442-56, ley-21442-57, ley-21442-58, ley-21442-59, ley-21442-60, ds-7-2025-1, ds-7-2025-41, ds-7-2025-42, lguc-118-bis, lguc-118-ter, lguc-118-quater, lguc-130, lguc-136, lguc-138-bis, lguc-55, oguc-2.2.4, oguc-3.4.1, ley-20898-14, ddu-547, ddu-192, ddu-130, ddu-353, ddu-158, ddu-358, ddu-375, ddu-381, ddu-204, ddu-178, ddu-esp-33-07, ddu-esp-65-07, ddu-282, ddu-403, ddu-396, oguc-3.1.1, oguc-3.1.6, oguc-3.4.3, oguc-anexo-ds-5-2026]
+  requiere: [doc-reglamento-copropiedad, doc-planos-copropiedad, doc-plan-emergencia, doc-plano-urbanizacion, doc-proyectos-urbanizacion]
   usa_formulario: [form-5.6, form-15-1.a]
   siguiente: [tramite-recepcion-definitiva]
   alternativa: [tramite-subdivision-predial, tramite-loteo]
@@ -38,7 +38,7 @@ La copropiedad inmobiliaria es una forma especial de dominio: cada titular tiene
 - **Acceso directo** del terreno a un bien nacional de uso público; acceso a las unidades directo o por circulaciones comunes de hasta **400 m** de recorrido peatonal; diseño apto para vehículos de emergencia; cierros opacos hacia la vía de máximo un tercio del deslinde y 50 m por tramo [[ley-21442-59]].
 - **Estacionamientos** según norma y plan; en condominios de viviendas de interés público, al menos uno por vivienda; los de la cuota mínima se singularizan en el plano y solo se venden a copropietarios; los de visita son comunes [[ley-21442-60]].
 - En sitios de tipo B solo se construye según el plan regulador [[ley-21442-56]]; el potencial edificatorio remanente se reparte según los derechos en bienes comunes [[ley-21442-57]]; terrenos comunes y sitios no pueden subdividirse ni lotearse mientras exista el condominio [[ley-21442-58]].
-- **Predio afecto a utilidad pública:** el propietario debe urbanizar y ceder solo la parte afecta [[oguc-2.2.4]]; la DDU 547 indica que el D.S. 5/2025 fijó un máximo de 44 % y que se tramita con el art. 3.1.6 y el formulario 3.1.1.3 (lectura directa de PDF: DDU 547, p. 6) [[ddu-547]].
+- **Predio afecto a utilidad pública:** el propietario debe urbanizar y ceder únicamente la superficie afecta indicada en el plan, con un **máximo del 44 %** del predio, y puede ceder voluntariamente más con aprobación previa de la municipalidad, todo en un solo permiso [[oguc-2.2.4]]. Ese permiso de urbanización es de la DOM y se pide con los antecedentes del art. 3.1.6 (solicitud con declaración jurada, CIP, plano del proyecto y de situación actual, memoria, accesibilidad y proyectos de especialidad) [[oguc-3.1.1]] [[oguc-3.1.6]] → [[doc-plano-urbanizacion]], [[doc-proyectos-urbanizacion]]; según la DDU 547 se usa el formulario 3.1.1.3 (lectura directa de PDF: DDU 547, p. 6) [[ddu-547]]. Las obras pueden garantizarse → [[tramite-garantia-obras-urbanizacion]] [[oguc-3.4.3]]. Rige para solicitudes desde el 22-06-2026 [[oguc-anexo-ds-5-2026]].
 
 ## Quién lo presenta y ante quién
 
@@ -94,14 +94,13 @@ Reclamo ante la SEREMI de Vivienda y Urbanismo por la vía del art. 118 bis LGUC
 ## Fundamento
 
 Ley 21.442: [[ley-21442-1]], [[ley-21442-2]], [[ley-21442-9]], [[ley-21442-40]], [[ley-21442-48]] a [[ley-21442-60]]. D.S. 7/2025: [[ds-7-2025-1]], [[ds-7-2025-41]], [[ds-7-2025-42]].
-LGUC: [[lguc-55]], [[lguc-118-bis]], [[lguc-118-ter]], [[lguc-118-quater]], [[lguc-130]], [[lguc-136]]. OGUC: [[oguc-2.2.4]], [[oguc-3.4.1]].
+LGUC: [[lguc-55]], [[lguc-118-bis]], [[lguc-118-ter]], [[lguc-118-quater]], [[lguc-130]], [[lguc-136]]. OGUC: [[oguc-2.2.4]], [[oguc-3.1.1]], [[oguc-3.1.6]], [[oguc-3.4.1]], [[oguc-3.4.3]], [[oguc-anexo-ds-5-2026]].
 DDU: [[ddu-547]] (lectura directa del PDF); demás, materia según índice.
 
 ## Vacíos conocidos
 
 - **No hay ninguna circular DDU sobre la Ley 21.442 ni sobre el D.S. 7/2025** en el índice de circulares vigentes (hasta DDU 553); todas las circulares de copropiedad del índice son de la derogada Ley 19.537.
 - El formulario [[form-5.6]] publicado es de 2007-2008 (metadatos del PDF descargado el 30-11-2026); no hay en el índice MINVU una versión adaptada a la Ley 21.442.
-- **(discrepancia: [[oguc-2.2.4]] vs [[ley-21442-48]])** La OGUC cargada sigue citando la "Ley N° 19.537, sobre copropiedad inmobiliaria" (art. 2.2.4 N° 2, entre otros) [[oguc-2.2.4]], derogada por la Ley 21.442 [[ley-21442-48]]; debe entenderse referida a la ley vigente (práctica, sin norma).
 - No está claro qué derecho municipal del art. 130 LGUC corresponde al certificado de copropiedad.
 - El grafo no contiene la norma técnica del plan de emergencia (art. 4° transitorio de la Ley 21.442).
 - La superficie de predio sobre la cual se exige dividir en sectores (art. 55 Ley 21.442) la fija la OGUC; no se identificó el artículo en el grafo.

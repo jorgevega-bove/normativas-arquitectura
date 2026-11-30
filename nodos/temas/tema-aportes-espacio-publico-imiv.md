@@ -73,7 +73,7 @@ No transcritas (materia según índice):
 - [[ddu-449]] — Modificaciones del D.S. 16 de 2020 al D.S. 14 de 2017 para implementar la Ley 20.958 (materia según índice).
 - [[ddu-448]] — Marco reglamentario y metodológico de los planes de inversiones en infraestructura de movilidad y espacio público (materia según índice).
 - [[ddu-461]] — D.S. 12 de 2020: EISTU y transición al SEIM (materia según índice).
-- [[ddu-435]] — Accesibilidad en autorizaciones del art. 55 LGUC y art. 2.2.4 bis (Ley 20.958) (materia según índice).
+- [[ddu-435]] — Accesibilidad en autorizaciones del art. 55 LGUC y art. 2.2.4 bis, hoy 2.2.4 Bis A (Ley 20.958) (materia según índice).
 - [[ddu-540]] — Arts. 183 y 184 LGUC: condiciones e incentivos en las normas urbanísticas (materia según índice).
 
 ## Trámites relacionados

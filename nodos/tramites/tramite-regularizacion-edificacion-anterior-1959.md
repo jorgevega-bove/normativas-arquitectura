@@ -3,7 +3,7 @@ id: tramite-regularizacion-edificacion-anterior-1959
 tipo: tramite
 fuente: práctica
 titulo: "Regularización de edificación construida antes del 31-07-1959 (art. 166 LGUC y 5.1.4 N° 2 B OGUC)"
-version: "LGUC act. 21-10-2026; OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026); DDU-Específica 61/2009 leída del PDF"
+version: "LGUC act. 21-10-2026; OGUC marzo 2026 + D.S. 10 de 2025 (texto corregido según el D.O.) + D.S. 68 (D.O. 02.10.2026), cotejada con LeyChile 2026-10-02; DDU-Específica 61/2009 leída del PDF"
 resumen: "Cómo regularizar ante la DOM un edificio de cualquier uso construido antes del 31-07-1959: permiso de obra menor simplificado que solo exige uso de suelo, riesgo, protección y utilidad pública del plan regulador, más normas técnicas de habitabilidad, seguridad, estabilidad e instalaciones; prueba de antigüedad; plazo de obra menor; derechos con rebaja del 50 % según la LGUC. Incluye otras vías de regularización vigentes. GENERADO, no es texto oficial."
 palabras_clave: [regularización 1959, construcción antigua, edificación anterior al 31 de julio de 1959, casa antigua sin permiso, artículo 166, obra menor 5.1.4 2B, certificado de regularización, data de la construcción, formulario 1-1.4, regularizar sin permiso, artículo 133, regularización ordinaria]
 ante: actor-dom
@@ -77,7 +77,7 @@ Silencio administrativo negativo y reclamo ante la SEREMI de Vivienda y Urbanism
 
 ## Casos especiales
 
-- **Declaración jurada:** el art. 5.1.4 N° 2 trae, después de la letra B, un párrafo final (agregado por el D.S. 10, vigente desde el 25-04-2026) que obliga a ejecutar "las obras que se indican en el presente literal", fuera de áreas de utilidad pública, riesgo, restricción o protección, mediante **declaración jurada de inicio de obras** [[oguc-5.1.4]] [[oguc-1.6.3]]. La DDU 542 lo asocia en su tabla a la **letra A** (ampliaciones de viviendas sociales, progresivas e infraestructuras sanitarias), no a la regularización de la letra B (lectura directa de PDF: DDU 542, p. 4) [[ddu-542]]. Como una regularización recae sobre una obra ya construida, la lectura de la DDU es la coherente: la regularización anterior a 1959 sigue siendo un permiso (práctica, sin norma).
+- **No va por declaración jurada:** el párrafo agregado por el D.S. 10 (vigente desde el 25-04-2026) que obliga a usar **declaración jurada de inicio de obras** está al final de la **letra A** del N° 2 (ampliaciones de viviendas sociales, progresivas e infraestructuras sanitarias), no de la letra B [[oguc-5.1.4]] [[oguc-1.6.3]], igual que en la tabla de la DDU 542 (lectura directa de PDF: DDU 542, p. 4) [[ddu-542]]. La regularización anterior a 1959 sigue siendo un permiso [[oguc-5.1.4]].
 - **Edificio protegido (monumento nacional, zona típica, inmueble o zona de conservación histórica):** igualmente aplica el art. 166, pero cualquier intervención requiere además las autorizaciones especiales → [[tramite-intervencion-monumento-nacional]].
 - **Recepción:** el certificado de regularización reemplaza el permiso; el grafo no tiene una norma que diga expresamente si vale también como recepción definitiva (ver Vacíos).
 
@@ -103,6 +103,5 @@ DDU: [[ddu-esp-61-09]] (lectura directa del PDF, escaneado), [[ddu-542]] (p. 4),
 ## Vacíos conocidos
 
 - Ni el art. 166 LGUC ni el 5.1.4 N° 2 B OGUC dicen expresamente si el certificado de regularización equivale a recepción definitiva; el art. 166 habla de "permisos de edificación y la recepción definitiva" tramitados por procedimiento simplificado [[lguc-166]] y el art. 5.2.6 regula la recepción simplificada solo para la letra A (ampliación de vivienda social) según el art. 5.1.4 [[oguc-5.1.4]]. No se leyó circular que lo aclare.
-- El párrafo final del art. 5.1.4 N° 2 (declaración jurada) queda ubicado tras la letra B en el texto cargado; su alcance solo se aclara por la tabla de la DDU 542.
 - Los formularios [[form-1-1.4]] y [[form-1-6.4]] (grupo 1) no tienen nodo todavía. El índice de formularios advierte que el sitio MINVU enlaza el mismo archivo para 1-1.4 y 1-1.5.
 - La Ley 20.234, la Ley 21.741 y las leyes de regularización de Bomberos y establecimientos educacionales no están cargadas en el grafo.

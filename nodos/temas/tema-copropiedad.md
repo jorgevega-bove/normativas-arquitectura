@@ -53,7 +53,7 @@ No abarca la administración interna del condominio (asambleas, gastos comunes, 
 **OGUC y LGUC**
 - [[oguc-2.6.17]] — Condominios tipo B ceden terreno común como un loteo; ruta accesible obligatoria en tipo A y B.
 - [[oguc-6.2.9]] — Condominios de densificación predial: normas especiales de diseño y tramitación.
-- [[oguc-2.2.4]] — Copropiedad en predio afecto a utilidad pública obliga a urbanizar.
+- [[oguc-2.2.4]] — Copropiedad en predio afecto a utilidad pública obliga a urbanizar y ceder la superficie afecta, con máximo de 44% del predio (D.S. 5/2025); permiso de urbanización con los antecedentes de [[oguc-3.1.6]].
 - [[lguc-136]] — No se pueden enajenar unidades ni constituir comunidades sin urbanización ejecutada o garantizada.
 - [[lguc-138-bis]] — Promesas de compraventa de unidades sin recepción definitiva.
 - [[lguc-145]] — No se puede habitar antes de la recepción definitiva.
@@ -109,7 +109,7 @@ No transcritas (materia según índice). No hay circulares sobre la Ley 21.442 n
 
 ## Advertencias
 
-- **Ley 19.537 derogada:** la rige hoy la Ley 21.442 ([[ley-21442-100]]). Citar la 19.537 como vigente es un error. La OGUC y la LGUC cargadas aún la nombran (p. ej. [[oguc-2.2.4]], [[lguc-28-quater]]); esas referencias se entienden hechas a la Ley 21.442 ([[ley-21442-101]]).
+- **Ley 19.537 derogada:** la rige hoy la Ley 21.442 ([[ley-21442-100]]). Citar la 19.537 como vigente es un error. La LGUC cargada aún la nombra (p. ej. [[lguc-28-quater]]); esas referencias se entienden hechas a la Ley 21.442 ([[ley-21442-101]]). La OGUC ya no la cita en los arts. 2.2.4 y 3.4.1: el D.S. 5/2025 cambió la mención por "régimen de copropiedad inmobiliaria".
 - **Circulares antiguas:** todas las DDU de copropiedad del índice son anteriores a la Ley 21.442; su vigencia material debe contrastarse con la ley nueva antes de aplicarlas.
 - **Orden de los pasos:** el certificado exige el primer reglamento ya inscrito ([[ley-21442-48]], [[ley-21442-9]]); las unidades no se enajenan antes de la recepción definitiva de la unidad; el certificado sí permite reservas y promesas de compraventa, con la garantía del art. 138 bis ([[ley-21442-48]], [[lguc-138-bis]]).
 - **Vacíos:** la superficie de predio sobre la cual se exige dividir en sectores ([[ley-21442-55]]) la remite la ley a la OGUC y no se identificó el artículo; el grafo no contiene la norma técnica de planes de emergencia ([[ley-21442-transitorio-4]]); el formulario [[form-5.6]] es anterior a la ley (ver [[tramite-copropiedad-inmobiliaria]]).

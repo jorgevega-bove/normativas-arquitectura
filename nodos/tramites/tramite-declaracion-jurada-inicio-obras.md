@@ -3,12 +3,12 @@ id: tramite-declaracion-jurada-inicio-obras
 tipo: tramite
 fuente: práctica
 titulo: "Declaración jurada de inicio de obras (técnica habilitante alternativa al permiso)"
-version: "LGUC act. 21-10-2026 (incl. Ley 21.718 y Ley 21.826); OGUC marzo 2026 + D.S. 10 de 2025 (vigente 25.04.2026) + D.S. 68 (D.O. 02.10.2026)"
-resumen: "Procedimiento obligatorio, en vez del permiso, para las obras que la OGUC enumera (alteraciones, reparaciones, reconstrucciones y demoliciones fuera de áreas patrimoniales, ampliaciones de vivienda social, ciertas obras nuevas y obras menores, piscinas a ≤1,5 m del deslinde, edificaciones complementarias al área verde): formulario, antecedentes, 0,75 % de derechos, archivo sin revisión previa y vigencia de 3 años. GENERADO, no es texto oficial."
-palabras_clave: [declaración jurada, DJ, declaración jurada de inicio de obras, técnica habilitante alternativa, sin permiso, Ley 21.718, agilización de permisos, D.S. 10, comprobante de archivo, 0,75%, alteración por declaración jurada, demolición por declaración jurada, reparación, reconstrucción, ampliación vivienda social, piscina deslinde, obras auxiliares]
+version: "LGUC act. 21-10-2026 (incl. Ley 21.718 y Ley 21.826); OGUC marzo 2026 + D.S. 10 de 2025 (vigente 25.04.2026, texto de los arts. 5.1.4 y 7.2.3 corregido según el D.O.) + D.S. 68 (D.O. 02.10.2026), cotejada con LeyChile 2026-10-02"
+resumen: "Procedimiento obligatorio, en vez del permiso, para las obras que la OGUC enumera (alteraciones, reparaciones, reconstrucciones y demoliciones fuera de áreas patrimoniales, ampliaciones de vivienda social, ciertas obras nuevas y obras menores, piscinas a ≤1,5 m del deslinde, edificaciones complementarias al área verde, edificación, ampliación, reconstrucción y reposición de viviendas en zonas de catástrofe): formulario, antecedentes, 0,75 % de derechos, archivo sin revisión previa y vigencia de 3 años. GENERADO, no es texto oficial."
+palabras_clave: [declaración jurada, DJ, zona de catástrofe, reconstrucción de vivienda por declaración jurada, declaración jurada de inicio de obras, técnica habilitante alternativa, sin permiso, Ley 21.718, agilización de permisos, D.S. 10, comprobante de archivo, 0,75%, alteración por declaración jurada, demolición por declaración jurada, reparación, reconstrucción, ampliación vivienda social, piscina deslinde, obras auxiliares]
 ante: actor-dom
 relaciones:
-  fundamento: [lguc-20, lguc-116, lguc-119-bis, lguc-130, lguc-145, lguc-170, lguc-55, oguc-1.6.1, oguc-1.6.2, oguc-1.6.3, oguc-1.6.4, oguc-1.6.5, oguc-1.6.6, oguc-1.6.7, oguc-1.6.8, oguc-1.6.9, oguc-1.6.10, oguc-1.2.2, oguc-1.2.7, oguc-1.2.9, oguc-5.1.3, oguc-5.1.4, oguc-5.1.6, oguc-5.1.20, oguc-5.1.21, oguc-5.1.22, oguc-1.3.2, ddu-542, ddu-543, ddu-553, ddu-534]
+  fundamento: [lguc-20, lguc-116, lguc-119-bis, lguc-130, lguc-145, lguc-170, lguc-55, oguc-1.6.1, oguc-1.6.2, oguc-1.6.3, oguc-1.6.4, oguc-1.6.5, oguc-1.6.6, oguc-1.6.7, oguc-1.6.8, oguc-1.6.9, oguc-1.6.10, oguc-1.2.2, oguc-1.2.7, oguc-1.2.9, oguc-5.1.3, oguc-5.1.4, oguc-5.1.6, oguc-5.1.20, oguc-5.1.21, oguc-5.1.22, oguc-1.3.2, ddu-542, ddu-543, ddu-553, ddu-534, oguc-5.1.1, oguc-7.2.1, oguc-7.2.3]
   requiere: [doc-declaracion-dominio, doc-certificado-informaciones-previas, doc-presupuesto-obras, doc-comprobante-imiv, doc-informe-revisor-independiente, doc-patente-profesional, doc-libro-obras, doc-comprobante-archivo-declaracion-jurada]
   usa_formulario: [form-2.1.2.1.1, form-2.1.2.1.3, form-2.1.2.1.4, form-2.1.2.1.5, form-1.1.2.1.1, form-1.1.2.1.3, form-5.1.2.1.1, form-5.1.2.1.2, form-5.1.2.1.3, form-5.1.2.0.1, form-15-1]
   alternativa: [tramite-permiso-edificacion-obra-nueva, tramite-permiso-obra-menor, tramite-permiso-alteracion-reparacion-reconstruccion, tramite-permiso-demolicion]
@@ -19,7 +19,7 @@ relaciones:
 
 ## Qué es
 
-Es una técnica habilitante alternativa: habilita ejecutar una obra sin que la DOM dicte antes un permiso, mediante la presentación y archivo de una declaración jurada [[oguc-1.6.1]] [[lguc-116]] [[lguc-119-bis]]. En la declaración, el propietario, el arquitecto y los demás profesionales certifican bajo su responsabilidad que las obras cumplen las normas urbanísticas y todas las disposiciones aplicables, y que tienen los antecedentes que lo acreditan [[oguc-1.6.2]]. No exime del cumplimiento de ninguna norma [[oguc-1.6.1]].
+Es una técnica habilitante alternativa: habilita ejecutar una obra sin que la DOM dicte antes un permiso, mediante la presentación y archivo de una declaración jurada [[oguc-1.6.1]] [[lguc-116]] [[lguc-119-bis]]. El art. 5.1.1 deja a salvo del permiso general los casos en que la OGUC habilita la obra con estas técnicas [[oguc-5.1.1]]. En la declaración, el propietario, el arquitecto y los demás profesionales certifican bajo su responsabilidad que las obras cumplen las normas urbanísticas y todas las disposiciones aplicables, y que tienen los antecedentes que lo acreditan [[oguc-1.6.2]]. No exime del cumplimiento de ninguna norma [[oguc-1.6.1]].
 
 **No es una opción:** para las obras que la OGUC enumera es obligatoria, y la DOM no puede otorgar permiso en esos casos (lectura directa de PDF: DDU 542, p. 3) [[ddu-542]]. Rige para presentaciones hechas desde el 25-04-2026 (lectura directa de PDF: DDU 542, p. 1) [[ddu-542]].
 
@@ -36,7 +36,7 @@ Solo en los casos taxativos de la OGUC (lectura directa de PDF: DDU 542, p. 6) [
 | **Demoliciones** (art. 5.1.4 N° 5) | Misma condición patrimonial | [[oguc-5.1.4]] |
 | **Edificaciones complementarias al área verde** (sombreaderos, pérgolas, servicios higiénicos, pañoles), que no sean equipamiento ni las del art. 5.1.2 N° 11 | — | [[oguc-1.6.3]] |
 | **Piscinas privadas a 1,5 m o menos del deslinde** | — | [[oguc-1.6.3]] |
-| **Zonas de catástrofe** (art. 7.2.3) | Ver circulares (materia según índice) [[ddu-534]] [[ddu-553]] | [[oguc-1.6.3]] |
+| **Zonas de catástrofe** (art. 7.2.3): edificación y/o ampliación de una vivienda de un plan de reconstrucción (N° 1, salvo loteos con construcción simultánea); reconstrucción de una vivienda dañada (N° 2); reposición de una vivienda (N° 3) | Fuera de áreas afectas a utilidad pública, de riesgo, de restricción y de protección de recursos de valor natural y patrimonial cultural | Mismos antecedentes del permiso simplificado y derechos del N° 12 del art. 130 [[oguc-7.2.3]] [[oguc-1.6.3]]; densificación predial en catástrofe [[ddu-553]]; circular general (materia según índice) [[ddu-534]] |
 
 - La condición de emplazamiento se aplica al lugar de la obra, no a todo el predio; pero si el proyecto origina la obligación de urbanizar y ceder un área afecta a utilidad pública (art. 2.2.4 OGUC, art. 175 LGUC), no puede habilitarse por DJ (lectura directa de PDF: DDU 542, p. 6) [[ddu-542]].
 - Si el proyecto mezcla una obra de la lista con actuaciones que no pueden ir por DJ (por ejemplo, cambio de destino), estas últimas no se incluyen en la DJ y requieren su autorización (lectura directa de PDF: DDU 542, p. 6) [[ddu-542]].
@@ -108,11 +108,11 @@ No hay pronunciamiento que reclamar: la DOM solo gira y archiva (lectura directa
 ## Fundamento
 
 LGUC: [[lguc-20]], [[lguc-116]], [[lguc-119-bis]], [[lguc-130]], [[lguc-145]], [[lguc-170]], [[lguc-55]].
-OGUC: [[oguc-1.2.2]], [[oguc-1.2.7]], [[oguc-1.2.9]], [[oguc-1.3.2]], [[oguc-1.6.1]] a [[oguc-1.6.10]], [[oguc-5.1.3]], [[oguc-5.1.4]], [[oguc-5.1.6]], [[oguc-5.1.20]], [[oguc-5.1.21]], [[oguc-5.1.22]].
-DDU leída del PDF: [[ddu-542]]. Solo materia según índice: [[ddu-543]], [[ddu-534]], [[ddu-553]].
+OGUC: [[oguc-1.2.2]], [[oguc-1.2.7]], [[oguc-1.2.9]], [[oguc-1.3.2]], [[oguc-1.6.1]] a [[oguc-1.6.10]], [[oguc-5.1.1]], [[oguc-5.1.3]], [[oguc-5.1.4]], [[oguc-5.1.6]], [[oguc-5.1.20]], [[oguc-5.1.21]], [[oguc-5.1.22]], [[oguc-7.2.1]], [[oguc-7.2.3]].
+DDU leída del PDF: [[ddu-542]]; transcrita: [[ddu-553]]. Solo materia según índice: [[ddu-543]], [[ddu-534]].
 
 ## Vacíos conocidos
 
 - La OGUC no fija un plazo para pagar los derechos; la DDU 542 aplica supletoriamente la Ley 19.880, que no está en el grafo.
-- Los artículos de zonas de catástrofe (7.2.3) y sus DDU 534 y 553 no se revisaron para este nodo.
+- En zonas de catástrofe solo se revisó el texto del art. 7.2.3 (párrafos finales de sus N° 1, 2 y 3, corregidos según el D.O. del D.S. 10) y la DDU 553; la DDU 534 no está leída → [[tema-catastrofe-reconstruccion]].
 - La DDU 543 (165 páginas, formularios) no se transcribió; los nodos de formularios se basan en los PDF descargados del sitio MINVU.

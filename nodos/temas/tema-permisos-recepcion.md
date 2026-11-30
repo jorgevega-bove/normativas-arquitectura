@@ -36,7 +36,7 @@ No abarca los plazos de la DOM, el silencio ni los reclamos (→ [[tema-plazos-s
 1. [[oguc-1.4.1]] — Requisito de permiso; con el permiso se aprueba el destino; tramitación electrónica.
 2. [[oguc-1.4.2]] — La DOM solo puede exigir lo que piden la LGUC y la OGUC; ingreso y rechazo de ingreso.
 3. [[oguc-1.1.3]] — Las solicitudes se resuelven con las normas vigentes a la fecha de ingreso.
-4. [[oguc-5.1.1]] — Permiso para construir, reconstruir, reparar, alterar, ampliar, demoler u obras menores; regularización anterior a 1959; reconstrucción en catástrofe (inciso final agregado por D.S. 68).
+4. [[oguc-5.1.1]] — Permiso para construir, reconstruir, reparar, alterar, ampliar, demoler u obras menores, sin perjuicio de las excepciones sin permiso y de las obras habilitadas por técnicas habilitantes alternativas (frase del D.S. 10); regularización anterior a 1959; reconstrucción en catástrofe (inciso final agregado por D.S. 68).
 5. [[oguc-5.1.6]] — Antecedentes del permiso de obra nueva.
 6. [[oguc-5.1.4]] — Procedimientos especiales: obra menor, vivienda social, alteración, reparación, reconstrucción, demolición y otros.
 7. [[oguc-5.1.7]] y [[oguc-5.1.8]] — Proyecto de cálculo estructural y firmas de los profesionales.

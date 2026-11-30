@@ -43,7 +43,7 @@ No abarca qué antecedentes se presentan ni los tipos de permiso (→ [[tema-per
 8. [[oguc-1.4.17]] — Caducidad del permiso a los 3 años sin inicio de obras o con obras paralizadas.
 9. [[oguc-transitorio-3]] — Prórroga de 30 meses adicionales de permisos vigentes sin obras iniciadas.
 10. [[oguc-5.1.4]] — Obras menores: 15 días.
-11. [[oguc-3.1.8]] — Permisos de subdivisión, loteo y urbanización: 30 días (15 con revisor).
+11. [[oguc-3.1.8]] — Permisos de subdivisión, división afecta, loteo y urbanización: 30 días (15 con revisor); acta de observaciones y 60 días para subsanar (D.S. 5/2025).
 12. [[oguc-5.1.16]] — Entrega del permiso en 3 días hábiles tras el pago de derechos.
 13. [[oguc-1.6.6]] y [[oguc-1.6.7]] — Declaración jurada de inicio: giro de derechos en 3 días hábiles; vigencia de 3 años para ejecutar.
 14. [[oguc-1.4.18]] — Postergación de permisos por estudios de modificación del plan regulador.

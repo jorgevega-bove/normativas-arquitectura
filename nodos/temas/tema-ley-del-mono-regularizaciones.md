@@ -47,7 +47,7 @@ No abarca las ampliaciones de vivienda social como obra menor (→ [[tema-obras-
 **OGUC**
 - [[oguc-5.1.4]] — N° 2 letra B: regularización de edificaciones anteriores al 31-07-1959 (y ampliaciones de vivienda social en la letra A).
 - [[oguc-6.1.11]] — Normas que deben cumplir las ampliaciones de vivienda social.
-- [[oguc-7.2.2]] — Regularización de construcciones dañadas en zonas de catástrofe que forman parte de un plan de reconstrucción.
+- [[oguc-7.2.2]] — Regularización de construcciones en zonas de catástrofe que forman parte de un plan de reconstrucción (desde el D.S. 5/2025 el artículo ya no dice "existentes").
 - [[oguc-1.3.2]] — Infracciones: obra sin permiso o disconforme.
 - [[oguc-5.1.19]] — Ninguna obra puede iniciarse sin permiso.
 
@@ -83,7 +83,6 @@ No transcritas (materia según índice):
 
 - **Plazo vigente:** la Ley 20.898 rige hasta el 31-12-2027 para ingresar solicitudes ([[ley-20898-1]], [[ley-20898-17]]), según el texto consolidado con la Ley 21.725. La Ley 21.725 no tiene nodo propio; su contenido solo se ve incorporado en la Ley 20.898 y en la materia de la [[ddu-521]].
 - **Requisito de antigüedad:** la vivienda debe haberse construido antes de la publicación de la ley (04-02-2016, fecha tomada de la DDU 521 según [[tramite-regularizacion-vivienda-ley-20898]]; no está en el nodo literal).
-- **Errata en el grafo:** [[ley-20898-1]] dice "resistencia al fuego a lo menos F-" (texto truncado); la DDU 521 lo transcribe como F-15 (lectura directa de PDF: DDU 521, p. 11).
 - **Leyes vencidas:** los transitorios de la LGUC sobre regularización (Leyes 20.251, 20.671, 20.772 y anteriores) tenían plazos de 1 a 3 años ya cumplidos; no deben ofrecerse como vía actual.
 - **No cargadas:** Ley 20.234 (loteos irregulares), Ley 21.741 y leyes de regularización de bomberos y establecimientos educacionales no están en el grafo.
 - **Recepción en la vía de 1959:** ni el art. 166 LGUC ni el 5.1.4 OGUC dicen expresamente si el certificado de regularización equivale a recepción definitiva (ver [[tramite-regularizacion-edificacion-anterior-1959]]).

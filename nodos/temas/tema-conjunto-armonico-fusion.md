@@ -4,7 +4,7 @@ tipo: tema
 fuente: práctica
 titulo: "Conjunto armónico y beneficio por fusión de predios"
 resumen: "Entrada para el conjunto armónico (condiciones de dimensión y localización, aumentos de constructibilidad y altura, proyectos en varios predios) y el +30% de constructibilidad por fusión (art. 63 LGUC). GENERADO."
-palabras_clave: [conjunto armónico, conjunto armonico, fusión, fusionar terrenos, fusión predial, unir terrenos, artículo 63, 30% más de constructibilidad, 2.500 m2, manzana completa, condición de dimensión, condición de localización, bonificación, premio de constructibilidad, más altura, 25% de altura, proyecto en dos predios, monumento nacional contiguo]
+palabras_clave: [conjunto armónico, conjunto armonico, ensanche de calzada, mejoramiento del espacio público, plano de detalle, fusión, fusionar terrenos, fusión predial, unir terrenos, artículo 63, 30% más de constructibilidad, 2.500 m2, manzana completa, condición de dimensión, condición de localización, bonificación, premio de constructibilidad, más altura, 25% de altura, proyecto en dos predios, monumento nacional contiguo]
 relaciones: {}
 ---
 
@@ -24,7 +24,7 @@ No abarca el trámite de fusión en sí (→ [[tramite-fusion-predial]] y [[tema
 3. [[lguc-108]] y [[lguc-109]] — Excepciones a la ordenanza local en conjuntos armónicos; la OGUC fija las condiciones mínimas.
 
 **OGUC — conjunto armónico**
-4. [[oguc-2.6.4]] — Condiciones: dimensión (2.500 m², manzana existente o fusión de 2.500 m²) o localización y ampliación (monumento o inmueble de conservación histórica en el mismo predio o contiguo); requisitos de frente a vía de 20 m (calzada de 14 m desde 5.000 m²) y mejoramiento del espacio público.
+4. [[oguc-2.6.4]] — Condiciones: dimensión (2.500 m², manzana existente o fusión de 2.500 m²) o localización y ampliación (monumento o inmueble de conservación histórica en el mismo predio o contiguo); requisitos de frente a vía de 20 m (calzada de 14 m desde 5.000 m², ensanchándola en el terreno propio si falta) y mejoramiento del espacio público según plano de detalle municipal. Esas obras se tramitan como permiso de urbanización del [[oguc-3.1.6]] y deben ejecutarse y recibirse antes o junto con la edificación (ya no pueden garantizarse).
 5. [[oguc-2.6.5]] — Aumento de constructibilidad por dimensión: hasta 50% (terreno o manzana) o 30% (fusión); inciso agregado por el D.S. 68.
 6. [[oguc-2.6.7]] — Aumento por localización y ampliación.
 7. [[oguc-2.6.8]] — En fusiones, los incrementos ya incluyen el 30% del art. 63 LGUC (no se suman).
@@ -79,6 +79,7 @@ No transcritas (materia según índice):
 - [[tramite-fusion-predial]] — Aprobación de la fusión por la DOM.
 - [[tramite-anteproyecto-edificacion-obra-nueva]] y [[tramite-permiso-edificacion-obra-nueva]] — Solicitud del permiso acogido a conjunto armónico.
 - [[tramite-modificacion-proyecto]] — Modificaciones de proyectos acogidos (art. 5.1.18).
+- [[tramite-urbanizacion-voluntaria]] — Permiso de urbanización del art. 3.1.6, por el que se tramitan las obras de vía y espacio público exigidas al conjunto armónico.
 
 ## Temas relacionados
 
@@ -86,7 +87,8 @@ No transcritas (materia según índice):
 
 ## Advertencias
 
-- **D.S. 68 (D.O. 02.10.2026):** modificó los arts. 2.6.4 (sustituyó el literal a) de la condición de dimensión, eliminó la "condición de uso" y cambió el requisito de la vía), 2.6.5, 2.6.7, 2.6.9 y 2.6.19. El texto cargado de [[oguc-2.6.4]] aún muestra 2.500 m² en el literal sustituido y se está verificando contra el decreto: confirmar la superficie vigente antes de responder.
+- **D.S. 68 (D.O. 02.10.2026):** modificó los arts. 2.6.4 (sustituyó el literal a) de la condición de dimensión, eliminó la "condición de uso" y cambió el requisito de la vía), 2.6.5, 2.6.7, 2.6.9 y 2.6.19. Los 2.500 m² del literal a) de [[oguc-2.6.4]] son el texto que fijó el D.S. 68 (verificado contra el decreto).
+- **D.S. 5/2025 (vigente desde el 22-06-2026, [[oguc-anexo-ds-5-2026]]):** en [[oguc-2.6.4]] el ensanche de la calzada se hace "en el terreno propio", el mejoramiento del espacio público exige "plano de detalle" (antes "plano seccional"), y las obras de ambos requisitos se tramitan conforme al [[oguc-3.1.6]] y deben **ejecutarse** (se eliminó la opción de garantizarlas) y recibirse antes o junto con la edificación. El art. 3.1.6 está redactado para la copropiedad en predio afecto y las urbanizaciones voluntarias; no está claro si estas obras requieren también la autorización municipal previa de su N° 3.
 - **Circulares anteriores al D.S. 68:** la DDU-esp. 07/2009 trata la "condición de uso", que el D.S. 68 eliminó; las demás circulares sobre 2.6.4 a 2.6.9 pueden estar desactualizadas.
 - **Fusión ≠ más densidad:** el beneficio del [[lguc-63]] es de constructibilidad ([[ddu-esp-03-08]]).
 - **No acumulación:** en fusiones, el aumento del conjunto armónico ya incluye el 30% ([[oguc-2.6.8]]); viviendas integradas no se acumulan ([[oguc-6.6.7]]).
