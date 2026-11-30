@@ -5,7 +5,7 @@ fuente: OGUC
 titulo: Artículo 2.1.13. bis.
 padre: oguc-titulo-2-cap-1
 vigencia: vigente
-version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
+version: OGUC marzo 2026 + D.S. 5/2025 (D.O. 22.05.2026) + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: 115-117
 modificaciones:
 - Modificado por D.S. 29 – D.O. 14.02.26, agrega nuevo artículo 2.1.13. bis.
@@ -30,7 +30,7 @@ b) 500 metros de recorrido peatonal, medidos desde alguno de los accesos de a lo
 
 c) 500 metros de recorrido peatonal, medidos desde cualquier punto de acceso a un Parque o área verde de uso público, de una superficie igual o superior a 5.000 metros cuadrados.
 
-La determinación del área podrá considerar aquellos serv1c1os de transporte público o ejes estructurantes de movilidad, equipamientos, parques o áreas verdes respecto a los cuales exista una inversión pública con permiso, en ejecución o se encuentre recomendada satisfactoriamente en el Sistema Nacional de Inversiones para la etapa de ejecución de obras y cuente con presupuesto asignado para ello, que asegure su entrada en funcionamiento dentro de un plazo no mayor a dos años.
+La determinación del área podrá considerar aquellos servicios <!-- corregido el 2026-11-30: la fuente decía "serv1c1os"; texto según el D.S. 29 – D.O. 14.02.2026 y LeyChile --> de transporte público o ejes estructurantes de movilidad, equipamientos, parques o áreas verdes respecto a los cuales exista una inversión pública con permiso, en ejecución o se encuentre recomendada satisfactoriamente en el Sistema Nacional de Inversiones para la etapa de ejecución de obras y cuente con presupuesto asignado para ello, que asegure su entrada en funcionamiento dentro de un plazo no mayor a dos años.
 
 Para efectos de la aplicación del artículo 45 de la Ley General de Urbanismo y Construcciones, se entenderá que los sectores presentan indicadores de desarrollo urbano deficitarios cuando éstos queden fuera del área definida por los parámetros establecidos en los incisos tercero y cuarto de este artículo, caso en el cual podrá aplicarse el numeral 5° del citado artículo. En este último caso, los incentivos en las normas urbanísticas que se establezcan deberán quedar condicionados a la incorporación de viviendas de interés público y copulativamente, al cumplimiento de exigencias adicionales que tengan por propósito la puesta en valor o la revitalización del sector, tales como la ejecución de obras en el espacio <!-- pág. 117 --> público o la obligación de destinar parte de lo edificado a destinos específicos en beneficio de la comunidad.
 

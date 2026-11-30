@@ -5,7 +5,7 @@ fuente: OGUC
 titulo: Disposición transitoria del D.S. 99 - D.O. 06.09.08
 padre: oguc-anexo
 vigencia: vigente
-version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
+version: OGUC marzo 2026 + D.S. 5/2025 (D.O. 22.05.2026) + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '556'
 modificaciones: []
 resumen: "Transitorio del D.S. 99/2008: terrenos cedidos para equipamiento antes de la ley 20.218 pueden inscribirse a nombre de la Municipalidad en el Conservador con plano de loteo y recepción definitiva."

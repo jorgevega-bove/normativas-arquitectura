@@ -5,7 +5,7 @@ fuente: OGUC
 titulo: Artículo 7.1.1.
 padre: oguc-titulo-7-cap-1
 vigencia: vigente
-version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
+version: OGUC marzo 2026 + D.S. 5/2025 (D.O. 22.05.2026) + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '517'
 modificaciones: []
 resumen: "En zonas de catástrofe pueden aprobarse planes reguladores o sus modificaciones por decreto supremo MINVU con procedimiento simplificado; solicitud dentro de 2 años (prorrogable por igual período) y sin otros pronunciamientos."

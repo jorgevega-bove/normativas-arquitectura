@@ -5,7 +5,7 @@ fuente: OGUC
 titulo: Artículo 5.6.11.
 padre: oguc-titulo-5-cap-6
 vigencia: vigente
-version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
+version: OGUC marzo 2026 + D.S. 5/2025 (D.O. 22.05.2026) + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: 448-451
 modificaciones: []
 resumen: "Tabiques estructurales de madera: pies derechos a 0,50 m, travesaños a 0,65 m, altura máx. 3 m por piso, diafragmas en dos direcciones a 3,6 m, longitud por coeficientes sísmico y de viento y escuadrías mínimas por especie y altura."

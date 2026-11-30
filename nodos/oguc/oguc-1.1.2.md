@@ -5,7 +5,7 @@ fuente: OGUC
 titulo: Artículo 1.1.2.
 padre: oguc-titulo-1-cap-1
 vigencia: vigente
-version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
+version: OGUC marzo 2026 + D.S. 5/2025 (D.O. 22.05.2026) + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: 17-43
 modificaciones:
 - Modificado por D.S. 50 – D.O. 04.03.16, agrega definición.
@@ -182,7 +182,9 @@ modificaciones:
 - Modificado por D.S. 270 – D.O. 06.03.04, agrega definición.
 - Modificado por D.S. 89 – D.O. 29.07.98, agrega definición.
 - Modificado por D.S. 75 – D.O. 25.06.01, agrega definición.
+- Modificado por D.S. 5 – D.O. 22.05.2026, agrega definición (vigente desde el 22.06.2026).
 - Modificado por D.S. 75 – D.O. 25.06.01; por D.S. 217 – D.O. 20.02.02, sustituye definición; por D.O. 19.03.02, rectifica D.S. 217; por D.S. 14 – D.O. 22.02.18, reemplaza vocablo (vigente desde el 18.11.2020).
+- Modificado por D.S. 5 – D.O. 22.05.2026, reemplaza definición (vigente desde el 22.06.2026).
 - Modificado por D.S 75 – D.O. 25.06.01, agrega definición.
 - Modificado por D.S.112 – D.O. 05.01.93, por D.S. 30 – D.O. 15.05.23, reemplaza vocablo.
 - Modificado por D.S.109 – D.O. 04.06.15, reemplaza definición.
@@ -663,7 +665,13 @@ Tabique no soportante": elemento vertical de separación no estructural.
 
 “Unidad funcional independiente”: la que, formando parte de una edificación colectiva, permite su utilización en forma independiente del resto de la edificación, tales como departamentos, oficinas y locales comerciales, sin perjuicio de que se acceda a ella a través de espacios de uso común.
 
-“Urbanizar”: ejecutar, ampliar o modificar cualquiera de las obras señaladas en el artículo 134 de la Ley General de Urbanismo y Construcciones en el terreno propio, en el espacio público o en el contemplado con tal destino en el respectivo Instrumento de Planificación Territorial o en un proyecto de loteo, y fuera del terreno propio en los casos del inciso cuarto del artículo 134 de la Ley General de Urbanismo y Construcciones.
+“Urbanización voluntaria”: la ejecución de obras de urbanización en el espacio público existente por parte de un interesado o al interior de un predio por parte de su propietario, desvinculada del proceso de división del suelo, sujeta siempre a la aprobación previa de la municipalidad respectiva.
+
+*[Modificado por D.S. 5 – D.O. 22.05.2026, agrega definición (vigente desde el 22.06.2026).]*
+
+“Urbanizar”: ejecutar las obras señaladas en el artículo 134 de la Ley General de Urbanismo y Construcciones, de acuerdo a las exigencias y sujeta a los efectos que determine dicha ley y esta Ordenanza, en el espacio público o al interior de un predio.
+
+*[Modificado por D.S. 5 – D.O. 22.05.2026, reemplaza definición (vigente desde el 22.06.2026).]*
 
 “Uso de suelo”: conjunto genérico de actividades que el Instrumento de Planificación Territorial admite o restringe en un área predial, para autorizar los destinos de las construcciones o instalaciones.
 

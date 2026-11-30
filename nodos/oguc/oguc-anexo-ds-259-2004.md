@@ -5,7 +5,7 @@ fuente: OGUC
 titulo: Disposición transitoria del D.S. 259 – D.O. 16.03.04
 padre: oguc-anexo
 vigencia: vigente
-version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
+version: OGUC marzo 2026 + D.S. 5/2025 (D.O. 22.05.2026) + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '554'
 modificaciones: []
 resumen: "Transitorio D.S. 259/2004: por un año, se aceptan denominaciones antiguas de escalas y clases de equipamiento, y cuerpos salientes sobre antejardín hasta 2 m (antejardín de 5 m o más) o 1,20 m (menor) si el plan no los regula."

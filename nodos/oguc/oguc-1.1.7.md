@@ -5,7 +5,7 @@ fuente: OGUC
 titulo: Artículo 1.1.7.
 padre: oguc-titulo-1-cap-1
 vigencia: vigente
-version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
+version: OGUC marzo 2026 + D.S. 5/2025 (D.O. 22.05.2026) + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '44'
 modificaciones: []
 resumen: "Las DOM deben dar acceso a cualquier persona a los documentos públicos vinculados a la LGUC, la OGUC o los IPT (oficios, actas, resoluciones); las copias son de cargo del solicitante."

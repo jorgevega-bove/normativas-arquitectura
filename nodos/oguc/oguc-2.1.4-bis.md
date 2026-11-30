@@ -5,7 +5,7 @@ fuente: OGUC
 titulo: Artículo 2.1.4. bis
 padre: oguc-titulo-2-cap-1
 vigencia: vigente
-version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
+version: OGUC marzo 2026 + D.S. 5/2025 (D.O. 22.05.2026) + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: 83-86
 modificaciones:
 - Modificada por D.S. 4 – D.O. 06.02.26, reemplaza expresión.
@@ -24,7 +24,7 @@ relaciones:
 
 **Artículo 2.1.4. bis** Para dar cumplimiento a lo establecido en el Artículo 28 sexies de la Ley General de Urbanismo y Construcciones, las Municipalidades y las Secretarías Regionales Ministeriales de Vivienda y Urbanismo deberán actualizar periódicamente los Instrumentos de Planificación Territorial, según su ámbito de competencia, en un plazo no mayor a diez años.
 
-Las Secretarías Regionales Ministeriales deberán supervigilar el cumplimiento de dicha normativa, mediante u seguimiento periódico a los instrumentos de planificación territorial, tanto de nivel comunal como intercomunal, para asegurar su actualización dentro del plazo de diez años señalado.
+Las Secretarías Regionales Ministeriales deberán supervigilar el cumplimiento de dicha normativa, mediante un <!-- corregido el 2026-11-30: la fuente decía "u"; texto según LeyChile --> seguimiento periódico a los instrumentos de planificación territorial, tanto de nivel comunal como intercomunal, para asegurar su actualización dentro del plazo de diez años señalado.
 
 La referida actualización deberá enmarcarse dentro del plazo aludido, por lo tanto, la gestión necesaria para determinar la necesidad de actualización de un instrumento de planificación territorial, así como la total tramitación del procedimiento para llevarla a cabo, deberá realizarse con la debida antelación.
 

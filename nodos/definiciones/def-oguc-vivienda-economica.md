@@ -7,7 +7,7 @@ padre: oguc-6.1.2
 termino: Vivienda económica
 definido_en: oguc-6.1.2
 vigencia: vigente
-version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
+version: OGUC marzo 2026 + D.S. 5/2025 (D.O. 22.05.2026) + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '485'
 modificaciones: []
 resumen: "Vivienda construida según el DFL 2 de 1959, por ex Corporaciones o SERVIU, o edificios rehabilitados convertidos en vivienda, con superficie edificada hasta 140 m2."

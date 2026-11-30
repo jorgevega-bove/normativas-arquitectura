@@ -5,7 +5,7 @@ fuente: OGUC
 titulo: Disposición Transitoria del D.S. 14 – D.O. 22-02-2018
 padre: oguc-anexo
 vigencia: vigente
-version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
+version: OGUC marzo 2026 + D.S. 5/2025 (D.O. 22.05.2026) + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '567'
 modificaciones: []
 resumen: "Transitorio del D.S. 14/2018: sus modificaciones rigen a 18 o 30 meses del reglamento del art. 171 LGUC (según numeral); los primeros planes de inversiones en movilidad requieren consulta pública de 30 días."

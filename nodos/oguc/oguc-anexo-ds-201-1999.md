@@ -5,7 +5,7 @@ fuente: OGUC
 titulo: Fija plazo para cumplir requisitos que indica D.S. Nº201 - D.O. 02.02.99
 padre: oguc-anexo
 vigencia: vigente
-version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
+version: OGUC marzo 2026 + D.S. 5/2025 (D.O. 22.05.2026) + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '551'
 modificaciones:
 - Modificado por D.S. 32 – D.O. 07.02.02, sustituye locución como aparece en texto.

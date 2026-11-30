@@ -5,7 +5,7 @@ fuente: OGUC
 titulo: Artículo 1.6.9.
 padre: oguc-titulo-1-cap-6
 vigencia: vigente
-version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
+version: OGUC marzo 2026 + D.S. 5/2025 (D.O. 22.05.2026) + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '77'
 modificaciones: []
 resumen: "Si las modificaciones hacen que el proyecto deje de poder habilitarse por declaración jurada, la ejecución se detiene hasta obtener permiso de edificación."

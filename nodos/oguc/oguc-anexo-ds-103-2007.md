@@ -5,7 +5,7 @@ fuente: OGUC
 titulo: Disposición transitoria del D.S. 103 – D.O. 11.07.07
 padre: oguc-anexo
 vigencia: vigente
-version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
+version: OGUC marzo 2026 + D.S. 5/2025 (D.O. 22.05.2026) + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '555'
 modificaciones: []
 resumen: "Transitorio del D.S. 103/2007: la facultad del art. 2.6.19 puede ejercerse hasta por dos años desde su publicación, con el procedimiento del art. 2.1.14 inciso segundo."

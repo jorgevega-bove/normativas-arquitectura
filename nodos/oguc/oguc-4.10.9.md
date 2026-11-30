@@ -5,7 +5,7 @@ fuente: OGUC
 titulo: Artículo 4.10.9.
 padre: oguc-titulo-4-cap-10
 vigencia: vigente
-version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
+version: OGUC marzo 2026 + D.S. 5/2025 (D.O. 22.05.2026) + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '358'
 modificaciones: []
 resumen: "Cines y locales de reunión (excepto patios de comida) con más de 200 personas dentro de un centro comercial cerrado deben tener al menos la mitad de sus salidas independientes de las vías del centro comercial."

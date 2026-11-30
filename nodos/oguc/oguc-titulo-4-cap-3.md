@@ -6,7 +6,7 @@ titulo: 'Título 4, Capítulo 3: De las condiciones de seguridad contra incendio
 padre: oguc-titulo-4
 nombre: DE LAS CONDICIONES DE SEGURIDAD CONTRA INCENDIO
 vigencia: vigente
-version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
+version: OGUC marzo 2026 + D.S. 5/2025 (D.O. 22.05.2026) + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: 295-315
 resumen: "Seguridad contra incendio: resistencia al fuego, clasificación de edificios, compartimentación, extintores, redes, detección y alarma (arts. 4.3.1 a 4.3.29)."
 palabras_clave: ["incendio", "resistencia al fuego", "tipos de construcción", "compartimentación", "red húmeda", "red seca", "extintores", "zona vertical de seguridad", "cortafuego"]

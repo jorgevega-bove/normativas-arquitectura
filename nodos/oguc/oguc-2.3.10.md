@@ -5,7 +5,7 @@ fuente: OGUC
 titulo: Artículo 2.3.10.
 padre: oguc-titulo-2-cap-3
 vigencia: vigente
-version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
+version: OGUC marzo 2026 + D.S. 5/2025 (D.O. 22.05.2026) + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '173'
 modificaciones: []
 resumen: "Los profesionales que proyectan vías públicas deben cumplir las normas oficiales y pueden usar complementariamente el Manual de Vialidad Urbana y el Manual de Carreteras del MOP."

@@ -5,7 +5,7 @@ fuente: OGUC
 titulo: Disposición transitoria del D.S. Nº 28 - D.O. 23.01.26
 padre: oguc-anexo
 vigencia: vigente
-version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
+version: OGUC marzo 2026 + D.S. 5/2025 (D.O. 22.05.2026) + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: 570-571
 modificaciones: []
 resumen: "Transitorio del D.S. 28/2026: rige 30 días corridos tras su publicación; los Capítulos 2, 3 y 4 del Título 7 solo se aplican a solicitudes ingresadas desde entonces."

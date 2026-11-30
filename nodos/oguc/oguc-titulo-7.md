@@ -6,7 +6,7 @@ titulo: 'Título 7: De las normas aplicables en zonas decretadas afectadas por c
 padre: oguc
 nombre: DE LAS NORMAS APLICABLES EN ZONAS DECRETADAS AFECTADAS POR CATÁSTROFE
 vigencia: vigente
-version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
+version: OGUC marzo 2026 + D.S. 5/2025 (D.O. 22.05.2026) + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: 517-541
 modificaciones:
 - Incorporado por D.S. 28 – D.O. 23.01.26. Agrega Título 7, Capítulos 1, 2, 3, 4 y 5, y articulado. (vigente desde 23.02.2026)

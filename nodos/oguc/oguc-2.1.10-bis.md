@@ -5,12 +5,13 @@ fuente: OGUC
 titulo: Artículo 2.1.10. bis
 padre: oguc-titulo-2-cap-1
 vigencia: vigente
-version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
+version: OGUC marzo 2026 + D.S. 5/2025 (D.O. 22.05.2026) + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: 106-109
 modificaciones:
 - Modificado por D.S. 29 – D.O. 14.02.26, reemplaza el inciso primero
 - Modificado por D.S. 29 – D.O. 14.02.26, agrega nueva letra g).
 - Modificado por D.S. 29 – D.O. 14.02.26, reemplaza incisos cuarto y quinto.
+- 'Modificado por D.S. 29 – D.O. 14.02.2026, elimina el inciso sexto, pasando los incisos séptimo y octavo a ser sexto y séptimo. Corregido el 2026-11-30 según el texto del Diario Oficial (CVE 2768887, número XIII.4) y LeyChile: la versión MINVU de marzo de 2026 conservaba el inciso eliminado, que decía: "Conforme a lo señalado, los planes reguladores comunales podrán establecer los incentivos con el objeto de fomentar la apertura de espacios privados al uso o tránsito público; la inclusión de medidas que propicien el cuidado del medio ambiente o eficiencia energética. Asimismo, podrán establecer normas que fomenten un determinado uso de suelo, destino y/o sistema de agrupamiento con el objeto de favorecer la cohesión territorial."'
 - Modificado por D.S. 29 – D.O. 14.02.26, agrega frase.
 - Modificado por D.S. 14 – D.O. 30.09.19, D.S. 29 – D.O. 14.02.26, reemplaza inciso.
 - Modificado por D.S. 29 – D.O. 14.02.26, agrega nuevo inciso final.
@@ -47,7 +48,7 @@ f) Zonificación en que se dividirá la comuna, la que podrá desagregarse, a su
 
 g) Disposiciones que resguarden y promuevan la integración social y urbana y el acceso equitativo a bienes públicos urbanos relevantes, a través de normas urbanísticas, normas de resguardo expresadas como porcentajes o cuotas obligatorias de viviendas de interés público, o incentivos según corresponda. En aquellos casos en que el plan regulador intercomunal o metropolitano hubiere definido áreas de desarrollo prioritario para viviendas de interés público, cuando se elaboren, modifiquen integralmente o actualicen los planes reguladores comunales que incluyan tales áreas, éstos deberán reconocerlas y establecer las disposiciones normativas que correspondan para evitar o revertir la segregación urbana o habitacional de las viviendas de interés público. Las disposiciones que se establezcan deberán ser coherentes con aquella infraestructura pública de escala intercomunal identificada por el nivel intercomunal conforme con lo dispuesto en el artículo 2.1.7. de esta Ordenanza.
 
-k) Disposiciones relacionadas con los siguientes aspectos urbanísticos, conforme a la normativa legal vigente:
+h) Disposiciones relacionadas con los siguientes aspectos urbanísticos, conforme a la normativa legal vigente: <!-- corregido el 2026-11-30: la versión MINVU de marzo de 2026 rotulaba esta letra "k)"; el D.S. 29 – D.O. 14.02.2026 (número XIII.2) dispone que el literal que seguía a la f) pase a ser la letra h); LeyChile también dice "h)" -->
 
 - Alturas de cierros hacia el espacio público, y porcentajes de transparencia de los mismos en el caso de las propiedades abandonadas.
 
@@ -67,7 +68,7 @@ El instrumento podrá definir al interior de cada zona, subzona, sector o porci�
 
 De acuerdo a lo dispuesto en el artículo 184 de la Ley General de Urbanismo y Construcciones, los planes reguladores comunales podrán otorgar incentivos en las normas urbanísticas aplicadas en todo o parte de su territorio condicionados al desarrollo de proyectos de viviendas de interés público, de espacios públicos o de espacios privados abiertos al uso o tránsito público; al mejoramiento de los espacios públicos ya existentes; a la materialización, reparación o mejoramiento de equipamientos públicos; a la instalación o incorporación de obras de arte en el espacio público; a la incorporación de equipamiento y obras que aporten al cuidado ambiental y a la eficiencia energética; a la incorporación de viviendas de interés público o usos de suelo en los proyectos o al cumplimiento de otras condiciones que induzcan o colaboren en el mejoramiento de los niveles de integración social y sustentabilidad urbana.
 
-Conforme a lo señalado, los planes reguladores comunales podrán establecer los incentivos con el objeto de fomentar la apertura de espacios privados al uso o tránsito público; la inclusión de medidas que propicien el cuidado del medio ambiente o eficiencia energética. Asimismo, podrán establecer normas que fomenten un determinado uso de suelo, destino y/o sistema de agrupamiento con el objeto de favorecer la cohesión territorial.
+*[Modificado por D.S. 29 – D.O. 14.02.2026, elimina el inciso sexto, pasando los incisos séptimo y octavo a ser sexto y séptimo. Corregido el 2026-11-30 según el texto del Diario Oficial (CVE 2768887, número XIII.4) y LeyChile: la versión MINVU de marzo de 2026 conservaba el inciso eliminado, que decía: "Conforme a lo señalado, los planes reguladores comunales podrán establecer los incentivos con el objeto de fomentar la apertura de espacios privados al uso o tránsito público; la inclusión de medidas que propicien el cuidado del medio ambiente o eficiencia energética. Asimismo, podrán establecer normas que fomenten un determinado uso de suelo, destino y/o sistema de agrupamiento con el objeto de favorecer la cohesión territorial."]*
 
 El cumplimiento de las condiciones anteriores será requisito para la recepción de los proyectos, que utilicen los incentivos en las normas urbanísticas aplicándoseles lo dispuesto en el artículo 173 de la Ley General de Urbanismo y Construcciones.
 

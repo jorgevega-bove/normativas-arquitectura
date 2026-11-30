@@ -6,7 +6,7 @@ titulo: 'Título 5, Capítulo 6: Condiciones mínimas de elementos de construcci
 padre: oguc-titulo-5
 nombre: CONDICIONES MÍNIMAS DE ELEMENTOS DE CONSTRUCCIÓN NO SOMETIDOS A CÁLCULO DE ESTABILIDAD
 vigencia: vigente
-version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
+version: OGUC marzo 2026 + D.S. 5/2025 (D.O. 22.05.2026) + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: 439-452
 modificaciones:
 - (epígrafe «Entramados de pisos.») Modificado por D.S. 14 – D.O. 30.03.94, reemplaza subtítulo.

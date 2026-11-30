@@ -7,7 +7,7 @@ padre: oguc-1.1.2
 termino: Nuevos planes reguladores intercomunales o comunales
 definido_en: oguc-1.1.2
 vigencia: vigente
-version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
+version: OGUC marzo 2026 + D.S. 5/2025 (D.O. 22.05.2026) + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '32'
 modificaciones:
 - Modificado por D.S. 29 – D.O. 14.02.26, agrega definición.

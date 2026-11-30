@@ -6,7 +6,7 @@ titulo: 'Título 6: Reglamento especial de viviendas económicas'
 padre: oguc
 nombre: REGLAMENTO ESPECIAL DE VIVIENDAS ECONÓMICAS
 vigencia: vigente
-version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
+version: OGUC marzo 2026 + D.S. 5/2025 (D.O. 22.05.2026) + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: 485-516
 modificaciones:
 - Modificado por D.S. 75 – D.O. 25.06.01, reemplaza Título 7, con capítulos y artículos.

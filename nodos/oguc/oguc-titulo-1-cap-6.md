@@ -6,7 +6,7 @@ titulo: 'Título 1, Capítulo 6: Técnicas habilitantes alternativas a la autori
 padre: oguc-titulo-1
 nombre: TÉCNICAS HABILITANTES ALTERNATIVAS A LA AUTORIZACIÓN O PERMISO
 vigencia: vigente
-version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
+version: OGUC marzo 2026 + D.S. 5/2025 (D.O. 22.05.2026) + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: 73-78
 modificaciones:
 - Capítulo incorporado por D.S. 10 – D.O. 23.02.26. Agrega Capítulo y articulado. (vigente a partir del 25.04.2026).

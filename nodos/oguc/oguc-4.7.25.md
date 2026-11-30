@@ -5,7 +5,7 @@ fuente: OGUC
 titulo: Artículo 4.7.25.
 padre: oguc-titulo-4-cap-7
 vigencia: vigente
-version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
+version: OGUC marzo 2026 + D.S. 5/2025 (D.O. 22.05.2026) + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '348'
 modificaciones: []
 resumen: "Ningún teatro, sala de baile o de reunión abre al público sin inspección y aprobación previa de la DOM de la construcción y de sus instalaciones eléctricas, de calefacción e higiene."

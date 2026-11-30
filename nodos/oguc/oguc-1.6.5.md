@@ -5,7 +5,7 @@ fuente: OGUC
 titulo: Artículo 1.6.5.
 padre: oguc-titulo-1-cap-6
 vigencia: vigente
-version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
+version: OGUC marzo 2026 + D.S. 5/2025 (D.O. 22.05.2026) + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: 74-75
 modificaciones: []
 resumen: "Antecedentes que acompañan la declaración jurada de inicio según el caso; para piscinas a 1,5 m del deslinde: dominio, planos con medianería, especificaciones y presupuesto. Más cálculo de derechos, IMIV y, en ciertos casos, informe SEREMI y SAG."

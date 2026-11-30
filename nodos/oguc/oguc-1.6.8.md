@@ -5,7 +5,7 @@ fuente: OGUC
 titulo: Artículo 1.6.8.
 padre: oguc-titulo-1-cap-6
 vigencia: vigente
-version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
+version: OGUC marzo 2026 + D.S. 5/2025 (D.O. 22.05.2026) + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: 76-77
 modificaciones: []
 resumen: "Modificaciones durante la obra se tramitan con el mismo procedimiento (art. 5.1.17) antes del término; derechos sobre presupuesto o tabla de costos del Minvu. Variaciones menores pueden informarse con la declaración de término."

@@ -5,7 +5,7 @@ fuente: OGUC
 titulo: Artículo 2.2.5. Bis D.
 padre: oguc-titulo-2-cap-2
 vigencia: vigente
-version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
+version: OGUC marzo 2026 + D.S. 5/2025 (D.O. 22.05.2026) + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: 149-150
 modificaciones: []
 resumen: "El aporte en dinero por densificación se paga al municipio antes de la recepción definitiva (proporcional si es parcial) y, en cambios de destino o ampliaciones de patente, antes de la autorización respectiva."

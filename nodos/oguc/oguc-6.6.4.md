@@ -5,7 +5,7 @@ fuente: OGUC
 titulo: Artículo 6.6.4.
 padre: oguc-titulo-6-cap-6
 vigencia: vigente
-version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
+version: OGUC marzo 2026 + D.S. 5/2025 (D.O. 22.05.2026) + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: 512-514
 modificaciones: []
 resumen: "Las Seremi (o la DDU) proponen al Minvu los beneficios de normas urbanísticas, de oficio o a solicitud de municipios o gobiernos regionales (respuesta en 20 días hábiles), con informe de potencial urbano y tope de densidad de 800, 600 o 400 hab/ha."

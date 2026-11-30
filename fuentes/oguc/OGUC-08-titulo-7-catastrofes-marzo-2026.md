@@ -4,6 +4,8 @@ Parte 8 de 9 · Marzo de 2026 · Páginas PDF 517–542.
 
 > Actualizada el 2026-11-07 con el D.S. N° 68, de 2026 (D.O. 02.10.2026, CVE 2882089), que modifica la OGUC, sobre la versión de marzo de 2026. Cambios en esta parte: arts. 7.2.1 y 7.2.3. Cada cambio está marcado con una línea *[Modificado por D.S. 68 – D.O. 02.10.2026, …]*. El nombre del archivo conserva «marzo-2026» por la versión base. La versión anterior (sin D.S. 68) está en la carpeta `_respaldo_OGUC_marzo-2026`.
 
+> Actualizada el 2026-11-30 tras cotejar la OGUC con la versión consolidada de LeyChile (idNorma 8201, versión 2026-10-02) y con los decretos publicados en el Diario Oficial. Se aplicó el D.S. N° 5, de 2025 (D.O. 22.05.2026, CVE 2812169; urbanizaciones voluntarias; vigente desde el 22.06.2026), que no estaba en la versión de marzo de 2026: arts. 7.2.1, 7.2.2 (y su epígrafe), 7.2.3 y 7.3.3. Además se corrigieron, según el D.S. 10 – D.O. 23.02.2026 (CVE 2768519), los arts. 7.2.1, 7.2.3 (párrafos finales de los numerales 1 y 2 intercambiados en la versión MINVU; erratas del numeral 3), 7.2.4, 7.3.1 y 7.3.2. Cada cambio está marcado con una línea *[Modificado por …]* o *[Corregido el 2026-11-30: …]*, o con un comentario «corregido» en las erratas. Detalle en `fuentes/NOTAS-transcripcion-original.md`.
+
 Fuente: `OGUC-completa-marzo-2026.md`. Las referencias de página corresponden al PDF original.
 
 Las tablas están transcritas a Markdown. Los encabezados de varios niveles se reúnen en cada columna y los valores de celdas combinadas se repiten cuando es necesario para conservar su ámbito. `<br>` representa un salto interno de celda. Las dos fórmulas con texto ilegible en la extracción del PDF se transcribieron desde la imagen y se presentan en notación matemática LaTeX. El diagrama de orientaciones de la página 255 se transcribe mediante sus rótulos y ángulos.
@@ -263,28 +265,32 @@ OTORGAMIENTO DE PERMISOS DE OBRAS
 Disposiciones comunes
 
 **Artículo 7.2.1. ** En las zonas que hubieren sido decretadas afectadas por catástrofe  
-podrán aprobarse permisos para nuevas edificaciones y la recepción de sus obras, o permisos  
-de reparación y su recepción para la regularización de construcciones existentes, con las  
-normas especiales y procedimientos simplificados establecidos en este Capítulo, cuando formen  
+podrán aprobarse permisos para nuevas edificaciones y la recepción de sus obras, o permisos de reparación y su recepción para la regularización de construcciones, con las normas especiales y procedimientos simplificados establecidos en este Capítulo, cuando formen  
 parte de los planes de reconstrucción regionales o municipales, o se trate de reconstruir o  
 reponer edificaciones dañadas por la catástrofe. Lo anterior, sin perjuicio de las excepciones  
 que se señalan en este capítulo, que habilitan la ejecución de obras mediante la presentación y  
-archivo de declaraciones juradas de inicio de obras y término de ejecución, de acuerdo a los  
-artículos 1.6.3. y 1.6.11. de esta Ordenanza, respectivamente. 1
+archivo de declaraciones juradas de inicio de obras y término de ejecución, de acuerdo con los artículos 1.6.3. y 1.6.11. de esta Ordenanza, respectivamente. 1
+
+*[Modificado por D.S. 5 – D.O. 22.05.2026, elimina la palabra "existentes" en el inciso primero (vigente desde el 22.06.2026).]*
+
+*[Corregido el 2026-11-30: "de acuerdo con los artículos", como dice el número 10.1 del D.S. 10 – D.O. 23.02.2026 (CVE 2768519) y LeyChile; la versión MINVU de marzo de 2026 decía "de acuerdo a los artículos".]*
 
 Las solicitudes de aprobación de permisos de edificación o permisos  
-de reparación para la regularización de construcciones existentes, así como las declaraciones  
+de reparación para la regularización de construcciones, así como las declaraciones  
 juradas de inicio de obras, deberán ingresarse a la respectiva Dirección de Obras Municipales,  
 dentro del plazo máximo de dos años, contado desde la fecha de publicación en el Diario Oficial  
 del decreto que declaró la zona afectada por catástrofe; plazo que se podrá prorrogar mediante  
 decreto supremo del Ministerio de Vivienda y Urbanismo, hasta por igual período, por una sola  
 vez. 2
 
-Los permisos u otras técnicas alternativas a los que se refiere el  
-presente Capítulo no requerirán autorizaciones o pronunciamientos de otros organismos de la  
+*[Modificado por D.S. 5 – D.O. 22.05.2026, elimina la palabra "existentes" en el inciso segundo (vigente desde el 22.06.2026).]*
+
+Los permisos u otras técnicas habilitantes alternativas a los que se refiere el presente Capítulo no requerirán autorizaciones o pronunciamientos de otros organismos de la  
 administración del Estado, salvo las contenidas en este Capítulo, o que se trate de  
 modificaciones de cauces a los que se refiere el artículo 116 bis D) de la Ley General de  
 Urbanismo y Construcciones. 3
+
+*[Modificado por D.S. 10 – D.O. 23.02.2026, agrega en el inciso tercero, después de "Los permisos", la frase "u otras técnicas habilitantes alternativas" (vigente desde el 25.04.2026). Corregido el 2026-11-30 según el texto del Diario Oficial (CVE 2768519) y LeyChile: la versión MINVU de marzo de 2026 omitía la palabra "habilitantes".]*
 
 Los proyectos de edificación o de regularización señalados en este  
 Capítulo podrán acogerse a las normas especiales de viviendas económicas y al régimen de  
@@ -349,8 +355,9 @@ inciso.
 
 *[Modificado por D.S. 68 – D.O. 02.10.2026, agrega inciso final.]*
 
-Regularizaciones de construcciones existentes que formen parte de un  
-plan de reconstrucción regional o municipal
+*[Modificado por D.S. 5 – D.O. 22.05.2026, elimina la palabra "existentes" en el epígrafe que antecede al artículo 7.2.2. (vigente desde el 22.06.2026).]*
+
+Regularizaciones de construcciones que formen parte de un plan de reconstrucción regional o municipal
 
 **Artículo 7.2.2. ** Las construcciones que no cuenten con permiso de edificación ni  
 recepción definitiva o no cuenten con recepción definitiva, ubicadas en zonas decretadas  
@@ -405,8 +412,9 @@ arquitecto del proyecto, que incluya una declaración simple de ser titular del 
 del predio, utilizando para ello el Formulario Único Nacional respectivo.
 
 b) Certificado emitido por la respectiva autoridad regional o municipal, que dé cuenta  
-que la construcción existente que se regulariza y sus obras requeridas, forman parte  
-del plan de reconstrucción regional o municipal.
+que la construcción que se regulariza y sus obras requeridas, forman parte del plan de reconstrucción regional o municipal.
+
+*[Modificado por D.S. 5 – D.O. 22.05.2026, elimina el vocablo "existente" en la letra b) del inciso cuarto (vigente desde el 22.06.2026).]*
 
 c) Formulario único de estadísticas de edificación o el certificado de ingreso electrónico  
 de dicho formulario.
@@ -648,7 +656,7 @@ Cuando las solicitudes de permiso a que alude este numeral se refieran a predios
 fuera de los límites urbanos establecidos en los Planes Reguladores, deberá darse  
 cumplimiento previamente a lo dispuesto en el artículo 55 de la Ley General de Urbanismo  
 y Construcciones, y a lo previsto en materia de estándares mínimos de urbanización fuera  
-del terreno propio establecidos en el artículo 2.2.4 bis de esta Ordenanza. A los conjuntos  
+del terreno propio establecidos en el artículo 2.2.4. Bis A de esta Ordenanza. A los conjuntos  
 de vivienda o a la vivienda singular a las que se refiere el Título 6 de esta Ordenanza  
 emplazadas en el área rural, les serán aplicables las condiciones de urbanización mínima  
 establecidas en los artículos 6.3.3. y 6.3.4., según corresponda.
@@ -659,6 +667,12 @@ ampliación de una vivienda social a la que alude el penúltimo inciso del artí
 de la Ley General de Urbanismo y Construcciones, en cuyo caso queda exenta de pago  
 de derechos municipales. Tratándose de loteos con construcción simultánea, los derechos  
 municipales corresponderán a los contemplados en el numeral 1 del aludido artículo 130.
+
+*[Modificado por D.S. 5 – D.O. 22.05.2026, reemplaza "2.2.4. Bis" por "2.2.4. Bis A" en el numeral 1 (vigente desde el 22.06.2026).]*
+
+Sin perjuicio de lo anterior, las obras de edificación y/o ampliación de una vivienda que no se emplace en áreas afectas a utilidad pública, áreas de riesgo, áreas, zonas, franjas o radios de restricción, o áreas de protección de recursos de valor natural y patrimonial cultural deberán ejecutarse previa presentación de una declaración jurada de inicio de obras ante la Dirección de Obras Municipales de acuerdo con el artículo 1.6.3. de esta Ordenanza, junto con los mismos antecedentes que se exigen para solicitar el permiso y previo pago de los derechos municipales señalados en el número 12 del artículo 130 de la Ley General de Urbanismo y Construcciones. Tratándose de loteos con construcción simultánea, no se habilitará la ejecución de las obras de edificación de acuerdo a lo indicado en este párrafo.
+
+*[Modificado por D.S. 10 – D.O. 23.02.2026, agrega nuevo párrafo final en el numeral 1 del inciso cuarto (vigente desde el 25.04.2026). Corregido el 2026-11-30 según el texto del Diario Oficial (CVE 2768519) y LeyChile: la versión MINVU de marzo de 2026 ubicaba este párrafo al final del numeral 2 (sin la "o" antes de "áreas de protección") y omitía el párrafo final del numeral 2; se trasladó aquí, como dispone el número 12.2.2 del decreto.]*
 
 2. Permisos de Reconstrucción de viviendas o de edificaciones con otros destinos  
 dañados por la catástrofe:
@@ -790,15 +804,9 @@ TITULO 7:DE LAS NORMAS APLICABLES EN ZONAS DECRETADAS AFECTADAS POR CATÁSTROFE 
 Los derechos municipales corresponderán a los contemplados en el numeral 5 del artículo  
 130 de la Ley General de Urbanismo y Construcciones.
 
-Sin perjuicio de lo anterior, las obras de edificación y/o ampliación de una vivienda que no  
-se emplace en áreas afectas a utilidad pública, áreas de riesgo, áreas, zonas, franjas o  
-radios de restricción, áreas de protección de recursos de valor natural y patrimonial cultural  
-deberán ejecutarse previa presentación de una declaración jurada de inicio de obras ante  
-la Dirección de Obras Municipales de acuerdo con el artículo 1.6.3. de esta Ordenanza,  
-junto con los mismos antecedentes que se exigen para solicitar el permiso y previo pago  
-de los derechos municipales señalados en el número12 del artículo 130 de la Ley General  
-de Urbanismo y Construcciones. Tratándose de loteos con construcción simultánea, no se  
-habilitará la ejecución de las obras de edificación de acuerdo a lo indicado en este párrafo.1
+Las obras de reconstrucción de una vivienda que no se emplace en áreas afectas a utilidad pública, áreas de riesgo, áreas, zonas, franjas o radios de restricción, o áreas de protección de recursos de valor natural y patrimonial cultural, deberán ejecutarse previa presentación y archivo de una declaración jurada de inicio de obras ante la Dirección de Obras Municipales de acuerdo con el artículo 1.6.3. de esta Ordenanza, junto con los mismos antecedentes que se exigen para solicitar el permiso y previo pago de los derechos municipales señalados en el número 12 del artículo 130 de la Ley General de Urbanismo y Construcciones.1
+
+*[Modificado por D.S. 10 – D.O. 23.02.2026, agrega nuevo párrafo final en el numeral 2 del inciso cuarto (vigente desde el 25.04.2026). Corregido el 2026-11-30 según el texto del Diario Oficial (CVE 2768519) y LeyChile: la versión MINVU de marzo de 2026 ponía aquí el párrafo final del numeral 1 (número 12.2.2 del decreto) en lugar de este (número 12.3.2).]*
 
 3. Permisos de Edificación para Reposición de viviendas o de edificaciones con otros  
 destinos.
@@ -935,11 +943,12 @@ Cuando las solicitudes de permiso a que alude este numeral se refieran a predios
 fuera de los límites urbanos establecidos en los Planes Reguladores, deberá darse  
 cumplimiento a lo dispuesto en el artículo 55° de la Ley General de Urbanismo y  
 Construcciones, y a lo previsto en materia de estándares mínimos de urbanización fuera  
-del terreno propio, conforme a lo establecido en el artículo 2.2.4 bis de esta Ordenanza,  
-cuando corresponda. A los conjuntos de vivienda o vivienda singular a que se refiere el  
+del terreno propio, conforme a lo establecido en el artículo 2.2.4. Bis A de esta Ordenanza, cuando corresponda. A los conjuntos de vivienda o vivienda singular a que se refiere el  
 Título 6 de esta Ordenanza, cuando se emplacen en el área rural, les serán aplicables las  
 condiciones de urbanización mínima establecidas en los artículos 6.3.3. y 6.3.4., según  
 corresponda.
+
+*[Modificado por D.S. 5 – D.O. 22.05.2026, reemplaza "2.2.4. Bis" por "2.2.4. Bis A" en el numeral 3 (antepenúltimo párrafo, según el alcance de la Contraloría, Of. N° OF92596/2026) (vigente desde el 22.06.2026).]*
 
 Los derechos municipales corresponderán a los contemplados en el número 2 del artículo  
 130 de la Ley General de Urbanismo y Construcciones, salvo que se trate de una  
@@ -948,9 +957,7 @@ del artículo 116 bis D) de la Ley General de Urbanismo y Construcciones, en cuy
 queda exenta de pago de derechos municipales.
 
 Las obras de reposición de una vivienda que no se emplace en áreas afectas a utilidad  
-pública, áreas de riesgo, áreas zonas, franjas o radios de restricción, o áreas de  
-proyección de recursos de valor natural y patrimonial cultural, deberán ejecutarse previa  
-presentación y archivo de una declaración jurada de inicio de obras ante la Dirección de  
+pública, áreas de riesgo, áreas, zonas, franjas o radios de restricción, o áreas de protección de recursos de valor natural y patrimonial cultural, deberán ejecutarse previa presentación y archivo de una declaración jurada de inicio de obras ante la Dirección de  
 Obras Municipales de acuerdo con el artículo 1.6.3. de esta Ordenanza, junto con los  
 mismos antecedentes que se exigen para solicitar el permiso y previo pago de los
 
@@ -967,11 +974,15 @@ TITULO 7: DE LAS NORMAS APLICABLES EN ZONAS DECRETADAS AFECTADAS POR CATÁSTROFE
 derechos municipales señalados en el número 12 del artículo 130 de la Ley General de  
 Urbanismo y Construcciones. 1
 
+*[Corregido el 2026-11-30: "áreas, zonas" y "áreas de protección", como dice el número 12.4.2 del D.S. 10 – D.O. 23.02.2026 (CVE 2768519) y LeyChile; la versión MINVU de marzo de 2026 decía "áreas zonas" y "áreas de proyección".]*
+
 **Artículo 7.2.4. ** Las reparaciones que sea necesario efectuar a una edificación  
 dañada por una catástrofe, excluidas aquellas referidas en el artículo anterior, deberán  
 tramitarse mediante permisos de reparación o habilitarse mediante la presentación y archivo de  
-una declaración jurada de inicio de obra, conforme a lo establecido en el primer y último párrafo  
+una declaración jurada de inicio de obra, conforme a lo establecido en el primer y el último párrafo  
 del numeral 3 del artículo 5.1.4. de esta Ordenanza. 2
+
+*[Corregido el 2026-11-30: "el primer y el último párrafo", como dice el número 13 del D.S. 10 – D.O. 23.02.2026 (CVE 2768519) y LeyChile; la versión MINVU de marzo de 2026 omitía "el".]*
 
 **Artículo 7.2.5. ** Si después de concedido el permiso de edificación, reconstrucción,  
 reparación, o el permiso de urbanización o loteo con construcción simultánea, y antes de la  
@@ -1041,12 +1052,16 @@ POR CATÁSTROFE
 **Artículo 7.3.1. ** Las normas contenidas en los artículos 5.2.1., 5.2.2., 5.2.3. y 5.2.4.  
 de esta Ordenanza, serán aplicables a las obras que se ejecuten de conformidad a los artículos  
 7.2.2. y 7.2.3. de esta Ordenanza. Asimismo, serán aplicables a las obras que se ejecuten de  
-acuerdo Capítulo 6 del Título 1 de esta Ordenanza. 1
+acuerdo al Capítulo 6 del Título 1 de esta Ordenanza. 1
+
+*[Corregido el 2026-11-30: "de acuerdo al Capítulo 6", como dice el número 15 del D.S. 10 – D.O. 23.02.2026 (CVE 2768519) y LeyChile; la versión MINVU de marzo de 2026 omitía "al".]*
 
 **Artículo 7.3.2. ** Las recepciones o las declaraciones juradas de término de ejecución,  
-a las que se refiere esta Capítulo, no requerirán autorizaciones o pronunciamientos de otros  
+a las que se refiere este Capítulo, no requerirán autorizaciones o pronunciamientos de otros  
 organismos del Estado, salvo que se trate de modificaciones de cauces a los que se refiere el  
 artículo 116 bis D) de la Ley General de Urbanismo y Construcciones. 2
+
+*[Corregido el 2026-11-30: "este Capítulo", como dice el número 16 del D.S. 10 – D.O. 23.02.2026 (CVE 2768519) y LeyChile; la versión MINVU de marzo de 2026 decía "esta Capítulo".]*
 
 **Artículo 7.3.3. ** Terminada una obra, o parte de la misma, que pueda habilitarse  
 independientemente, emplazada en zonas que hubiesen sido declaradas afectadas por  
@@ -1063,7 +1078,9 @@ competente, y un informe del arquitecto, y del revisor independiente cuando sea 
 participación en el respectivo permiso, señalando que la obra fue construida de conformidad al  
 permiso otorgado, incluidas sus modificaciones, y a las normas señaladas en los artículos 7.2.2.  
 y 7.2.3. de esta Ordenanza. La recepción definitiva de las obras de reparación que se ejecuten  
-en conformidad al artículo 7.2.2., comprenderá la regularización de la construcción existente.
+en conformidad al artículo 7.2.2., comprenderá la regularización de la construcción.
+
+*[Modificado por D.S. 5 – D.O. 22.05.2026, elimina el vocablo "existente" en el inciso final (vigente desde el 22.06.2026).]*
 
 **Artículo 7.3.4. ** Ningún edificio podrá habitarse antes de que se haya cursado la  
 recepción definitiva. Sin embargo, la Dirección de Obras Municipales, a solicitud fundada del  

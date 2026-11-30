@@ -5,9 +5,10 @@ fuente: OGUC
 titulo: Artículo 5.1.24.
 padre: oguc-titulo-5-cap-1
 vigencia: vigente
-version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
+version: OGUC marzo 2026 + D.S. 5/2025 (D.O. 22.05.2026) + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: 413-415
 modificaciones:
+- Modificado por D.S. 173 - D.O. 12.03.97; por D.S. 75 – D.O. 25.06.01, sustituye artículo.
 - Modificado por D.S. 75 – D.O. 25.06.01, sustituye artículo.
 resumen: "Define las viviendas de autoconstrucción (sin constructor remunerado, con trabajo manual del propietario) y quién puede vender planos tipo; exige declaración de no tener otra vivienda y renta no superior a 15 UF."
 palabras_clave: ["autoconstrucción", "vivienda de autoconstrucción", "planos tipo", "15 UF", "sin constructor", "trabajo manual", "vivienda social", "Colegio de Arquitectos"]
@@ -28,13 +29,7 @@ Podrán preparar y vender planos tipos de viviendas y de equipamiento comunitari
 
 3. El Colegio de Arquitectos de Chile, Asociación Gremial, a través de su Servicio de Asistencia Técnica en la respectiva región.
 
-4. En el área rural, además de las entidades mencionadas en las letras precedentes en el ámbito territorial que en cada caso se señala, el Instituto de Desarrollo Agropecuario y las empresas cuyo objeto social comprenda el desarrollo de programas o proyectos habitacionales, la ejecución de construcciones y urbanizaciones o la oferta de paquetes de materiales para viviendas tipo. En todo caso, los planos tipo que proporcionen las empresas antes mencionadas deberán ser previamente autorizados por la Secretaría Regional Ministerial de Vivienda y Urbanismo, la cual para ello verificará que tales empresas cuentan entre sus socios o su personal estable, con profesionales del área de la construcción que puedan supervisar la ejecución de los proyectos. Sin embargo,
-
-31 3 18M odificado por D.S. 173 - D.O. 12.03.97; por D.S. 75 – D.O. 25.06.01, sustituye artículo.
-
-<!-- pág. 414 -->
-
-la Secretaría Regional Ministerial de Vivienda y Urbanismo podrá dejar sin efecto, en cualquier momento, la autorización otorgada, si constatare que no se cumplen los requisitos anteriormente señalados.
+4. En el área rural, además de las entidades mencionadas en las letras precedentes en el ámbito territorial que en cada caso se señala, el Instituto de Desarrollo Agropecuario y las empresas cuyo objeto social comprenda el desarrollo de programas o proyectos habitacionales, la ejecución de construcciones y urbanizaciones o la oferta de paquetes de materiales para viviendas tipo. En todo caso, los planos tipo que proporcionen las empresas antes mencionadas deberán ser previamente autorizados por la Secretaría Regional Ministerial de Vivienda y Urbanismo, la cual para ello verificará que tales empresas cuentan entre sus socios o su personal estable, con profesionales del área de la construcción que puedan supervisar la ejecución de los proyectos. Sin embargo, <!-- pág. 414 --> la Secretaría Regional Ministerial de Vivienda y Urbanismo podrá dejar sin efecto, en cualquier momento, la autorización otorgada, si constatare que no se cumplen los requisitos anteriormente señalados.
 
 El precio de venta del legajo de planos tipo a que se refiere el número anterior, no podrá exceder del equivalente de una Unidad de Fomento. Dicho legajo deberá incluir los siguientes antecedentes:
 

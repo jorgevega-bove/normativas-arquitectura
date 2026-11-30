@@ -5,7 +5,7 @@ fuente: OGUC
 titulo: Artículo 5.6.10.
 padre: oguc-titulo-5-cap-6
 vigencia: vigente
-version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
+version: OGUC marzo 2026 + D.S. 5/2025 (D.O. 22.05.2026) + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: 447-448
 modificaciones: []
 resumen: "Vigas principales de madera perpendiculares a las viguetas, con escuadrías mínimas según especie, luz del entramado (1,6 a 3,6 m) y de la viga (1,5 a 3 m); se aumenta la sección si hay dos entramados o sobrecarga entre 150 y 300 kgf/m2."

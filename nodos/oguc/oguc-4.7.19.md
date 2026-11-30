@@ -5,7 +5,7 @@ fuente: OGUC
 titulo: Artículo 4.7.19.
 padre: oguc-titulo-4-cap-7
 vigencia: vigente
-version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
+version: OGUC marzo 2026 + D.S. 5/2025 (D.O. 22.05.2026) + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: 344-345
 modificaciones: []
 resumen: "Sin gradas en sala principal, vestíbulos y pasillos de teatros: diferencias de nivel con rampas de hasta 10%. Con pantalla panorámica la platea admite 15% y soluciones mixtas con iluminación de gradas."

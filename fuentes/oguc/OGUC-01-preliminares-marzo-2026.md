@@ -4,6 +4,8 @@ Parte 1 de 9 · Marzo de 2026 · Páginas PDF 1–16.
 
 > Actualizada el 2026-11-07 con el D.S. N° 68, de 2026 (D.O. 02.10.2026, CVE 2882089), que modifica la OGUC, sobre la versión de marzo de 2026. Esta parte no tiene cambios del D.S. 68. El nombre del archivo conserva «marzo-2026» por la versión base. La versión anterior (sin D.S. 68) está en la carpeta `_respaldo_OGUC_marzo-2026`.
 
+> Actualizada el 2026-11-30 tras cotejar la OGUC con la versión consolidada de LeyChile (idNorma 8201, versión 2026-10-02) y con los decretos publicados en el Diario Oficial. Esta parte solo cambia en la tabla de modificaciones: se agregó la fila del D.S. N° 5, de 2025 (D.O. 22.05.2026, CVE 2812169), y una nota sobre la fecha del D.S. 29 (D.O. 14.02.2026, no 16.02.2026). Cada cambio está marcado con una línea *[Modificado por …]* o *[Corregido el 2026-11-30: …]*, o con un comentario «corregido» en las erratas. Detalle en `fuentes/NOTAS-transcripcion-original.md`.
+
 Fuente: `OGUC-completa-marzo-2026.md`. Las referencias de página corresponden al PDF original.
 
 Las tablas están transcritas a Markdown. Los encabezados de varios niveles se reúnen en cada columna y los valores de celdas combinadas se repiten cuando es necesario para conservar su ámbito. `<br>` representa un salto interno de celda. Las dos fórmulas con texto ilegible en la extracción del PDF se transcribieron desde la imagen y se presentan en notación matemática LaTeX. El diagrama de orientaciones de la página 255 se transcribe mediante sus rótulos y ángulos.
@@ -213,9 +215,10 @@ ORDENANZA GENERAL DE URBANISMO Y CONSTRUCCIONES
 | 21 | D.O. 26.09.25 | * | Reglamenta artículos 79 y 80 de la Ley N° 21.442 que aprueba nueva<br>ley de copropiedad inmobiliaria en materia de condominios de<br>densificación predial. Reemplaza artículo 6.2.9. |
 | 28 | D.O. 23.01.26 | 23.02.26 | Adecua sus disposiciones a la Ley N° 20.582, que modifica normas<br>legales de Urbanismo y Construcciones para favorecer la<br>Reconstrucción. |
 | 4 | D.O. 06.02.26 | * | Facilita la comprensión y aplicación de las modificaciones introducidas<br>a dicho texto Reglamentario mediante el D.S. N°57 de 2018. |
-| 29 | D.O. 16.02.26 | * | Sobre Integración en la Planificación. |
+| 29 | D.O. 16.02.26 <!-- así en la versión MINVU; el Diario Oficial N° 44.376 (CVE 2768887) es del 14.02.2026 --> | * | Sobre Integración en la Planificación. |
 | 10 | D.O. 23.02.26 | 25.04.26 | Agrega técnicas habilitantes alternativas al permiso o autorización para<br>la ejecución de obras, en los términos que indica. |
 | 2 | D.O. 16.03.26 | * | Modifica Disposición Transitoria incorporada a la Ordenanza General de<br>Urbanismo y Construcciones por D.S. 33 (D.O. 30.09.24) para prorrogar<br>permisos y se aumenta a 30 meses. |
+| 5 | D.O. 22.05.26 | 22.06.26 | Modifica en materia de urbanizaciones voluntarias (Ley N° 21.558) y adecúa el art. 3.1.8. a la Ley N° 21.718. Arts. 1.1.2, 1.4.4, 1.4.22, 2.2.1, 2.2.4, 2.2.4 Bis (nuevo; el anterior pasa a ser 2.2.4 Bis A), 2.2.5, 2.2.9, 2.6.4, 3.1.1, 3.1.4, 3.1.5, 3.1.6, 3.1.7, 3.1.8, 3.2.5, 3.2.11, 3.3.1, 3.4.1, 3.4.3, 5.1.5, 7.2.1, 7.2.2, 7.2.3 y 7.3.3, y disposición transitoria. *(Fila agregada el 2026-11-30; el decreto no estaba en la versión MINVU de marzo de 2026.)* |
 | 68 | D.O. 02.10.26 | * | Modifica en diversas materias, con el objetivo de su modernización y actualización, y acelerar los proyectos de reconstrucción en zonas de catástrofe. Arts. 1.5.1, 2.1.17, 2.1.22, 2.4.1, 2.6.4, 2.6.5, 2.6.6, 2.6.7, 2.6.9, 2.6.19, 5.1.1, 7.2.1 y 7.2.3, y disposición transitoria. |
 
 MARZO 2026 O.G.U.C. GEN. 0-5

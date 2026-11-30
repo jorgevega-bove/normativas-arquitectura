@@ -5,7 +5,7 @@ fuente: OGUC
 titulo: Artículo 7.1.6.
 padre: oguc-titulo-7-cap-1
 vigencia: vigente
-version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
+version: OGUC marzo 2026 + D.S. 5/2025 (D.O. 22.05.2026) + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: 520-521
 modificaciones: []
 resumen: "El decreto supremo que aprueba planes o modificaciones por catástrofe se publica en el Diario Oficial con la ordenanza y los documentos se archivan en varios organismos; si cambia el límite urbano se informa al SII en 5 días."

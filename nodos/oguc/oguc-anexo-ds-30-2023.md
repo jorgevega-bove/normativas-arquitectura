@@ -5,7 +5,7 @@ fuente: OGUC
 titulo: Disposición Transitoria del D.S. 30 – D.O. 15-04-2023
 padre: oguc-anexo
 vigencia: vigente
-version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
+version: OGUC marzo 2026 + D.S. 5/2025 (D.O. 22.05.2026) + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '570'
 modificaciones: []
 resumen: "Transitorio del D.S. 30/2023: la exigencia de servicios higiénicos del numeral 10 del art. 2.2.8 rige 24 meses después de su publicación."

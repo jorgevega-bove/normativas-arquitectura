@@ -5,7 +5,7 @@ fuente: OGUC
 titulo: Artículo 4.3.17.
 padre: oguc-titulo-4-cap-3
 vigencia: vigente
-version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
+version: OGUC marzo 2026 + D.S. 5/2025 (D.O. 22.05.2026) + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '310'
 modificaciones: []
 resumen: "Delante de chimeneas con entramado de piso inferior a F-60, revestimiento resistente de 0,50 m de ancho que sobresalga 0,30 m por lado; caños de cocinas a carbón y calderas de material no combustible."

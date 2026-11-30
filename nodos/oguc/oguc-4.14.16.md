@@ -5,7 +5,7 @@ fuente: OGUC
 titulo: Artículo 4.14.16.
 padre: oguc-titulo-4-cap-14
 vigencia: vigente
-version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
+version: OGUC marzo 2026 + D.S. 5/2025 (D.O. 22.05.2026) + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '380'
 modificaciones: []
 resumen: "Las normas del Capítulo rigen sin perjuicio de las leyes de higiene y seguridad del trabajo, el Código Sanitario y normas de organismos competentes (SEC, Defensa u otros)."

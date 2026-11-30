@@ -4,6 +4,8 @@ Parte 5 de 9 · Marzo de 2026 · Páginas PDF 237–380.
 
 > Actualizada el 2026-11-07 con el D.S. N° 68, de 2026 (D.O. 02.10.2026, CVE 2882089), que modifica la OGUC, sobre la versión de marzo de 2026. Esta parte no tiene cambios del D.S. 68. El nombre del archivo conserva «marzo-2026» por la versión base. La versión anterior (sin D.S. 68) está en la carpeta `_respaldo_OGUC_marzo-2026`.
 
+> Actualizada el 2026-11-30 tras cotejar la OGUC con la versión consolidada de LeyChile (idNorma 8201, versión 2026-10-02). Esta parte no tiene cambios normativos; se corrigieron dos erratas de transcripción (arts. 4.1.17, una "f" suelta, y 4.7.24, "ele" por "de"), marcadas con un comentario «corregido». Detalle en `fuentes/NOTAS-transcripcion-original.md`.
+
 Fuente: `OGUC-completa-marzo-2026.md`. Las referencias de página corresponden al PDF original.
 
 Las tablas están transcritas a Markdown. Los encabezados de varios niveles se reúnen en cada columna y los valores de celdas combinadas se repiten cuando es necesario para conservar su ámbito. `<br>` representa un salto interno de celda. Las dos fórmulas con texto ilegible en la extracción del PDF se transcribieron desde la imagen y se presentan en notación matemática LaTeX. El diagrama de orientaciones de la página 255 se transcribe mediante sus rótulos y ángulos.
@@ -2510,8 +2512,8 @@ grises domiciliario de una vivienda unifamiliar.
 
 2) En caso de sistemas de reutilización de aguas grises domiciliarios y domiciliarios  
 colectivos, las plantas de tratamiento podrán emplazarse en antejardines siempre y  
-cuando estén soterradas y no superen el 50% de la superficie de éste.  
-f  
+cuando estén soterradas y no superen el 50% de la superficie de éste. <!-- corregido el 2026-11-30: se quitó una "f" suelta que la fuente traía aquí; texto según LeyChile -->
+
 Las plantas de tratamiento emplazadas en superficie, de proyectos cuyo destino no  
 sea vivienda, deberán estar ubicadas a una distancia mínima de 3 metros de  
 aquellos deslindes del predio que no enfrenten al espacio público. Si la planta está  
@@ -5321,7 +5323,7 @@ cumpliendo además los siguientes requisitos:
 
 - Tendrán un cubo interior de 20 m3 a lo menos por cada aparato proyector.
 
-- Estarán provistas ele medios adecuados para extinguir el incendio de películas.
+- Estarán provistas de <!-- corregido el 2026-11-30: la fuente decía "ele"; texto según LeyChile --> medios adecuados para extinguir el incendio de películas.
 
 - Tendrán una sola puerta de acceso, que abrirá hacia afuera y que cerrará en  
 forma hermética.

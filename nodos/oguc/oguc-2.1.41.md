@@ -5,7 +5,7 @@ fuente: OGUC
 titulo: Artículo 2.1.41.
 padre: oguc-titulo-2-cap-1
 vigencia: vigente
-version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
+version: OGUC marzo 2026 + D.S. 5/2025 (D.O. 22.05.2026) + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '139'
 modificaciones: []
 resumen: "Procedimiento para que un municipio con PRC declare Zonas de Construcción Obligatoria: plano catastral 1:1.000 y memoria, propuesta al Minvu con consulta (60 días), decreto supremo y publicación en el Diario Oficial."

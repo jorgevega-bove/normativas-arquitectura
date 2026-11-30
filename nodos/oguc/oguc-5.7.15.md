@@ -5,7 +5,7 @@ fuente: OGUC
 titulo: Artículo 5.7.15.
 padre: oguc-titulo-5-cap-7
 vigencia: vigente
-version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
+version: OGUC marzo 2026 + D.S. 5/2025 (D.O. 22.05.2026) + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '457'
 modificaciones: []
 resumen: "Con capas delgadas de material suelto sobre roca o conglomerado irregular, se excava y funda en terreno firme; si el fondo compacto es inclinado, se funda por secciones horizontales calculadas para empujes de deslizamiento."

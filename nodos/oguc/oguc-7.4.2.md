@@ -5,7 +5,7 @@ fuente: OGUC
 titulo: Artículo 7.4.2.
 padre: oguc-titulo-7-cap-4
 vigencia: vigente
-version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
+version: OGUC marzo 2026 + D.S. 5/2025 (D.O. 22.05.2026) + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '540'
 modificaciones: []
 resumen: "La SEREMI que otorgue un permiso o recepción en zona de catástrofe debe enviar planos y antecedentes a la DOM en un plazo máximo de 30 días, con los derechos municipales."

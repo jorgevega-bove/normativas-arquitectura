@@ -4,6 +4,8 @@ Parte 4 de 9 · Marzo de 2026 · Páginas PDF 213–236.
 
 > Actualizada el 2026-11-07 con el D.S. N° 68, de 2026 (D.O. 02.10.2026, CVE 2882089), que modifica la OGUC, sobre la versión de marzo de 2026. Esta parte no tiene cambios del D.S. 68. El nombre del archivo conserva «marzo-2026» por la versión base. La versión anterior (sin D.S. 68) está en la carpeta `_respaldo_OGUC_marzo-2026`.
 
+> Actualizada el 2026-11-30 tras cotejar la OGUC con la versión consolidada de LeyChile (idNorma 8201, versión 2026-10-02) y con los decretos publicados en el Diario Oficial. Se aplicó el D.S. N° 5, de 2025 (D.O. 22.05.2026, CVE 2812169; urbanizaciones voluntarias; vigente desde el 22.06.2026), que no estaba en la versión de marzo de 2026: arts. 3.1.1, 3.1.4, 3.1.5, 3.1.6 (reemplazado), 3.1.7, 3.1.8, 3.2.5, 3.2.11, 3.3.1, 3.4.1 y 3.4.3. Además se corrigió una errata del art. 3.4.1. Cada cambio está marcado con una línea *[Modificado por …]* o *[Corregido el 2026-11-30: …]*, o con un comentario «corregido» en las erratas. Detalle en `fuentes/NOTAS-transcripcion-original.md`.
+
 Fuente: `OGUC-completa-marzo-2026.md`. Las referencias de página corresponden al PDF original.
 
 Las tablas están transcritas a Markdown. Los encabezados de varios niveles se reúnen en cada columna y los valores de celdas combinadas se repiten cuando es necesario para conservar su ámbito. `<br>` representa un salto interno de celda. Las dos fórmulas con texto ilegible en la extracción del PDF se transcribieron desde la imagen y se presentan en notación matemática LaTeX. El diagrama de orientaciones de la página 255 se transcribe mediante sus rótulos y ángulos.
@@ -22,8 +24,13 @@ DE LA URBANIZACIÓN
 ### CAPÍTULO 1  
 DE LOS PERMISOS DE LAS OBRAS Y SUS TRÁMITES 1
 
-**Artículo 3.1.1. ** La subdivisión, el loteo y la urbanización de loteos existentes,  
-requerirán de permiso de la Dirección de Obras Municipales.2
+**Artículo 3.1.1. ** La subdivisión, la división afecta, el loteo, la urbanización de predios afectos a utilidad pública cuando se trate de proyectos que se acojan al régimen de copropiedad inmobiliaria y la urbanización voluntaria desvinculada del proceso de división del suelo, requerirán permiso de la Dirección de Obras Municipales.2
+
+*[Modificado por D.S. 5 – D.O. 22.05.2026, reemplaza el inciso primero (vigente desde el 22.06.2026).]*
+
+La ejecución de obras de urbanización a que se refiere el numeral 2 del artículo 2.2.1. de esta Ordenanza, no requerirán permiso de la Dirección de Obras Municipales.
+
+*[Modificado por D.S. 5 – D.O. 22.05.2026, agrega inciso segundo (vigente desde el 22.06.2026).]*
 
 **Artículo 3.1.2. ** Para solicitar al Director de Obras Municipales la aprobación de un  
 proyecto de subdivisión, se deberán presentar los siguientes documentos:
@@ -104,8 +111,9 @@ en el número 1 de la tabla antes referida.1
 **Artículo 3.1.4. ** Para solicitar al Director de Obras Municipales la aprobación de  
 anteproyectos de loteo, se deberán presentar los siguientes documentos:
 
-1. Solicitud firmada por el propietario del terreno y el arquitecto proyectista, en la cual  
-se incluirá una declaración jurada simple del propietario como titular del dominio.
+1. Solicitud firmada por el propietario del terreno y el arquitecto proyectista, en la cual se incluirá una declaración jurada de acuerdo con el inciso segundo del artículo 1.2.2. de esta Ordenanza.
+
+*[Modificado por D.S. 5 – D.O. 22.05.2026, en el numeral 1, reemplaza "simple del propietario como titular del dominio" por "de acuerdo con el inciso segundo del artículo 1.2.2. de esta Ordenanza." (vigente desde el 22.06.2026).]*
 
 2. Original o copia autorizada ante Notario del certificado de avalúo fiscal vigente.
 
@@ -153,10 +161,9 @@ públicas y equipamiento, con sus dimensiones y superficies.
 f) Áreas de restricción o de riesgos que afecten el terreno y sus respectivas obras de  
 protección cuando corresponda.
 
-g) Cuadro de superficies de los lotes resultantes y porcentajes de distribución de las  
-superficies correspondientes a cesiones gratuitas para áreas verdes, equipamiento  
-y vialidad, a que alude el artículo 70 de la Ley General de Urbanismo y  
-Construcciones.
+g) Cuadro de superficies de los lotes resultantes y porcentajes de distribución de todas las superficies correspondientes a cesiones gratuitas y obligatorias para áreas verdes, equipamiento y vialidad, a que alude el artículo 70 de la Ley General de Urbanismo y Construcciones, y el artículo 2.2.5., y, en caso de corresponder, aquellas cesiones voluntarias a que alude el inciso final del artículo 2.2.4. de esta Ordenanza.
+
+*[Modificado por D.S. 5 – D.O. 22.05.2026, modifica el literal g) del numeral 5 (vigente desde el 22.06.2026).]*
 
 h) Ubicación del terreno, a escala no inferior 1:5.000, con indicación de las vías y/o  
 espacios públicos existentes en su proximidad y de otros elementos referenciales  
@@ -171,12 +178,16 @@ normas sobre accesibilidad universal que establece el artículo 2.2.8. de esta
 Ordenanza, graficando todas las rutas accesibles, el mobiliario urbano, semáforos si  
 correspondiere, postes de alumbrado público, telecomunicaciones si  
 correspondiese, señalizaciones verticales de tránsito o transporte público, árboles y  
-los estacionamientos para personas con discapacidad determinados en el proyecto,  
-cuando corresponda.3
+los estacionamientos para personas con discapacidad determinados en el proyecto, cuando corresponda.3
+
+8. En caso de corresponder, la autorización de la Municipalidad para la urbanización y cesión de las superficies que excedan aquellas que resulten del artículo 70 de la Ley General de Urbanismo y Construcciones, junto con el artículo 2.2.5. de esta Ordenanza, donde conste el perfil y el área que se autoriza a ceder y las obras que se deben ejecutar.
+
+*[Modificado por D.S. 5 – D.O. 22.05.2026, agrega numeral 8 (vigente desde el 22.06.2026).]*
 
 Las firmas del propietario que se requieren en los puntos 1. y 5. del  
-inciso primero de este artículo, no serán exigibles en el caso previsto en el inciso tercero del  
-artículo 1.2.2.4
+inciso primero de este artículo, no serán exigibles en el caso previsto en el inciso tercero del artículo 1.2.2. de esta Ordenanza.4
+
+*[Modificado por D.S. 5 – D.O. 22.05.2026, agrega en el inciso segundo "de esta Ordenanza" (vigente desde el 22.06.2026).]*
 
 1 Modificado por D.S. 50 – D.O. 04.03.16, intercala literal.  
 2 Modificado por D.S. 75 – D.O. 25.06.01, elimina Nº6, pasando el Nº7 a ser Nº6.  
@@ -194,10 +205,9 @@ MAYO 2025 URB. 1-3
 TÍITULO 3: DE LA URBANIZACIÓN CAPÍTULO 1
 
 El anteproyecto de loteo contemplará los trazados de nuevas vías y  
-sus empalmes con vías existentes, la singularización de lotes y las superficies de uso público,  
-los antejardines y las zonas de protección y de riesgo que puedan afectarlo. En el caso de  
-Loteos D.F.L. Nº 2 con construcción simultánea, se aprobarán, además, las viviendas y sus  
-condiciones urbanísticas, en conformidad al artículo 6.2.5. de esta Ordenanza.1
+sus empalmes con vías existentes, la singularización de lotes, las superficies de cesiones obligatorias y voluntarias destinadas a uso público y equipamiento, los antejardines, las áreas de riesgo, las áreas, zonas, franjas o radios de restricción, y las áreas de protección que puedan afectar al predio del anteproyecto. En el caso de Loteos D.F.L. Nº 2 con construcción simultánea, se aprobarán, además, las viviendas y sus condiciones urbanísticas, en conformidad al artículo 6.2.5. de esta Ordenanza.1
+
+*[Modificado por D.S. 5 – D.O. 22.05.2026, reemplaza frase en el inciso tercero (vigente desde el 22.06.2026).]*
 
 En caso que sobre el anteproyecto sometido a su consideración, el  
 Director de Obras Municipales tuviere observaciones que formular, se estará al procedimiento  
@@ -207,13 +217,13 @@ El anteproyecto aprobado mantendrá su vigencia por el plazo indicado
 en el artículo 1.4.11. de esta Ordenanza para los efectos de obtener el permiso correspondiente.3  
 4
 
-**Artículo 3.1.5. ** El legajo de antecedentes anexo a la solicitud de permiso de loteo y  
-de ejecución de obras de urbanización, estará constituido por los siguientes documentos:
+**Artículo 3.1.5. ** El legajo de antecedentes anexo a la solicitud de permiso de loteo o división de predios afectos a declaratoria de utilidad pública y de la ejecución de sus obras de urbanización, estará constituido por los siguientes documentos:
 
-1. Los antecedentes señalados en el artículo 3.1.4., con excepción de los  
-correspondientes al número 5, o anteproyecto de loteo aprobado.
+1. Los antecedentes señalados en el artículo 3.1.4., con excepción de los correspondientes al número 5. Cuando se trate de una solicitud de permiso de loteo y se hubiese aprobado un anteproyecto de loteo, bastará con presentar la resolución de aprobación mientras se encuentre vigente.
 
-2. Plano de loteo con las características del número 5 del artículo 3.1.4.
+2. Plano de loteo o división afecta con las características del número 5 del artículo 3.1.4.
+
+*[Modificado por D.S. 5 – D.O. 22.05.2026, modifica el enunciado y los numerales 1 y 2 del inciso primero (vigente desde el 22.06.2026).]*
 
 3. Planos de los proyectos de urbanización, debidamente firmados por los  
 profesionales competentes, incluyendo, cuando el proyecto consulte tales  
@@ -246,8 +256,7 @@ URB. 1-4 MAYO 2025
 
 TÍTULO 3: DE LA URBANIZACIÓN CAPÍTULO 1
 
-4. Certificado de factibilidad de dación de servicios de agua potable y alcantarillado,  
-para la densidad propuesta, emitido por la empresa concesionaria de servicios  
+4. Certificado de factibilidad de dación de servicios de agua potable y alcantarillado, cuando se trate de proyecto de loteo, para la densidad propuesta, emitido por la empresa concesionaria de servicios  
 sanitarios correspondiente. De no existir empresa concesionaria de servicios  
 sanitarios en el área se deberá presentar un proyecto de agua potable y  
 alcantarillado, aprobado por la autoridad respectiva. Tratándose de proyectos que  
@@ -260,11 +269,12 @@ concesionaria de servicios sanitarios, se deberá presentar copia de la resoluci
 que aprueba el proyecto de reutilización de aguas grises emitida por la respectiva  
 autoridad sanitaria regional.1
 
-5. Memoria explicativa del loteo.2
+5. Memoria explicativa del loteo o división afecta.2
 
 6. Comprobante de ingreso del Informe de Mitigación de Impacto Vial o, el certificado  
-que acredite que el proyecto no requiere de dicho informe, en ambos casos  
-emitidos por el sistema electrónico.3
+que acredite que el proyecto no requiere de dicho informe, en ambos casos emitidos por el sistema electrónico, cuando se trate de proyectos de loteo.3
+
+*[Modificado por D.S. 5 – D.O. 22.05.2026, modifica los numerales 4, 5 y 6 del inciso primero (vigente desde el 22.06.2026).]*
 
 7. Estudio de impacto urbano aprobado por la respectiva Secretaría Regional  
 Ministerial de Vivienda y Urbanismo, en caso de corresponder, conforme a lo  
@@ -276,14 +286,15 @@ Mitigación de Impacto Vial, será requisito para otorgar el permiso de loteo qu
 resolución que apruebe el Informe de Mitigación de Impacto Vial o, la certificación del silencio  
 positivo de acuerdo al artículo 64 de la ley N° 19.880, según sea el caso. 5
 
-**Artículo 3.1.6. ** Para solicitar al Director de Obras Municipales la aprobación  
-correspondiente en los casos contemplados en los numerales 2 y 3 del artículo 2.2.4. de esta  
-Ordenanza, se deberán presentar los siguientes antecedentes:
+**Artículo 3.1.6. ** Para solicitar al Director de Obras Municipales un permiso para ejecución de obras de urbanización en los casos señalados en el numeral 2 del artículo 2.2.4. y el artículo 2.2.4. Bis, se deberán presentar los siguientes documentos:
 
-1. En el caso señalado en el numeral 2 del artículo 2.2.4., para solicitar el permiso de  
-ejecución de obras de urbanización de los terrenos afectos a utilidad pública, se  
-deberán presentar los planos de los proyectos de las obras de urbanización  
-definidas por el Director de Obras Municipales, de conformidad al inciso segundo
+1. Solicitud firmada por el interesado o el propietario del terreno y el arquitecto proyectista, en la cual se incluirá una declaración jurada de acuerdo con el inciso segundo del artículo 1.2.2. de esta Ordenanza.
+
+2. Fotocopia del Certificado de Informaciones Previas, salvo que en la solicitud se indique su número y fecha, cuando se trata de obras ejecutadas al interior de un predio por parte de su propietario.
+
+3. Autorización de la municipalidad para la ejecución de obras de urbanización voluntarias, cuando se trate de los casos señalados en el artículo 2.2.4. Bis de esta Ordenanza.
+
+4. Plano en que se grafique la situación actual del predio, con sus respectivos roles a una escala adecuada para su comprensión, indicando las medidas de cada uno de los deslindes con los vecinos.
 
 1 Modificado por D.S. 75 – D.O. 25.06.01; por D.S. 10 – D.O. 17.12.20, intercala término y agrega texto (vigente desde el  
 05.05.2025).  
@@ -303,12 +314,25 @@ FEBRERO 2026 URB. 1-5
 
 TITULO 3: DE LA URBANIZACIÓN CAPITULO 1
 
-del artículo 2.2.4. de esta Ordenanza, debidamente firmados por los profesionales  
-competentes.
+5. Plano, a escala adecuada, suscrito por el interesado o propietario y el arquitecto, que contenga:
 
-2. En el caso señalado en el numeral 3 del artículo 2.2.4., para aprobar la división de un  
-predio afecto a utilidad pública, se deberán presentar los documentos que se indican  
-en los artículos 3.1.4. ó 3.1.5. de esta Ordenanza, según corresponda.1
+a) Curvas de nivel cada 1 metro para pendientes promedio de hasta 25%, y cada 5 metros para pendientes superiores. Los planos deberán señalar los cursos naturales y canales de agua, líneas de tendido eléctrico y ductos de otras instalaciones que atraviesen o enfrenten el terreno.
+
+b) Trazados geométricos de las nuevas vías que sitúen sus ejes y establezcan sus anchos, y los empalmes con vías existentes, en que se deberán definir tanto los trazados en planta como los perfiles transversales.
+
+c) Graficación de los terrenos correspondientes a cesiones por urbanización, con sus dimensiones y superficies, y del predio resultante.
+
+d) Áreas de restricción o de riesgos que afecten el terreno y sus respectivas obras de protección cuando el proyecto se emplace en dichas áreas.
+
+e) Ubicación del terreno o del espacio público, a escala no inferior 1:5.000, con indicación de las vías y/o espacios públicos existentes en su proximidad y de otros elementos referenciales relevantes que faciliten su identificación.
+
+6. Memoria explicativa del proyecto de urbanización.
+
+7. Plano de accesibilidad a escala adecuada que dé cuenta del cumplimiento de las normas sobre accesibilidad universal que establece el artículo 2.2.8. de esta Ordenanza.
+
+8. Planos de los proyectos de urbanización, debidamente firmados por los profesionales competentes, incluyendo, cuando el proyecto consulte tales instalaciones, los correspondientes a redes de agua potable y alcantarillado de aguas, servidas y aguas lluvias, redes de electrificación, alumbrado público, gas, pavimentación y sus obras complementarias, plantaciones y obras de ornato, y obras de defensa del terreno, todos ellos con sus respectivas especificaciones técnicas.1
+
+*[Modificado por D.S. 5 – D.O. 22.05.2026, reemplaza el artículo (vigente desde el 22.06.2026).]*
 
 **Artículo 3.1.7. ** Las solicitudes de subdivisión y urbanización del suelo en terrenos  
 ubicados fuera del límite urbano establecido por un Instrumento de Planificación Territorial, a  
@@ -379,22 +403,29 @@ Impacto Vial o, el certificado que acredite que el proyecto no requiere de dicho
 en ambos casos por el sistema electrónico. 2
 
 Los proyectos a que se refiere este artículo deberán conectarse con al  
-menos una vía pública, conforme a lo previsto en el artículo 2.2.4. Bis. de esta Ordenanza.3
+menos una vía pública, conforme a lo previsto en el artículo 2.2.4. Bis A. de esta Ordenanza.3
 
-**Artículo 3.1.8. ** El Director de Obras Municipales concederá el permiso respectivo una  
-vez que haya comprobado que los antecedentes acompañados a la solicitud cumplen con las  
-disposiciones contenidas en el instrumento de planificación territorial que corresponda, con la Ley  
-General de Urbanismo y Construcciones y con la presente Ordenanza, previo pago de los  
-derechos que procedan.
+*[Modificado por D.S. 5 – D.O. 22.05.2026, agrega "A." después de "2.2.4. Bis" en el inciso final (vigente desde el 22.06.2026).]*
 
-Las solicitudes de permisos para las acciones a que se refiere el  
-presente Capítulo, deberán ser resueltas por los Directores de Obras Municipales dentro de un  
+**Artículo 3.1.8. ** El Director de Obras Municipales concederá el permiso si, de la revisión de los antecedentes acompañados a la solicitud, verifica lo siguiente:
+
+a) Que los proyectos cumplen con las normas urbanísticas y las condiciones necesarias para aplicarlas, vigentes a la fecha de presentación de la solicitud.
+
+b) Que se han acompañado aquellos antecedentes exigidos para conceder el permiso o autorización que acreditan el cumplimiento de disposiciones legales y reglamentarias distintas de las indicadas en la letra a) precedente, vigentes a la fecha de presentación de la solicitud.
+
+c) Que se ha dado cumplimiento a lo dispuesto en el artículo 68 de la Ley General de Urbanismo y Construcciones, cuando se trate de solicitudes de loteo, subdivisión, división afecta y urbanizaciones voluntarias señaladas en el numeral 2 del inciso tercero del artículo 2.2.4. Bis.
+
+*[Modificado por D.S. 5 – D.O. 22.05.2026, reemplaza el inciso primero (vigente desde el 22.06.2026).]*
+
+Las solicitudes de permisos a que se refiere el presente Capítulo, deberán ser resueltas por los Directores de Obras Municipales dentro de un  
 plazo de 30 días, contados desde la presentación de la solicitud. Dicho plazo se reducirá a 15 días  
 si a la solicitud se acompaña informe favorable de un revisor independiente. 4
 
-En caso que el Director de Obras Municipales tuviere observaciones  
-respecto a los anteproyectos o proyectos sometidos a su aprobación se estará al procedimiento  
-previsto en el artículo 1.4.9. de esta Ordenanza.5
+*[Modificado por D.S. 5 – D.O. 22.05.2026, elimina en el inciso segundo la expresión "para las acciones" (vigente desde el 22.06.2026).]*
+
+Si el Director de Obras Municipales verifica que no se cumple con lo indicado en la letra a) del inciso primero, en un solo acto y dentro del plazo máximo para pronunciarse que corresponda, deberá poner en conocimiento del solicitante un acta donde señale la totalidad de las observaciones que estime deben ser aclaradas o subsanadas para aprobar la solicitud, e indicará con claridad la o las normas no cumplidas. En el evento de que el solicitante no subsane o aclare las observaciones en el plazo de sesenta días, el Director de Obras Municipales deberá emitir una resolución rechazando la solicitud y devolverá todos los antecedentes al solicitante, debidamente timbrados.5
+
+*[Modificado por D.S. 5 – D.O. 22.05.2026, reemplaza el inciso tercero (vigente desde el 22.06.2026).]*
 
 1 Modificado por D.S. 112 – D.O. 05.01.93; por D.S. 75 – D.O. 25.06.01; por D.S. 57 – D.O. 06.04.23, reemplaza expresión.  
 2 Modificado por D.S. 14 – D.O. 22.02.18, agrega inciso (vigente a partir del 18.11.2021, según D.S. 16 – D.O. 18.11.2020).  
@@ -412,11 +443,9 @@ FEBRERO 2026 URB. 1-7
 
 TITULO 3: DE LA URBANIZACIÓN CAPITULO 1
 
-Si se hubiere aprobado previamente un anteproyecto y el revisor  
-independiente declara en el informe favorable que el proyecto se ajusta íntegramente al  
-anteproyecto, el Director de Obras Municipales omitirá la verificación de los antecedentes y  
-otorgará el permiso sin más trámite, sin perjuicio de lo dispuesto en el inciso cuarto del artículo  
-116 Bis A) de la Ley General de Urbanismo y Construcciones.1
+*[Modificado por D.S. 5 – D.O. 22.05.2026, elimina el inciso cuarto, que decía: "Si se hubiere aprobado previamente un anteproyecto y el revisor independiente declara en el informe favorable que el proyecto se ajusta íntegramente al anteproyecto, el Director de Obras Municipales omitirá la verificación de los antecedentes y otorgará el permiso sin más trámite, sin perjuicio de lo dispuesto en el inciso cuarto del artículo 116 Bis A) de la Ley General de Urbanismo y Construcciones." (vigente desde el 22.06.2026).]*
+
+1
 
 Para la determinación de los derechos municipales se estará al  
 procedimiento indicado en el artículo 5.1.14.. En caso que el proyecto cuente con informe de  
@@ -579,9 +608,11 @@ De la pavimentación y sus obras complementarias.
 
 **Artículo 3.2.5. ** La pavimentación de las vías de tránsito público y sus obras  
 complementarias vinculadas a la urbanización de un terreno, serán de cargo del urbanizador,  
-conforme al artículo 2.2.4. de esta Ordenanza y se ejecutarán según las normas y especificaciones  
+conforme a los artículos 2.2.4. y 2.2.4. Bis de esta Ordenanza y se ejecutarán según las normas y especificaciones  
 técnicas señaladas en este Capítulo, sin perjuicio del cumplimiento de las demás exigencias que  
 sobre la misma materia se deriven de la aplicación de la Ley de Pavimentación Comunal.
+
+*[Modificado por D.S. 5 – D.O. 22.05.2026, reemplaza en el inciso primero "conforme al artículo 2.2.4. de esta Ordenanza" por "conforme a los artículos 2.2.4. y 2.2.4. Bis de esta Ordenanza" (vigente desde el 22.06.2026).]*
 
 Las especificaciones de los pavimentos de las calzadas y veredas los  
 determinará el Servicio Regional de Vivienda y Urbanización (SERVIU) o la Municipalidad de  
@@ -750,10 +781,11 @@ que no contravengan las disposiciones sanitarias vigentes.2
 De las plantaciones y obras de ornato.
 
 **Artículo 3.2.11. ** El urbanizador deberá ejecutar a su costa las plantaciones y obras de  
-ornato correspondientes, como parte de las obras de urbanización señaladas en el artículo 2.2.4.  
-de esta Ordenanza, referentes a mobiliario urbano, iluminación, pavimentos peatonales y  
+ornato correspondientes, como parte de las obras de urbanización señaladas en los artículos 2.2.4. y 2.2.4. Bis de esta Ordenanza, referentes a mobiliario urbano, iluminación, pavimentos peatonales y  
 vegetación adecuada al clima, incluida su correspondiente solución de riego, sin perjuicio de las  
 normas que sobre estas materias puedan contemplar las Ordenanzas Municipales.
+
+*[Modificado por D.S. 5 – D.O. 22.05.2026, reemplaza en el inciso primero "en el artículo 2.2.4. de esta Ordenanza" por "en los artículos 2.2.4. y 2.2.4. Bis de esta Ordenanza" (vigente desde el 22.06.2026).]*
 
 De no existir dichas disposiciones, las características de las áreas  
 verdes serán definidas por el arquitecto autor del proyecto, debiendo contar a lo menos con
@@ -834,6 +866,10 @@ Lo dispuesto en este artículo no será aplicable a las garantías de las
 mitigaciones directas de los proyectos que hayan aprobado un Informe de Mitigación de Impacto  
 Vial, las cuales se regirán por lo dispuesto en el artículo 1.5.4. de esta Ordenanza.2
 
+No procederá el otorgamiento del certificado de urbanización garantizada, de acuerdo con el inciso tercero del artículo 136 de la Ley General de Urbanismo y Construcciones, respecto de las obras de urbanización voluntarias señaladas en el artículo 2.2.4. Bis.
+
+*[Modificado por D.S. 5 – D.O. 22.05.2026, agrega inciso final (vigente desde el 22.06.2026).]*
+
 1 Modificado por D.S. 183 – D.O. 22.03.05, agrega inciso 6º.  
 2 Modificado por D.S. 14 – D.O. 22.02.18, agrega inciso final (vigente a partir del 18.11.2021, según D.S. 16 – D.O. 18.11.2020).
 
@@ -866,8 +902,9 @@ urbanizador deberá presentar los planos aprobados por los Servicios competentes
 siguientes antecedentes, según sea el caso:
 
 1. Solicitud de recepción definitiva total o parcial de las obras de urbanización, firmada  
-por el urbanizador de los terrenos y el arquitecto proyectista del loteo, o demás  
-casos contemplados en el artículo 2.2.4. de esta Ordenanza.1
+por el urbanizador de los terrenos y el arquitecto proyectista del loteo o división afecta, o demás casos contemplados en el numeral 2 del artículo 2.2.4. y en el artículo 2.2.4. Bis de esta Ordenanza.1
+
+*[Modificado por D.S. 5 – D.O. 22.05.2026, reemplaza frase en el numeral 1 del inciso primero (vigente desde el 22.06.2026).]*
 
 2. Certificado de ejecución de la pavimentación y sus obras complementarias, emitido  
 por el Servicio Regional de Vivienda y Urbanización (SERVIU) o por el  
@@ -894,7 +931,7 @@ la modificación de dicho registro cuando proceda, conforme establece el
 Reglamento al que se refiere el artículo 7° quáter de la Ley N°18.168. En estos  
 casos, se adjuntará, además, el Informe favorable del proyectista de  
 telecomunicaciones señalando que las obras respectivas se ejecutaron conforme  
-al proyecto de telecomunicaciones 7. y cumpliendo con las especificaciones  
+al proyecto de telecomunicaciones <!-- corregido el 2026-11-30: la fuente traía aquí un "7." suelto; texto según LeyChile --> y cumpliendo con las especificaciones  
 técnicas establecidas en el Reglamento al que se alude en este numeral. A este
 
 1 Modificado por D.S. 99 - D.O. 06.09.08, reemplaza frase.  
@@ -928,10 +965,9 @@ seguro que garantice su ejecución, en su caso. Cuando se hayan considerado
 etapas con mitigaciones parciales, deberá acreditarse la ejecución de la respectiva  
 etapa o la existencia de la boleta bancaria o póliza de seguro que la garantice.2
 
-A la solicitud de recepción definitiva deberá adjuntarse, además, el  
-plano de loteo definitivo o de la división afecta a utilidad pública, según corresponda, que incluirá  
-todas las modificaciones que se hayan introducido al plano aprobado durante la ejecución de las  
-obras y que incluirá las servidumbres que hayan considerado las obras por recibirse.3
+A la solicitud de recepción definitiva deberá adjuntarse, además, el plano definitivo de loteo o de la división afecta a utilidad pública, de la urbanización del predio afecto a utilidad pública que se acoge al régimen de copropiedad inmobiliaria o de la urbanización voluntaria desvinculada del proceso de división del suelo, según corresponda, que incluirá todas las modificaciones que se hayan introducido al plano aprobado durante la ejecución de las obras y que incluirá las servidumbres que hayan considerado las obras por recibirse.3
+
+*[Modificado por D.S. 5 – D.O. 22.05.2026, reemplaza el inciso segundo (vigente desde el 22.06.2026).]*
 
 En caso de cumplirse los requisitos exigidos se cursará la recepción  
 definitiva solicitada y se levantará un acta firmada por el Director de Obras Municipales, el  
@@ -943,10 +979,11 @@ totales.5
 
 Con todo, en los casos contemplados en el numeral 2 del artículo  
 2.2.4. de esta Ordenanza, cuando el permiso de ejecución de obras de urbanización de los  
-terrenos afectos a utilidad pública, se solicite conjuntamente con el permiso de edificación  
-acogido a las disposiciones de la Ley N° 19.537, la recepción de las obras de urbanización  
+terrenos afectos a utilidad pública, se solicite conjuntamente con el permiso de edificación que se acogerá al régimen de copropiedad inmobiliaria, la recepción de las obras de urbanización  
 deberá ser requerida en forma previa o conjunta con la solicitud de recepción definitiva de las  
 obras de edificación respectivas.6
+
+*[Modificado por D.S. 5 – D.O. 22.05.2026, reemplaza en el inciso quinto "acogido a las disposiciones de la Ley Nº 19.537" por "que se acogerá al régimen de copropiedad inmobiliaria" (vigente desde el 22.06.2026).]*
 
 1 Modificado por D.S. 10 – D.O. 28.11.18, reemplaza numeral  
 2 Modificado por D.S. 14 – D.O. 22.02.18, agrega numeral 9 (vigente a partir del 18.11.2021, según D.S. 16 – D.O. 18.11.2020).  
@@ -992,8 +1029,9 @@ recepción.
 
 **Artículo 3.4.3. ** Se entenderá por recibido un loteo, cuando el Director de Obras  
 Municipales emita el correspondiente certificado de recepción definitiva de las obras de  
-urbanización. Lo anterior será igualmente aplicable a los demás casos contemplados en el  
-artículo 2.2.4. de esta Ordenanza.3
+urbanización. Lo anterior será igualmente aplicable a los demás casos contemplados en el artículo 2.2.4. y en el artículo 2.2.4. Bis de esta Ordenanza.3
+
+*[Modificado por D.S. 5 – D.O. 22.05.2026, agrega "y en el artículo 2.2.4. Bis" en el inciso primero (vigente desde el 22.06.2026).]*
 
 Tratándose de loteos, dicho certificado deberá señalar los deslindes  
 y superficie del predio cedido para equipamiento conforme al artículo 70 de la Ley General de  

@@ -5,7 +5,7 @@ fuente: OGUC
 titulo: Artículo 1.2.13.
 padre: oguc-titulo-1-cap-2
 vigencia: vigente
-version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
+version: OGUC marzo 2026 + D.S. 5/2025 (D.O. 22.05.2026) + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '50'
 modificaciones: []
 resumen: "La publicidad vigente al cierre del negocio, promesa o compraventa se entiende incorporada al contrato (si concurren las tres, la primera); la publicidad es indefinida salvo plazo expreso."

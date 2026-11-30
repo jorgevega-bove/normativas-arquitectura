@@ -5,7 +5,7 @@ fuente: OGUC
 titulo: Artículo 2.6.4.
 padre: oguc-titulo-2-cap-6
 vigencia: vigente
-version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
+version: OGUC marzo 2026 + D.S. 5/2025 (D.O. 22.05.2026) + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: 193-195
 modificaciones:
 - Modificado por D.S. 75 – D.O. 25.06.01, reemplaza expresión.
@@ -16,14 +16,17 @@ modificaciones:
 - Modificado por D.S. 128 – D.O. 02.11.96, reemplaza artículo.
 - Modificado por D.S. 103 – D.O. 11.07.07, reemplaza numeral 3.
 - Modificado por D.S. 68 – D.O. 02.10.2026, sustituye el primer párrafo del literal a) del inciso segundo.
+- Modificado por D.S. 5 – D.O. 22.05.2026, agrega "en el terreno propio" en el párrafo segundo del literal a) del inciso segundo (vigente desde el 22.06.2026).
 - Modificado por D.S. 103 – D.O. 11.07.07; por D.S. 143 - D.O. 18.08.07, reemplaza locución.
+- Modificado por D.S. 5 – D.O. 22.05.2026, reemplaza "plano seccional" por "plano de detalle" en el literal b) del inciso segundo (vigente desde el 22.06.2026).
 - Modificado por D.S. 143 – D.O. 18.08.07, intercala inciso.
 - Modificado por D.S. 103 – D.O. 11.07.07, reemplaza artículo.
 - Modificado por D.S. 10 – D.O. 23.05.09, reemplaza inciso.
+- Modificado por D.S. 5 – D.O. 22.05.2026, reemplaza los incisos tercero y cuarto (vigente desde el 22.06.2026).
 resumen: "Un proyecto es Conjunto Armónico si está en terreno de 2.500 m2 o más, en una manzana completa o fusión predial, o junto a Monumentos Nacionales o inmuebles de conservación histórica; exige vía de 20 m y mejoramiento del espacio público."
 palabras_clave: ["conjunto armónico", "artículos 107 108 109", "2.500 m2", "manzana", "fusión predial", "monumento nacional", "inmueble de conservación histórica", "mejoramiento del espacio público", "incentivo de constructibilidad"]
 relaciones:
-  cita: [lguc-107, lguc-108, lguc-109, oguc-2.6.15, oguc-2.6.16, lguc-63]
+  cita: [lguc-107, lguc-108, lguc-109, oguc-2.6.15, oguc-2.6.16, lguc-63, oguc-3.1.6]
   cita_externa: []
 ---
 
@@ -61,12 +64,18 @@ a) Que el terreno enfrente en al menos 20 metros a una vía existente o proyecta
 
 *[Modificado por D.S. 68 – D.O. 02.10.2026, sustituye el primer párrafo del literal a) del inciso segundo.]*
 
-En el caso que la calzada no se encuentre materializada con las características señaladas, deberá ser ensanchada por el proyecto, hasta encontrarse o empalmarse con una calzada existente de al menos el mismo ancho.
+En el caso que la calzada no se encuentre materializada con las características señaladas, deberá ser ensanchada por el proyecto en el terreno propio, hasta encontrarse o empalmarse con una calzada existente de al menos el mismo ancho.
 
-b) Que se ejecute un proyecto de mejoramiento en el espacio público que enfrenta el terreno, en toda el área comprendida entre la línea oficial y la solera, de acuerdo al diseño y características establecidos en el respectivo plano seccional.
+*[Modificado por D.S. 5 – D.O. 22.05.2026, agrega "en el terreno propio" en el párrafo segundo del literal a) del inciso segundo (vigente desde el 22.06.2026).]*
 
-Sólo se podrán hacer las exigencias a que alude la letra b) del inciso anterior, cuando las Municipalidades hayan establecido las características y el diseño de los proyectos de mejoramiento del espacio público mediante planos seccionales.
+b) Que se ejecute un proyecto de mejoramiento en el espacio público que enfrenta el terreno, en toda el área comprendida entre la línea oficial y la solera, de acuerdo al diseño y características establecidos en el respectivo plano de detalle.
+
+*[Modificado por D.S. 5 – D.O. 22.05.2026, reemplaza "plano seccional" por "plano de detalle" en el literal b) del inciso segundo (vigente desde el 22.06.2026).]*
+
+Solo se podrán hacer las exigencias a que alude la letra b) del inciso anterior, cuando las municipalidades hayan establecido las características y el diseño de los proyectos de mejoramiento del espacio público mediante planos de detalle.
 
 <!-- pág. 195 -->
 
-Las obras que se deban realizar en conformidad al presente artículo deberán ejecutarse o garantizarse y contar con recepción final previa o conjuntamente con las obras de edificación.
+Las obras que se deban realizar en conformidad a los dos incisos anteriores del presente artículo deberán tramitarse en conformidad al artículo 3.1.6. de esta Ordenanza y deberán ejecutarse y contar con recepción final previa o conjuntamente con las obras de edificación.
+
+*[Modificado por D.S. 5 – D.O. 22.05.2026, reemplaza los incisos tercero y cuarto (vigente desde el 22.06.2026).]*

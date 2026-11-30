@@ -5,7 +5,7 @@ fuente: OGUC
 titulo: Artículo 4.11.2.
 padre: oguc-titulo-4-cap-11
 vigencia: vigente
-version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
+version: OGUC marzo 2026 + D.S. 5/2025 (D.O. 22.05.2026) + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '361'
 modificaciones: []
 resumen: "En edificios de estacionamiento, las secciones de centro de reparación automotor o estación de servicio deben estar separadas del resto o rodeadas de muros cortafuego."

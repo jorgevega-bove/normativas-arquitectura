@@ -5,7 +5,7 @@ fuente: OGUC
 titulo: Artículo 4.7.9.
 padre: oguc-titulo-4-cap-7
 vigencia: vigente
-version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
+version: OGUC marzo 2026 + D.S. 5/2025 (D.O. 22.05.2026) + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '342'
 modificaciones: []
 resumen: "La autoridad municipal puede instalar a costa del propietario grifos en la acera de teatros o salas con más de 300 personas, a unos 50 m de la puerta principal."

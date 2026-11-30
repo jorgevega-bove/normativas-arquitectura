@@ -5,7 +5,7 @@ fuente: OGUC
 titulo: Artículo 5.1.27.
 padre: oguc-titulo-5-cap-1
 vigencia: vigente
-version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
+version: OGUC marzo 2026 + D.S. 5/2025 (D.O. 22.05.2026) + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: 416-417
 modificaciones:
 - D.S. 60, (V. y U.), de 2011, D.O. 13.12.2011, “APRUEBA REGLAMENTO QUE FIJA LOS REQUISITOS DE DISEÑO Y CÁLCULO PARA EL HORMIGÓN ARMADO Y DEROGA DECRETO N°118, DE 2010”. Su art. 4° establece toda referencia que se contenga en la OGUC, a la NCh 430, o al diseño y cálculo para hormigón armado, deberá entenderse efectuada a lo dispuesto en el D.S. 60. Su art. 6° deroga el D.S. N°118 (V. y U.), de 2010, a contar del 13.12.2011. El D.S. 60 se aplicará hasta que el INN confeccione la norma técnica correspondiente y ésta sea declarada norma oficial por D.S. del MINVU.

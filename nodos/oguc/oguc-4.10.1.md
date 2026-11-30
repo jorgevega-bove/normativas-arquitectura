@@ -5,7 +5,7 @@ fuente: OGUC
 titulo: Artículo 4.10.1.
 padre: oguc-titulo-4-cap-10
 vigencia: vigente
-version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
+version: OGUC marzo 2026 + D.S. 5/2025 (D.O. 22.05.2026) + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '357'
 modificaciones: []
 resumen: "Los centros comerciales deben cumplir las normas generales y las de este Capítulo, que prevalecen en caso de contradicción, además del Código Sanitario, en especial condiciones de trabajo y alimentos."

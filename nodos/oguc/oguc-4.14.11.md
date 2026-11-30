@@ -5,7 +5,7 @@ fuente: OGUC
 titulo: Artículo 4.14.11.
 padre: oguc-titulo-4-cap-14
 vigencia: vigente
-version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
+version: OGUC marzo 2026 + D.S. 5/2025 (D.O. 22.05.2026) + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '379'
 modificaciones: []
 resumen: "Locales de trabajo con puertas de salida que abran hacia el exterior en número suficiente; industrias de más de dos pisos con escaleras que limiten el recorrido a 40 m."

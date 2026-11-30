@@ -6,7 +6,7 @@ titulo: 'Título 4, Capítulo 1: De las condiciones de habitabilidad'
 padre: oguc-titulo-4
 nombre: DE LAS CONDICIONES DE HABITABILIDAD
 vigencia: vigente
-version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
+version: OGUC marzo 2026 + D.S. 5/2025 (D.O. 22.05.2026) + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: 237-282
 resumen: "Condiciones de habitabilidad: requisitos de diseño, accesibilidad, iluminación, ventilación y dimensiones de las edificaciones (arts. 4.1.1 a 4.1.17)."
 palabras_clave: ["habitabilidad", "accesibilidad universal", "ventilación", "iluminación", "dimensiones mínimas", "altura libre", "vivienda", "discapacidad"]

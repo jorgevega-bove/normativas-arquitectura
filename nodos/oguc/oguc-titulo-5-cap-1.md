@@ -6,7 +6,7 @@ titulo: 'Título 5, Capítulo 1: De los permisos de edificacion y sus trámites'
 padre: oguc-titulo-5
 nombre: DE LOS PERMISOS DE EDIFICACION Y SUS TRÁMITES
 vigencia: vigente
-version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
+version: OGUC marzo 2026 + D.S. 5/2025 (D.O. 22.05.2026) + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: 381-419
 resumen: "Capítulo sobre permisos de edificación y trámites (arts. 5.1.1 a 5.1.28): obras exentas, obra menor, anteproyecto, permiso de obra nueva, cálculo estructural, derechos, modificaciones, paralización y proyectos tipo."
 palabras_clave: ["permiso de edificación", "obra menor", "anteproyecto", "derechos municipales", "modificación de proyecto", "revisor de cálculo", "autoconstrucción", "paralización de obra"]

@@ -5,7 +5,7 @@ fuente: OGUC
 titulo: Disposición transitoria del D.S. 87 – D.O. 09.09.04
 padre: oguc-anexo
 vigencia: vigente
-version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
+version: OGUC marzo 2026 + D.S. 5/2025 (D.O. 22.05.2026) + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '555'
 modificaciones:
 - Modificado por D.S. Nº 8 – D.O. 01.03.05, reemplaza expresión “180 días” por “265 días”.

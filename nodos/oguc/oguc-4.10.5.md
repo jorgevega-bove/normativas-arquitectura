@@ -5,7 +5,7 @@ fuente: OGUC
 titulo: Artículo 4.10.5.
 padre: oguc-titulo-4-cap-10
 vigencia: vigente
-version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
+version: OGUC marzo 2026 + D.S. 5/2025 (D.O. 22.05.2026) + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '358'
 modificaciones: []
 resumen: "En centros comerciales cerrados, el recorrido desde cada local hasta la salida o escalera más cercana no excede 60 m; las salidas llevan al exterior o a un compartimiento conforme al art. 4.3.24."

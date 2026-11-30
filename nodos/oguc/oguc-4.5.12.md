@@ -5,7 +5,7 @@ fuente: OGUC
 titulo: Artículo 4.5.12.
 padre: oguc-titulo-4-cap-5
 vigencia: vigente
-version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
+version: OGUC marzo 2026 + D.S. 5/2025 (D.O. 22.05.2026) + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '334'
 modificaciones: []
 resumen: "Puertas de salida al exterior de locales escolares y hogares: suma de anchos igual a la de circulaciones y escaleras, vano mínimo 1,40 m, abatir hacia fuera. Hogares de hasta 100 alumnos: puerta de escape de 0,90 m."

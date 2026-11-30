@@ -5,7 +5,7 @@ fuente: OGUC
 titulo: Artículo 5.4.6.
 padre: oguc-titulo-5-cap-4
 vigencia: vigente
-version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
+version: OGUC marzo 2026 + D.S. 5/2025 (D.O. 22.05.2026) + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '435'
 modificaciones: []
 resumen: "Cada edificio se construye como cuerpo aislado con muros propios; si la acción sísmica es horizontal no puede formar un solo cuerpo con vecinos, salvo cálculo expreso para vibrar en conjunto."

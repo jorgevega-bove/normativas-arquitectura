@@ -5,7 +5,7 @@ fuente: OGUC
 titulo: Artículo 4.1.5.
 padre: oguc-titulo-4-cap-1
 vigencia: vigente
-version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
+version: OGUC marzo 2026 + D.S. 5/2025 (D.O. 22.05.2026) + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '239'
 modificaciones: []
 resumen: "Clasifica los locales en cuatro grupos según su exigencia acústica (aislados, parcialmente aislados, sin exigencias, ruidosos). Los ruidosos no van en zonas habitacionales ni a menos de 100 m de los del grupo 1."

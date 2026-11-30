@@ -5,7 +5,7 @@ fuente: OGUC
 titulo: Artículo 5.7.12.
 padre: oguc-titulo-5-cap-7
 vigencia: vigente
-version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
+version: OGUC marzo 2026 + D.S. 5/2025 (D.O. 22.05.2026) + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '456'
 modificaciones: []
 resumen: "Cimientos de pilares en terrenos sueltos llevan amarras horizontales de hormigón armado en dos direcciones, capaces de transmitir al menos 10% de la carga vertical del apoyo más cargado."

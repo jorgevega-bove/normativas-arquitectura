@@ -5,9 +5,10 @@ fuente: OGUC
 titulo: Artículo 2.2.5.
 padre: oguc-titulo-2-cap-2
 vigencia: vigente
-version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
+version: OGUC marzo 2026 + D.S. 5/2025 (D.O. 22.05.2026) + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: 144-146
 modificaciones:
+- Modificado por D.S. 5 – D.O. 22.05.2026, agrega frase en el inciso primero (vigente desde el 22.06.2026).
 - Modificado por D.S. 75 – D.O. 25.06.01; por D.S. 259 – D.O. 16.03.04, reemplaza inciso 1º.
 - Modificado por D.S. 259 – D.O. 16.03.04, intercala inciso 2º.
 - Modificado por D.S. 75 – D.O. 25.06.01, reemplaza guarismo.
@@ -17,13 +18,15 @@ modificaciones:
 resumen: "Cesiones gratuitas en loteos: áreas verdes, equipamiento y circulaciones (hasta 30%) según tabla por densidad bruta (4 hab. por vivienda); 20% del área verde a deporte; ancho mínimo 3 m; equipamiento bajo 200 m2 puede ir como área verde."
 palabras_clave: ["cesiones", "loteo", "áreas verdes", "equipamiento", "circulaciones", "densidad bruta", "4 habitantes por vivienda", "multicancha", "200 m2", "tabla de cesión"]
 relaciones:
-  cita: [lguc-70, oguc-1.1.2]
+  cita: [lguc-70, oguc-2.2.4, oguc-1.1.2]
   cita_externa: []
 ---
 
 ## Texto literal
 
-**Artículo 2.2.5.** Para satisfacer las necesidades de áreas verdes, equipamiento, actividades deportivas y recreacionales y circulación, a que se refiere el artículo 70º de la Ley General de Urbanismo y Construcciones, en los loteos se deberá ceder gratuitamente las superficies de terreno que resulten de la aplicación de la siguiente tabla:
+**Artículo 2.2.5.** Para satisfacer las necesidades de áreas verdes, equipamiento, actividades deportivas y recreacionales y circulación, a que se refiere el artículo 70º de la Ley General de Urbanismo y Construcciones, en los loteos se deberá ceder gratuitamente las superficies de terreno que resulten de la aplicación de la siguiente tabla, sin perjuicio de lo señalado en el inciso final del artículo 2.2.4. de esta Ordenanza:
+
+*[Modificado por D.S. 5 – D.O. 22.05.2026, agrega frase en el inciso primero (vigente desde el 22.06.2026).]*
 
 TABLA 1. CALCULO DEL PORCENTAJE A CEDER
 

@@ -5,7 +5,7 @@ fuente: OGUC
 titulo: Artículo 2.1.27.
 padre: oguc-titulo-2-cap-1
 vigencia: vigente
-version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
+version: OGUC marzo 2026 + D.S. 5/2025 (D.O. 22.05.2026) + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '130'
 modificaciones: []
 resumen: "El tipo de uso Equipamiento comprende las construcciones que prestan servicios para complementar las actividades residenciales y productivas, con sus actividades anexas."

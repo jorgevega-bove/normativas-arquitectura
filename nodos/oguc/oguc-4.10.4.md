@@ -5,7 +5,7 @@ fuente: OGUC
 titulo: Artículo 4.10.4.
 padre: oguc-titulo-4-cap-10
 vigencia: vigente
-version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
+version: OGUC marzo 2026 + D.S. 5/2025 (D.O. 22.05.2026) + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '358'
 modificaciones: []
 resumen: "Locales comerciales con recorrido interior mayor a 25 m o más de 100 personas en atención de público requieren dos salidas independientes; la distancia máxima a una salida es 60 m."

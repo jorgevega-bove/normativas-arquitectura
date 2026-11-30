@@ -5,10 +5,11 @@ fuente: OGUC
 titulo: Artículo 5.1.1.
 padre: oguc-titulo-5-cap-1
 vigencia: vigente
-version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
+version: OGUC marzo 2026 + D.S. 5/2025 (D.O. 22.05.2026) + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '381'
 modificaciones:
 - Modificado por D.S. 112 - D.O. 05.01.93; por D.S. 173 - D.O. 12.03.97; por D.S. 75 - D.O.25.06.01; por D.S. 217 - D.O. 20.02.02.
+- 'Modificado por D.S. 10 – D.O. 23.02.2026, agrega frase al final del inciso primero (vigente desde el 25.04.2026). Corregido el 2026-11-30 según el texto del Diario Oficial (CVE 2768519) y LeyChile: la versión MINVU de marzo de 2026 no la incluía.'
 - Modificado por D.S. 10 - D.O. 23.05.09, agrega inciso.
 - Modificado por D.S. 68 – D.O. 02.10.2026, agrega inciso final.
 resumen: "Exige permiso del Director de Obras Municipales para construir, reconstruir, reparar, alterar, ampliar o demoler y para obras menores; fija reglas de regularización anterior a 1959 y de reconstrucción tras catástrofe."
@@ -20,7 +21,9 @@ relaciones:
 
 ## Texto literal
 
-**Artículo 5.1.1.** Para construir, reconstruir, reparar, alterar, ampliar o demoler un edificio, o ejecutar obras menores, se deberá solicitar permiso del Director de Obras Municipales respectivo.
+**Artículo 5.1.1.** Para construir, reconstruir, reparar, alterar, ampliar o demoler un edificio, o ejecutar obras menores, se deberá solicitar permiso del Director de Obras Municipales respectivo. Lo anterior sin perjuicio de las excepciones que señala esta Ordenanza, en los casos en que no se requerirá permiso de la Dirección de Obras Municipales y en aquellos en que se habilitará la ejecución de obras mediante el uso de otras técnicas habilitantes alternativas.
+
+*[Modificado por D.S. 10 – D.O. 23.02.2026, agrega frase al final del inciso primero (vigente desde el 25.04.2026). Corregido el 2026-11-30 según el texto del Diario Oficial (CVE 2768519) y LeyChile: la versión MINVU de marzo de 2026 no la incluía.]*
 
 Tratándose de regularizaciones de edificaciones construidas con anterioridad al 31 de julio de 1959, sólo se exigirá el cumplimiento de las disposiciones de los planes reguladores referidas a áreas de riesgo o protección, declaraciones de utilidad pública y uso de suelo, así como las normas técnicas de habitabilidad, seguridad, estabilidad y de las instalaciones interiores de electricidad y, cuando corresponda, de agua potable, alcantarillado y gas, de conformidad al procedimiento establecido en la letra B. del numeral 2. del artículo 5.1.4. de esta Ordenanza.
 

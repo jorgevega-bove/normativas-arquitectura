@@ -5,7 +5,7 @@ fuente: OGUC
 titulo: Disposición transitoria del D.S. 183 – D.O. 22.03.05
 padre: oguc-anexo
 vigencia: vigente
-version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
+version: OGUC marzo 2026 + D.S. 5/2025 (D.O. 22.05.2026) + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '555'
 modificaciones: []
 resumen: "Transitorio del D.S. 183/2005: la modificación a la letra b) del numeral 4 del art. 4.3.7 rige un año después de publicado el decreto."

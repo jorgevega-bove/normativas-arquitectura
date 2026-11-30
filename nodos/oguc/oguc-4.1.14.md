@@ -5,7 +5,7 @@ fuente: OGUC
 titulo: Artículo 4.1.14.
 padre: oguc-titulo-4-cap-1
 vigencia: vigente
-version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
+version: OGUC marzo 2026 + D.S. 5/2025 (D.O. 22.05.2026) + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '279'
 modificaciones:
 - Modificado por D.S. 75 – D.O. 25.06.01; por D.S. 157 – D.O. 17.10.02; por D.S. 183 – D.O. 22.03.05, reemplaza artículo.

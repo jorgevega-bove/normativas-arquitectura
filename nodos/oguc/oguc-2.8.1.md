@@ -5,7 +5,7 @@ fuente: OGUC
 titulo: Artículo 2.8.1.
 padre: oguc-titulo-2-cap-8
 vigencia: vigente
-version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
+version: OGUC marzo 2026 + D.S. 5/2025 (D.O. 22.05.2026) + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: 209-210
 modificaciones: []
 resumen: "Cada municipio debe elaborar un plan comunal de inversiones en infraestructura de movilidad y espacio público (cartera priorizada y plano), aprobado por el Concejo, publicado en el Diario Oficial y actualizado al menos cada 10 años."

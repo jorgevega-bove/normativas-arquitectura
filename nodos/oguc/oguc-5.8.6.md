@@ -5,7 +5,7 @@ fuente: OGUC
 titulo: Artículo 5.8.6.
 padre: oguc-titulo-5-cap-8
 vigencia: vigente
-version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
+version: OGUC marzo 2026 + D.S. 5/2025 (D.O. 22.05.2026) + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '464'
 modificaciones: []
 resumen: "Antes de demoler un edificio o muro con faroles, placas de calles o soportes de líneas, el constructor avisa a las empresas con 10 días de anticipación e informa a la DOM la fecha del aviso."

@@ -5,7 +5,7 @@ fuente: OGUC
 titulo: Artículo 6.2.6.
 padre: oguc-titulo-6-cap-2
 vigencia: vigente
-version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
+version: OGUC marzo 2026 + D.S. 5/2025 (D.O. 22.05.2026) + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '492'
 modificaciones: []
 resumen: "En sitios remanentes de loteos DFL 2 recibidos, menores al mínimo del IPT, pueden construirse viviendas no económicas cumpliendo las demás normas del IPT, sin perjuicio del art. 19 del DFL 2."

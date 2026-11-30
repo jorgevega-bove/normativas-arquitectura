@@ -5,7 +5,7 @@ fuente: OGUC
 titulo: Artículo 5.8.10.
 padre: oguc-titulo-5-cap-8
 vigencia: vigente
-version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
+version: OGUC marzo 2026 + D.S. 5/2025 (D.O. 22.05.2026) + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: 465-466
 modificaciones: []
 resumen: "La DOM puede exigir cerrar los andamios con entablados o arpilleras, primer piso machihembrado, iluminación artificial, y fijar plazo de retiro de andamios si se paraliza la obra."

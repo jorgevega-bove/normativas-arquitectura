@@ -5,7 +5,7 @@ fuente: OGUC
 titulo: Artículo 5.7.3.
 padre: oguc-titulo-5-cap-7
 vigencia: vigente
-version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
+version: OGUC marzo 2026 + D.S. 5/2025 (D.O. 22.05.2026) + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '453'
 modificaciones: []
 resumen: "Los cimientos descansan en general sobre superficies horizontales; limita la inclinación entre zapatas a distinta profundidad (talud natural, máx. 45 grados) y los escalonamientos de zapatas continuas (0,45 m, pendiente máx. 30 grados)."

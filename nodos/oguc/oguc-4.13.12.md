@@ -5,7 +5,7 @@ fuente: OGUC
 titulo: Artículo 4.13.12
 padre: oguc-titulo-4-cap-13
 vigencia: vigente
-version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
+version: OGUC marzo 2026 + D.S. 5/2025 (D.O. 22.05.2026) + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '375'
 modificaciones: []
 resumen: "Estaciones de intercambio modal en zonas de equipamiento comercio o servicios, resolviendo dentro del predio circulaciones y estacionamientos; no admiten aseo, combustible, mantención ni terminales o depósitos de vehículos."

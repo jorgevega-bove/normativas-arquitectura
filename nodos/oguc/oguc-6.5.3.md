@@ -5,7 +5,7 @@ fuente: OGUC
 titulo: Artículo 6.5.3.
 padre: oguc-titulo-6-cap-5
 vigencia: vigente
-version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
+version: OGUC marzo 2026 + D.S. 5/2025 (D.O. 22.05.2026) + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '507'
 modificaciones: []
 resumen: "Los métodos de cálculo de estructuras son los de las normas del INN o los que fije el MINVU; los métodos especiales exigen control de calidad por laboratorio responsable y constancia en la memoria explicativa."

@@ -5,7 +5,7 @@ fuente: OGUC
 titulo: Artículo 4.8.4.
 padre: oguc-titulo-4-cap-8
 vigencia: vigente
-version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
+version: OGUC marzo 2026 + D.S. 5/2025 (D.O. 22.05.2026) + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '351'
 modificaciones: []
 resumen: "Las piscinas públicas se rigen por el D.S. 327 de Salud de 1977, dictado conforme al Código Sanitario."

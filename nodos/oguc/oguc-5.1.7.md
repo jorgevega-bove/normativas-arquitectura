@@ -5,7 +5,7 @@ fuente: OGUC
 titulo: Artículo 5.1.7.
 padre: oguc-titulo-5-cap-1
 vigencia: vigente
-version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
+version: OGUC marzo 2026 + D.S. 5/2025 (D.O. 22.05.2026) + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: 403-404
 modificaciones:
 - D.O. 10.08.02, rectifica expresión. 23 3 1D8 .O. 10.08.02, rectifica expresión.

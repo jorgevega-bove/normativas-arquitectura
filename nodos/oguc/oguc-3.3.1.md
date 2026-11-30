@@ -5,15 +5,16 @@ fuente: OGUC
 titulo: Artículo 3.3.1.
 padre: oguc-titulo-3-cap-3
 vigencia: vigente
-version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
+version: OGUC marzo 2026 + D.S. 5/2025 (D.O. 22.05.2026) + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '229'
 modificaciones:
 - Modificado por D.S. 183 – D.O. 22.03.05, agrega inciso 6º.
 - Modificado por D.S. 14 – D.O. 22.02.18, agrega inciso final (vigente a partir del 18.11.2021, según D.S. 16 – D.O. 18.11.2020).
+- Modificado por D.S. 5 – D.O. 22.05.2026, agrega inciso final (vigente desde el 22.06.2026).
 resumen: "La DOM puede aceptar garantizar obras de urbanización pendientes, fijando plazo y garantía por el monto total; se puede reemplazar la garantía según avance y pedir nuevo plazo por fuerza mayor. Las garantías del IMIV se rigen por el art. 1.5.4."
 palabras_clave: ["garantía de urbanización", "obras pendientes", "boleta de garantía", "urbanización garantizada", "recepción parcial", "certificado de urbanización", "plazo de ejecución", "fuerza mayor", "loteo DFL 2"]
 relaciones:
-  cita: [lguc-136, lguc-144, oguc-1.5.4]
+  cita: [lguc-136, lguc-144, oguc-1.5.4, oguc-2.2.4-bis]
   cita_externa: []
 ---
 
@@ -32,3 +33,7 @@ En los certificados de urbanización que se extiendan de acuerdo a lo dispuesto 
 En los loteos con construcción simultánea y en los Loteos D.F.L. Nº2, las Direcciones de Obras podrán autorizar que se garantice la ejecución de las obras de urbanización pendientes, siempre que las obras de edificación respectivas hayan sido ejecutadas y las edificaciones puedan habilitarse independientemente.
 
 Lo dispuesto en este artículo no será aplicable a las garantías de las mitigaciones directas de los proyectos que hayan aprobado un Informe de Mitigación de Impacto Vial, las cuales se regirán por lo dispuesto en el artículo 1.5.4. de esta Ordenanza.
+
+No procederá el otorgamiento del certificado de urbanización garantizada, de acuerdo con el inciso tercero del artículo 136 de la Ley General de Urbanismo y Construcciones, respecto de las obras de urbanización voluntarias señaladas en el artículo 2.2.4. Bis.
+
+*[Modificado por D.S. 5 – D.O. 22.05.2026, agrega inciso final (vigente desde el 22.06.2026).]*

@@ -5,7 +5,7 @@ fuente: OGUC
 titulo: Cursa con alcance el D.S. N°9, de 2011, del Ministerio de Vivienda y Urbanismo.
 padre: oguc-anexo
 vigencia: vigente
-version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
+version: OGUC marzo 2026 + D.S. 5/2025 (D.O. 22.05.2026) + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '559'
 modificaciones: []
 resumen: "Toma de razón con alcance del D.S. 9/2011 (densidades y riesgo): Contraloría exige fundar la urgencia que reduce a cinco días el plazo de toma de razón."

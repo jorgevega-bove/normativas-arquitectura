@@ -5,7 +5,7 @@ fuente: OGUC
 titulo: Artículo 4.13.1.
 padre: oguc-titulo-4-cap-13
 vigencia: vigente
-version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
+version: OGUC marzo 2026 + D.S. 5/2025 (D.O. 22.05.2026) + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '367'
 modificaciones: []
 resumen: "Define terminales de locomoción colectiva urbana (terminales y depósitos de vehículos, estaciones de intercambio modal, terminales externos). Sus edificaciones cumplen normas de uso público, habitabilidad y seguridad."

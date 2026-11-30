@@ -5,7 +5,7 @@ fuente: OGUC
 titulo: Disposición transitoria del D.S. 193 – D.O. 13.01.06
 padre: oguc-anexo
 vigencia: vigente
-version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
+version: OGUC marzo 2026 + D.S. 5/2025 (D.O. 22.05.2026) + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '555'
 modificaciones: []
 resumen: "Transitorio del D.S. 193/2006: se entienden derogadas las disposiciones de los planes vigentes sobre niveles, escalas o denominaciones del equipamiento (vecinal, comunal, intercomunal, etc.)."

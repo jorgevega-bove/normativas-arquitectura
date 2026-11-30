@@ -5,7 +5,7 @@ fuente: OGUC
 titulo: Artículo 4.10.6.
 padre: oguc-titulo-4-cap-10
 vigencia: vigente
-version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
+version: OGUC marzo 2026 + D.S. 5/2025 (D.O. 22.05.2026) + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '358'
 modificaciones: []
 resumen: "Vías de evacuación de centros comerciales cerrados: ancho libre mínimo 1,80 m; pasillo con locales a un costado, 2 m; con locales a ambos costados, 4 m."

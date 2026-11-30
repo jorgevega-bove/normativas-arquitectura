@@ -5,7 +5,7 @@ fuente: OGUC
 titulo: Artículo 1.2.9.
 padre: oguc-titulo-1-cap-2
 vigencia: vigente
-version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
+version: OGUC marzo 2026 + D.S. 5/2025 (D.O. 22.05.2026) + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '49'
 modificaciones: []
 resumen: "El constructor u otros profesionales contratados adoptan medidas de gestión y control de calidad, e informan y certifican su cumplimiento al DOM al terminar. Las personas jurídicas responden solidariamente con el constructor."

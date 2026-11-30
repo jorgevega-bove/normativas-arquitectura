@@ -5,7 +5,7 @@ fuente: OGUC
 titulo: Artículo 4.10.10.
 padre: oguc-titulo-4-cap-10
 vigencia: vigente
-version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
+version: OGUC marzo 2026 + D.S. 5/2025 (D.O. 22.05.2026) + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '359'
 modificaciones: []
 resumen: "Centros comerciales cerrados de más de 500 personas: 2 m libres frente a locales, quioscos a 3 m, señales de salida a menos de 30 m, iluminación de emergencia con grupo electrógeno y señalización de prohibición de almacenar."

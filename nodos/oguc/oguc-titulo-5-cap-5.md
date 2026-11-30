@@ -6,7 +6,7 @@ titulo: 'Título 5, Capítulo 5: Materiales de construcción'
 padre: oguc-titulo-5
 nombre: MATERIALES DE CONSTRUCCIÓN
 vigencia: vigente
-version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
+version: OGUC marzo 2026 + D.S. 5/2025 (D.O. 22.05.2026) + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: 437-438
 resumen: "Capítulo sobre materiales de construcción (arts. 5.5.1 a 5.5.7)."
 palabras_clave: ["materiales de construcción", "materiales", "calidad de materiales", "hormigón", "acero", "albañilería", "madera"]

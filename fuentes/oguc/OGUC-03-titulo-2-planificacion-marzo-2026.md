@@ -4,6 +4,8 @@ Parte 3 de 9 · Marzo de 2026 · Páginas PDF 79–212.
 
 > Actualizada el 2026-11-07 con el D.S. N° 68, de 2026 (D.O. 02.10.2026, CVE 2882089), que modifica la OGUC, sobre la versión de marzo de 2026. Cambios en esta parte: arts. 2.1.17, 2.1.22, 2.4.1, 2.6.4, 2.6.5, 2.6.6 (suprimido), 2.6.7, 2.6.9 y 2.6.19. Cada cambio está marcado con una línea *[Modificado por D.S. 68 – D.O. 02.10.2026, …]*. El nombre del archivo conserva «marzo-2026» por la versión base. La versión anterior (sin D.S. 68) está en la carpeta `_respaldo_OGUC_marzo-2026`.
 
+> Actualizada el 2026-11-30 tras cotejar la OGUC con la versión consolidada de LeyChile (idNorma 8201, versión 2026-10-02) y con los decretos publicados en el Diario Oficial. Se aplicó el D.S. N° 5, de 2025 (D.O. 22.05.2026, CVE 2812169; urbanizaciones voluntarias; vigente desde el 22.06.2026), que no estaba en la versión de marzo de 2026: arts. 2.2.1, 2.2.4, 2.2.4 Bis (nuevo, con su epígrafe), 2.2.4 Bis A (antes 2.2.4 Bis), 2.2.5, 2.2.9 y 2.6.4. Además se corrigió el art. 2.1.10 bis según el D.S. 29 – D.O. 14.02.2026 (inciso eliminado que se conservaba; letra h) rotulada k)) y erratas de los arts. 2.1.4 bis, 2.1.10, 2.1.11 y 2.1.13 bis. Cada cambio está marcado con una línea *[Modificado por …]* o *[Corregido el 2026-11-30: …]*, o con un comentario «corregido» en las erratas. Detalle en `fuentes/NOTAS-transcripcion-original.md`.
+
 Fuente: `OGUC-completa-marzo-2026.md`. Las referencias de página corresponden al PDF original.
 
 Las tablas están transcritas a Markdown. Los encabezados de varios niveles se reúnen en cada columna y los valores de celdas combinadas se repiten cuando es necesario para conservar su ámbito. `<br>` representa un salto interno de celda. Las dos fórmulas con texto ilegible en la extracción del PDF se transcribieron desde la imagen y se presentan en notación matemática LaTeX. El diagrama de orientaciones de la página 255 se transcribe mediante sus rótulos y ángulos.
@@ -250,7 +252,7 @@ Ministeriales de Vivienda y Urbanismo deberán actualizar periódicamente los In
 Planificación Territorial, según su ámbito de competencia, en un plazo no mayor a diez años.
 
 Las Secretarías Regionales Ministeriales deberán supervigilar el  
-cumplimiento de dicha normativa, mediante u seguimiento periódico a los instrumentos de  
+cumplimiento de dicha normativa, mediante un <!-- corregido el 2026-11-30: la fuente decía "u"; texto según LeyChile --> seguimiento periódico a los instrumentos de  
 planificación territorial, tanto de nivel comunal como intercomunal, para asegurar su  
 actualización dentro del plazo de diez años señalado.
 
@@ -1465,7 +1467,7 @@ i) Los antecedentes necesarios para dar cumplimiento a la Ley sobre Bases
 Generales del Medio Ambiente.1
 
 j) La descripción de la forma en que se contemplan los criterios de integración e  
-inclusión ocial y urbana conforme a lo dispuesto en el artículo 27 de la Ley  
+inclusión social <!-- corregido el 2026-11-30: la fuente decía "ocial"; texto según el D.S. 29 – D.O. 14.02.2026 y LeyChile --> y urbana conforme a lo dispuesto en el artículo 27 de la Ley  
 General de Urbanismo y Construcciones y lo establecido en esta Ordenanza.2
 
 2. Estudio de Factibilidad, para ampliar o dotar de agua potable y alcantarillado de  
@@ -1581,8 +1583,7 @@ establezcan deberán ser coherentes con aquella infraestructura pública de esca
 intercomunal identificada por el nivel intercomunal conforme con lo dispuesto en el  
 artículo 2.1.7. de esta Ordenanza.1
 
-k) Disposiciones relacionadas con los siguientes aspectos urbanísticos, conforme a  
-la normativa legal vigente:
+h) Disposiciones relacionadas con los siguientes aspectos urbanísticos, conforme a la normativa legal vigente: <!-- corregido el 2026-11-30: la versión MINVU de marzo de 2026 rotulaba esta letra "k)"; el D.S. 29 – D.O. 14.02.2026 (número XIII.2) dispone que el literal que seguía a la f) pase a ser la letra h); LeyChile también dice "h)" -->
 
 - Alturas de cierros hacia el espacio público, y porcentajes de transparencia de  
 los mismos en el caso de las propiedades abandonadas.
@@ -1641,11 +1642,7 @@ interés público o usos de suelo en los proyectos o al cumplimiento de otras co
 induzcan o colaboren en el mejoramiento de los niveles de integración social y sustentabilidad  
 urbana.1
 
-Conforme a lo señalado, los planes reguladores comunales podrán  
-establecer los incentivos con el objeto de fomentar la apertura de espacios privados al uso o  
-tránsito público; la inclusión de medidas que propicien el cuidado del medio ambiente o eficiencia  
-energética. Asimismo, podrán establecer normas que fomenten un determinado uso de suelo,  
-destino y/o sistema de agrupamiento con el objeto de favorecer la cohesión territorial.
+*[Modificado por D.S. 29 – D.O. 14.02.2026, elimina el inciso sexto, pasando los incisos séptimo y octavo a ser sexto y séptimo. Corregido el 2026-11-30 según el texto del Diario Oficial (CVE 2768887, número XIII.4) y LeyChile: la versión MINVU de marzo de 2026 conservaba el inciso eliminado, que decía: "Conforme a lo señalado, los planes reguladores comunales podrán establecer los incentivos con el objeto de fomentar la apertura de espacios privados al uso o tránsito público; la inclusión de medidas que propicien el cuidado del medio ambiente o eficiencia energética. Asimismo, podrán establecer normas que fomenten un determinado uso de suelo, destino y/o sistema de agrupamiento con el objeto de favorecer la cohesión territorial."]*
 
 El cumplimiento de las condiciones anteriores será requisito para la  
 recepción de los proyectos, que utilicen los incentivos en las normas urbanísticas  
@@ -1772,8 +1769,7 @@ En caso que dicho Concejo aprobare modificaciones, deberá cautelar que éstas n
 nuevos gravámenes o afectaciones desconocidas por la comunidad. No podrá, en todo caso,  
 pronunciarse sobre materias o disposiciones no contenidas en el aludido anteproyecto, salvo  
 que el anteproyecto de Plan Regulador Comunal modificado se exponga nuevamente conforme  
-a lo dispuesto en el inciso cuarto de este artículo. aludido proyecto, salvo que el proyecto de  
-Plan Regulador Comunal modificado se exponga nuevamente conforme a lo dispuesto en el
+a lo dispuesto en el inciso cuarto de este artículo. <!-- corregido el 2026-11-30: se quitó la repetición "aludido proyecto, salvo que el proyecto de Plan Regulador Comunal modificado se exponga nuevamente conforme a lo dispuesto en el inciso cuarto de este artículo.", resto de la redacción anterior que la versión MINVU de marzo de 2026 conservaba; texto según LeyChile -->
 
 PLANIF. 1-32 FEBRERO 2026
 
@@ -1785,7 +1781,7 @@ PLANIF. 1-32 FEBRERO 2026
 
 TITULO 2: DE LA PLANIFICACION CAPITULO 1
 
-inciso cuarto de este artículo. Para estos efectos se entenderá que una modificación implica  
+Para estos efectos se entenderá que una modificación implica  
 nuevos gravámenes, cuando por su intermedio se establezcan nuevas circulaciones, plazas y  
 parques, incluidos sus ensanches, conforme al artículo 59 de la Ley General de Urbanismo y  
 Construcciones, o se amplíen o modifiquen las superficies de aquellas consideradas  
@@ -2107,7 +2103,7 @@ c) 500 metros de recorrido peatonal, medidos desde cualquier punto de acceso a
 un Parque o área verde de uso público, de una superficie igual o superior a 5.000  
 metros cuadrados.
 
-La determinación del área podrá considerar aquellos serv1c1os de  
+La determinación del área podrá considerar aquellos servicios <!-- corregido el 2026-11-30: la fuente decía "serv1c1os"; texto según el D.S. 29 – D.O. 14.02.2026 y LeyChile --> de  
 transporte público o ejes estructurantes de movilidad, equipamientos, parques o áreas verdes  
 respecto a los cuales exista una inversión pública con permiso, en ejecución o se encuentre  
 recomendada satisfactoriamente en el Sistema Nacional de Inversiones para la etapa de  
@@ -3316,7 +3312,7 @@ locales, de servicio, colectoras, troncales o expresas.2
 personas y que se podrá ubicar en predios que enfrenten vías locales, de servicio,  
 colectoras, troncales o expresas. Excepcionalmente podrán enfrentar a pasajes,  
 los equipamientos vecinales de clase social según lo dispuesto en el párrafo  
-quinto del numeral l. del artículo 2.3.3. de esta ordenanza.4
+quinto del numeral 1. <!-- corregido el 2026-11-30: la fuente decía "numeral l." (letra ele); texto según LeyChile --> del artículo 2.3.3. de esta ordenanza.4
 
 5
 
@@ -3523,19 +3519,17 @@ TITULO 2: DE LA PLANIFICAICION CAPITULO 2
 
 DE LAS NORMAS DE URBANIZACIÓN Y DE LOS APORTES AL ESPACIO PÚBLICO. 1
 
-**Artículo 2.2.1. ** Se entiende por urbanización la ejecución o ampliación de las obras  
-de infraestructura y ornato señaladas en el artículo 134 de la Ley General de Urbanismo y  
-Construcciones, que se ejecutan en el espacio público existente, al interior de un predio en las  
-vías contempladas en un proyecto de loteo, o en el área del predio que estuviere afecta a utilidad  
-pública por el Instrumento de Planificación Territorial respectivo.
+**Artículo 2.2.1. ** Las obras de urbanización solo se ejecutarán en el área urbana y, excepcionalmente, en el área rural cuando se autorizan conforme al artículo 55 de la Ley General de Urbanismo y Construcciones.
 
-La urbanización comprende dos tipos de gestión:
+La urbanización comprende tres tipos de gestión:
 
-1. La ejecución de obras de urbanización al interior de un predio por parte de su  
-propietario.
+1. La ejecución de obras de urbanización al interior de un predio por parte de su propietario, vinculadas al proceso de división del suelo.
 
-2. La ejecución de obras de urbanización en el espacio público, por parte de los  
-municipios u otros organismos públicos.
+2. La ejecución de obras de urbanización en el espacio público, por parte de los municipios u otros organismos públicos.
+
+3. La ejecución de obras de urbanización voluntarias ejecutadas en el espacio público existente por parte de un interesado o al interior de un predio por parte de su propietario, desvinculadas del proceso de división del suelo.
+
+*[Modificado por D.S. 5 – D.O. 22.05.2026, reemplaza los incisos primero y segundo (vigente desde el 22.06.2026).]*
 
 Los casos en que corresponde la obligación consignada en el número
 
@@ -3558,9 +3552,13 @@ señalada en la letra a) anterior.2
 c) Cuando se trate de ensanches de calles, en las áreas que faltaren hasta  
 completar los anchos indicados en la letra a) anterior.3
 
-En todos los casos señalados en las letras anteriores, la elaboración  
-del proyecto, su aprobación y la ejecución de las obras corresponderán al municipio u organismo  
-público competente.4
+En todos los casos señalados en el inciso anterior, la elaboración del proyecto, su aprobación y la ejecución de las obras corresponderán al municipio u organismo público competente.4
+
+*[Modificado por D.S. 5 – D.O. 22.05.2026, reemplaza "las letras anteriores" por "el inciso anterior" (vigente desde el 22.06.2026).]*
+
+Las obras a las que se refiere el numeral 3. son aquellas consignadas en el artículo 2.2.4. Bis de esta Ordenanza.
+
+*[Modificado por D.S. 5 – D.O. 22.05.2026, agrega inciso final (vigente desde el 22.06.2026).]*
 
 1 Modificado por D.S. 112 – D.O. 05.01.93; por D.S. 14 – D.O. 22.02.18, reemplaza denominación del capítulo.  
 2 Modificado por D.S. 217 – D.O. 20.02.02, sustituye expresión.  
@@ -3606,13 +3604,9 @@ plantaciones y obras de ornato, las instalaciones sanitarias y energéticas, con
 sus obras de alimentación y desagües de aguas servidas y aguas lluvia, y las  
 obras de defensa y de servicio del terreno.3
 
-Asimismo, la aprobación del loteo estará sujeta a las cesiones gratuitas de terreno  
-dispuestas en el artículo 70 del mismo cuerpo legal y en el artículo 2.2.5. de este  
-mismo Capítulo, las que se perfeccionarán al momento de la recepción definitiva  
-de las obras de urbanización. En caso que el proyecto consulte recepciones  
-parciales, el propietario deberá entregar, al menos, las superficies de cesión en  
-forma proporcional a la superficie de terreno que represente cada una de dichas  
-partes.
+Asimismo, la aprobación del loteo estará sujeta a las cesiones gratuitas de terreno dispuestas en el artículo 70 del mismo cuerpo legal, sean obligatorias o voluntarias, las que se perfeccionarán al momento de la recepción definitiva de las obras de urbanización. En caso que el proyecto consulte recepciones parciales, el propietario deberá entregar, al menos, las superficies de cesión en forma proporcional a la superficie de terreno que represente cada una de dichas partes. Las cesiones obligatorias se calcularán de acuerdo con el artículo 2.2.5. de esta Ordenanza.
+
+*[Modificado por D.S. 5 – D.O. 22.05.2026, en el segundo párrafo del numeral 1, reemplaza "y en el artículo 2.2.5. de este mismo Capítulo" por ", sean obligatorias o voluntarias" y agrega frase final (vigente desde el 22.06.2026).]*
 
 1 Modificado por D.S. 75 – D.O. 25.06.01, reemplaza artículo.  
 2 Modificado por D.S. 75 – D.O. 25.06.01; por D.S. 10 – D.O. 17.12.20, reemplaza artículo (vigente desde el 05.05.2025).  
@@ -3634,35 +3628,24 @@ deberá haberse recibido o garantizado previamente las obras de urbanización,
 salvo que se solicite una recepción conjunta, de conformidad a lo establecido en  
 los artículos 3.3.1., 3.4.3. y 5.2.5. de esta Ordenanza.1
 
-2. Cuando se trate de proyectos acogidos a la Ley Nº 19.537, sobre copropiedad  
-inmobiliaria, cuyo predio esté afecto a utilidad pública por el Instrumento de  
-Planificación Territorial.
+2. Cuando se trate de proyectos que se acojan al régimen de copropiedad inmobiliaria, cuyo predio esté afecto a utilidad pública por el Instrumento de Planificación Territorial.
 
-En estos casos, el propietario estará obligado a urbanizar y ceder, únicamente,  
-la superficie del predio afecta a utilidad pública indicada en el citado instrumento.2
+En estos casos, el propietario estará obligado a urbanizar y ceder, únicamente, la superficie del predio afecta a utilidad pública indicada en el citado instrumento, con un máximo del 44% de la superficie de este. Lo anterior es sin perjuicio de lo señalado en el inciso final de este artículo.2
 
-3. Cuando se trate de la subdivisión afecta a declaratoria de utilidad pública por el  
+*[Modificado por D.S. 5 – D.O. 22.05.2026, en el numeral 2, reemplaza "acogidos a la Ley Nº 19.537, sobre copropiedad inmobiliaria" por "que se acojan al régimen de copropiedad inmobiliaria" y agrega frase al segundo párrafo (vigente desde el 22.06.2026).]*
+
+3. Cuando se trate de la división afecta a declaratoria de utilidad pública por el  
 Instrumento de Planificación Territorial y que no contemple aperturas de nuevas  
 vías públicas por iniciativa del propietario; en caso contrario corresponderá a  
 loteo.3
 
-En tal caso, con anterioridad a que el Director de Obras Municipales autorice la  
-enajenación de los sitios resultantes, el propietario deberá urbanizar y ceder,  
-únicamente, la superficie del predio afecta a utilidad pública indicada en el citado  
-instrumento, con un máximo del 30% de la superficie de éste.
+En tal caso, con anterioridad a que el Director de Obras Municipales autorice la enajenación de los sitios resultantes, el propietario deberá urbanizar y ceder la superficie del predio afecta a utilidad pública indicada en el citado instrumento, con un máximo del 30% de la superficie de éste. Lo anterior es sin perjuicio de lo dispuesto en el inciso final de este artículo.
 
-En los casos contemplados en los números 2. y 3. anteriores, para  
-los efectos de exigir la ejecución de obras de urbanización, se deberá observar el siguiente  
-procedimiento:
+*[Modificado por D.S. 5 – D.O. 22.05.2026, en el numeral 3, reemplaza "subdivisión" por "división", elimina ", únicamente," y agrega frase al segundo párrafo (vigente desde el 22.06.2026).]*
 
-a) La Dirección de Obras Municipales deberá incluir en el Certificado de  
-Informaciones Previas el perfil del área afecta a la obligación de urbanizar,  
-previamente definido por el Plan Regulador Comunal o Plano Seccional,  
-señalando además las obras de urbanización correspondientes a dicha área.4
+En todos los casos señalados en este artículo, el propietario podrá voluntariamente urbanizar y ceder superficies que excedan a aquellos porcentajes de urbanización y cesión obligatoria que para cada caso se establece, sujeto siempre a aprobación previa de la municipalidad respectiva. Las urbanizaciones y cesiones sean obligatorias o voluntarias, quedarán sujetas a las mismas exigencias, procedimientos y efectos, y la ejecución de las obras se autorizará en un solo permiso.4 5
 
-b) Cumplido el requisito precedente, la Dirección de Obras Municipales podrá exigir  
-que en el expediente de permiso se incluyan los planos y especificaciones de las  
-obras de urbanización que corresponda ejecutar.5
+*[Modificado por D.S. 5 – D.O. 22.05.2026, reemplaza el inciso segundo y final (vigente desde el 22.06.2026).]*
 
 1 Modificado por D.S. 183 - D.O. 22.03.05, reemplaza párrafo.  
 2 Modificado por D.S. 177 - D.O. 25.01.03, reemplaza inciso 2º del número 2.  
@@ -3680,9 +3663,61 @@ MAYO 2023 PLANIF. 2-9
 
 TITULO 2: DE LA PLANIFICACION CAPITULO 2
 
+Urbanizaciones Voluntarias
+
+**Artículo 2.2.4. ** Bis. La ejecución de obras de urbanización voluntaria desvinculadas del proceso de división del suelo, estará sujeta siempre a aprobación previa de la municipalidad respectiva y a la obtención del permiso de la Dirección de Obras Municipales.
+
+Sin perjuicio de que las urbanizaciones voluntarias señaladas en este artículo no constituyen una carga vinculada al proceso de división del suelo, el interesado o propietario que las ejecute estará sujeto a las obligaciones que se indican en este artículo.
+
+Las urbanizaciones voluntarias desvinculadas del proceso de división del suelo solo estarán permitidas en los siguientes casos:
+
+1. Obras de urbanización en el espacio público existente, las que deberán cumplir los siguientes requisitos:
+
+a) Las obras deberán ajustarse estrictamente a los trazados contemplados en el Instrumento de Planificación Territorial respectivo. En aquellos casos en que las obras se encuentren contempladas en un plan de inversiones en infraestructura de movilidad y espacio público, se deberá observar lo señalado en dichos planes.
+
+b) Cuando se trate de obras destinadas a circulación, la superficie a urbanizar deberá quedar conectada con otra vía existente cuyo ancho de calzada sea igual o superior.
+
+c) Que el interesado presente una garantía, por el plazo de ejecución de obras, que cubra el monto total de las mismas, de acuerdo con el proyecto completo de los trabajos y al presupuesto correspondiente que el interesado entregue a la Dirección de Obras Municipales respectiva para su calificación y aprobación.
+
+2. Obras de urbanización al interior de un predio por parte de su propietario, las que deberán cumplir los siguientes requisitos:
+
+a) En predios que están afectos a declaratoria de utilidad pública:
+
+a.1) Deberán ajustarse estrictamente a los trazados contemplados en el Instrumento de Planificación Territorial respectivo.
+
+a.2) Cuando se trate de urbanizaciones voluntarias destinadas a plazas, parques y áreas verdes públicas, deberán ejecutarse en aquellas superficies de terreno afectas a declaratoria de utilidad pública que el Instrumento de Planificación Territorial haya contemplado para tales fines.
+
+a.3) Las superficies que se urbanizan y ceden no podrán fragmentar el predio en 2 o más partes, en cuyo caso deberá estarse al procedimiento contemplado para las divisiones afectas a que se refiere el numeral 3 del artículo 2.2.4. de la presente Ordenanza.
+
+a.4) Si las obras ejecutadas quedan desvinculadas de la vialidad existente, deberá darse cumplimiento a lo dispuesto en el inciso tercero del artículo 2.2.4. Bis A.
+
+b) En predios que no están afectos a declaratoria de utilidad pública:
+
+b.1) La superficie resultante, una vez descontada el área que se urbaniza y cede, deberá cumplir con la superficie predial mínima establecida en el Instrumento de Planificación Territorial respectivo para el tipo de uso de suelo y la zona donde se emplaza el proyecto.
+
+b.2) Si la cesión de las superficies que se urbanizan fragmenta el predio en 2 o más partes, la Dirección de Obras Municipales sólo podrá otorgar el permiso de urbanización cuando se haya acreditado el perfeccionamiento de la subdivisión del predio.
+
+b.3) Las obras que se ejecuten y cedan no podrán quedar desvinculadas del espacio público existente destinado a vialidad.
+
+b.4) Sólo serán admisibles en las áreas urbanas.
+
+b.5) Cuando las obras se destinen a circulación vehicular, estas podrán tener una distancia entre líneas oficiales máxima de 30 m.
+
+El interesado o propietario deberá contemplar todas aquellas obras de urbanización señaladas en el artículo 134 de la Ley General de Urbanismo y Construcciones que corresponda ejecutar conforme a la naturaleza del proyecto y a las características del espacio público o predio donde se ejecuten.
+
+La ejecución de obras de urbanización voluntaria, en los casos señalados en los números 1 y 2 precedentes, deberá cumplir con los estándares y exigencias contenidas en el Capítulo 3 del Título 2 y del Capítulo 2 del Título 3 de esta Ordenanza.
+
+En los casos señalados en el número 2 precedente, las superficies que se urbanizan deberán cederse gratuitamente, lo que se perfeccionará al momento de la recepción definitiva de las obras de urbanización, cuando se entenderán incorporadas al dominio nacional de uso público.
+
+Las urbanizaciones voluntarias podrán ejecutarse en las superficies que corresponda ceder de acuerdo con el artículo 2.2.5. Bis de esta Ordenanza.
+
+Para efectos de solicitar la autorización previa de la municipalidad, el interesado o el propietario deberá presentar un plano que incluya el perfil del área a urbanizar, la distancia entre líneas oficiales y la superficie que se cederá, según corresponda, y una memoria explicativa, en la que se expongan en detalle los antecedentes que motivan la solicitud, para una adecuada ponderación por parte de la Municipalidad. Cuando se trate de obras destinadas a circulación vehicular al interior de un predio que no está afecto a declaratoria de utilidad pública, se deberá señalar, además, la categoría de la vía que se propone, aplicando los criterios del artículo 2.3.2. en lo relativo a anchos mínimos de sus calzadas pavimentadas y distancia entre líneas oficiales.
+
+*[Modificado por D.S. 5 – D.O. 22.05.2026, agrega el artículo 2.2.4. Bis y su epígrafe; el anterior artículo 2.2.4. Bis, con su epígrafe, pasa a ser 2.2.4. Bis A (vigente desde el 22.06.2026).]*
+
 Estándares mínimos de las obras de urbanización exigibles fuera del terreno propio
 
-**Artículo 2.2.4. ** Bis. Tratándose de proyectos aprobados en el área rural conforme al  
+**Artículo 2.2.4. ** Bis A. Tratándose de proyectos aprobados en el área rural conforme al  
 artículo 55 de la Ley General de Urbanismo y Construcciones desvinculados de la vialidad  
 existente, será obligatorio que éstos se conecten con al menos una vía pública. En estos casos  
 los estándares mínimos de las obras de urbanización de la vía de conexión, dentro y/o fuera del  
@@ -3693,8 +3728,7 @@ Estos proyectos deberán ejecutar las mitigaciones determinadas por
 el respectivo Informe de Mitigación de Impacto Vial, en los casos que proceda, conforme al  
 artículo 1.5.1. de esta Ordenanza.
 
-En los casos a que se refieren los numerales 1, 2 y 3 del artículo  
-2.2.4., cuando se trate de proyectos localizados en el área urbana que estén desvinculados de  
+En los casos a que se refieren los numerales 1, 2 y 3 del artículo 2.2.4. y la letra a) del numeral 2 del artículo 2.2.4. Bis, cuando se trate de proyectos localizados en el área urbana que estén desvinculados de  
 la vialidad existente, los estándares mínimos de obras de urbanización exigibles fuera del  
 terreno propio, serán la ejecución de las obras de pavimentación frente al predio, referidas al  
 pavimento de la acera y el pavimento de la calzada hasta el eje de la calzada con un máximo  
@@ -3702,10 +3736,14 @@ de 7 m, de acuerdo a las características de la pavimentación de la vía en la 
 emplaza. Asimismo, el resto de la vía deberá contar, a lo menos, con pavimento en tierra  
 debidamente estabilizado y compactado, con una solución para la evacuación de aguas lluvia.1
 
+*[Modificado por D.S. 5 – D.O. 22.05.2026, el artículo 2.2.4. Bis pasa a ser 2.2.4. Bis A; agrega en el inciso tercero, después de "del artículo 2.2.4.", la frase "y la letra a) del numeral 2 del artículo 2.2.4. Bis" (vigente desde el 22.06.2026).]*
+
 **Artículo 2.2.5. ** Para satisfacer las necesidades de áreas verdes, equipamiento,  
 actividades deportivas y recreacionales y circulación, a que se refiere el artículo 70º de la Ley  
 General de Urbanismo y Construcciones, en los loteos se deberá ceder gratuitamente las  
-superficies de terreno que resulten de la aplicación de la siguiente tabla:
+superficies de terreno que resulten de la aplicación de la siguiente tabla, sin perjuicio de lo señalado en el inciso final del artículo 2.2.4. de esta Ordenanza:
+
+*[Modificado por D.S. 5 – D.O. 22.05.2026, agrega frase en el inciso primero (vigente desde el 22.06.2026).]*
 
 TABLA 1. CALCULO DEL PORCENTAJE A CEDER
 
@@ -4567,11 +4605,12 @@ cumplimiento a las disposiciones de este artículo, no será exigible al proyect
 de las disposiciones de este artículo referidas al ancho mínimo de la ruta accesible. 2 3
 
 **Artículo 2.2.9. ** Las superficies destinadas a pasajes, calles, avenidas, áreas verdes  
-y espacios públicos en general, consultadas como tales en los proyectos de loteo y demás casos  
-contemplados en el artículo 2.2.4., pasarán a ser parte del Plan Regulador Comunal al cursarse  
+y espacios públicos en general, consultadas como tales en los proyectos de loteo, de división afecta y en los demás casos contemplados en el artículo 2.2.4. y en el numeral 2 del artículo 2.2.4. Bis de esta Ordenanza, pasarán a ser parte del Plan Regulador Comunal al cursarse  
 la recepción definitiva de las obras de urbanización, momento en el cual se entenderá aprobado  
 el plano respectivo para efectos de lo indicado en el artículo 69 de la Ley General de Urbanismo  
 y Construcciones.4
+
+*[Modificado por D.S. 5 – D.O. 22.05.2026, reemplaza en el inciso primero "y demás casos contemplados en el artículo 2.2.4." (vigente desde el 22.06.2026).]*
 
 En las comunas en que subsidiariamente cumplan la función de Plan  
 Regulador Comunal las disposiciones del Plan Regulador Intercomunal o Metropolitano, los  
@@ -4594,13 +4633,14 @@ PLANIF. 2-26 MAYO 2023
 
 TITULO 2: DE LA PLANIFICACION CAPITULO 2
 
-Los originales de los planos de loteo, de subdivisión y los que  
-correspondan a los demás casos contemplados en el artículo 2.2.4. de esta Ordenanza, deberán  
+Los originales de los planos de loteo, de división afecta y los que correspondan a los demás casos contemplados en el artículo 2.2.4. y en el numeral 2 del artículo 2.2.4. Bis de esta Ordenanza, deberán  
 archivarse en la Dirección de Obras Municipales y una copia oficial de los mismos en el  
 Conservador de Bienes Raíces respectivo, enviándose además copias del mismo tenor, cuando  
 no exista Plan Regulador Comunal, al Gobierno Regional, a la División de Desarrollo Urbano  
 del Ministerio de Vivienda y Urbanismo, y a la respectiva Secretaría Regional Ministerial del  
 mismo Ministerio.1
+
+*[Modificado por D.S. 5 – D.O. 22.05.2026, reemplaza en el inciso tercero "subdivisión y los que correspondan a los demás casos contemplados en el artículo 2.2.4." (vigente desde el 22.06.2026).]*
 
 **Artículo 2.2.10. ** Cuando sea necesario subdividir y urbanizar terrenos en el área rural,  
 dotar de equipamiento o habilitar un balneario o campamento turístico, en los términos que  
@@ -6173,16 +6213,18 @@ a) Que el terreno enfrente en al menos 20 metros a una vía existente o proyecta
 *[Modificado por D.S. 68 – D.O. 02.10.2026, sustituye el primer párrafo del literal a) del inciso segundo.]*
 
 En el caso que la calzada no se encuentre materializada con las características  
-señaladas, deberá ser ensanchada por el proyecto, hasta encontrarse o empalmarse  
+señaladas, deberá ser ensanchada por el proyecto en el terreno propio, hasta encontrarse o empalmarse  
 con una calzada existente de al menos el mismo ancho.
+
+*[Modificado por D.S. 5 – D.O. 22.05.2026, agrega "en el terreno propio" en el párrafo segundo del literal a) del inciso segundo (vigente desde el 22.06.2026).]*
 
 b) Que se ejecute un proyecto de mejoramiento en el espacio público que enfrenta el  
 terreno, en toda el área comprendida entre la línea oficial y la solera, de acuerdo al  
-diseño y características establecidos en el respectivo plano seccional.3
+diseño y características establecidos en el respectivo plano de detalle.3
 
-Sólo se podrán hacer las exigencias a que alude la letra b) del inciso  
-anterior, cuando las Municipalidades hayan establecido las características y el diseño de los  
-proyectos de mejoramiento del espacio público mediante planos seccionales.4
+*[Modificado por D.S. 5 – D.O. 22.05.2026, reemplaza "plano seccional" por "plano de detalle" en el literal b) del inciso segundo (vigente desde el 22.06.2026).]*
+
+Solo se podrán hacer las exigencias a que alude la letra b) del inciso anterior, cuando las municipalidades hayan establecido las características y el diseño de los proyectos de mejoramiento del espacio público mediante planos de detalle.4
 
 1 Modificado por D.S. 128 – D.O. 02.11.96, reemplaza artículo.  
 2 Modificado por D.S. 103 – D.O. 11.07.07, reemplaza numeral 3.  
@@ -6199,9 +6241,9 @@ PLANIF. 6-10 ABRIL 2023
 
 TITULO 2: DE LA PLANIFICACION CAPITULO 6
 
-Las obras que se deban realizar en conformidad al presente artículo  
-deberán ejecutarse o garantizarse y contar con recepción final previa o conjuntamente con las  
-obras de edificación.1 2
+Las obras que se deban realizar en conformidad a los dos incisos anteriores del presente artículo deberán tramitarse en conformidad al artículo 3.1.6. de esta Ordenanza y deberán ejecutarse y contar con recepción final previa o conjuntamente con las obras de edificación.1 2
+
+*[Modificado por D.S. 5 – D.O. 22.05.2026, reemplaza los incisos tercero y cuarto (vigente desde el 22.06.2026).]*
 
 **Artículo 2.6.5. ** Los proyectos que cumplan con la condición de dimensión a que se  
 refieren las letras a) o b) del número 1. del artículo 2.6.4., podrán exceder hasta en un 50% el  

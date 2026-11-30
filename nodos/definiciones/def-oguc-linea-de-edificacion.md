@@ -7,7 +7,7 @@ padre: oguc-1.1.2
 termino: Línea de edificación
 definido_en: oguc-1.1.2
 vigencia: vigente
-version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
+version: OGUC marzo 2026 + D.S. 5/2025 (D.O. 22.05.2026) + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '29'
 modificaciones: []
 resumen: "Línea señalada en el IPT desde la cual se puede levantar la edificación en un predio."

@@ -5,7 +5,7 @@ fuente: OGUC
 titulo: Artículo 5.4.7.
 padre: oguc-titulo-5-cap-4
 vigencia: vigente
-version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
+version: OGUC marzo 2026 + D.S. 5/2025 (D.O. 22.05.2026) + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '435'
 modificaciones: []
 resumen: "En albañilería de ladrillo o bloque sin armar, la fatiga de corte máxima es (0,5 + 0,1 sigma) kg/cm2, con sigma la compresión efectiva; en bloques huecos se usa la sección efectiva."

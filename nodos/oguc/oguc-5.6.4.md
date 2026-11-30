@@ -5,7 +5,7 @@ fuente: OGUC
 titulo: Artículo 5.6.4.
 padre: oguc-titulo-5-cap-6
 vigencia: vigente
-version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
+version: OGUC marzo 2026 + D.S. 5/2025 (D.O. 22.05.2026) + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: 441-442
 modificaciones: []
 resumen: "Cadenas de hormigón armado a nivel de suelos y techumbre en albañilería: armaduras mínimas (2,8 a 4,5 cm2), altura de 0,20 o 0,30 m, empalmes de 40 diámetros, separación vertical máx. 5 m; dinteles con apoyo de 0,30 m y 255 kg de cemento por m3."

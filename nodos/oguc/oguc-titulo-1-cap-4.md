@@ -6,7 +6,7 @@ titulo: 'Título 1, Capítulo 4: Disposiciones comunes a los permisos de urbaniz
 padre: oguc-titulo-1
 nombre: DISPOSICIONES COMUNES A LOS PERMISOS DE URBANIZACIÓN Y EDIFICACIÓN.
 vigencia: vigente
-version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
+version: OGUC marzo 2026 + D.S. 5/2025 (D.O. 22.05.2026) + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: 55-68
 modificaciones:
 - Modificado por D.S. 75 – D.O. 25.06.01, agrega nuevo capítulo.

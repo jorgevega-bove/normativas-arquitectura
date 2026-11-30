@@ -5,7 +5,7 @@ fuente: OGUC
 titulo: Artículo 5.4.2.
 padre: oguc-titulo-5-cap-4
 vigencia: vigente
-version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
+version: OGUC marzo 2026 + D.S. 5/2025 (D.O. 22.05.2026) + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: 432-433
 modificaciones: []
 resumen: "Sobrecargas mínimas de cálculo: techos 100 o 30 kg/m2, departamentos 200, oficinas 250, escuelas 300, uso público 400, bibliotecas 600, graderías 700, patios con vehículos 800; barandas 50 o 100 kg/m."

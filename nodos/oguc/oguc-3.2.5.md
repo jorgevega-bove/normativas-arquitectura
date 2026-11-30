@@ -5,9 +5,10 @@ fuente: OGUC
 titulo: Artículo 3.2.5.
 padre: oguc-titulo-3-cap-2
 vigencia: vigente
-version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
+version: OGUC marzo 2026 + D.S. 5/2025 (D.O. 22.05.2026) + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: 224-225
 modificaciones:
+- Modificado por D.S. 5 – D.O. 22.05.2026, reemplaza en el inciso primero "conforme al artículo 2.2.4. de esta Ordenanza" por "conforme a los artículos 2.2.4. y 2.2.4. Bis de esta Ordenanza" (vigente desde el 22.06.2026).
 - Modificado por D.S. 112 – D.O. 05.01.93, reemplaza enunciado inciso 3º.
 - Modificado por D.S. 50 – D.O. 04.03.16, reemplaza y agrega expresiones.
 - Modificado por D.S. 50 – D.O. 04.03.16, agrega frase.
@@ -15,13 +16,15 @@ modificaciones:
 resumen: "La pavimentación de vías y obras complementarias es de cargo del urbanizador; anchos mínimos de calzada (21 a 7 m) y vereda (2 a 1,2 m), calzada de hormigón de 0,12 m o asfalto, veredas con pendiente transversal 2% y soluciones de pavimento."
 palabras_clave: ["pavimentación", "calzada", "vereda", "hormigón 12 cm", "ancho de vereda", "SERVIU", "pavimento de pasajes", "solera", "pendiente transversal 2%", "loteo"]
 relaciones:
-  cita: [oguc-2.2.4, oguc-2.2.8]
+  cita: [oguc-2.2.4, oguc-2.2.4-bis, oguc-2.2.8]
   cita_externa: []
 ---
 
 ## Texto literal
 
-**Artículo 3.2.5.** La pavimentación de las vías de tránsito público y sus obras complementarias vinculadas a la urbanización de un terreno, serán de cargo del urbanizador, conforme al artículo 2.2.4. de esta Ordenanza y se ejecutarán según las normas y especificaciones técnicas señaladas en este Capítulo, sin perjuicio del cumplimiento de las demás exigencias que sobre la misma materia se deriven de la aplicación de la Ley de Pavimentación Comunal.
+**Artículo 3.2.5.** La pavimentación de las vías de tránsito público y sus obras complementarias vinculadas a la urbanización de un terreno, serán de cargo del urbanizador, conforme a los artículos 2.2.4. y 2.2.4. Bis de esta Ordenanza y se ejecutarán según las normas y especificaciones técnicas señaladas en este Capítulo, sin perjuicio del cumplimiento de las demás exigencias que sobre la misma materia se deriven de la aplicación de la Ley de Pavimentación Comunal.
+
+*[Modificado por D.S. 5 – D.O. 22.05.2026, reemplaza en el inciso primero "conforme al artículo 2.2.4. de esta Ordenanza" por "conforme a los artículos 2.2.4. y 2.2.4. Bis de esta Ordenanza" (vigente desde el 22.06.2026).]*
 
 Las especificaciones de los pavimentos de las calzadas y veredas los determinará el Servicio Regional de Vivienda y Urbanización (SERVIU) o la Municipalidad de Santiago en su territorio jurisdiccional.
 

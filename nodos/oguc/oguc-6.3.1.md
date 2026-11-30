@@ -5,7 +5,7 @@ fuente: OGUC
 titulo: Artículo 6.3.1.
 padre: oguc-titulo-6-cap-3
 vigencia: vigente
-version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
+version: OGUC marzo 2026 + D.S. 5/2025 (D.O. 22.05.2026) + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: 499-500
 modificaciones: []
 resumen: "Urbanización mínima de viviendas sociales en área urbana y de expansión: agua potable, alcantarillado, aguas lluvia, pavimentación y electricidad, con soluciones simplificadas (arranques y uniones comunes para 2 viviendas, postes de madera)."

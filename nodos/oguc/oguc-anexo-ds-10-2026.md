@@ -5,7 +5,7 @@ fuente: OGUC
 titulo: Disposición transitoria del D.S. Nº10 - D.O. 23.02.26
 padre: oguc-anexo
 vigencia: vigente
-version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
+version: OGUC marzo 2026 + D.S. 5/2025 (D.O. 22.05.2026) + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: 571-572
 modificaciones: []
 resumen: "Transitorio del D.S. 10/2026: rige a los 60 días de publicado (solo solicitudes posteriores); las declaraciones juradas en zonas de catástrofe rigen desde la publicación. MINVU publica los formularios."

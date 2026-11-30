@@ -5,7 +5,7 @@ fuente: OGUC
 titulo: Artículo 1.6.6.
 padre: oguc-titulo-1-cap-6
 vigencia: vigente
-version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
+version: OGUC marzo 2026 + D.S. 5/2025 (D.O. 22.05.2026) + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: 75-76
 modificaciones: []
 resumen: "Presentada la declaración jurada de inicio, la DOM emite el giro de derechos en 3 días hábiles; pagado, la archiva y emite comprobante, desde lo cual pueden ejecutarse las obras. No hay facilidades de pago."

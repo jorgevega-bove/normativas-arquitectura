@@ -6,7 +6,7 @@ titulo: 'Título 7, Capítulo 4: Otorgamiento de permisos y recepciones de obras
 padre: oguc-titulo-7
 nombre: OTORGAMIENTO DE PERMISOS Y RECEPCIONES DE OBRAS POR LAS SECRETARÍAS REGIONALES MINISTERIALES DE VIVIENDA Y URBANISMO EN ZONAS QUE HUBIESEN SIDO DECRETADAS AFECTADAS POR CATÁSTROFE
 vigencia: vigente
-version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
+version: OGUC marzo 2026 + D.S. 5/2025 (D.O. 22.05.2026) + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: 539-540
 resumen: "Permisos y recepciones de obras otorgados por las SEREMI de Vivienda en zonas de catástrofe (arts. 7.4.1 y 7.4.2)."
 palabras_clave: ["SEREMI", "permisos", "recepciones", "catástrofe", "DOM", "competencia subsidiaria", "silencio"]

@@ -6,7 +6,7 @@ titulo: 'Título 3, Capítulo 2: De la ejecución de las obras'
 padre: oguc-titulo-3
 nombre: DE LA EJECUCIÓN DE LAS OBRAS
 vigencia: vigente
-version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
+version: OGUC marzo 2026 + D.S. 5/2025 (D.O. 22.05.2026) + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: 223-228
 modificaciones:
 - (epígrafe «De las obras de agua potable, aguas servidas y aguas lluvias») Modificado por D.S. 4 – D.O. 07.03.94, reemplaza título anterior.

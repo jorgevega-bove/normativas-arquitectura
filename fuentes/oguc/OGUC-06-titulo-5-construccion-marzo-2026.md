@@ -4,6 +4,8 @@ Parte 6 de 9 · Marzo de 2026 · Páginas PDF 381–484.
 
 > Actualizada el 2026-11-07 con el D.S. N° 68, de 2026 (D.O. 02.10.2026, CVE 2882089), que modifica la OGUC, sobre la versión de marzo de 2026. Cambios en esta parte: art. 5.1.1. Cada cambio está marcado con una línea *[Modificado por D.S. 68 – D.O. 02.10.2026, …]*. El nombre del archivo conserva «marzo-2026» por la versión base. La versión anterior (sin D.S. 68) está en la carpeta `_respaldo_OGUC_marzo-2026`.
 
+> Actualizada el 2026-11-30 tras cotejar la OGUC con la versión consolidada de LeyChile (idNorma 8201, versión 2026-10-02) y con los decretos publicados en el Diario Oficial. Se aplicó el D.S. N° 5, de 2025 (D.O. 22.05.2026, CVE 2812169; urbanizaciones voluntarias; vigente desde el 22.06.2026), que no estaba en la versión de marzo de 2026: art. 5.1.5. Además se corrigieron, según el D.S. 10 – D.O. 23.02.2026 (CVE 2768519), el art. 5.1.1 (frase omitida) y el art. 5.1.4 (párrafo de declaración jurada reubicado del literal B al literal A del numeral 2; las notas al pie de la página PDF 390 se renumeraron). Cada cambio está marcado con una línea *[Modificado por …]* o *[Corregido el 2026-11-30: …]*, o con un comentario «corregido» en las erratas. Detalle en `fuentes/NOTAS-transcripcion-original.md`.
+
 Fuente: `OGUC-completa-marzo-2026.md`. Las referencias de página corresponden al PDF original.
 
 Las tablas están transcritas a Markdown. Los encabezados de varios niveles se reúnen en cada columna y los valores de celdas combinadas se repiten cuando es necesario para conservar su ámbito. `<br>` representa un salto interno de celda. Las dos fórmulas con texto ilegible en la extracción del PDF se transcribieron desde la imagen y se presentan en notación matemática LaTeX. El diagrama de orientaciones de la página 255 se transcribe mediante sus rótulos y ángulos.
@@ -23,8 +25,9 @@ DE LA CONSTRUCCIÓN
 DE LOS PERMISOS DE EDIFICACION Y SUS TRÁMITES
 
 **Artículo 5.1.1. ** Para construir, reconstruir, reparar, alterar, ampliar o demoler un  
-edificio, o ejecutar obras menores, se deberá solicitar permiso del Director de Obras Municipales  
-respectivo.1
+edificio, o ejecutar obras menores, se deberá solicitar permiso del Director de Obras Municipales respectivo. Lo anterior sin perjuicio de las excepciones que señala esta Ordenanza, en los casos en que no se requerirá permiso de la Dirección de Obras Municipales y en aquellos en que se habilitará la ejecución de obras mediante el uso de otras técnicas habilitantes alternativas.1
+
+*[Modificado por D.S. 10 – D.O. 23.02.2026, agrega frase al final del inciso primero (vigente desde el 25.04.2026). Corregido el 2026-11-30 según el texto del Diario Oficial (CVE 2768519) y LeyChile: la versión MINVU de marzo de 2026 no la incluía.]*
 
 Tratándose de regularizaciones de edificaciones construidas con  
 anterioridad al 31 de julio de 1959, sólo se exigirá el cumplimiento de las disposiciones de los  
@@ -464,8 +467,11 @@ urbanísticas señaladas en este numeral.
 
 La recepción definitiva de los permisos de obra menor de vivienda social, se  
 tramitará en conformidad a lo dispuesto en el inciso final del artículo 5.2.6. de esta  
-Ordenanza, no pudiendo formularse otras exigencias que las señaladas en dicha  
-disposición.
+Ordenanza, no pudiendo formularse otras exigencias que las señaladas en dicha disposición.
+
+Las obras que se indican en el presente literal, que no se emplacen en áreas afectas a utilidad pública, áreas de riesgo, áreas, zonas, franjas o radios de restricción, o áreas de protección de recursos de valor natural y patrimonial cultural, deberán ejecutarse previa presentación de una declaración jurada de inicio de obras ante la Dirección de Obras Municipales de acuerdo con el artículo 1.6.3. de esta Ordenanza, junto con los mismos antecedentes que se exigen para solicitar el permiso y previo pago de los derechos municipales señalados en el número 12 del artículo 130 de la Ley General de Urbanismo y Construcciones.
+
+*[Modificado por D.S. 10 – D.O. 23.02.2026, agrega nuevo párrafo final en el literal A del numeral 2 (vigente desde el 25.04.2026). Corregido el 2026-11-30 según el texto del Diario Oficial (CVE 2768519) y LeyChile: la versión MINVU de marzo de 2026 ubicaba este párrafo al final del literal B; se trasladó al final del literal A, como dispone el número 7.2 del decreto, y su nota al pie pasó a esta marca.]*
 
 B. Regularización de edificaciones construidas con anterioridad al 31 de julio de  
 1959.
@@ -539,16 +545,7 @@ FEBRERO 2026 CONST. 1-9
 
 TITULO 5: DE LA CONSTRUCCION CAPITULO 2
 
-Las obras que se indican en el presente literal, que no se emplacen en áreas afectas  
-a utilidad pública, áreas de riesgo, áreas, zonas, franjas o radios de restricción, o  
-áreas de protección de recursos de valor natural y patrimonial cultural, deberán  
-ejecutarse previa presentación de una declaración jurada de inicio de obras ante la  
-Dirección de Obras Municipales de acuerdo con el artículo 1.6.3. de esta Ordenanza,  
-junto con los mismos antecedentes que se exigen para solicitar el permiso y previo  
-pago de los derechos municipales señalados en el número 12 del artículo 130 de la  
-Ley General de Urbanismo y Construcciones.1
-
-3. Permiso de Alteración, Reparación o Reconstrucción.2
+3. Permiso de Alteración, Reparación o Reconstrucción.1
 
 Se otorgará permiso para alterar, reparar o reconstruir un edificio, si la intervención  
 aisladamente considerada cumple con todas las exigencias de la presente  
@@ -567,7 +564,7 @@ inclinados o funiculares, montacargas y escaleras o rampas mecánicas, deberá
 cumplir lo establecido en los artículos 4.1.11. y 5.9.5. de esta Ordenanza, en lo que  
 corresponda, además de las respectivas normas técnicas oficiales vigentes. Junto a  
 la respectiva solicitud de permiso se deberán adjuntar los antecedentes señalados  
-en el numeral 13 del artículo 5.1.6. de esta Ordenanza que sean pertinentes. 3
+en el numeral 13 del artículo 5.1.6. de esta Ordenanza que sean pertinentes. 2
 
 Tratándose de alteraciones consistentes en obras de restauración, rehabilitación o  
 remodelación de edificios ligados a Monumentos Nacionales, inmuebles o zonas de  
@@ -581,9 +578,8 @@ emplazados en áreas de protección de recursos de valor patrimonial cultural, n
 correspondan a inmuebles declarados en una categoría de protección de recursos  
 de valor patrimonial cultural, deberán ejecutarse previa presentación de una
 
-1 Modificado por D.S. 10 - D.O. 23.02.26, agrega nuevo párrafo final. (vigente desde 25.04.2026.)  
-2 Modificado por D.S. 147 - D.O. 07.08.08, modifica numeral.  
-3 Modificado por D.S. 37 - D.O. 21.03.16, Intercala inciso segundo.
+1 Modificado por D.S. 147 - D.O. 07.08.08, modifica numeral.  
+2 Modificado por D.S. 37 - D.O. 21.03.16, Intercala inciso segundo.
 
 CONST. 1-10 FEBRERO 2026
 
@@ -952,8 +948,10 @@ deberá procederse conforme al artículo 1.4.9. de esta Ordenanza.
 
 En los casos que se tratare de un anteproyecto de loteo con  
 construcción simultánea, en un solo expediente se deberán acompañar los antecedentes  
-indicados en el inciso primero de este artículo y los señalados en los números 1, 2, 4., 5. y 6.  
+indicados en el inciso primero de este artículo y los señalados en los números 1, 2, 4., 5., 6., 7. y 8.  
 del artículo 3.1.4. de esta Ordenanza.
+
+*[Modificado por D.S. 5 – D.O. 22.05.2026, reemplaza en el inciso cuarto la expresión "5. y 6." por "5., 6., 7. y 8." (vigente desde el 22.06.2026).]*
 
 Las solicitudes de anteproyectos ubicados fuera de los límites  
 urbanos establecidos en los Instrumentos de Planificación Territorial, deberán dar cumplimiento  
@@ -1854,7 +1852,7 @@ otorgarán los respectivos certificados parciales que correspondan.1
 autoconstrucción aquéllas cuya ejecución se efectúe sin la participación profesional remunerada  
 de un constructor o contratista general y en las cuales haya un aporte directo de trabajo manual de  
 sus propietarios o familiares de éstos u otras personas que se comprometan recíprocamente a  
-prestarles colaboración.
+prestarles colaboración.1
 
 Podrán preparar y vender planos tipos de viviendas y de equipamiento  
 comunitario y supervisar su construcción, las siguientes entidades:
@@ -1877,7 +1875,7 @@ Regional Ministerial de Vivienda y Urbanismo, la cual para ello verificará que 
 empresas cuentan entre sus socios o su personal estable, con profesionales del área  
 de la construcción que puedan supervisar la ejecución de los proyectos. Sin embargo,
 
-31 3 18M odificado por D.S. 173 - D.O. 12.03.97; por D.S. 75 – D.O. 25.06.01, sustituye artículo.
+1 Modificado por D.S. 173 - D.O. 12.03.97; por D.S. 75 – D.O. 25.06.01, sustituye artículo.
 
 FEBRERO 2026 CONST. 1-33
 

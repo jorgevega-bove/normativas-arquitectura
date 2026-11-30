@@ -6,7 +6,7 @@ titulo: 'Título 6, Capítulo 2: De las normas de urbanización'
 padre: oguc-titulo-6
 nombre: DE LAS NORMAS DE URBANIZACIÓN
 vigencia: vigente
-version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
+version: OGUC marzo 2026 + D.S. 5/2025 (D.O. 22.05.2026) + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: 491-498
 modificaciones:
 - Modificado por D.S. 112 – D.O. 05.01.93, reemplaza capítulo del Título 7.

@@ -5,7 +5,7 @@ fuente: OGUC
 titulo: Artículo 4.10.3.
 padre: oguc-titulo-4-cap-10
 vigencia: vigente
-version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
+version: OGUC marzo 2026 + D.S. 5/2025 (D.O. 22.05.2026) + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '357'
 modificaciones: []
 resumen: "Galerías de centros comerciales abiertos de un piso: ancho según vías de evacuación, mínimo 1,8 m si hay más de 100 personas. Ferias y mercados persas son centros abiertos; desde el segundo piso rigen reglas de cerrados."

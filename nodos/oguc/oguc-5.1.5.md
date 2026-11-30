@@ -5,11 +5,12 @@ fuente: OGUC
 titulo: Artículo 5.1.5.
 padre: oguc-titulo-5-cap-1
 vigencia: vigente
-version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
+version: OGUC marzo 2026 + D.S. 5/2025 (D.O. 22.05.2026) + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: 396-397
 modificaciones:
 - Modificado por D.S. 29 – D.O. 14.02.26, agrega en el numeral 1 la frase.
 - Modificado por D.S. 29 – D.O. 14.02.26, agrega frase.
+- Modificado por D.S. 5 – D.O. 22.05.2026, reemplaza en el inciso cuarto la expresión "5. y 6." por "5., 6., 7. y 8." (vigente desde el 22.06.2026).
 - Modificado por D.S. 7 – D.O. 28.09.23, intercala inciso quinto.
 - Modificado por D.S. 112 – D.O. 05.01.93; por D.S. 173 – D.O. 12.03.97; por D.S. 75 – D.O. 25.06.01, reemplaza artículo.
 resumen: "Antecedentes para pedir la aprobación de un anteproyecto de edificación a la DOM: solicitud, CIP, plano de ubicación y emplazamiento y otros; el revisor independiente es siempre voluntario en esta etapa."
@@ -49,7 +50,9 @@ Los niveles y superficies declaradas serán de responsabilidad del profesional c
 
 El pronunciamiento del Director de Obras Municipales deberá recaer sobre las normas urbanísticas aplicables al predio. Si hubieren observaciones que formular, deberá procederse conforme al artículo 1.4.9. de esta Ordenanza.
 
-En los casos que se tratare de un anteproyecto de loteo con construcción simultánea, en un solo expediente se deberán acompañar los antecedentes indicados en el inciso primero de este artículo y los señalados en los números 1, 2, 4., 5. y 6. del artículo 3.1.4. de esta Ordenanza.
+En los casos que se tratare de un anteproyecto de loteo con construcción simultánea, en un solo expediente se deberán acompañar los antecedentes indicados en el inciso primero de este artículo y los señalados en los números 1, 2, 4., 5., 6., 7. y 8. del artículo 3.1.4. de esta Ordenanza.
+
+*[Modificado por D.S. 5 – D.O. 22.05.2026, reemplaza en el inciso cuarto la expresión "5. y 6." por "5., 6., 7. y 8." (vigente desde el 22.06.2026).]*
 
 Las solicitudes de anteproyectos ubicados fuera de los límites urbanos establecidos en los Instrumentos de Planificación Territorial, deberán dar cumplimiento a lo dispuesto en el artículo 55 de la Ley General de Urbanismo y Construcciones, debiendo adjuntar las autorizaciones o informes que correspondan.
 

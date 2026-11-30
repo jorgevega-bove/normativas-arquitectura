@@ -5,7 +5,7 @@ fuente: OGUC
 titulo: Artículo 4.7.13.
 padre: oguc-titulo-4-cap-7
 vigencia: vigente
-version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
+version: OGUC marzo 2026 + D.S. 5/2025 (D.O. 22.05.2026) + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '343'
 modificaciones: []
 resumen: "Prohíbe en salas de espectáculos instalaciones con líquidos inflamables y generadores de gas, electricidad, vapor o agua caliente en recintos de público; se permite calefacción a petróleo con el generador fuera de la sala."

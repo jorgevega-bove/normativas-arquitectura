@@ -5,7 +5,7 @@ fuente: OGUC
 titulo: Disposición transitoria del D.S. Nº33 – D.O. 20.04.02
 padre: oguc-anexo
 vigencia: vigente
-version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
+version: OGUC marzo 2026 + D.S. 5/2025 (D.O. 22.05.2026) + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: 552-553
 modificaciones:
 - Modificado por el número 1. del artículo 2, del D.S. 177 – D.O. 25.01.03.

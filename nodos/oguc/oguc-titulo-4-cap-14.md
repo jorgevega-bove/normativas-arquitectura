@@ -6,7 +6,7 @@ titulo: 'Título 4, Capítulo 14: Establecimientos industriales o de bodegaje'
 padre: oguc-titulo-4
 nombre: ESTABLECIMIENTOS INDUSTRIALES O DE BODEGAJE
 vigencia: vigente
-version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
+version: OGUC marzo 2026 + D.S. 5/2025 (D.O. 22.05.2026) + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: 377-380
 resumen: "Establecimientos industriales o de bodegaje (arts. 4.14.1 a 4.14.16)."
 palabras_clave: ["industrias", "bodegas", "galpones", "bodegaje", "establecimientos industriales", "actividades productivas", "almacenamiento"]

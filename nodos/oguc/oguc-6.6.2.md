@@ -5,7 +5,7 @@ fuente: OGUC
 titulo: Artículo 6.6.2.
 padre: oguc-titulo-6-cap-6
 vigencia: vigente
-version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
+version: OGUC marzo 2026 + D.S. 5/2025 (D.O. 22.05.2026) + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: 510-512
 modificaciones: []
 resumen: "Los polígonos de beneficios para viviendas integradas se definen por cercanía a estaciones de transporte mayor (hasta 700 m), ejes de transporte (hasta 500 m) o sectores con cuatro equipamientos o parques y paraderos a 500 m."

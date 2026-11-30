@@ -5,7 +5,7 @@ fuente: OGUC
 titulo: Artículo 1.5.4.
 padre: oguc-titulo-1-cap-5
 vigencia: vigente
-version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
+version: OGUC marzo 2026 + D.S. 5/2025 (D.O. 22.05.2026) + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '71'
 modificaciones: []
 resumen: "Garantías de mitigaciones directas del IMIV: boleta o póliza con presupuestos aprobados (la DOM puede subir el valor hasta 50%), por 1 año desde la recepción, prorrogable una vez; si no se ejecutan, se cobran. Rige también para aportes en obras."

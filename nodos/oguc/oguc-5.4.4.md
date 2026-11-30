@@ -5,7 +5,7 @@ fuente: OGUC
 titulo: Artículo 5.4.4.
 padre: oguc-titulo-5-cap-4
 vigencia: vigente
-version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
+version: OGUC marzo 2026 + D.S. 5/2025 (D.O. 22.05.2026) + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '434'
 modificaciones: []
 resumen: "Define las superficies sometidas a la acción del viento (planas, circulares, techos sucesivos), dirección horizontal hasta 45 grados de pendiente y remite a las normas oficiales de hormigón armado."

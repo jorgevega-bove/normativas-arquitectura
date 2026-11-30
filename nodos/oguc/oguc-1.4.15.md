@@ -5,7 +5,7 @@ fuente: OGUC
 titulo: Artículo 1.4.15.
 padre: oguc-titulo-1-cap-4
 vigencia: vigente
-version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
+version: OGUC marzo 2026 + D.S. 5/2025 (D.O. 22.05.2026) + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '63'
 modificaciones: []
 resumen: "Toda obra de urbanización o edificación debe ejecutarse con sujeción estricta a los planos, especificaciones y antecedentes aprobados por la DOM."

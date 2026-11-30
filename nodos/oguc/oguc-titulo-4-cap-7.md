@@ -6,7 +6,7 @@ titulo: 'Título 4, Capítulo 7: Teatros y otros locales de reuniones'
 padre: oguc-titulo-4
 nombre: TEATROS Y OTROS LOCALES DE REUNIONES
 vigencia: vigente
-version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
+version: OGUC marzo 2026 + D.S. 5/2025 (D.O. 22.05.2026) + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: 339-348
 resumen: "Teatros y otros locales de reuniones (arts. 4.7.1 a 4.7.25)."
 palabras_clave: ["teatros", "cines", "locales de reunión", "auditorios", "salas de espectáculos", "butacas", "público", "evacuación"]

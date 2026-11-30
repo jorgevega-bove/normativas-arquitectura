@@ -6,7 +6,7 @@ titulo: 'Título 5: De la construcción'
 padre: oguc
 nombre: DE LA CONSTRUCCIÓN
 vigencia: vigente
-version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
+version: OGUC marzo 2026 + D.S. 5/2025 (D.O. 22.05.2026) + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: 381-482
 resumen: "Título 5 de la OGUC sobre construcción: permisos y trámites, inspecciones y recepciones, clasificación, solicitaciones, materiales, elementos no calculados, fundaciones, faenas e instalaciones domiciliarias."
 palabras_clave: ["título 5 OGUC", "construcción", "permiso de edificación", "recepción de obras", "fundaciones", "materiales", "faenas", "instalaciones"]

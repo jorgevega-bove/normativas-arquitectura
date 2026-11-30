@@ -5,7 +5,7 @@ fuente: OGUC
 titulo: Artículo 5.6.9.
 padre: oguc-titulo-5-cap-6
 vigencia: vigente
-version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
+version: OGUC marzo 2026 + D.S. 5/2025 (D.O. 22.05.2026) + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: 445-446
 modificaciones: []
 resumen: "Entramados horizontales de madera: peso propio máximo 50 kgf/m2, viguetas a 0,50 m y cadenetas a 1,40 m, escuadrías mínimas según especie y luz y sobrecarga máxima de 150 kgf/m2 con refuerzos hasta 300."

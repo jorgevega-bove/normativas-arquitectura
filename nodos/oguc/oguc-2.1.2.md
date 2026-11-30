@@ -5,7 +5,7 @@ fuente: OGUC
 titulo: Artículo 2.1.2.
 padre: oguc-titulo-2-cap-1
 vigencia: vigente
-version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
+version: OGUC marzo 2026 + D.S. 5/2025 (D.O. 22.05.2026) + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: 79-80
 modificaciones:
 - Modificado por D.S. 89 – D.O. 29.07.98; por D.S. 57 – D.O. 06.04.23; por D.S. 4 – D.O 06.02.26, reemplaza inciso final.

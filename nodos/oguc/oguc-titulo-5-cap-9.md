@@ -6,7 +6,7 @@ titulo: 'Título 5, Capítulo 9: Instalaciones y pavimentación de calzadas de i
 padre: oguc-titulo-5
 nombre: INSTALACIONES Y PAVIMENTACIÓN DE CALZADAS DE INTERIORES
 vigencia: vigente
-version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
+version: OGUC marzo 2026 + D.S. 5/2025 (D.O. 22.05.2026) + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: 469-482
 modificaciones:
 - (epígrafe «Instalaciones domiciliarias de agua potable, alcantarillado de aguas servidas e instalaciones de aguas grises») Modificado por D.S. 10 – D.O. 17.12.20, reemplaza epígrafe (vigente desde el 05.05.2025).

@@ -6,7 +6,7 @@ titulo: 'Título 5, Capítulo 7: Fundaciones'
 padre: oguc-titulo-5
 nombre: FUNDACIONES
 vigencia: vigente
-version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
+version: OGUC marzo 2026 + D.S. 5/2025 (D.O. 22.05.2026) + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: 453-459
 resumen: "Capítulo sobre fundaciones (arts. 5.7.1 a 5.7.22)."
 palabras_clave: ["fundaciones", "cimientos", "mecánica de suelos", "excavaciones", "zapatas", "terreno de fundación", "sobrecimiento"]

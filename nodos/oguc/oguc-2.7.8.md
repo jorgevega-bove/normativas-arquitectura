@@ -5,7 +5,7 @@ fuente: OGUC
 titulo: Artículo 2.7.8.
 padre: oguc-titulo-2-cap-7
 vigencia: vigente
-version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
+version: OGUC marzo 2026 + D.S. 5/2025 (D.O. 22.05.2026) + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '204'
 modificaciones:
 - Modificado por D.S. 75 – D.O. 25.06.01; por D.S. 217 – D.O. 20.02.02; por D.S. 177 – D.O. 25.01.03, reemplaza artículo.

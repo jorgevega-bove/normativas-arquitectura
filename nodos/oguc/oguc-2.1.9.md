@@ -5,7 +5,7 @@ fuente: OGUC
 titulo: Artículo 2.1.9.
 padre: oguc-titulo-2-cap-1
 vigencia: vigente
-version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
+version: OGUC marzo 2026 + D.S. 5/2025 (D.O. 22.05.2026) + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: 100-101
 modificaciones: []
 resumen: "La Seremi Minvu elabora el plan intercomunal o metropolitano: imagen objetivo, consulta pública, municipios opinan en 30 días (silencio es aprobación) y aprueba el Gobierno Regional; sus disposiciones se incorporan a los planes comunales."

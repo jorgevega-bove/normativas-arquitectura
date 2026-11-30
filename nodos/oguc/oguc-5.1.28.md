@@ -5,7 +5,7 @@ fuente: OGUC
 titulo: Artículo 5.1.28.
 padre: oguc-titulo-5-cap-1
 vigencia: vigente
-version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
+version: OGUC marzo 2026 + D.S. 5/2025 (D.O. 22.05.2026) + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: 417-419
 modificaciones:
 - Modificado por D.S. 28 – D.O. 23.01.26, agrega nuevo artículo 5.1.28.

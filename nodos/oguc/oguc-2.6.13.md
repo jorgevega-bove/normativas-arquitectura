@@ -5,7 +5,7 @@ fuente: OGUC
 titulo: Artículo 2.6.13.
 padre: oguc-titulo-2-cap-6
 vigencia: vigente
-version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
+version: OGUC marzo 2026 + D.S. 5/2025 (D.O. 22.05.2026) + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: 197-198
 modificaciones:
 - Modificado por D.S. 94 - D.O. 18.06.08, reemplaza expresiones en cuadro; por D.S. 57 – D.O. 06.04.23, reemplaza tabla.

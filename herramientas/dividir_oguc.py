@@ -30,7 +30,7 @@ RAIZ = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 FUENTES = os.path.join(RAIZ, 'fuentes', 'oguc')
 SALIDA_OGUC = os.path.join(RAIZ, 'nodos', 'oguc')
 SALIDA_DEF = os.path.join(RAIZ, 'nodos', 'definiciones')
-VERSION = 'OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)'
+VERSION = 'OGUC marzo 2026 + D.S. 5/2025 (D.O. 22.05.2026) + D.S. 68 (D.O. 02.10.2026)'
 
 # --------------------------------------------------------------------------
 # Expresiones regulares de limpieza de página

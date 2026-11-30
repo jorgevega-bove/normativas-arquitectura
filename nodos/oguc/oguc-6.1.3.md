@@ -5,7 +5,7 @@ fuente: OGUC
 titulo: Artículo 6.1.3.
 padre: oguc-titulo-6-cap-1
 vigencia: vigente
-version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
+version: OGUC marzo 2026 + D.S. 5/2025 (D.O. 22.05.2026) + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '486'
 modificaciones: []
 resumen: "La infraestructura sanitaria, por formar parte de un proyecto de vivienda social, se rige por el DFL 2 de 1959 y las normas del título 6 sobre viviendas sociales."

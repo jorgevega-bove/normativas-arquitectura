@@ -5,7 +5,7 @@ fuente: OGUC
 titulo: Artículo 5.7.10.
 padre: oguc-titulo-5-cap-7
 vigencia: vigente
-version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
+version: OGUC marzo 2026 + D.S. 5/2025 (D.O. 22.05.2026) + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '455'
 modificaciones: []
 resumen: "Presiones admisibles de terreno para cimientos continuos según su naturaleza (roca 20 a 25 kg/cm2, arena fina 0,5 a 1, fango 0), con rebaja de 20% en apoyos aislados y alza de 20% con viento y sismo."

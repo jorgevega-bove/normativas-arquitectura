@@ -5,7 +5,7 @@ fuente: OGUC
 titulo: Artículo 3.2.4.
 padre: oguc-titulo-3-cap-2
 vigencia: vigente
-version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
+version: OGUC marzo 2026 + D.S. 5/2025 (D.O. 22.05.2026) + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '224'
 modificaciones: []
 resumen: "Las redes de telecomunicaciones de una urbanización, si se consultan, son de cargo del urbanizador y siguen las normas aprobadas por Transportes y Telecomunicaciones a proposición de Subtel."

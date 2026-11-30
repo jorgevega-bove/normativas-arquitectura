@@ -5,7 +5,7 @@ fuente: OGUC
 titulo: Disposición transitoria del D.S. Nº68 - D.O. 02.10.26
 padre: oguc-anexo
 vigencia: vigente
-version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
+version: OGUC marzo 2026 + D.S. 5/2025 (D.O. 22.05.2026) + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '572'
 modificaciones:
 - 'Agregado por D.S. 68 – D.O. 02.10.2026: disposición transitoria del decreto (no se incorpora al texto de la OGUC); texto tomado del Diario Oficial N° 44.564-B, CVE 2882089.'

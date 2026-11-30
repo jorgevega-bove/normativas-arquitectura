@@ -5,7 +5,7 @@ fuente: OGUC
 titulo: Artículo 6.2.1.
 padre: oguc-titulo-6-cap-2
 vigencia: vigente
-version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
+version: OGUC marzo 2026 + D.S. 5/2025 (D.O. 22.05.2026) + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '491'
 modificaciones: []
 resumen: "Los proyectos del título 6 cumplen las cesiones del art. 2.2.5, salvo predios con una vivienda que se densifican con otra y viviendas en Zonas de Remodelación o de Construcción Obligatoria."

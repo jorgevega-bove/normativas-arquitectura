@@ -7,7 +7,7 @@ padre: oguc-1.1.2
 termino: Edificaciones con destinos complementarios al área verde
 definido_en: oguc-1.1.2
 vigencia: vigente
-version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
+version: OGUC marzo 2026 + D.S. 5/2025 (D.O. 22.05.2026) + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '25'
 modificaciones:
 - Modificado por D.S. 10 – D.O. 23.05.09, agrega definición; por D.S. 10 – D.O. 23.02.26. reemplaza definición. (vigente desde 25.04.26.)

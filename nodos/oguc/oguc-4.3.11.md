@@ -5,7 +5,7 @@ fuente: OGUC
 titulo: Artículo 4.3.11.
 padre: oguc-titulo-4-cap-3
 vigencia: vigente
-version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
+version: OGUC marzo 2026 + D.S. 5/2025 (D.O. 22.05.2026) + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '308'
 modificaciones: []
 resumen: "Edificios de 16 o más pisos requieren red eléctrica sin tensión para uso exclusivo de Bomberos, con nicho en fachada del piso de acceso, salida a menos de 40 m en cada piso y canalizaciones F-120."

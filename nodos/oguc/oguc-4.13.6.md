@@ -5,7 +5,7 @@ fuente: OGUC
 titulo: Artículo 4.13.6.
 padre: oguc-titulo-4-cap-13
 vigencia: vigente
-version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
+version: OGUC marzo 2026 + D.S. 5/2025 (D.O. 22.05.2026) + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: 368-369
 modificaciones: []
 resumen: "Clasifica terminales y depósitos de vehículos en categorías según superficie de terreno neto: automóviles A1 a A6 (150 m2 a más de 1.000 m2) y buses B1 a B7 (hasta 600 m2 a más de 20.000 m2)."

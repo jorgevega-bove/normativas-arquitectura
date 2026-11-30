@@ -5,7 +5,7 @@ fuente: OGUC
 titulo: Artículo 5.7.4.
 padre: oguc-titulo-5-cap-7
 vigencia: vigente
-version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
+version: OGUC marzo 2026 + D.S. 5/2025 (D.O. 22.05.2026) + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '453'
 modificaciones: []
 resumen: "Los cimientos se proyectan para que los asentamientos sean lo más uniformes posible; en terreno compresible o de distinta compresibilidad se consideran sus efectos en fundación y estructura."

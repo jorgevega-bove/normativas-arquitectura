@@ -5,7 +5,7 @@ fuente: OGUC
 titulo: Artículo 5.4.3.
 padre: oguc-titulo-5-cap-4
 vigencia: vigente
-version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
+version: OGUC marzo 2026 + D.S. 5/2025 (D.O. 22.05.2026) + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: 433-434
 modificaciones: []
 resumen: "Las sobrecargas del art. 5.4.2 rigen solo para uso normal; cargas especiales se suman y la DOM define las de maquinaria pesada. En edificios de vivienda u oficina se reducen 10 a 30% desde 4 pisos."

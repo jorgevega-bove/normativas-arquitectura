@@ -5,7 +5,7 @@ fuente: OGUC
 titulo: Artículo 5.7.6.
 padre: oguc-titulo-5-cap-7
 vigencia: vigente
-version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
+version: OGUC marzo 2026 + D.S. 5/2025 (D.O. 22.05.2026) + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '454'
 modificaciones: []
 resumen: "Ningún cimiento es más delgado que el muro que soporta; espesor mínimo de 0,20 m en hormigón y 0,30 m en albañilería."

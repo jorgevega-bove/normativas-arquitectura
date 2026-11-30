@@ -5,7 +5,7 @@ fuente: OGUC
 titulo: Artículo 5.7.7.
 padre: oguc-titulo-5-cap-7
 vigencia: vigente
-version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
+version: OGUC marzo 2026 + D.S. 5/2025 (D.O. 22.05.2026) + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '454'
 modificaciones: []
 resumen: "Las zarpas de cimientos de hormigón sin armar o de mampostería no pueden tener un ancho mayor que la mitad de su altura."

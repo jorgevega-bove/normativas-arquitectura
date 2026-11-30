@@ -5,7 +5,7 @@ fuente: OGUC
 titulo: Artículo 5.3.1.
 padre: oguc-titulo-5-cap-3
 vigencia: vigente
-version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
+version: OGUC marzo 2026 + D.S. 5/2025 (D.O. 22.05.2026) + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '429'
 modificaciones:
 - Modificado por D.S. 14 – D.O. 30.03.94; por D.S. 29 – D.O. 30.04.96; por D.S. 75 – D.O. 25.06.01, reemplaza artículo.

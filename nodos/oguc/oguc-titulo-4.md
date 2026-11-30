@@ -6,7 +6,7 @@ titulo: 'Título 4: De la arquitectura'
 padre: oguc
 nombre: DE LA ARQUITECTURA
 vigencia: vigente
-version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
+version: OGUC marzo 2026 + D.S. 5/2025 (D.O. 22.05.2026) + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: 237-380
 resumen: "Arquitectura: habitabilidad, seguridad, incendio y requisitos por tipo de edificio (hospitales, escuelas, culto y otros) en 14 capítulos."
 palabras_clave: ["arquitectura", "habitabilidad", "seguridad", "incendio", "edificios especiales", "condiciones de diseño", "normas de diseño"]

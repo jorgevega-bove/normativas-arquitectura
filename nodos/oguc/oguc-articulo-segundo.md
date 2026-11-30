@@ -5,7 +5,7 @@ fuente: OGUC
 titulo: Artículo segundo (D.S. N° 47, de 1992)
 padre: oguc
 vigencia: vigente
-version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
+version: OGUC marzo 2026 + D.S. 5/2025 (D.O. 22.05.2026) + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '543'
 modificaciones: []
 resumen: "Deroga el D.F.L. 345 de 1931, el D.S. 884 (MOP) de 1949 y el D.S. 168 de 1984 (Reglamento de Viviendas Económicas), reemplazados por la nueva Ordenanza."

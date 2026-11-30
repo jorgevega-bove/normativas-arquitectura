@@ -5,7 +5,7 @@ fuente: OGUC
 titulo: Artículo 4.7.2.
 padre: oguc-titulo-4-cap-7
 vigencia: vigente
-version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
+version: OGUC marzo 2026 + D.S. 5/2025 (D.O. 22.05.2026) + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: 339-340
 modificaciones: []
 resumen: "Los patios o espacios libres laterales de teatros pueden tener ancho constante o creciente hacia la calle, con piso en un solo plano y rejas que se puedan mantener abiertas durante las funciones."

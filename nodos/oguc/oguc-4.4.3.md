@@ -5,7 +5,7 @@ fuente: OGUC
 titulo: Artículo 4.4.3.
 padre: oguc-titulo-4-cap-4
 vigencia: vigente
-version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
+version: OGUC marzo 2026 + D.S. 5/2025 (D.O. 22.05.2026) + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: 318-319
 modificaciones: []
 resumen: "Hospedaje de enfermos: 8 m2 por enfermo en sala común y 12 m2 en pieza individual, orientación NE-SW, 2 horas de sol, un baño por cada 5 enfermos, calefacción a 16 °C, sala mortuoria, aislamiento infeccioso y accesos separados."

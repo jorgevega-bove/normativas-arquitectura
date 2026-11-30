@@ -5,7 +5,7 @@ fuente: OGUC
 titulo: Artículo 2.1.34.
 padre: oguc-titulo-2-cap-1
 vigencia: vigente
-version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
+version: OGUC marzo 2026 + D.S. 5/2025 (D.O. 22.05.2026) + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '136'
 modificaciones: []
 resumen: "El PRC y los Planes Seccionales determinan la ubicación y clase de equipamiento en cada caso, conforme a este Capítulo."

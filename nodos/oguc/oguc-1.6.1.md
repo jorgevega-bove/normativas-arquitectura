@@ -5,7 +5,7 @@ fuente: OGUC
 titulo: Artículo 1.6.1.
 padre: oguc-titulo-1-cap-6
 vigencia: vigente
-version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
+version: OGUC marzo 2026 + D.S. 5/2025 (D.O. 22.05.2026) + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '73'
 modificaciones: []
 resumen: "Las técnicas habilitantes alternativas permiten ejecutar ciertas obras sin permiso previo de la DOM, por ejemplo con declaración jurada archivada, sin eximir de cumplir las demás normas aplicables."

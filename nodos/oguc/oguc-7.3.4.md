@@ -5,7 +5,7 @@ fuente: OGUC
 titulo: Artículo 7.3.4.
 padre: oguc-titulo-7-cap-3
 vigencia: vigente
-version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
+version: OGUC marzo 2026 + D.S. 5/2025 (D.O. 22.05.2026) + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: 537-538
 modificaciones: []
 resumen: "Ningún edificio se habita sin recepción definitiva; en catástrofe la DOM puede autorizar excepcionalmente habitar viviendas de interés público de planes de reconstrucción, previa inspección y acta, sin contravenciones."

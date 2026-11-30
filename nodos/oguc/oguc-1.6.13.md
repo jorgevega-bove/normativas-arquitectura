@@ -5,7 +5,7 @@ fuente: OGUC
 titulo: Artículo 1.6.13.
 padre: oguc-titulo-1-cap-6
 vigencia: vigente
-version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
+version: OGUC marzo 2026 + D.S. 5/2025 (D.O. 22.05.2026) + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '78'
 modificaciones: []
 resumen: "Con la declaración de término se presentan: antecedentes de recepción de obra menor, pago de aportes (art. 179 LGUC), ejecución de mitigaciones del IMIV y nómina de profesionales con posible responsabilidad."

@@ -5,7 +5,7 @@ fuente: OGUC
 titulo: Artículo 7.5.2.
 padre: oguc-titulo-7-cap-5
 vigencia: vigente
-version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
+version: OGUC marzo 2026 + D.S. 5/2025 (D.O. 22.05.2026) + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '541'
 modificaciones: []
 resumen: "Proyecto de interés público es el que considera viviendas de interés público o bienes públicos urbanos relevantes, según el art. 27 de la LGUC."

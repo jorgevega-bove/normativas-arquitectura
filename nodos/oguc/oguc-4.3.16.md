@@ -5,7 +5,7 @@ fuente: OGUC
 titulo: Artículo 4.3.16.
 padre: oguc-titulo-4-cap-3
 vigencia: vigente
-version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
+version: OGUC marzo 2026 + D.S. 5/2025 (D.O. 22.05.2026) + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '310'
 modificaciones: []
 resumen: "Hogares de panaderías, fundiciones y similares a 1 m o más de muros medianeros; el caño de la chimenea separado 0,15 m del muro y relleno con material refractario."

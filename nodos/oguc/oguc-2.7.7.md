@@ -5,7 +5,7 @@ fuente: OGUC
 titulo: Artículo 2.7.7.
 padre: oguc-titulo-2-cap-7
 vigencia: vigente
-version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
+version: OGUC marzo 2026 + D.S. 5/2025 (D.O. 22.05.2026) + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '204'
 modificaciones: []
 resumen: "El plan regulador comunal o seccional puede exigir portales o marquesinas en edificios que enfrenten espacios o edificios de uso público; el DOM fija las características de arcadas y pórticos."

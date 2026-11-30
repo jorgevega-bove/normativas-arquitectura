@@ -5,7 +5,7 @@ fuente: OGUC
 titulo: Artículo 7.1.2.
 padre: oguc-titulo-7-cap-1
 vigencia: vigente
-version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
+version: OGUC marzo 2026 + D.S. 5/2025 (D.O. 22.05.2026) + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: 517-518
 modificaciones: []
 resumen: "Antecedentes mínimos de la propuesta de plan regulador comunal o seccional en catástrofe: memoria explicativa con estudio de riesgo, ordenanza local y planos con las firmas indicadas."

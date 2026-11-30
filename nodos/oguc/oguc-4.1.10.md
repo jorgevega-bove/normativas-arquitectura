@@ -5,7 +5,7 @@ fuente: OGUC
 titulo: Artículo 4.1.10.
 padre: oguc-titulo-4-cap-1
 vigencia: vigente
-version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
+version: OGUC marzo 2026 + D.S. 5/2025 (D.O. 22.05.2026) + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: 248-273
 modificaciones:
 - Modificado por D.S. 15 – D.O. 27.05.24, reemplaza los artículos 4.1.10. y 4.1.10. Bis. (vigente desde 28.11.25.)

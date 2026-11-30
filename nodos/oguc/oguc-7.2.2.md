@@ -5,10 +5,11 @@ fuente: OGUC
 titulo: Artículo 7.2.2.
 padre: oguc-titulo-7-cap-2
 vigencia: vigente
-version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
+version: OGUC marzo 2026 + D.S. 5/2025 (D.O. 22.05.2026) + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: 524-526
 modificaciones:
 - Modificado por D.S. 10 – D.O. 23.02.26, reemplaza frase.
+- Modificado por D.S. 5 – D.O. 22.05.2026, elimina el vocablo "existente" en la letra b) del inciso cuarto (vigente desde el 22.06.2026).
 resumen: "Regulariza construcciones sin permiso o sin recepción, dañadas en zona de catástrofe y parte de un plan de reconstrucción: solo normas de uso de suelo, riesgo, habitabilidad, estructura e instalaciones; planos 1:50; la DOM resuelve en 30 días."
 palabras_clave: ["regularización", "catástrofe", "construcción sin recepción", "plan de reconstrucción", "permiso de reparación", "vivienda social", "derechos municipales", "planos 1:50", "antigüedad de la construcción"]
 relaciones:
@@ -36,7 +37,9 @@ Para acogerse a este procedimiento simplificado, el propietario deberá presenta
 
 a) Solicitud de regularización y permiso de reparación firmada por el propietario y el arquitecto del proyecto, que incluya una declaración simple de ser titular del dominio del predio, utilizando para ello el Formulario Único Nacional respectivo.
 
-b) Certificado emitido por la respectiva autoridad regional o municipal, que dé cuenta que la construcción existente que se regulariza y sus obras requeridas, forman parte del plan de reconstrucción regional o municipal.
+b) Certificado emitido por la respectiva autoridad regional o municipal, que dé cuenta que la construcción que se regulariza y sus obras requeridas, forman parte del plan de reconstrucción regional o municipal.
+
+*[Modificado por D.S. 5 – D.O. 22.05.2026, elimina el vocablo "existente" en la letra b) del inciso cuarto (vigente desde el 22.06.2026).]*
 
 c) Formulario único de estadísticas de edificación o el certificado de ingreso electrónico de dicho formulario.
 

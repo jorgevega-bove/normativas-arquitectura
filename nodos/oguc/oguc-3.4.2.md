@@ -5,7 +5,7 @@ fuente: OGUC
 titulo: Artículo 3.4.2.
 padre: oguc-titulo-3-cap-4
 vigencia: vigente
-version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
+version: OGUC marzo 2026 + D.S. 5/2025 (D.O. 22.05.2026) + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '233'
 modificaciones: []
 resumen: "El urbanizador debe tramitar y obtener ante los servicios y empresas competentes las aprobaciones y certificaciones de ejecución de las obras, antes de solicitar la recepción."

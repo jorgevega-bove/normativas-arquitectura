@@ -5,7 +5,7 @@ fuente: OGUC
 titulo: Artículo 2.1.10.
 padre: oguc-titulo-2-cap-1
 vigencia: vigente
-version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
+version: OGUC marzo 2026 + D.S. 5/2025 (D.O. 22.05.2026) + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: 103-106
 modificaciones:
 - Modificado por D.S. 29 – D.O. 14.02.26, agrega frase.
@@ -64,7 +64,7 @@ h) Un informe que dé cuenta del proceso de participación y acredite el cumplim
 
 i) Los antecedentes necesarios para dar cumplimiento a la Ley sobre Bases Generales del Medio Ambiente.
 
-j) La descripción de la forma en que se contemplan los criterios de integración e inclusión ocial y urbana conforme a lo dispuesto en el artículo 27 de la Ley General de Urbanismo y Construcciones y lo establecido en esta Ordenanza.
+j) La descripción de la forma en que se contemplan los criterios de integración e inclusión social <!-- corregido el 2026-11-30: la fuente decía "ocial"; texto según el D.S. 29 – D.O. 14.02.2026 y LeyChile --> y urbana conforme a lo dispuesto en el artículo 27 de la Ley General de Urbanismo y Construcciones y lo establecido en esta Ordenanza.
 
 2. Estudio de Factibilidad, para ampliar o dotar de agua potable y alcantarillado de aguas servidas y de aguas lluvias cuando corresponda, en relación con el crecimiento urbano proyectado. El Estudio podrá incluir la factibilidad de implementación de sistemas de recolección y reutilización de aguas grises. Este Estudio de Factibilidad requerirá consulta previa a la respectiva empresa concesionaria de servicios sanitarios.
 

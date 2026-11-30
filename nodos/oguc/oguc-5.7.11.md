@@ -5,7 +5,7 @@ fuente: OGUC
 titulo: Artículo 5.7.11.
 padre: oguc-titulo-5-cap-7
 vigencia: vigente
-version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
+version: OGUC marzo 2026 + D.S. 5/2025 (D.O. 22.05.2026) + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: 455-456
 modificaciones: []
 resumen: "Cimientos con cadena longitudinal de hormigón armado si la fatiga del terreno es menor a 2 kg/cm2, con armadura mínima de 2,8 cm2 (1 piso) hasta 11 cm2 (4 pisos)."

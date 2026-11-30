@@ -5,7 +5,7 @@ fuente: OGUC
 titulo: Artículo 2.2.5. Bis.
 padre: oguc-titulo-2-cap-2
 vigencia: vigente
-version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
+version: OGUC marzo 2026 + D.S. 5/2025 (D.O. 22.05.2026) + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: 146-148
 modificaciones: []
 resumen: "Cesiones por densificación: % = (densidad de ocupación x 11)/2.000 hasta 8.000 personas/ha y 44% sobre ese valor; solo cuenta el incremento de carga de ocupación; el equipamiento no menor a 200 m2; se perfecciona en la recepción."

@@ -5,7 +5,7 @@ fuente: OGUC
 titulo: Artículo 4.12.7.
 padre: oguc-titulo-4-cap-12
 vigencia: vigente
-version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
+version: OGUC marzo 2026 + D.S. 5/2025 (D.O. 22.05.2026) + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '364'
 modificaciones: []
 resumen: "Caballerizas y establos con al menos 40% de los muros interiores con vanos abiertos con celosías o ventanas; hasta 50% de esa área puede ser por escotillas en techumbre."

@@ -5,7 +5,7 @@ fuente: OGUC
 titulo: Artículo 4.13.11
 padre: oguc-titulo-4-cap-13
 vigencia: vigente
-version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
+version: OGUC marzo 2026 + D.S. 5/2025 (D.O. 22.05.2026) + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '375'
 modificaciones: []
 resumen: "Proyectos con terminal externo con movimiento de pasajeros en el predio pueden descontar hasta 30% de los estacionamientos exigidos por el IPT, con autorización del MTT presentada al solicitar el permiso, mientras el terminal se mantenga."

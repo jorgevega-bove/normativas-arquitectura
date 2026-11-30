@@ -6,7 +6,7 @@ titulo: 'Título 2, Capítulo 1: De la planificación urbana y sus instrumentos'
 padre: oguc-titulo-2
 nombre: DE LA PLANIFICACIÓN URBANA Y SUS INSTRUMENTOS
 vigencia: vigente
-version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
+version: OGUC marzo 2026 + D.S. 5/2025 (D.O. 22.05.2026) + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: 79-140
 modificaciones:
 - Modificado por D.S. 75 – D.O. 25.06.01; reemplaza capítulo 1.

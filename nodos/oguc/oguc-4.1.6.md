@@ -5,7 +5,7 @@ fuente: OGUC
 titulo: Artículo 4.1.6.
 padre: oguc-titulo-4-cap-1
 vigencia: vigente
-version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
+version: OGUC marzo 2026 + D.S. 5/2025 (D.O. 22.05.2026) + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: 239-241
 modificaciones:
 - Modificado por D.S. 87 – D.O. 09.09.04; por D.S. 192 – D.O. 04.01.06, reemplaza artículo.

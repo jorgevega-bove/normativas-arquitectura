@@ -5,7 +5,7 @@ fuente: OGUC
 titulo: Disposición Transitoria del D.S. 10 – D.O. 17-12-2020
 padre: oguc-anexo
 vigencia: vigente
-version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
+version: OGUC marzo 2026 + D.S. 5/2025 (D.O. 22.05.2026) + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '567'
 modificaciones: []
 resumen: "Transitorio del D.S. 10/2020: rige 180 días después del reglamento de reutilización de aguas grises (ley 21.075) y solo a proyectos con permiso solicitado desde entonces."

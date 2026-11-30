@@ -5,7 +5,7 @@ fuente: OGUC
 titulo: Artículo 2.2.5. Bis E.
 padre: oguc-titulo-2-cap-2
 vigencia: vigente
-version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
+version: OGUC marzo 2026 + D.S. 5/2025 (D.O. 22.05.2026) + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '150'
 modificaciones: []
 resumen: "Permite cumplir la cesión por densificación combinando terreno con aportes en dinero, estudios, proyectos, obras o medidas, según el artículo 179 LGUC."

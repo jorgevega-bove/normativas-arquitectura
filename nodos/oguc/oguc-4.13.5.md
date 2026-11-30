@@ -5,7 +5,7 @@ fuente: OGUC
 titulo: Artículo 4.13.5.
 padre: oguc-titulo-4-cap-13
 vigencia: vigente
-version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
+version: OGUC marzo 2026 + D.S. 5/2025 (D.O. 22.05.2026) + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '368'
 modificaciones: []
 resumen: "Las características operacionales de los terminales de locomoción colectiva y de los servicios de transporte público que los usan las define el Ministerio de Transportes y Telecomunicaciones."

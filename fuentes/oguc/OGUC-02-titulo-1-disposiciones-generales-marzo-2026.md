@@ -4,6 +4,8 @@ Parte 2 de 9 · Marzo de 2026 · Páginas PDF 17–78.
 
 > Actualizada el 2026-11-07 con el D.S. N° 68, de 2026 (D.O. 02.10.2026, CVE 2882089), que modifica la OGUC, sobre la versión de marzo de 2026. Cambios en esta parte: art. 1.5.1. Cada cambio está marcado con una línea *[Modificado por D.S. 68 – D.O. 02.10.2026, …]*. El nombre del archivo conserva «marzo-2026» por la versión base. La versión anterior (sin D.S. 68) está en la carpeta `_respaldo_OGUC_marzo-2026`.
 
+> Actualizada el 2026-11-30 tras cotejar la OGUC con la versión consolidada de LeyChile (idNorma 8201, versión 2026-10-02) y con los decretos publicados en el Diario Oficial. Se aplicó el D.S. N° 5, de 2025 (D.O. 22.05.2026, CVE 2812169; urbanizaciones voluntarias; vigente desde el 22.06.2026), que no estaba en la versión de marzo de 2026: arts. 1.1.2 (definiciones «Urbanización voluntaria», nueva, y «Urbanizar»), 1.4.4 y 1.4.22. Cada cambio está marcado con una línea *[Modificado por …]* o *[Corregido el 2026-11-30: …]*, o con un comentario «corregido» en las erratas. Detalle en `fuentes/NOTAS-transcripcion-original.md`.
+
 Fuente: `OGUC-completa-marzo-2026.md`. Las referencias de página corresponden al PDF original.
 
 Las tablas están transcritas a Markdown. Los encabezados de varios niveles se reúnen en cada columna y los valores de celdas combinadas se repiten cuando es necesario para conservar su ámbito. `<br>` representa un salto interno de celda. Las dos fórmulas con texto ilegible en la extracción del PDF se transcribieron desde la imagen y se presentan en notación matemática LaTeX. El diagrama de orientaciones de la página 255 se transcribe mediante sus rótulos y ángulos.
@@ -1364,12 +1366,13 @@ colectiva, permite su utilización en forma independiente del resto de la edific
 tales como departamentos, oficinas y locales comerciales, sin perjuicio de que se  
 acceda a ella a través de espacios de uso común.5
 
-“Urbanizar”: ejecutar, ampliar o modificar cualquiera de las obras señaladas en  
-el artículo 134 de la Ley General de Urbanismo y Construcciones en el terreno  
-propio, en el espacio público o en el contemplado con tal destino en el respectivo  
-Instrumento de Planificación Territorial o en un proyecto de loteo, y fuera del  
-terreno propio en los casos del inciso cuarto del artículo 134 de la Ley General  
-de Urbanismo y Construcciones.6
+“Urbanización voluntaria”: la ejecución de obras de urbanización en el espacio público existente por parte de un interesado o al interior de un predio por parte de su propietario, desvinculada del proceso de división del suelo, sujeta siempre a la aprobación previa de la municipalidad respectiva.
+
+*[Modificado por D.S. 5 – D.O. 22.05.2026, agrega definición (vigente desde el 22.06.2026).]*
+
+“Urbanizar”: ejecutar las obras señaladas en el artículo 134 de la Ley General de Urbanismo y Construcciones, de acuerdo a las exigencias y sujeta a los efectos que determine dicha ley y esta Ordenanza, en el espacio público o al interior de un predio.6
+
+*[Modificado por D.S. 5 – D.O. 22.05.2026, reemplaza definición (vigente desde el 22.06.2026).]*
 
 “Uso de suelo”: conjunto genérico de actividades que el Instrumento de  
 Planificación Territorial admite o restringe en un área predial, para autorizar los  
@@ -2113,13 +2116,15 @@ El Certificado mantendrá su validez mientras no entren en vigencia
 modificaciones al correspondiente instrumento de planificación territorial o a las disposiciones  
 legales o reglamentarias pertinentes, que afecten las normas urbanísticas aplicables al predio.  
 Asimismo, el Certificado de Informaciones Previas que se emita para un lote resultante de un  
-proyecto de loteo o subdivisión afecta a declaratoria de utilidad pública, que cuente con el  
+proyecto de loteo o división afecta a declaratoria de utilidad pública, que cuente con el  
 certificado de urbanización garantizada conforme a lo establecido en el inciso octavo del artículo  
 116 de la Ley General de Urbanismo y Construcciones, mantendrá su vigencia, mientras no se  
 alteren las condiciones aplicables al lote por modificaciones a los planos del referido proyecto,  
 o las normas urbanísticas legales o reglamentarias. En este último caso, la información que  
 debe proporcionarse conforme al inciso sexto de este artículo, será la contenida en el proyecto  
-aprobado de loteo o subdivisión afecta a declaratoria de utilidad pública, en lo que corresponda.
+aprobado de loteo o división afecta a declaratoria de utilidad pública, en lo que corresponda.
+
+*[Modificado por D.S. 5 – D.O. 22.05.2026, reemplaza "subdivisión afecta" por "división afecta" las dos veces que se menciona en este inciso (vigente desde el 22.06.2026).]*
 
 En la solicitud de Certificado de Informaciones Previas se identificará  
 el predio de que se trata, incluyendo un croquis que grafique su ubicación y las calles  
@@ -2128,10 +2133,12 @@ circundantes.3
 El Certificado de Informaciones Previas deberá estar fechado y  
 numerado correlativamente, además de indicar el número de rol de la propiedad que lo  
 identificará para todos los efectos y, en caso que corresponda, informar que el predio forma  
-parte de un proyecto de loteo o subdivisión afecta, cuyas obras de urbanización se encuentran  
+parte de un proyecto de loteo o división afecta, cuyas obras de urbanización se encuentran  
 garantizadas, debiendo señalar, además en este caso, la resolución y fecha de aprobación o  
 modificación de dicho proyecto. El original se entregará al interesado y una copia se archivará  
 en la Dirección de Obras Municipales.4
+
+*[Modificado por D.S. 5 – D.O. 22.05.2026, reemplaza "subdivisión afecta" por "división afecta" en este inciso (vigente desde el 22.06.2026).]*
 
 Cada Certificado de Informaciones Previas identificará la zona o  
 subzona en que se emplace el predio y las normas que lo afecten, de acuerdo a lo señalado en  
@@ -2713,7 +2720,9 @@ b) Permisos de edificación de obra nueva, ampliaciones mayores a 100 m2,
 reconstrucciones de cualquier tipo y alteraciones en edificios ligados a  
 Monumentos Nacionales, inmuebles o zonas de conservación histórica.
 
-c) Permisos de Loteos y subdivisiones afectas.
+c) Permisos de Loteos y divisiones afectas.
+
+*[Modificado por D.S. 5 – D.O. 22.05.2026, reemplaza "subdivisiones afectas" por "divisiones afectas" (vigente desde el 22.06.2026).]*
 
 d) Modificaciones de proyecto de cualquiera de las actuaciones de los literales b) o
 

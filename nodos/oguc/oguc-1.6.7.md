@@ -5,7 +5,7 @@ fuente: OGUC
 titulo: Artículo 1.6.7.
 padre: oguc-titulo-1-cap-6
 vigencia: vigente
-version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
+version: OGUC marzo 2026 + D.S. 5/2025 (D.O. 22.05.2026) + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '76'
 modificaciones: []
 resumen: "Las obras deben ejecutarse conforme a la declaración jurada en 3 años desde su archivo, o se debe presentar una nueva. El constructor mantiene Libro de Obras y control de calidad, que se entregan con la declaración de término."

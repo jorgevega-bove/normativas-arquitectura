@@ -5,7 +5,7 @@ fuente: OGUC
 titulo: Artículo 6.2.8.
 padre: oguc-titulo-6-cap-2
 vigencia: vigente
-version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
+version: OGUC marzo 2026 + D.S. 5/2025 (D.O. 22.05.2026) + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '493'
 modificaciones:
 - Modificado por D.S. 143 – D.O. 27.09.03; por D.S. 183 – D.O. 22.03.05, reemplaza frase.

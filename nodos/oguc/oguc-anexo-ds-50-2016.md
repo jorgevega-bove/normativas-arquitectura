@@ -5,7 +5,7 @@ fuente: OGUC
 titulo: Disposición Transitoria del D.S. 50 – D.O. 04.03.16
 padre: oguc-anexo
 vigencia: vigente
-version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
+version: OGUC marzo 2026 + D.S. 5/2025 (D.O. 22.05.2026) + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '560'
 modificaciones: []
 resumen: "Transitorio del D.S. 50/2016: edificios existentes de uso público o que presten servicio a la comunidad deben adecuar su accesibilidad (art. 4.1.7) en 3 años; permiso a la DOM 180 días antes del vencimiento."

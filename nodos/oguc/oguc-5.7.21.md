@@ -5,7 +5,7 @@ fuente: OGUC
 titulo: Artículo 5.7.21.
 padre: oguc-titulo-5-cap-7
 vigencia: vigente
-version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
+version: OGUC marzo 2026 + D.S. 5/2025 (D.O. 22.05.2026) + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: 458-459
 modificaciones: []
 resumen: "Pilotes de madera de calidad aceptada y siempre bajo agua; pilotes de hormigón armado de máximo 15 m, de mayor largo por partes, sin trasladarse antes de 28 días; pilotes de acero según normas de metales."

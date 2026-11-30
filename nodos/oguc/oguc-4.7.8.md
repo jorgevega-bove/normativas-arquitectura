@@ -5,7 +5,7 @@ fuente: OGUC
 titulo: Artículo 4.7.8.
 padre: oguc-titulo-4-cap-7
 vigencia: vigente
-version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
+version: OGUC marzo 2026 + D.S. 5/2025 (D.O. 22.05.2026) + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '342'
 modificaciones: []
 resumen: "Camarines de artistas: mínimo 4 m2 por persona, pueden tener luz y ventilación artificial, y servicios higiénicos completos separados por sexo."

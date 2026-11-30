@@ -7,7 +7,7 @@ padre: oguc-1.1.2
 termino: Normas urbanísticas
 definido_en: oguc-1.1.2
 vigencia: vigente
-version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
+version: OGUC marzo 2026 + D.S. 5/2025 (D.O. 22.05.2026) + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '32'
 modificaciones:
 - Modificado por D.S. 173 – D.O. 12.03.97; por D.S. 75 – D.O. 25.06.01; por D.S. 259 – D.O. 16.03.04, sustituye definición.

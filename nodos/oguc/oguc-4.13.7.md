@@ -5,7 +5,7 @@ fuente: OGUC
 titulo: Artículo 4.13.7.
 padre: oguc-titulo-4-cap-13
 vigencia: vigente
-version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
+version: OGUC marzo 2026 + D.S. 5/2025 (D.O. 22.05.2026) + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: 369-374
 modificaciones: []
 resumen: "Terminales y depósitos de buses y taxis colectivos van en infraestructura y actividades productivas; las categorías A1-A4 y B1-B3 también en comercio y servicios (a 1.000 m entre sí si hay residencial); fija vía de acceso, franja verde y cierros."

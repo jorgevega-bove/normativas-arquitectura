@@ -5,7 +5,7 @@ fuente: OGUC
 titulo: Artículo 4.6.2.
 padre: oguc-titulo-4-cap-6
 vigencia: vigente
-version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
+version: OGUC marzo 2026 + D.S. 5/2025 (D.O. 22.05.2026) + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '337'
 modificaciones: []
 resumen: "Casas de habitación, conventos, salas de congregación y locales de enseñanza anexos a edificios de culto cumplen la Ordenanza en lo que les sea aplicable."

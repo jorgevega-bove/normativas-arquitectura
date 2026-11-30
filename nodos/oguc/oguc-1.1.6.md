@@ -5,7 +5,7 @@ fuente: OGUC
 titulo: Artículo 1.1.6.
 padre: oguc-titulo-1-cap-1
 vigencia: vigente
-version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
+version: OGUC marzo 2026 + D.S. 5/2025 (D.O. 22.05.2026) + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '44'
 modificaciones:
 - Modificado por D.S. 27 – D.O. 12.06.15, agrega oración.

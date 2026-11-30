@@ -5,7 +5,7 @@ fuente: OGUC
 titulo: Artículo 2.5.7.
 padre: oguc-titulo-2-cap-5
 vigencia: vigente
-version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
+version: OGUC marzo 2026 + D.S. 5/2025 (D.O. 22.05.2026) + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '183'
 modificaciones: []
 resumen: "En ochavos de esquina los pisos altos pueden sobresalir del plano del ochavo o llevar balcón, quedando dentro de la prolongación de los planos de las fachadas principales."

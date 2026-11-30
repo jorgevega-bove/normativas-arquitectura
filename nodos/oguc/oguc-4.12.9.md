@@ -5,7 +5,7 @@ fuente: OGUC
 titulo: Artículo 4.12.9.
 padre: oguc-titulo-4-cap-12
 vigencia: vigente
-version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
+version: OGUC marzo 2026 + D.S. 5/2025 (D.O. 22.05.2026) + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '364'
 modificaciones: []
 resumen: "Ferias de animales cumplen el art. 4.12.4 (números 1 a 4) y deben tener un baño de patas para animales que cubra todo el ancho del acceso a los corrales."

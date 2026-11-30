@@ -5,7 +5,7 @@ fuente: OGUC
 titulo: Artículo 1.6.14.
 padre: oguc-titulo-1-cap-6
 vigencia: vigente
-version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
+version: OGUC marzo 2026 + D.S. 5/2025 (D.O. 22.05.2026) + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '78'
 modificaciones: []
 resumen: "La DOM archiva la declaración de término sin cobrar derechos y emite comprobante; desde entonces la obra puede habitarse y se considera recepción definitiva para la responsabilidad del art. 18 LGUC, sin impedir su fiscalización."

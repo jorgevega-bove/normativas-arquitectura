@@ -5,28 +5,35 @@ fuente: OGUC
 titulo: Artículo 2.2.1.
 padre: oguc-titulo-2-cap-2
 vigencia: vigente
-version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
+version: OGUC marzo 2026 + D.S. 5/2025 (D.O. 22.05.2026) + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '141'
 modificaciones:
+- Modificado por D.S. 5 – D.O. 22.05.2026, reemplaza los incisos primero y segundo (vigente desde el 22.06.2026).
 - Modificado por D.S. 217 – D.O. 20.02.02, sustituye expresión.
 - Modificado por D.S. 217 – D.O. 20.02.02, sustituye expresión.
 - Modificado por D.S. 75 – D.O. 25.06.01, reemplaza artículo.
+- Modificado por D.S. 5 – D.O. 22.05.2026, reemplaza "las letras anteriores" por "el inciso anterior" (vigente desde el 22.06.2026).
+- Modificado por D.S. 5 – D.O. 22.05.2026, agrega inciso final (vigente desde el 22.06.2026).
 resumen: "Define urbanización y sus dos gestiones (obras dentro del predio por el propietario; obras en espacio público por municipios). Fija la contribución de pavimentación del propietario (acera 3 m, calzada 5 m) según Ley 8.946."
 palabras_clave: ["urbanización", "obras de urbanización", "pavimentación", "contribución de pavimentación", "loteo", "espacio público", "ensanche", "calzada", "acera"]
 relaciones:
-  cita: [lguc-134, oguc-2.2.4]
+  cita: [lguc-55, oguc-2.2.4, oguc-2.2.4-bis]
   cita_externa: []
 ---
 
 ## Texto literal
 
-**Artículo 2.2.1.** Se entiende por urbanización la ejecución o ampliación de las obras de infraestructura y ornato señaladas en el artículo 134 de la Ley General de Urbanismo y Construcciones, que se ejecutan en el espacio público existente, al interior de un predio en las vías contempladas en un proyecto de loteo, o en el área del predio que estuviere afecta a utilidad pública por el Instrumento de Planificación Territorial respectivo.
+**Artículo 2.2.1.** Las obras de urbanización solo se ejecutarán en el área urbana y, excepcionalmente, en el área rural cuando se autorizan conforme al artículo 55 de la Ley General de Urbanismo y Construcciones.
 
-La urbanización comprende dos tipos de gestión:
+La urbanización comprende tres tipos de gestión:
 
-1. La ejecución de obras de urbanización al interior de un predio por parte de su propietario.
+1. La ejecución de obras de urbanización al interior de un predio por parte de su propietario, vinculadas al proceso de división del suelo.
 
 2. La ejecución de obras de urbanización en el espacio público, por parte de los municipios u otros organismos públicos.
+
+3. La ejecución de obras de urbanización voluntarias ejecutadas en el espacio público existente por parte de un interesado o al interior de un predio por parte de su propietario, desvinculadas del proceso de división del suelo.
+
+*[Modificado por D.S. 5 – D.O. 22.05.2026, reemplaza los incisos primero y segundo (vigente desde el 22.06.2026).]*
 
 Los casos en que corresponde la obligación consignada en el número
 
@@ -40,4 +47,10 @@ b) Cuando se trate de obras de repavimentación posteriores al plazo de duració
 
 c) Cuando se trate de ensanches de calles, en las áreas que faltaren hasta completar los anchos indicados en la letra a) anterior.
 
-En todos los casos señalados en las letras anteriores, la elaboración del proyecto, su aprobación y la ejecución de las obras corresponderán al municipio u organismo público competente.
+En todos los casos señalados en el inciso anterior, la elaboración del proyecto, su aprobación y la ejecución de las obras corresponderán al municipio u organismo público competente.
+
+*[Modificado por D.S. 5 – D.O. 22.05.2026, reemplaza "las letras anteriores" por "el inciso anterior" (vigente desde el 22.06.2026).]*
+
+Las obras a las que se refiere el numeral 3. son aquellas consignadas en el artículo 2.2.4. Bis de esta Ordenanza.
+
+*[Modificado por D.S. 5 – D.O. 22.05.2026, agrega inciso final (vigente desde el 22.06.2026).]*

@@ -5,7 +5,7 @@ fuente: OGUC
 titulo: Artículo 4.10.11.
 padre: oguc-titulo-4-cap-10
 vigencia: vigente
-version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
+version: OGUC marzo 2026 + D.S. 5/2025 (D.O. 22.05.2026) + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '359'
 modificaciones: []
 resumen: "Centros comerciales cerrados con carga de ocupación superior a 1.000 personas requieren sistema automático de extinción de incendio y sistema de altavoces operable por bomberos."

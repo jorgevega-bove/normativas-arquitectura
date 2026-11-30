@@ -6,7 +6,7 @@ titulo: 'Título 1, Capítulo 1: Normas de competencia, definiciones y plazos'
 padre: oguc-titulo-1
 nombre: NORMAS DE COMPETENCIA, DEFINICIONES y PLAZOS
 vigencia: vigente
-version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
+version: OGUC marzo 2026 + D.S. 5/2025 (D.O. 22.05.2026) + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: 17-44
 modificaciones:
 - Modificado por D.S. 14 – D.O, 22.02.18, modifica denominación.

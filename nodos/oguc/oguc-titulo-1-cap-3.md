@@ -6,7 +6,7 @@ titulo: 'Título 1, Capítulo 3: De las sanciones'
 padre: oguc-titulo-1
 nombre: DE LAS SANCIONES
 vigencia: vigente
-version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
+version: OGUC marzo 2026 + D.S. 5/2025 (D.O. 22.05.2026) + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: 53-54
 resumen: "Sanciones por infracción a la OGUC (arts. 1.3.1 y 1.3.2)."
 palabras_clave: ["sanciones", "multas", "infracciones", "fiscalización", "clausura", "juzgado de policía local"]

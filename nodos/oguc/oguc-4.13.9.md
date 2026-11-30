@@ -5,7 +5,7 @@ fuente: OGUC
 titulo: Artículo 4.13.9.
 padre: oguc-titulo-4-cap-13
 vigencia: vigente
-version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
+version: OGUC marzo 2026 + D.S. 5/2025 (D.O. 22.05.2026) + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '374'
 modificaciones: []
 resumen: "Terminales externos pueden estar en recinto privado o en espacio público (con autorización municipal), con área de detención de capacidad limitada, sin aseo, mantención ni reparación; admiten caseta, sala de descanso y baños."

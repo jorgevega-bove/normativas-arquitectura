@@ -5,7 +5,7 @@ fuente: OGUC
 titulo: Artículo 2.1.38.
 padre: oguc-titulo-2-cap-1
 vigencia: vigente
-version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
+version: OGUC marzo 2026 + D.S. 5/2025 (D.O. 22.05.2026) + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: 137-138
 modificaciones: []
 resumen: "La DOM puede aprobar solicitudes en edificios de interés patrimonial sin aplicar normas de seguridad de los Caps. 2 y 3 del Título 4, con estudio de seguridad. El propietario puede pedir declararlo inmueble de conservación histórica."

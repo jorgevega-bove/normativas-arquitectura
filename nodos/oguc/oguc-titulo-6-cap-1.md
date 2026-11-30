@@ -6,7 +6,7 @@ titulo: 'Título 6, Capítulo 1: Disposiciones generales y definiciones'
 padre: oguc-titulo-6
 nombre: DISPOSICIONES GENERALES Y DEFINICIONES
 vigencia: vigente
-version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
+version: OGUC marzo 2026 + D.S. 5/2025 (D.O. 22.05.2026) + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: 485-490
 resumen: "Disposiciones generales y definiciones del reglamento de viviendas económicas (arts. 6.1.1 a 6.1.12)."
 palabras_clave: ["vivienda económica", "vivienda social", "definiciones", "disposiciones generales", "ámbito de aplicación"]

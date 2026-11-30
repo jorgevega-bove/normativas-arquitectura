@@ -5,7 +5,7 @@ fuente: OGUC
 titulo: Artículo 2.3.8.
 padre: oguc-titulo-2-cap-3
 vigencia: vigente
-version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
+version: OGUC marzo 2026 + D.S. 5/2025 (D.O. 22.05.2026) + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '172'
 modificaciones: []
 resumen: "Las Seremi definen los proyectos viales que ejecuta el SERVIU (trazado, perfiles, pistas, cruces); municipios y particulares pueden definirlos para sus vías con aprobación del SERVIU."

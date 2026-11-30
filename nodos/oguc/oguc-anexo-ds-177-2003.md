@@ -5,7 +5,7 @@ fuente: OGUC
 titulo: Disposición transitoria del D.S. 177 – D.O. 25.01.03
 padre: oguc-anexo
 vigencia: vigente
-version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
+version: OGUC marzo 2026 + D.S. 5/2025 (D.O. 22.05.2026) + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: 553-554
 modificaciones: []
 resumen: "Transitorio del D.S. 177/2003: por seis meses los municipios pueden aplicar las clases de equipamiento de sus planes aunque difieran del art. 2.1.33; luego rige ese artículo."

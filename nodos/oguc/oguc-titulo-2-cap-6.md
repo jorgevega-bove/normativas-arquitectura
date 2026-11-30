@@ -6,7 +6,7 @@ titulo: 'Título 2, Capítulo 6: Del agrupamiento de los edificios y su relació
 padre: oguc-titulo-2
 nombre: DEL AGRUPAMIENTO DE LOS EDIFICIOS Y SU RELACIÓN CON EL SUELO
 vigencia: vigente
-version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
+version: OGUC marzo 2026 + D.S. 5/2025 (D.O. 22.05.2026) + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: 185-201
 resumen: "Agrupamiento de los edificios y su relación con el suelo: sistemas de agrupamiento, rasantes, distanciamientos, alturas, coeficientes, subdivisión, conjuntos armónicos y densidad (arts. 2.6.1 a 2.6.19)."
 palabras_clave: ["agrupamiento", "rasante", "distanciamiento", "altura", "constructibilidad", "ocupación de suelo", "densidad", "conjunto armónico", "edificación aislada", "pareada", "continua"]

@@ -5,7 +5,7 @@ fuente: OGUC
 titulo: Artículo 7.1.3.
 padre: oguc-titulo-7-cap-1
 vigencia: vigente
-version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
+version: OGUC marzo 2026 + D.S. 5/2025 (D.O. 22.05.2026) + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: 518-519
 modificaciones: []
 resumen: "Tramitación municipal del plan en catástrofe: exposición pública de 30 días, aprobación del concejo en 15 días (aprobada si no se pronuncia), envío al MINVU en 30 días y decreto supremo dentro de los plazos indicados."

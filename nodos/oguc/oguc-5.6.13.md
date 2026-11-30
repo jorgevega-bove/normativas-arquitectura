@@ -5,7 +5,7 @@ fuente: OGUC
 titulo: Artículo 5.6.13.
 padre: oguc-titulo-5-cap-6
 vigencia: vigente
-version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
+version: OGUC marzo 2026 + D.S. 5/2025 (D.O. 22.05.2026) + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: 451-452
 modificaciones: []
 resumen: "Edificaciones de madera: pilares aislados 95 x 95 mm (145 x 145 con segundo piso), arriostramiento, anclajes de 6 mm cada 0,50 m al sobrecimiento, unión de diafragmas con 3 pernos de 8 mm y entramados estancos."

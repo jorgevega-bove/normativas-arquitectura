@@ -5,7 +5,7 @@ fuente: OGUC
 titulo: Artículo 2.1.23.
 padre: oguc-titulo-2-cap-1
 vigencia: vigente
-version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
+version: OGUC marzo 2026 + D.S. 5/2025 (D.O. 22.05.2026) + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '127'
 modificaciones: []
 resumen: "La altura máxima de los IPT se expresa en metros; si solo se fijó en pisos, equivale a 3,50 m por piso. Las construcciones de uno o dos pisos pueden tener mansarda de un piso dentro de los límites del plan."

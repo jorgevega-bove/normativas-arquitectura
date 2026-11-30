@@ -5,7 +5,7 @@ fuente: OGUC
 titulo: Artículo 2.1.25.
 padre: oguc-titulo-2-cap-1
 vigencia: vigente
-version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
+version: OGUC marzo 2026 + D.S. 5/2025 (D.O. 22.05.2026) + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '129'
 modificaciones:
 - Modificado por número 2. del D.S. 1 – D.O. 12.12.13, agrega texto; D.S. 1 de 2013 derogado por D.S. 33 – D.O. 08.04.14.

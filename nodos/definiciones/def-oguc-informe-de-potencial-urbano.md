@@ -7,7 +7,7 @@ padre: oguc-6.1.2
 termino: Informe de potencial urbano
 definido_en: oguc-6.1.2
 vigencia: vigente
-version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
+version: OGUC marzo 2026 + D.S. 5/2025 (D.O. 22.05.2026) + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '486'
 modificaciones:
 - Modificado por D.S. 56 – D.O. 10-07-2019, incorpora definición.

@@ -5,7 +5,7 @@ fuente: OGUC
 titulo: Artículo 4.4.4.
 padre: oguc-titulo-4-cap-4
 vigencia: vigente
-version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
+version: OGUC marzo 2026 + D.S. 5/2025 (D.O. 22.05.2026) + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: 319-320
 modificaciones: []
 resumen: "Establecimientos con enfermos de ambos sexos separan hombres, mujeres y niños. Salas de máximo 30 camas, asoleamiento 3 horas, 1 inodoro, ducha y lavamanos cada 12 enfermos, ventanas de 1/5 del piso; muros cortafuego con colindantes."

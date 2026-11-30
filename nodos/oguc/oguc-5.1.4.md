@@ -5,13 +5,13 @@ fuente: OGUC
 titulo: Artículo 5.1.4.
 padre: oguc-titulo-5-cap-1
 vigencia: vigente
-version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
+version: OGUC marzo 2026 + D.S. 5/2025 (D.O. 22.05.2026) + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: 386-395
 modificaciones:
 - Modificado por D.S. 217 – D.O. 20.02.02; por D.S. 259 – D.O. 16.03.04; por D.S. 13 – D.O. 28.02.22, reemplaza en la letra B. del número 1. del inciso primero la frase.
 - Modificado por D.S. 10 - D.O. 23.02.26, agrega nuevo párrafo final.(vigente desde 25.04.2026.)
 - Modificado por D.S. 147 - D.O. 07.08.08; por Res. 693 - D.O. 22.10.08, rectifica reemplazando números 6 y 7 por números 5 y 718 6.
-- Modificado por D.S. 10 - D.O. 23.02.26, agrega nuevo párrafo final. (vigente desde 25.04.2026.)
+- 'Modificado por D.S. 10 – D.O. 23.02.2026, agrega nuevo párrafo final en el literal A del numeral 2 (vigente desde el 25.04.2026). Corregido el 2026-11-30 según el texto del Diario Oficial (CVE 2768519) y LeyChile: la versión MINVU de marzo de 2026 ubicaba este párrafo al final del literal B; se trasladó al final del literal A, como dispone el número 7.2 del decreto, y su nota al pie pasó a esta marca.'
 - Modificado por D.S. 147 - D.O. 07.08.08, modifica numeral.
 - Modificado por D.S. 37 - D.O. 21.03.16, Intercala inciso segundo.
 - Modificado por D.S. 10 - D.O. 23.02.26, agrega nuevo párrafo final. (vigente desde 25.04.2026.)
@@ -96,6 +96,10 @@ El Director de Obras Municipales deberá verificar el cumplimiento de las normas
 
 La recepción definitiva de los permisos de obra menor de vivienda social, se tramitará en conformidad a lo dispuesto en el inciso final del artículo 5.2.6. de esta Ordenanza, no pudiendo formularse otras exigencias que las señaladas en dicha disposición.
 
+Las obras que se indican en el presente literal, que no se emplacen en áreas afectas a utilidad pública, áreas de riesgo, áreas, zonas, franjas o radios de restricción, o áreas de protección de recursos de valor natural y patrimonial cultural, deberán ejecutarse previa presentación de una declaración jurada de inicio de obras ante la Dirección de Obras Municipales de acuerdo con el artículo 1.6.3. de esta Ordenanza, junto con los mismos antecedentes que se exigen para solicitar el permiso y previo pago de los derechos municipales señalados en el número 12 del artículo 130 de la Ley General de Urbanismo y Construcciones.
+
+*[Modificado por D.S. 10 – D.O. 23.02.2026, agrega nuevo párrafo final en el literal A del numeral 2 (vigente desde el 25.04.2026). Corregido el 2026-11-30 según el texto del Diario Oficial (CVE 2768519) y LeyChile: la versión MINVU de marzo de 2026 ubicaba este párrafo al final del literal B; se trasladó al final del literal A, como dispone el número 7.2 del decreto, y su nota al pie pasó a esta marca.]*
+
 B. Regularización de edificaciones construidas con anterioridad al 31 de julio de 1959.
 
 <!-- pág. 389 -->
@@ -123,8 +127,6 @@ B. Regularización de edificaciones construidas con anterioridad al 31 de julio 
 Las Direcciones de Obras Municipales con el sólo mérito de la presentación de la totalidad de los antecedentes señalados, otorgará, dentro del plazo establecido para el Permiso de Obra Menor, si procediere, el correspondiente certificado de regularización, previo pago de los derechos municipales contemplados en el número 2 del artículo 130 de la Ley General de Urbanismo y Construcciones. El Director de Obras Municipales deberá verificar el cumplimiento de las normas urbanísticas señaladas en este numeral.
 
 <!-- pág. 390 -->
-
-Las obras que se indican en el presente literal, que no se emplacen en áreas afectas a utilidad pública, áreas de riesgo, áreas, zonas, franjas o radios de restricción, o áreas de protección de recursos de valor natural y patrimonial cultural, deberán ejecutarse previa presentación de una declaración jurada de inicio de obras ante la Dirección de Obras Municipales de acuerdo con el artículo 1.6.3. de esta Ordenanza, junto con los mismos antecedentes que se exigen para solicitar el permiso y previo pago de los derechos municipales señalados en el número 12 del artículo 130 de la Ley General de Urbanismo y Construcciones.
 
 3. Permiso de Alteración, Reparación o Reconstrucción.
 

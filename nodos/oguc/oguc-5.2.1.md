@@ -5,7 +5,7 @@ fuente: OGUC
 titulo: Artículo 5.2.1.
 padre: oguc-titulo-5-cap-2
 vigencia: vigente
-version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
+version: OGUC marzo 2026 + D.S. 5/2025 (D.O. 22.05.2026) + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '421'
 modificaciones:
 - Modificado por D.S. 173 – D.O. 12.03.97; por D.S. 29 – D.O. 14.02.26, agrega frase.

@@ -5,7 +5,7 @@ fuente: OGUC
 titulo: Artículo 1.6.11.
 padre: oguc-titulo-1-cap-6
 vigencia: vigente
-version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
+version: OGUC marzo 2026 + D.S. 5/2025 (D.O. 22.05.2026) + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '77'
 modificaciones: []
 resumen: "Terminadas las obras habilitadas por declaración jurada, el propietario presenta la declaración jurada de término de ejecución, en formulario Minvu firmado por propietario y el arquitecto que firmó el inicio."

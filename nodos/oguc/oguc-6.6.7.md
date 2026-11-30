@@ -5,7 +5,7 @@ fuente: OGUC
 titulo: Artículo 6.6.7.
 padre: oguc-titulo-6-cap-6
 vigencia: vigente
-version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
+version: OGUC marzo 2026 + D.S. 5/2025 (D.O. 22.05.2026) + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '515'
 modificaciones: []
 resumen: "Los beneficios de viviendas integradas no se acumulan con otros (fusión de terrenos, conjunto armónico); el titular debe indicar en su solicitud que se acoge y la DOM lo consigna en permisos y recepciones."

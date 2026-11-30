@@ -5,7 +5,7 @@ fuente: OGUC
 titulo: Artículo 3.1.7.
 padre: oguc-titulo-3-cap-1
 vigencia: vigente
-version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
+version: OGUC marzo 2026 + D.S. 5/2025 (D.O. 22.05.2026) + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: 218-219
 modificaciones:
 - Modificado por D.S. 143 – D.O. 27.09.03, reemplaza enunciado.
@@ -13,10 +13,11 @@ modificaciones:
 - Modificado por D.S. 112 – D.O. 05.01.93; por D.S. 75 – D.O. 25.06.01; por D.S. 57 – D.O. 06.04.23, reemplaza expresión.
 - Modificado por D.S. 14 – D.O. 22.02.18, agrega inciso (vigente a partir del 18.11.2021, según D.S. 16 – D.O. 18.11.2020).
 - Modificado por D.S. 14 – D.O. 22.02.18, agrega inciso (vigente a partir del 18.11.2021, según D.S. 16 – D.O. 18.11.2020).
+- Modificado por D.S. 5 – D.O. 22.05.2026, agrega "A." después de "2.2.4. Bis" en el inciso final (vigente desde el 22.06.2026).
 resumen: "Subdivisión o urbanización fuera del límite urbano (art. 55 LGUC): se presenta a Seremi Agricultura (45 días, con SAG), luego informe Seremi Minvu (30 días) que fija el grado de urbanización, y finalmente permiso de la DOM."
 palabras_clave: ["subdivisión rural", "fuera del límite urbano", "artículo 55", "Seremi de Agricultura", "SAG", "informe Seremi Minvu", "45 días", "30 días", "urbanización rural", "parcelación"]
 relaciones:
-  cita: [oguc-2.1.19, oguc-2.2.10, oguc-6.3.3, oguc-2.2.4-bis]
+  cita: [oguc-2.1.19, oguc-2.2.10, oguc-6.3.3, oguc-2.2.4-bis-a]
   cita_externa: []
 ---
 
@@ -46,4 +47,6 @@ En caso que el propietario proponga obras de urbanización, deberá adjuntarse u
 
 En los casos que los proyectos a que se refiere este artículo generen crecimiento urbanopor extensión o densificación, a la solicitud que se presente a la Dirección de Obras Municipalesse deberá acompañar el comprobante de ingreso del Informe de Mitigación de Impacto Vial o, el certificado que acredite que el proyecto no requiere de dicho informe, emitido en ambos casos por el sistema electrónico.
 
-Los proyectos a que se refiere este artículo deberán conectarse con al menos una vía pública, conforme a lo previsto en el artículo 2.2.4. Bis. de esta Ordenanza.
+Los proyectos a que se refiere este artículo deberán conectarse con al menos una vía pública, conforme a lo previsto en el artículo 2.2.4. Bis A. de esta Ordenanza.
+
+*[Modificado por D.S. 5 – D.O. 22.05.2026, agrega "A." después de "2.2.4. Bis" en el inciso final (vigente desde el 22.06.2026).]*

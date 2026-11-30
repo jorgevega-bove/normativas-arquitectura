@@ -6,7 +6,7 @@ titulo: 'Título 4, Capítulo 2: De las condiciones generales de seguridad'
 padre: oguc-titulo-4
 nombre: DE LAS CONDICIONES GENERALES DE SEGURIDAD
 vigencia: vigente
-version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
+version: OGUC marzo 2026 + D.S. 5/2025 (D.O. 22.05.2026) + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: 283-294
 resumen: "Condiciones generales de seguridad: carga de ocupación, alturas mínimas, barandas, vías de evacuación, escaleras, pasillos, rampas, puertas de escape y señalización (arts. 4.2.1 a 4.2.29)."
 palabras_clave: ["evacuación", "carga de ocupación", "escaleras", "barandas", "pasillos", "rampas", "puertas de escape", "salidas de emergencia", "señalización"]

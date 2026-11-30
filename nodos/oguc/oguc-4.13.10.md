@@ -5,7 +5,7 @@ fuente: OGUC
 titulo: Artículo 4.13.10.
 padre: oguc-titulo-4-cap-13
 vigencia: vigente
-version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
+version: OGUC marzo 2026 + D.S. 5/2025 (D.O. 22.05.2026) + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: 374-375
 modificaciones: []
 resumen: "Terminales externos en zonas de infraestructura, actividades productivas y equipamiento; superficie de operación máxima 300 m2 buses y 150 m2 autos en vialidad, 450 y 250 m2 en plazas o predios privados. Pasajeros según informe del MTT."

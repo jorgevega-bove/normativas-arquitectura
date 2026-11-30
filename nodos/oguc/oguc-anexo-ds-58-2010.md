@@ -5,7 +5,7 @@ fuente: OGUC
 titulo: Disposición transitoria del D.S. 58 – D.O. 16.01.10
 padre: oguc-anexo
 vigencia: derogado
-version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
+version: OGUC marzo 2026 + D.S. 5/2025 (D.O. 22.05.2026) + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '556'
 modificaciones:
 - Artículo transitorio derogado por D.S. 109 – D.O. 04.06.15.

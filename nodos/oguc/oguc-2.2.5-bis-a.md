@@ -5,7 +5,7 @@ fuente: OGUC
 titulo: Artículo 2.2.5. Bis A.
 padre: oguc-titulo-2-cap-2
 vigencia: vigente
-version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
+version: OGUC marzo 2026 + D.S. 5/2025 (D.O. 22.05.2026) + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '148'
 modificaciones: []
 resumen: "Los proyectos en sitios de condominios tipo B ya acogidos, o en lotes de un loteo recibido, que aumenten la intensidad de ocupación del suelo se consideran densificación y deben ceder o aportar."

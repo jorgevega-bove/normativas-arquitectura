@@ -5,7 +5,7 @@ fuente: OGUC
 titulo: Artículo 5.1.14.
 padre: oguc-titulo-5-cap-1
 vigencia: vigente
-version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
+version: OGUC marzo 2026 + D.S. 5/2025 (D.O. 22.05.2026) + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: 406-407
 modificaciones:
 - Modificado por D.S. 193 – D.O. 13.01.06, reemplaza párrafo.

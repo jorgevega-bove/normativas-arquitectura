@@ -5,14 +5,19 @@ fuente: OGUC
 titulo: Artículo 7.2.1.
 padre: oguc-titulo-7-cap-2
 vigencia: vigente
-version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
+version: OGUC marzo 2026 + D.S. 5/2025 (D.O. 22.05.2026) + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: 523-524
 modificaciones:
 - Modificado por D.S. 10 – D.O. 23.02.26. Agrega nuevo párrafo.
+- Modificado por D.S. 5 – D.O. 22.05.2026, elimina la palabra "existentes" en el inciso primero (vigente desde el 22.06.2026).
+- 'Corregido el 2026-11-30: "de acuerdo con los artículos", como dice el número 10.1 del D.S. 10 – D.O. 23.02.2026 (CVE 2768519) y LeyChile; la versión MINVU de marzo de 2026 decía "de acuerdo a los artículos".'
 - Modificado por D.S. 10 – D.O. 23.02.26. Agrega frase.
+- Modificado por D.S. 5 – D.O. 22.05.2026, elimina la palabra "existentes" en el inciso segundo (vigente desde el 22.06.2026).
 - Modificado por D.S. 10 – D.O. 23.02.26. Agrega frase.
+- 'Modificado por D.S. 10 – D.O. 23.02.2026, agrega en el inciso tercero, después de "Los permisos", la frase "u otras técnicas habilitantes alternativas" (vigente desde el 25.04.2026). Corregido el 2026-11-30 según el texto del Diario Oficial (CVE 2768519) y LeyChile: la versión MINVU de marzo de 2026 omitía la palabra "habilitantes".'
 - Modificado por D.S. 10 – D.O. 23.02.26. Agrega frase.
 - Modificado por D.S. 68 – D.O. 02.10.2026, agrega inciso final.
+- Modificado por D.S. 5 – D.O. 22.05.2026, elimina la palabra "existentes" en el epígrafe que antecede al artículo 7.2.2. (vigente desde el 22.06.2026).
 resumen: "En zonas de catástrofe, permisos y recepciones simplificados para obra nueva, reparación y regularización ligados a la reconstrucción; se piden dentro de 2 años del decreto (prorrogable), la DOM resuelve en 30 días; la reposición permite hasta +20%."
 palabras_clave: ["zona de catástrofe", "reconstrucción", "terremoto", "permiso simplificado", "reposición", "plazo de 2 años", "20% de ampliación", "declaración jurada de inicio de obras", "inhabitabilidad", "excepciones de urbanización"]
 relaciones:
@@ -22,11 +27,19 @@ relaciones:
 
 ## Texto literal
 
-**Artículo 7.2.1.** En las zonas que hubieren sido decretadas afectadas por catástrofe podrán aprobarse permisos para nuevas edificaciones y la recepción de sus obras, o permisos de reparación y su recepción para la regularización de construcciones existentes, con las normas especiales y procedimientos simplificados establecidos en este Capítulo, cuando formen parte de los planes de reconstrucción regionales o municipales, o se trate de reconstruir o reponer edificaciones dañadas por la catástrofe. Lo anterior, sin perjuicio de las excepciones que se señalan en este capítulo, que habilitan la ejecución de obras mediante la presentación y archivo de declaraciones juradas de inicio de obras y término de ejecución, de acuerdo a los artículos 1.6.3. y 1.6.11. de esta Ordenanza, respectivamente.
+**Artículo 7.2.1.** En las zonas que hubieren sido decretadas afectadas por catástrofe podrán aprobarse permisos para nuevas edificaciones y la recepción de sus obras, o permisos de reparación y su recepción para la regularización de construcciones, con las normas especiales y procedimientos simplificados establecidos en este Capítulo, cuando formen parte de los planes de reconstrucción regionales o municipales, o se trate de reconstruir o reponer edificaciones dañadas por la catástrofe. Lo anterior, sin perjuicio de las excepciones que se señalan en este capítulo, que habilitan la ejecución de obras mediante la presentación y archivo de declaraciones juradas de inicio de obras y término de ejecución, de acuerdo con los artículos 1.6.3. y 1.6.11. de esta Ordenanza, respectivamente.
 
-Las solicitudes de aprobación de permisos de edificación o permisos de reparación para la regularización de construcciones existentes, así como las declaraciones juradas de inicio de obras, deberán ingresarse a la respectiva Dirección de Obras Municipales, dentro del plazo máximo de dos años, contado desde la fecha de publicación en el Diario Oficial del decreto que declaró la zona afectada por catástrofe; plazo que se podrá prorrogar mediante decreto supremo del Ministerio de Vivienda y Urbanismo, hasta por igual período, por una sola vez.
+*[Modificado por D.S. 5 – D.O. 22.05.2026, elimina la palabra "existentes" en el inciso primero (vigente desde el 22.06.2026).]*
 
-Los permisos u otras técnicas alternativas a los que se refiere el presente Capítulo no requerirán autorizaciones o pronunciamientos de otros organismos de la administración del Estado, salvo las contenidas en este Capítulo, o que se trate de modificaciones de cauces a los que se refiere el artículo 116 bis D) de la Ley General de Urbanismo y Construcciones.
+*[Corregido el 2026-11-30: "de acuerdo con los artículos", como dice el número 10.1 del D.S. 10 – D.O. 23.02.2026 (CVE 2768519) y LeyChile; la versión MINVU de marzo de 2026 decía "de acuerdo a los artículos".]*
+
+Las solicitudes de aprobación de permisos de edificación o permisos de reparación para la regularización de construcciones, así como las declaraciones juradas de inicio de obras, deberán ingresarse a la respectiva Dirección de Obras Municipales, dentro del plazo máximo de dos años, contado desde la fecha de publicación en el Diario Oficial del decreto que declaró la zona afectada por catástrofe; plazo que se podrá prorrogar mediante decreto supremo del Ministerio de Vivienda y Urbanismo, hasta por igual período, por una sola vez.
+
+*[Modificado por D.S. 5 – D.O. 22.05.2026, elimina la palabra "existentes" en el inciso segundo (vigente desde el 22.06.2026).]*
+
+Los permisos u otras técnicas habilitantes alternativas a los que se refiere el presente Capítulo no requerirán autorizaciones o pronunciamientos de otros organismos de la administración del Estado, salvo las contenidas en este Capítulo, o que se trate de modificaciones de cauces a los que se refiere el artículo 116 bis D) de la Ley General de Urbanismo y Construcciones.
+
+*[Modificado por D.S. 10 – D.O. 23.02.2026, agrega en el inciso tercero, después de "Los permisos", la frase "u otras técnicas habilitantes alternativas" (vigente desde el 25.04.2026). Corregido el 2026-11-30 según el texto del Diario Oficial (CVE 2768519) y LeyChile: la versión MINVU de marzo de 2026 omitía la palabra "habilitantes".]*
 
 Los proyectos de edificación o de regularización señalados en este Capítulo podrán acogerse a las normas especiales de viviendas económicas y al régimen de copropiedad inmobiliaria establecido en la ley N° 21.442, debiendo indicarse aquello, en la respectiva solicitud de permiso de edificación o reparación, o en la declaración jurada de inicio de obras, y cumpliendo en cada proyecto con las normas que corresponda para dicho fin.
 
@@ -41,3 +54,5 @@ Las Direcciones de Obras Municipales, deberán pronunciarse dentro del plazo de 
 En los casos señalados en los incisos precedentes, la Secretaría Regional Ministerial de Vivienda y Urbanismo podrá autorizar excepciones respecto de las obligaciones de urbanización. Dicha facultad se ejercerá sin perjuicio de lo previsto en los artículos 2.3.8. y 3.2.9. de esta Ordenanza, así como de las eventuales modificaciones que deban efectuarse a los Planes Reguladores o Planes Seccionales que se realicen de conformidad con el artículo 27 del decreto supremo N° 104, de 1977, del Ministerio del Interior, que Fija el texto refundido, coordinado y sistematizado del Título I de la ley N° 16.282, que Fija disposiciones permanentes para casos de sismos o catástrofes, regulados en el Capítulo 1 de este Título. La Secretaría Regional Ministerial de Vivienda y Urbanismo deberá procurar que las excepciones que otorgue de acuerdo con lo señalado en este artículo sean concordantes con los planes reguladores, planes seccionales o modificaciones de los mismos que se realicen de acuerdo con el artículo 27 del referido cuerpo legal. Con esto, la Dirección de Obras Municipales deberá aplicar las excepciones autorizadas por la Secretaría Regional Ministerial de Vivienda y Urbanismo para el otorgamiento de permisos y recepciones de las obras de urbanización contempladas en este inciso.
 
 *[Modificado por D.S. 68 – D.O. 02.10.2026, agrega inciso final.]*
+
+*[Modificado por D.S. 5 – D.O. 22.05.2026, elimina la palabra "existentes" en el epígrafe que antecede al artículo 7.2.2. (vigente desde el 22.06.2026).]*

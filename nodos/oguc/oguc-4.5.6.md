@@ -5,7 +5,7 @@ fuente: OGUC
 titulo: Artículo 4.5.6.
 padre: oguc-titulo-4-cap-5
 vigencia: vigente
-version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
+version: OGUC marzo 2026 + D.S. 5/2025 (D.O. 22.05.2026) + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '326'
 modificaciones: []
 resumen: "Tabla de volumen de aire y superficie por alumno en salas, talleres, laboratorios y bibliotecas según nivel; hogares estudiantiles: 5 m2 por cama en dormitorios. Altura mínima de recintos de 2,20 m."

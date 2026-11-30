@@ -5,7 +5,7 @@ fuente: OGUC
 titulo: Artículo 5.1.19.
 padre: oguc-titulo-5-cap-1
 vigencia: vigente
-version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
+version: OGUC marzo 2026 + D.S. 5/2025 (D.O. 22.05.2026) + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '410'
 modificaciones:
 - Modificado por D.S. 173 – D.O. 12.03.97; por D.S. 120 – D.O. 11.11.97; por D.S. 75 – D.O. 25.06.01, sustituye artículo.

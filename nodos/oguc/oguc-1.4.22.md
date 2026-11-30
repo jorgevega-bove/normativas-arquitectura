@@ -5,9 +5,10 @@ fuente: OGUC
 titulo: Artículo 1.4.22.
 padre: oguc-titulo-1-cap-4
 vigencia: vigente
-version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
+version: OGUC marzo 2026 + D.S. 5/2025 (D.O. 22.05.2026) + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: 67-68
 modificaciones:
+- Modificado por D.S. 5 – D.O. 22.05.2026, reemplaza "subdivisiones afectas" por "divisiones afectas" (vigente desde el 22.06.2026).
 - Modificación D.S. 57 – D.O. 06.04.23, agrega nuevo artículo.
 resumen: "Las DOM y SEREMI deben enviar cada mes, hasta el día 15, al sistema en línea del Minvu la información de solicitudes y aprobaciones de anteproyectos, permisos, loteos, modificaciones y recepciones."
 palabras_clave: ["reporte mensual", "sistema de información", "permisos", "recepciones", "estado de tramitación", "DDU", "28 undecies"]
@@ -30,7 +31,9 @@ a) Anteproyectos de cualquier tipo.
 
 b) Permisos de edificación de obra nueva, ampliaciones mayores a 100 m2, reconstrucciones de cualquier tipo y alteraciones en edificios ligados a Monumentos Nacionales, inmuebles o zonas de conservación histórica.
 
-c) Permisos de Loteos y subdivisiones afectas.
+c) Permisos de Loteos y divisiones afectas.
+
+*[Modificado por D.S. 5 – D.O. 22.05.2026, reemplaza "subdivisiones afectas" por "divisiones afectas" (vigente desde el 22.06.2026).]*
 
 d) Modificaciones de proyecto de cualquiera de las actuaciones de los literales b) o
 

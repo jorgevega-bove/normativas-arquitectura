@@ -5,7 +5,7 @@ fuente: OGUC
 titulo: Artículo 1.6.10.
 padre: oguc-titulo-1-cap-6
 vigencia: vigente
-version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
+version: OGUC marzo 2026 + D.S. 5/2025 (D.O. 22.05.2026) + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '77'
 modificaciones: []
 resumen: "El propietario informa de inmediato a la DOM el cese o desistimiento de los profesionales que firmaron la declaración jurada y el cambio de propietario, conforme al art. 5.1.20."

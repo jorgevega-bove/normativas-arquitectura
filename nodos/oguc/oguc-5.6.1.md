@@ -5,7 +5,7 @@ fuente: OGUC
 titulo: Artículo 5.6.1.
 padre: oguc-titulo-5-cap-6
 vigencia: vigente
-version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
+version: OGUC marzo 2026 + D.S. 5/2025 (D.O. 22.05.2026) + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '439'
 modificaciones: []
 resumen: "El capítulo de construcciones de albañilería y madera no aplica a obras con cargas extraordinarias, repetidas o vibratorias (los sismos no cuentan) y solo rige para construcciones de uno y dos pisos."

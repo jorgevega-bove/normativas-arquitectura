@@ -5,7 +5,7 @@ fuente: OGUC
 titulo: Artículo 2.8.2.
 padre: oguc-titulo-2-cap-8
 vigencia: vigente
-version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
+version: OGUC marzo 2026 + D.S. 5/2025 (D.O. 22.05.2026) + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: 210-211
 modificaciones: []
 resumen: "En áreas metropolitanas o con plan intercomunal, las Seremis Minvu y Transportes elaboran el plan intercomunal de inversiones en movilidad y espacio público; al menos 40% de los aportes se destina a sus obras; se actualiza cada 10 años."

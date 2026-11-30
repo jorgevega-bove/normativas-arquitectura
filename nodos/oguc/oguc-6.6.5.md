@@ -5,7 +5,7 @@ fuente: OGUC
 titulo: Artículo 6.6.5.
 padre: oguc-titulo-6-cap-6
 vigencia: vigente
-version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
+version: OGUC marzo 2026 + D.S. 5/2025 (D.O. 22.05.2026) + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '515'
 modificaciones: []
 resumen: "La propuesta se consulta a los municipios (60 días, prorrogables 30) y luego el Ministro la aprueba o rechaza por resolución fundada, que se publica en el Diario Oficial y en el sitio del MINVU."

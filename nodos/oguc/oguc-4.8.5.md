@@ -5,7 +5,7 @@ fuente: OGUC
 titulo: Artículo 4.8.5.
 padre: oguc-titulo-4-cap-8
 vigencia: vigente
-version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
+version: OGUC marzo 2026 + D.S. 5/2025 (D.O. 22.05.2026) + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: 351-352
 modificaciones:
 - Modificado por D.S. 11 – D.O. 09 .08.21, agrega nuevo artículo.

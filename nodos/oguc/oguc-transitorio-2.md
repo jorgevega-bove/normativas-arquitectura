@@ -5,7 +5,7 @@ fuente: OGUC
 titulo: Artículo transitorio (D.S. 12, D.O. 2021)
 padre: oguc-transitorios
 vigencia: vigente
-version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
+version: OGUC marzo 2026 + D.S. 5/2025 (D.O. 22.05.2026) + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: 548-550
 modificaciones:
 - Disposición Transitoria agregada a esta Ordenanza por el numeral 2 del Artículo 1° del D.S. 12 – D.O. 14.09.2021.

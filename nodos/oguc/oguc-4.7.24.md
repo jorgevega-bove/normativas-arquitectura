@@ -5,7 +5,7 @@ fuente: OGUC
 titulo: Artículo 4.7.24.
 padre: oguc-titulo-4-cap-7
 vigencia: vigente
-version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
+version: OGUC marzo 2026 + D.S. 5/2025 (D.O. 22.05.2026) + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: 346-348
 modificaciones:
 - Modificado por D.S. 48 – D.O. 16.03.18, reemplaza artículo.
@@ -32,7 +32,7 @@ Recinto fuera de la sala, que contendrá los proyectores del tipo opto-mecánico
 
 - Tendrán un cubo interior de 20 m3 a lo menos por cada aparato proyector.
 
-- Estarán provistas ele medios adecuados para extinguir el incendio de películas.
+- Estarán provistas de <!-- corregido el 2026-11-30: la fuente decía "ele"; texto según LeyChile --> medios adecuados para extinguir el incendio de películas.
 
 - Tendrán una sola puerta de acceso, que abrirá hacia afuera y que cerrará en forma hermética.
 

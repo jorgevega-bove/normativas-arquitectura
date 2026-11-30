@@ -5,7 +5,7 @@ fuente: OGUC
 titulo: Artículo 4.1.7.
 padre: oguc-titulo-4-cap-1
 vigencia: vigente
-version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
+version: OGUC marzo 2026 + D.S. 5/2025 (D.O. 22.05.2026) + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: 241-247
 modificaciones:
 - Modificado por D.S. 30 – D.O. 15.05.23, sustituye guarismo.

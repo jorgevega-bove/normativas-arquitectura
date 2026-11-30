@@ -6,7 +6,7 @@ titulo: 'Título 5, Capítulo 8: Faenas constructivas'
 padre: oguc-titulo-5
 nombre: FAENAS CONSTRUCTIVAS
 vigencia: vigente
-version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
+version: OGUC marzo 2026 + D.S. 5/2025 (D.O. 22.05.2026) + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: 461-467
 modificaciones:
 - (epígrafe «Demoliciones») Modificado por D.S. 75 - D.O. 25.06.01, agrega acápite.

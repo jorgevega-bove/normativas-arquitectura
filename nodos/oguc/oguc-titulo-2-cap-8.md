@@ -6,7 +6,7 @@ titulo: 'Título 2, Capítulo 8: De los planes de inversiones en infraestructura
 padre: oguc-titulo-2
 nombre: DE LOS PLANES DE INVERSIONES EN INFRAESTRUCTURA DE MOVILIDAD Y ESPACIO PÚBLICO.
 vigencia: vigente
-version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
+version: OGUC marzo 2026 + D.S. 5/2025 (D.O. 22.05.2026) + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: 209-211
 modificaciones:
 - Modificado por D.S. 14 – D.O. 22.02.18, agrega capítulo y su articulado.

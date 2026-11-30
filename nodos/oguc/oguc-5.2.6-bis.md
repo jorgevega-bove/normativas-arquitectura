@@ -5,7 +5,7 @@ fuente: OGUC
 titulo: Artículo 5.2.6. Bis.
 padre: oguc-titulo-5-cap-2
 vigencia: vigente
-version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
+version: OGUC marzo 2026 + D.S. 5/2025 (D.O. 22.05.2026) + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: 426-427
 modificaciones:
 - Modificado por D.S. 22 – D.O. 16.04.24; por D.S. 28 – D.O. 23.01.26, pasa a ser bis y reemplaza guarismo.

@@ -5,10 +5,11 @@ fuente: OGUC
 titulo: Artículo 7.3.2.
 padre: oguc-titulo-7-cap-3
 vigencia: vigente
-version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
+version: OGUC marzo 2026 + D.S. 5/2025 (D.O. 22.05.2026) + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '537'
 modificaciones:
 - Modificado por D.S. 10 – D.O. 23.02.26, reemplaza frase.
+- 'Corregido el 2026-11-30: "este Capítulo", como dice el número 16 del D.S. 10 – D.O. 23.02.2026 (CVE 2768519) y LeyChile; la versión MINVU de marzo de 2026 decía "esta Capítulo".'
 resumen: "Las recepciones o declaraciones juradas de término de obra en zonas de catástrofe no requieren pronunciamiento de otros organismos, salvo modificación de cauces (art. 116 bis D LGUC)."
 palabras_clave: ["recepción", "declaración jurada de término", "catástrofe", "otros organismos", "cauces", "sin autorizaciones"]
 relaciones:
@@ -18,4 +19,6 @@ relaciones:
 
 ## Texto literal
 
-**Artículo 7.3.2.** Las recepciones o las declaraciones juradas de término de ejecución, a las que se refiere esta Capítulo, no requerirán autorizaciones o pronunciamientos de otros organismos del Estado, salvo que se trate de modificaciones de cauces a los que se refiere el artículo 116 bis D) de la Ley General de Urbanismo y Construcciones.
+**Artículo 7.3.2.** Las recepciones o las declaraciones juradas de término de ejecución, a las que se refiere este Capítulo, no requerirán autorizaciones o pronunciamientos de otros organismos del Estado, salvo que se trate de modificaciones de cauces a los que se refiere el artículo 116 bis D) de la Ley General de Urbanismo y Construcciones.
+
+*[Corregido el 2026-11-30: "este Capítulo", como dice el número 16 del D.S. 10 – D.O. 23.02.2026 (CVE 2768519) y LeyChile; la versión MINVU de marzo de 2026 decía "esta Capítulo".]*

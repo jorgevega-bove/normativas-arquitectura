@@ -5,7 +5,7 @@ fuente: OGUC
 titulo: Artículo 2.1.22.
 padre: oguc-titulo-2-cap-1
 vigencia: vigente
-version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
+version: OGUC marzo 2026 + D.S. 5/2025 (D.O. 22.05.2026) + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '127'
 modificaciones:
 - Modificado por D.S. 183 - D.O. 22.03.05; por D.S. 10 - D.O. 23.05.09, reemplaza artículo.

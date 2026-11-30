@@ -5,7 +5,7 @@ fuente: OGUC
 titulo: Disposición transitoria del D.S. 109 – D.O. 04.06.15
 padre: oguc-anexo
 vigencia: vigente
-version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
+version: OGUC marzo 2026 + D.S. 5/2025 (D.O. 22.05.2026) + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: 559-560
 modificaciones: []
 resumen: "Transitorio del D.S. 109/2015: si el plan regulador no fija dotación, edificios con carga de ocupación sobre 50 personas deben tener 1 estacionamiento de bicicletas por cada 2 de autos, con canjes por autos."

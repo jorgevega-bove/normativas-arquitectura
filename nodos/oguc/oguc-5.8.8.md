@@ -5,7 +5,7 @@ fuente: OGUC
 titulo: Artículo 5.8.8.
 padre: oguc-titulo-5-cap-8
 vigencia: vigente
-version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
+version: OGUC marzo 2026 + D.S. 5/2025 (D.O. 22.05.2026) + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '465'
 modificaciones: []
 resumen: "Los andamios fijos en vías públicas dejan libre 2,50 m de altura, tienen primer piso entablado con borde de 0,30 m y ancho máximo igual al de la acera menos 0,50 m. Sobre 12 m o cargas pesadas exigen planos y cálculos."

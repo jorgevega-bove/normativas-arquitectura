@@ -5,7 +5,7 @@ fuente: OGUC
 titulo: Artículo 1.2.8.
 padre: oguc-titulo-1-cap-2
 vigencia: vigente
-version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
+version: OGUC marzo 2026 + D.S. 5/2025 (D.O. 22.05.2026) + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '49'
 modificaciones: []
 resumen: "El inspector técnico fiscaliza que la obra cumpla las normas y el permiso; puede ser persona natural o jurídica independiente del constructor y responde subsidiariamente con este."

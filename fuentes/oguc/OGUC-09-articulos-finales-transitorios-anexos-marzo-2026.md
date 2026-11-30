@@ -4,6 +4,8 @@ Parte 9 de 9 · Marzo de 2026 · Páginas PDF 543–572.
 
 > Actualizada el 2026-11-07 con el D.S. N° 68, de 2026 (D.O. 02.10.2026, CVE 2882089), que modifica la OGUC, sobre la versión de marzo de 2026. Cambios en esta parte: disposición transitoria del D.S. 68 agregada al final del anexo de disposiciones transitorias de decretos modificatorios (corregido el 2026-11-30; antes estaba, con encabezado no literal, entre los artículos transitorios de la OGUC). Cada cambio está marcado con una línea *[Modificado por D.S. 68 – D.O. 02.10.2026, …]*. El nombre del archivo conserva «marzo-2026» por la versión base. La versión anterior (sin D.S. 68) está en la carpeta `_respaldo_OGUC_marzo-2026`.
 
+> Actualizada el 2026-11-30 tras cotejar la OGUC con la versión consolidada de LeyChile (idNorma 8201, versión 2026-10-02) y con los decretos publicados en el Diario Oficial. Se aplicó el D.S. N° 5, de 2025 (D.O. 22.05.2026, CVE 2812169; urbanizaciones voluntarias; vigente desde el 22.06.2026), que no estaba en la versión de marzo de 2026: se agregó su disposición transitoria al anexo de disposiciones de decretos modificatorios. Cada cambio está marcado con una línea *[Modificado por …]* o *[Corregido el 2026-11-30: …]*, o con un comentario «corregido» en las erratas. Detalle en `fuentes/NOTAS-transcripcion-original.md`.
+
 Fuente: `OGUC-completa-marzo-2026.md`. Las referencias de página corresponden al PDF original.
 
 Las tablas están transcritas a Markdown. Los encabezados de varios niveles se reúnen en cada columna y los valores de celdas combinadas se repiten cuando es necesario para conservar su ámbito. `<br>` representa un salto interno de celda. Las dos fórmulas con texto ilegible en la extracción del PDF se transcribieron desde la imagen y se presentan en notación matemática LaTeX. El diagrama de orientaciones de la página 255 se transcribe mediante sus rótulos y ángulos.
@@ -1469,6 +1471,12 @@ que obtengan el acuerdo del concejo municipal para someter el anteproyecto al pr
 participación ciudadana, conforme con lo establecido en el inciso cuarto del artículo 2.1.11. de  
 la mencionada Ordenanza, con posterioridad a la fecha de publicación de este acto  
 administrativo en el Diario Oficial.
+
+Disposición transitoria del D.S. Nº5 - D.O. 22.05.26
+
+DISPOSICIÓN TRANSITORIA.- Las disposiciones de este decreto comenzarán a regir transcurridos treinta días contados de la fecha de su publicación en el Diario Oficial, las cuales solo serán aplicables respecto de solicitudes y presentaciones ante las Direcciones de Obras Municipales que se realicen con posterioridad a su entrada en vigencia.
+
+*[Agregado por D.S. 5 – D.O. 22.05.2026: disposición transitoria del decreto (no se incorpora al texto de la OGUC); texto tomado del Diario Oficial N° 44.455, CVE 2812169. Según la DDU 547, el decreto rige desde el 22.06.2026. Alcance de la Contraloría al tomar razón (Of. N° OF92596/2026): la referencia del numeral 23 del decreto al "penúltimo párrafo" del numeral 3 del artículo 7.2.3. corresponde al antepenúltimo párrafo.]*
 
 Disposición transitoria del D.S. Nº68 - D.O. 02.10.26
 
