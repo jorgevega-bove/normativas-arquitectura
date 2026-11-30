@@ -336,8 +336,13 @@ def procesar_figuras(texto: str, nid: str, cid: str, meta: dict, base: dict, arg
             f"---\n{yaml_dump(cab)}---\n\n![{titulo}]({img_rel})\n\n## Rótulos literales\n\n{rot_md}\n\n"
             f"## Descripción (GENERADA, no oficial)\n\n{desc}\n", encoding="utf-8")
         # en el texto: enlace + título (si el título ya está justo antes como texto literal, no se repite)
-        previo = texto[:m.start()].rstrip().rsplit("\n", 1)[-1].strip()
-        linea_tit = "" if (not titulo or previo == titulo) else f"\n{titulo}"
+        # se compara sin marcas de énfasis y con la leyenda de una o dos líneas ("**Esquema 1**⏎(sin escala)")
+        def plano(s):
+            return " ".join(re.sub(r"\*\*|</?u>", "", s).split())
+        ult = texto[:m.start()].rstrip().split("\n\n")[-1]
+        lineas_ult = [l for l in ult.split("\n") if not l.strip().startswith("<!--")]
+        previo = {plano(" ".join(lineas_ult[-k:])) for k in (1, 2)}
+        linea_tit = "" if (not titulo or plano(titulo) in previo) else f"\n{titulo}"
         return f"![[{fid}]]{linea_tit}"
 
     return RE_FIG.sub(reemplazo, texto)
