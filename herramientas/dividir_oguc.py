@@ -54,16 +54,23 @@ SOLO_NUM_RE = re.compile(r'^\s*\d{1,4}(\s+\d{1,4})*\s*$')
 # Notas con el número dañado en la extracción ("17 1 1M8 odificado por …"): el número real es el
 # siguiente al de la nota anterior; los dígitos sobrantes son restos del pie de página.
 NOTA_DANADA_RE = re.compile(r'^(?:[\d ]+1M8 odificado|\d+(?:\s+\d+)+\s+Modificado)(?P<resto>.*)$')
+# "23 3 1D8 .O. 10.08.02, …": nota 3 con "D.O." partido por restos del pie de página
+NOTA_DANADA_DO_RE = re.compile(r'^\d+ (\d{1,2}) 1D8 \.O\.(.*)$')
 # Llamada a nota al final de línea: "plazos.2", "natural posible. 4", "inciso.1 2", "PLAZOS 1"
 LLAMADA_RE = re.compile(r'^(?P<pre>.*?[^\s\d])(?P<sep>\s*)(?P<num>\d{1,2}(?:\s+\d{1,2})*)(?P<fin>\s*)$')
 SUP_RE = re.compile(r'^\s*<sup>(\d{1,2})</sup>\s*$')
 # Unidades u otras palabras tras las que un número final NO es llamada
 NO_LLAMADA_PRE_RE = re.compile(r'(\bm|\bcm|\bmm|\bkm|\bNCh|N[°º]|\bart\.|\bD\.S\.|\bLey)$')
 # Llamadas a nota que no siguen ningún patrón regular: (página, texto, reemplazo, notas)
+# (con notas vacías la llamada se quita sin nota: la fuente no trae la nota en esa página)
 LLAMADAS_MANUALES = [
     (189, 'Distanciamiento 3 / Fachada con vano | Distanciamiento 3 / Fachada sin vano',
      'Distanciamiento / Fachada con vano | Distanciamiento / Fachada sin vano', [3]),
     (244, 'a partir de 0,30 m 1 de altura', 'a partir de 0,30 m de altura', [1]),
+    # p.173: el original llama a la nota 2 en el art. 2.3.10 pero la página no trae ninguna nota (irreductible)
+    (173, 'en la presente Ordenanza.2', 'en la presente Ordenanza.', []),
+    # p.56: llamada 3 en el art. 1.4.1 sin nota 3 en la página (la 3 está en la p.55); se quita sin nota
+    (56, 'del documento electrónico. 3', 'del documento electrónico.', []),
     (505, 'en el numeral 6 1 del artículo', 'en el numeral 6 del artículo', [1]),
 ]
 # Páginas donde el bloque de notas empieza con texto que continúa una nota de la página anterior
@@ -167,6 +174,9 @@ def limpiar_pagina(num, lineas, archivo):
                 or (x == '1' and NOTA_SIN_NUM_RE.match(sig))):
             inicio = k
             break
+    # el número de la primera nota puede venir en la línea anterior ("1  " / "Modificado por …")
+    if inicio is not None and inicio > 0 and re.match(r'^1$', ls[inicio - 1].strip()) and NOTA_SIN_NUM_RE.match(ls[inicio].strip()):
+        inicio -= 1
     if num in INICIO_NOTAS_MANUAL:
         for k, x in enumerate(ls):
             if x.strip().startswith(INICIO_NOTAS_MANUAL[num]):
@@ -213,6 +223,7 @@ def limpiar_pagina(num, lineas, archivo):
         x = x.strip()
         if not x:
             continue
+        x = NOTA_DANADA_DO_RE.sub(lambda mm: f'{mm.group(1)} D.O.{mm.group(2)}', x)
         md = NOTA_DANADA_RE.match(x)
         if md:
             n_rep = (max(notas) + 1) if notas else 1
@@ -316,6 +327,25 @@ def limpiar_pagina(num, lineas, archivo):
             return res
 
         elegidos = mejor(0, 0)[1]
+        # llamadas fuera de orden (el original numera algunas notas sin seguir el orden del texto):
+        # los candidatos fuertes sobrantes se aceptan si sus números son notas aún sin ubicar
+        usadas = {n for k in elegidos for n in candidatos[k][3]}
+        extra = []
+        for k, (fila, ini, fin, nums, fuerte, tipo) in enumerate(candidatos):
+            if k in elegidos or not fuerte or tipo != 'fin':
+                continue
+            texto_fila = cuerpo[fila][0].rstrip()
+            # llamada repetida de una nota ya ubicada: sólo si va pegada a una palabra o a su punto final
+            repetida = (all(n in notas and n for n in nums) and re.search(r'[a-záéíóúñ](\.\s?)?\d{1,2}$', texto_fila)
+                        and not re.search(r'\b(m|cm|mm|km)\.?\s?\d{1,2}$', texto_fila))
+            if not (all(n in esperadas - usadas for n in nums) or repetida):
+                continue
+            if any(candidatos[j][0] == fila and candidatos[j][1] < fin and ini < candidatos[j][2] for j in elegidos):
+                continue
+            extra.append(k)
+            usadas.update(nums)
+            INF.add('llamada_fuera_de_orden', f'{archivo} p.{num}: {cuerpo[fila][0].strip()[-60:]!r} -> nota {nums}')
+        elegidos = tuple(elegidos) + tuple(extra)
         # aplicar de derecha a izquierda dentro de cada fila
         for k in sorted(elegidos, key=lambda k: (candidatos[k][0], -candidatos[k][1])):
             fila, ini, fin, nums, fuerte, tipo = candidatos[k]
@@ -520,7 +550,7 @@ class Unidad:
         return mods
 
     def pagina_pdf(self):
-        ps = sorted({b.pagina for b in self.bloques if b.tipo == 'parr'} | self.paginas)
+        ps = sorted({b.pagina for b in self.bloques if b.tipo == 'parr' and b.pagina} | self.paginas)
         if not ps:
             return ''
         return str(ps[0]) if ps[0] == ps[-1] else f'{ps[0]}-{ps[-1]}'
@@ -668,6 +698,47 @@ def segmentar_titulos(bloques):
 def quitar_pag_finales(u):
     while u.bloques and u.bloques[-1].tipo == 'pag':
         u.bloques.pop()
+
+
+# Artículos eliminados o derogados que la versión MINVU de la OGUC no trae (ni siquiera como "Derogado."),
+# pero que existen en el texto de LeyChile: se crean con cuerpo "Derogado." para que la numeración y las
+# citas no queden rotas. La fuente no trae nota de derogación para ellos. verificar_oguc.py los excluye
+# de la comparación de fidelidad (su texto no está en la fuente).
+NOTA_SIN_FUENTE = ('Artículo eliminado o derogado; la versión MINVU de la OGUC no lo trae '
+                   '(figura como eliminado en el texto de LeyChile). La fuente no trae la nota de derogación.')
+DEROGADOS_SIN_FUENTE = {
+    'oguc-4.8.6': 'oguc-4.8.5',
+    'oguc-4.9.15': 'oguc-4.9.14',
+    'oguc-4.9.16': 'oguc-4.9.15',
+    'oguc-4.9.17': 'oguc-4.9.16',
+}
+
+
+def agregar_derogados_sin_fuente(unidades):
+    """Inserta los DEROGADOS_SIN_FUENTE justo después del artículo anterior, en su capítulo."""
+    nuevas = OrderedDict()
+
+    def crear(nid, previo, u_previo):
+        t, c, a = re.match(r'oguc-(\d+)\.(\d+)\.(\d+)$', nid).groups()
+        cab = f'Artículo {t}.{c}.{a}.'
+        n = Unidad('articulo', nid, cab, u_previo.padre)
+        n.extra['numero'] = (t, c, a)
+        n.notas_extra.append(NOTA_SIN_FUENTE)
+        n.bloques.append(Bloque([f'**{cab}** Derogado.'], 0, [], '', tipo='parr'))  # página 0: sin página en la fuente
+        cap = unidades[u_previo.padre]
+        cap.hijos.insert(cap.hijos.index(('id', previo)) + 1, ('id', nid))
+        INF.add('derogado_sin_fuente', nid)
+        return n
+
+    def poner(k, u):
+        nuevas[k] = u
+        for nid, previo in DEROGADOS_SIN_FUENTE.items():
+            if previo == k and nid not in unidades:
+                poner(nid, crear(nid, previo, u))
+
+    for k, u in unidades.items():
+        poner(k, u)
+    return nuevas
 
 
 def vigencia_de(texto_articulo):
@@ -1103,6 +1174,7 @@ def main():
     for u in list(uds_tit.values()) + list(finales.values()) + list(prelim.values()):
         quitar_pag_finales(u)
 
+    uds_tit = agregar_derogados_sin_fuente(uds_tit)
     articulos = [u for u in uds_tit.values() if u.tipo == 'articulo']
     orden_oguc = [u.id for u in articulos]
     ids_oguc = set(orden_oguc)
@@ -1142,7 +1214,7 @@ def main():
             u.titulo = f'Título {t}, Capítulo {c}: {nombre.capitalize()}'
 
     def paginas_desc(u):
-        ps = {b.pagina for b in u.bloques if b.tipo == 'parr'} | set(u.paginas)
+        ps = {b.pagina for b in u.bloques if b.tipo == 'parr' and b.pagina} | set(u.paginas)
         for t, h in u.hijos:
             if t == 'id' and h in todas:
                 ps |= paginas_desc(todas[h])
@@ -1253,6 +1325,9 @@ def main():
         mods = []
         for b in d['bloques']:
             mods.extend(b.notas)
+            if b.tipo == 'parr':
+                # marcas '*[Modificado por …]*' / '*[Corregido el …]*' dentro del texto de la definición
+                mods.extend(m.group(1).strip() for m in (MARCA_DS68_RE.match(l.strip()) for l in b.lineas) if m)
         cab['modificaciones'] = mods
         cab['resumen'] = ''
         cab['palabras_clave'] = Lista()

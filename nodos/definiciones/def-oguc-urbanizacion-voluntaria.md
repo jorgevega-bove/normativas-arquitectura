@@ -9,7 +9,8 @@ definido_en: oguc-1.1.2
 vigencia: vigente
 version: OGUC marzo 2026 + D.S. 5/2025 (D.O. 22.05.2026) + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: '41'
-modificaciones: []
+modificaciones:
+- Modificado por D.S. 5 – D.O. 22.05.2026, agrega definición (vigente desde el 22.06.2026).
 resumen: "Obras de urbanización ejecutadas en el espacio público existente por un interesado, o dentro de un predio por su propietario, desvinculadas de la división del suelo y siempre sujetas a aprobación previa de la municipalidad."
 palabras_clave: ["urbanización voluntaria", "urbanizar", "obras de urbanización", "espacio público", "desvinculada de la división del suelo", "aprobación municipal", "cesión voluntaria"]
 relaciones:

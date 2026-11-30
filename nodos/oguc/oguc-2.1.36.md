@@ -10,6 +10,7 @@ pagina_pdf: 136-137
 modificaciones:
 - Modificado por letra a) del número 7. del D.S 1 – D.O. 12.12.13; D.S. 1 del 2013 derogado por D.S. 33 – D.O. 08.04.14; D.S. 25 – D.O. 26.11.24, reemplaza inciso
 - Modificado por letra b) del número 7. del D.S 1 – D.O. 12.12.13; D.S. 1 del 2013 derogado por D.S. 33 – D.O. 08.04.14
+- Modificado por letra a) del número 7. del D.S 1 – D.O. 12.12.13; D.S. 1 del 2013 derogado por D.S. 33 – D.O. 08.04.14; D.S. 25 – D.O. 26.11.24, reemplaza inciso
 - Modificado por D.S. 02 – D.O 23.06.25 que agrega frase; y rectificación D.O. 27.06.25.
 - Modificado por letra c) del número 7. del D.S 1 – D.O. 12.12.13; D.S. 1 del 2013 derogado por D.S. 33 – D.O. 08.04.14; D.S. 25 – D.O. 26.11.24, reemplaza inciso
 - Modificado por letra d) del número 7. del D.S 1 – D.O. 12.12.13; D.S. 1 del 2013 derogado por D.S. 33 – D.O. 08.04.14.
@@ -29,7 +30,7 @@ relaciones:
 
 1. Equipamiento Mayor: El que contempla una carga de ocupación superior a 6.000 personas y sólo se podrá ubicar en predios que enfrenten vías expresas y troncales.
 
-2. Equipamiento Mediano: El que contempla una carga de ocupación superior a 1.000 y hasta 6.000 personas y sólo se podrá ubicar en predios que enfrenten vías colectoras, troncales o expresas.3
+2. Equipamiento Mediano: El que contempla una carga de ocupación superior a 1.000 y hasta 6.000 personas y sólo se podrá ubicar en predios que enfrenten vías colectoras, troncales o expresas.
 
 <!-- pág. 137 -->
 

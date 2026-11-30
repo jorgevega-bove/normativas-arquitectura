@@ -21,6 +21,7 @@ modificaciones:
 - Modificado por D.S. 109 – D.O. 04.06.15, elimina letra m)
 - Modificado por D.S. 75 – D.O. 25.06.01, reemplaza letra h).
 - Modificado por D.S. 75 – D.O. 25.06.01, reemplaza guarismo.
+- Modificado por D.S. 75 – D.O. 25.06.01, reemplaza guarismo.
 - Modificado por D.S. 109 – D.O. 04.06.15, elimina letra m)
 - Modificado por D.S. 75 – D.O. 25.06.01, reemplaza guarismo.
 - Modificado por D.S. 75 – D.O. 25.06.01, reemplaza guarismo.
@@ -155,7 +156,7 @@ h) Permite estacionamiento de vehículos, para lo cuál deberá contar con banda
 
 i) La distancia entre líneas oficiales no debe ser inferior a 15 m.
 
-j) El ancho mínimo de su calzada pavimentada no debe ser inferior a 7 m , tanto si se trata de un sólo sentido de tránsito o doble sentido de tránsito.2
+j) El ancho mínimo de su calzada pavimentada no debe ser inferior a 7 m , tanto si se trata de un sólo sentido de tránsito o doble sentido de tránsito.
 
 k) Debe estar conformada por un sólo cauce.
 

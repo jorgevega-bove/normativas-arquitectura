@@ -8,7 +8,6 @@ vigencia: vigente
 version: OGUC marzo 2026 + D.S. 5/2025 (D.O. 22.05.2026) + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: 101-103
 modificaciones:
-- Modificado por D.S. 57 – D.O. 06.04.23, reemplaza artículo.
 - Modificado por D.S. 4 – D.O. 06.02.26, reemplaza letra.
 - Modificado por D.S. 57 – D.O. 06.04.23, agrega nuevo artículo 2.1.9. Bis.
 resumen: "Enmiendas no sustantivas al plan intercomunal: densidades +-20%, áreas verdes bajo 5%, vialidad, usos productivos; municipios opinan en 30 días, exposición 30 días y observaciones 15 días; aprueba el Consejo Regional sin imagen objetivo."

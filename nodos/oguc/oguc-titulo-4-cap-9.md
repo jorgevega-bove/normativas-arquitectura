@@ -12,7 +12,7 @@ modificaciones:
 - Modificado por D.S. 40 – D.O. 20.06.95; por D.S. 75 – D.O. 25.06.01, reemplaza denominación.
 resumen: "Hoteles, residenciales, hogares y hospederías (arts. 4.9.1 a 4.9.14)."
 palabras_clave: ["hoteles", "residenciales", "hospedaje", "hostales", "hogares", "hospederías", "alojamiento", "moteles"]
-hijos: [oguc-4.9.1, oguc-4.9.2, oguc-4.9.3, oguc-4.9.4, oguc-4.9.5, oguc-4.9.6, oguc-4.9.7, oguc-4.9.8, oguc-4.9.9, oguc-4.9.10, oguc-4.9.11, oguc-4.9.12, oguc-4.9.13, oguc-4.9.14]
+hijos: [oguc-4.9.1, oguc-4.9.2, oguc-4.9.3, oguc-4.9.4, oguc-4.9.5, oguc-4.9.6, oguc-4.9.7, oguc-4.9.8, oguc-4.9.9, oguc-4.9.10, oguc-4.9.11, oguc-4.9.12, oguc-4.9.13, oguc-4.9.14, oguc-4.9.15, oguc-4.9.16, oguc-4.9.17]
 ---
 
 ## Texto literal
@@ -36,3 +36,6 @@ HOTELES, RESIDENCIALES, HOGARES Y HOSPEDERÍAS
 - [[oguc-4.9.12]]
 - [[oguc-4.9.13]]
 - [[oguc-4.9.14]]
+- [[oguc-4.9.15]]
+- [[oguc-4.9.16]]
+- [[oguc-4.9.17]]

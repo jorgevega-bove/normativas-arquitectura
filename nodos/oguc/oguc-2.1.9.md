@@ -7,7 +7,8 @@ padre: oguc-titulo-2-cap-1
 vigencia: vigente
 version: OGUC marzo 2026 + D.S. 5/2025 (D.O. 22.05.2026) + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: 100-101
-modificaciones: []
+modificaciones:
+- Modificado por D.S. 57 – D.O. 06.04.23, reemplaza artículo.
 resumen: "La Seremi Minvu elabora el plan intercomunal o metropolitano: imagen objetivo, consulta pública, municipios opinan en 30 días (silencio es aprobación) y aprueba el Gobierno Regional; sus disposiciones se incorporan a los planes comunales."
 palabras_clave: ["elaboración del PRI", "plan regulador metropolitano", "Seremi", "consejo regional", "consulta pública", "gobierno regional", "límite urbano", "SII", "tramitación"]
 relaciones:
@@ -35,4 +36,4 @@ Si el proyecto aprobado en definitiva, rechaza o altera la propuesta de modifica
 
 Las disposiciones del Plan Regulador Intercomunal se entenderán automáticamente incorporadas a los Planes Reguladores Comunales.
 
-Los planos originales del Plan Regulador Intercomunal o Metropolitano deberán llevar la firma del Gobernador Regional y del Secretario Regional Ministerial de Vivienda y Urbanismo.1
+Los planos originales del Plan Regulador Intercomunal o Metropolitano deberán llevar la firma del Gobernador Regional y del Secretario Regional Ministerial de Vivienda y Urbanismo.

@@ -8,7 +8,8 @@ vigencia: vigente
 version: OGUC marzo 2026 + D.S. 5/2025 (D.O. 22.05.2026) + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: 403-404
 modificaciones:
-- D.O. 10.08.02, rectifica expresión. 23 3 1D8 .O. 10.08.02, rectifica expresión.
+- D.O. 10.08.02, rectifica expresión.
+- D.O. 10.08.02, rectifica expresión.
 - Modificado por D.S. 112 – D.O. 05.01.93; por D.S. 173 – D.O. 12.03.97; por D.S. 115 – D.O. 03.08.02, reemplaza artículo.
 resumen: "Toda edificación requiere proyecto de cálculo estructural de ingeniero o arquitecto, con memoria y planos; se exceptúan las menores de 100 m², obras menores y clases C a F con carga de ocupación bajo 20 personas."
 palabras_clave: ["cálculo estructural", "proyecto estructural", "memoria de cálculo", "planos de estructura", "ingeniero civil", "exención de cálculo", "100 m²", "calculista"]
@@ -37,7 +38,7 @@ Los planos de estructura contendrán los siguientes dibujos:
 
 1. Plantas de fundaciones y de cada piso o grupo de pisos iguales, a escala entre 1:100 y 1:10. En estos planos se indicará la ubicación de los distintos conductos colectivos, tales como de ventilación ambiental, de evacuación de gases de la combustión y de basura, cuando fuere necesario.
 
-2. Secciones generales indispensables para definir las diversas partes de la estructura a escala entre 1:100 y 1:10. 3
+2. Secciones generales indispensables para definir las diversas partes de la estructura a escala entre 1:100 y 1:10.
 
 <!-- pág. 404 -->
 

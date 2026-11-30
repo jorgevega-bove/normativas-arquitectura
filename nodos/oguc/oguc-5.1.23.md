@@ -7,7 +7,8 @@ padre: oguc-titulo-5-cap-1
 vigencia: vigente
 version: OGUC marzo 2026 + D.S. 5/2025 (D.O. 22.05.2026) + D.S. 68 (D.O. 02.10.2026)
 pagina_pdf: 412-413
-modificaciones: []
+modificaciones:
+- Modificado por D.S. 173 - D.O. 12.03.97; por D.S. 75 – D.O. 25.06.01, sustituye artículo.
 resumen: "Permite recepcionar una edificación por partes si cada una puede habilitarse independientemente: carta del arquitecto, planos de lo terminado, cuadro de superficies, cuota de estacionamientos y certificados parciales."
 palabras_clave: ["recepción parcial", "recepción definitiva parcial", "habilitación independiente", "certificados de servicios", "estacionamientos", "recepción por etapas"]
 relaciones:
@@ -29,4 +30,4 @@ En estos casos se estará al siguiente procedimiento:
 
 Cumplido lo anterior, el Director de Obras Municipales otorgará la recepción definitiva parcial de la obra, incorporando los antecedentes citados al expediente.
 
-En la solicitud de recepción definitiva parcial se deberán adjuntar los certificados de servicios que corresponda. Para estos efectos, las empresas de servicios otorgarán los respectivos certificados parciales que correspondan.1
+En la solicitud de recepción definitiva parcial se deberán adjuntar los certificados de servicios que corresponda. Para estos efectos, las empresas de servicios otorgarán los respectivos certificados parciales que correspondan.

@@ -11,6 +11,7 @@ modificaciones:
 - Modificado por D.S. 25 – D.O. 21.11.12; por D.S. 7 – D.O. 28.09.23, pasa a ser inciso primero.
 - Modificado por D.S. 25 – D.O. 21.11.12, reemplaza oración inicial.
 - Modificado por D.S. 25 – D.O. 21.11.12, reemplaza oración inicial.
+- Modificado por D.S. 25 – D.O. 21.11.12, reemplaza oración inicial.
 - Modificado por D.S. 25 – D.O. 21.11.12, intercala inciso 6°.
 - Modificado por D.S. 25 – D.O. 21.11.12, sustituye expresión.
 - Modificado por D.S. 50 - D.O. 04.03.16, reemplaza párrafo.
@@ -30,7 +31,7 @@ relaciones:
 
 **Artículo 2.4.2.** Las exigencias de estacionamientos deberán cumplirse en el predio en que se emplaza el edificio que genera la obligación, o en otros predios o edificaciones que consulten estacionamientos y que no hubieren sido destinados al cumplimiento de tales exigencias respecto de otro edificio. En este último caso deberá cumplirse con las disposiciones señaladas en este artículo.
 
-Para los casos de estacionamientos ubicados en otros predios o edificaciones, la distancia entre el acceso de éstos y el acceso del edificio que genera la obligación, medida a través de un recorrido peatonal por vías de tránsito público, no podrá superar los 300 m tratándose de edificios de vivienda y 600 m en caso de otros usos.2
+Para los casos de estacionamientos ubicados en otros predios o edificaciones, la distancia entre el acceso de éstos y el acceso del edificio que genera la obligación, medida a través de un recorrido peatonal por vías de tránsito público, no podrá superar los 300 m tratándose de edificios de vivienda y 600 m en caso de otros usos.
 
 Tratándose del cumplimiento de las exigencias de estacionamientos en otros predios o edificaciones, el propietario deberá acreditar ante la Dirección de Obras Municipales, la compra, el arriendo u otro título que le permite la ocupación de dichos estacionamientos.
 

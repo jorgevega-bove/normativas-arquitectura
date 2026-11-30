@@ -21,6 +21,8 @@ from collections import defaultdict
 
 import yaml
 
+from dividir_oguc import DEROGADOS_SIN_FUENTE
+
 RAIZ = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 FUENTES = os.path.join(RAIZ, 'fuentes', 'oguc')
 NODOS = os.path.join(RAIZ, 'nodos')
@@ -155,7 +157,7 @@ def nodos_tokens(nodos):
                     visitar(m.group(1))
                 elif linea.strip():
                     toks += tokens(linea)   # epígrafe
-        else:
+        elif i not in DEROGADOS_SIN_FUENTE:  # su texto ("Derogado.") no está en la fuente
             toks += tokens(texto_literal(cuerpo))
     visitar('oguc')
     return toks, orden
