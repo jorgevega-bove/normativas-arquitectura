@@ -1,0 +1,25 @@
+---
+id: oguc-5.1.26
+tipo: articulo
+fuente: OGUC
+titulo: Artículo 5.1.26.
+padre: oguc-titulo-5-cap-1
+vigencia: vigente
+version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
+pagina_pdf: 415-416
+modificaciones:
+- Modificado por D.S. 115 – D.O. 03.08.02, agrega artículo.
+resumen: ''
+palabras_clave: []
+relaciones:
+  cita: [oguc-1.3.2]
+  cita_externa: []
+---
+
+## Texto literal
+
+**Artículo 5.1.26.** El informe favorable de Revisor de Proyecto de Cálculo Estructural en los casos que señala el artículo anterior, debe ser presentado ante la Dirección de Obras Municipales junto con la solicitud de permiso de edificación.
+
+No obstante, lo dispuesto en el inciso anterior, el propietario estará facultado para entregar el informe favorable del Revisor de Proyecto de Cálculo Estructural <!-- pág. 416 --> hasta el momento del otorgamiento del permiso de edificación. En todo caso, deberá acreditarse la contratación del Revisor de Proyecto de Cálculo Estructural al solicitarse el permiso de edificación.
+
+La infracción a lo dispuesto en el inciso anterior será sancionada con la paralización de la obra que dispondrá el Director de Obras Municipales por resolución fundada, sin perjuicio de la sanción por la infracción prevista en el número 9. del artículo 1.3.2. de la presente Ordenanza.

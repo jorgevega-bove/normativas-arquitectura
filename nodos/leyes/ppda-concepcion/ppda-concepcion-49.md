@@ -1,0 +1,28 @@
+---
+id: ppda-concepcion-49
+tipo: articulo
+fuente: D.S. 6/2018 MMA (PPDA Concepción Metropolitano)
+titulo: Artículo 49
+padre: ppda-concepcion-cap-4-sec-6-1
+vigencia: vigente
+version: BCN, versión única 17-DIC-2019
+modificaciones: []
+resumen: ''
+palabras_clave: []
+relaciones:
+  cita: []
+  cita_externa: []
+---
+
+## Texto literal
+
+**Artículo 49:** En un plazo máximo de 5 años desde la entrada en vigencia del presente decreto, los grandes establecimientos existentes deberán reducir sus emisiones de material particulado (MP) en al menos un 30% respecto de sus emisiones autorizadas.
+
+Se entenderá por emisión autorizada el menor valor entre (i) las emisiones declaradas o autorizadas por cada gran establecimiento al año 2013, o su primer año de funcionamiento, en caso de ser éste posterior a dicho año base; y, (ii) las emisiones autorizadas de conformidad con la normativa vigente dictada previo a la publicación de este decreto.
+
+La SEREMI del Medio Ambiente deberá calcular e informar a los grandes establecimientos existentes, dentro de los 18 meses siguientes a la publicación del presente decreto, su emisión anual autorizada de material particulado, en toneladas de MP al año.
+
+La meta de reducción de emisiones señalada podrá alcanzarse mediante mecanismos de compensación de emisiones y/o utilización de la Tabla Nº26 de equivalencias entre contaminantes.
+
+<!-- generado:inicio -->
+<!-- generado:fin -->

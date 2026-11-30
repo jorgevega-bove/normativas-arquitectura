@@ -1,0 +1,38 @@
+---
+id: lguc-titulo-5
+tipo: estructura
+fuente: LGUC
+titulo: Título V. De las mitigaciones y aportes al espacio público
+padre: lguc
+nivel: titulo
+vigencia: vigente
+version: LGUC MINVU act. 21-10-2026 (incorpora Ley 21.826, D.O. 24.06.2026)
+pagina_pdf: 127
+modificaciones:
+- Título V intercalado por el número 7) del Artículo Primero de la Ley N°20.958 – D.O. 15.10.16.
+hijos:
+- lguc-titulo-5-cap-1
+- lguc-titulo-5-cap-2
+- lguc-titulo-5-cap-3
+- lguc-titulo-5-cap-4
+- lguc-titulo-5-cap-5
+resumen: ''
+palabras_clave: []
+relaciones: {}
+---
+
+## Texto literal
+
+TITULO V
+De las mitigaciones y aportes al espacio público
+
+## Contenido
+
+- [[lguc-titulo-5-cap-1]] Capítulo I. Principios aplicables a las mitigaciones y aportes
+- [[lguc-titulo-5-cap-2]] Capítulo II. De las mitigaciones directas
+- [[lguc-titulo-5-cap-3]] Capítulo III. De los aportes al espacio público
+- [[lguc-titulo-5-cap-4]] Capítulo IV. De la mitigación y los incentivos en los instrumentos de planificación territorial
+- [[lguc-titulo-5-cap-5]] Capítulo V. De los aportes urbanos reembolsables
+
+<!-- generado:inicio -->
+<!-- generado:fin -->

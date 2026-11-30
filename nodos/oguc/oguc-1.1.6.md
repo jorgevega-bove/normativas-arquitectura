@@ -1,0 +1,28 @@
+---
+id: oguc-1.1.6
+tipo: articulo
+fuente: OGUC
+titulo: Artículo 1.1.6.
+padre: oguc-titulo-1-cap-1
+vigencia: vigente
+version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
+pagina_pdf: '44'
+modificaciones:
+- Modificado por D.S. 27 – D.O. 12.06.15, agrega oración.
+- Modificado por D.S. 75 – D.O. 25.06.01, agrega artículo.
+resumen: ''
+palabras_clave: []
+relaciones:
+  cita: []
+  cita_externa: []
+---
+
+## Texto literal
+
+**Artículo 1.1.6.** En las Secretarías Regionales Ministeriales de Vivienda y Urbanismo se mantendrán, a disposición de las personas que lo soliciten, los siguientes documentos:
+
+1. Los pronunciamientos que éstas emitan en cumplimiento de las facultades que les otorga la Ley General de Urbanismo y Construcciones. Las interpretaciones que efectúen a los Instrumentos de Planificación Territorial, deberán estar publicadas en los sitios web de cada una de las respectivas Secretarías Regionales Ministeriales.
+
+2. Los planos, ordenanzas y memorias explicativas de los planes reguladores intercomunales, comunales y seccionales de la respectiva región, incluyendo sus modificaciones y enmiendas.
+
+3. Las circulares emitidas por la División de Desarrollo Urbano del Ministerio de Vivienda y Urbanismo.

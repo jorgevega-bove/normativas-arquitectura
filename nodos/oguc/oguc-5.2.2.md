@@ -1,0 +1,23 @@
+---
+id: oguc-5.2.2
+tipo: articulo
+fuente: OGUC
+titulo: Artículo 5.2.2.
+padre: oguc-titulo-5-cap-2
+vigencia: vigente
+version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
+pagina_pdf: '421'
+modificaciones:
+- Modificado por D.S. 75 – D.O. 25.06.01, sustituye artículo.
+resumen: ''
+palabras_clave: []
+relaciones:
+  cita: [oguc-5.1.17, oguc-5.2.8]
+  cita_externa: []
+---
+
+## Texto literal
+
+**Artículo 5.2.2.** Las obras deberán ejecutarse en conformidad con los planos, especificaciones y demás antecedentes aprobados en el respectivo permiso y sus modificaciones, si las hubiere.
+
+En caso de existir modificaciones al proyecto aprobado, a sus especificaciones o antecedentes, se procederá conforme lo establece el artículo 5.1.17., salvo que se trate de modificaciones menores, las que podrán tramitarse conforme al artículo 5.2.8. de este mismo Capítulo.

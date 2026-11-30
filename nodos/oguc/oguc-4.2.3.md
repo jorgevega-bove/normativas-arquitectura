@@ -1,0 +1,21 @@
+---
+id: oguc-4.2.3
+tipo: articulo
+fuente: OGUC
+titulo: Artículo 4.2.3.
+padre: oguc-titulo-4-cap-2
+vigencia: vigente
+version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
+pagina_pdf: '283'
+modificaciones:
+- Modificado por D.S. 75 – D.O. 25.06.01, agrega artículo.
+resumen: ''
+palabras_clave: []
+relaciones:
+  cita: []
+  cita_externa: []
+---
+
+## Texto literal
+
+**Artículo 4.2.3.** El dimensionamiento de las vías de evacuación de una edificación se basará en la carga de ocupación correspondiente a la superficie servida por dichas vías.

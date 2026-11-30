@@ -1,0 +1,30 @@
+---
+id: lguc-transitorio-12
+tipo: articulo
+fuente: LGUC
+titulo: Artículo transitorio 12 (Ley 19.472)
+padre: lguc-transitorios
+vigencia: vigente
+version: LGUC MINVU act. 21-10-2026 (incorpora Ley 21.826, D.O. 24.06.2026)
+pagina_pdf: 149
+origen: Disposición transitoria de la ley Nº19.472, D.O. 16.09.96
+articulo_origen: Artículo transitorio
+modificaciones: []
+resumen: ''
+palabras_clave: []
+relaciones:
+  cita: []
+  cita_externa:
+  - Ley 19.472
+---
+
+## Texto literal
+
+Disposición transitoria de la ley Nº19.472, D.O. 16.09.96
+
+**Artículo transitorio. -** La presente ley comenzará a regir noventa días después de su publicación.
+
+Las modificaciones que se introducen por esta ley al decreto con fuerza de ley Nº 458, de 1975, Ley General de Urbanismo y Construcciones, sólo se aplicarán a los permisos que se otorguen con posterioridad a su vigencia.
+
+<!-- generado:inicio -->
+<!-- generado:fin -->

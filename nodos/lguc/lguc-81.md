@@ -1,0 +1,33 @@
+---
+id: lguc-81
+tipo: articulo
+fuente: LGUC
+titulo: Artículo 81
+padre: lguc-titulo-2-cap-6-parrafo-3
+vigencia: vigente
+version: LGUC MINVU act. 21-10-2026 (incorpora Ley 21.826, D.O. 24.06.2026)
+pagina_pdf: 64
+modificaciones: []
+resumen: ''
+palabras_clave: []
+relaciones:
+  cita: []
+  cita_externa: []
+---
+
+## Texto literal
+
+**Artículo 81º.-** Para prevenir el deterioro progresivo de un sector o barrio, la Municipalidad podrá ejercer las siguientes facultades:
+
+a) Fijar plazo a los propietarios para efectuar las reparaciones necesarias para evitar el colapso parcial o total de una construcción;
+
+b) Ordenar la construcción de cierros exteriores en los sitios eriazos, en plazos no inferiores a seis meses, con las características que señale el Plan Regulador y su Ordenanza Local, o las que se fijen a falta de aquéllos;
+
+c) Fijar plazo para conectarse a las redes públicas de agua potable y alcantarillado, cuando éstas existan, y
+
+d) Ordenar demoler las construcciones que amenacen ruina, o aquéllas construidas ilegalmente vulnerando las disposiciones del Plan Regulador, bajo apercibimiento de ejecutar derechamente la demolición por cuenta del rebelde.
+
+En el ejercicio de estas facultades, la Municipalidad podrá apercibir a los propietarios con la aplicación de una multa si no cumplieren con lo ordenado, la que se hará efectiva administrativamente a beneficio municipal.
+
+<!-- generado:inicio -->
+<!-- generado:fin -->

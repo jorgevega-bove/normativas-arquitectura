@@ -1,0 +1,23 @@
+---
+id: lguc-5
+tipo: articulo
+fuente: LGUC
+titulo: Artículo 5
+padre: lguc-titulo-1-cap-1
+vigencia: vigente
+version: LGUC MINVU act. 21-10-2026 (incorpora Ley 21.826, D.O. 24.06.2026)
+pagina_pdf: 13
+modificaciones: []
+resumen: ''
+palabras_clave: []
+relaciones:
+  cita: []
+  cita_externa: []
+---
+
+## Texto literal
+
+**Artículo 5º.-** A las Municipalidades corresponderá aplicar esta ley, la Ordenanza General, las Normas Técnicas y demás Reglamentos, en sus acciones administrativas relacionadas con la planificación urbana, urbanización y construcción, y a través de las acciones de los servicios de utilidad pública respectivos, debiendo velar, en todo caso, por el cumplimiento de sus disposiciones.
+
+<!-- generado:inicio -->
+<!-- generado:fin -->

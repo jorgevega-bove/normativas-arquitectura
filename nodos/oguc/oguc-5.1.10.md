@@ -1,0 +1,21 @@
+---
+id: oguc-5.1.10
+tipo: articulo
+fuente: OGUC
+titulo: Artículo 5.1.10.
+padre: oguc-titulo-5-cap-1
+vigencia: vigente
+version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
+pagina_pdf: '405'
+modificaciones:
+- Modificado por D.S. 112 – D.O. 05.01.93; por D.S. 75 – D.O. 25.06.01, sustituye artículo.
+resumen: ''
+palabras_clave: []
+relaciones:
+  cita: [oguc-5.1.11]
+  cita_externa: []
+---
+
+## Texto literal
+
+**Artículo 5.1.10.** Para la aplicación del coeficiente de ocupación de suelo, la superficie edificada del primer piso de la edificación se determinará conforme al procedimiento que establece el artículo 5.1.11.

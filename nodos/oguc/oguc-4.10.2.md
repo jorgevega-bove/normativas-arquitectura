@@ -1,0 +1,20 @@
+---
+id: oguc-4.10.2
+tipo: articulo
+fuente: OGUC
+titulo: Artículo 4.10.2.
+padre: oguc-titulo-4-cap-10
+vigencia: vigente
+version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
+pagina_pdf: '357'
+modificaciones: []
+resumen: ''
+palabras_clave: []
+relaciones:
+  cita: []
+  cita_externa: []
+---
+
+## Texto literal
+
+**Artículo 4.10.2.** Cuando en un centro comercial se contemplen áreas con diferentes destinos, dichas áreas deberán considerarse separadamente para efectos del cálculo de la carga de ocupación.

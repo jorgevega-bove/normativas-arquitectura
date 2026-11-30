@@ -1,0 +1,21 @@
+---
+id: oguc-2.8.3
+tipo: articulo
+fuente: OGUC
+titulo: Artículo 2.8.3.
+padre: oguc-titulo-2-cap-8
+vigencia: vigente
+version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
+pagina_pdf: '211'
+modificaciones:
+- Modificado por D.S. 14 – D.O. 22.02.18, agrega artículo (vigente a partir del 18.11.2021, según D.S. 16 – D.O. 18.11.2020).
+resumen: ''
+palabras_clave: []
+relaciones:
+  cita: [lguc-179]
+  cita_externa: []
+---
+
+## Texto literal
+
+**Artículo 2.8.3.** En los casos que se apruebe, expresamente o por silencio positivo, que el Aporte al Espacio Público se materialice a través de la ejecución de los estudios, proyectos, obras y medidas, de acuerdo al artículo 179 de la Ley General de Urbanismo y Construcciones, se entenderá que dichos estudios, proyectos, obras y medidas pasan a ser parte de la cartera priorizada a que se refieren los artículos precedentes.

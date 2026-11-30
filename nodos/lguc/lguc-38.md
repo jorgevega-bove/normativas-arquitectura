@@ -1,0 +1,26 @@
+---
+id: lguc-38
+tipo: articulo
+fuente: LGUC
+titulo: Artículo 38
+padre: lguc-titulo-2-cap-2-parrafo-3
+vigencia: vigente
+version: LGUC MINVU act. 21-10-2026 (incorpora Ley 21.826, D.O. 24.06.2026)
+pagina_pdf: 42
+modificaciones: []
+resumen: ''
+palabras_clave: []
+relaciones:
+  cita:
+  - lguc-47
+  cita_externa: []
+---
+
+## Texto literal
+
+**Artículo 38º.-** Las disposiciones de los Planes Reguladores Intercomunales, que constituyan alteraciones a las disposiciones de los Planes Reguladores Comunales existentes, se entenderán automáticamente incorporadas a éstos como modificaciones.
+
+En las comunas que carezcan de Plan Regulador Comunal harán los efectos de tal las disposiciones del Plan Regulador Intercomunal, sin perjuicio de la exigencia establecida en la letra a) del artículo 47º.
+
+<!-- generado:inicio -->
+<!-- generado:fin -->

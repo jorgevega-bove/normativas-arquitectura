@@ -1,0 +1,48 @@
+---
+id: oguc-2.1.30
+tipo: articulo
+fuente: OGUC
+titulo: Artículo 2.1.30.
+padre: oguc-titulo-2-cap-1
+vigencia: vigente
+version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
+pagina_pdf: 132-133
+modificaciones:
+- Modificado por D.S. 10 - D.O. 23.05.09, reemplaza expresión.
+- Modificado por D.S. 10 – D.O. 17.12.20, agrega frase (vigente desde el 05.05.2025).
+- Modificado por D.S. 10 – D.O. 17.12.20, reemplaza signo gramatical.
+- Modificado por D.S. 10 – D.O. 17.12.20, reemplaza signo gramatical y elimina conjunción.
+- Modificado por D.S. 10 – D.O. 17.12.20, agrega nuevo párrafo (vigente desde el 05.05.2025).
+- 'Modificado por número 3. del D.S. 1 – D.O. 12.12.13, reemplaza inciso; D.S. 1 de 2013 derogado por D.S. 33 - D.O. 08.04.14: por D.S. 3 – D.O. 15.05.23, sustituye expresión.'
+resumen: ''
+palabras_clave: []
+relaciones:
+  cita: []
+  cita_externa: []
+---
+
+## Texto literal
+
+**Artículo 2.1.30.** El tipo de uso Espacio Público se refiere al sistema vial, a las plazas, parques y áreas verdes públicas, en su calidad de bienes nacionales de uso público.
+
+La Municipalidad podrá autorizar determinadas construcciones en las áreas verdes y parques a que se refiere el inciso anterior, entendiéndose que éstas mantienen su carácter de tales, siempre y cuando se cumplan copulativamente los siguientes requisitos:
+
+1°. Se trate de edificaciones con destinos complementarios al área verde o destinadas a equipamiento.
+
+2°. El área destinada a estos usos no sea superior al 5% del total del área verde o parque.
+
+En el caso de incorporar plantas de tratamiento para sistemas de reutilización de aguas grises, que se emplacen en las áreas verdes y parques señalados en este inciso, se deberá respetar el porcentaje referido.
+
+3°. Se ejecuten o garanticen las obras paisajísticas que establezca la respectiva Municipalidad, incluyendo la mantención de las mismas.
+
+Se deberá incluir en el porcentaje recién indicado todas las edificaciones proyectadas y existentes, las vías internas para vehículos motorizados necesarias para estos usos, con excepción de la definida en el instrumento de planificación territorial, si la hubiere, y las superficies destinadas a estacionamientos sobre el terreno y cualquier otro porcentaje admitido previamente por el instrumento de planificación territorial.
+
+En las áreas verdes o parques que correspondan a bienes nacionales de uso público y que no se hubieren materializado como tales, la Municipalidad podrá autorizar construcciones de hasta un 10% del total del área verde o parque, siempre que:
+
+a) Se trate de las edificaciones señaladas en el numeral 1° del inciso segundo de este artículo, y
+
+b) Simultáneamente se materialice una parte del área verde no menor a 10 veces la superficie ocupada por la edificación, conforme a las condiciones de mantención y las especificaciones que para la nueva área verde determine el Municipio.
+
+<!-- pág. 133 -->
+
+En caso de edificaciones que ocupen íntegramente el porcentaje señalado, la superficie de área verde faltante para completar el requisito indicado en la letra b) se cumplirá en otra área verde o parque existente en la comuna, según disponga la Municipalidad.

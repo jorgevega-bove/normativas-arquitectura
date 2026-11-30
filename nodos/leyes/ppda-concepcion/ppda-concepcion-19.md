@@ -1,0 +1,24 @@
+---
+id: ppda-concepcion-19
+tipo: articulo
+fuente: D.S. 6/2018 MMA (PPDA Concepción Metropolitano)
+titulo: Artículo 19
+padre: ppda-concepcion-cap-3-sec-2
+vigencia: vigente
+version: BCN, versión única 17-DIC-2019
+modificaciones: []
+resumen: ''
+palabras_clave: []
+relaciones:
+  cita: []
+  cita_externa: []
+---
+
+## Texto literal
+
+**Artículo 19:** En un plazo de seis meses desde la entrada en vigencia del presente decreto, la SEREMI del Medio Ambiente, implementará un registro público de calefactores y cocinas a leña o derivados de la madera y a carbón, en uso en las comunas de la zona sujeta al plan.
+
+Será requisito obligatorio para ser beneficiario del programa de recambio, tener el sistema de calefacción previamente inscrito en el sistema de registro antes señalado.
+
+<!-- generado:inicio -->
+<!-- generado:fin -->

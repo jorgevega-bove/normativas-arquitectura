@@ -1,0 +1,49 @@
+---
+id: oguc-3.2.8
+tipo: articulo
+fuente: OGUC
+titulo: Artículo 3.2.8.
+padre: oguc-titulo-3-cap-2
+vigencia: vigente
+version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
+pagina_pdf: 226-227
+modificaciones:
+- Modificado por D.S. 75 – D.O. 25.06.01, reemplaza vocablo.
+- Modificado por D.S. 75 – D.O. 25.06.01, reemplaza vocablo.
+- Modificado por D.S. 75 – D.O. 25.06.01, reemplaza vocablo.
+resumen: ''
+palabras_clave: []
+relaciones:
+  cita: []
+  cita_externa: []
+---
+
+## Texto literal
+
+**Artículo 3.2.8.** Las obras mínimas de la pavimentación básica parcial de conjuntos de viviendas sociales y cooperativas de viviendas, se definirán de acuerdo a las siguientes zonas del país:
+
+1. Zona norte.
+
+Calles: Soleras sin zarpa y carpeta de concreto asfáltico en frío de 0,04 m de espesor.
+
+Veredas: Carpeta de concreto asfáltico en frío de 0,02 m de espesor y 1 m de ancho.
+
+Pasajes: Carpeta de concreto asfáltico en frío de 0,03 m de espesor.
+
+2. Zona central.
+
+Calles: Soleras con zarpa y pavimentos articulados de 0,06 m de espesor.
+
+Veredas: Carpeta de concreto asfáltico en frío de 0,03 m de espesor y 1 m de ancho.
+
+Pasajes: Carpeta de concreto asfáltico en frío de 0,04 m de espesor.
+
+<!-- pág. 227 -->
+
+3. Zona sur.
+
+Calles: Soleras con zarpa y pavimentos articulados de 0,08 m de espesor.
+
+Veredas: Pavimento de pastelones prefabricados de hormigón de 0,05 m de espesor y 1 m de ancho.
+
+Pasajes: Pavimentos articulados de 0,06 m de espesor.

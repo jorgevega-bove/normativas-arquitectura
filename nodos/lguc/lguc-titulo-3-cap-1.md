@@ -1,0 +1,33 @@
+---
+id: lguc-titulo-3-cap-1
+tipo: estructura
+fuente: LGUC
+titulo: Capítulo I. Normas de diseño
+padre: lguc-titulo-3
+nivel: capitulo
+vigencia: vigente
+version: LGUC MINVU act. 21-10-2026 (incorpora Ley 21.826, D.O. 24.06.2026)
+pagina_pdf: 77
+modificaciones: []
+hijos:
+- lguc-titulo-3-cap-1-parrafo-1
+- lguc-titulo-3-cap-1-parrafo-2
+- lguc-titulo-3-cap-1-parrafo-3
+resumen: ''
+palabras_clave: []
+relaciones: {}
+---
+
+## Texto literal
+
+CAPITULO I
+Normas de diseño
+
+## Contenido
+
+- [[lguc-titulo-3-cap-1-parrafo-1]] Párrafo 1º. Del diseño de obras de urbanización y edificación
+- [[lguc-titulo-3-cap-1-parrafo-2]] Párrafo 2º. De los conjuntos armónicos
+- [[lguc-titulo-3-cap-1-parrafo-3]] Párrafo 3º. De los edificios y viviendas acogidos a la Ley de Propiedad Horizontal
+
+<!-- generado:inicio -->
+<!-- generado:fin -->

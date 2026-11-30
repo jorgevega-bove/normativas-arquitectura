@@ -1,0 +1,22 @@
+---
+id: oguc-5.9.2
+tipo: articulo
+fuente: OGUC
+titulo: Artículo 5.9.2.
+padre: oguc-titulo-5-cap-9
+vigencia: vigente
+version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
+pagina_pdf: '470'
+modificaciones: []
+resumen: ''
+palabras_clave: []
+relaciones:
+  cita: []
+  cita_externa: []
+---
+
+## Texto literal
+
+**Artículo 5.9.2.** Las instalaciones eléctricas interiores para alumbrado, calefacción, fuerza y otros usos, deberán ajustarse a la normativa técnica vigente.
+
+La correcta ejecución de las instalaciones eléctricas interiores se acreditará ante la Dirección de Obras Municipales, acompañando a la solicitud de recepción de la obra correspondiente, copia de la declaración de instalación, con la constancia de acuso de recibo en la Superintendencia de Electricidad y Combustibles.

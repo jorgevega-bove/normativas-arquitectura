@@ -1,0 +1,22 @@
+---
+id: oguc-anexo-ds-89-1998
+tipo: seccion
+fuente: OGUC
+titulo: Disposición transitoria del D.S. Nº89 - D.O. 29.07.98
+padre: oguc-anexo
+vigencia: vigente
+version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
+pagina_pdf: '551'
+modificaciones: []
+resumen: ''
+palabras_clave: []
+relaciones:
+  cita: [oguc-5.8.3]
+  cita_externa: []
+---
+
+## Texto literal
+
+Disposición transitoria del D.S. Nº89 - D.O. 29.07.98
+
+Artículo Transitorio. - Las modificaciones que el presente decreto introduce a la Ordenanza General de Urbanismo y Construcciones, comenzarán a regir una vez transcurrido 180 días desde la fecha de publicación de este decreto en el Diario Oficial, salvo el nuevo artículo 5.8.3. que regirá de inmediato, a partir de la señalada fecha de publicación.

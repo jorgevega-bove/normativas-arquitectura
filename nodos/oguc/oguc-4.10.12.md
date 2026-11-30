@@ -1,0 +1,24 @@
+---
+id: oguc-4.10.12
+tipo: articulo
+fuente: OGUC
+titulo: Artículo 4.10.12.
+padre: oguc-titulo-4-cap-10
+vigencia: vigente
+version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
+pagina_pdf: '359'
+modificaciones:
+- Modificado por D.S.217 – D.O. 20.02.02, sustituye guarismo.
+- Modificado por D.S. 75 – D.O. 25.06.01, agrega artículo, por D.S. 50 – D.O. 04.03.16, reemplaza guarismo.
+resumen: ''
+palabras_clave: []
+relaciones:
+  cita: []
+  cita_externa: []
+---
+
+## Texto literal
+
+**Artículo 4.10.12.** En establecimientos en los que esté previsto el uso de carros para transporte de mercaderías, los puntos de paso a través de cajas registradoras no podrán considerarse como vías de evacuación. En dichos casos, se dispondrán salidas intercaladas en la batería de cajas con una separación entre ellas de no más de 40 m.
+
+En los establecimientos en que no esté previsto el uso de carros, los puntos de paso a través de las cajas podrán considerarse como salida de evacuación, siempre que su ancho libre no sea inferior a 0,90 m, requerido para el paso de personas con discapacidad, en silla de ruedas.

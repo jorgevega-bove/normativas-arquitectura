@@ -1,0 +1,20 @@
+---
+id: oguc-5.7.16
+tipo: articulo
+fuente: OGUC
+titulo: Artículo 5.7.16.
+padre: oguc-titulo-5-cap-7
+vigencia: vigente
+version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
+pagina_pdf: '457'
+modificaciones: []
+resumen: ''
+palabras_clave: []
+relaciones:
+  cita: []
+  cita_externa: []
+---
+
+## Texto literal
+
+**Artículo 5.7.16.** Las fundaciones de maquinarias que produzcan vibraciones deberán construirse aisladas, de tal manera que se evite la transmisión de las vibraciones al edificio o construcciones vecinas.

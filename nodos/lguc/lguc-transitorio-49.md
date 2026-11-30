@@ -1,0 +1,33 @@
+---
+id: lguc-transitorio-49
+tipo: articulo
+fuente: LGUC
+titulo: Artículo transitorio 49 (Ley 21.078)
+padre: lguc-transitorios
+vigencia: vigente
+version: LGUC MINVU act. 21-10-2026 (incorpora Ley 21.826, D.O. 24.06.2026)
+pagina_pdf: 168
+origen: Disposición especial de la Ley N°21.078 – D.O. 15.02.2018. Transparencia del Mercado del Suelo e Impuesto al aumento de valor por ampliación del Límite Urbano.
+articulo_origen: Artículo quinto
+modificaciones: []
+resumen: ''
+palabras_clave: []
+relaciones:
+  cita: []
+  cita_externa:
+  - Ley 21.078
+  - Ley 20.958
+---
+
+## Texto literal
+
+Disposición especial de la Ley N°21.078 – D.O. 15.02.2018.
+
+Transparencia del Mercado del Suelo e Impuesto al aumento de valor por ampliación del Límite Urbano.
+
+**Artículo quinto. -** Declárase, interpretando los artículos 183 y 184 del decreto con fuerza de ley N° 458, de 1975, del Ministerio de Vivienda y Urbanismo, Ley General de Urbanismo y Construcciones, que son válidos los incentivos o condiciones que hubieran contemplado los Planes Reguladores Intercomunales o Comunales con anterioridad a la vigencia de la ley N°20.958, que establece un sistema de aportes al espacio público.
+
+Con todo, no se aplicará en estos casos la limitación contenida en el inciso tercero del artículo 184 de la Ley General de Urbanismo y Construcciones.
+
+<!-- generado:inicio -->
+<!-- generado:fin -->

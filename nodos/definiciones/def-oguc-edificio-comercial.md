@@ -1,0 +1,22 @@
+---
+id: def-oguc-edificio-comercial
+tipo: definicion
+fuente: OGUC
+titulo: Edificio comercial
+padre: oguc-1.1.2
+termino: Edificio comercial
+definido_en: oguc-1.1.2
+vigencia: vigente
+version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
+pagina_pdf: '25'
+modificaciones: []
+resumen: ''
+palabras_clave: []
+relaciones:
+  cita: []
+  cita_externa: []
+---
+
+## Texto literal
+
+"Edificio comercial": el destinado principalmente al comercio de mercaderías.

@@ -1,0 +1,22 @@
+---
+id: oguc-4.8.3
+tipo: articulo
+fuente: OGUC
+titulo: Artículo 4.8.3.
+padre: oguc-titulo-4-cap-8
+vigencia: vigente
+version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
+pagina_pdf: '351'
+modificaciones:
+- Modificado por D.S. 50 – D.O. 04.03.16; por D.S. 14 – D.O. 22.02.18, elimina frase (a partir del 18.11.2021, según D.S. 16 – D.O. 18.11.2020).
+- Modificado por D.S. 14 – D.O. 22.02.18, elimina inciso (a partir del 18.11.2021, según D.S. 16 – D.O. 18.11.2020).
+resumen: ''
+palabras_clave: []
+relaciones:
+  cita: [oguc-2.4.2]
+  cita_externa: []
+---
+
+## Texto literal
+
+**Artículo 4.8.3.** La dotación mínima de estacionamientos será la contemplada en el respectivo Instrumento de Planificación Territorial. La cantidad de estacionamientos para personas con discapacidad corresponderá al 50% de la cantidad de espacios libres previstos en el proyecto destinado a espectadores en silla de ruedas, con un mínimo de 2 estacionamientos, los que estarán conectados a la ruta accesible a través de la franja de circulación segura señalada. Su diseño y demarcación será conforme señala el artículo 2.4.2. de esta Ordenanza.

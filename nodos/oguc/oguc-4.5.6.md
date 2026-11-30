@@ -1,0 +1,32 @@
+---
+id: oguc-4.5.6
+tipo: articulo
+fuente: OGUC
+titulo: Artículo 4.5.6.
+padre: oguc-titulo-4-cap-5
+vigencia: vigente
+version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
+pagina_pdf: '326'
+modificaciones: []
+resumen: ''
+palabras_clave: []
+relaciones:
+  cita: []
+  cita_externa: []
+---
+
+## Texto literal
+
+**Artículo 4.5.6.** Con el objeto de asegurar un área y volumen de aire adecuados a la capacidad de alumnos, las salas de actividades, salas de clases, los talleres, laboratorios y bibliotecas, deberán cumplir con los estándares que se indican en la tabla siguiente:
+
+| NIVEL DE LOCAL<br>ESCOLAR | VOLUMEN<br>DE AIRE<br>m3/al. | SUPERFICIE<br>SALA<br>DE CLASES Y<br>ACTIVIDADES<br>m2/al | SUPERFICIE<br>TALLERES Y<br>LABORATORIOS<br>m2/al | SUPERFICIE<br>BIBLIOTECA<br>m2/al |
+| --- | --- | --- | --- | --- |
+| -Parvulario: Sala cuna | 6,00 | 2,50 | - | - |
+| -Parvulario: Jardín infantil | 2,60 | 1,10 | - | - |
+| -General básico y medio | 3,00 | 1,10 | 1,50 | 2,00 |
+| -Básico Especial | 3,00 | 2,00 | - | - |
+| -Superior y Educación de adultos | 4,50 | 1,10 | 1,50 | 2,00 |
+
+Con el mismo objeto indicado en el inciso anterior, la superficie y volumen mínimos del recinto destinado a estar-comedor-estudio en hogares estudiantiles será de 1,80 m2 por alumno y de 3,00 m3 por alumno, respectivamente. La superficie y volumen mínimos de los dormitorios de estos hogares será de 5,00 m2 por cama o litera a nivel de piso y de 6,00 m3 por alumno, respectivamente.
+
+Los recintos nombrados en los incisos primero y segundo del presente artículo deberán tener, además, una altura mínima de 2,20 m de piso a cielo.

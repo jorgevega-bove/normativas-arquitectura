@@ -1,0 +1,23 @@
+---
+id: def-oguc-planta-de-tratamiento-de-aguas-grises
+tipo: definicion
+fuente: OGUC
+titulo: Planta de tratamiento de aguas grises
+padre: oguc-1.1.2
+termino: Planta de tratamiento de aguas grises
+definido_en: oguc-1.1.2
+vigencia: vigente
+version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
+pagina_pdf: '34'
+modificaciones:
+- Modificado por D.S. 10 – D.O. 17.12.20, agrega vocablo y su definición (vigente desde el 05.05.2025).
+resumen: ''
+palabras_clave: []
+relaciones:
+  cita: []
+  cita_externa: []
+---
+
+## Texto literal
+
+“Planta de tratamiento de aguas grises”: instalaciones y equipamiento destinados al proceso de depuración de estas, con el objeto de alcanzar los estándares exigidos para su reutilización.

@@ -1,0 +1,25 @@
+---
+id: lguc-21
+tipo: articulo
+fuente: LGUC
+titulo: Artículo 21
+padre: lguc-titulo-1-cap-4
+vigencia: vigente
+version: LGUC MINVU act. 21-10-2026 (incorpora Ley 21.826, D.O. 24.06.2026)
+pagina_pdf: 23
+modificaciones:
+- Artículo sustituido por el que aparece en el texto, por el número 8) del artículo único de la Ley Nº 19.472 - D.O. 16.09.96.
+resumen: ''
+palabras_clave: []
+relaciones:
+  cita: []
+  cita_externa:
+  - Ley 18.287, art. 28
+---
+
+## Texto literal
+
+**Artículo 21.-** Las infracciones a las disposiciones de esta ley, de su ordenanza general y de los instrumentos de planificación territorial serán de conocimiento del Juez de Policía Local respectivo. Tratándose de la responsabilidad de las personas jurídicas se estará a lo dispuesto en el artículo 28 de la Ley Nº 18.287. En caso de disolución, mientras esté pendiente el plazo de prescripción, las acciones se seguirán en contra de los que eran sus representantes legales a la fecha de la infracción.
+
+<!-- generado:inicio -->
+<!-- generado:fin -->

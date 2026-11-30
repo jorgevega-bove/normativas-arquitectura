@@ -1,0 +1,22 @@
+---
+id: def-oguc-densidad
+tipo: definicion
+fuente: OGUC
+titulo: Densidad
+padre: oguc-1.1.2
+termino: Densidad
+definido_en: oguc-1.1.2
+vigencia: vigente
+version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
+pagina_pdf: '23'
+modificaciones: []
+resumen: ''
+palabras_clave: []
+relaciones:
+  cita: []
+  cita_externa: []
+---
+
+## Texto literal
+
+"Densidad": número de unidades (personas, familias, viviendas, locales, metros cuadrados construidos, etc.), por unidad de superficie (predio, lote, manzana, hectárea, etc.).

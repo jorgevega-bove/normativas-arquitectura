@@ -1,0 +1,23 @@
+---
+id: def-oguc-edificacion-continua
+tipo: definicion
+fuente: OGUC
+titulo: Edificación continua
+padre: oguc-1.1.2
+termino: Edificación continua
+definido_en: oguc-1.1.2
+vigencia: vigente
+version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
+pagina_pdf: '24'
+modificaciones:
+- Modificado por D.S. 112 – D.O. 05.01.93, sustituye definición.
+resumen: ''
+palabras_clave: []
+relaciones:
+  cita: []
+  cita_externa: []
+---
+
+## Texto literal
+
+"Edificación continua": la emplazada a partir de los deslindes laterales opuestos o concurrente de un mismo predio y ocupando todo el frente de éste, manteniendo un mismo plano de fachada con la edificación colindante y con la altura que establece el instrumento de planificación territorial.

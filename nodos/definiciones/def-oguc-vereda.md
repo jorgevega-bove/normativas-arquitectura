@@ -1,0 +1,23 @@
+---
+id: def-oguc-vereda
+tipo: definicion
+fuente: OGUC
+titulo: Vereda
+padre: oguc-1.1.2
+termino: Vereda
+definido_en: oguc-1.1.2
+vigencia: vigente
+version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
+pagina_pdf: '41'
+modificaciones:
+- Modificado por D.S.112 – D.O. 05.01.93, por D.S. 30 – D.O. 15.05.23, reemplaza vocablo.
+resumen: ''
+palabras_clave: []
+relaciones:
+  cita: []
+  cita_externa: []
+---
+
+## Texto literal
+
+"Vereda": Espacio continuo de la acera, pavimentado y libre de obstáculos, destinado exclusivamente al tránsito y uso de peatones, cuyo ancho y características mínimas corresponderá al que para cada caso disponga la presente Ordenanza

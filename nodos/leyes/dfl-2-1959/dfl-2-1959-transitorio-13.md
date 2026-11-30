@@ -1,0 +1,22 @@
+---
+id: dfl-2-1959-transitorio-13
+tipo: articulo
+fuente: "DFL 2 de 1959"
+titulo: "Artículo 13 transitorio"
+padre: dfl-2-1959-transitorios
+vigencia: vigente
+version: "BCN versión consolidada al 2020-02-24 (descargada 2026-11-30)"
+resumen: ""
+palabras_clave: []
+relaciones:
+  cita: [dfl-2-1959-76, dfl-2-1959-48]
+  cita_externa: []
+modificaciones: []
+---
+
+## Texto literal
+
+Artículo 13. No obstante lo dispuesto en el artículo 76, las instituciones de previsión mencionadas en el artículo 48 podrán, por el presente año, modificar los respectivos presupuestos, en conformidad a las normas legales vigentes al 30 de Julio de 1959.
+
+<!-- generado:inicio -->
+<!-- generado:fin -->

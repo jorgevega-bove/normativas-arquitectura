@@ -1,0 +1,29 @@
+---
+id: lguc-transitorio-32
+tipo: articulo
+fuente: LGUC
+titulo: Artículo transitorio 32 (Decreto 67)
+padre: lguc-transitorios
+vigencia: vigente
+version: LGUC MINVU act. 21-10-2026 (incorpora Ley 21.826, D.O. 24.06.2026)
+pagina_pdf: 161
+origen: Prorroga aplicación artículo 116 bis D) por Decreto N°67 – D.O. 03.07.2014.
+articulo_origen: Artículo único
+modificaciones: []
+resumen: ''
+palabras_clave: []
+relaciones:
+  cita: []
+  cita_externa:
+  - DS 150
+  - DS 148
+---
+
+## Texto literal
+
+Prorroga aplicación artículo 116 bis D) por Decreto N°67 – D.O. 03.07.2014.
+
+**Artículo Único.-** Prorrogase la vigencia de las disposiciones contenidas en el artículo 116 bis D), del decreto con fuerza de ley N°458 (V. y U.), de 1975, Ley General de Urbanismo y Construcciones, en relación a las Zonas de Catástrofe declaradas por el decreto supremo N°150, de 2010, y su prórroga contenida en el decreto supremo N°148, de 2011, ambos del Ministerio del Interior y Seguridad Pública, en lo que resultare pertinente, por un plazo de dos años desde la publicación del presente decreto supremo.
+
+<!-- generado:inicio -->
+<!-- generado:fin -->

@@ -1,0 +1,22 @@
+---
+id: oguc-anexo-ds-103-2007
+tipo: seccion
+fuente: OGUC
+titulo: Disposición transitoria del D.S. 103 – D.O. 11.07.07
+padre: oguc-anexo
+vigencia: vigente
+version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
+pagina_pdf: '555'
+modificaciones: []
+resumen: ''
+palabras_clave: []
+relaciones:
+  cita: [oguc-2.6.19, oguc-2.1.14]
+  cita_externa: []
+---
+
+## Texto literal
+
+Disposición transitoria del D.S. 103 – D.O. 11.07.07.
+
+Artículo Transitorio. - La facultad conferida por el artículo 2.6.19. de la Ordenanza General de Urbanismo y Construcciones podrá ser ejercida hasta por el plazo de dos años, contado desde la fecha de publicación del presente decreto en el Diario Oficial, conforme al procedimiento previsto en el inciso segundo del artículo 2.1.14. de dicha Ordenanza.

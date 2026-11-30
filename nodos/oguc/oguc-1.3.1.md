@@ -1,0 +1,20 @@
+---
+id: oguc-1.3.1
+tipo: articulo
+fuente: OGUC
+titulo: Artículo 1.3.1
+padre: oguc-titulo-1-cap-3
+vigencia: vigente
+version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
+pagina_pdf: '53'
+modificaciones: []
+resumen: ''
+palabras_clave: []
+relaciones:
+  cita: []
+  cita_externa: []
+---
+
+## Texto literal
+
+**Artículo 1.3.1** Las infracciones a las normas contenidas en la presente Ordenanza, quedarán sujetas a las disposiciones y multas previstas en el Capítulo IV del Título I, de la Ley General de Urbanismo y Construcciones.

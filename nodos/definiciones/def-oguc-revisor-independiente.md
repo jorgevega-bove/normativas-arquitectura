@@ -1,0 +1,23 @@
+---
+id: def-oguc-revisor-independiente
+tipo: definicion
+fuente: OGUC
+titulo: Revisor independiente
+padre: oguc-1.1.2
+termino: Revisor independiente
+definido_en: oguc-1.1.2
+vigencia: vigente
+version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
+pagina_pdf: '38'
+modificaciones:
+- Modificado por D.S. 173 – D.O. 12.03.01; por D.S. 75 – D.O. 25.06.01, sustituye definición.
+resumen: ''
+palabras_clave: []
+relaciones:
+  cita: []
+  cita_externa: []
+---
+
+## Texto literal
+
+“Revisor independiente”: profesional competente, con inscripción vigente en el correspondiente Registro del Ministerio de Vivienda y Urbanismo, que verifica e informa al respectivo Director de Obras Municipales que los anteproyectos, proyectos y obras cumplen con todas las disposiciones legales y reglamentarias pertinentes. Se entenderá también como tal, la persona jurídica en cuyo objetivo social esté comprendido dicho servicio y que para estos efectos actúe a través de un profesional competente.

@@ -1,0 +1,23 @@
+---
+id: oguc-6.2.2
+tipo: articulo
+fuente: OGUC
+titulo: Artículo 6.2.2.
+padre: oguc-titulo-6-cap-2
+vigencia: vigente
+version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
+pagina_pdf: '491'
+modificaciones:
+- Modificado por D.S. 171 – D.O. 17.01.97, al artículo 7.2.2.
+resumen: ''
+palabras_clave: []
+relaciones:
+  cita: [oguc-2.2.5]
+  cita_externa: []
+---
+
+## Texto literal
+
+**Artículo 6.2.2.** En los conjuntos de viviendas sociales, viviendas progresivas e infraestructuras sanitarias, se deberá construir en los terrenos cedidos según el artículo 2.2.5. de la presente Ordenanza, el equipamiento comunitario mínimo señalado en los estándares aprobados por el Ministerio de Vivienda y Urbanismo.
+
+Se exceptuarán de esta obligación los predios existentes con una vivienda y que se densifiquen con una más y las viviendas que se emplacen en “Zonas de Remodelación” o en “Zonas de Construcción Obligatoria”, cuando así lo establezca el decreto supremo que apruebe dichas zonas.”

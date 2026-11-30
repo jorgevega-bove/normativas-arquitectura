@@ -1,0 +1,22 @@
+---
+id: ppda-concepcion-10
+tipo: articulo
+fuente: D.S. 6/2018 MMA (PPDA Concepción Metropolitano)
+titulo: Artículo 10
+padre: ppda-concepcion-cap-3-sec-1
+vigencia: vigente
+version: BCN, versión única 17-DIC-2019
+modificaciones: []
+resumen: ''
+palabras_clave: []
+relaciones:
+  cita: []
+  cita_externa: []
+---
+
+## Texto literal
+
+**Artículo 10:** En el plazo de seis meses contado desde la entrada en vigencia del presente decreto, la SEREMI de Economía, en conjunto con la CORFO y/o SERCOTEC y otros órganos de fomento del Estado, de acuerdo con los lineamientos estratégicos del Gobierno Regional, solicitarán anualmente recursos sectoriales y/o del Fondo Nacional de Desarrollo Regional para el desarrollo y ejecución de programas destinados a promover los combustibles sólidos derivados de la madera distintos a leña.
+
+<!-- generado:inicio -->
+<!-- generado:fin -->

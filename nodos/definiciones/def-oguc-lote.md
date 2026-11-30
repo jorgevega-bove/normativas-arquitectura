@@ -1,0 +1,23 @@
+---
+id: def-oguc-lote
+tipo: definicion
+fuente: OGUC
+titulo: Lote
+padre: oguc-1.1.2
+termino: Lote
+definido_en: oguc-1.1.2
+vigencia: vigente
+version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
+pagina_pdf: '29'
+modificaciones:
+- Modificado por D.S. 29 – D.O. 30.04.96; por D.S. 75 – D.O. 25.06.01; por D.S. 217 – D.O. 20.02.02, sustituye definición.
+resumen: ''
+palabras_clave: []
+relaciones:
+  cita: []
+  cita_externa: []
+---
+
+## Texto literal
+
+“Lote”: superficie de terreno continua resultante del proceso de división y urbanización del suelo, o de modificaciones, anexiones o sustracciones de la misma.

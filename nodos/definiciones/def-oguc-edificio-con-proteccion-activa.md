@@ -1,0 +1,23 @@
+---
+id: def-oguc-edificio-con-proteccion-activa
+tipo: definicion
+fuente: OGUC
+titulo: Edificio con protección activa
+padre: oguc-1.1.2
+termino: Edificio con protección activa
+definido_en: oguc-1.1.2
+vigencia: vigente
+version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
+pagina_pdf: '25'
+modificaciones:
+- Modificado por D.S. 75 – D.O. 25.06.01, agrega definición.
+resumen: ''
+palabras_clave: []
+relaciones:
+  cita: []
+  cita_externa: []
+---
+
+## Texto literal
+
+“Edificio con protección activa”: aquel que cuenta con un sistema automático de extinción de incendio diseñado y recepcionado por un profesional competente.

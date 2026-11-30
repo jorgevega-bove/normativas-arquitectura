@@ -1,0 +1,43 @@
+---
+id: oguc-7.2.1
+tipo: articulo
+fuente: OGUC
+titulo: Artículo 7.2.1.
+padre: oguc-titulo-7-cap-2
+vigencia: vigente
+version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
+pagina_pdf: 523-524
+modificaciones:
+- Modificado por D.S. 10 – D.O. 23.02.26. Agrega nuevo párrafo.
+- Modificado por D.S. 10 – D.O. 23.02.26. Agrega frase.
+- Modificado por D.S. 10 – D.O. 23.02.26. Agrega frase.
+- Modificado por D.S. 10 – D.O. 23.02.26. Agrega frase.
+- Modificado por D.S. 68 – D.O. 02.10.2026, agrega inciso final.
+resumen: ''
+palabras_clave: []
+relaciones:
+  cita: [oguc-1.6.3, oguc-1.6.11, lguc-116-bis-d, lguc-161-bis, oguc-2.3.8, oguc-3.2.9, ley-16282-27]
+  cita_externa: []
+---
+
+## Texto literal
+
+**Artículo 7.2.1.** En las zonas que hubieren sido decretadas afectadas por catástrofe podrán aprobarse permisos para nuevas edificaciones y la recepción de sus obras, o permisos de reparación y su recepción para la regularización de construcciones existentes, con las normas especiales y procedimientos simplificados establecidos en este Capítulo, cuando formen parte de los planes de reconstrucción regionales o municipales, o se trate de reconstruir o reponer edificaciones dañadas por la catástrofe. Lo anterior, sin perjuicio de las excepciones que se señalan en este capítulo, que habilitan la ejecución de obras mediante la presentación y archivo de declaraciones juradas de inicio de obras y término de ejecución, de acuerdo a los artículos 1.6.3. y 1.6.11. de esta Ordenanza, respectivamente.
+
+Las solicitudes de aprobación de permisos de edificación o permisos de reparación para la regularización de construcciones existentes, así como las declaraciones juradas de inicio de obras, deberán ingresarse a la respectiva Dirección de Obras Municipales, dentro del plazo máximo de dos años, contado desde la fecha de publicación en el Diario Oficial del decreto que declaró la zona afectada por catástrofe; plazo que se podrá prorrogar mediante decreto supremo del Ministerio de Vivienda y Urbanismo, hasta por igual período, por una sola vez.
+
+Los permisos u otras técnicas alternativas a los que se refiere el presente Capítulo no requerirán autorizaciones o pronunciamientos de otros organismos de la administración del Estado, salvo las contenidas en este Capítulo, o que se trate de modificaciones de cauces a los que se refiere el artículo 116 bis D) de la Ley General de Urbanismo y Construcciones.
+
+Los proyectos de edificación o de regularización señalados en este Capítulo podrán acogerse a las normas especiales de viviendas económicas y al régimen de copropiedad inmobiliaria establecido en la ley N° 21.442, debiendo indicarse aquello, en la respectiva solicitud de permiso de edificación o reparación, o en la declaración jurada de inicio de obras, y cumpliendo en cada proyecto con las normas que corresponda para dicho fin.
+
+Para los efectos de lo dispuesto en este Capítulo, se entenderá por “reposición de construcciones” la ejecución de obras con las que se reemplaza total o parcialmente, en el mismo predio y con el mismo destino, las edificaciones existentes dañadas por un sismo o catástrofe y que, producto de aquello, haya sido demolida o decretada su <!-- pág. 524 --> inhabitabilidad de conformidad al artículo 161 bis de la Ley General de Urbanismo y Construcciones. La reposición de la edificación dañada, en todo caso, no podrá contemplar un aumento de superficie mayor al 20% de la superficie edificada original.
+
+Asimismo, para los efectos de lo dispuesto en este Capítulo, se entenderá que la construcción ha sido dañada por la catástrofe cuando se afecte su estructura soportante o, si tratándose de elementos constructivos o instalaciones, este daño fuere relevante por afectar su seguridad o habitabilidad.
+
+El Director de Obras Municipales otorgará el permiso o recepción requerido, solo si la respectiva solicitud contiene todos y cada uno de los documentos y antecedentes que se requieran en cada caso, si existe correspondencia entre éstos y se cumplen además en el proyecto las normas establecidas en cada una de estas situaciones, conforme establece este Capítulo.
+
+Las Direcciones de Obras Municipales, deberán pronunciarse dentro del plazo de treinta días, contados desde la fecha de la presentación de las solicitudes de permisos y de recepciones señalados en este Capítulo.
+
+En los casos señalados en los incisos precedentes, la Secretaría Regional Ministerial de Vivienda y Urbanismo podrá autorizar excepciones respecto de las obligaciones de urbanización. Dicha facultad se ejercerá sin perjuicio de lo previsto en los artículos 2.3.8. y 3.2.9. de esta Ordenanza, así como de las eventuales modificaciones que deban efectuarse a los Planes Reguladores o Planes Seccionales que se realicen de conformidad con el artículo 27 del decreto supremo N° 104, de 1977, del Ministerio del Interior, que Fija el texto refundido, coordinado y sistematizado del Título I de la ley N° 16.282, que Fija disposiciones permanentes para casos de sismos o catástrofes, regulados en el Capítulo 1 de este Título. La Secretaría Regional Ministerial de Vivienda y Urbanismo deberá procurar que las excepciones que otorgue de acuerdo con lo señalado en este artículo sean concordantes con los planes reguladores, planes seccionales o modificaciones de los mismos que se realicen de acuerdo con el artículo 27 del referido cuerpo legal. Con esto, la Dirección de Obras Municipales deberá aplicar las excepciones autorizadas por la Secretaría Regional Ministerial de Vivienda y Urbanismo para el otorgamiento de permisos y recepciones de las obras de urbanización contempladas en este inciso.
+
+*[Modificado por D.S. 68 – D.O. 02.10.2026, agrega inciso final.]*

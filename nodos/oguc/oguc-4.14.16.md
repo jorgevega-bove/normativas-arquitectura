@@ -1,0 +1,20 @@
+---
+id: oguc-4.14.16
+tipo: articulo
+fuente: OGUC
+titulo: Artículo 4.14.16.
+padre: oguc-titulo-4-cap-14
+vigencia: vigente
+version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
+pagina_pdf: '380'
+modificaciones: []
+resumen: ''
+palabras_clave: []
+relaciones:
+  cita: []
+  cita_externa: []
+---
+
+## Texto literal
+
+**Artículo 4.14.16.** Las disposiciones contenidas en este Capítulo se entenderán aplicables sin perjuicio de las que al respecto consulten las leyes especiales relativas a higiene y salubridad del trabajo y las del Código Sanitario, como asimismo las de los organismos competentes según el rubro o clasificación del establecimiento, como las normas de la Superintendencia de Electricidad y Combustibles (SEC), Ministerio de Defensa, u otros.

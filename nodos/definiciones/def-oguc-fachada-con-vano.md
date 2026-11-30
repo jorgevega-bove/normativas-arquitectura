@@ -1,0 +1,23 @@
+---
+id: def-oguc-fachada-con-vano
+tipo: definicion
+fuente: OGUC
+titulo: Fachada con vano
+padre: oguc-1.1.2
+termino: Fachada con vano
+definido_en: oguc-1.1.2
+vigencia: vigente
+version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
+pagina_pdf: '27'
+modificaciones:
+- Modificado por D.S. 75 – D.O. 25.06.01; por D.S. 217 – D.O. 20.02.02, sustituye definición.
+resumen: ''
+palabras_clave: []
+relaciones:
+  cita: []
+  cita_externa: []
+---
+
+## Texto literal
+
+“Fachada con vano”: paramento exterior de una edificación, desde el suelo natural hasta su punto más alto, que incluye entrantes y salientes, tales como puertas, ventanas, bow-windows, balcones, terrazas, azoteas, loggias, escaleras y pasillos exteriores, salvo que los vanos se ubiquen a una altura superior a 1,8 m con respecto al nivel interior del piso que sirven.

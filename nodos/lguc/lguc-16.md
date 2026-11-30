@@ -1,0 +1,23 @@
+---
+id: lguc-16
+tipo: articulo
+fuente: LGUC
+titulo: Artículo 16
+padre: lguc-titulo-1-cap-3
+vigencia: vigente
+version: LGUC MINVU act. 21-10-2026 (incorpora Ley 21.826, D.O. 24.06.2026)
+pagina_pdf: 19
+modificaciones: []
+resumen: ''
+palabras_clave: []
+relaciones:
+  cita: []
+  cita_externa: []
+---
+
+## Texto literal
+
+**Artículo 16º.-** Toda obra sometida a las disposiciones de la presente ley deberá ser proyectada y ejecutada por profesionales legalmente autorizados para ello, de acuerdo a las normas que señale la Ordenanza General.
+
+<!-- generado:inicio -->
+<!-- generado:fin -->

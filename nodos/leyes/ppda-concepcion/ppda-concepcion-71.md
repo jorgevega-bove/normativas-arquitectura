@@ -1,0 +1,22 @@
+---
+id: ppda-concepcion-71
+tipo: articulo
+fuente: D.S. 6/2018 MMA (PPDA Concepción Metropolitano)
+titulo: Artículo 71
+padre: ppda-concepcion-cap-6
+vigencia: vigente
+version: BCN, versión única 17-DIC-2019
+modificaciones: []
+resumen: ''
+palabras_clave: []
+relaciones:
+  cita: []
+  cita_externa: []
+---
+
+## Texto literal
+
+**Artículo 71:** En un plazo de doce meses contado desde la entrada en vigencia del presente decreto, la SEREMI de Transportes y Telecomunicaciones deberá diseñar e implementar un Plan de Gestión Integral del Transporte Urbano de la zona sujeta al Plan para mejorar las velocidades de circulación de los vehículos y consecuentemente disminuir las emisiones de MP y NOx en los proyectos de infraestructura vial, transporte público y transporte de carga.
+
+<!-- generado:inicio -->
+<!-- generado:fin -->

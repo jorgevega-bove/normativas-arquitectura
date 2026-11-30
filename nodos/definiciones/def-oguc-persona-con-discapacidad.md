@@ -1,0 +1,23 @@
+---
+id: def-oguc-persona-con-discapacidad
+tipo: definicion
+fuente: OGUC
+titulo: Persona con discapacidad
+padre: oguc-1.1.2
+termino: Persona con discapacidad
+definido_en: oguc-1.1.2
+vigencia: vigente
+version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
+pagina_pdf: '33'
+modificaciones:
+- Modificado por D.S. 40 – D.O. 20.06.95; por D.S. 259 – D.O. 16.03.04; por D.S. 50 – D.O. 04.03.16, sustituye definición.
+resumen: ''
+palabras_clave: []
+relaciones:
+  cita: []
+  cita_externa: []
+---
+
+## Texto literal
+
+"Persona con discapacidad": es aquella que, teniendo una o más deficiencias físicas, mentales, sea por causa psíquica o intelectual, o sensoriales, de carácter temporal o permanente, al interactuar con diversas barreras presentes en el entorno, ve impedida o restringida su participación plena y efectiva en la sociedad, en igualdad de condiciones con las demás.

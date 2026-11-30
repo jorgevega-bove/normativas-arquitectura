@@ -1,0 +1,20 @@
+---
+id: oguc-7.4.2
+tipo: articulo
+fuente: OGUC
+titulo: Artículo 7.4.2.
+padre: oguc-titulo-7-cap-4
+vigencia: vigente
+version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
+pagina_pdf: '540'
+modificaciones: []
+resumen: ''
+palabras_clave: []
+relaciones:
+  cita: []
+  cita_externa: []
+---
+
+## Texto literal
+
+**Artículo 7.4.2.** Otorgado un permiso o recepción definitiva de obras por parte de la Secretaría Regional Ministerial de Vivienda y Urbanismo conforme a lo dispuesto en este Capítulo, dicha Secretaria, para los efectos de archivo y catastro, deberá remitir los planos y antecedentes de la construcción, a la respectiva Dirección de Obras Municipales en un plazo no superior a treinta días contados desde el otorgamiento del permiso o recepción según corresponda, junto con el pago de los derechos municipales correspondientes.

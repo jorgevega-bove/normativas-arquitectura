@@ -1,0 +1,23 @@
+---
+id: def-oguc-coeficiente-de-ocupacion-de-los-pisos-superiores
+tipo: definicion
+fuente: OGUC
+titulo: Coeficiente de ocupación de los pisos superiores
+padre: oguc-1.1.2
+termino: Coeficiente de ocupación de los pisos superiores
+definido_en: oguc-1.1.2
+vigencia: vigente
+version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
+pagina_pdf: '22'
+modificaciones:
+- Modificado por D.S. 75 – D.O. 25.06.01, agrega definición.
+resumen: ''
+palabras_clave: []
+relaciones:
+  cita: []
+  cita_externa: []
+---
+
+## Texto literal
+
+“Coeficiente de ocupación de los pisos superiores”: número que multiplicado por la superficie total del predio, descontadas de ésta las áreas declaradas de utilidad pública, fija el máximo de superficie edificada posible de construir en cada uno de los pisos superiores al primero.

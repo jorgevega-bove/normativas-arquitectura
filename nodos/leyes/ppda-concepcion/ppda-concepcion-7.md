@@ -1,0 +1,26 @@
+---
+id: ppda-concepcion-7
+tipo: articulo
+fuente: D.S. 6/2018 MMA (PPDA Concepción Metropolitano)
+titulo: Artículo 7
+padre: ppda-concepcion-cap-3-sec-1
+vigencia: vigente
+version: BCN, versión única 17-DIC-2019
+modificaciones: []
+resumen: ''
+palabras_clave: []
+relaciones:
+  cita: []
+  cita_externa: []
+---
+
+## Texto literal
+
+**Artículo 7:** Dentro de seis meses contados desde la entrada en vigencia del presente decreto, los comerciantes de leña deberán informar al público la conversión y equivalencia en precio y energía calórica entregada de las unidades de comercialización de leña más utilizadas a través de la instalación de las Tablas de Conversión de Energía de la Leña, conforme a lo indicado en la resolución exenta Nº13, del 30 de marzo de 2017, del Ministerio de Energía, en un lugar accesible al comprador. Además, deberán informar por escrito al comprador la cantidad de unidades vendidas y contenido de humedad.
+
+Los comerciantes de leña deberán contar con un xilohigrómetro calibrado que permita verificar el contenido de humedad de la leña, para ser utilizado a requerimiento del cliente. Dicho equipo deberá contar con electrodos que permitan medir a una profundidad de al menos 20 mm para asegurar que se establezca el contenido de humedad interior de la leña. Deberá contar además con información que permita al cliente realizar de manera correcta la medición.
+
+La fiscalización de estas medidas será competencia de la Superintendencia del Medio Ambiente en conformidad a sus atribuciones.
+
+<!-- generado:inicio -->
+<!-- generado:fin -->

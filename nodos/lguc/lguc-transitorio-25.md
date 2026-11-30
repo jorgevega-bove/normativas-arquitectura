@@ -1,0 +1,33 @@
+---
+id: lguc-transitorio-25
+tipo: articulo
+fuente: LGUC
+titulo: Artículo transitorio 25 (Ley 20.582)
+padre: lguc-transitorios
+vigencia: vigente
+version: LGUC MINVU act. 21-10-2026 (incorpora Ley 21.826, D.O. 24.06.2026)
+pagina_pdf: 155
+origen: Disposición transitoria de la ley N°20.582, D.O. 04.05.2012.
+articulo_origen: Artículo transitorio
+modificaciones: []
+resumen: ''
+palabras_clave: []
+relaciones:
+  cita: []
+  cita_externa:
+  - Ley 20.582
+  - Ley 16.282
+  - DS 150
+  - DS 148
+---
+
+## Texto literal
+
+Disposición transitoria de la ley N°20.582, D.O. 04.05.2012.
+
+**Artículo Transitorio.** Las disposiciones de la presente ley regirán también para las Zonas de Catástrofe establecidas por el decreto supremo N°150, y su prórroga, contenida en el decreto supremo N°148, ambos del Ministerio del Interior y Seguridad Pública, de 2010 y 2011, respectivamente, en lo que le fueren aplicables. El plazo de 2 años previsto en el nuevo artículo 27 del Título I de la ley N°16.282, que se reemplaza por el artículo 3°, número 1) de esta ley, se contará desde la publicación de la misma en el Diario Oficial.
+
+Asimismo, el plazo de 2 años previsto en el nuevo artículo 116 bis D) de la Ley General de Urbanismo y Construcciones, que se reemplaza por el artículo 1° de esta ley, se contará desde la publicación de la misma en el Diario Oficial.
+
+<!-- generado:inicio -->
+<!-- generado:fin -->

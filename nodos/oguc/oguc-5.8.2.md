@@ -1,0 +1,29 @@
+---
+id: oguc-5.8.2
+tipo: articulo
+fuente: OGUC
+titulo: Artículo 5.8.2.
+padre: oguc-titulo-5-cap-8
+vigencia: vigente
+version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
+pagina_pdf: '461'
+modificaciones:
+- Modificado por D.S. 75 – D.O. 25.06.01, agrega inciso 2º.
+- Modificado por D.S. 75 – D.O. 25.06.01, agrega inciso 3º.
+- Modificado por D.S. 75 – D.O. 25.06.01, agrega inciso 4º.
+resumen: ''
+palabras_clave: []
+relaciones:
+  cita: []
+  cita_externa: []
+---
+
+## Texto literal
+
+**Artículo 5.8.2.** La instalación de cierros, de elevadores de materiales y de andamios en las aceras de las vías públicas requiere permiso especial de la Dirección de Obras Municipales; este permiso está sujeto al pago de los respectivos derechos municipales, se concederá con plazo determinado y podrá ser suspendido en cualquier momento en que se establezca su inconveniencia.
+
+En el área urbana, las faenas exteriores de reparación, alteración o mantención de edificios, que requieran efectuarse desde el espacio público, deberán ser informadas con anterioridad a su inicio a la Dirección de Obras Municipales respectiva, identificando al propietario del bien raíz, el tipo de trabajos que se van a realizar, su duración estimada y la persona a cargo de su ejecución.
+
+En los mismos términos del inciso anterior, deberán informarse a la Dirección de Obras Municipales correspondiente los trabajos exteriores visibles desde la vía pública, en zonas en que la ordenanza del Instrumento de Planificación Territorial contempla disposiciones relativas a las fachadas de los edificios.
+
+La información señalada en los incisos precedentes no requerirá aprobación o permiso por parte de la Dirección de Obras Municipales.

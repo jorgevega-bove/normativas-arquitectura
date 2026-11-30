@@ -1,0 +1,52 @@
+---
+id: oguc-titulo-5-cap-9
+tipo: estructura
+fuente: OGUC
+titulo: 'Título 5, Capítulo 9: Instalaciones y pavimentación de calzadas de interiores'
+padre: oguc-titulo-5
+nombre: INSTALACIONES Y PAVIMENTACIÓN DE CALZADAS DE INTERIORES
+vigencia: vigente
+version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
+pagina_pdf: 469-482
+modificaciones:
+- (epígrafe «Instalaciones domiciliarias de agua potable, alcantarillado de aguas servidas e instalaciones de aguas grises») Modificado por D.S. 10 – D.O. 17.12.20, reemplaza epígrafe (vigente desde el 05.05.2025).
+- (epígrafe «Ascensores, montacargas y escaleras o rampas mecánicas») Modificado por D.S. 37 - D.O. 21.03.16, reemplaza epígrafe.
+resumen: ''
+palabras_clave: []
+hijos: [oguc-5.9.1, oguc-5.9.2, oguc-5.9.3, oguc-5.9.4, oguc-5.9.5, oguc-5.9.6, oguc-5.9.7]
+---
+
+## Texto literal
+
+CAPÍTULO 9  
+INSTALACIONES Y PAVIMENTACIÓN DE CALZADAS DE INTERIORES
+
+## Contenido
+
+**Instalaciones domiciliarias de agua potable, alcantarillado de aguas servidas e instalaciones de aguas grises**
+
+- [[oguc-5.9.1]]
+
+**Instalaciones eléctricas interiores.**
+
+- [[oguc-5.9.2]]
+
+**Instalaciones interiores de gas.**
+
+- [[oguc-5.9.3]]
+
+**Calefacción central y agua caliente**
+
+- [[oguc-5.9.4]]
+
+**Ascensores, montacargas y escaleras o rampas mecánicas**
+
+- [[oguc-5.9.5]]
+
+**Pavimentación de calzadas interiores**
+
+- [[oguc-5.9.6]]
+
+**Instalaciones interiores de telecomunicaciones**
+
+- [[oguc-5.9.7]]

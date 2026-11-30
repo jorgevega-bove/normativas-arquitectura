@@ -1,0 +1,23 @@
+---
+id: oguc-2.7.8
+tipo: articulo
+fuente: OGUC
+titulo: Artículo 2.7.8.
+padre: oguc-titulo-2-cap-7
+vigencia: vigente
+version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
+pagina_pdf: '204'
+modificaciones:
+- Modificado por D.S. 75 – D.O. 25.06.01; por D.S. 217 – D.O. 20.02.02; por D.S. 177 – D.O. 25.01.03, reemplaza artículo.
+resumen: ''
+palabras_clave: []
+relaciones:
+  cita: []
+  cita_externa: []
+---
+
+## Texto literal
+
+**Artículo 2.7.8.** Las Municipalidades, a través de Planos Seccionales, podrán establecer características arquitectónicas determinadas para los proyectos que se realicen en sectores ligados a Monumentos Nacionales, o cuando se trate de inmuebles o zonas de conservación histórica, de manera que las nuevas construcciones, o la modificación de las existentes, constituyan un aporte urbanístico relevante. Tales características arquitectónicas deberán situarse dentro de las normas urbanísticas establecidas para la respectiva zona o subzona en el Plan Regulador Comunal o Seccional.
+
+En el caso de inmuebles o zonas de conservación histórica, el Plano Seccional a que se refiere este artículo podrá aprobarse de manera simultánea con la modificación del Plan Regulador Comunal destinado a la incorporación de tales inmuebles o zonas al Plan Regulador Comunal o Seccional.

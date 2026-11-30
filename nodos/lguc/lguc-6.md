@@ -1,0 +1,23 @@
+---
+id: lguc-6
+tipo: articulo
+fuente: LGUC
+titulo: Artículo 6
+padre: lguc-titulo-1-cap-1
+vigencia: vigente
+version: LGUC MINVU act. 21-10-2026 (incorpora Ley 21.826, D.O. 24.06.2026)
+pagina_pdf: 13
+modificaciones: []
+resumen: ''
+palabras_clave: []
+relaciones:
+  cita: []
+  cita_externa: []
+---
+
+## Texto literal
+
+**Artículo 6º.-** A los Intendentes y Gobernadores corresponderá supervigilar que los bienes nacionales de uso público se conserven como tales, impedir su ocupación con otros fines y exigir su restitución, en su caso, conforme a sus facultades.
+
+<!-- generado:inicio -->
+<!-- generado:fin -->

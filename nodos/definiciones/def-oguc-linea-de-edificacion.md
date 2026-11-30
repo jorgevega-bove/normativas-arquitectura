@@ -1,0 +1,22 @@
+---
+id: def-oguc-linea-de-edificacion
+tipo: definicion
+fuente: OGUC
+titulo: Línea de edificación
+padre: oguc-1.1.2
+termino: Línea de edificación
+definido_en: oguc-1.1.2
+vigencia: vigente
+version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
+pagina_pdf: '29'
+modificaciones: []
+resumen: ''
+palabras_clave: []
+relaciones:
+  cita: []
+  cita_externa: []
+---
+
+## Texto literal
+
+"Línea de edificación": la señalada en el instrumento de planificación territorial, a partir de la cual se podrá levantar la edificación en un predio.

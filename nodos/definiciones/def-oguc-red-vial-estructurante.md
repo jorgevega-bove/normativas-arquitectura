@@ -1,0 +1,22 @@
+---
+id: def-oguc-red-vial-estructurante
+tipo: definicion
+fuente: OGUC
+titulo: Red vial estructurante
+padre: oguc-1.1.2
+termino: Red vial estructurante
+definido_en: oguc-1.1.2
+vigencia: vigente
+version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
+pagina_pdf: '37'
+modificaciones: []
+resumen: ''
+palabras_clave: []
+relaciones:
+  cita: []
+  cita_externa: []
+---
+
+## Texto literal
+
+"Red vial estructurante": conjunto de vías existentes o proyectadas, que por su especial importancia para el desarrollo del correspondiente centro urbano, deben ser definidas por el respectivo instrumento de planificación territorial.

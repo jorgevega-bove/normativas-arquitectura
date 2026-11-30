@@ -1,0 +1,22 @@
+---
+id: ppda-concepcion-64
+tipo: articulo
+fuente: D.S. 6/2018 MMA (PPDA Concepción Metropolitano)
+titulo: Artículo 64
+padre: ppda-concepcion-cap-5
+vigencia: vigente
+version: BCN, versión única 17-DIC-2019
+modificaciones: []
+resumen: ''
+palabras_clave: []
+relaciones:
+  cita: []
+  cita_externa: []
+---
+
+## Texto literal
+
+**Artículo 64:** Sin perjuicio de lo señalado en el artículo anterior, la Corporación Nacional Forestal, a solicitud del Servicio Agrícola y Ganadero (SAG), mediante resolución fundada, podrá autorizar quemas controladas en cualquier época del año, sólo en caso de emergencia por motivos de seguridad fitosanitaria en la Región del Biobío.
+
+<!-- generado:inicio -->
+<!-- generado:fin -->

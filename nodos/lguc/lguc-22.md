@@ -1,0 +1,23 @@
+---
+id: lguc-22
+tipo: articulo
+fuente: LGUC
+titulo: Artículo 22
+padre: lguc-titulo-1-cap-4
+vigencia: vigente
+version: LGUC MINVU act. 21-10-2026 (incorpora Ley 21.826, D.O. 24.06.2026)
+pagina_pdf: 23
+modificaciones: []
+resumen: ''
+palabras_clave: []
+relaciones:
+  cita: []
+  cita_externa: []
+---
+
+## Texto literal
+
+**Artículo 22º.-** Los funcionarios fiscales y municipales serán civil, criminal y administrativamente responsables de los actos, resoluciones u omisiones ilegales que cometan en la aplicación de esta ley.
+
+<!-- generado:inicio -->
+<!-- generado:fin -->

@@ -1,0 +1,29 @@
+---
+id: oguc-5.8.11
+tipo: articulo
+fuente: OGUC
+titulo: Artículo 5.8.11.
+padre: oguc-titulo-5-cap-8
+vigencia: vigente
+version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
+pagina_pdf: '466'
+modificaciones:
+- Modificado por D.S. 10 - D.O. 23.05.09, reemplaza expresión.
+- Modificado por D.S. 10 - D.O. 23.05.09, agrega oración.
+- Modificado por D.S. 75 - D.O. 25.06.01.
+resumen: ''
+palabras_clave: []
+relaciones:
+  cita: [oguc-5.1.22]
+  cita_externa: []
+---
+
+## Texto literal
+
+**Artículo 5.8.11.** Antes de iniciarse las excavaciones para subterráneos adyacentes a la vía pública, el constructor dará cuenta a las empresas distribuidoras de gas, de electricidad, de agua potable, de alcantarillado, de teléfonos y demás que tengan servicios subterráneos, de los trabajos que va a ejecutar, a fin de que éstas tomen las precauciones necesarias para evitar entorpecimientos en sus servicios.
+
+El constructor a cargo de la obra deberá velar por que las excavaciones se realicen conforme al proyecto de estructuras y su correspondiente mécanica de suelos y tomar las medidas necesarias para evitar cualquier riesgo a los peatones, tales como cierros de resistencia adecuada, señalizaciones, iluminación de emergencia u otras.
+
+Cuando las excavaciones alcancen un nivel igual o inferior al de los cimientos de las propiedades vecinas, el constructor deberá adoptar las precauciones necesarias para evitar cualquier perjuicio. En estos casos, se deberá adjuntar informe de un ingeniero civil en el cual se indicarán las medidas que se deberán adoptar para no afectar estructuralmente las edificaciones vecinas.
+
+Todo reclamo de cualquier persona deberá interponerse con el procedimiento establecido en el artículo 5.1.22.

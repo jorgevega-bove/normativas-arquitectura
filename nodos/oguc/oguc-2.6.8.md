@@ -1,0 +1,21 @@
+---
+id: oguc-2.6.8
+tipo: articulo
+fuente: OGUC
+titulo: Artículo 2.6.8.
+padre: oguc-titulo-2-cap-6
+vigencia: vigente
+version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
+pagina_pdf: '195'
+modificaciones:
+- Modificado por D.S. 128 – D.O. 02.11.96, reemplaza artículo; por D.S. 103 – D.O. 11.07.07, reemplaza expresión.
+resumen: ''
+palabras_clave: []
+relaciones:
+  cita: [oguc-2.6.5, oguc-2.6.6, oguc-2.6.7, lguc-63]
+  cita_externa: []
+---
+
+## Texto literal
+
+**Artículo 2.6.8.** Tratándose de fusión de terrenos, en los porcentajes de incremento de los coeficientes de constructibilidad señalados en los artículos 2.6.5., 2.6.6. y 2.6.7. se entiende incluido el 30% de aumento de dicho coeficiente que otorga el artículo 63 del D.F.L. Nº 458, de Vivienda y Urbanismo, de 1975.

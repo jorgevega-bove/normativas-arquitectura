@@ -1,0 +1,20 @@
+---
+id: oguc-4.7.10
+tipo: articulo
+fuente: OGUC
+titulo: Artículo 4.7.10.
+padre: oguc-titulo-4-cap-7
+vigencia: vigente
+version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
+pagina_pdf: '342'
+modificaciones: []
+resumen: ''
+palabras_clave: []
+relaciones:
+  cita: []
+  cita_externa: []
+---
+
+## Texto literal
+
+**Artículo 4.7.10.** Los locales destinados a talleres y habitaciones de cuidadores deberán contar con accesos independientes a los de los espectadores.

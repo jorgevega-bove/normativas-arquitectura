@@ -1,0 +1,23 @@
+---
+id: lguc-57
+tipo: articulo
+fuente: LGUC
+titulo: Artículo 57
+padre: lguc-titulo-2-cap-4
+vigencia: vigente
+version: LGUC MINVU act. 21-10-2026 (incorpora Ley 21.826, D.O. 24.06.2026)
+pagina_pdf: 55
+modificaciones: []
+resumen: ''
+palabras_clave: []
+relaciones:
+  cita: []
+  cita_externa: []
+---
+
+## Texto literal
+
+**Artículo 57º.-** El uso del suelo urbano en las áreas urbanas se regirá por lo dispuesto en los Planes Reguladores, y las construcciones que se levanten en los terrenos serán concordantes con dicho propósito.
+
+<!-- generado:inicio -->
+<!-- generado:fin -->

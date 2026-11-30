@@ -1,0 +1,20 @@
+---
+id: oguc-5.5.3
+tipo: articulo
+fuente: OGUC
+titulo: Artículo 5.5.3.
+padre: oguc-titulo-5-cap-5
+vigencia: vigente
+version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
+pagina_pdf: '437'
+modificaciones: []
+resumen: ''
+palabras_clave: []
+relaciones:
+  cita: []
+  cita_externa: []
+---
+
+## Texto literal
+
+**Artículo 5.5.3.** No podrán emplearse materiales y elementos industriales de construcción que no reúnan las condiciones y calidades que exige la presente Ordenanza.

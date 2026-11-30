@@ -1,0 +1,22 @@
+---
+id: ppda-concepcion-70
+tipo: articulo
+fuente: D.S. 6/2018 MMA (PPDA Concepción Metropolitano)
+titulo: Artículo 70
+padre: ppda-concepcion-cap-6
+vigencia: vigente
+version: BCN, versión única 17-DIC-2019
+modificaciones: []
+resumen: ''
+palabras_clave: []
+relaciones:
+  cita: []
+  cita_externa: []
+---
+
+## Texto literal
+
+**Artículo 70:** A partir de la entrada en vigencia del presente decreto, la SEREMI de Transportes y Telecomunicaciones solicitará a las plantas de revisión técnica de la zona sujeta al Plan, que le informen semestralmente la cantidad de vehículos que se someten a revisión técnica y los niveles de cumplimiento de los límites de emisión aplicables.
+
+<!-- generado:inicio -->
+<!-- generado:fin -->

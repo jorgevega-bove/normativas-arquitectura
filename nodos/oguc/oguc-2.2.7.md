@@ -1,0 +1,21 @@
+---
+id: oguc-2.2.7
+tipo: articulo
+fuente: OGUC
+titulo: Artículo 2.2.7.
+padre: oguc-titulo-2-cap-2
+vigencia: vigente
+version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
+pagina_pdf: '150'
+modificaciones:
+- Modificado por D.S. 99 - D.O. 06.09.08, reemplaza artículo.
+resumen: ''
+palabras_clave: []
+relaciones:
+  cita: []
+  cita_externa: []
+---
+
+## Texto literal
+
+**Artículo 2.2.7.** Los terrenos cedidos para equipamiento, para el sólo efecto de mantener la historia de la propiedad raíz, deberán inscribirse en el Registro de Propiedad del Conservador de Bienes Raíces respectivo a nombre de la Municipalidad correspondiente, presentando para estos efectos el certificado de recepción definitiva parcial o total emitido por el Director de Obras Municipales.

@@ -1,0 +1,28 @@
+---
+id: lguc-73
+tipo: articulo
+fuente: LGUC
+titulo: Artículo 73
+padre: lguc-titulo-2-cap-6-parrafo-1
+vigencia: vigente
+version: LGUC MINVU act. 21-10-2026 (incorpora Ley 21.826, D.O. 24.06.2026)
+pagina_pdf: 61
+modificaciones:
+- Artículo 5 número 30 de la Ley N°21.807 – D.O. 16.02.26, sustituye artículo.
+resumen: ''
+palabras_clave: []
+relaciones:
+  cita: []
+  cita_externa: []
+---
+
+## Texto literal
+
+**Artículo 73º.-** La declaración de zona de remodelación se aprobará por decreto supremo del Ministerio de la Vivienda y Urbanismo dictado "por orden del Presidente de la República", previa consulta a la municipalidad cuando sean fijadas de oficio por la Secretaría Regional Ministerial de Vivienda y Urbanismo; o por decreto alcaldicio, previo informe favorable de la Secretaría Regional Ministerial cuando sean fijadas por la municipalidad, en la forma que determine la Ordenanza General.
+
+<!-- pág. 62 -->
+
+En los actos señalados se fijará el plazo dentro del cual los propietarios deberán edificar de acuerdo con las nuevas normas de la zona de remodelación.
+
+<!-- generado:inicio -->
+<!-- generado:fin -->

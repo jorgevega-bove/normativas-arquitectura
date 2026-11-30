@@ -1,0 +1,23 @@
+---
+id: lguc-89
+tipo: articulo
+fuente: LGUC
+titulo: Artículo 89
+padre: lguc-titulo-2-cap-8
+vigencia: vigente
+version: LGUC MINVU act. 21-10-2026 (incorpora Ley 21.826, D.O. 24.06.2026)
+pagina_pdf: 68
+modificaciones: []
+resumen: ''
+palabras_clave: []
+relaciones:
+  cita: []
+  cita_externa: []
+---
+
+## Texto literal
+
+**Artículo 89.-** En aquellos sectores protegidos bajo la categoría de Zona Típica o Zona de Conservación Histórica, o en alguna de las categorías que las reemplacen, deberán resguardarse los valores y atributos por los cuales dichas zonas fueron protegidas. En consecuencia, en tales áreas de protección de recursos de valor patrimonial cultural no podrán implementarse Planes Maestros de Regeneración.
+
+<!-- generado:inicio -->
+<!-- generado:fin -->

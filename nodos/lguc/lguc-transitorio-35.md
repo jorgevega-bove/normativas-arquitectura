@@ -1,0 +1,29 @@
+---
+id: lguc-transitorio-35
+tipo: articulo
+fuente: LGUC
+titulo: Artículo transitorio 35 (Ley 20.772)
+padre: lguc-transitorios
+vigencia: vigente
+version: LGUC MINVU act. 21-10-2026 (incorpora Ley 21.826, D.O. 24.06.2026)
+pagina_pdf: 164
+origen: Disposiciones de la Ley N°20.772, D.O. 05.09.2014. Modifica Ley N°20.671, con objeto de suprimir el Límite Máximo para Regularizar Ampliaciones en Viviendas Sociales, siempre que la superficie edificada total, no exceda de noventa metros cuadrados.
+articulo_origen: Artículo 2
+modificaciones: []
+resumen: ''
+palabras_clave: []
+relaciones:
+  cita: []
+  cita_externa: []
+---
+
+## Texto literal
+
+**Artículo 2°.-** Introdúcense, en la Ley General de Urbanismo y Construcciones, las siguientes modificaciones:
+
+1) Agrégase, inciso final en el artículo 133.
+
+2) Reemplázase el artículo 166.
+
+<!-- generado:inicio -->
+<!-- generado:fin -->

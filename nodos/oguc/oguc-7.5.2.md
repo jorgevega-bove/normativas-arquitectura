@@ -1,0 +1,20 @@
+---
+id: oguc-7.5.2
+tipo: articulo
+fuente: OGUC
+titulo: Artículo 7.5.2.
+padre: oguc-titulo-7-cap-5
+vigencia: vigente
+version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
+pagina_pdf: '541'
+modificaciones: []
+resumen: ''
+palabras_clave: []
+relaciones:
+  cita: [lguc-27]
+  cita_externa: []
+---
+
+## Texto literal
+
+**Artículo 7.5.2.** Para estos efectos, se entenderá por proyecto de interés público aquel que considere la construcción de viviendas de interés público, o de bienes públicos urbanos relevantes, de acuerdo con lo establecido en el artículo 27 de la Ley General de Urbanismo y Construcciones.

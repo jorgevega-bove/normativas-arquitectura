@@ -1,0 +1,27 @@
+---
+id: lguc-transitorio-39
+tipo: articulo
+fuente: LGUC
+titulo: Artículo transitorio 39 (Ley 20.791)
+padre: lguc-transitorios
+vigencia: vigente
+version: LGUC MINVU act. 21-10-2026 (incorpora Ley 21.826, D.O. 24.06.2026)
+pagina_pdf: 165
+origen: Disposiciones de la Ley N°20.791 – D.O. 29.10.14.
+articulo_origen: Artículo 2
+modificaciones: []
+resumen: ''
+palabras_clave: []
+relaciones:
+  cita: []
+  cita_externa:
+  - Ley 18.695
+  - DFL 1
+---
+
+## Texto literal
+
+**Artículo 2°.-** Introdúcense modificaciones en la ley N°18.695, orgánica constitucional de Municipalidades, cuyo texto refundido, coordinado y sistematizado fue fijado por el decreto con fuerza de ley N°1, de 2006, del Ministerio del Interior.
+
+<!-- generado:inicio -->
+<!-- generado:fin -->

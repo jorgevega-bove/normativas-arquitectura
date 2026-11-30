@@ -1,0 +1,30 @@
+---
+id: lguc-154
+tipo: articulo
+fuente: LGUC
+titulo: Artículo 154
+padre: lguc-titulo-3-cap-2-parrafo-7
+vigencia: vigente
+version: LGUC MINVU act. 21-10-2026 (incorpora Ley 21.826, D.O. 24.06.2026)
+pagina_pdf: 119
+modificaciones: []
+resumen: ''
+palabras_clave: []
+relaciones:
+  cita:
+  - lguc-151
+  - lguc-152
+  - lguc-156
+  cita_externa: []
+---
+
+## Texto literal
+
+**Artículo 154º.-** Decretada una demolición y notificada al propietario del inmueble la resolución respectiva en la forma prescrita por el artículo 151º, aquél podrá reclamar de ella ante la justicia ordinaria, dentro del plazo de 10 días hábiles, a contar de la fecha de su notificación, sin perjuicio de la reposición a que alude el artículo 152º, la que podrá siempre deducirse.
+
+Si dentro del plazo que se hubiere fijado para la demolición, el Alcalde no recibiere orden de no innovar, decretada por el juez competente, aquél procederá sin más trámite a la demolición ordenada, previo desalojo de los ocupantes que hubiere. En caso contrario, suspenderá la ejecución de la resolución respectiva hasta el pronunciamiento definitivo de la justicia.
+
+Lo dispuesto en el inciso precedente es sin perjuicio de la facultad que confiere a los Alcaldes el artículo 156 de esta ley.
+
+<!-- generado:inicio -->
+<!-- generado:fin -->

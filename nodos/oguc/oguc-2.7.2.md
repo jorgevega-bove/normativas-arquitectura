@@ -1,0 +1,29 @@
+---
+id: oguc-2.7.2
+tipo: articulo
+fuente: OGUC
+titulo: Artículo 2.7.2.
+padre: oguc-titulo-2-cap-7
+vigencia: vigente
+version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
+pagina_pdf: '203'
+modificaciones:
+- Modificado por D.S. 25 – D.O. 21.11.12, reemplaza expresión.
+- Modificado por D.S. 193 – D.O. 13.01.06, reemplaza numeral.
+- Modificado por D.S. 112 – D.O. 05.01.93; por D.S. 75 – D.O. 25.06.01, reemplaza artículo.
+resumen: ''
+palabras_clave: []
+relaciones:
+  cita: []
+  cita_externa: []
+---
+
+## Texto literal
+
+**Artículo 2.7.2.** Se podrá autorizar una construcción que comunique inmuebles que se enfrenten en ambos costados sobre una vía pública, previa concesión o permiso otorgado por la Municipalidad correspondiente, de acuerdo con las normas pertinentes, siempre que con ello no se afecte negativamente las condiciones físicas y ambientales del entorno, según lo defina el Plan Regulador Comunal o el Plan Seccional, cumpliendo además los siguientes requisitos técnicos:
+
+1. Que la altura libre bajo la construcción, en ninguno de sus puntos, sea inferior a 4,50 m.
+
+2. Que la construcción no consulte apoyos intermedios en el espacio público, salvo que para dichos apoyos se cuente con una concesión de la Municipalidad.
+
+3. Que no se exceda el máximo del espacio público que el Plan Regulador Comunal o Plan Seccional permite cubrir. En ausencia de éstos, el ancho de la conexión no podrá sobrepasar el 50% de la distancia entre las líneas oficiales de ambos predios.

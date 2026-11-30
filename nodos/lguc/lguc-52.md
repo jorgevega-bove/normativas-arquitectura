@@ -1,0 +1,23 @@
+---
+id: lguc-52
+tipo: articulo
+fuente: LGUC
+titulo: Artículo 52
+padre: lguc-titulo-2-cap-3
+vigencia: vigente
+version: LGUC MINVU act. 21-10-2026 (incorpora Ley 21.826, D.O. 24.06.2026)
+pagina_pdf: 51
+modificaciones: []
+resumen: ''
+palabras_clave: []
+relaciones:
+  cita: []
+  cita_externa: []
+---
+
+## Texto literal
+
+**Artículo 52º.-** Se entenderá por límite urbano, para los efectos de la presente ley y de la Ley Orgánica de Municipalidades, la línea imaginaria que delimita las áreas urbanas y de extensión urbana que conforman los centros poblados, diferenciándolos del resto del área comunal.
+
+<!-- generado:inicio -->
+<!-- generado:fin -->

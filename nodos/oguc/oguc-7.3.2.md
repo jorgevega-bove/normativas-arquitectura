@@ -1,0 +1,21 @@
+---
+id: oguc-7.3.2
+tipo: articulo
+fuente: OGUC
+titulo: Artículo 7.3.2.
+padre: oguc-titulo-7-cap-3
+vigencia: vigente
+version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
+pagina_pdf: '537'
+modificaciones:
+- Modificado por D.S. 10 – D.O. 23.02.26, reemplaza frase.
+resumen: ''
+palabras_clave: []
+relaciones:
+  cita: [lguc-116-bis-d]
+  cita_externa: []
+---
+
+## Texto literal
+
+**Artículo 7.3.2.** Las recepciones o las declaraciones juradas de término de ejecución, a las que se refiere esta Capítulo, no requerirán autorizaciones o pronunciamientos de otros organismos del Estado, salvo que se trate de modificaciones de cauces a los que se refiere el artículo 116 bis D) de la Ley General de Urbanismo y Construcciones.

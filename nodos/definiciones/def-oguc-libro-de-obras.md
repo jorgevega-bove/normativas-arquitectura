@@ -1,0 +1,23 @@
+---
+id: def-oguc-libro-de-obras
+tipo: definicion
+fuente: OGUC
+titulo: Libro de Obras
+padre: oguc-1.1.2
+termino: Libro de Obras
+definido_en: oguc-1.1.2
+vigencia: vigente
+version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
+pagina_pdf: '28'
+modificaciones:
+- Modificado por D.S. 173 – D.O. 12.03.97; por D.S. 75 – D.O. 25.06.01, sustituye definición.
+resumen: ''
+palabras_clave: []
+relaciones:
+  cita: []
+  cita_externa: []
+---
+
+## Texto literal
+
+“Libro de Obras”: documento con páginas numeradas que forma parte del expediente oficial de la obra y que se mantiene en ésta durante su desarrollo, en el cual se consignan las instrucciones y observaciones a la obra formuladas por los profesionales competentes, los instaladores autorizados, el inspector técnico, el revisor independiente cuando corresponda, y los inspectores de la Dirección de Obras Municipales o de los Organismos que autorizan las instalaciones.

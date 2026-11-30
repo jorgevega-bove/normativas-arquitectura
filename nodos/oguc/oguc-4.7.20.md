@@ -1,0 +1,20 @@
+---
+id: oguc-4.7.20
+tipo: articulo
+fuente: OGUC
+titulo: Artículo 4.7.20.
+padre: oguc-titulo-4-cap-7
+vigencia: vigente
+version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
+pagina_pdf: '345'
+modificaciones: []
+resumen: ''
+palabras_clave: []
+relaciones:
+  cita: []
+  cita_externa: []
+---
+
+## Texto literal
+
+**Artículo 4.7.20.** No se permitirán pasillos, escaleras, corredores, o similares que puedan originar corrientes encontradas de tránsito, ni instalaciones de quioscos, mostradores, mamparas giratorias o no, o cualquiera otra instalación que entorpezca la fácil y rápida desocupación de los locales en casos de incendio o pánico.

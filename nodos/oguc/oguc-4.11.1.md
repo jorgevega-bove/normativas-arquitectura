@@ -1,0 +1,24 @@
+---
+id: oguc-4.11.1
+tipo: articulo
+fuente: OGUC
+titulo: Artículo 4.11.1.
+padre: oguc-titulo-4-cap-11
+vigencia: vigente
+version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
+pagina_pdf: '361'
+modificaciones: []
+resumen: ''
+palabras_clave: []
+relaciones:
+  cita: []
+  cita_externa: []
+---
+
+## Texto literal
+
+**Artículo 4.11.1.** Los edificios de estacionamiento deberán cumplir con todas las disposiciones de esta Ordenanza que les sean aplicables.
+
+El acceso de los vehículos a los diferentes pisos se efectuará por medio de montacargas o por una rampa con pendiente máxima de 20%.
+
+La altura libre para cada piso no será inferior a 2,20 m.

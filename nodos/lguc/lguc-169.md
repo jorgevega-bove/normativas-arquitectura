@@ -1,0 +1,25 @@
+---
+id: lguc-169
+tipo: articulo
+fuente: LGUC
+titulo: Artículo 169
+padre: lguc-titulo-5-cap-1
+vigencia: vigente
+version: LGUC MINVU act. 21-10-2026 (incorpora Ley 21.826, D.O. 24.06.2026)
+pagina_pdf: 127
+modificaciones: []
+resumen: ''
+palabras_clave: []
+relaciones:
+  cita: []
+  cita_externa: []
+---
+
+## Texto literal
+
+**Artículo 169.-** Para los efectos de este Título se entenderá por crecimiento urbano por extensión el proceso que incorpora nuevo suelo urbanizado a consecuencia de un loteo; y por crecimiento urbano por densificación, el proceso que incrementa la intensidad de ocupación del suelo, sea como consecuencia del aumento de sus habitantes, ocupantes o edificación.
+
+Lo anterior se aplicará a los proyectos ubicados dentro de los límites urbanos y a los situados fuera de ellos y autorizados conforme lo dispuesto en esta ley.
+
+<!-- generado:inicio -->
+<!-- generado:fin -->

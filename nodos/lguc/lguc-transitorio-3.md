@@ -1,0 +1,27 @@
+---
+id: lguc-transitorio-3
+tipo: articulo
+fuente: LGUC
+titulo: Artículo transitorio 3 (DFL 458, texto original)
+padre: lguc-transitorios
+vigencia: vigente
+version: LGUC MINVU act. 21-10-2026 (incorpora Ley 21.826, D.O. 24.06.2026)
+pagina_pdf: 147
+origen: DFL 458 de 1975, artículos transitorios originales
+articulo_origen: Artículo 3
+modificaciones: []
+resumen: ''
+palabras_clave: []
+relaciones:
+  cita: []
+  cita_externa: []
+---
+
+## Texto literal
+
+**Artículo 3º.-** Los actuales Reglamentos de Instalaciones Sanitarias de Agua Potable y Alcantarillado, y de Pavimentación deberán adecuarse a las normas de la nueva Ordenanza General que se dicte, en el plazo que ésta señale.
+
+Las modificaciones correspondientes a dichos Reglamentos se aprobarán por decreto del Ministerio de la Vivienda y Urbanismo, dictado "por orden del Presidente".
+
+<!-- generado:inicio -->
+<!-- generado:fin -->

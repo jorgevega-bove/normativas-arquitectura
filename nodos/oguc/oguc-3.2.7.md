@@ -1,0 +1,31 @@
+---
+id: oguc-3.2.7
+tipo: articulo
+fuente: OGUC
+titulo: Artículo 3.2.7.
+padre: oguc-titulo-3-cap-2
+vigencia: vigente
+version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
+pagina_pdf: '226'
+modificaciones:
+- Modificado por D.S. 75 – D.O. 25.06.01, reemplaza vocablo.
+resumen: ''
+palabras_clave: []
+relaciones:
+  cita: []
+  cita_externa: []
+---
+
+## Texto literal
+
+**Artículo 3.2.7.** Para los efectos de determinar la calidad de los pavimentos de veredas, que se emplean en las urbanizaciones de conjuntos de viviendas sociales y cooperativas de viviendas, se estará al siguiente orden de menor a mayor:
+
+1. Carpeta de concreto asfáltico en frío.
+
+2. Pavimento de pastelones prefabricados de hormigón.
+
+3. Pavimentos articulados.
+
+4. Carpetas de concreto asfáltico en caliente.
+
+5. Pavimentos de hormigón de cemento vibrado o baldosas.

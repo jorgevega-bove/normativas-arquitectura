@@ -1,0 +1,28 @@
+---
+id: ppda-concepcion-12
+tipo: articulo
+fuente: D.S. 6/2018 MMA (PPDA Concepción Metropolitano)
+titulo: Artículo 12
+padre: ppda-concepcion-cap-3-sec-2
+vigencia: vigente
+version: BCN, versión única 17-DIC-2019
+modificaciones: []
+resumen: ''
+palabras_clave: []
+relaciones:
+  cita: []
+  cita_externa: []
+---
+
+## Texto literal
+
+**Artículo 12:** Desde la entrada en vigencia del presente decreto, se prohibe en la zona sujeta al mismo:
+
+a. La utilización de chimeneas de hogar abierto.
+
+b. La quema en calefactores y cocinas de leña, de: carbón mineral, carbón vegetal, maderas impregnadas, residuos o cualquier elemento distinto a la leña, briquetas o pellets de madera.
+
+La fiscalización de esta medida, corresponderá a la SEREMI Salud, conforme a sus atribuciones.
+
+<!-- generado:inicio -->
+<!-- generado:fin -->

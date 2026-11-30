@@ -1,0 +1,23 @@
+---
+id: oguc-2.7.9
+tipo: articulo
+fuente: OGUC
+titulo: Artículo 2.7.9.
+padre: oguc-titulo-2-cap-7
+vigencia: vigente
+version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
+pagina_pdf: '205'
+modificaciones:
+- Modificado por D.S. 75 – D.O. 25.06.01; por D.S. 217 – D.O. 20.02.02, reemplaza artículo.
+resumen: ''
+palabras_clave: []
+relaciones:
+  cita: []
+  cita_externa: []
+---
+
+## Texto literal
+
+**Artículo 2.7.9.** Los Municipios, a través de Planos Seccionales, podrán establecer como obligatorio para todos o algunos de los inmuebles integrantes de un sector, plaza, calle o avenida, según lo hubiere determinado el Plan Regulador Comunal, la adopción de una determinada morfología o un particular estilo arquitectónico de fachadas, incluyendo disposiciones sobre la altura total de éstas y sobre la correlación de los pisos entre sí, con el fin de obtener un efecto armónico mediante el conjunto de las edificaciones.
+
+Esta misma medida podrá imponerse cuando se trate de terrenos con menos de 15 m de frente ubicados entre edificios construidos a cuya arquitectura se quiere armonizar la del nuevo edificio.

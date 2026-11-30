@@ -1,0 +1,20 @@
+---
+id: oguc-4.10.8
+tipo: articulo
+fuente: OGUC
+titulo: Artículo 4.10.8.
+padre: oguc-titulo-4-cap-10
+vigencia: vigente
+version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
+pagina_pdf: '358'
+modificaciones: []
+resumen: ''
+palabras_clave: []
+relaciones:
+  cita: []
+  cita_externa: []
+---
+
+## Texto literal
+
+**Artículo 4.10.8.** Las tiendas por departamento o tiendas ancla deben contar con vías de evacuación propias, independientes de las vías de evacuación del centro comercial.

@@ -1,0 +1,50 @@
+---
+id: oguc-5.6.8
+tipo: articulo
+fuente: OGUC
+titulo: Artículo 5.6.8.
+padre: oguc-titulo-5-cap-6
+vigencia: vigente
+version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
+pagina_pdf: 444-445
+modificaciones:
+- Modificado por D.S. 14 – D.O. 30.03.94, reemplaza enunciado.
+- Modificado por D.S. 14 – D.O. 30.03.94; reemplaza número.
+- Modificado por D.S. 14 – D.O. 30.03.94, reemplaza Nº3
+resumen: ''
+palabras_clave: []
+relaciones:
+  cita: []
+  cita_externa: [NCh 1989, NCh 789/1, NCh 819]
+---
+
+## Texto literal
+
+**Artículo 5.6.8.** Los elementos estructurales de madera deberán cumplir con los siguientes requisitos:
+
+1. Ser aceptada conforme a la norma NCh 1989.
+
+2. De acuerdo a la zona climático-habitacional en que se emplace la edificación, según la norma Nch 1079, o la que la reemplace, su humedad deberá quedar comprendida dentro de los límites establecidos en la siguiente tabla:
+
+| ZONA CLIMATICO-HABITACIONAL | HUMEDAD PERMITIDA / MINIMA % | HUMEDAD PERMITIDA / MAXIMA % |
+| --- | --- | --- |
+| Norte litoral | 11 | 18 |
+| Norte desértica | 5 | 9 |
+| Norte valle transversal | 11 | 16 |
+| Central litoral | 11 | 17 |
+| Central interior | 9 | 20 |
+| Sur litoral | 12 | 22 |
+| Sur interior | 12 | 22 |
+| Sur extremo | 11 | 22 |
+
+<!-- pág. 445 -->
+
+3. Su durabilidad, de acuerdo a la norma NCh 789/1, deberá corresponder a las cuatro primeras categorías que se indican en la siguiente tabla, o bien, a la quinta categoría, pero en este último caso deberá haber sido preservada conforme a la norma NCh 819.
+
+| CATEGORIA | MADERA NOMBRE COMUN |
+| --- | --- |
+| 1. Muy durables | Alerce<br>Ciprés de las Guaitecas<br>Roble |
+| 2. Durables | Lenga<br>Lingue<br>Raulí |
+| 3. Moderadamente durables | Canelo<br>Coigüe<br>Tineo<br>Ulmo |
+| 4. Poco durables | Araucaria<br>Eucalipto<br>Laurel<br>Mañío hembra<br>Mañío macho |
+| 5. No durables | Alamo<br>Olivillo<br>Pino insigne<br>Tepa |

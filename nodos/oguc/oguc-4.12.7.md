@@ -1,0 +1,22 @@
+---
+id: oguc-4.12.7
+tipo: articulo
+fuente: OGUC
+titulo: Artículo 4.12.7.
+padre: oguc-titulo-4-cap-12
+vigencia: vigente
+version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
+pagina_pdf: '364'
+modificaciones: []
+resumen: ''
+palabras_clave: []
+relaciones:
+  cita: []
+  cita_externa: []
+---
+
+## Texto literal
+
+**Artículo 4.12.7.** Los locales destinados a caballerizas o establos tendrán, a lo menos, un 40% de superficie de muros interiores con vanos totalmente abiertos, protegidos con celosías o ventanas que aseguren una fácil iluminación y ventilación natural.
+
+Un 50% de esta área de luz y ventilación podrá obtenerse por medio de escotillas abiertas en las techumbres.

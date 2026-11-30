@@ -1,0 +1,23 @@
+---
+id: lguc-178
+tipo: articulo
+fuente: LGUC
+titulo: Artículo 178
+padre: lguc-titulo-5-cap-3
+vigencia: vigente
+version: LGUC MINVU act. 21-10-2026 (incorpora Ley 21.826, D.O. 24.06.2026)
+pagina_pdf: 136
+modificaciones: []
+resumen: ''
+palabras_clave: []
+relaciones:
+  cita: []
+  cita_externa: []
+---
+
+## Texto literal
+
+**Artículo 178.-** Los planes comunales e intercomunales de inversiones en infraestructura de movilidad y espacio público deberán actualizarse periódicamente en un plazo no mayor a diez años, y cada vez que se apruebe un nuevo instrumento de planificación comunal o intercomunal, siguiendo el mismo procedimiento señalado en los artículos precedentes.
+
+<!-- generado:inicio -->
+<!-- generado:fin -->

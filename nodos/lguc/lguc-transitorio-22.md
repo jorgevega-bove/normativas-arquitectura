@@ -1,0 +1,28 @@
+---
+id: lguc-transitorio-22
+tipo: articulo
+fuente: LGUC
+titulo: Artículo transitorio 22 (Ley 20.296)
+padre: lguc-transitorios
+vigencia: vigente
+version: LGUC MINVU act. 21-10-2026 (incorpora Ley 21.826, D.O. 24.06.2026)
+pagina_pdf: 155
+origen: Disposiciones transitorias de la ley N°20.296, D.O. 23.10.08.
+articulo_origen: Artículo 1
+modificaciones: []
+resumen: ''
+palabras_clave: []
+relaciones:
+  cita: []
+  cita_externa:
+  - Ley 20.296
+---
+
+## Texto literal
+
+Disposiciones transitorias de la ley N°20.296, D.O. 23.10.08.
+
+**Artículo 1°.-** Las modificaciones introducidas por esta ley, también se aplicarán para la mantención y certificación de instalaciones existentes a su entrada en vigencia y comenzarán a regir cuando entre en funcionamiento el Registro a que se refiere el artículo 3°, o en un plazo máximo de dos años.
+
+<!-- generado:inicio -->
+<!-- generado:fin -->

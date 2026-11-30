@@ -1,0 +1,28 @@
+---
+id: oguc-4.2.9
+tipo: articulo
+fuente: OGUC
+titulo: Artículo 4.2.9.
+padre: oguc-titulo-4-cap-2
+vigencia: vigente
+version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
+pagina_pdf: 288-289
+modificaciones:
+- Modificado por D.S. 217 – D.O. 20.02.02, intercala inciso 2º.
+- Modificado por D.S. 75 – D.O. 25.06.01, agrega nuevo artículo.
+resumen: ''
+palabras_clave: []
+relaciones:
+  cita: []
+  cita_externa: []
+---
+
+## Texto literal
+
+**Artículo 4.2.9.** Las áreas externas de una edificación, tales como patios, plazoletas, atrios o similares, susceptibles de ser ocupadas por personas, deben estar provistas de vías de evacuación conforme a este Capítulo.
+
+En estos casos la carga de ocupación del área externa será determinada por el arquitecto del proyecto según los usos estimados para dicha área.
+
+<!-- pág. 289 -->
+
+Cuando la salida de un área externa sea a través de una edificación, el número de ocupantes de dicha área debe ser considerado en el diseño de las vías de evacuación de la edificación.

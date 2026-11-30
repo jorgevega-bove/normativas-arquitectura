@@ -1,0 +1,32 @@
+---
+id: oguc-2.6.1
+tipo: articulo
+fuente: OGUC
+titulo: Artículo 2.6.1.
+padre: oguc-titulo-2-cap-6
+vigencia: vigente
+version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
+pagina_pdf: '185'
+modificaciones:
+- Modificado por D.S. 112 – D.O. 05.01.93, sustituye inciso segundo.
+- Modificado por D.S. 75 – D.O. 25.06.01, reemplaza artículo.
+resumen: ''
+palabras_clave: []
+relaciones:
+  cita: []
+  cita_externa: []
+---
+
+## Texto literal
+
+**Artículo 2.6.1.** El agrupamiento de los edificios se determinará en los Planes Reguladores Comunales o Planes Seccionales y estará destinado a definir las alternativas de emplazamiento de éstos dentro de un predio.
+
+Para los fines previstos en el inciso anterior, se distinguen tres tipos de agrupamiento de las edificaciones: aislada, pareada y continua.
+
+La edificación pareada se aceptará cuando las dos edificaciones que conforman el pareo se ejecutan en forma simultánea.
+
+Los Planes Reguladores Comunales podrán establecer las características que deberán cumplir las edificaciones continuas, incluidas las posibilidades de retranqueos, encuentros con predios en que exista edificación aislada, y sitios esquina en zonas con antejardín obligatorio. En caso que nada se diga, se admitirán excepciones a la continuidad del plano de fachada hasta en un tercio del frente del predio, siempre que no se trate de Monumentos Nacionales, inmuebles o zonas de conservación histórica. En casos debidamente fundados, el Director de Obras Municipales podrá admitir excepciones mayores a dicha continuidad.
+
+En las zonas típicas, sectores aledaños a Monumentos Nacionales y en las zonas de conservación histórica, los Planos Seccionales podrán establecer condiciones urbanísticas especiales en cuanto al agrupamiento de los edificios y su relación con el suelo.
+
+En los casos que el Plan Regulador Comunal o Seccional no consulte disposiciones sobre los sistemas de agrupamiento de las construcciones, éstas serán de libre determinación.

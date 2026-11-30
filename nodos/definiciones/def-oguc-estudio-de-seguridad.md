@@ -1,0 +1,23 @@
+---
+id: def-oguc-estudio-de-seguridad
+tipo: definicion
+fuente: OGUC
+titulo: Estudio de seguridad
+padre: oguc-1.1.2
+termino: Estudio de seguridad
+definido_en: oguc-1.1.2
+vigencia: vigente
+version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
+pagina_pdf: '27'
+modificaciones:
+- Modificado por D.S. 75 – D.O. 25.06.01, por D.S. 87 – D.O. 09.09.04, sustituye definición.
+resumen: ''
+palabras_clave: []
+relaciones:
+  cita: []
+  cita_externa: []
+---
+
+## Texto literal
+
+“Estudio de seguridad”: evaluación de las condiciones de seguridad que ofrece una construcción o un proyecto de construcción a sus posibles ocupantes, suscrito por un profesional competente.

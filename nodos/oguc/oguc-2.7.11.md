@@ -1,0 +1,21 @@
+---
+id: oguc-2.7.11
+tipo: articulo
+fuente: OGUC
+titulo: Artículo 2.7.11.
+padre: oguc-titulo-2-cap-7
+vigencia: vigente
+version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
+pagina_pdf: '207'
+modificaciones:
+- Modificado por D.S. 259 – D.O. 16.03.04, agrega artículo.
+resumen: ''
+palabras_clave: []
+relaciones:
+  cita: []
+  cita_externa: []
+---
+
+## Texto literal
+
+**Artículo 2.7.11.** Los Planes Reguladores Comunales podrán establecer disposiciones que rijan los cuerpos salientes que sobresalgan del plano vertical de la línea de edificación sobre el antejardín.

@@ -1,0 +1,23 @@
+---
+id: def-oguc-revisor-de-proyecto-de-calculo-estructural
+tipo: definicion
+fuente: OGUC
+titulo: Revisor de Proyecto de Cálculo Estructural
+padre: oguc-1.1.2
+termino: Revisor de Proyecto de Cálculo Estructural
+definido_en: oguc-1.1.2
+vigencia: vigente
+version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
+pagina_pdf: '38'
+modificaciones:
+- Modificado por D.S. 115 – D.O. 03.08.02, agrega definición.
+resumen: ''
+palabras_clave: []
+relaciones:
+  cita: []
+  cita_externa: []
+---
+
+## Texto literal
+
+“Revisor de Proyecto de Cálculo Estructural”: ingeniero civil o arquitecto, con inscripción vigente en el correspondiente Registro del Ministerio de Vivienda y Urbanismo, que efectúa la revisión del proyecto de cálculo estructural. Se entenderá también como tal, la persona jurídica en cuyo objetivo social esté comprendido dicho servicio y que para estos efectos actúe a través de uno de dichos profesionales.

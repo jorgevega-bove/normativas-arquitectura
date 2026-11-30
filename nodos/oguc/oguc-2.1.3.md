@@ -1,0 +1,27 @@
+---
+id: oguc-2.1.3
+tipo: articulo
+fuente: OGUC
+titulo: Artículo 2.1.3.
+padre: oguc-titulo-2-cap-1
+vigencia: vigente
+version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
+pagina_pdf: '80'
+modificaciones:
+- Modificado por D.S. 57 – D.O. 06.04.23, reemplaza vocablo “acción” por “competencia”.
+- Modificado por D.S. 112 – D.O. 05.01.93; por D.S. 101 – D.O. 22.12.93; por D.S. 89 –D.O. 29.07.98; por D.S. 103 – D.O. 11.07.2007; por D.S. N°57 – D.O. 06.04.23, reemplaza expresión.
+- Modificado por D.S. 57 – D.O. 06.04.23, agrega nuevo inciso final.
+resumen: ''
+palabras_clave: []
+relaciones:
+  cita: [lguc-28-quinquies]
+  cita_externa: []
+---
+
+## Texto literal
+
+**Artículo 2.1.3.** La elaboración y aplicación de los instrumentos de planificación territorial deberá realizarse, según el ámbito de competencia propio de cada nivel, conforme a las disposiciones de este Capítulo.
+
+Sin perjuicio de lo anterior, los Instrumentos de Planificación Territorial podrán establecer, sólo para territorios no planificados, disposiciones transitorias con carácter supletorio sobre las materias propias del otro nivel, las que quedarán sin efecto al momento de entrar en vigencia el instrumento de planificación territorial que contenga las normas correspondientes a su propio nivel. Estas disposiciones transitorias no serán imperativas para el nuevo instrumento.
+
+Para efectos de lo dispuesto en el artículo 28 quinquies de la Ley General de Urbanismo y Construcciones, también se entenderán zonas normadas por un Plan Regulador Comunal o por un Plan Seccional, aquellos territorios que, conforme al inciso anterior, cuenten con disposiciones transitorias con carácter supletorio establecidas por un Plan Regulador Intercomunal o Metropolitano, sobre las materias propias del ámbito de competencia de nivel comunal.

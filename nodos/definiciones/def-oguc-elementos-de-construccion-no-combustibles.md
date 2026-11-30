@@ -1,0 +1,23 @@
+---
+id: def-oguc-elementos-de-construccion-no-combustibles
+tipo: definicion
+fuente: OGUC
+titulo: Elementos de construcción no combustibles
+padre: oguc-1.1.2
+termino: Elementos de construcción no combustibles
+definido_en: oguc-1.1.2
+vigencia: vigente
+version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
+pagina_pdf: '26'
+modificaciones:
+- Modificado por D.S. 75 – D.O. 25.06.01, agrega definición.
+resumen: ''
+palabras_clave: []
+relaciones:
+  cita: []
+  cita_externa: []
+---
+
+## Texto literal
+
+“Elementos de construcción no combustibles”: aquellos que no se encienden ni alimentan la combustión bajo la acción del fuego, o bien, tienen una base estructural incombustible cubierta por un revestimiento de menos de 3 mm de espesor en el cual la propagación de la llama tiene una velocidad inferior a 5 m/min.

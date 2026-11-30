@@ -1,0 +1,23 @@
+---
+id: def-oguc-area-verde
+tipo: definicion
+fuente: OGUC
+titulo: Área verde
+padre: oguc-1.1.2
+termino: Área verde
+definido_en: oguc-1.1.2
+vigencia: vigente
+version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
+pagina_pdf: '19'
+modificaciones:
+- Modificado por D.S. 75 – D.O. 25.06.01, agrega definición.
+resumen: ''
+palabras_clave: []
+relaciones:
+  cita: []
+  cita_externa: []
+---
+
+## Texto literal
+
+“Área verde”: superficie de terreno destinada preferentemente al esparcimiento o circulación peatonal, conformada generalmente por especies vegetales y otros elementos complementarios.

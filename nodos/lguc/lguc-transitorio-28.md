@@ -1,0 +1,26 @@
+---
+id: lguc-transitorio-28
+tipo: articulo
+fuente: LGUC
+titulo: Artículo transitorio 28 (Ley 20.599)
+padre: lguc-transitorios
+vigencia: vigente
+version: LGUC MINVU act. 21-10-2026 (incorpora Ley 21.826, D.O. 24.06.2026)
+pagina_pdf: 156
+origen: Disposiciones transitorias de la ley N°20.599, D.O. 11.06.2012.
+articulo_origen: Artículo 3
+modificaciones: []
+resumen: ''
+palabras_clave: []
+relaciones:
+  cita: []
+  cita_externa:
+  - Ley 18.168, art. 7
+---
+
+## Texto literal
+
+**Artículo 3°.-** Para el cumplimiento de lo dispuesto en el inciso tercero del artículo 7° de la ley Nº 18.168, General de Telecomunicaciones, la Subsecretaría de Telecomunicaciones o el organismo que la reemplace contará con un plazo de 12 meses contado desde la publicación de esta ley en el Diario Oficial.
+
+<!-- generado:inicio -->
+<!-- generado:fin -->

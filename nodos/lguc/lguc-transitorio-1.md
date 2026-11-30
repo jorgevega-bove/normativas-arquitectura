@@ -1,0 +1,25 @@
+---
+id: lguc-transitorio-1
+tipo: articulo
+fuente: LGUC
+titulo: Artículo transitorio 1 (DFL 458, texto original)
+padre: lguc-transitorios
+vigencia: vigente
+version: LGUC MINVU act. 21-10-2026 (incorpora Ley 21.826, D.O. 24.06.2026)
+pagina_pdf: 147
+origen: DFL 458 de 1975, artículos transitorios originales
+articulo_origen: Artículo 1
+modificaciones: []
+resumen: ''
+palabras_clave: []
+relaciones:
+  cita: []
+  cita_externa: []
+---
+
+## Texto literal
+
+**Artículo 1º.-** La ejecución de construcciones y de obras de urbanización que se hubieren iniciado con anterioridad a la vigencia de la presente ley, se regirán por las disposiciones vigentes a la fecha del respectivo permiso en lo relativo a construcción, y por lo dispuesto en la presente ley en lo relativo a urbanización.
+
+<!-- generado:inicio -->
+<!-- generado:fin -->

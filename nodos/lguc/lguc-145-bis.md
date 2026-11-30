@@ -1,0 +1,26 @@
+---
+id: lguc-145-bis
+tipo: articulo
+fuente: LGUC
+titulo: Artículo 145 bis
+padre: lguc-titulo-3-cap-2-parrafo-5
+vigencia: vigente
+version: LGUC MINVU act. 21-10-2026 (incorpora Ley 21.826, D.O. 24.06.2026)
+pagina_pdf: 117
+modificaciones:
+- Incorpora artículo por número 23 del artículo 1 de la Ley N°21.718 – D.O. 29.11.24. (vigente desde el 14.01.25)
+resumen: ''
+palabras_clave: []
+relaciones:
+  cita:
+  - lguc-116
+  - lguc-70
+  cita_externa: []
+---
+
+## Texto literal
+
+**Artículo 145 bis.-** Tratándose de las obras a que se refieren los incisos cuarto y quinto del artículo 116, previo a la recepción de las obras por parte del Servicio respectivo, éste deberá informar a la Dirección de Obras Municipales sobre la forma en que se ha dado cumplimiento a las obligaciones del artículo 70 y, en los casos que corresponda, a las mitigaciones directas reguladas en el capítulo II del título V.
+
+<!-- generado:inicio -->
+<!-- generado:fin -->

@@ -30,7 +30,7 @@ Minúsculas, sin tildes, separador `-`. El archivo es `<carpeta>/<id>.md`.
 | LGUC artículo | `lguc-116`, `lguc-116-bis`, `lguc-transitorio-3` | `nodos/lguc/` |
 | LGUC estructura | `lguc-titulo-3`, `lguc-titulo-3-cap-1-parrafo-2` | `nodos/lguc/` |
 | Otra ley o decreto | `ley-21442-5`, `dfl-2-1959-1`, `ley-20898-1` | `nodos/leyes/<norma>/` (ej. `nodos/leyes/ley-21442/`) |
-| Definición (art. 1.1.2 OGUC y otras) | `def-oguc-acera`, `def-lguc-...` | `nodos/definiciones/` |
+| Definición (art. 1.1.2 OGUC y otras) | `def-oguc-acera`, `def-oguc-calle-ciega` (término completo, palabras unidas con `-`) | `nodos/definiciones/` |
 | Circular DDU general | `ddu-553`, `ddu-007` (3 dígitos) | `nodos/ddu/` |
 | Circular DDU específica | `ddu-esp-22-07` (número-año) | `nodos/ddu/` |
 | Sección de circular larga | `ddu-518-s3` | `nodos/ddu/` |
@@ -38,7 +38,9 @@ Minúsculas, sin tildes, separador `-`. El archivo es `<carpeta>/<id>.md`.
 | Trámite | `tramite-permiso-edificacion-obra-nueva` | `nodos/tramites/` |
 | Documento exigido | `doc-certificado-informaciones-previas` | `nodos/documentos/` |
 | Formulario MINVU | `form-2-3.1` (código oficial) | `nodos/formularios/`; PDF en `formularios/pdf/` |
-| Actor | `actor-dom`, `actor-revisor-independiente` | `nodos/documentos/` |
+| Actor | `actor-dom`, `actor-revisor-independiente` | `nodos/actores/` |
+| Raíz de una norma | `oguc`, `lguc`, `ley-21442` | carpeta de la norma |
+| Transitorio de decreto modificatorio | `oguc-anexo-ds-68-2026` (tipo `seccion`) | `nodos/oguc/` |
 | Tema | `tema-rasantes` | `nodos/temas/` |
 
 Para enlazar a cualquier nodo se usa `[[id]]` en el texto, y el id solo en la cabecera.
@@ -62,13 +64,22 @@ relaciones:               # solo las que el nodo declara; las inversas las gener
   cita_externa: ["NCh 433"]
 ```
 
+`resumen` y `palabras_clave` pueden estar vacíos (`""`, `[]`) mientras se construye el grafo; los llena una fase posterior.
+`pagina_pdf` siempre es texto: `"17"` o `"17-43"`.
+`cita_externa` admite cualquier norma sin nodo (NCh, Código Civil, decretos, otras leyes no cargadas), como texto.
+
 Campos extra por tipo:
 
-- `articulo`: `pagina_pdf`, `modificaciones` (lista de notas al pie del tipo "Modificado por D.S. 14 – D.O. 22.02.18, agrega inciso").
-- `definicion`: `termino`, `definido_en` (id del artículo).
+- `estructura`: `nombre`, `hijos` (lista ordenada de ids), `pagina_pdf`, `modificaciones`.
+- `articulo`: `pagina_pdf`, `modificaciones` (lista de notas al pie del tipo "Modificado por D.S. 14 – D.O. 22.02.18, agrega inciso", en orden y completas). Las marcas de actualización hechas por nosotros sobre el texto oficial (p. ej. `*[Modificado por D.S. 68 …]*`) se conservan en el texto y se copian a `modificaciones`.
+- `definicion`: `termino`, `definido_en` (id del artículo), `pagina_pdf`, `modificaciones`.
 - `circular`: `numero`, `fecha` (AAAA-MM-DD), `ord`, `materia` (copiada del índice), `descriptores` (del índice), `url_fuente`, `paginas`, `transcripcion` (método, fecha, `revisada: true|false`, `discrepancias_resueltas: n`).
 - `figura`: `circular`, `pagina`, `imagen` (ruta).
-- `tramite`: `ante` (actor), `plazos`, `formularios`, `documentos`.
+- `tramite`: `ante` (actor). Documentos y formularios van solo en `relaciones` (`requiere`, `usa_formulario`), no en listas aparte.
+- `formulario`: `codigo` (oficial; si no tiene, se usa uno descriptivo como `form-ine-edificacion`), `url_fuente`, `pdf` (ruta en `formularios/pdf/`), `fecha_descarga`.
+- Nodos prácticos: `fuente: práctica`.
+
+Vigencia: `vigente`, `derogado`, `suprimido`. Un artículo derogado sin texto en la fuente igual tiene nodo (cuerpo: "Derogado." y la nota de derogación si existe), para que las citas no queden rotas.
 
 ## 5. Tipos de relación
 
@@ -84,6 +95,9 @@ Campos extra por tipo:
 | `fundamento` | nodo práctico → literal | tramite → lguc-116 |
 | `aplica_a` | literal o tramite → tema | |
 | `siguiente` | tramite → tramite | anteproyecto → permiso → recepción |
+| `alternativa` | tramite → tramite | permiso ↔ declaración jurada |
+| `emitido_por` | documento → actor | CIP → actor-dom |
+| `discrepa_con` | literal → literal | oguc-1.4.10 discrepa con lguc-118 (plazos); solo cuando una norma de rango inferior no se ha adecuado a la superior |
 
 Las relaciones inversas ("citado por", "interpretado por", etc.) **no se escriben a mano**: las genera `herramientas/` dentro de cada nodo, entre `<!-- generado:inicio -->` y `<!-- generado:fin -->`.
 
@@ -125,7 +139,17 @@ Cada dibujo, esquema o gráfico de una circular es un nodo `figura`:
 
 ### Nodos prácticos
 
-Escritos en lenguaje claro, en secciones fijas (para trámites: Qué es · Cuándo aplica · Quién lo presenta y ante quién · Documentos · Formularios · Pasos · Plazos · Costos o derechos · Recursos si se rechaza · Casos especiales · Fundamento). **Cada afirmación termina con el id de su fundamento**, por ejemplo: "La DOM tiene 30 días para pronunciarse [[lguc-118]]". Una afirmación sin fundamento no se escribe; si es práctica común sin norma, se marca `(práctica, sin norma)`.
+Escritos en lenguaje claro, en secciones fijas:
+- `tramite`: Qué es · Cuándo aplica · Quién lo presenta y ante quién · Documentos · Formularios · Pasos · Plazos · Costos o derechos · Recursos si se rechaza · Casos especiales · Fundamento · Vacíos conocidos.
+- `documento`: Qué es · Quién lo emite o firma · Cuándo se exige · Fundamento.
+- `formulario`: Qué es · Cuándo se usa · Quién lo firma · Qué pide (lectura del PDF, con fecha de descarga) · Enlace.
+- `actor`: Qué es · Qué hace · Qué no hace · Responsabilidad.
+
+**Cada afirmación termina con el id de su fundamento**, por ejemplo: "La DOM tiene 25 días hábiles para pronunciarse [[lguc-118]]". Una afirmación sin fundamento no se escribe. Marcadores estándar (texto exacto):
+- `(práctica, sin norma)`: práctica común sin norma que la respalde.
+- `(lectura directa de PDF: <fuente>, p. N)`: dato tomado de un PDF que aún no está transcrito en el grafo.
+- `(materia según índice)`: se cita una circular solo por su materia del índice. Está prohibido afirmar contenido de una circular que no se ha leído.
+- `(discrepancia: [[a]] vs [[b]])`: la ley y el reglamento (u otras normas) no calzan; se exponen ambas y se dice cuál prevalece por jerarquía si es claro.
 
 ## 7. Archivos generados (no editar a mano)
 

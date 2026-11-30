@@ -1,0 +1,32 @@
+---
+id: lguc-177
+tipo: articulo
+fuente: LGUC
+titulo: Artículo 177
+padre: lguc-titulo-5-cap-3
+vigencia: vigente
+version: LGUC MINVU act. 21-10-2026 (incorpora Ley 21.826, D.O. 24.06.2026)
+pagina_pdf: 135
+modificaciones:
+- Inciso agregado por el número 8) letra b) del Artículo Tercero de la Ley N°21.558 – D.O. 25.04.23.
+- Frase agregada por el número 15. del Artículo primero de la Ley N°21.078 – D.O. 15.02.18; vocablo reemplazado por el número 8) letra a) del Artículo Tercero de la Ley N°21.558 – D.O. 25.04.23.
+resumen: ''
+palabras_clave: []
+relaciones:
+  cita:
+  - lguc-175
+  cita_externa: []
+---
+
+## Texto literal
+
+**Artículo 177.-** En las áreas metropolitanas o que estén incluidas en un plan regulador metropolitano o intercomunal las secretarías regionales ministeriales de Vivienda y Urbanismo y de Transportes y Telecomunicaciones, con consulta a las municipalidades respectivas, elaborarán un proyecto de plan intercomunal de inversiones en infraestructura de movilidad y espacio público, análogo al previsto en el artículo precedente, pero que contendrá proyectos, obras y medidas incluidas en los instrumentos de planificación de nivel intercomunal o asociadas a éstos.
+
+<!-- pág. 136 -->
+
+Para la ejecución de las obras incluidas en los planes intercomunales de inversiones en infraestructura de movilidad y espacio público podrán contemplarse recursos adicionales a los aportes a que se refiere el artículo 175, que provengan de otros órganos de la Administración del Estado.
+
+El gobernador regional someterá este proyecto a la aprobación de los alcaldes de las comunas incluidas en el área correspondiente. Obtenida la conformidad de la mayoría absoluta de aquellos, el plan será presentado al consejo regional y promulgado por el gobernador regional luego de su aprobación, remitiendo copia a las municipalidades respectivas, y publicándolo en el sitio electrónico del Gobierno Regional.
+
+<!-- generado:inicio -->
+<!-- generado:fin -->

@@ -1,0 +1,25 @@
+---
+id: lguc-150
+tipo: articulo
+fuente: LGUC
+titulo: Artículo 150
+padre: lguc-titulo-3-cap-2-parrafo-7
+vigencia: vigente
+version: LGUC MINVU act. 21-10-2026 (incorpora Ley 21.826, D.O. 24.06.2026)
+pagina_pdf: 118
+modificaciones: []
+resumen: ''
+palabras_clave: []
+relaciones:
+  cita: []
+  cita_externa: []
+---
+
+## Texto literal
+
+**Artículo 150º.-** Recibida la denuncia, el Director de Obras Municipales hará practicar un reconocimiento de la obra y propondrá a la Alcaldía las medidas que estime procedentes.
+
+La Alcaldía, con el informe de la Dirección de Obras Municipales, fijará al propietario un plazo prudencial para la demolición de ésta o de la parte de la misma que amenazare derrumbarse.
+
+<!-- generado:inicio -->
+<!-- generado:fin -->

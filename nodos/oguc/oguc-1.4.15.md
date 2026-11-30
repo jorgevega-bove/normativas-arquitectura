@@ -1,0 +1,20 @@
+---
+id: oguc-1.4.15
+tipo: articulo
+fuente: OGUC
+titulo: Artículo 1.4.15.
+padre: oguc-titulo-1-cap-4
+vigencia: vigente
+version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
+pagina_pdf: '63'
+modificaciones: []
+resumen: ''
+palabras_clave: []
+relaciones:
+  cita: []
+  cita_externa: []
+---
+
+## Texto literal
+
+**Artículo 1.4.15.** Toda obra de urbanización o edificación deberá ejecutarse con sujeción estricta a los planos, especificaciones y demás antecedentes aprobados por la Dirección de Obras Municipales.

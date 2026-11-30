@@ -1,0 +1,27 @@
+---
+id: lguc-191
+tipo: articulo
+fuente: LGUC
+titulo: Artículo 191
+padre: lguc-titulo-final
+vigencia: vigente
+version: LGUC MINVU act. 21-10-2026 (incorpora Ley 21.826, D.O. 24.06.2026)
+pagina_pdf: 145
+modificaciones:
+- Agrega artículo por número 26 del artículo 1 de la Ley N°21.718 – D.O. 29.11.24. (vigente desde el 14.01.25)
+resumen: ''
+palabras_clave: []
+relaciones:
+  cita: []
+  cita_externa:
+  - Código Sanitario, art. 69
+  - Código Sanitario, art. 71
+  - Código Sanitario, art. 78
+---
+
+## Texto literal
+
+**Artículo 191.-** En cumplimiento de las obligaciones establecidas en los artículos 69, 71 y 78 del Código Sanitario, en lo referido a viviendas y equipamientos complementarios, las Secretarías Regionales Ministeriales de Salud deberán pronunciarse dentro del plazo de veinte días, prorrogable por una sola vez por otros veinte días, si así se ordena por resolución fundada. Si la Secretaría Regional Ministerial de Salud respectiva no se pronuncia dentro de plazo, se tendrá por aprobado el proyecto para todos los efectos legales.
+
+<!-- generado:inicio -->
+<!-- generado:fin -->

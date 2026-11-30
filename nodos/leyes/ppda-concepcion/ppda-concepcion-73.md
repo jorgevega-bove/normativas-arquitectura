@@ -1,0 +1,36 @@
+---
+id: ppda-concepcion-73
+tipo: articulo
+fuente: D.S. 6/2018 MMA (PPDA Concepción Metropolitano)
+titulo: Artículo 73
+padre: ppda-concepcion-cap-7
+vigencia: vigente
+version: BCN, versión única 17-DIC-2019
+modificaciones: []
+resumen: ''
+palabras_clave: []
+relaciones:
+  cita: []
+  cita_externa: []
+---
+
+## Texto literal
+
+**Artículo 73:** Desde la entrada en vigencia del presente decreto, la SEREMI del Medio Ambiente elaborará un Plan Operacional de Gestión de Episodios Críticos, cuyo objetivo será enfrentar los episodios críticos de contaminación atmosférica por MP2,5 y/o MP10, que se presenten, para lo cual se coordinará con la SEREMI de Salud, SEREMI de Educación, Intendencia Regional y con otros servicios y organismos que sea necesario.
+
+El Plan operacional se implementará durante el periodo comprendido entre el 1 de abril y 30 de septiembre de cada año, incluyendo ambos días, y contará con la participación de distintos organismos y servicios públicos competentes.
+
+El Plan Operacional se estructurará a partir de los siguientes componentes:
+
+a) Sistema de seguimiento de la calidad del aire para MP2,5 y MP10.
+
+b) Sistema de pronóstico de la calidad del aire para MP2,5 y MP10.
+
+c) Plan comunicacional de difusión a la ciudadanía.
+
+d) Procedimiento para la declaración de episodios críticos de contaminación.
+
+e) Medidas de prevención y mitigación durante el periodo de gestión de episodios críticos.
+
+<!-- generado:inicio -->
+<!-- generado:fin -->

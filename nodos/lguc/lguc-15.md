@@ -1,0 +1,24 @@
+---
+id: lguc-15
+tipo: articulo
+fuente: LGUC
+titulo: Artículo 15
+padre: lguc-titulo-1-cap-2
+vigencia: vigente
+version: LGUC MINVU act. 21-10-2026 (incorpora Ley 21.826, D.O. 24.06.2026)
+pagina_pdf: 17
+modificaciones:
+- Artículo sustituido por el que aparece en el texto, por el número 3) del artículo único de la Ley Nº 19.472 - D.O. 16.09.96.
+resumen: ''
+palabras_clave: []
+relaciones:
+  cita: []
+  cita_externa: []
+---
+
+## Texto literal
+
+**Artículo 15.-** Si la División de Desarrollo Urbano del Ministerio de Vivienda y Urbanismo, o las Secretarías Regionales Ministeriales de Vivienda y Urbanismo, en el desempeño de sus labores o por denuncia fundada de cualquier persona, tuvieren conocimiento de que algún funcionario, en el ejercicio de sus funciones, ha contravenido las disposiciones de esta ley, de su ordenanza general o de aquellas contenidas en los instrumentos de planificación territorial vigentes en la comuna, deberán solicitar la instrucción del correspondiente sumario administrativo a la Contraloría General de la República, debiendo informar de ello al Alcalde respectivo, para los efectos legales a que haya lugar y al Concejo Municipal, para su conocimiento.
+
+<!-- generado:inicio -->
+<!-- generado:fin -->

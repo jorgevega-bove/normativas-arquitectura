@@ -1,0 +1,23 @@
+---
+id: def-oguc-ochavo
+tipo: definicion
+fuente: OGUC
+titulo: Ochavo
+padre: oguc-1.1.2
+termino: Ochavo
+definido_en: oguc-1.1.2
+vigencia: vigente
+version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
+pagina_pdf: '33'
+modificaciones:
+- Modificado por D.S. 75 – D.O. 25.06.01, agrega definición.
+resumen: ''
+palabras_clave: []
+relaciones:
+  cita: []
+  cita_externa: []
+---
+
+## Texto literal
+
+“Ochavo”: chaflán que se aplica a un edificio o cierro situado en la esquina de vías de circulación vehicular o peatonal y que en los predios de esquinas rectangulares se constituye como servidumbre de vista.

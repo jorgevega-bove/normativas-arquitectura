@@ -1,0 +1,33 @@
+---
+id: lguc-28
+tipo: articulo
+fuente: LGUC
+titulo: Artículo 28
+padre: lguc-titulo-2-cap-2-parrafo-preliminar
+vigencia: vigente
+version: LGUC MINVU act. 21-10-2026 (incorpora Ley 21.826, D.O. 24.06.2026)
+pagina_pdf: 29
+modificaciones:
+- Expresión eliminada por la letra b) del número 2) del Artículo 2° de la Ley N°21.074 – D.O. 15.02.18.
+- Palabra reemplazada por la letra a) del número 2) del Artículo 2° de la Ley N°21.074 – D.O. 15.02.18.
+- Inciso agregado por el número1) del Artículo 1°. - de la Ley N°20.791 – D.O. 29.10.14; Artículo 5 número 5) de la Ley N°21.807 – D.O. 16.02.26, intercala frase
+- Artículo 5 número 5 de la Ley N°21.807 – D.O. 16.02.26, incorpora inciso final.
+resumen: ''
+palabras_clave: []
+relaciones:
+  cita: []
+  cita_externa: []
+---
+
+## Texto literal
+
+**Artículo 28º.-** La planificación urbana se efectuará en tres2 niveles de acción, que corresponden a tres tipos de áreas: nacional, intercomunal y comunal.
+
+Cada instrumento de planificación urbana tendrá un ámbito de competencia propio en atención al área geográfica que abarca y a las materias que puede regular, en el cual prevalecerá sobre los demás. 1
+
+Sin perjuicio de lo anterior, los instrumentos podrán establecer, sólo para territorios no planificados, disposiciones transitorias con carácter supletorio sobre las materias propias del otro nivel, sea este superior o inferior, las que quedarán sin efecto al momento de entrar en vigencia el instrumento de planificación territorial que contenga las normas correspondientes a ese ámbito de competencia. Estas disposiciones transitorias con carácter supletorio no serán imperativas para el nuevo instrumento.
+
+Excepcionalmente, si un plan regulador intercomunal o metropolitano modifica normas de su ámbito de competencia propio, y deja sin regulación sectores dentro de un territorio planificado por un plan regulador de nivel comunal, podrá establecer disposiciones transitorias con carácter supletorio en dichos sectores con el objeto de evitar un desfase entre los niveles de planificación y permitir su coherencia. Estas disposiciones no serán imperativas para el nivel inferior y quedarán sin efecto al momento de entrar en vigencia la modificación del instrumento de planificación territorial de nivel comunal que contenga las nuevas normas para el sector en cuestión.
+
+<!-- generado:inicio -->
+<!-- generado:fin -->

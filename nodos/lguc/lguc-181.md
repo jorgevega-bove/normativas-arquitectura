@@ -1,0 +1,30 @@
+---
+id: lguc-181
+tipo: articulo
+fuente: LGUC
+titulo: Artículo 181
+padre: lguc-titulo-5-cap-3
+vigencia: vigente
+version: LGUC MINVU act. 21-10-2026 (incorpora Ley 21.826, D.O. 24.06.2026)
+pagina_pdf: 138
+modificaciones: []
+resumen: ''
+palabras_clave: []
+relaciones:
+  cita:
+  - lguc-7
+  - lguc-170
+  - lguc-179
+  - lguc-173
+  cita_externa:
+  - Ley 20.285
+---
+
+## Texto literal
+
+**Artículo 181.-** En sus rendiciones de cuentas anuales, las municipalidades darán una explicación circunstanciada del uso, situación y movimiento de todos y cada uno de los aportes recaudados, y deberán publicarse tales rendiciones conforme dispone el artículo 7 contenido en el artículo primero de la ley N° 20.285.
+
+Se incluirán dentro de esta rendición las medidas de mitigación a que se refiere el artículo 170, y los estudios, proyectos, obras y medidas que regula el artículo 179, recepcionadas y garantizadas, y las incluidas en los permisos aprobados, consignando las garantías a que alude el artículo 173 que obren en poder del municipio y la situación de los fondos obtenidos por el cobro de garantías.
+
+<!-- generado:inicio -->
+<!-- generado:fin -->

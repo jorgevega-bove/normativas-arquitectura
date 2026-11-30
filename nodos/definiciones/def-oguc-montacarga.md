@@ -1,0 +1,23 @@
+---
+id: def-oguc-montacarga
+tipo: definicion
+fuente: OGUC
+titulo: Montacarga
+padre: oguc-1.1.2
+termino: Montacarga
+definido_en: oguc-1.1.2
+vigencia: vigente
+version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
+pagina_pdf: '30'
+modificaciones:
+- Modificado por D.S. 37 – D.O. 21.03.16, agrega definición.
+resumen: ''
+palabras_clave: []
+relaciones:
+  cita: []
+  cita_externa: []
+---
+
+## Texto literal
+
+“Montacarga”: aparato elevador, que se desplaza a lo largo de rieles guía, destinado exclusivamente al transporte de carga, provisto de una cabina, plataforma o similar, cuya botonera de control está fuera de ésta.

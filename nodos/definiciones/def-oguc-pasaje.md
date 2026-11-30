@@ -1,0 +1,22 @@
+---
+id: def-oguc-pasaje
+tipo: definicion
+fuente: OGUC
+titulo: Pasaje
+padre: oguc-1.1.2
+termino: Pasaje
+definido_en: oguc-1.1.2
+vigencia: vigente
+version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
+pagina_pdf: '33'
+modificaciones: []
+resumen: ''
+palabras_clave: []
+relaciones:
+  cita: []
+  cita_externa: []
+---
+
+## Texto literal
+
+"Pasaje": vía destinada al tránsito peatonal con circulación eventual de vehículos, con salida a otras vías o espacios de uso público, y edificada a uno o ambos costados.

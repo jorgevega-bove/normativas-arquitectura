@@ -1,0 +1,27 @@
+---
+id: lguc-92
+tipo: articulo
+fuente: LGUC
+titulo: Artículo 92
+padre: lguc-titulo-2-cap-9
+vigencia: vigente
+version: LGUC MINVU act. 21-10-2026 (incorpora Ley 21.826, D.O. 24.06.2026)
+pagina_pdf: 71
+modificaciones: []
+resumen: ''
+palabras_clave: []
+relaciones:
+  cita: []
+  cita_externa: []
+---
+
+## Texto literal
+
+**Artículo 92.-** El Ministerio de Vivienda y Urbanismo podrá proponer normas urbanísticas especiales aplicables a uno o más terrenos, en forma excepcional y en cumplimiento de lo dispuesto en este Capítulo y en las normas reglamentarias que construcción de viviendas de interés público y el equipamiento de clase comercio, culto y cultura, deporte, educación, seguridad o salud necesario para asegurar la integración en la ciudad y una adecuada relación con el entorno urbano de las familias beneficiadas por dichos proyectos. Adicionalmente, el referido ministerio podrá proponer normas urbanísticas especiales para el o los terrenos destinados a la construcción de proyectos que consideren bienes públicos urbanos relevantes y promuevan su acceso equitativo por la población. La Ordenanza General podrá reglamentar las demás disposiciones para la aplicación de este mecanismo.
+
+Este mecanismo excepcional sólo podrá ser aplicado respecto de terrenos que se encuentren inscritos a nombre del Servicio Regional de Vivienda y Urbanización respectivo, de otro órgano que integre la Administración del Estado, empresa pública o sociedad del Estado. También podrá aplicarse respecto de terrenos sobre los cuales exista una promesa de compraventa en favor de tales órganos.
+
+En los casos referidos en los incisos precedentes, las normas urbanísticas especiales que se establezcan para el o los terrenos sólo podrán ser aplicadas para la construcción del o los proyectos que justificaron el uso de esta facultad excepcional y no para la ejecución de proyectos que tengan un objeto distinto.
+
+<!-- generado:inicio -->
+<!-- generado:fin -->

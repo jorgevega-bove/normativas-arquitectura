@@ -1,0 +1,20 @@
+---
+id: oguc-6.2.6
+tipo: articulo
+fuente: OGUC
+titulo: Artículo 6.2.6.
+padre: oguc-titulo-6-cap-2
+vigencia: vigente
+version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
+pagina_pdf: '492'
+modificaciones: []
+resumen: ''
+palabras_clave: []
+relaciones:
+  cita: [dfl-2-1959-19]
+  cita_externa: []
+---
+
+## Texto literal
+
+**Artículo 6.2.6.** En los sitios remanentes de loteos D.F.L. Nº2 que cuenten con recepción municipal y cuya superficie sea inferior a la mínima establecida en el Instrumento de Planificación Territorial, podrán construirse viviendas no económicas siempre que cumplan con las demás normas del Instrumento de Planificación Territorial respectivo, sin perjuicio de lo dispuesto en el artículo 19 del D.F.L. Nº2, de 1959.

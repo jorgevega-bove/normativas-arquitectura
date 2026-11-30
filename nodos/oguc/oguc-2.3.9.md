@@ -1,0 +1,20 @@
+---
+id: oguc-2.3.9
+tipo: articulo
+fuente: OGUC
+titulo: Artículo 2.3.9.
+padre: oguc-titulo-2-cap-3
+vigencia: vigente
+version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
+pagina_pdf: '172'
+modificaciones: []
+resumen: ''
+palabras_clave: []
+relaciones:
+  cita: [oguc-2.3.7, oguc-2.3.8]
+  cita_externa: []
+---
+
+## Texto literal
+
+**Artículo 2.3.9.** Los proyectos de pavimentación de las vías públicas deberán ceñirse a lo dispuesto en los artículos 2.3.7. y 2.3.8., y contar con el patrocinio de un profesional competente.1

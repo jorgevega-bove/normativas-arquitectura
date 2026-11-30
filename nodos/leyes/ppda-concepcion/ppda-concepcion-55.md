@@ -1,0 +1,22 @@
+---
+id: ppda-concepcion-55
+tipo: articulo
+fuente: D.S. 6/2018 MMA (PPDA Concepción Metropolitano)
+titulo: Artículo 55
+padre: ppda-concepcion-cap-4-sec-6-2
+vigencia: vigente
+version: BCN, versión única 17-DIC-2019
+modificaciones: []
+resumen: ''
+palabras_clave: []
+relaciones:
+  cita: []
+  cita_externa: []
+---
+
+## Texto literal
+
+**Artículo 55:** En el caso que un establecimiento existente proponga utilizar compensación de emisiones como mecanismo para alcanzar total o parcialmente la reducción exigida, éste deberá incorporar dentro de su programa de reducción de emisiones, una propuesta de su Programa de Compensación de Emisiones.
+
+<!-- generado:inicio -->
+<!-- generado:fin -->

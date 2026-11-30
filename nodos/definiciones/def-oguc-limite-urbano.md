@@ -1,0 +1,23 @@
+---
+id: def-oguc-limite-urbano
+tipo: definicion
+fuente: OGUC
+titulo: Límite urbano
+padre: oguc-1.1.2
+termino: Límite urbano
+definido_en: oguc-1.1.2
+vigencia: vigente
+version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
+pagina_pdf: '29'
+modificaciones:
+- Modificado por D.S. 68 – D.O. 31.12.09, agrega definición.
+resumen: ''
+palabras_clave: []
+relaciones:
+  cita: []
+  cita_externa: []
+---
+
+## Texto literal
+
+“Límite urbano”: línea imaginaria que delimita las áreas urbanas y de extensión urbana establecidas en los instrumentos de planificación territorial, diferenciándolos del resto del área comunal.

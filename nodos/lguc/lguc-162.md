@@ -1,0 +1,53 @@
+---
+id: lguc-162
+tipo: articulo
+fuente: LGUC
+titulo: Artículo 162
+padre: lguc-titulo-4
+vigencia: vigente
+version: LGUC MINVU act. 21-10-2026 (incorpora Ley 21.826, D.O. 24.06.2026)
+pagina_pdf: 123
+modificaciones:
+- Inciso reemplazado por el que aparece en el texto, por la letra b) del artículo 27 de la Ley 18.101-D.O. 29.01.82
+- Inciso reemplazado por el que aparece en el texto, por la letra b) del artículo 27 de la Ley 18.101-D.O. 29.01.82
+- Inciso reemplazado por el que aparece en el texto, por la letra b) del artículo 27 de la Ley 18.101-D.O. 29.01.82
+- Inciso agregado por la letra a) del artículo 1ª de la Ley 19.021-D.O. 03.01.91; elimina oración, artículo 2 de la Ley N°21.582 – D.O. 07-07-2023
+- Inciso agregado por el artículo único de la Ley 19.063-D.O.01.07.91; agrega oración final por el número 7 del artículo tercero de la Ley N°21.450 – D.O. 27.05.22.
+- Inciso reemplazado por el que aparece en el texto, por la letra b) del artículo 27 de la Ley 18.101-D.O. 29.01.82
+- Inciso reemplazado por la letra b) del artículo 27 de la Ley Nº 18.101-D.O. 29.01.82 y modificaciones como aparece en el texto por la letra b) del artículo 1º de la Ley Nº 19.021 - D.O. 03.01.91.
+- Inciso reemplazado por el que aparece en el texto por la letra b) del artículo 27 de la Ley Nº 18.101 - D.O. 29.01.82.
+- Inciso agregado por el que aparece en el texto, por artículo 3 de la Ley Nº19.864 – D.O. 08.04.03
+resumen: ''
+palabras_clave: []
+relaciones:
+  cita: []
+  cita_externa:
+  - Ley 6.071
+  - DFL 2
+  - DS 1.101
+---
+
+## Texto literal
+
+**Artículo 162.-** Son "viviendas económicas" las que tienen una superficie edificada no superior a 140 metros cuadrados por unidad de vivienda y reúnan los requisitos, características y condiciones que se determinan en el decreto con fuerza de ley Nº 2, de 1959, en la presente ley y en el Reglamento Especial de Viviendas Económicas.
+
+Las viviendas económicas gozarán del régimen de beneficios, franquicias y exenciones del decreto con fuerza de ley Nº 2, de 1959.
+
+Las viviendas ya construidas por las ex Corporaciones de la Vivienda, de Servicios Habitacionales y de Mejoramiento Urbano y las que en el futuro construyan los Servicios de Vivienda y Urbanización se considerarán viviendas económicas para todos los efectos legales, siempre que no excedan la superficie máxima permitida.
+
+Los edificios ya construidos, que al ser alterados o reparados se transformen en viviendas de una superficie edificada no superior a 140 metros cuadrados por unidad de vivienda, podrán acogerse a los beneficios, franquicias y exenciones de las viviendas económicas y se considerarán como tales para todos los efectos legales, siempre que reúnan las características, requisitos y condiciones que se determinan en este Título, en el decreto con fuerza de ley Nº 2, de 1959, en el Reglamento Especial de Viviendas Económicas y en los casos que corresponda, además, cumplan los requisitos de la ley Nº 6.071 y su Ordenanza.
+
+En las viviendas económicas podrá también instalarse un pequeño comercio, sin perder las franquicias otorgadas por el decreto con fuerza de ley Nº 2, de 1959, del Ministerio de Hacienda, cuyo texto definitivo fue fijado por el decreto supremo Nº 1.101, de 1960, del Ministerio de Obras Públicas, siempre que su principal destino subsista como habitacional. Con todo, no podrán acogerse a la disposición anterior los comercios que tengan por objeto el expendio y/o venta de bebidas alcohólicas, el establecimiento de juegos electrónicos, salones de pool, juegos de azar, la exhibición de videos u otros que provoquen ruidos u olores molestos y demás cuyo giro esté prohibido por ordenanzas locales o municipales. Las ordenanzas locales o municipales no podrán limitar la presencia de jardines infantiles, establecimientos de larga estadía y centros diurnos de adulto mayor.
+
+En las viviendas económicas podrá consultarse el funcionamiento de pequeños talleres artesanales o el ejercicio de una actividad profesional, si su principal destino subsiste como habitacional.
+
+<!-- pág. 124 -->
+
+Sólo podrá autorizarse el cambio de destinación respecto de viviendas que, por su construcción, alteración o reparación, hayan gozado, gocen o sigan gozando de cualquier franquicia o exención tributaria o de otra naturaleza sea en forma directa o indirecta, cuando hayan transcurrido a lo menos cinco años desde la fecha del certificado de recepción definitiva.
+
+El cambio de destinación en estos casos hará caducar de pleno derecho las franquicias, beneficios o exenciones que se encuentren subsistentes.
+
+Sin perjuicio de lo señalado en los incisos anteriores, en las viviendas económicas podrá también instalarse un jardín infantil, sin necesidad de cambio de destino y sin perder las franquicias otorgadas por el decreto con fuerza de ley Nº2, del Ministerio de Hacienda, de 1959. El uso de una vivienda económica como jardín infantil será incompatible con cualquier otro uso, sea éste habitacional, de pequeño comercio o para taller.
+
+<!-- generado:inicio -->
+<!-- generado:fin -->

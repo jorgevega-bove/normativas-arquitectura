@@ -1,0 +1,37 @@
+---
+id: lguc-transitorio-5
+tipo: articulo
+fuente: LGUC
+titulo: Artículo transitorio 5 (DFL 458, texto original)
+padre: lguc-transitorios
+vigencia: vigente
+version: LGUC MINVU act. 21-10-2026 (incorpora Ley 21.826, D.O. 24.06.2026)
+pagina_pdf: 147
+origen: DFL 458 de 1975, artículos transitorios originales
+articulo_origen: Artículo 5
+modificaciones: []
+resumen: ''
+palabras_clave: []
+relaciones:
+  cita: []
+  cita_externa: []
+---
+
+## Texto literal
+
+**Artículo 5º.-** Las construcciones o sus ampliaciones que se hubieren ejecutado sin permiso y que, en su conjunto, no excedan de 60 m2., podrán regularizar su situación dentro del plazo de un año, contado desde la fecha de publicación de la presente ley.
+
+Para los efectos indicados, la solicitud respectiva deberá ser acompañada de los siguientes documentos:
+
+a) Plano de arquitectura a escala mínima de 1:100;
+
+b) Croquis de ubicación a escala de 1:500, y
+
+c) Certificados de funcionamiento del agua potable, alcantarillado y luz.
+
+Será suficiente, en estos casos, que los planos aludidos sean suscritos por el Servicio de atención gratuita del Colegio de Arquitectos de la respectiva región o provincia.
+
+El permiso correspondiente se otorgará previo pago solamente del 50% de los derechos municipales.
+
+<!-- generado:inicio -->
+<!-- generado:fin -->

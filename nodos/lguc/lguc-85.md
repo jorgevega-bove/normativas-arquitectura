@@ -1,0 +1,24 @@
+---
+id: lguc-85
+tipo: articulo
+fuente: LGUC
+titulo: Artículo 85
+padre: lguc-titulo-2-cap-7
+vigencia: vigente
+version: LGUC MINVU act. 21-10-2026 (incorpora Ley 21.826, D.O. 24.06.2026)
+pagina_pdf: 65
+modificaciones:
+- Artículo agregado por el numeral 4 del Artículo tercero de la Ley N°21.450 – D.O. 27.05.22.
+resumen: ''
+palabras_clave: []
+relaciones:
+  cita: []
+  cita_externa: []
+---
+
+## Texto literal
+
+**Artículo 85º.-** La Municipalidad podrá vender en pública subasta, los terrenos sobrantes que hubiere adquirido en cualquiera forma con motivo de la aplicación de este Capítulo. También podrá dar opción a los propietarios colindantes para adquirir estos terrenos, previo informe de la Dirección de Obras Municipales, la que a su vez fijará el precio de ellos, tomando como base el valor de la expropiación o adquisición, reajustado al valor comercial. Cuando se trate de apropiaciones de retazos en favor de un mismo expropiado, los valores de aquéllas serán determinados en forma análoga a los de la expropiación.
+
+<!-- generado:inicio -->
+<!-- generado:fin -->

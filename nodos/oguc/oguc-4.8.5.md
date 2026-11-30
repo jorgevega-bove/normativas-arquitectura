@@ -1,0 +1,25 @@
+---
+id: oguc-4.8.5
+tipo: articulo
+fuente: OGUC
+titulo: Artículo 4.8.5.
+padre: oguc-titulo-4-cap-8
+vigencia: vigente
+version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
+pagina_pdf: 351-352
+modificaciones:
+- Modificado por D.S. 11 – D.O. 09 .08.21, agrega nuevo artículo.
+resumen: ''
+palabras_clave: []
+relaciones:
+  cita: [oguc-2.6.11]
+  cita_externa: []
+---
+
+## Texto literal
+
+**Artículo 4.8.5.** La techumbre de los establecimientos deportivos cuyo sistema de agrupamiento sea aislado y su carga de ocupación sea igual o superior a 8.000 personas podrá sobrepasar la altura máxima de edificación permitida por el respectivo instrumento de planificación territorial, siempre que cumpla con las rasantes correspondientes. Asimismo, podrán sobrepasar la altura máxima de edificación permitida por el respectivo instrumento de planificación territorial, cumpliendo con las rasantes correspondientes y ubicándose siempre bajo la cubierta de la techumbre, las oficinas de seguridad y operaciones, los sistemas de iluminación, elementos o dispositivos audiovisuales, equipos de climatización, y los espacios para la operación de los medios de comunicaciones, todos los cuales no podrán contemplar acceso a los espectadores.
+
+<!-- pág. 352 -->
+
+La excepción a que se refiere el inciso precedente no será aplicable a los establecimientos deportivos que se acojan a Conjunto Armónico. Asimismo, los proyectos de establecimientos deportivos que se acojan a esta norma de excepción no podrán acogerse a lo dispuesto en el artículo 2.6.11. de esta Ordenanza.

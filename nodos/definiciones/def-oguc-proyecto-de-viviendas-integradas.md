@@ -1,0 +1,23 @@
+---
+id: def-oguc-proyecto-de-viviendas-integradas
+tipo: definicion
+fuente: OGUC
+titulo: Proyecto de viviendas integradas
+padre: oguc-6.1.2
+termino: Proyecto de viviendas integradas
+definido_en: oguc-6.1.2
+vigencia: vigente
+version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
+pagina_pdf: '486'
+modificaciones:
+- Modificado por D.S. 56 – D.O. 10-07-2019, incorpora definición.
+resumen: ''
+palabras_clave: []
+relaciones:
+  cita: [oguc-6.6.1]
+  cita_externa: []
+---
+
+## Texto literal
+
+- Proyecto de viviendas integradas: proyecto residencial que induce o colabora a mejorar los niveles de integración social urbana debido a que está conformado por viviendas destinadas a beneficiarios de los programas habitacionales del Estado o que contempla el porcentaje mínimo de tales viviendas requerido para ser calificado como tal, conforme a lo establecido en el artículo 6.6.1. de esta Ordenanza.

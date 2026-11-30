@@ -1,0 +1,20 @@
+---
+id: oguc-4.10.4
+tipo: articulo
+fuente: OGUC
+titulo: Artículo 4.10.4.
+padre: oguc-titulo-4-cap-10
+vigencia: vigente
+version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
+pagina_pdf: '358'
+modificaciones: []
+resumen: ''
+palabras_clave: []
+relaciones:
+  cita: []
+  cita_externa: []
+---
+
+## Texto literal
+
+**Artículo 4.10.4.** En los locales comerciales, cuando el recorrido desde cualquier punto de su interior hasta la salida del local sea superior a 25 m o cuando su área de atención de público tenga una carga de ocupación superior a 100 personas, deberán contemplarse dos salidas independientes. En cualquier caso, la distancia máxima hasta una salida del local no debe exceder de 60 m.

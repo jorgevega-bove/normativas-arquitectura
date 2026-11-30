@@ -1,0 +1,33 @@
+---
+id: lguc-116-bis-h
+tipo: articulo
+fuente: LGUC
+titulo: Artículo 116 bis H
+padre: lguc-titulo-3-cap-2-parrafo-1
+vigencia: vigente
+version: LGUC MINVU act. 21-10-2026 (incorpora Ley 21.826, D.O. 24.06.2026)
+pagina_pdf: 94
+modificaciones:
+- Intercala y elimina frase según número 5. del artículo 88 de la Ley N°21.770 – D.O. 29.09.25.
+- Artículo agregado por la letra b) del artículo 1°.- de la Ley N°20.599 - D.O. 11.06.12. Su artículo 2° introduce modificaciones en la Ley N°18.168, General de Telecomunicaciones. Su artículo 3° crea fondo concursable para desarrollo, investigaciones de sistemas radiantes de telecomunicaciones Sus disposiciones transitorias contienen 5 artículos.
+resumen: ''
+palabras_clave: []
+relaciones:
+  cita:
+  - lguc-2-bis
+  - lguc-116-bis-f
+  cita_externa: []
+---
+
+## Texto literal
+
+**Artículo 116 bis H.-** Las torres soporte de antenas y sistemas radiantes de transmisión de telecomunicaciones de tres o menos metros de altura, incluidos en ellos sus antenas y sistemas radiantes, y aquellas torres soporte de antenas y sistemas radiantes de transmisión de telecomunicaciones que determine la Ordenanza General, de conformidad con el artículo 2° bis, requerirán de aviso de instalación a la Dirección de Obras Municipales conforme a los requisitos establecidos en la Ordenanza General.
+
+<!-- pág. 95 -->
+
+Al mismo aviso estará sujeta la instalación de aquellas estructuras porta antenas que se levanten sobre edificios de más de cinco pisos y aquellas que se pretenda instalar en zonas rurales, cualquiera fuese su tamaño.
+
+La instalación de antenas y sistemas radiantes en una torre ya construida producto de la autorización para colocalizar otorgada por el concesionario en virtud de lo dispuesto en el artículo 116 bis F no requerirá permiso o aviso alguno de la Dirección de Obras Municipales respectiva.
+
+<!-- generado:inicio -->
+<!-- generado:fin -->

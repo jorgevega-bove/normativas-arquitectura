@@ -1,0 +1,28 @@
+---
+id: oguc-5.8.10
+tipo: articulo
+fuente: OGUC
+titulo: Artículo 5.8.10.
+padre: oguc-titulo-5-cap-8
+vigencia: vigente
+version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
+pagina_pdf: 465-466
+modificaciones: []
+resumen: ''
+palabras_clave: []
+relaciones:
+  cita: []
+  cita_externa: []
+---
+
+## Texto literal
+
+**Artículo 5.8.10.** La Dirección de Obras Municipales podrá exigir que los andamios se cierren parcial o totalmente con entablados, arpilleras, u otros, cuando el trabajo produzca mucho polvo o exista el temor que puedan caer materiales o escombros hacia la vía pública.
+
+Podrá, asimismo, ordenar que se ejecute el primer piso de los andamios situados en las vías públicas con tablas machihembradas y entarimados laterales machihembrados, para proteger el paso del público en condiciones de seguridad y sin molestias.
+
+Podrá exigir, además, una iluminación artificial adecuada.
+
+<!-- pág. 466 -->
+
+En caso de paralización de la obra, los andamios se retirarán dentro del plazo que fije la Dirección de Obras Municipales.

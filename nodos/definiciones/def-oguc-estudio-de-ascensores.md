@@ -1,0 +1,23 @@
+---
+id: def-oguc-estudio-de-ascensores
+tipo: definicion
+fuente: OGUC
+titulo: Estudio de ascensores
+padre: oguc-1.1.2
+termino: Estudio de ascensores
+definido_en: oguc-1.1.2
+vigencia: vigente
+version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
+pagina_pdf: '26'
+modificaciones:
+- Modificado por D.S. 75 – D.O. 25.06.01; por D.S. 37 – D.O. 21.03.16, sustituye definición.
+resumen: ''
+palabras_clave: []
+relaciones:
+  cita: []
+  cita_externa: []
+---
+
+## Texto literal
+
+“Estudio de ascensores”: documento escrito que contiene la evaluación de cargas, flujos y demás aspectos técnicos que determinan la cantidad de ascensores, tanto verticales como inclinados o funiculares, su diseño y características requeridas para satisfacer las necesidades de un proyecto de edificación, realizado en base a una simulación de tráfico de estos y suscrito por un profesional especialista.

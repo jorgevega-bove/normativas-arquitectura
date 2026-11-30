@@ -1,0 +1,23 @@
+---
+id: oguc-3.4.5
+tipo: articulo
+fuente: OGUC
+titulo: Artículo 3.4.5.
+padre: oguc-titulo-3-cap-4
+vigencia: vigente
+version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
+pagina_pdf: '234'
+modificaciones:
+- Modificado por D.S. 112 - D.O. 05.01.93; por D.S. 75 - D.O. 25.06.01; por D.S. 99 - D.O. 06.09.08, reemplaza artículo.
+resumen: ''
+palabras_clave: []
+relaciones:
+  cita: [lguc-135]
+  cita_externa: []
+---
+
+## Texto literal
+
+**Artículo 3.4.5.** Por el solo hecho de emitirse por parte del Director de Obras Municipales el correspondiente certificado de recepción definitiva total o parcial de las obras de urbanización, quedarán incorporadas al dominio nacional de uso público las superficies cedidas gratuitamente, en conformidad a lo previsto en el artículo 135 de la Ley General de Urbanismo y Construcciones, correspondientes a pasajes, calles, avenidas, áreas verdes y espacios públicos en general, contempladas como tales en el proyecto.
+
+De igual forma, al emitirse el certificado aludido en el inciso primero de este artículo, los terrenos cedidos para equipamiento quedarán incorporados automáticamente al dominio municipal.

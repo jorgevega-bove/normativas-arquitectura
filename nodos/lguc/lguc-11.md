@@ -1,0 +1,24 @@
+---
+id: lguc-11
+tipo: articulo
+fuente: LGUC
+titulo: Artículo 11
+padre: lguc-titulo-1-cap-2
+vigencia: vigente
+version: LGUC MINVU act. 21-10-2026 (incorpora Ley 21.826, D.O. 24.06.2026)
+pagina_pdf: 16
+modificaciones:
+- Artículo modificado por el número 1 del artículo 1 de la Ley N°21.718 – D.O. 29.11.24. (vigente desde el 14.01.25)
+resumen: ''
+palabras_clave: []
+relaciones:
+  cita: []
+  cita_externa: []
+---
+
+## Texto literal
+
+**Artículo 11º.-** A falta del Director de Obras los permisos, autorizaciones y certificados establecidos en esta ley o en leyes especiales, incluidas las solicitudes para acogerse al régimen de copropiedad inmobiliaria, serán otorgados por la Secretaría Regional correspondiente del Ministerio de la Vivienda y Urbanismo. En estos casos, la Municipalidad sólo cobrará el 50% de los derechos correspondientes.
+
+<!-- generado:inicio -->
+<!-- generado:fin -->

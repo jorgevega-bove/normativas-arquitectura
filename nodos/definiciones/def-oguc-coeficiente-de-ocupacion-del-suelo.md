@@ -1,0 +1,23 @@
+---
+id: def-oguc-coeficiente-de-ocupacion-del-suelo
+tipo: definicion
+fuente: OGUC
+titulo: Coeficiente de ocupación del suelo
+padre: oguc-1.1.2
+termino: Coeficiente de ocupación del suelo
+definido_en: oguc-1.1.2
+vigencia: vigente
+version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
+pagina_pdf: '22'
+modificaciones:
+- Modificado por D.S. 75 – D.O. 25.06.01, sustituye definición.
+resumen: ''
+palabras_clave: []
+relaciones:
+  cita: []
+  cita_externa: []
+---
+
+## Texto literal
+
+“Coeficiente de ocupación del suelo”: número que, multiplicado por la superficie total del predio, descontadas de esta última las áreas declaradas de utilidad pública, fija el máximo de metros cuadrados posibles de construir en el nivel de primer piso.

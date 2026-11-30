@@ -1,0 +1,24 @@
+---
+id: oguc-2.3.7
+tipo: articulo
+fuente: OGUC
+titulo: Artículo 2.3.7.
+padre: oguc-titulo-2-cap-3
+vigencia: vigente
+version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
+pagina_pdf: '172'
+modificaciones:
+- Modificado por D.S. 109 – D.O. 04.06.15, reemplaza frase.
+- Modificado por D.S. 75 – D.O. 25.06.01, reemplaza artículo.
+resumen: ''
+palabras_clave: []
+relaciones:
+  cita: []
+  cita_externa: []
+---
+
+## Texto literal
+
+**Artículo 2.3.7.** Las Secretarías Regionales Ministeriales de Vivienda y Urbanismo, al efectuar los estudios de la vialidad urbana necesarios para la elaboración de los Planes Reguladores Intercomunales o Metropolitanos, considerarán en su calidad de carácter indicativo, las recomendaciones contenidas en el Manual de Vialidad Urbana, aprobado por D.S. N° 827, de 2008, del Ministerio de Vivienda y Urbanismo, o en el instrumento que lo reemplace, en tanto tales indicaciones no se contrapongan con esta Ordenanza.
+
+Asimismo, los Planes Reguladores Intercomunales o Metropolitanos podrán disponer las condiciones de diseño que deberán considerar los Planes Reguladores Comunales o Seccionales en las intervenciones que contemplaren sobre las vías propias del nivel superior de planificación territorial.

@@ -1,0 +1,23 @@
+---
+id: lguc-1
+tipo: articulo
+fuente: LGUC
+titulo: Artículo 1
+padre: lguc-titulo-1-cap-1
+vigencia: vigente
+version: LGUC MINVU act. 21-10-2026 (incorpora Ley 21.826, D.O. 24.06.2026)
+pagina_pdf: 11
+modificaciones: []
+resumen: ''
+palabras_clave: []
+relaciones:
+  cita: []
+  cita_externa: []
+---
+
+## Texto literal
+
+**Artículo 1º.-** Las disposiciones de la presente ley, relativas a planificación urbana, urbanización y construcción, y las de la Ordenanza que sobre la materia dicte el Presidente de la República, regirán en todo el territorio nacional.
+
+<!-- generado:inicio -->
+<!-- generado:fin -->

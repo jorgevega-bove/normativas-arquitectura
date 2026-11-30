@@ -1,0 +1,21 @@
+---
+id: oguc-4.2.22
+tipo: articulo
+fuente: OGUC
+titulo: Artículo 4.2.22.
+padre: oguc-titulo-4-cap-2
+vigencia: vigente
+version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
+pagina_pdf: '293'
+modificaciones:
+- Modificado por D.S. 75 – D.O. 25.06.01, agrega artículo.
+resumen: ''
+palabras_clave: []
+relaciones:
+  cita: []
+  cita_externa: []
+---
+
+## Texto literal
+
+**Artículo 4.2.22.** Las puertas de escape deben ser fácilmente reconocibles como tales. En ningún caso podrán estar cubiertas con materiales reflectantes o decoraciones que disimulen su ubicación.

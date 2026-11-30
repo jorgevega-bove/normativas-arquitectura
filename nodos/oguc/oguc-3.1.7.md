@@ -1,0 +1,49 @@
+---
+id: oguc-3.1.7
+tipo: articulo
+fuente: OGUC
+titulo: Artículo 3.1.7.
+padre: oguc-titulo-3-cap-1
+vigencia: vigente
+version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
+pagina_pdf: 218-219
+modificaciones:
+- Modificado por D.S. 143 – D.O. 27.09.03, reemplaza enunciado.
+- Modificado por D.S. 143 – D.O. 27.09.03, reemplaza el numeral 3.
+- Modificado por D.S. 112 – D.O. 05.01.93; por D.S. 75 – D.O. 25.06.01; por D.S. 57 – D.O. 06.04.23, reemplaza expresión.
+- Modificado por D.S. 14 – D.O. 22.02.18, agrega inciso (vigente a partir del 18.11.2021, según D.S. 16 – D.O. 18.11.2020).
+- Modificado por D.S. 14 – D.O. 22.02.18, agrega inciso (vigente a partir del 18.11.2021, según D.S. 16 – D.O. 18.11.2020).
+resumen: ''
+palabras_clave: []
+relaciones:
+  cita: [oguc-2.1.19, oguc-2.2.10, oguc-6.3.3, oguc-2.2.4-bis]
+  cita_externa: []
+---
+
+## Texto literal
+
+**Artículo 3.1.7.** Las solicitudes de subdivisión y urbanización del suelo en terrenos ubicados fuera del límite urbano establecido por un Instrumento de Planificación Territorial, a que se refiere el número 2 del artículo 2.1.19., deberán ajustarse al siguiente procedimiento:
+
+1. Deberán presentarse a la Secretaría Regional del Ministerio de Agricultura los siguientes antecedentes:
+
+a) Solicitud firmada por el propietario del predio, en que se señale su ubicación, el objeto de la subdivisión y una declaración jurada de dominio.
+
+b) Plano de subdivisión a una escala adecuada de él o los paños respectivos, suscrito por el propietario y el arquitecto, indicando la situación existente y la propuesta, con los deslindes generales, la superficie del terreno y de los lotes resultantes, con sus características topográficas generales y las vías públicas cercanas.
+
+c) Factibilidad o especificación de la dotación de servicios contemplados.
+
+En caso que el propietario proponga obras de urbanización, deberá adjuntarse un plano indicando sus características.
+
+2. La Secretaría Regional del Ministerio de Agricultura, en un plazo máximo de 45 días, evaluará la solicitud previo informe del Servicio Agrícola y Ganadero y, en caso de no haber objeciones, enviará los antecedentes a la Secretaría Regional del Ministerio de Vivienda y Urbanismo solicitando el informe favorable correspondiente.
+
+3. La Secretaría Regional Ministerial de Vivienda y Urbanismo, en un plazo máximo de 30 días, informará lo solicitado y si dicho informe fuere favorable, señalará el grado de urbanización que deberá tener dicha división predial, respetando lo dispuesto en los artículos 2.2.10. y 6.3.3. de esta Ordenanza, según proceda. Si el proyecto de subdivisión o urbanización corresponde a un área normada por un Plan Regulador Intercomunal o Metropolitano, la Secretaría Regional Ministerial de Vivienda y Urbanismo deberá verificar que el proyecto cumple con las normas pertinentes del respectivo Instrumento de Planificación Territorial.
+
+<!-- pág. 219 -->
+
+4. Con el mérito de los antecedentes precitados, la Secretaría Regional del Ministerio de Agricultura resolverá sin más trámite respecto a la solicitud y en caso de aprobarla, dejará constancia de las condiciones de urbanización informadas por la Secretaría Regional del Ministerio de Vivienda y Urbanismo.
+
+5. Los antecedentes se presentarán al Director de Obras Municipales correspondiente, quién resolverá respecto a la división y al permiso de urbanización conforme al procedimiento general. En el caso de proyectos que deban someterse a evaluación ambiental por disposición de la Ley de Bases Generales del Medio Ambiente, deberá presentarse la resolución favorable Director Regional o el Director Ejecutivo según corresponda.
+
+En los casos que los proyectos a que se refiere este artículo generen crecimiento urbanopor extensión o densificación, a la solicitud que se presente a la Dirección de Obras Municipalesse deberá acompañar el comprobante de ingreso del Informe de Mitigación de Impacto Vial o, el certificado que acredite que el proyecto no requiere de dicho informe, emitido en ambos casos por el sistema electrónico.
+
+Los proyectos a que se refiere este artículo deberán conectarse con al menos una vía pública, conforme a lo previsto en el artículo 2.2.4. Bis. de esta Ordenanza.

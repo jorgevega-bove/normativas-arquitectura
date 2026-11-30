@@ -1,0 +1,26 @@
+---
+id: lguc-transitorio-37
+tipo: articulo
+fuente: LGUC
+titulo: Artículo transitorio 37 (Ley 20.772)
+padre: lguc-transitorios
+vigencia: vigente
+version: LGUC MINVU act. 21-10-2026 (incorpora Ley 21.826, D.O. 24.06.2026)
+pagina_pdf: 164
+origen: Disposiciones de la Ley N°20.772, D.O. 05.09.2014. Modifica Ley N°20.671, con objeto de suprimir el Límite Máximo para Regularizar Ampliaciones en Viviendas Sociales, siempre que la superficie edificada total, no exceda de noventa metros cuadrados.
+articulo_origen: Artículo transitorio
+modificaciones: []
+resumen: ''
+palabras_clave: []
+relaciones:
+  cita: []
+  cita_externa:
+  - Ley 20.671, art. 1
+---
+
+## Texto literal
+
+**Artículo transitorio.-** El plazo de dos años establecido en el inciso primero del artículo 1° de la ley N° 20.671 se contará a partir de la publicación de la presente ley.
+
+<!-- generado:inicio -->
+<!-- generado:fin -->

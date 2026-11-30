@@ -1,0 +1,28 @@
+---
+id: lguc-transitorio-26
+tipo: articulo
+fuente: LGUC
+titulo: Artículo transitorio 26 (Ley 20.599)
+padre: lguc-transitorios
+vigencia: vigente
+version: LGUC MINVU act. 21-10-2026 (incorpora Ley 21.826, D.O. 24.06.2026)
+pagina_pdf: 156
+origen: Disposiciones transitorias de la ley N°20.599, D.O. 11.06.2012.
+articulo_origen: Artículo 1
+modificaciones: []
+resumen: ''
+palabras_clave: []
+relaciones:
+  cita: []
+  cita_externa:
+  - Ley 20.599
+---
+
+## Texto literal
+
+Disposiciones transitorias de la ley N°20.599, D.O. 11.06.2012.
+
+**Artículo 1°.-** Toda solicitud de otorgamiento, renovación o modificación de una concesión o permiso de telecomunicaciones que se encuentre en trámite ante la Subsecretaría de Telecomunicaciones al momento de la publicación de esta ley en el Diario Oficial, se regirá por la ley vigente al momento de su presentación. Las modificaciones de concesiones, permisos o autorizaciones de servicios de telecomunicaciones que se deriven de la aplicación de los artículos siguientes se sujetarán a las normas especiales que al efecto dicte la Subsecretaría de Telecomunicaciones dentro del plazo de 30 días a contar de la publicación de la presente ley.
+
+<!-- generado:inicio -->
+<!-- generado:fin -->

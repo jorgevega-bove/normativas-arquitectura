@@ -1,0 +1,22 @@
+---
+id: def-oguc-vivienda-progresiva
+tipo: definicion
+fuente: OGUC
+titulo: Vivienda progresiva
+padre: oguc-6.1.2
+termino: Vivienda progresiva
+definido_en: oguc-6.1.2
+vigencia: vigente
+version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
+pagina_pdf: '485'
+modificaciones: []
+resumen: ''
+palabras_clave: []
+relaciones:
+  cita: []
+  cita_externa: []
+---
+
+## Texto literal
+
+- Vivienda progresiva: la definida en el D.S. Nº 140, del Ministerio de Vivienda y Urbanismo, de 1990.

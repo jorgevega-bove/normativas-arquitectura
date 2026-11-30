@@ -1,0 +1,23 @@
+---
+id: def-oguc-ascensor
+tipo: definicion
+fuente: OGUC
+titulo: Ascensor
+padre: oguc-1.1.2
+termino: Ascensor
+definido_en: oguc-1.1.2
+vigencia: vigente
+version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
+pagina_pdf: '19'
+modificaciones:
+- Modificado por D.S. 37 – D.O. 21.03.16, agrega definición.
+resumen: ''
+palabras_clave: []
+relaciones:
+  cita: []
+  cita_externa: []
+---
+
+## Texto literal
+
+“Ascensor”: aparato elevador, tanto vertical como inclinado o funicular, instalado en forma permanente en edificios privados o públicos, que cuenta a lo menos con una cabina, para trasladar personas entre distintos pisos o niveles.

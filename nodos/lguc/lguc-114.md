@@ -1,0 +1,23 @@
+---
+id: lguc-114
+tipo: articulo
+fuente: LGUC
+titulo: Artículo 114
+padre: lguc-titulo-3-cap-1-parrafo-3
+vigencia: derogado
+version: LGUC MINVU act. 21-10-2026 (incorpora Ley 21.826, D.O. 24.06.2026)
+pagina_pdf: 79
+modificaciones: []
+resumen: ''
+palabras_clave: []
+relaciones:
+  cita: []
+  cita_externa: []
+---
+
+## Texto literal
+
+**Artículo 114º.-** Derogado.
+
+<!-- generado:inicio -->
+<!-- generado:fin -->

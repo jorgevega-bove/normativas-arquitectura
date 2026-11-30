@@ -1,0 +1,23 @@
+---
+id: def-oguc-registro-de-la-ley-n-20-296
+tipo: definicion
+fuente: OGUC
+titulo: Registro de la Ley N° 20.296
+padre: oguc-1.1.2
+termino: Registro de la Ley N° 20.296
+definido_en: oguc-1.1.2
+vigencia: vigente
+version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
+pagina_pdf: '37'
+modificaciones:
+- Modificado por D.S. 37 – D.O. 21.03.16, agrega definición.
+resumen: ''
+palabras_clave: []
+relaciones:
+  cita: []
+  cita_externa: []
+---
+
+## Texto literal
+
+“Registro de la Ley N° 20.296”: el Registro Nacional de Instaladores, Mantenedores y Certificadores de Ascensores, tanto verticales como inclinados o funiculares, montacargas y escaleras o rampas mecánicas, creado por la Ley N°20.296.

@@ -1,0 +1,21 @@
+---
+id: oguc-4.14.1
+tipo: articulo
+fuente: OGUC
+titulo: Artículo 4.14.1.
+padre: oguc-titulo-4-cap-14
+vigencia: vigente
+version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
+pagina_pdf: '377'
+modificaciones:
+- Modificado por D.S. 112 – D.O. 05.01.93, reemplaza artículo.
+resumen: ''
+palabras_clave: []
+relaciones:
+  cita: []
+  cita_externa: []
+---
+
+## Texto literal
+
+**Artículo 4.14.1.** Los establecimientos industriales o de bodegaje se clasificarán según su rubro o giro de actividad para los efectos de la respectiva patente.

@@ -1,0 +1,23 @@
+---
+id: oguc-1.2.17
+tipo: articulo
+fuente: OGUC
+titulo: Artículo 1.2.17.
+padre: oguc-titulo-1-cap-2
+vigencia: vigente
+version: OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)
+pagina_pdf: '51'
+modificaciones:
+- Modificado por D.S. 115 – D.O. 03.08.02, agrega artículo.
+resumen: ''
+palabras_clave: []
+relaciones:
+  cita: []
+  cita_externa: []
+---
+
+## Texto literal
+
+**Artículo 1.2.17.** Los Revisores de Proyecto de Cálculo Estructural responderán de su labor en la forma que establecen las normas generales sobre prestación de servicios profesionales.
+
+Los Revisores de Proyecto de Cálculo Estructural no podrán actuar en tal calidad respecto del mismo proyecto en que les corresponda intervenir profesionalmente en cualquier otra calidad.
