@@ -33,3 +33,17 @@ El profesional competente que proyecta o firma la solicitud; la norma no designa
 ## Fundamento
 
 [[oguc-5.1.4]], [[oguc-5.1.3]], [[oguc-5.1.17]], [[oguc-1.6.5]], [[oguc-1.6.6]], [[oguc-1.6.8]], [[oguc-5.1.14]], [[lguc-126]], [[lguc-127]], [[lguc-130]].
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Requerido por
+- [[tramite-declaracion-jurada-inicio-obras]] — Procedimiento obligatorio, en vez del permiso, para las obras que la OGUC enumera (alteraciones, reparaciones, reconstrucciones y demoliciones fuera de áreas patrimoniales, ampliaciones de vivienda social, ciertas obras nuevas y obras menores, piscinas a ≤1,5 m del deslinde, edificaciones complementarias al área verde, edificación, ampliación, reconstrucción y reposición de viviendas en zonas de catástrofe): formulario, antecedentes, 0,75 % de derechos, archivo sin revisión previa y vigencia de 3 años. GENERADO, no es texto oficial.
+- [[tramite-modificacion-proyecto]] — Cómo aprobar cambios a un proyecto con permiso vigente antes de la recepción definitiva (art. 5.1.17 OGUC), o a una obra con DJ de inicio archivada (art. 1.6.8): antecedentes, derechos de 0,75 % proporcional más 1,5 % por superficie nueva, regla del 5 % si cambió la norma (art. 5.1.18) y variaciones menores que se aprueban junto con la recepción (art. 5.2.8). GENERADO, no es texto oficial.
+- [[tramite-permiso-alteracion-reparacion-reconstruccion]] — Permiso del art. 5.1.4 N° 3 OGUC para alterar (incluye restauración, rehabilitación y remodelación), reparar o reconstruir un edificio existente: antecedentes de las partes que cambian, derechos del 1 %, y regla clave desde el 25-04-2026: fuera de inmuebles o áreas de protección patrimonial estas obras deben ir por declaración jurada, no por permiso. GENERADO, no es texto oficial.
+- [[tramite-permiso-demolicion]] — Demoler total o parcialmente un edificio: desde el 25-04-2026, fuera de inmuebles o áreas de protección patrimonial se hace con declaración jurada de inicio (0,75 %); el permiso (0,5 %) queda para inmuebles protegidos, con informe previo de arquitecto y autorización del CMN o la SEREMI en conservación histórica. Antecedentes del art. 5.1.4 N° 5 OGUC, certificado de desratización en demolición completa. GENERADO, no es texto oficial.
+- [[tramite-permiso-obra-menor]] — Cómo ampliar una edificación con recepción definitiva hasta 100 m², modificarla sin tocar la estructura o ampliar una vivienda social con el permiso simplificado del art. 5.1.4 OGUC: antecedentes, plazo de 15 días, derechos, casos que deben ir por declaración jurada y obras del art. 5.1.2 que no necesitan permiso. GENERADO, no es texto oficial.
+
+### Mencionado en
+- [[doc-declaracion-arquitecto-obra-menor]] — Declaración simple del arquitecto (o del profesional competente) de que la obra menor cumple la LGUC y la OGUC; en la ampliación de vivienda social, informe que certifica cómo cumple las normas reducidas del art. 166 LGUC. GENERADO, no es texto oficial.
+<!-- generado:fin -->

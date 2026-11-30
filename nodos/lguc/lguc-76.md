@@ -25,4 +25,11 @@ relaciones:
 Si transcurrido dicho plazo no se iniciaren las construcciones definitivas o, iniciadas, se suspendieran por más de seis meses, podrá aplicarse al propietario un impuesto adicional progresivo, según determine el mismo decreto supremo que apruebe la declaración de zona de construcción obligatoria, el que se cobrará conjuntamente con la contribución de bienes raíces, a beneficio municipal, en tal caso. El monto de este impuesto no podrá exceder del máximo que señala el artículo 74º.
 
 <!-- generado:inicio -->
+## Referenciado por
+
+### Citado por
+- [[oguc-2.1.41]] — Procedimiento para que un municipio con PRC declare Zonas de Construcción Obligatoria: plano catastral 1:1.000 y memoria, propuesta al Minvu con consulta (60 días), decreto supremo y publicación en el Diario Oficial.
+
+### Mencionado en
+- [[lguc-titulo-2-cap-6-parrafo-2]] — Zonas de construcción obligatoria: artículos 76 a 78.
 <!-- generado:fin -->

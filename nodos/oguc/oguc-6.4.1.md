@@ -27,3 +27,12 @@ El programa de la vivienda debe considerar al menos dos recintos: un baño con i
 Sin embargo, cuando se trate de conjuntos de viviendas económicas destinados a comunidades nativas, la respectiva Secretaría Regional Ministerial de Vivienda y Urbanismo podrá autorizar soluciones diferentes a las señaladas en el inciso anterior, previo informe favorable de la Corporación Nacional de Desarrollo Indígena.
 
 No obstante que la superficie máxima de una vivienda económica es de 140 m2 edificados, en las viviendas económicas que se construyan en las Regiones de La Araucanía, de Los Ríos, de Los Lagos, de Aysén del General Carlos Ibáñez del Campo y de Magallanes y de la Antártica Chilena, podrán agregarse construcciones exteriores a la vivienda, que no incluyan instalaciones para servicios higiénicos, y cuya superficie no sobrepase 16 m2. Esta construcción adicional exterior no será computable para los efectos de aplicar a dicha vivienda los beneficios, franquicias y exenciones que contempla el D.F.L. N° 2, de 1959.
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Mencionado en
+- [[oguc-titulo-6-cap-4]] — Arquitectura de las viviendas económicas (arts. 6.4.1 y 6.4.2).
+- [[tema-habitabilidad]] — Entrada para habitabilidad (Cap. 4.1 OGUC): locales habitables, altura mínima 2,30 m, ventanas, ductos, acústica, distancias entre edificios de un proyecto, mansarda y exigencias por destino. GENERADO.
+- [[tema-vivienda-economica-dfl2]] — Entrada para viviendas económicas hasta 140 m² (DFL 2 y Título 6 OGUC): beneficios, conjuntos del art. 6.1.8, loteos DFL 2, vivienda social y progresiva, densificación e integradas. GENERADO.
+<!-- generado:fin -->

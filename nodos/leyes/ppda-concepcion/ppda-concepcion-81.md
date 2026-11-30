@@ -19,4 +19,8 @@ relaciones:
 **Artículo 81:** La SEREMI de Educación comunicará a los establecimientos educacionales de la zona sujeta al Plan, el inicio del Plan Operacional de Gestión de Episodios Críticos y las medidas que éstos deberán ejecutar en caso de declaración de un episodio crítico. Cada establecimiento educacional será responsable de mantenerse informado diariamente sobre la evolución de los niveles de calidad del aire y de las condiciones de ventilación, así como la implementación de medidas de prevención y mitigación, en el caso en que se haya declarado una condición de episodio crítico.
 
 <!-- generado:inicio -->
+## Referenciado por
+
+### Mencionado en
+- [[ppda-concepcion-cap-7]] — Plan operacional de gestión de episodios críticos (artículos 73 a 84): monitoreo, pronóstico, comunicación, declaración, polígonos, medidas por nivel, exenciones, colegios, deporte y fiscalización.
 <!-- generado:fin -->

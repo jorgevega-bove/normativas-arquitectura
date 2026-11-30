@@ -37,3 +37,11 @@ En casos especiales de los proyectos señalados en el inciso anterior, los Servi
 El decreto supremo que promulgue la modificación del Plan Regulador deberá publicarse en el Diario Oficial. Los planos y una copia del decreto correspondiente se archivarán en el Conservador de Bienes Raíces respectivo, en la División de Desarrollo Urbano del Ministerio de Vivienda y Urbanismo, en la Secretaría Regional Ministerial de Vivienda y Urbanismo respectiva y en la Municipalidad correspondiente.
 
 Las modificaciones propuestas según lo dispuesto en este artículo, estarán exentas de cumplir con lo dispuesto en el artículo 28 octies de la Ley General de Urbanismo y Construcciones, referido a la imagen objetivo, debiendo en todo caso dar cumplimiento a lo dispuesto en el artículo 28 septies de dicha Ley General, referido al acceso a la información de los Instrumentos de Planificación Territorial.
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Mencionado en
+- [[oguc-titulo-6-cap-1]] — Disposiciones generales y definiciones del reglamento de viviendas económicas (arts. 6.1.1 a 6.1.12).
+- [[tema-vivienda-economica-dfl2]] — Entrada para viviendas económicas hasta 140 m² (DFL 2 y Título 6 OGUC): beneficios, conjuntos del art. 6.1.8, loteos DFL 2, vivienda social y progresiva, densificación e integradas. GENERADO.
+<!-- generado:fin -->

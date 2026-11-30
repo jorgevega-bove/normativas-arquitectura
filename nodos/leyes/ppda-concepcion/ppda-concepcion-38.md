@@ -24,4 +24,11 @@ Las fuentes que deban implementar y validar ante la Superintendencia del Medio A
 Durante el período previo a la aprobación del sistema de monitoreo continuo, las fuentes a que se refiere el presente artículo deberán acreditar sus emisiones mediante mediciones discretas, con la periodicidad definida en el artículo 40.
 
 <!-- generado:inicio -->
+## Referenciado por
+
+### Citado por
+- [[ppda-concepcion-39]] — Los datos de monitoreo continuo deben estar en línea con la SMA según protocolos que ella fije en 6 meses; las fuentes con CEMS existente tienen 18 meses desde su vigencia para conectarse.
+
+### Mencionado en
+- [[ppda-concepcion-cap-4-sec-5]] — Disposiciones generales para fuentes estacionarias (artículos 33 a 46): acreditación y medición de emisiones, monitoreo continuo, registros, reportes, cambio de combustible y evaluación del cumplimiento.
 <!-- generado:fin -->

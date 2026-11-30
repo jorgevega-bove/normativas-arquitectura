@@ -24,4 +24,11 @@ Del Registro e Inscripciones
 - [[ley-17288-37]] Artículo 37
 
 <!-- generado:inicio -->
+## Referenciado por
+
+### Contiene
+- [[ley-17288-37]] — Todos los museos, estatales o privados, abiertos o no al público, deben inscribirse en el registro del Servicio Nacional del Patrimonio Cultural, enviar un catálogo al Consejo y comunicar anualmente adquisiciones, bajas, préstamos y canjes.
+
+### Mencionado en
+- [[ley-17288]] — Ley de Monumentos Nacionales. Cubre monumentos históricos, públicos, arqueológicos y paleontológicos, conservación de caracteres ambientales (zonas típicas), santuarios de la naturaleza, registro y recursos; deroga el DL 651 de 1925.
 <!-- generado:fin -->

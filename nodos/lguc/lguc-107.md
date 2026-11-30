@@ -22,4 +22,19 @@ relaciones:
 Para este efecto se considerará como tales aquellas agrupaciones de construcciones que, por condiciones de uso, localización, dimensión o ampliación de otras estén relacionadas entre sí, de tal manera que constituyan una unidad espacial propia, distinta del carácter general del barrio o sector.
 
 <!-- generado:inicio -->
+## Referenciado por
+
+### Citado por
+- [[ddu-168]] — Instruye aplicar los arts. 2.6.11 a 2.6.14 OGUC: la edificación aislada puede sobrepasar rasantes si su sombra y altura no superan las del volumen teórico, con distanciamientos desde 10,50 m. Modificada por DDU 456.
+- [[ddu-esp-03-08]] — El beneficio de fusión predial del art. 63 LGUC (+30% de coeficiente de constructibilidad) no permite aumentar la densidad máxima fijada por el plan regulador; esta solo se aumenta por las vías que la circular indica.
+- [[lguc-184]] — Los planes comunales pueden dar incentivos normativos condicionados a vivienda de interés público, espacios públicos, equipamiento u obras de arte; su cumplimiento condiciona la recepción, desplaza arts. 63, 107-109 y protege zonas típicas.
+- [[oguc-2.1.10-bis]] — Materias del Plan Regulador Comunal: límite urbano, vialidad, utilidad pública, conservación histórica, zonificación (usos, constructibilidad, alturas, rasantes, densidad), integración social, cierros e incentivos (no en zonas típicas).
+- [[oguc-2.6.4]] — Conjunto Armónico: terreno de 2.500 m2 o más, manzana o fusión predial, o junto a Monumentos o inmuebles de conservación histórica; exige frente de 20 m a vía de 20 m (calzada 14 m desde 5.000 m2) y mejorar el espacio público.
+
+### Mencionado en
+- [[lguc-titulo-3-cap-1-parrafo-2]] — Conjuntos armónicos: artículos 107 a 109.
+- [[tema-altura-edificacion]] — Entrada para la altura máxima: cómo se expresa y mide (metros, 3,50 m por piso), mansardas, elementos sobre la azotea, aumentos por conjunto armónico, límites por material y altura sin plan regulador. GENERADO.
+- [[tema-conjunto-armonico-fusion]] — Entrada para el conjunto armónico (condiciones de dimensión y localización, aumentos de constructibilidad y altura, proyectos en varios predios) y el +30% de constructibilidad por fusión (art. 63 LGUC). GENERADO.
+- [[tema-constructibilidad-ocupacion-densidad]] — Entrada para coeficientes de constructibilidad y ocupación de suelo, densidad (hab/ha, 2,8 y 1,4 hab/vivienda), cómo se calcula la superficie edificada (100%/50%, subterráneos) y predios en dos zonas. GENERADO.
+- [[tema-sistemas-agrupamiento]] — Entrada para los tipos de agrupamiento (aislada, pareada, continua), el pareo simultáneo, la edificación continua y sus excepciones, aislada sobre continua y ampliaciones de casas pareadas. GENERADO.
 <!-- generado:fin -->

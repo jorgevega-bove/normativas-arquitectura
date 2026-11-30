@@ -25,4 +25,12 @@ De la Educación y la Investigación
 - [[ley-19300-7]] Artículo 7
 
 <!-- generado:inicio -->
+## Referenciado por
+
+### Contiene
+- [[ley-19300-6]] — El proceso educativo en todos sus niveles debe incorporar conocimientos, valores y hábitos orientados a prevenir y resolver problemas ambientales.
+- [[ley-19300-7]] — Los fondos de investigación científica y desarrollo tecnológico con recursos en la Ley de Presupuesto pueden financiar proyectos ambientales sin perjuicio de sus fines específicos.
+
+### Mencionado en
+- [[ley-19300-titulo-2]] — Título II, instrumentos de gestión ambiental: educación, evaluación ambiental estratégica, SEIA, participación, acceso a información, normas de calidad y emisión, planes de manejo y descontaminación, certificación y reclamos.
 <!-- generado:fin -->

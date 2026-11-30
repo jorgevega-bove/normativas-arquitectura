@@ -54,4 +54,8 @@ Secretaría General de la Presidencia, se declaró Zona Latente por material par
 Establece el Plan de Prevención y Descontaminación Atmosférica para las comunas de Concepción Metropolitano, que es del siguiente tenor:
 
 <!-- generado:inicio -->
+## Referenciado por
+
+### Mencionado en
+- [[ppda-concepcion]] — Plan de Prevención y Descontaminación Atmosférica de Concepción Metropolitano: calefacción domiciliaria, fuentes estacionarias, quemas, transporte, episodios críticos, áreas verdes y ciclovías, fiscalización y vigencia.
 <!-- generado:fin -->

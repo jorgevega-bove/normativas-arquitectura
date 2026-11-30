@@ -52,4 +52,8 @@ b) Las calderas nuevas y existentes de potencia mayor o igual a 1 MWt y menores 
 c) Fuentes estacionarias reguladas como existentes por el D.S. Nº13, de 2011, del Ministerio del Medio Ambiente, que establece la Norma de Emisión para Centrales Termoeléctricas. Lo anterior, sin perjuicio de lo señalado en el artículo Nº32 del presente decreto.
 
 <!-- generado:inicio -->
+## Referenciado por
+
+### Mencionado en
+- [[ppda-concepcion-cap-4-sec-1]] — Control de emisiones de material particulado de fuentes estacionarias (artículo 29).
 <!-- generado:fin -->

@@ -23,3 +23,10 @@ relaciones:
 | --- | --- | --- | --- |
 | Hasta 400 m2 | Previsto<br>No previsto | 3,0 m<br>1,2 m | 1,6 m<br>1,4 m |
 | Sobre 400 m2 | Previsto<br>No previsto | 4,0 m<br>1,6 m | 1,8 m<br>1,4 m |
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Mencionado en
+- [[oguc-titulo-4-cap-10]] — Centros comerciales abiertos y cerrados y supermercados (arts. 4.10.1 a 4.10.14).
+<!-- generado:fin -->

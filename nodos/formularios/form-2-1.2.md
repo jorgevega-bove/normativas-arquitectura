@@ -56,3 +56,14 @@ PDF oficial: <https://www.minvu.gob.cl/wp-content/uploads/2026/03/FORMULARIO-2-1
 ## Fundamento
 
 [[oguc-5.1.5]], [[oguc-1.4.11]], [[oguc-1.2.2]], [[oguc-1.4.2]], [[oguc-1.4.3]], [[def-oguc-ampliacion]], [[def-oguc-obra-menor]], [[lguc-126]], [[lguc-130]], [[oguc-5.1.14]], [[oguc-2.2.5-bis]], [[oguc-2.2.5-bis-c]], [[ddu-446]].
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Formulario usado por
+- [[tramite-anteproyecto-edificacion-obra-nueva]] — Trámite opcional previo al permiso: la DOM aprueba los aspectos urbanísticos esenciales de un proyecto y congela las normas con que se aprobó por 180 días (1 año si supera 10.000 m² o requiere pronunciamiento de otro servicio), contados desde la aprobación. Antecedentes del art. 5.1.5 OGUC, plazo de 15 días, consignación de hasta 10 % de los derechos, y regla de ajuste del permiso al anteproyecto (destinos y volumetría, +20 % de constructibilidad). GENERADO, no es texto oficial.
+- [[tramite-permiso-ampliacion-mayor-100-m2]] — Ampliar una edificación con recepción definitiva en más de 100 m² requiere permiso de edificación con los mismos antecedentes, plazos y derechos (1,5 %) que una obra nueva (art. 5.1.6 OGUC), sobre la parte ampliada. GENERADO, no es texto oficial.
+
+### Mencionado en
+- [[form-2-3.2]] — Formulario único nacional con que propietario y arquitecto piden a la DOM el permiso de una ampliación mayor a 100 m²; sigue los antecedentes del art. 5.1.6 OGUC y calcula derechos al 1,5 % con rebajas por unidades repetidas y revisor independiente. GENERADO, no es texto oficial.
+<!-- generado:fin -->

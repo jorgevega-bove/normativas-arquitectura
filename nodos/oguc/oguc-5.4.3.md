@@ -33,3 +33,10 @@ En los edificios de varios pisos destinados a viviendas u oficinas, las sobrecar
 | 4 | 10% |
 | 5 | 20% |
 | 6 ó más | 30% |
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Mencionado en
+- [[oguc-titulo-5-cap-4]] — Capítulo sobre solicitaciones de las construcciones: cargas y acciones que deben resistir (arts. 5.4.1 a 5.4.7).
+<!-- generado:fin -->

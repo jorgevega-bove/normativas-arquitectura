@@ -29,3 +29,11 @@ Los hogares estudiantiles se considerarán como vivienda, para el efecto de su l
 Ningún local escolar ni hogar estudiantil podrá ser habitado o destinado a desarrollar un proceso de enseñanza-aprendizaje o dar residencia y albergue a estudiantes, antes de contar con certificado de recepción definitiva extendido por la Dirección de Obras Municipales.
 
 No corresponderá a las Direcciones de Obras Municipales exigir ni verificar el cumplimiento de las normas legales y reglamentarias que deben observarse para gozar de subvención estatal, las que serán exigidas y controladas directamente por personal técnico del Ministerio de Educación Pública.
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Mencionado en
+- [[oguc-titulo-4-cap-5]] — Locales escolares y hogares estudiantiles (arts. 4.5.1 a 4.5.14).
+- [[tema-cambio-destino-usos-suelo]] — Tipos de uso de suelo, clases y escalas de equipamiento, actividades en una vivienda, usos congelados, patentes y autorización de cambio de destino. GENERADO, no es texto oficial.
+<!-- generado:fin -->

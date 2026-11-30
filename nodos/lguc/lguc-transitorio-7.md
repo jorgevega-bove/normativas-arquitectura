@@ -22,4 +22,8 @@ relaciones:
 **Artículo 7º.-** Las menciones que este texto legal hace de los Servicios del Ministerio de Vivienda y Urbanismo, se entenderán referidas a las Divisiones que contemple el decreto ley de reestructuración del mismo Ministerio, que tengan análogas funciones, aun cuando éste último les asigne otra denominación.
 
 <!-- generado:inicio -->
+## Referenciado por
+
+### Mencionado en
+- [[lguc-transitorios]] — Artículos transitorios de la LGUC: 49 disposiciones del DFL 458 original y de leyes y decretos posteriores sobre regularizaciones, antenas, zonas de catástrofe, utilidad pública y aportes al espacio público.
 <!-- generado:fin -->

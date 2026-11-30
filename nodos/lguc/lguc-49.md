@@ -20,4 +20,8 @@ relaciones:
 **Artículo 49º.-** Las Municipalidades con obligación de tener Plan Regulador Comunal podrán designar una comisión, con representación municipal y particular, para asesorar en su estudio y coordinar su programación y realización. Los cargos de la comisión serán ad honorem y, además, voluntarios para los particulares. Asimismo, las Municipalidades podrán solicitar la designación de funcionarios de la Administración Pública para que integren esta comisión asesora.
 
 <!-- generado:inicio -->
+## Referenciado por
+
+### Mencionado en
+- [[lguc-titulo-2-cap-2-parrafo-4]] — Planificación urbana comunal: artículos 41 a 51, incluidos 43 bis y 43 ter.
 <!-- generado:fin -->

@@ -27,3 +27,11 @@ relaciones:
 3. En las escaleras que forman parte de una zona vertical de seguridad los tramos deben ser rectos y las huellas de los peldaños y descansos deben ser antideslizantes.
 
 Se exceptúan de lo indicado en este artículo los peldaños de escaleras auxiliares de evacuación, las que se regirán por lo dispuesto en el artículo 4.2.16. de este mismo Capítulo.
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Mencionado en
+- [[oguc-titulo-4-cap-2]] — Condiciones generales de seguridad: carga de ocupación, alturas mínimas, barandas, vías de evacuación, escaleras, pasillos, rampas, puertas de escape y señalización (arts. 4.2.1 a 4.2.29).
+- [[tema-escaleras-rampas-evacuacion]] — Entrada para vías de evacuación (Cap. 4.2 OGUC): número y ancho de escaleras, huella y contrahuella, distancias máximas, pasillos, rampas, puertas de escape, barandas y reglas por destino. GENERADO.
+<!-- generado:fin -->

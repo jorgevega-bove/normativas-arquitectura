@@ -19,4 +19,8 @@ modificaciones: []
 Artículo quinto.- Todos los reglamentos a los que se refiere esta ley, deberán dictarse dentro del plazo de nueve meses, contado desde su publicación en el Diario Oficial. Lo anterior, no obsta exigir el cumplimiento de los derechos, garantías y obligaciones consagrados en esta ley.".
 
 <!-- generado:inicio -->
+## Referenciado por
+
+### Mencionado en
+- [[ley-20422-transitorios]] — Reúne los artículos transitorios 1 a 6: plazos de accesibilidad, reforma al Código del Trabajo, sucesión de Fonadis y del Registro, y plazos de reglamentos.
 <!-- generado:fin -->

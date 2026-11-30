@@ -31,4 +31,11 @@ relaciones:
 | Todo tipo de combustible gaseoso | 12 | 12 | 24 | - | - | - |
 
 <!-- generado:inicio -->
+## Referenciado por
+
+### Citado por
+- [[ppda-concepcion-38]] — Calderas y hornos con potencia térmica de 20 MWt o más deben instalar y validar monitoreo continuo (CEMS) de MP y SO2: 18 meses calderas, 30 hornos. Se exceptúa combustible gaseoso con azufre hasta 50 ppmv.
+
+### Mencionado en
+- [[ppda-concepcion-cap-4-sec-5]] — Disposiciones generales para fuentes estacionarias (artículos 33 a 46): acreditación y medición de emisiones, monitoreo continuo, registros, reportes, cambio de combustible y evaluación del cumplimiento.
 <!-- generado:fin -->

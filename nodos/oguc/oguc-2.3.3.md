@@ -46,3 +46,19 @@ Los pasajes peatonales exclusivos no podrán constituir el único acceso a las v
 Deben tener pendientes no superiores a 60% para el caso de escaleras y de hasta 15% para las rampas.
 
 Donde se requiere encauzar aguas lluvias se deberá consultar badenes longitudinales para su encauzamiento.
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Citado por
+- [[oguc-2.1.10-bis]] — Materias del Plan Regulador Comunal: límite urbano, vialidad, utilidad pública, conservación histórica, zonificación (usos, constructibilidad, alturas, rasantes, densidad), integración social, cierros e incentivos (no en zonas típicas).
+- [[oguc-2.1.36]] — Cinco escalas de equipamiento por carga de ocupación y vía que enfrentan: mayor (más de 6.000 personas, vías expresas y troncales), mediano (1.000-6.000), menor (250-1.000), básico (100-250) y vecinal (hasta 100).
+- [[oguc-2.3.1]] — La red vial pública la define el instrumento de planificación (trazado y ancho entre líneas oficiales); permite asimilar vías existentes y fija criterios supletorios. Solo son franjas afectas las vías graficadas en el plan.
+- [[oguc-2.3.6]] — En zona urbana todo lote de subdivisión o loteo debe tener acceso a vía pública vehicular; los predios interiores pueden acceder por servidumbre de tránsito con estándar de pasaje y obras de urbanización.
+- [[oguc-6.2.9]] — Condominios de densificación predial (ley 21.442): hasta 3 viviendas nuevas más la existente, o 4 en predio vacío (hasta 12 con programa Minvu), en predios de 100 m2 o más, con normas propias de altura, adosamiento, distanciamientos y patio.
+- [[oguc-anexo-ds-10-2009]] — Transitorio del D.S. 10/2009: los cambios al art. 2.3.3 rigen 180 días tras su publicación. Contraloría entiende "áreas de riesgo" del art. 2.1.10 como "áreas restringidas al desarrollo urbano".
+
+### Mencionado en
+- [[oguc-titulo-2-cap-3]] — Trazados viales urbanos: clasificación y características de las vías (arts. 2.3.1 a 2.3.10).
+- [[tema-subdivision-loteo-urbanizacion]] — Entrada para dividir predios y urbanizar: subdivisión, loteo con urbanización, divisiones afectas, copropiedad en predio afecto, urbanizaciones voluntarias (D.S. 5/2025), cesiones obligatorias y voluntarias del art. 70 LGUC, urbanizador, garantías, recepción de urbanización y subdivisión rural. GENERADO.
+<!-- generado:fin -->

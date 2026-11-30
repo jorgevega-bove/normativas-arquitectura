@@ -60,3 +60,18 @@ La Dirección de Obras Municipales, deberá pronunciarse dentro de los treinta d
 Los derechos municipales corresponden a los contemplados en el numeral 2 del artículo 130 de la Ley General de Urbanismo y Construcciones, salvo que se trate de regularizaciones de viviendas sociales que están exentas del pago de derechos municipales conforme establece el penúltimo inciso del artículo 116 bis D) de la Ley General de Urbanismo y Construcciones.
 
 Permisos para nuevas construcciones que formen parte de un plan de reconstrucción regional o municipal, o permisos para reconstruir o reponer edificaciones dañadas por la catástrofe
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Citado por
+- [[ddu-532]] — Circular DDU 532
+- [[oguc-7.3.1]] — Las normas de los arts. 5.2.1 a 5.2.4 sobre construcción se aplican a obras ejecutadas conforme a los arts. 7.2.2 y 7.2.3 y a las del Capítulo 6 del Título 1.
+- [[oguc-7.3.3]] — Recepción definitiva, total o parcial, de obras de reconstrucción o regularización en zonas de catástrofe (7.2.2 y 7.2.3): se pide a la DOM o Seremi con certificados de instalaciones e informe del arquitecto; debe haber una recepción total.
+- [[oguc-7.4.1]] — La Seremi Minvu puede otorgar permisos y recepciones de zona de catástrofe si la DOM no responde en plazo, hace observaciones improcedentes o la obra está a más de 30 km de la DOM; pide informe a la DOM, que responde en 5 días hábiles.
+
+### Mencionado en
+- [[oguc-titulo-7-cap-2]] — Normas especiales y procedimientos simplificados para permisos de obras en zonas de catástrofe: disposiciones comunes, regularización de construcciones existentes, reparaciones y modificaciones (arts. 7.2.1 a 7.2.5).
+- [[tema-catastrofe-reconstruccion]] — Entrada para construir, reparar o regularizar en zonas de catástrofe: art. 116 bis D LGUC y Título 7 OGUC (permisos, recepciones y declaraciones juradas simplificadas, rol de la SEREMI). GENERADO.
+- [[tema-ley-del-mono-regularizaciones]] — Entrada para regularizar construcciones: Ley 20.898 (viviendas, microempresas y equipamiento social, plazo 31-12-2027), obras anteriores a 1959, recargo del art. 133 LGUC y leyes vencidas. GENERADO.
+<!-- generado:fin -->

@@ -19,4 +19,8 @@ relaciones:
 **Artículo 95:** La SEREMI de Salud, en conjunto con el Ministerio de Salud y en coordinación con la SEREMI del Medio Ambiente, desarrollará en un plazo de doce meses contado desde la entrada en vigencia del presente decreto, indicadores de morbilidad y mortalidad, que permitan hacer seguimiento de los efectos en la salud de la población, atribuidos a las medidas implementadas en el Plan.
 
 <!-- generado:inicio -->
+## Referenciado por
+
+### Mencionado en
+- [[ppda-concepcion-cap-10-sec-1]] — Fiscalización y verificación del cumplimiento (artículos 93 a 98): rol de la SMA, informes de avance, indicadores de salud, supervisión del monitoreo y plataforma de información ciudadana.
 <!-- generado:fin -->

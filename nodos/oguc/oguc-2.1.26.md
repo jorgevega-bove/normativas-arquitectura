@@ -25,3 +25,14 @@ relaciones:
 Con todo, cuando las actividades complementarias a la vivienda que trata este artículo sobrepasen la mitad de la superficie edificada de la misma, dichas actividades deberán cumplir con los usos de suelo establecidos en el respectivo Instrumento de Planificación Territorial.
 
 Los Planos Reguladores Comunales podrán establecer porcentajes distintos para tales actividades según las características de cada zona.
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Citado por
+- [[oguc-6.2.9]] — Condominios de densificación predial (ley 21.442): hasta 3 viviendas nuevas más la existente, o 4 en predio vacío (hasta 12 con programa Minvu), en predios de 100 m2 o más, con normas propias de altura, adosamiento, distanciamientos y patio.
+
+### Mencionado en
+- [[oguc-titulo-2-cap-1]] — Planificación urbana y sus instrumentos: planes intercomunales, comunales y seccionales, límite urbano, imagen objetivo, participación, clases de equipamiento, usos de suelo y normas urbanísticas (arts. 2.1.1 a 2.1.43).
+- [[tema-cambio-destino-usos-suelo]] — Tipos de uso de suelo, clases y escalas de equipamiento, actividades en una vivienda, usos congelados, patentes y autorización de cambio de destino. GENERADO, no es texto oficial.
+<!-- generado:fin -->

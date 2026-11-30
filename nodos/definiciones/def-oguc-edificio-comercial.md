@@ -20,3 +20,10 @@ relaciones:
 ## Texto literal
 
 "Edificio comercial": el destinado principalmente al comercio de mercaderías.
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Mencionado en
+- [[tema-cambio-destino-usos-suelo]] — Tipos de uso de suelo, clases y escalas de equipamiento, actividades en una vivienda, usos congelados, patentes y autorización de cambio de destino. GENERADO, no es texto oficial.
+<!-- generado:fin -->

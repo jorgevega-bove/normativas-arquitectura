@@ -66,4 +66,28 @@ En los casos de fallas o defectos no incorporados expresamente en los numerales 
 Los plazos de prescripción se contarán desde la fecha de la recepción definitiva de la obra por parte de la Dirección de Obras Municipales, con excepción del señalado en el número 3, que se contará a partir de la fecha de la inscripción del inmueble a nombre del comprador en el Conservador de Bienes Raíces respectivo. 2
 
 <!-- generado:inicio -->
+## Referenciado por
+
+### Citado por
+- [[ley-21442-articulo-segundo]] — Modifica la LGUC: añade al plan de emergencia y a la seguridad en los arts. 18, 105, 142 y 144, reemplazando "plan de evacuación" por "plan de emergencia" y "señalética" por "señalización".
+- [[lguc-19]] — Las causas por fallas del art. 18 van por juicio sumario o árbitro (5 años de ejercicio); si el inmueble comparte permiso de edificación se aplica la acción colectiva de la Ley del Consumidor, con mínimo 6 propietarios.
+- [[lguc-25]] — El Minvu debe disponer mecanismos que aseguren la calidad en viviendas con financiamiento estatal; los Serviu pueden hacerse parte en las causas por fallas del art. 18.
+- [[lguc-116]] — Exige permiso de la DOM, a solicitud del propietario, para construir, ampliar, alterar, reparar o demoler edificios y urbanizar (urbano o rural); fija excepciones y condiciones de otorgamiento y rechazo.
+- [[lguc-144-bis]] — Terminadas las obras hechas con declaración jurada de inicio, se presenta declaración jurada de término firmada por el arquitecto; su archivo, sin derechos municipales, equivale a recepción definitiva.
+- [[lguc-167]] — El SII supervigila que las viviendas económicas mantengan sus requisitos y puede dejar sin efecto o caducar sus beneficios por infracciones, con multa; se apela ante la Seremi Minvu en 30 días desde la notificación.
+- [[oguc-1.2.1]] — Los profesionales deben acreditar su calidad ante la DOM al pedir permisos (patente al día o certificado de título); también el constructor antes de iniciar obras, y los revisores con certificado de inscripción vigente.
+- [[oguc-1.6.14]] — La DOM archiva la declaración de término sin cobrar derechos y emite comprobante; desde entonces la obra puede habitarse y se considera recepción definitiva para la responsabilidad del art. 18 LGUC, sin impedir su fiscalización.
+- [[oguc-5.8.1]] — El propietario amenazado por maquinarias, grúas o andamios de una obra vecina puede pedir inspección a la DOM, que atiende según el art. 5.1.22; los daños se rigen por los arts. 18 y 19 de la LGUC.
+
+### Es fundamento de
+- [[actor-constructor]] — Profesional competente (o empresa que actúa por uno) a cargo de ejecutar la obra: mantiene en obra el Libro de Obras, el legajo y las medidas de gestión y control de calidad, informa y declara su cumplimiento al terminar y responde por fallas de construcción. GENERADO, no es texto oficial.
+- [[actor-inspector-tecnico-obra]] — Profesional independiente del constructor, inscrito en el registro MINVU, que supervisa que la obra se ejecute conforme a las normas técnicas, al permiso y a sus modificaciones; obligatorio en edificios de uso público; informa en la recepción definitiva. GENERADO, no es texto oficial.
+- [[doc-certificado-recepcion-definitiva]] — Certificado que emite la DOM al recibir una obra (total o parcial); habilita su uso, consigna mitigaciones y condiciones garantizadas y viviendas de interés público, y paga 1 cuota de ahorro CORVI. GENERADO, no es texto oficial.
+- [[doc-nomina-profesionales]] — Nómina que individualiza al arquitecto del proyecto y a todos los profesionales a quienes pueda asistir responsabilidad según la LGUC; se presenta con la declaración jurada de término. GENERADO, no es texto oficial.
+- [[tramite-declaracion-jurada-termino-obras]] — Trámite final de las obras ejecutadas con declaración jurada de inicio: el propietario y el arquitecto declaran que se ejecutaron conforme a ella; con el comprobante de archivo la obra puede habitarse y equivale a recepción definitiva para efectos de responsabilidades. No paga derechos. GENERADO, no es texto oficial.
+- [[tramite-recepcion-definitiva]] — Trámite final ante la DOM para que una obra con permiso pueda habitarse o usarse: cuándo pedirla (obra totalmente terminada o parte habilitable), informes del arquitecto, revisor independiente e ITO, legajo de certificados del art. 5.2.6 OGUC, plan de emergencia, plazos del art. 118 LGUC, 1 cuota CORVI, recepciones parciales, variaciones menores y régimen simplificado de obras menores. GENERADO, no es texto oficial.
+
+### Mencionado en
+- [[lguc-titulo-1-cap-3]] — Profesionales: artículos 16 a 19 de la LGUC.
+- [[tema-revisores]] — Cuándo es obligatorio el revisor independiente o el de cálculo, qué revisan, efecto en plazos y derechos (-30%), responsabilidad e inspector técnico de obra. GENERADO, no es texto oficial.
 <!-- generado:fin -->

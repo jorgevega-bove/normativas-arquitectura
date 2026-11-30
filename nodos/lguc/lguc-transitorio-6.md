@@ -26,4 +26,8 @@ Los Directores de Obras Municipales se entenderán autorizados para otorgar rece
 Los Conservadores de Bienes Raíces procederán, de oficio, a cancelar las prohibiciones e hipotecas de carácter general que se hubieren inscrito en garantía de la ejecución de las obras de urbanización por parte de las cooperativas, sin perjuicio de la prohibición que se establece en el expresado artículo 137º.
 
 <!-- generado:inicio -->
+## Referenciado por
+
+### Mencionado en
+- [[lguc-transitorios]] — Artículos transitorios de la LGUC: 49 disposiciones del DFL 458 original y de leyes y decretos posteriores sobre regularizaciones, antenas, zonas de catástrofe, utilidad pública y aportes al espacio público.
 <!-- generado:fin -->

@@ -32,3 +32,11 @@ El propietario reúne los comprobantes; las garantías las emiten bancos o asegu
 ## Fundamento
 
 [[oguc-5.2.5]], [[oguc-5.2.6]], [[oguc-1.6.13]], [[lguc-144-bis]], [[lguc-179]].
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Requerido por
+- [[tramite-declaracion-jurada-termino-obras]] — Trámite final de las obras ejecutadas con declaración jurada de inicio: el propietario y el arquitecto declaran que se ejecutaron conforme a ella; con el comprobante de archivo la obra puede habitarse y equivale a recepción definitiva para efectos de responsabilidades. No paga derechos. GENERADO, no es texto oficial.
+- [[tramite-recepcion-definitiva]] — Trámite final ante la DOM para que una obra con permiso pueda habitarse o usarse: cuándo pedirla (obra totalmente terminada o parte habilitable), informes del arquitecto, revisor independiente e ITO, legajo de certificados del art. 5.2.6 OGUC, plan de emergencia, plazos del art. 118 LGUC, 1 cuota CORVI, recepciones parciales, variaciones menores y régimen simplificado de obras menores. GENERADO, no es texto oficial.
+<!-- generado:fin -->

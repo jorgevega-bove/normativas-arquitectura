@@ -24,4 +24,11 @@ relaciones: {}
 - [[ppda-concepcion-29]] Artículo 29
 
 <!-- generado:inicio -->
+## Referenciado por
+
+### Contiene
+- [[ppda-concepcion-29]] — Límites de emisión de MP para fuentes estacionarias (calderas y hornos de vidrio, cemento y cal) en mg/m3N, distintos para existentes y nuevas; plazos de 24 y 36 meses para existentes; exenciones por combustible bajo en azufre.
+
+### Mencionado en
+- [[ppda-concepcion-cap-4]] — Control de emisiones de fuentes estacionarias: material particulado, SO2, NOx, centrales termoeléctricas, disposiciones generales, grandes establecimientos con compensación de emisiones y grupos electrógenos.
 <!-- generado:fin -->

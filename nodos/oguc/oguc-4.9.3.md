@@ -19,3 +19,11 @@ relaciones:
 ## Texto literal
 
 **Artículo 4.9.3.** Para los efectos de la aplicación de las normas contra incendio contenidas en el Capítulo 3 de este mismo Título, las habitaciones de los edificios destinados a hospedaje serán consideradas como unidades funcionales independientes sólo cuando se trate de unidades acogidas a la Ley de Copropiedad Inmobiliaria.
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Mencionado en
+- [[oguc-titulo-4-cap-9]] — Hoteles, residenciales, hogares y hospederías (arts. 4.9.1 a 4.9.14).
+- [[tema-seguridad-incendio]] — Entrada para seguridad contra incendio (Cap. 4.3 OGUC): tipos a–d y resistencia F, muros cortafuego, zona vertical de seguridad, detección, alumbrado, redes, compartimentación y Bomberos. GENERADO.
+<!-- generado:fin -->

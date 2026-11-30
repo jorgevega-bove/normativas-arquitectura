@@ -54,4 +54,8 @@ c) Las calderas que acrediten ante la Superintendencia del Medio Ambiente un fun
 d) Las fuentes estacionarias sujetas al cumplimiento de la norma de emisión para centrales termoeléctricas, D.S. Nº13, de 2011, del Ministerio del Medio Ambiente.
 
 <!-- generado:inicio -->
+## Referenciado por
+
+### Mencionado en
+- [[ppda-concepcion-cap-4-sec-2]] — Control de emisiones de dióxido de azufre, SO2 (artículo 30).
 <!-- generado:fin -->

@@ -26,3 +26,11 @@ relaciones:
 2. Ordenanza Local. La Ordenanza Local contendrá las normas pertinentes a este nivel de planificación, las que deberán estar relacionadas, directa o indirectamente, con la catástrofe ocurrida, o con los planes de reconstrucción.
 
 3. Planos. Los Planos expresarán gráficamente las disposiciones de la Ordenanza a una escala adecuada para su comprensión. Estos planos deberán llevar la firma del Alcalde, del Asesor Urbanista o, en caso que no exista este último, del Secretario Comunal de Planificación. Asimismo, deberán llevar la firma del Ministro de Vivienda y Urbanismo, del Jefe de la División de Desarrollo Urbano y del Ministro de fe de dicha Secretaría de Estado.
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Mencionado en
+- [[oguc-titulo-7-cap-1]] — Normas especiales y procedimiento para aprobar o modificar planes reguladores comunales, planes seccionales y planes intercomunales o metropolitanos en zonas de catástrofe (arts. 7.1.1 a 7.1.6).
+- [[tema-areas-riesgo]] — Entrada para predios en áreas de riesgo (inundación, remoción, falla geológica, volcán) o zonas no edificables: art. 60 LGUC, 2.1.17 OGUC, estudio fundado de riesgo, protección costera. GENERADO.
+<!-- generado:fin -->

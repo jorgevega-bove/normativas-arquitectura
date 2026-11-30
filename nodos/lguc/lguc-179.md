@@ -36,4 +36,31 @@ Aprobada la solicitud y su presupuesto, la municipalidad y el interesado no podr
 Los estudios, proyectos, obras y medidas que se materialicen de acuerdo a los tres incisos anteriores deberán ejecutarse en forma previa a la recepción municipal del proyecto a que corresponden los aportes pertinentes, aplicándoseles lo dispuesto en el artículo 173 de esta ley.
 
 <!-- generado:inicio -->
+## Referenciado por
+
+### Citado por
+- [[def-oguc-aportes-al-espacio-publico]] — Monto equivalente al avalúo fiscal del terreno a ceder, pagado en dinero o en estudios, proyectos y obras, que reemplaza las cesiones del artículo 70 LGUC (artículo 179).
+- [[ley-20958-1]] — Modifica la LGUC: planos de detalle (art. 28 ter) y Título V (arts. 168-186) con mitigaciones viales (informe IMIV, plazo de 60 días), aportes al espacio público en dinero u obras, planes de inversión y aportes reembolsables.
+- [[ley-20958-3]] — Modifica la ley orgánica de Municipalidades: el municipio elabora y ejecuta el plan de inversiones en movilidad, recauda los aportes en cuenta especial, se pronuncia sobre informes viales y rinde cuenta de ellos.
+- [[ley-20958-transitorio-3]] — Municipios sin plan regulador pueden incluir en su plan de inversiones obras coherentes con el plan comunal de desarrollo y, hasta aprobarlo, solo destinar los aportes a elaborarlo o a proyectos propuestos por el alcalde.
+- [[lguc-181]] — Las municipalidades deben informar y publicar en su rendición de cuentas anual el uso de los aportes, las mitigaciones, obras y garantías vinculadas, conforme a la Ley de Transparencia.
+- [[lguc-185]] — Si el costo aprobado de una obra propuesta en vez del aporte excede el aporte que corresponde enterar, el excedente puede acogerse a aportes reembolsables.
+- [[oguc-1.1.2]] — Glosario de unos 200 términos técnicos de la Ordenanza (antejardín, rasante, altura, coeficientes, superficie edificada, obras, zonas, estudios), con "urbanizar" y "urbanización voluntaria". Prevalecen sobre las definiciones de los IPT.
+- [[oguc-1.5.3]] — La DOM no cursa la recepción definitiva de proyectos con IMIV si no se acredita la ejecución de las medidas o su garantía; aplica por etapas y a aportes al espacio público. El certificado consigna las medidas garantizadas.
+- [[oguc-1.5.4]] — Garantías de mitigaciones directas del IMIV: boleta o póliza con presupuestos aprobados (la DOM puede subir el valor hasta 50%), por 1 año desde la recepción, prorrogable una vez; si no se ejecutan, se cobran. Rige también para aportes en obras.
+- [[oguc-1.6.13]] — Con la declaración de término se presentan: antecedentes de recepción de obra menor, pago de aportes (art. 179 LGUC), ejecución de mitigaciones del IMIV y nómina de profesionales con posible responsabilidad.
+- [[oguc-2.2.5-bis-b]] — La obligación de ceder por densificación puede cumplirse con aporte en dinero equivalente al avalúo fiscal del terreno a ceder, o con estudios, proyectos, obras y medidas por igual valor (aportes reembolsables posibles).
+- [[oguc-2.2.5-bis-e]] — Permite cumplir la cesión por densificación combinando terreno con aportes en dinero, estudios, proyectos, obras o medidas, según el artículo 179 LGUC.
+- [[oguc-2.8.3]] — Cuando se apruebe que el Aporte al Espacio Público se cumpla ejecutando estudios, proyectos, obras y medidas (art. 179 LGUC), estos pasan a integrar la cartera priorizada de los planes de inversiones.
+- [[oguc-5.2.5]] — Recepción definitiva total o parcial: la pide el propietario; con revisor independiente la DOM revisa solo lo urbanístico (obligatorio en edificios de uso público); deben acompañarse los certificados del art. 5.2.6.
+- [[oguc-5.2.6]] — La recepción definitiva solo se pide con la obra terminada y la urbanización recibida; se acompañan el expediente completo y certificados de agua, electricidad, gas, ascensores, informe de control de calidad y otros.
+
+### Es fundamento de
+- [[doc-acreditacion-mitigaciones-aportes]] — Documentación que acredita (o garantiza con boleta o póliza) la ejecución de las mitigaciones del IMIV, las condiciones del Estudio de Impacto Urbano y el pago o ejecución de los aportes al espacio público o cesiones de la Ley 20.958; requisito de la recepción definitiva y de la DJ de término. GENERADO, no es texto oficial.
+- [[tramite-declaracion-jurada-termino-obras]] — Trámite final de las obras ejecutadas con declaración jurada de inicio: el propietario y el arquitecto declaran que se ejecutaron conforme a ella; con el comprobante de archivo la obra puede habitarse y equivale a recepción definitiva para efectos de responsabilidades. No paga derechos. GENERADO, no es texto oficial.
+- [[tramite-recepcion-definitiva]] — Trámite final ante la DOM para que una obra con permiso pueda habitarse o usarse: cuándo pedirla (obra totalmente terminada o parte habilitable), informes del arquitecto, revisor independiente e ITO, legajo de certificados del art. 5.2.6 OGUC, plan de emergencia, plazos del art. 118 LGUC, 1 cuota CORVI, recepciones parciales, variaciones menores y régimen simplificado de obras menores. GENERADO, no es texto oficial.
+
+### Mencionado en
+- [[lguc-titulo-5-cap-3]] — Aportes al espacio público: artículos 175 a 182.
+- [[tema-aportes-espacio-publico-imiv]] — Aporte al espacio público por densificación (densidad × 11 / 2.000, tope 44%, pago antes de la recepción), IMIV y planes de inversiones (Ley 20.958). GENERADO, no es texto oficial.
 <!-- generado:fin -->

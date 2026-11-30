@@ -29,4 +29,18 @@ TITULO X
 - [[ley-17288-44]] Artículo 44
 
 <!-- generado:inicio -->
+## Referenciado por
+
+### Contiene
+- [[ley-17288-38]] — Quien dañe un monumento nacional o afecte su integridad sufre presidio menor en grados medio a máximo y multa de 50 a 200 UTM.
+- [[ley-17288-38-bis]] — La apropiación de un monumento nacional (usurpación, hurto, robo) y su receptación se castigan con multa de 50 a 200 UTM más la pena privativa de libertad que corresponda; en hurto sin valor determinable, presidio menor.
+- [[ley-17288-39]] — Los empleados públicos que infrinjan esta ley o faciliten su infracción quedan sujetos a medidas disciplinarias, sin perjuicio de la responsabilidad civil o penal.
+- [[ley-17288-40]] — Las obras iniciadas contra esta ley se denuncian como obra nueva, sin perjuicio de las sanciones de la ley.
+- [[ley-17288-41]] — Derogado.
+- [[ley-17288-42]] — Se concede acción popular para denunciar toda infracción a la ley; el denunciante recibe como premio el 20% del producto de la multa.
+- [[ley-17288-43]] — Derogado.
+- [[ley-17288-44]] — Las multas de la ley, salvo las del artículo 38, las aplica el juez de letras en lo civil del lugar de la infracción, a petición del Consejo o por acción popular.
+
+### Mencionado en
+- [[ley-17288]] — Ley de Monumentos Nacionales. Cubre monumentos históricos, públicos, arqueológicos y paleontológicos, conservación de caracteres ambientales (zonas típicas), santuarios de la naturaleza, registro y recursos; deroga el DL 651 de 1925.
 <!-- generado:fin -->

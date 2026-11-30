@@ -24,4 +24,11 @@ Del comité de administración
 - [[ley-21442-17]] Artículo 17
 
 <!-- generado:inicio -->
+## Referenciado por
+
+### Contiene
+- [[ley-21442-17]] — El comité de administración es impar (3 a 5 miembros), dura hasta 3 años, representa a la asamblea salvo materias extraordinarias, dicta normas y aplica multas. El presidente custodia libro de actas y libro de novedades.
+
+### Mencionado en
+- [[ley-21442-titulo-4]] — Administración de las copropiedades: órganos, asamblea, quórum, citaciones, comité de administración, administrador y subadministraciones.
 <!-- generado:fin -->

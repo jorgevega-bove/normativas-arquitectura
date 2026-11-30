@@ -18,3 +18,10 @@ relaciones:
 ## Texto literal
 
 **Artículo 4.7.12.** Los teatros y salas de reunión estarán dotados de doble instalación de luz; una especial de seguridad, destinada a la sala de espectáculos, vestíbulos, corredores, pasillos y puertas de escape, que se establecerá con artefactos protegidos y de manera que no quede expuesta a interrupciones por ninguna causa de origen interno; y la instalación general, que deberá funcionar independientemente de la anterior, de acuerdo con la Superintendencia de Electricidad y Combustibles.
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Mencionado en
+- [[oguc-titulo-4-cap-7]] — Teatros y otros locales de reuniones (arts. 4.7.1 a 4.7.25).
+<!-- generado:fin -->

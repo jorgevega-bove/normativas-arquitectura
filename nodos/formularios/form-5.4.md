@@ -44,3 +44,13 @@ PDF oficial: <https://www.minvu.gob.cl/wp-content/uploads/2019/06/5.4-C.U.P.pdf>
 ## Fundamento
 
 [[lguc-59]], [[oguc-1.4.4]], [[lguc-130]], [[ddu-165]].
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Formulario usado por
+- [[tramite-certificado-informaciones-previas]] — Cómo pedir a la DOM el certificado con las normas urbanísticas que rigen un predio: quién puede pedirlo (cualquier interesado), formulario 5.1 con croquis, plazo de 7 días (15 sin catastro), contenido, vigencia mientras no cambien las normas, y reclamo ante la SEREMI si no se ajusta a derecho. Sirve también como certificado de número y de afectación a utilidad pública. GENERADO, no es texto oficial.
+
+### Mencionado en
+- [[form-5.3]] — Formulario de una página con que cualquier interesado pide a la DOM el certificado de afectación a utilidad pública o el certificado de número de un predio; trae croquis de ubicación y comprobante de ingreso. GENERADO, no es texto oficial.
+<!-- generado:fin -->

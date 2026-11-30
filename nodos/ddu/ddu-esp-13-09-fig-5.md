@@ -36,3 +36,10 @@ Planta de una calle curva que gira en ángulo recto y se une con una vía vertic
 - Al sur de la curva están "Lote 5" a "Lote 8", sin franja coloreada.
 
 Qué ilustra: numerales 4 y 5. En calles curvas, las franjas de cada lote siguen la curva hasta el eje del espacio público, sin traslapos; el lote de esquina toma la superficie hasta la intersección de ejes.
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Mencionado en
+- [[ddu-esp-13-09]] — Circular DDU-Específica N° 13/2009
+<!-- generado:fin -->

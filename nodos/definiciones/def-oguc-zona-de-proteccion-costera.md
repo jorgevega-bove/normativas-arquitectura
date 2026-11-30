@@ -21,3 +21,10 @@ relaciones:
 ## Texto literal
 
 “Zona de Protección Costera”: área de tierra firme de ancho variable, de una extensión mínima de 80 metros medidos desde la línea de la playa, en la que se establecen condiciones especiales para el uso del suelo, con el objeto de asegurar el ecosistema de la zona costera y de prevenir y controlar su deterioro.
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Mencionado en
+- [[tema-areas-riesgo]] — Entrada para predios en áreas de riesgo (inundación, remoción, falla geológica, volcán) o zonas no edificables: art. 60 LGUC, 2.1.17 OGUC, estudio fundado de riesgo, protección costera. GENERADO.
+<!-- generado:fin -->

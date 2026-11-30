@@ -31,4 +31,17 @@ El Conservador de Bienes Raíces respectivo no inscribirá los títulos que no c
 En el evento de que, en cualquiera de dichos lotes, se efectuare posteriormente algunos de los actos señalados en el artículo 136º, habiendo caducado las garantías correspondientes o sin cumplir con los requisitos que prescribe este párrafo, el propietario del respectivo lote, o su representante legal si fuere una persona jurídica, será sancionado con las penas que establece el artículo 139º.
 
 <!-- generado:inicio -->
+## Referenciado por
+
+### Citado por
+- [[ley-20958-1]] — Modifica la LGUC: planos de detalle (art. 28 ter) y Título V (arts. 168-186) con mitigaciones viales (informe IMIV, plazo de 60 días), aportes al espacio público en dinero u obras, planes de inversión y aportes reembolsables.
+
+### Es fundamento de
+- [[doc-garantia-urbanizacion]] — Documento de garantía por el monto total de las obras de urbanización pendientes (boleta bancaria, póliza de seguro o valores hipotecarios reajustables) que permite a la DOM autorizar ventas de lotes antes de la recepción; también la garantía por el total de las obras que exige la urbanización voluntaria en el espacio público (art. 2.2.4 Bis), que no da certificado de urbanización garantizada. GENERADO, no es texto oficial.
+- [[tramite-garantia-obras-urbanizacion]] — Cómo garantizar ante la DOM las obras de urbanización pendientes de un loteo, división afecta o predio afecto en copropiedad (boleta bancaria, póliza o valores hipotecarios por el monto total) para vender lotes antes de terminarlas: la DOM fija plazo, emite certificado de urbanización garantizada y, en loteos con construcción simultánea, puede recibir las viviendas si pueden habilitarse independientemente; no procede en urbanizaciones voluntarias (D.S. 5/2025). GENERADO, no es texto oficial.
+- [[tramite-subdivision-predial]] — Cómo dividir un predio urbano en lotes sin abrir calles: permiso de subdivisión de la DOM (art. 3.1.2 OGUC), lotes con acceso a espacio público y superficie predial mínima, derechos del 2 % del avalúo fiscal, acta de observaciones con 60 días para subsanar; si el predio está afecto a utilidad pública es 'división afecta' (permiso con el legajo del art. 3.1.5) y obliga a urbanizar y ceder la franja afecta hasta 30 %, más cesiones voluntarias con autorización municipal; casos rurales, lotes de 2 ha y vivienda económica. GENERADO, no es texto oficial.
+
+### Mencionado en
+- [[lguc-titulo-3-cap-2-parrafo-4]] — Obligaciones del urbanizador: artículos 134 a 141, incluido el 138 bis.
+- [[tema-subdivision-loteo-urbanizacion]] — Entrada para dividir predios y urbanizar: subdivisión, loteo con urbanización, divisiones afectas, copropiedad en predio afecto, urbanizaciones voluntarias (D.S. 5/2025), cesiones obligatorias y voluntarias del art. 70 LGUC, urbanizador, garantías, recepción de urbanización y subdivisión rural. GENERADO.
 <!-- generado:fin -->

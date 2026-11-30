@@ -34,4 +34,19 @@ Cuando terrenos que correspondan a áreas, zonas, franjas o radios de restricci�
 El análisis de pertinencia deberá considerar, a lo menos, la existencia de amenazas de origen natural o antrópico en los terrenos y, en caso afirmativo, sólo podrán aplicarse las normas urbanísticas de la zona predominante de las adyacentes si ella considera la respectiva área de riesgo. La resolución a que alude este artículo deberá publicarse en el Diario Oficial. Lo anterior, sin perjuicio de la posibilidad de aplicar el artículo 45.
 
 <!-- generado:inicio -->
+## Referenciado por
+
+### Citado por
+- [[ds-223-2016-17]] — Contenido de las normas de intervención de una zona típica: antecedentes generales, estudios preliminares (sectorización, calificación de inmuebles) y lineamientos para edificación, espacio público, arqueología y publicidad.
+- [[lguc-93]] — Las normas urbanísticas especiales no modifican el plan comunal ni pueden alterar límite urbano, utilidad pública, riesgos o áreas de protección, ni aplicarse en suelos de valor natural o regidos por plan intercomunal (salvo supletorio).
+- [[oguc-2.1.17]] — Define zonas no edificables (franjas de infraestructura peligrosa) y áreas de riesgo (inundación, aluviones, volcanes, antrópicos); construir en área de riesgo exige estudio fundado de especialista aprobado por el organismo competente.
+- [[oguc-2.1.43]] — Fija los requisitos para declarar zonas o inmuebles de conservación histórica (valor cultural, relevancia urbanística, hito arquitectónico, relación con monumentos nacionales); pueden regirse por normas especiales del art. 2.1.10.
+- [[oguc-5.1.1]] — Exige permiso del DOM para construir, reconstruir, reparar, alterar, ampliar, demoler y obras menores, salvo excepciones o técnicas habilitantes alternativas; regula regularización anterior a 1959 y reconstrucción tras catástrofe.
+
+### Es fundamento de
+- [[form-3.1.1.2]] — Formulario único nacional para subdividir un predio afecto a utilidad pública por el IPT, que obliga a urbanizar y ceder la franja afecta (máx. 30 %); trae cuadro de cesiones por circulación, plaza y parque, obras de urbanización, cálculo de derechos (2 % del avalúo fiscal) y lista de antecedentes. GENERADO, no es texto oficial.
+
+### Mencionado en
+- [[lguc-titulo-2-cap-4]] — Uso del suelo urbano: artículos 57 a 64 (incluidos 59 bis y 60 bis).
+- [[tema-areas-riesgo]] — Entrada para predios en áreas de riesgo (inundación, remoción, falla geológica, volcán) o zonas no edificables: art. 60 LGUC, 2.1.17 OGUC, estudio fundado de riesgo, protección costera. GENERADO.
 <!-- generado:fin -->

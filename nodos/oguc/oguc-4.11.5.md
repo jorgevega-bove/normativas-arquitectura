@@ -18,3 +18,11 @@ relaciones:
 ## Texto literal
 
 **Artículo 4.11.5.** Los centros de reparación automotor deben estar aislados de las propiedades vecinas en toda su extensión, por muros cortafuego y disponer de medios adecuados para combatir incendios, salvo que no haya edificios colindantes a una distancia de 6 m o menos. Si se edifica con posterioridad a menor distancia, se deberá cumplir con dicha exigencia.
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Mencionado en
+- [[oguc-titulo-4-cap-11]] — Edificios de estacionamiento, centros de reparación automotor y estaciones de servicio automotor (arts. 4.11.1 a 4.11.9).
+- [[tema-seguridad-incendio]] — Entrada para seguridad contra incendio (Cap. 4.3 OGUC): tipos a–d y resistencia F, muros cortafuego, zona vertical de seguridad, detección, alumbrado, redes, compartimentación y Bomberos. GENERADO.
+<!-- generado:fin -->

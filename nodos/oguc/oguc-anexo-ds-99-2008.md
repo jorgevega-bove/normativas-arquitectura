@@ -22,3 +22,10 @@ Disposición transitoria del D.S. 99 - D.O. 06.09.08.
 Artículo Transitorio. - Tratándose de terrenos que con anterioridad a la entrada en vigencia de la Ley Nº 20.218 hubieren sido cedidos para equipamiento de conformidad al artículo 70 de la Ley General de Urbanismo y Construcciones, podrán inscribirse a nombre de la Municipalidad en el Conservador de Bienes Raíces respectivo, conforme a lo previsto en la letra b) del artículo 135 de la Ley General de Urbanismo y Construcciones.
 
 Para estos efectos, se podrá requerir la inscripción de dichos terrenos en el Conservador de Bienes Raíces, debiendo presentar el plano de loteo y el certificado de recepción definitiva emitido en su oportunidad por el Director de Obras Municipales.
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Mencionado en
+- [[oguc-anexo]] — Anexo de la OGUC con los artículos transitorios y las disposiciones de Contraloría de cada decreto modificatorio, desde el D.S. 89 de 1998 hasta el D.S. 29 de 2026.
+<!-- generado:fin -->

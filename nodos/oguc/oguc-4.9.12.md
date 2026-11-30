@@ -18,3 +18,11 @@ relaciones:
 ## Texto literal
 
 **Artículo 4.9.12.** Las instalaciones de agua potable, fría y caliente, deberán permitir el funcionamiento simultáneo de una tercera parte de los artefactos, a lo menos.
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Mencionado en
+- [[oguc-titulo-4-cap-9]] — Hoteles, residenciales, hogares y hospederías (arts. 4.9.1 a 4.9.14).
+- [[tema-instalaciones-servicios-higienicos]] — Entrada para instalaciones domiciliarias y su acreditación en la recepción (5.9.x OGUC), aguas grises, ascensores, telecomunicaciones y dotación de servicios higiénicos por destino. GENERADO.
+<!-- generado:fin -->

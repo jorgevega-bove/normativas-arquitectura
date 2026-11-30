@@ -19,3 +19,12 @@ relaciones:
 ## Texto literal
 
 **Artículo 1.4.19.** Los estudios de seguridad, de evacuación, de riesgo, de carga combustible y de ascensores que, conforme a la Ley General de Urbanismo y Construcciones y a esta ordenanza, deben presentarse acompañando solicitudes para la obtención de aprobaciones de anteproyecto o de permisos ante la Dirección de Obras Municipales, no requerirán aprobación de otros organismos para la obtención de permisos, aprobación de anteproyectos u otras solicitudes, siempre que estén debidamente suscritos por el profesional especialista, sin perjuicio de las exigencias que en forma explícita y para los mismos efectos determinen otras leyes.
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Mencionado en
+- [[oguc-titulo-1-cap-4]] — Disposiciones comunes a los permisos de urbanización y edificación (arts. 1.4.1 a 1.4.22): solicitudes, antecedentes, certificados, plazos, vigencia y sistema de información.
+- [[tema-permisos-recepcion]] — Qué requiere permiso, tipos de permiso, CIP, anteproyecto, acta de observaciones, derechos, modificación de proyecto (5.1.17, 5.1.18, D.S. 68), caducidad y recepción definitiva. GENERADO, no es texto oficial.
+- [[tema-seguridad-incendio]] — Entrada para seguridad contra incendio (Cap. 4.3 OGUC): tipos a–d y resistencia F, muros cortafuego, zona vertical de seguridad, detección, alumbrado, redes, compartimentación y Bomberos. GENERADO.
+<!-- generado:fin -->

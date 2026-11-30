@@ -21,4 +21,11 @@ Artículo 5°.- La obligación contemplada en el artículo 43, relacionada con l
 Los condominios que se hubieren acogido al régimen de copropiedad inmobiliaria con anterioridad a la fecha de entrada en vigencia del artículo 43, tendrán el plazo de dos años, contado desde la referida fecha, para efectuar una revisión de las pólizas que tuvieren vigentes y adaptarse a lo establecido en dicho artículo, conforme a lo que disponga el referido reglamento y la normativa que dicte la Comisión para el Mercado Financiero.
 
 <!-- generado:inicio -->
+## Referenciado por
+
+### Citado por
+- [[ley-21442-100]] — Deroga la ley 19.537 de copropiedad inmobiliaria; las comunidades acogidas a ella se rigen por la nueva ley y deben ajustar sus reglamentos en un año. Los acuerdos de asamblea anteriores se mantienen.
+
+### Mencionado en
+- [[ley-21442-transitorios]] — Disposiciones transitorias (artículos 1° a 11): reglamento de condominios antiguos, administradores en ejercicio, programas de viviendas sociales, plan de emergencia, seguros, plazos de reglamentos, estacionamientos y registro.
 <!-- generado:fin -->

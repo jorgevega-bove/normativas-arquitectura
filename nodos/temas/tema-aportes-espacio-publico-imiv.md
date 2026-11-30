@@ -94,3 +94,15 @@ No transcritas (materia según índice):
 - **Franja hasta el eje:** la superficie de cálculo incluye la franja exterior hasta el eje del espacio público (máx. 30 m) ([[oguc-2.2.5-bis]]).
 - **Momento del pago:** antes de la recepción definitiva, no al obtener el permiso ([[lguc-179]], [[oguc-2.2.5-bis-d]]); en cambios de destino y patentes, antes de la autorización.
 - **Fuera del grafo:** el reglamento del art. 171 (categorías del IMIV) y el reglamento de aportes no están cargados.
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Mencionado en
+- [[tema-cambio-destino-usos-suelo]] — Tipos de uso de suelo, clases y escalas de equipamiento, actividades en una vivienda, usos congelados, patentes y autorización de cambio de destino. GENERADO, no es texto oficial.
+- [[tema-carga-ocupacion]] — Entrada para la carga de ocupación: tabla de m² por persona (art. 4.2.4 OGUC) y umbrales que gatillan exigencias de evacuación, incendio, plazos de la DOM, escalas de equipamiento y Bomberos. GENERADO.
+- [[tema-conjunto-armonico-fusion]] — Entrada para el conjunto armónico (condiciones de dimensión y localización, aumentos de constructibilidad y altura, proyectos en varios predios) y el +30% de constructibilidad por fusión (art. 63 LGUC). GENERADO.
+- [[tema-constructibilidad-ocupacion-densidad]] — Entrada para coeficientes de constructibilidad y ocupación de suelo, densidad (hab/ha, 2,8 y 1,4 hab/vivienda), cómo se calcula la superficie edificada (100%/50%, subterráneos) y predios en dos zonas. GENERADO.
+- [[tema-permisos-recepcion]] — Qué requiere permiso, tipos de permiso, CIP, anteproyecto, acta de observaciones, derechos, modificación de proyecto (5.1.17, 5.1.18, D.S. 68), caducidad y recepción definitiva. GENERADO, no es texto oficial.
+- [[tema-subdivision-loteo-urbanizacion]] — Entrada para dividir predios y urbanizar: subdivisión, loteo con urbanización, divisiones afectas, copropiedad en predio afecto, urbanizaciones voluntarias (D.S. 5/2025), cesiones obligatorias y voluntarias del art. 70 LGUC, urbanizador, garantías, recepción de urbanización y subdivisión rural. GENERADO.
+<!-- generado:fin -->

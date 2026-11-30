@@ -104,3 +104,15 @@ DDU: [[ddu-542]] (p. 4) y [[ddu-521]] (p. 6) leídas del PDF; materia según ín
 - **Reglamento del art. 26 bis** (intervenciones menores, criterios del CMN) no está cargado; el art. 26 bis tiene texto vigente desde el 17-10-2026.
 - La versión del D.S. 223 cargada es de 2017; no se verificaron modificaciones posteriores.
 - El alcance de "alrededores" de un monumento histórico (art. 12) no está definido en el grafo.
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Mencionado en
+- [[doc-autorizacion-consejo-monumentos-nacionales]] — Autorización previa del CMN para obras en monumentos históricos y zonas típicas (o de la SEREMI de Vivienda para inmuebles y zonas de conservación histórica), que se presenta a la DOM con la solicitud de permiso; vigencia de 3 años en zonas típicas. GENERADO, no es texto oficial.
+- [[doc-autorizacion-seremi-conservacion-historica]] — Autorización previa de la SEREMI MINVU para demoler o refaccionar edificios en inmuebles o zonas de conservación histórica fijados por el plan regulador (art. 60 bis LGUC); se presenta a la DOM con el permiso de alteración o demolición. GENERADO, no es texto oficial.
+- [[doc-informe-fundado-demolicion-ich]] — Informe de un arquitecto, previo a la solicitud de demolición de un inmueble de conservación histórica o en zona de conservación histórica, que fundamenta las razones de seguridad o fuerza mayor que la harían recomendable; con él la DOM resuelve si procede la demolición. GENERADO, no es texto oficial.
+- [[tramite-permiso-alteracion-reparacion-reconstruccion]] — Permiso del art. 5.1.4 N° 3 OGUC para alterar (incluye restauración, rehabilitación y remodelación), reparar o reconstruir un edificio existente: antecedentes de las partes que cambian, derechos del 1 %, y regla clave desde el 25-04-2026: fuera de inmuebles o áreas de protección patrimonial estas obras deben ir por declaración jurada, no por permiso. GENERADO, no es texto oficial.
+- [[tramite-permiso-demolicion]] — Demoler total o parcialmente un edificio: desde el 25-04-2026, fuera de inmuebles o áreas de protección patrimonial se hace con declaración jurada de inicio (0,75 %); el permiso (0,5 %) queda para inmuebles protegidos, con informe previo de arquitecto y autorización del CMN o la SEREMI en conservación histórica. Antecedentes del art. 5.1.4 N° 5 OGUC, certificado de desratización en demolición completa. GENERADO, no es texto oficial.
+- [[tramite-regularizacion-edificacion-anterior-1959]] — Cómo regularizar ante la DOM un edificio de cualquier uso construido antes del 31-07-1959: permiso de obra menor simplificado que solo exige uso de suelo, riesgo, protección y utilidad pública del plan regulador, más normas técnicas de habitabilidad, seguridad, estabilidad e instalaciones; prueba de antigüedad; plazo de obra menor; derechos con rebaja del 50 % según la LGUC. Incluye otras vías de regularización vigentes. GENERADO, no es texto oficial.
+<!-- generado:fin -->

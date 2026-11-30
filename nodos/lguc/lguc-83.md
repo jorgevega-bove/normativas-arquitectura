@@ -23,4 +23,8 @@ relaciones:
 **Artículo 83º.-** Las expropi183aciones <!-- errata en el original --> que realicen las municipalidades en virtud de una declaratoria de utilidad pública se sujetarán al procedimiento contemplado en el decreto ley Nº2.186, de 1978, Ley Orgánica de Procedimiento de Expropiaciones.
 
 <!-- generado:inicio -->
+## Referenciado por
+
+### Mencionado en
+- [[lguc-titulo-2-cap-7]] — Expropiaciones: artículos 83 a 86.
 <!-- generado:fin -->

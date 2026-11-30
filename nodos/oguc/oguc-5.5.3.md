@@ -18,3 +18,10 @@ relaciones:
 ## Texto literal
 
 **Artículo 5.5.3.** No podrán emplearse materiales y elementos industriales de construcción que no reúnan las condiciones y calidades que exige la presente Ordenanza.
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Mencionado en
+- [[oguc-titulo-5-cap-5]] — Capítulo sobre materiales de construcción (arts. 5.5.1 a 5.5.7).
+<!-- generado:fin -->

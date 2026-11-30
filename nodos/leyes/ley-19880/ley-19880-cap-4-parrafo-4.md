@@ -25,4 +25,12 @@ De la revisión de oficio de la Administración
 - [[ley-19880-62]] Artículo 62
 
 <!-- generado:inicio -->
+## Referenciado por
+
+### Contiene
+- [[ley-19880-61]] — Los actos pueden ser revocados por el órgano que los dictó, salvo que hayan creado derechos adquiridos legítimamente, la ley fije otra forma de extinción o su naturaleza lo impida.
+- [[ley-19880-62]] — La autoridad puede en cualquier momento aclarar puntos dudosos y rectificar errores de copia, referencia, cálculo y otros materiales en la decisión que puso término al procedimiento.
+
+### Mencionado en
+- [[ley-19880-cap-4]] — Revisión de los actos administrativos: principios generales (invalidación, suspensión), recursos de reposición y jerárquico, recurso extraordinario de revisión y revisión de oficio (revocación, aclaración).
 <!-- generado:fin -->

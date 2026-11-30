@@ -18,3 +18,11 @@ relaciones:
 ## Texto literal
 
 **Artículo 2.2.6.** Si en virtud de lo dispuesto en el artículo 70 de la Ley General de Urbanismo y Construcciones, la Municipalidad permuta o enajena terrenos recibidos para equipamiento, con el objeto de ubicarlos en un predio más adecuado, los nuevos emplazamientos deberán ser concordantes con los usos de suelo de las zonas definidas en los instrumentos de planificación territorial respectivos.
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Mencionado en
+- [[oguc-titulo-2-cap-2]] — Normas de urbanización, estándares de obras fuera del terreno propio, cesiones y aportes al espacio público (incluido su cumplimiento alternativo y pago en dinero) (arts. 2.2.1 a 2.2.10).
+- [[tema-subdivision-loteo-urbanizacion]] — Entrada para dividir predios y urbanizar: subdivisión, loteo con urbanización, divisiones afectas, copropiedad en predio afecto, urbanizaciones voluntarias (D.S. 5/2025), cesiones obligatorias y voluntarias del art. 70 LGUC, urbanizador, garantías, recepción de urbanización y subdivisión rural. GENERADO.
+<!-- generado:fin -->

@@ -24,4 +24,11 @@ Del uso de los bienes de la copropiedad
 - [[ley-21442-27]] Artículo 27
 
 <!-- generado:inicio -->
+## Referenciado por
+
+### Contiene
+- [[ley-21442-27]] — Las unidades solo se usan para el destino del reglamento o de los planos aprobados; prohíbe perturbar la tranquilidad, ruidos en horas de descanso y alterar gas o ventilación sin entidad SEC. Multa de 1 a 3 UTM, denuncia en 3 meses.
+
+### Mencionado en
+- [[ley-21442-titulo-5]] — Bienes de la copropiedad: bienes de derecho exclusivo, bienes comunes, su uso y el uso y goce exclusivo de bienes comunes.
 <!-- generado:fin -->

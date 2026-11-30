@@ -36,4 +36,11 @@ Se entenderá por emisiones indirectas las que se generan de manera anexa a la n
 Para efectos de lo dispuesto en este artículo, los proyectos o actividades y sus modificaciones, que se sometan o deban someterse al Sistema de Evaluación de Impacto Ambiental, y que deban compensar sus emisiones, deberán presentar la estimación anual de sus emisiones de contaminantes a la atmósfera (al menos para MP, MP10, MP2,5, SO2, NOx, CO y NH3), distinguiendo la fase de construcción, operación y cierre, según corresponda, señalando el año y etapa en la cual se superarán los valores de la Tabla precedente. Asimismo, se deberá detallar la metodología utilizada, la cantidad de emisiones a compensar por contaminante y un anexo con la memoria de cálculo al ingresar al SEIA.
 
 <!-- generado:inicio -->
+## Referenciado por
+
+### Citado por
+- [[ppda-concepcion-51]] — Para contabilizar la reducción se pueden convertir gases precursores a MP2,5 equivalente (1 t SO2 = 0,297; NOx = 0,283; NH3 = 0,766) en fuentes con combustión, incluida la compensación del artículo 53.
+
+### Mencionado en
+- [[ppda-concepcion-cap-4-sec-6-2]] — Compensación de emisiones (artículos 53 a 58): obligación para proyectos del SEIA, programa de compensación, caso inmobiliario, publicación y fiscalización.
 <!-- generado:fin -->

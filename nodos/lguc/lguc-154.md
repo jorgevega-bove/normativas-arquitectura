@@ -27,4 +27,11 @@ Si dentro del plazo que se hubiere fijado para la demolición, el Alcalde no rec
 Lo dispuesto en el inciso precedente es sin perjuicio de la facultad que confiere a los Alcaldes el artículo 156 de esta ley.
 
 <!-- generado:inicio -->
+## Referenciado por
+
+### Citado por
+- [[lguc-120]] — La OGUC regula vigencia, caducidad y prórroga de permisos, paralización y obra sin permiso; contra la demolición ordenada por el alcalde proceden los recursos de los arts. 152 y 154.
+
+### Mencionado en
+- [[lguc-titulo-3-cap-2-parrafo-7]] — Demoliciones: artículos 148 a 157.
 <!-- generado:fin -->

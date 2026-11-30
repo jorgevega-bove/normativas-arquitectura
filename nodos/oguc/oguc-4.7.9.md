@@ -18,3 +18,10 @@ relaciones:
 ## Texto literal
 
 **Artículo 4.7.9.** La autoridad municipal podrá hacer instalar, por cuenta del propietario, grifos contra incendio en la acera contigua al teatro o sala de reuniones de cabida superior a 300 personas. Estos grifos se ubicarán a una distancia aproximada de 50m de la puerta principal del edificio.
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Mencionado en
+- [[oguc-titulo-4-cap-7]] — Teatros y otros locales de reuniones (arts. 4.7.1 a 4.7.25).
+<!-- generado:fin -->

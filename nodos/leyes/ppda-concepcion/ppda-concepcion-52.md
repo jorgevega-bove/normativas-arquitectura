@@ -22,4 +22,8 @@ relaciones:
 La Superintendencia del Medio Ambiente deberá entregar en agosto de cada año a la SEREMI del Medio Ambiente, un informe con el estado de cumplimiento de la meta de reducción por establecimiento, las emisiones registradas para cada contaminante por fuente y un análisis de reducciones a nivel agregado como sector, en base a lo reportado por los establecimientos industriales.
 
 <!-- generado:inicio -->
+## Referenciado por
+
+### Mencionado en
+- [[ppda-concepcion-cap-4-sec-6-1]] — Grandes establecimientos industriales (artículos 47 a 52): definición, caracterización, meta de reducción de MP, plan de reducción, equivalencias y seguimiento anual.
 <!-- generado:fin -->

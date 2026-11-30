@@ -21,3 +21,10 @@ relaciones:
 ## Texto literal
 
 “Ascensor inclinado o funicular”: ascensor que se desplaza sobre rieles guía inclinados. El ascensor inclinado está constituido por una sola cabina cuya tracción se realiza mediante adherencia o arrastre. El funicular está compuesto de dos cabinas unidas entre sí por uno o más cables tractores y donde el movimiento de subida y bajada se realiza por efecto de contrapeso.
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Mencionado en
+- [[tema-instalaciones-servicios-higienicos]] — Entrada para instalaciones domiciliarias y su acreditación en la recepción (5.9.x OGUC), aguas grises, ascensores, telecomunicaciones y dotación de servicios higiénicos por destino. GENERADO.
+<!-- generado:fin -->

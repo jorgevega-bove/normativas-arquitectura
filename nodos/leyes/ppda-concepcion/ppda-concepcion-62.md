@@ -19,4 +19,8 @@ relaciones:
 **Artículo 62:** Desde la entrada en vigencia del presente decreto, se prohíbe en la zona sujeta al Plan, durante todo el año, quemar neumáticos, hojas secas y/o todo tipo de residuos al aire libre, en la vía pública o recintos privados.
 
 <!-- generado:inicio -->
+## Referenciado por
+
+### Mencionado en
+- [[ppda-concepcion-cap-5]] — Control de emisiones por quemas agrícolas, forestales y domiciliarias (artículos 62 a 65): prohibiciones de quema, excepciones y difusión.
 <!-- generado:fin -->

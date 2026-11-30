@@ -61,3 +61,10 @@ PDF oficial: <https://www.minvu.gob.cl/wp-content/uploads/2019/07/FORMULARIO-2-5
 ## Fundamento
 
 [[oguc-5.1.17]], [[def-oguc-modificacion-de-proyecto]], [[def-oguc-reparacion]], [[oguc-5.1.4]], [[oguc-5.1.20]], [[oguc-1.4.3]], [[lguc-130]], [[lguc-126]], [[oguc-5.1.14]], [[lguc-116-bis]], [[ddu-446]].
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Formulario usado por
+- [[tramite-modificacion-proyecto]] — Cómo aprobar cambios a un proyecto con permiso vigente antes de la recepción definitiva (art. 5.1.17 OGUC), o a una obra con DJ de inicio archivada (art. 1.6.8): antecedentes, derechos de 0,75 % proporcional más 1,5 % por superficie nueva, regla del 5 % si cambió la norma (art. 5.1.18) y variaciones menores que se aprueban junto con la recepción (art. 5.2.8). GENERADO, no es texto oficial.
+<!-- generado:fin -->

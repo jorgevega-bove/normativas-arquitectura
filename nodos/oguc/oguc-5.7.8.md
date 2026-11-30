@@ -23,3 +23,10 @@ relaciones:
 En tal caso, el nivel superior de las zarpas deberá quedar a una profundidad mínima de 1 m bajo el nivel de la acera de la calle y su ancho no será superior a la quinta parte de dicha profundidad.
 
 Bajo responsabilidad del profesional competente autor del proyecto estructural se podrá permitir zarpas de fundación que no cumplan con la disposición anterior, situación de la que deberá quedar constancia en el Libro de Obras, a falta de indicación al respecto en el citado proyecto.
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Mencionado en
+- [[oguc-titulo-5-cap-7]] — Capítulo sobre fundaciones (arts. 5.7.1 a 5.7.22).
+<!-- generado:fin -->

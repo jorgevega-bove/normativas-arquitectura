@@ -21,3 +21,10 @@ relaciones:
 ## Texto literal
 
 “Vía de evacuación”: circulación horizontal y vertical de un edificio, que permite la salida fluida de personas en situaciones de emergencia, desde el acceso de cada unidad hasta un espacio exterior libre de riesgo, comunicado a la vía pública.
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Mencionado en
+- [[tema-escaleras-rampas-evacuacion]] — Entrada para vías de evacuación (Cap. 4.2 OGUC): número y ancho de escaleras, huella y contrahuella, distancias máximas, pasillos, rampas, puertas de escape, barandas y reglas por destino. GENERADO.
+<!-- generado:fin -->

@@ -53,3 +53,10 @@ PDF oficial: <https://www.minvu.gob.cl/wp-content/uploads/2019/06/5.2-C.I.P.pdf>
 ## Fundamento
 
 [[oguc-1.4.4]], [[lguc-116]], [[lguc-117]], [[lguc-59]], [[lguc-134]], [[lguc-130]], [[oguc-5.1.15]], [[oguc-2.2.4]], [[ddu-165]].
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Formulario usado por
+- [[tramite-certificado-informaciones-previas]] — Cómo pedir a la DOM el certificado con las normas urbanísticas que rigen un predio: quién puede pedirlo (cualquier interesado), formulario 5.1 con croquis, plazo de 7 días (15 sin catastro), contenido, vigencia mientras no cambien las normas, y reclamo ante la SEREMI si no se ajusta a derecho. Sirve también como certificado de número y de afectación a utilidad pública. GENERADO, no es texto oficial.
+<!-- generado:fin -->

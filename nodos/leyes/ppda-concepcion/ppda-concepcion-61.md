@@ -20,4 +20,8 @@ relaciones:
 **Artículo 61:** Los grupos electrógenos deberán cumplir con los límites señalados en los plazos establecidos en el presente decreto, salvo que una norma de emisión de alcance nacional sea publicada con anterioridad a los plazos señalados en el Artículo 59, en cuyo caso se estará a lo dispuesto en dicha norma.
 
 <!-- generado:inicio -->
+## Referenciado por
+
+### Mencionado en
+- [[ppda-concepcion-cap-4-sec-7]] — Control de emisiones de grupos electrógenos (artículos 59 a 61): límites de emisión, mantenciones y relación con una eventual norma nacional.
 <!-- generado:fin -->

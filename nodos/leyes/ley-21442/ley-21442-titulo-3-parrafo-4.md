@@ -24,4 +24,11 @@ De la aplicación supletoria del reglamento de la ley
 - [[ley-21442-11]] Artículo 11
 
 <!-- generado:inicio -->
+## Referenciado por
+
+### Contiene
+- [[ley-21442-11]] — El reglamento de la ley se aplica de forma supletoria en todo lo que el reglamento de copropiedad del condominio no regule.
+
+### Mencionado en
+- [[ley-21442-titulo-3]] — Reglamento de copropiedad: su objeto, el primer reglamento, la acción de impugnación y la aplicación supletoria del reglamento de la ley.
 <!-- generado:fin -->

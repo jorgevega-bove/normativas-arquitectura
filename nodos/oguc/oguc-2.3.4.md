@@ -25,3 +25,14 @@ relaciones:
 | --- | --- | --- | --- |
 | Vehicular | Vía expresa<br>Vía troncal<br>Vía colectora<br>Vía de servicio<br>Vía local | 50 m<br>30 m<br>20 m<br>15 m<br>11 m | ---<br>20 m<br>15 m<br>15 m<br>11 m |
 | Peatonal | Pasajes de 50 m o más<br>Pasajes de menos de 50 m<br>Pasajes en pendiente elevada | 8 m<br>6 m<br>4 m | 8 m<br>6 m<br>4 m |
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Citado por
+- [[oguc-2.6.17]] — Condominios tipo B deben dejar terreno común para vialidad, áreas verdes y equipamiento como un loteo; en tipos A y B se exige ruta accesible de 1,20 x 2,10 m y los pavimentos se reciben como obras complementarias.
+
+### Mencionado en
+- [[oguc-titulo-2-cap-3]] — Trazados viales urbanos: clasificación y características de las vías (arts. 2.3.1 a 2.3.10).
+- [[tema-subdivision-loteo-urbanizacion]] — Entrada para dividir predios y urbanizar: subdivisión, loteo con urbanización, divisiones afectas, copropiedad en predio afecto, urbanizaciones voluntarias (D.S. 5/2025), cesiones obligatorias y voluntarias del art. 70 LGUC, urbanizador, garantías, recepción de urbanización y subdivisión rural. GENERADO.
+<!-- generado:fin -->

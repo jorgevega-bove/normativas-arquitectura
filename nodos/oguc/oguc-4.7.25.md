@@ -18,3 +18,10 @@ relaciones:
 ## Texto literal
 
 **Artículo 4.7.25.** Ningún teatro, sala de baile o de reunión podrá abrirse al uso público sin la inspección y aprobación previas de la construcción del edificio como de sus instalaciones eléctricas, de calefacción, de higiene y otras, por la Dirección de Obras Municipales.
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Mencionado en
+- [[oguc-titulo-4-cap-7]] — Teatros y otros locales de reuniones (arts. 4.7.1 a 4.7.25).
+<!-- generado:fin -->

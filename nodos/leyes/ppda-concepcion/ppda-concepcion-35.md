@@ -27,4 +27,8 @@ i. Emisiones anuales no encausadas estimadas en una cifra inferior a las señala
 ii. Inexistencia de tecnología capaz de encausar sus emisiones o un análisis de costos de implementación que hagan inviable la continuidad de la empresa, en cuyo caso deberá presentar un programa de compensación del 100% de las emisiones dentro del plazo señalado. El programa de compensación de emisiones deberá ser implementado en un plazo máximo de veinticuatro meses, contado desde la publicación del presente decreto.
 
 <!-- generado:inicio -->
+## Referenciado por
+
+### Mencionado en
+- [[ppda-concepcion-cap-4-sec-5]] — Disposiciones generales para fuentes estacionarias (artículos 33 a 46): acreditación y medición de emisiones, monitoreo continuo, registros, reportes, cambio de combustible y evaluación del cumplimiento.
 <!-- generado:fin -->

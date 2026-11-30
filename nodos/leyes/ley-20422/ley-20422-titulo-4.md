@@ -27,4 +27,14 @@ Medidas para la Igualdad de Oportunidades
 - [[ley-20422-titulo-4-parrafo-4]] Párrafo 4° De las exenciones arancelarias
 
 <!-- generado:inicio -->
+## Referenciado por
+
+### Contiene
+- [[ley-20422-titulo-4-parrafo-1]] — Reúne los artículos 23 a 33 (incluidos 26 bis y 26 ter) sobre medidas de accesibilidad.
+- [[ley-20422-titulo-4-parrafo-2]] — Reúne los artículos 34 a 42 sobre educación e inclusión escolar de personas con discapacidad.
+- [[ley-20422-titulo-4-parrafo-3]] — Reúne los artículos 43 a 47 sobre inclusión laboral y capacitación de personas con discapacidad.
+- [[ley-20422-titulo-4-parrafo-4]] — Reúne los artículos 48 a 54 sobre exenciones arancelarias para personas con discapacidad.
+
+### Mencionado en
+- [[ley-20422]] — Ley de igualdad de oportunidades e inclusión social de personas con discapacidad. Contiene título preliminar, derecho a la igualdad, calificación, prevención, medidas de accesibilidad, registro, acciones especiales y Senadis.
 <!-- generado:fin -->

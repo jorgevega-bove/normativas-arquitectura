@@ -19,4 +19,8 @@ modificaciones: ["Texto vigente desde 2010-01-26 según BCN"]
 Artículo 31 quáter.- Cualquier persona que se considere lesionada en su derecho a acceder a la información ambiental, podrá recurrir ante la autoridad competente, de conformidad con lo señalado en la ley Nº 20.285, sobre Acceso a la Información Pública.
 
 <!-- generado:inicio -->
+## Referenciado por
+
+### Mencionado en
+- [[ley-19300-titulo-2-parrafo-3-bis]] — Párrafo sobre acceso a la información ambiental: derecho de acceso, definición de información ambiental, Sistema Nacional de Información Ambiental y recurso por vulneración.
 <!-- generado:fin -->

@@ -39,3 +39,13 @@ El Patrón Nacional de Instrumentos de Planificación Territorial contendrá los
 Junto con los planos que deban enviarse para su archivo a la División de Desarrollo Urbano del Ministerio de Vivienda y Urbanismo, deberá entregarse una versión de los mismos en formato digital.
 
 La autoridad facultada para promulgar los Instrumentos de Planificación Territorial que hayan sido modificados, podrá aprobar versiones actualizadas de los planos y fijar el texto refundido, coordinado y sistematizado de las ordenanzas, pudiendo introducirles los cambios de forma que sean indispensables siempre que con ello no se altere, en caso alguno, su verdadero sentido y alcance.
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Citado por
+- [[oguc-anexo-ds-57-2023]] — Transitorio D.S. 57/2023: las nuevas exigencias no rigen para planes iniciados antes de su publicación; regula el envío mensual de información de las DOM, y la actualización a 10 años de planes (2 años; 5 si es modificación integral).
+
+### Mencionado en
+- [[oguc-titulo-2-cap-1]] — Planificación urbana y sus instrumentos: planes intercomunales, comunales y seccionales, límite urbano, imagen objetivo, participación, clases de equipamiento, usos de suelo y normas urbanísticas (arts. 2.1.1 a 2.1.43).
+<!-- generado:fin -->

@@ -29,4 +29,9 @@ En relación a las Zonas afectadas por catástrofe de acuerdo al Decreto Supremo
 **Artículo único.-** Prorrógase la vigencia de las disposiciones contenidas en el artículo 116 bis D) del D.F.L. N°458, (V. y U.), de 1975, Ley General de Urbanismo y Construcciones, en relación a las zonas declaradas afectadas por catástrofe por el Decreto Supremo N°918, de 2 de abril de 2014, del Ministerio del Interior y Seguridad Pública, en lo que resultare pertinente, y por un plazo de dos años contados desde la publicación en el Diario Oficial del presente decreto supremo.
 
 <!-- generado:inicio -->
+## Referenciado por
+
+### Mencionado en
+- [[lguc-transitorios]] — Artículos transitorios de la LGUC: 49 disposiciones del DFL 458 original y de leyes y decretos posteriores sobre regularizaciones, antenas, zonas de catástrofe, utilidad pública y aportes al espacio público.
+- [[tema-catastrofe-reconstruccion]] — Entrada para construir, reparar o regularizar en zonas de catástrofe: art. 116 bis D LGUC y Título 7 OGUC (permisos, recepciones y declaraciones juradas simplificadas, rol de la SEREMI). GENERADO.
 <!-- generado:fin -->

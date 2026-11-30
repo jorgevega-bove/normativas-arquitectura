@@ -47,3 +47,10 @@ PDF oficial: <https://www.minvu.gob.cl/wp-content/uploads/2019/07/4.1.2-Solicitu
 ## Fundamento
 
 [[oguc-3.1.3]], [[lguc-63]], [[lguc-130]], [[lguc-126]], [[oguc-1.2.2]], [[oguc-1.4.2]], [[ddu-548]].
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Formulario usado por
+- [[tramite-fusion-predial]] — Cómo unir dos o más predios en uno ante la DOM: solicitud con declaración de dominio y plano firmado por propietario y arquitecto; la DOM aprueba sin más trámite (15 días hábiles según art. 118 LGUC); da 30 % más de constructibilidad y, desde 2.500 m², acceso a conjunto armónico (cuyas obras de vía y espacio público se tramitan con permiso de urbanización del art. 3.1.6); incluye la subdivisión y fusión simultánea. GENERADO, no es texto oficial.
+<!-- generado:fin -->

@@ -19,3 +19,10 @@ relaciones:
 ## Texto literal
 
 **Artículo 2.1.12.** A contar del inicio de la elaboración del anteproyecto de Plan Regulador Comunal, los Municipios deberán solicitar la asesoría técnica tanto de la Secretaría Regional Ministerial de Vivienda y Urbanismo como de la Secretaría Regional Ministerial del Medio Ambiente que correspondan, con el objeto de uniformar criterios respecto de los parámetros técnicos y medioambientales que se deberán contemplar y concordar procedimientos en forma previa al despacho oficial del anteproyecto de Plan Regulador Comunal hacia tales instancias para requerir su pronunciamiento.
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Mencionado en
+- [[oguc-titulo-2-cap-1]] — Planificación urbana y sus instrumentos: planes intercomunales, comunales y seccionales, límite urbano, imagen objetivo, participación, clases de equipamiento, usos de suelo y normas urbanísticas (arts. 2.1.1 a 2.1.43).
+<!-- generado:fin -->

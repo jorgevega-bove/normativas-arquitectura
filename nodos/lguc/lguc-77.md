@@ -22,4 +22,11 @@ relaciones:
 En el decreto respectivo podrán contemplarse los incentivos señalados en el Art. 74º, en lo que sea procedente.
 
 <!-- generado:inicio -->
+## Referenciado por
+
+### Citado por
+- [[oguc-2.1.41]] — Procedimiento para que un municipio con PRC declare Zonas de Construcción Obligatoria: plano catastral 1:1.000 y memoria, propuesta al Minvu con consulta (60 días), decreto supremo y publicación en el Diario Oficial.
+
+### Mencionado en
+- [[lguc-titulo-2-cap-6-parrafo-2]] — Zonas de construcción obligatoria: artículos 76 a 78.
 <!-- generado:fin -->

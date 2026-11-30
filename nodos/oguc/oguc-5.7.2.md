@@ -18,3 +18,10 @@ relaciones:
 ## Texto literal
 
 **Artículo 5.7.2.** Los cimientos tendrán la superficie necesaria para que la presión máxima sobre el terreno no exceda del valor admisible, según la norma oficial correspondiente y, a falta de ésta, de acuerdo con la calidad del terreno.
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Mencionado en
+- [[oguc-titulo-5-cap-7]] — Capítulo sobre fundaciones (arts. 5.7.1 a 5.7.22).
+<!-- generado:fin -->

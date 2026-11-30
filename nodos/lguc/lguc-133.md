@@ -32,4 +32,14 @@ Verificado el pago en este último caso, se extenderá un certificado final, tr�
 A las ampliaciones de viviendas a que se refiere el inciso primero del artículo 166, que cumplan con los requisitos establecidos en dicha norma, les serán aplicables las disposiciones anteriores. En tales casos, la multa establecida en el inciso segundo del presente artículo podrá condonarse.
 
 <!-- generado:inicio -->
+## Referenciado por
+
+### Es fundamento de
+- [[tramite-regularizacion-edificacion-anterior-1959]] — Cómo regularizar ante la DOM un edificio de cualquier uso construido antes del 31-07-1959: permiso de obra menor simplificado que solo exige uso de suelo, riesgo, protección y utilidad pública del plan regulador, más normas técnicas de habitabilidad, seguridad, estabilidad e instalaciones; prueba de antigüedad; plazo de obra menor; derechos con rebaja del 50 % según la LGUC. Incluye otras vías de regularización vigentes. GENERADO, no es texto oficial.
+- [[tramite-regularizacion-vivienda-ley-20898]] — Cómo regularizar con la Ley del Mono una vivienda existente al 04-02-2016 sin recepción definitiva: modalidad 1 (hasta 90 m² y avalúo 1.000 UF, con rebajas o exención de derechos) y modalidad 2 (hasta 140 m² y 2.000 UF); un solo certificado de la DOM vale como permiso y recepción; solicitudes hasta el 31-12-2027. GENERADO, no es texto oficial.
+
+### Mencionado en
+- [[lguc-titulo-3-cap-2-parrafo-3]] — Derechos municipales y garantías: artículos 126 a 133.
+- [[tema-ley-del-mono-regularizaciones]] — Entrada para regularizar construcciones: Ley 20.898 (viviendas, microempresas y equipamiento social, plazo 31-12-2027), obras anteriores a 1959, recargo del art. 133 LGUC y leyes vencidas. GENERADO.
+- [[tema-permisos-recepcion]] — Qué requiere permiso, tipos de permiso, CIP, anteproyecto, acta de observaciones, derechos, modificación de proyecto (5.1.17, 5.1.18, D.S. 68), caducidad y recepción definitiva. GENERADO, no es texto oficial.
 <!-- generado:fin -->

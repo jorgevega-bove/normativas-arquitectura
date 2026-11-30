@@ -21,4 +21,8 @@ relaciones:
 Programas de Compensación de Emisiones (PCE) aprobados.
 
 <!-- generado:inicio -->
+## Referenciado por
+
+### Mencionado en
+- [[ppda-concepcion-cap-4-sec-6-2]] — Compensación de emisiones (artículos 53 a 58): obligación para proyectos del SEIA, programa de compensación, caso inmobiliario, publicación y fiscalización.
 <!-- generado:fin -->

@@ -18,3 +18,10 @@ relaciones:
 ## Texto literal
 
 **Artículo 4.7.10.** Los locales destinados a talleres y habitaciones de cuidadores deberán contar con accesos independientes a los de los espectadores.
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Mencionado en
+- [[oguc-titulo-4-cap-7]] — Teatros y otros locales de reuniones (arts. 4.7.1 a 4.7.25).
+<!-- generado:fin -->

@@ -28,4 +28,13 @@ c) La forma en que la municipalidad reembolsará dichos aportes.
 Las devoluciones se entregarán a la persona que se designe en el respectivo convenio, deberán ser en dinero o pagarés reajustables y equivaldrán al valor inicial reajustado.
 
 <!-- generado:inicio -->
+## Referenciado por
+
+### Citado por
+- [[ley-20958-1]] — Modifica la LGUC: planos de detalle (art. 28 ter) y Título V (arts. 168-186) con mitigaciones viales (informe IMIV, plazo de 60 días), aportes al espacio público en dinero u obras, planes de inversión y aportes reembolsables.
+- [[oguc-2.2.5-bis-b]] — La obligación de ceder por densificación puede cumplirse con aporte en dinero equivalente al avalúo fiscal del terreno a ceder, o con estudios, proyectos, obras y medidas por igual valor (aportes reembolsables posibles).
+
+### Mencionado en
+- [[lguc-titulo-5-cap-5]] — Aportes urbanos reembolsables: artículos 185 y 186.
+- [[tema-aportes-espacio-publico-imiv]] — Aporte al espacio público por densificación (densidad × 11 / 2.000, tope 44%, pago antes de la recepción), IMIV y planes de inversiones (Ley 20.958). GENERADO, no es texto oficial.
 <!-- generado:fin -->

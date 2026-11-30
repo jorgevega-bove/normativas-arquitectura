@@ -38,3 +38,10 @@ Las tres sombras se dibujan con trama diagonal y siguen fielmente las orientacio
 - "PROYECCIÓN SOMBRA SUR" hacia abajo, más allá de la calle.
 
 Qué ilustra: numeral 3, letra a). Regla general del art. 2.6.13 OGUC (numeral 4): las sombras se proyectan siempre respetando cada orientación geográfica (sur, oriente y poniente), también en edificios de planta ortogonal.
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Mencionado en
+- [[ddu-497]] — Circular DDU 497
+<!-- generado:fin -->

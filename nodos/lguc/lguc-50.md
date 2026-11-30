@@ -20,4 +20,12 @@ relaciones:
 **Artículo 50º.-** En casos especiales de proyectos de los Servicios Regionales o Metropolitano de Vivienda y Urbanización, éstos podrán proponer al Ministerio de la Vivienda y Urbanismo a través de la respectiva Secretaría Regional, las modificaciones a los Planes Reguladores que estimen necesario. El Ministerio aprobará dichas modificaciones previo informe de la Municipalidad respectiva, la que deberá evacuarlo en el plazo de 30 días. Vencido este plazo, el Ministerio podrá resolver, aunque no se haya emitido dicho informe.
 
 <!-- generado:inicio -->
+## Referenciado por
+
+### Citado por
+- [[lguc-116-bis-d]] — Zonas afectadas por catástrofe: la OGUC puede fijar procedimientos simplificados de permiso y recepción; la SEREMI puede otorgarlos si la DOM no responde u obra a más de 30 km; vigencia de 2 años.
+- [[oguc-6.1.12]] — Define como proyectos Serviu del art. 50 LGUC los dirigidos a la marginalidad habitacional, y su procedimiento para modificar planes reguladores: solicitud a la Seremi, consulta al municipio (30 días), decreto supremo del Minvu y Diario Oficial.
+
+### Mencionado en
+- [[lguc-titulo-2-cap-2-parrafo-4]] — Planificación urbana comunal: artículos 41 a 51, incluidos 43 bis y 43 ter.
 <!-- generado:fin -->

@@ -25,4 +25,8 @@ Dicho traspaso no podrá significar, en caso alguno, disminución de remuneracio
 El pago de los beneficios indemnizatorios al personal traspasado se entenderá postergado, por causa que otorgue derecho a percibirlo, hasta el cese de servicios en el Servicio Nacional de la Discapacidad creado por la presente ley. En tal caso, la indemnización respectiva se determinará computando tanto el tiempo servido al Servicio a que se refiere la ley N° 19.284 como en el Servicio que crea la presente ley, según la remuneración que estuviere percibiendo a la fecha del término del contrato.
 
 <!-- generado:inicio -->
+## Referenciado por
+
+### Mencionado en
+- [[ley-20422-transitorios]] — Reúne los artículos transitorios 1 a 6: plazos de accesibilidad, reforma al Código del Trabajo, sucesión de Fonadis y del Registro, y plazos de reglamentos.
 <!-- generado:fin -->

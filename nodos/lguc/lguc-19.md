@@ -55,4 +55,11 @@ En caso de que el inmueble de que se trata comparta un mismo permiso de edificac
 10. En los contratos que se perfeccionen a partir de la publicación de esta ley no será impedimento para demandar colectivamente el que se haya pactado compromiso de arbitraje, el cual quedará sin efecto por el solo hecho de la presentación de la demanda colectiva.
 
 <!-- generado:inicio -->
+## Referenciado por
+
+### Citado por
+- [[oguc-5.8.1]] — El propietario amenazado por maquinarias, grúas o andamios de una obra vecina puede pedir inspección a la DOM, que atiende según el art. 5.1.22; los daños se rigen por los arts. 18 y 19 de la LGUC.
+
+### Mencionado en
+- [[lguc-titulo-1-cap-3]] — Profesionales: artículos 16 a 19 de la LGUC.
 <!-- generado:fin -->

@@ -25,4 +25,12 @@ DERECHOS Y OBLIGACIONES DE LOS COPROPIETARIOS
 - [[ley-21442-titulo-2-parrafo-2]] Párrafo 2° De las obligaciones de los copropietarios
 
 <!-- generado:inicio -->
+## Referenciado por
+
+### Contiene
+- [[ley-21442-titulo-2-parrafo-1]] — Derechos de los copropietarios (artículos 3° y 4°).
+- [[ley-21442-titulo-2-parrafo-2]] — Obligaciones de los copropietarios (artículos 5° a 7°).
+
+### Mencionado en
+- [[ley-21442-articulo-primero]] — Aprueba la ley sobre copropiedad inmobiliaria, en catorce títulos (régimen, derechos, reglamento, administración, bienes, gastos, seguridad, conflictos, constitución, exigencias urbanas y otros), título final y transitorias.
 <!-- generado:fin -->

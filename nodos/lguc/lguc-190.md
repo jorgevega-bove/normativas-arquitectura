@@ -23,4 +23,15 @@ relaciones:
 Con todo, siempre que el último día de un plazo contemplado en esta ley sea inhábil se entenderá prorrogado al primer día hábil siguiente.
 
 <!-- generado:inicio -->
+## Referenciado por
+
+### Citado por
+- [[ley-20958-1]] — Modifica la LGUC: planos de detalle (art. 28 ter) y Título V (arts. 168-186) con mitigaciones viales (informe IMIV, plazo de 60 días), aportes al espacio público en dinero u obras, planes de inversión y aportes reembolsables.
+
+### Interpretado por
+- [[ddu-325]] — Circular DDU 325
+
+### Mencionado en
+- [[lguc-titulo-final]] — Título final de la LGUC: artículos 187 a 191.
+- [[tema-plazos-silencio-administrativo]] — Plazos de la DOM (25 días hábiles, art. 118 LGUC), silencio negativo, acta de observaciones, vigencias, reclamo ante la SEREMI y cómputo de días. GENERADO, no es texto oficial.
 <!-- generado:fin -->

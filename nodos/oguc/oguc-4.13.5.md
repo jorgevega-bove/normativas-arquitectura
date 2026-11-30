@@ -18,3 +18,10 @@ relaciones:
 ## Texto literal
 
 **Artículo 4.13.5.** Las características operacionales de los terminales de servicios de locomoción colectiva urbana y de los servicios de transporte público de pasajeros que hacen uso de ellos, serán definidas por el Ministerio de Transportes y Telecomunicaciones.
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Mencionado en
+- [[oguc-titulo-4-cap-13]] — Terminales de locomoción colectiva urbana: terminales de vehículos y depósitos, terminales externos y estaciones de intercambio modal (arts. 4.13.1 a 4.13.12).
+<!-- generado:fin -->

@@ -27,3 +27,11 @@ relaciones:
 2. Que la construcción no consulte apoyos intermedios en el espacio público, salvo que para dichos apoyos se cuente con una concesión de la Municipalidad.
 
 3. Que no se exceda el máximo del espacio público que el Plan Regulador Comunal o Plan Seccional permite cubrir. En ausencia de éstos, el ancho de la conexión no podrá sobrepasar el 50% de la distancia entre las líneas oficiales de ambos predios.
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Mencionado en
+- [[oguc-titulo-2-cap-7]] — Salientes y decoraciones de la edificación sobre la línea de edificación y espacios públicos (arts. 2.7.1 a 2.7.11).
+- [[tema-cierros-obras-exteriores]] — Cierros, piscinas, pérgolas, quinchos, elementos en azotea, cuerpos salientes, ochavos, antenas y publicidad: si requieren permiso y qué normas cumplen. GENERADO, no es texto oficial.
+<!-- generado:fin -->

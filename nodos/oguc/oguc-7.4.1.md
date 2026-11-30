@@ -30,3 +30,12 @@ Adicionalmente, para los casos de la letra a), deberá acompañarse a la solicit
 La Secretaría Regional Ministerial de Vivienda y Urbanismo, previo al otorgamiento del permiso o recepción definitiva según corresponda, deberá consultar la opinión de la Dirección de Obras Municipales respectiva, la cual deberá remitir su informe dentro del plazo de cinco días hábiles contados desde la recepción de la solicitud. Cumplido el plazo antes referido, en caso de no haberse recibido el señalado informe, la Secretaría Regional Ministerial de Vivienda y Urbanismo resolverá la solicitud prescindiendo del mismo, con el mérito de los antecedentes presentados por el solicitante.
 
 Cumplido lo anterior, las Secretarías Regionales Ministeriales de Vivienda y Urbanismo deberán pronunciarse sobre las solicitudes de permiso o recepción definitiva de obras a que se refiere este artículo, dentro del plazo establecido en el artículo 118 de la Ley General de Urbanismo y Construcciones, y los concederán, si los antecedentes acompañados cumplen con las normas especiales dispuestas en este Título, previo pago de los derechos que procedan conforme al artículo 130 de la Ley General de Urbanismo y Construcciones.
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Mencionado en
+- [[oguc-titulo-7-cap-4]] — Permisos y recepciones de obras otorgados por las SEREMI de Vivienda en zonas de catástrofe (arts. 7.4.1 y 7.4.2).
+- [[tema-catastrofe-reconstruccion]] — Entrada para construir, reparar o regularizar en zonas de catástrofe: art. 116 bis D LGUC y Título 7 OGUC (permisos, recepciones y declaraciones juradas simplificadas, rol de la SEREMI). GENERADO.
+- [[tema-plazos-silencio-administrativo]] — Plazos de la DOM (25 días hábiles, art. 118 LGUC), silencio negativo, acta de observaciones, vigencias, reclamo ante la SEREMI y cómputo de días. GENERADO, no es texto oficial.
+<!-- generado:fin -->

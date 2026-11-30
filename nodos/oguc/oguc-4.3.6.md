@@ -28,3 +28,11 @@ En edificios con muro cortina, de existir separación entre dicho muro y los ent
 Los edificios de 10 o más pisos con muro cortina, además, deberán contar en todos los pisos con dinteles de una altura igual o mayor al 10% de la altura de dicho piso, y en el segundo piso y superiores, con antepechos de una altura de 0,90 m, la que podrá ser menor siempre que como mínimo equivalga al 20% de la altura de cada piso. Estos elementos deberán asegurar, como mínimo, la resistencia al fuego correspondiente a la clase F-60.
 
 Se exceptúan de lo indicado en el inciso anterior los edificios que cuenten con un sistema automático de extinción de incendio avalado por un Estudio de Seguridad, y que en dicho estudio justifiquen un rango de seguridad igual o mayor que el dispuesto en el inciso anterior.
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Mencionado en
+- [[oguc-titulo-4-cap-3]] — Seguridad contra incendio: resistencia al fuego, clasificación de edificios, compartimentación, extintores, redes, detección y alarma (arts. 4.3.1 a 4.3.29).
+- [[tema-seguridad-incendio]] — Entrada para seguridad contra incendio (Cap. 4.3 OGUC): tipos a–d y resistencia F, muros cortafuego, zona vertical de seguridad, detección, alumbrado, redes, compartimentación y Bomberos. GENERADO.
+<!-- generado:fin -->

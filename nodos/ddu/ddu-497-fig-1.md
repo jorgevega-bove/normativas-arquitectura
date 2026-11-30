@@ -31,3 +31,10 @@ Arriba hay dos cotas horizontales rotuladas igual, "DISTANCIAMIENTO MÍNIMO h 1/
 - la inferior mide desde el deslinde hasta el borde exterior de los balcones.
 
 Qué ilustra: numeral 2. Los balcones y terrazas no son retranqueos sino parte de la fachada; el distanciamiento de 1/6, 1/5 o 1/4 de la altura (inciso tercero del art. 2.6.12 OGUC) se mide entre el deslinde y el punto más cercano de la edificación, es decir, hasta el borde de los balcones o terrazas.
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Mencionado en
+- [[ddu-497]] — Circular DDU 497
+<!-- generado:fin -->

@@ -46,3 +46,21 @@ b) Simultáneamente se materialice una parte del área verde no menor a 10 veces
 <!-- pág. 133 -->
 
 En caso de edificaciones que ocupen íntegramente el porcentaje señalado, la superficie de área verde faltante para completar el requisito indicado en la letra b) se cumplirá en otra área verde o parque existente en la comuna, según disponga la Municipalidad.
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Citado por
+- [[oguc-1.6.3]] — Casos en que basta una declaración jurada de inicio de obras previo pago de derechos: obras menores listadas en 5.1.4, 5.1.6 y 7.2.3, edificaciones complementarias al área verde y piscinas privadas a 1,5 m o menos del deslinde.
+- [[oguc-2.1.24]] — Los IPT definen los usos de suelo de cada zona entre seis tipos: residencial, equipamiento, actividades productivas, infraestructura, espacio público y área verde. Salas cuna y jardines infantiles siempre admitidos; regula antenas y paneles solares.
+- [[oguc-5.1.2]] — Lista las obras que no requieren permiso: no estructurales interiores o de fachada, cierros, mantención, piscinas a más de 1,5 m del deslinde, antenas, paneles solares, jardinería; algunas exigen archivar expediente.
+- [[oguc-5.1.4]] — Antecedentes y trámite para obra menor (15 días), ampliación de vivienda social, regularización anterior a 1959, alteración, reparación, reconstrucción, cambio de destino, demolición e instalaciones de residuos; algunas con declaración jurada.
+
+### Es fundamento de
+- [[form-5.1.2.1.2]] — Declaración jurada de inicio para edificaciones complementarias al área verde (sombreaderos, pérgolas, servicios higiénicos, pañoles), con cumplimiento de normas urbanísticas y cálculo de derechos. GENERADO, no es texto oficial.
+- [[form-5.1.2.3.2]] — Declaración jurada de término de ejecución de edificaciones complementarias al área verde, con nómina de profesionales, modificaciones menores y antecedentes. GENERADO, no es texto oficial.
+
+### Mencionado en
+- [[oguc-titulo-2-cap-1]] — Planificación urbana y sus instrumentos: planes intercomunales, comunales y seccionales, límite urbano, imagen objetivo, participación, clases de equipamiento, usos de suelo y normas urbanísticas (arts. 2.1.1 a 2.1.43).
+- [[tema-cambio-destino-usos-suelo]] — Tipos de uso de suelo, clases y escalas de equipamiento, actividades en una vivienda, usos congelados, patentes y autorización de cambio de destino. GENERADO, no es texto oficial.
+<!-- generado:fin -->

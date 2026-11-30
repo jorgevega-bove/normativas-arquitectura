@@ -25,4 +25,8 @@ El programa contemplará un recambio de al menos 20.000 equipos que, combustione
 Para el cumplimiento de las metas señaladas en el Plan respecto de los recambios de calefactores comprometidos, se considerarán aquellos efectuados a partir del 1 de marzo de 2017.
 
 <!-- generado:inicio -->
+## Referenciado por
+
+### Mencionado en
+- [[ppda-concepcion-cap-3-sec-2]] — Regula el uso y la calidad de los artefactos de calefacción (artículos 12 a 21).
 <!-- generado:fin -->

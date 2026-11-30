@@ -138,3 +138,34 @@ e) Los servicios higiénicos destinados a personas con discapacidad deberán se�
 9. Cuando se requieran ascensores, conforme al artículo 4.1.11. de este mismo Capítulo, uno de ellos deberá contar con las medidas mínimas de cabina establecidas en la letra c) del numeral 1 de ese mismo artículo.
 
 Los edificios a los que se refiere este artículo, no contarán con la obligación de contemplar la huella podotáctil regulada en el artículo 2.2.8. de esta Ordenanza.
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Citado por
+- [[oguc-2.2.8]] — Accesibilidad en espacios públicos nuevos o remodelados: ruta accesible (vereda mín. 1,20 m; parques 2,00 m), rampas (12% hasta 1,5 m), huella podotáctil, mobiliario, baños en parques de 2 ha o más y 1% de estacionamientos accesibles.
+- [[oguc-2.4.2]] — Estacionamientos fuera del predio: hasta 300 m (vivienda) o 600 m (otros usos) con título acreditado; medidas mínimas 2,5 x 5 m; cuota de estacionamientos para discapacitados según tabla (1 a 1%); dobles hasta 30%.
+- [[oguc-2.6.17]] — Condominios tipo B deben dejar terreno común para vialidad, áreas verdes y equipamiento como un loteo; en tipos A y B se exige ruta accesible de 1,20 x 2,10 m y los pavimentos se reciben como obras complementarias.
+- [[oguc-4.1.11]] — Ascensor obligatorio desde 6 pisos en vivienda y 5 en otros usos (2 en hospitales y larga estadía); exige estudio de ascensores y fija cabina mínima 1,40 x 1,10 m, puertas de 0,90 m, caja, sala de máquinas, pozo, sensor sísmico y montacargas.
+- [[oguc-4.2.20]] — Las rampas de evacuación se dimensionan como pasillos y tienen pendiente máxima de 12%, sin perjuicio de las condiciones de accesibilidad del artículo 4.1.7.
+- [[oguc-4.4.1]] — Edificios con asistencia hospitalaria cumplen además el Código Sanitario. Establecimientos de salud: un baño para discapacidad por piso o área con servicios, y uno por cada 50 pacientes hospedados, en áreas de atención de público.
+- [[oguc-4.5.1]] — Locales escolares y hogares estudiantiles cumplen la LGUC, la OGUC y este capítulo, que prima sobre las normas generales, y el art. 4.1.7 con ruta accesible. La subvención escolar la verifica el Mineduc.
+- [[oguc-4.5.8]] — Servicios higiénicos en locales escolares y hogares estudiantiles: separados para alumnos y personal, con baño para discapacitados, y dotación de artefactos por nivel y número de alumnos; excepción rural sin agua potable (letrinas).
+- [[oguc-4.7.21]] — Servicios higiénicos de teatros y locales de reunión por piso y según capacidad (inodoro cada 125 y urinario cada 70 hasta 1.000 personas), lavamanos y un baño de discapacidad más uno cada 200 personas.
+- [[oguc-4.8.2]] — Instalaciones deportivas por carga de ocupación: vecinal (hasta 1.000), comunal (1.000-5.000) y regional o nacional (sobre 5.000); ubicación según IPT; camarines accesibles, primeros auxilios sobre 100 espectadores, graderías 0,75 x 0,50 m.
+- [[oguc-4.9.14]] — Hoteles de más de 25 habitaciones o 50 camas deben tener al menos una habitación con baño accesible para silla de ruedas, con botón de emergencia, ruta accesible y acceso a piscinas y camarines.
+- [[oguc-5.1.6]] — Documentos para el permiso de obra nueva: solicitud, CIP, planos, cuadro de superficies, cálculo estructural, especificaciones, topografía e informes de revisores; regla simplificada para proyectos menores.
+- [[oguc-6.4.2]] — Viviendas Minvu para personas con discapacidad: accesibles hasta la puerta y, si usan silla de ruedas, con giro de 1,50 m, puertas de 0,80 m, pasillos de 0,90 m, baño, cocina y comandos con medidas específicas.
+- [[oguc-anexo-ds-50-2016]] — Transitorio del D.S. 50/2016: edificios existentes de uso público o que presten servicio a la comunidad deben adecuar su accesibilidad (art. 4.1.7) en 3 años; permiso a la DOM 180 días antes del vencimiento.
+- [[oguc-anexo-ds-201-1999]] — D.S. 201/1999: hasta el 31-12-2003 los edificios existentes de concurrencia de público (salud, educación) debían cumplir el art. 4.1.7 (accesibilidad); permiso antes del 31-12-2002; multas de 10 y 20 UTM.
+
+### Es fundamento de
+- [[doc-plano-memoria-accesibilidad]] — Plano que grafica la ruta accesible, rampas y recintos, y memoria del arquitecto que demuestra el cumplimiento de accesibilidad universal; para los edificios del art. 4.1.7 OGUC. GENERADO, no es texto oficial.
+
+### Mencionado en
+- [[oguc-titulo-4-cap-1]] — Condiciones de habitabilidad: requisitos de diseño, accesibilidad, iluminación, ventilación y dimensiones de las edificaciones (arts. 4.1.1 a 4.1.17).
+- [[tema-accesibilidad-universal]] — Entrada para accesibilidad universal: art. 4.1.7 OGUC (ruta accesible, rampas, puertas, ascensores, baño accesible), espacio público (2.2.8), Ley 20.422 y plazos para edificios existentes. GENERADO.
+- [[tema-carga-ocupacion]] — Entrada para la carga de ocupación: tabla de m² por persona (art. 4.2.4 OGUC) y umbrales que gatillan exigencias de evacuación, incendio, plazos de la DOM, escalas de equipamiento y Bomberos. GENERADO.
+- [[tema-escaleras-rampas-evacuacion]] — Entrada para vías de evacuación (Cap. 4.2 OGUC): número y ancho de escaleras, huella y contrahuella, distancias máximas, pasillos, rampas, puertas de escape, barandas y reglas por destino. GENERADO.
+- [[tema-instalaciones-servicios-higienicos]] — Entrada para instalaciones domiciliarias y su acreditación en la recepción (5.9.x OGUC), aguas grises, ascensores, telecomunicaciones y dotación de servicios higiénicos por destino. GENERADO.
+<!-- generado:fin -->

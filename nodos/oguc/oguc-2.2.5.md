@@ -70,3 +70,25 @@ Las superficies a ceder para áreas verdes podrán disponerse de dos formas:
 2. En sentido transversal con respecto al espacio público siempre que, cuando el área verde tenga sólo un frente hacia la vía pública, se cumpla la proporción entre frente y fondo que establezca el respectivo Plan Regulador Comunal o Seccional. A falta de norma expresa sobre la materia la proporción será determinada por el arquitecto del proyecto.
 
 De las cesiones gratuitas y obligatorias de los proyectos que generen crecimiento urbano por densificación.
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Citado por
+- [[oguc-2.1.42]] — Los decretos supremos de Zonas de Remodelación y de Construcción Obligatoria pueden fijar cesiones menores a las de los arts. 2.2.5 y 6.2.1.
+- [[oguc-2.2.4]] — El propietario debe urbanizar y ceder en loteos, en copropiedad con predio afecto a utilidad pública (máx. 44% del predio) y en divisiones afectas (máx. 30%). Puede urbanizar y ceder más, con aprobación municipal y un solo permiso.
+- [[oguc-2.2.5-bis]] — Cesiones por densificación: % = (densidad de ocupación x 11)/2.000 hasta 8.000 personas/ha y 44% sobre ese valor; solo cuenta el incremento de carga de ocupación; el equipamiento no menor a 200 m2; se perfecciona en la recepción.
+- [[oguc-3.1.4]] — Antecedentes para aprobar anteproyectos de loteo ante la DOM: solicitud con declaración jurada, avalúo, CIP, planos (1:1.000; lotes, vías, cesiones, accesibilidad), cuadro de superficies y autorización municipal de cesiones voluntarias.
+- [[oguc-6.2.1]] — Los proyectos del título 6 cumplen las cesiones del art. 2.2.5, salvo predios con una vivienda que se densifican con otra y viviendas en Zonas de Remodelación o de Construcción Obligatoria.
+- [[oguc-6.2.2]] — En conjuntos de viviendas sociales, progresivas e infraestructura sanitaria se construye el equipamiento comunitario mínimo del MINVU en los terrenos cedidos, salvo densificaciones de una vivienda más y zonas de remodelación.
+
+### Es fundamento de
+- [[doc-plano-loteo]] — Plano del loteo o de la división afecta a escala no menor de 1:1.000 con curvas de nivel, lotes, trazados y perfiles de vías nuevas, accesibilidad, cesiones, riesgos y cuadro de superficies con porcentajes de cesiones obligatorias y voluntarias (art. 3.1.4 N° 5 OGUC); al recibir las obras se entrega el plano definitivo. GENERADO, no es texto oficial.
+- [[form-3.1.0.1]] — Formulario único nacional para pedir a la DOM la aprobación del anteproyecto de loteo (art. 3.1.4 OGUC); trae datos del predio y afectaciones, lotes resultantes, cuadro de cesiones obligatorias y voluntarias, trámites previos, consignación sobre el 2 % del avalúo fiscal y lista de antecedentes. GENERADO, no es texto oficial.
+- [[form-3.1.1.1]] — Formulario único nacional para pedir el permiso de loteo y de ejecución de obras de urbanización (art. 3.1.5 OGUC); trae profesionales (arquitecto, constructor, ITO, revisor), cesiones, proyectos de urbanización con sus responsables, cálculo de derechos (2 % del avalúo fiscal, menos 30 % con revisor independiente) y lista de antecedentes. GENERADO, no es texto oficial.
+- [[tramite-loteo]] — Cómo aprobar ante la DOM la división de un terreno con apertura de calles: anteproyecto opcional (art. 3.1.4), permiso de loteo y urbanización (art. 3.1.5), cesiones obligatorias del art. 70 LGUC y 2.2.5 OGUC más cesiones voluntarias con autorización municipal (D.S. 5/2025), verificación de la DOM con acta de observaciones y 60 días para subsanar, derechos del 2 % del avalúo fiscal, prohibición de vender lotes antes de recibir o garantizar la urbanización; variantes con construcción simultánea y loteo D.F.L. 2. GENERADO, no es texto oficial.
+
+### Mencionado en
+- [[oguc-titulo-2-cap-2]] — Normas de urbanización, estándares de obras fuera del terreno propio, cesiones y aportes al espacio público (incluido su cumplimiento alternativo y pago en dinero) (arts. 2.2.1 a 2.2.10).
+- [[tema-subdivision-loteo-urbanizacion]] — Entrada para dividir predios y urbanizar: subdivisión, loteo con urbanización, divisiones afectas, copropiedad en predio afecto, urbanizaciones voluntarias (D.S. 5/2025), cesiones obligatorias y voluntarias del art. 70 LGUC, urbanizador, garantías, recepción de urbanización y subdivisión rural. GENERADO.
+<!-- generado:fin -->

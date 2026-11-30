@@ -24,4 +24,11 @@ De la naturaleza jurídica y clasificación de los condominios
 - [[ley-21442-1]] Artículo 1°
 
 <!-- generado:inicio -->
+## Referenciado por
+
+### Contiene
+- [[ley-21442-1]] — Define el régimen de copropiedad inmobiliaria: bienes exclusivos y comunes, emplazamiento urbano (rural excepcional), condominios tipo A (unidades en terreno común) y tipo B (sitios urbanizados) y sectores con administración separada.
+
+### Mencionado en
+- [[ley-21442-titulo-1]] — Régimen de copropiedad inmobiliaria: naturaleza jurídica y clasificación de los condominios, y definiciones.
 <!-- generado:fin -->

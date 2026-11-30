@@ -31,4 +31,18 @@ De los Monumentos Históricos
 - [[ley-17288-16]] Artículo 16
 
 <!-- generado:inicio -->
+## Referenciado por
+
+### Contiene
+- [[ley-17288-9]] — Son Monumentos Históricos los lugares, ruinas, construcciones y objetos fiscales, municipales o particulares declarados por decreto supremo, a solicitud y previo acuerdo del Consejo, por su interés histórico, artístico o antigüedad.
+- [[ley-17288-10]] — Cualquier autoridad o persona puede denunciar por escrito ante el Consejo un bien mueble o inmueble que pueda ser Monumento Histórico, aportando antecedentes.
+- [[ley-17288-11]] — Todo trabajo de conservación, reparación o restauración de un Monumento Histórico requiere autorización previa del Consejo de Monumentos Nacionales; tampoco se pueden remover sus objetos sin autorización.
+- [[ley-17288-12]] — El dueño de un Monumento Histórico debe conservarlo y no puede destruirlo, transformarlo, repararlo ni construir en sus alrededores sin autorización del Consejo; igual para sitios eriazos. Multa de 5 a 200 UTM y paralización de obras.
+- [[ley-17288-13]] — Nadie, chileno o extranjero, puede hacer excavaciones científicas en el país sin autorización previa del Consejo, conforme al Reglamento, que fija las normas y el destino de lo hallado.
+- [[ley-17288-14]] — La exportación de bienes muebles que sean Monumentos Históricos se sujeta al artículo 43 de la ley 16.441, con informe favorable previo del Consejo.
+- [[ley-17288-15]] — En la venta o remate de un Monumento Histórico particular el Estado tiene preferencia, previa tasación de peritos. Las casas de martillo deben avisar al Consejo con 30 días de anticipación subastas de posibles monumentos.
+- [[ley-17288-16]] — El Consejo puede pedir a los organismos competentes la expropiación de Monumentos Históricos particulares que convenga conservar en poder del Estado.
+
+### Mencionado en
+- [[ley-17288]] — Ley de Monumentos Nacionales. Cubre monumentos históricos, públicos, arqueológicos y paleontológicos, conservación de caracteres ambientales (zonas típicas), santuarios de la naturaleza, registro y recursos; deroga el DL 651 de 1925.
 <!-- generado:fin -->

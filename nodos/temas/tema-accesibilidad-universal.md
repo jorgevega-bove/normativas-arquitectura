@@ -91,3 +91,18 @@ No transcritas (materia según índice):
 - **Dos regímenes para existentes:** [[oguc-transitorio-1]] (exigencias mínimas para edificios anteriores a 1994 y colectivas de vivienda 1994–2010) y [[oguc-anexo-ds-50-2016]] (resto de edificios existentes de uso público) tienen alcances distintos; verificar cuál aplica.
 - **Circulares antiguas:** las DDU 115 y 137 interpretan el D.S. 201/98 y el D.S. 32/02, anteriores al D.S. 50 de 2016; contrastar con [[oguc-4.1.7]] vigente.
 - **Normas técnicas:** el 4.1.7 cita NCh (p. ej. símbolo SIA, NCh 3180) que están fuera del grafo.
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Mencionado en
+- [[tema-cambio-destino-usos-suelo]] — Tipos de uso de suelo, clases y escalas de equipamiento, actividades en una vivienda, usos congelados, patentes y autorización de cambio de destino. GENERADO, no es texto oficial.
+- [[tema-carga-ocupacion]] — Entrada para la carga de ocupación: tabla de m² por persona (art. 4.2.4 OGUC) y umbrales que gatillan exigencias de evacuación, incendio, plazos de la DOM, escalas de equipamiento y Bomberos. GENERADO.
+- [[tema-copropiedad]] — Entrada para acoger un edificio o conjunto a copropiedad (Ley 21.442, D.S. 7/2025): certificado DOM, planos, exigencias urbanas, estacionamientos, cambio de destino y densificación predial. GENERADO.
+- [[tema-escaleras-rampas-evacuacion]] — Entrada para vías de evacuación (Cap. 4.2 OGUC): número y ancho de escaleras, huella y contrahuella, distancias máximas, pasillos, rampas, puertas de escape, barandas y reglas por destino. GENERADO.
+- [[tema-estacionamientos]] — Entrada para estacionamientos: dotación del plan regulador, rebajas, otro predio, medidas 2,5 x 5 m, cuota para discapacidad, bicicletas, accesos y rampas, edificios de estacionamiento. GENERADO.
+- [[tema-habitabilidad]] — Entrada para habitabilidad (Cap. 4.1 OGUC): locales habitables, altura mínima 2,30 m, ventanas, ductos, acústica, distancias entre edificios de un proyecto, mansarda y exigencias por destino. GENERADO.
+- [[tema-instalaciones-servicios-higienicos]] — Entrada para instalaciones domiciliarias y su acreditación en la recepción (5.9.x OGUC), aguas grises, ascensores, telecomunicaciones y dotación de servicios higiénicos por destino. GENERADO.
+- [[tema-revisores]] — Cuándo es obligatorio el revisor independiente o el de cálculo, qué revisan, efecto en plazos y derechos (-30%), responsabilidad e inspector técnico de obra. GENERADO, no es texto oficial.
+- [[tema-subdivision-loteo-urbanizacion]] — Entrada para dividir predios y urbanizar: subdivisión, loteo con urbanización, divisiones afectas, copropiedad en predio afecto, urbanizaciones voluntarias (D.S. 5/2025), cesiones obligatorias y voluntarias del art. 70 LGUC, urbanizador, garantías, recepción de urbanización y subdivisión rural. GENERADO.
+<!-- generado:fin -->

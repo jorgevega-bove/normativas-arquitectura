@@ -26,4 +26,13 @@ Del Consejo Nacional para la Sustentabilidad y el Cambio Climático y de los Con
 - [[ley-19300-78]] Artículo 78
 
 <!-- generado:inicio -->
+## Referenciado por
+
+### Contiene
+- [[ley-19300-76]] — Crea el Consejo Nacional para la Sustentabilidad y el Cambio Climático, con científicos, ONG, centros académicos, empresariado, trabajadores, jóvenes y un representante presidencial, nombrados por dos años prorrogables una vez.
+- [[ley-19300-77]] — El Consejo Consultivo responde consultas del Ministerio del Medio Ambiente y del Consejo de Ministros y opina sobre anteproyectos de ley y decretos de normas de calidad, planes de descontaminación y normas de emisión.
+- [[ley-19300-78]] — Crea en cada región un Consejo Consultivo Regional del Medio Ambiente (científicos, ONG, empresariado, trabajadores), con mandato de dos años prorrogable una vez, que responde consultas del Intendente, Gobierno Regional y SEREMI.
+
+### Mencionado en
+- [[ley-19300-titulo-final]] — Título final sobre el Ministerio del Medio Ambiente: naturaleza y funciones, Consejo de Ministros, organización, consejos consultivos, personal y Servicio de Evaluación Ambiental.
 <!-- generado:fin -->

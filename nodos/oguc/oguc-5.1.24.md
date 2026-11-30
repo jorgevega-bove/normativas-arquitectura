@@ -64,3 +64,10 @@ Al solicitar el permiso de edificación correspondiente a vivienda, los interesa
 3. Que se compromete a aportar algún trabajo manual en la ejecución de la obra, en los términos señalados en el inciso primero de este artículo.
 
 Si la Dirección de Obras Municipales verificare durante el transcurso de la obra que no se cumple con una o más de las condiciones exigidas en el número anterior, o que se han proporcionado datos inexactos, dejarán de considerarse viviendas de autoconstrucción para todos los efectos.
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Mencionado en
+- [[oguc-titulo-5-cap-1]] — Capítulo sobre permisos de edificación y trámites (arts. 5.1.1 a 5.1.28): obras exentas, obra menor, anteproyecto, permiso de obra nueva, cálculo estructural, derechos, modificaciones, paralización y proyectos tipo.
+<!-- generado:fin -->

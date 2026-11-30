@@ -26,4 +26,13 @@ Acciones Especiales
 - [[ley-20422-59]] Artículo 59
 
 <!-- generado:inicio -->
+## Referenciado por
+
+### Contiene
+- [[ley-20422-57]] — Quien sufra amenaza, perturbación o privación de derechos de esta ley por acto arbitrario o ilegal puede recurrir al juez de policía local de su domicilio.
+- [[ley-20422-58]] — Sanciona al autor del acto arbitrario o ilegal con multa de 10 a 120 UTM, que se duplica en reincidencia; el juez puede decretar la clausura del establecimiento si persiste el incumplimiento.
+- [[ley-20422-59]] — Las causas por infracción se tramitan según la ley 18.287, con abogado de turno si el denunciado comparece con abogado y ajustes del tribunal para personas con discapacidad sensorial.
+
+### Mencionado en
+- [[ley-20422]] — Ley de igualdad de oportunidades e inclusión social de personas con discapacidad. Contiene título preliminar, derecho a la igualdad, calificación, prevención, medidas de accesibilidad, registro, acciones especiales y Senadis.
 <!-- generado:fin -->

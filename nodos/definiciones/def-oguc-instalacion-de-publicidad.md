@@ -21,3 +21,10 @@ relaciones:
 ## Texto literal
 
 Instalación de publicidad”: todo elemento publicitario ubicado en la vía pública o que pueda ser visto u oído desde la misma.
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Mencionado en
+- [[tema-cierros-obras-exteriores]] — Cierros, piscinas, pérgolas, quinchos, elementos en azotea, cuerpos salientes, ochavos, antenas y publicidad: si requieren permiso y qué normas cumplen. GENERADO, no es texto oficial.
+<!-- generado:fin -->

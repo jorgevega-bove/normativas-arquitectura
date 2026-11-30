@@ -22,4 +22,8 @@ relaciones:
 La apertura de nuevos caminos o calles que desemboquen en los caminos de carácter nacional o regional, requerirán autorización de la Dirección de Vialidad del Ministerio de Obras Públicas, previo informe de la Dirección de Planificación del Desarrollo Urbano del Ministerio de la Vivienda y Urbanismo, cuando ellos incidan en las áreas de los Planos Reguladores Intercomunales.
 
 <!-- generado:inicio -->
+## Referenciado por
+
+### Mencionado en
+- [[lguc-titulo-2-cap-3]] — Límites urbanos: artículos 52 a 56 (incluido el 53 bis).
 <!-- generado:fin -->

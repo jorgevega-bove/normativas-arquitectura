@@ -23,3 +23,13 @@ relaciones:
 “Urbanización voluntaria”: la ejecución de obras de urbanización en el espacio público existente por parte de un interesado o al interior de un predio por parte de su propietario, desvinculada del proceso de división del suelo, sujeta siempre a la aprobación previa de la municipalidad respectiva.
 
 *[Modificado por D.S. 5 – D.O. 22.05.2026, agrega definición (vigente desde el 22.06.2026).]*
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Es fundamento de
+- [[tramite-urbanizacion-voluntaria]] — Cómo ejecutar obras de urbanización por iniciativa propia sin dividir el suelo (D.S. 5/2025): en el espacio público existente (cualquier interesado, con garantía por el total de las obras) o al interior del propio predio (propietario, con cesión gratuita de lo urbanizado); casos permitidos del art. 2.2.4 Bis, autorización previa de la municipalidad, permiso de la DOM con los antecedentes del art. 3.1.6, recepción definitiva y sin certificado de urbanización garantizada. GENERADO, no es texto oficial.
+
+### Mencionado en
+- [[tema-subdivision-loteo-urbanizacion]] — Entrada para dividir predios y urbanizar: subdivisión, loteo con urbanización, divisiones afectas, copropiedad en predio afecto, urbanizaciones voluntarias (D.S. 5/2025), cesiones obligatorias y voluntarias del art. 70 LGUC, urbanizador, garantías, recepción de urbanización y subdivisión rural. GENERADO.
+<!-- generado:fin -->

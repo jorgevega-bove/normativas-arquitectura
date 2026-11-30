@@ -35,3 +35,10 @@ Corte de tres edificaciones contiguas en predios distintos: "EDIF-1", "EDIF-2" y
 Las rasantes (pares de líneas discontinuas inclinadas) nacen donde cada eje de deslinde, y también los deslindes extremos, corta la línea de altura máxima de la continua, no en el suelo. Esto vale también sobre EDIF-3, cuya continua real es más baja.
 
 Qué ilustra: numeral 5, deslindes con otros predios. Si el PRC o el seccional permite edificación aislada sobre la continua, la rasante se aplica desde la altura máxima permitida para la continua.
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Mencionado en
+- [[ddu-109]] — Instruye aplicar rasantes (art. 2.6.3 OGUC) desde el suelo natural en deslindes y al medio del espacio público; con edificación continua sobre el máximo, desde su altura; no aplican si el ancho supera 100 m.
+<!-- generado:fin -->

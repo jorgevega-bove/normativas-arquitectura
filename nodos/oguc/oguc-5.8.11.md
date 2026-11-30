@@ -27,3 +27,11 @@ El constructor a cargo de la obra deberá velar por que las excavaciones se real
 Cuando las excavaciones alcancen un nivel igual o inferior al de los cimientos de las propiedades vecinas, el constructor deberá adoptar las precauciones necesarias para evitar cualquier perjuicio. En estos casos, se deberá adjuntar informe de un ingeniero civil en el cual se indicarán las medidas que se deberán adoptar para no afectar estructuralmente las edificaciones vecinas.
 
 Todo reclamo de cualquier persona deberá interponerse con el procedimiento establecido en el artículo 5.1.22.
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Mencionado en
+- [[oguc-titulo-5-cap-8]] — Capítulo sobre faenas constructivas: cierros provisionales, andamios, excavaciones para subterráneos y demoliciones (arts. 5.8.1 a 5.8.12).
+- [[tema-subterraneos]] — Entrada para subterráneos: definición, adosamiento a deslindes y bajo antejardín, ocupación del 70%, constructibilidad, excavaciones y socalzados, evacuación y seguridad. GENERADO.
+<!-- generado:fin -->

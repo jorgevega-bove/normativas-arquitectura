@@ -20,3 +20,11 @@ relaciones:
 Disposición Transitoria del D.S. 30 – D.O. 15-04-2023.
 
 Artículo transitorio: Las disposiciones contenidas en el numeral 10 del artículo 2.2.8. de la Ordenanza General de Urbanismo y Construcciones, referidas a la exigencia de contemplar servicios higiénicos en los proyectos allí descritos, comenzarán a regir una vez transcurridos veinticuatro meses desde la fecha de publicación de este decreto en el Diario Oficial.
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Mencionado en
+- [[oguc-anexo]] — Anexo de la OGUC con los artículos transitorios y las disposiciones de Contraloría de cada decreto modificatorio, desde el D.S. 89 de 1998 hasta el D.S. 29 de 2026.
+- [[tema-instalaciones-servicios-higienicos]] — Entrada para instalaciones domiciliarias y su acreditación en la recepción (5.9.x OGUC), aguas grises, ascensores, telecomunicaciones y dotación de servicios higiénicos por destino. GENERADO.
+<!-- generado:fin -->

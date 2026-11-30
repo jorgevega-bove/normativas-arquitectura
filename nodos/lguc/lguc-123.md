@@ -22,4 +22,13 @@ relaciones:
 Vencidos los plazos señalados en el inciso anterior, el Alcalde, a petición del Director de Obras Municipales, podrá ordenar la demolición de los edificios existentes y el desalojo de sus ocupantes con el auxilio de la fuerza pública, con cargo al propietario, sin perjuicio de las demás sanciones que procedan.
 
 <!-- generado:inicio -->
+## Referenciado por
+
+### Citado por
+- [[lguc-125]] — El DOM no da curso a permisos de edificación de los arts. 121, 122 y 123 en terrenos que la municipalidad haya resuelto expropiar según el art. 85.
+- [[lguc-148]] — El alcalde, a petición del DOM, puede ordenar demoler a costa del propietario obras disconformes con la ley o OGUC, fuera de la línea de cierro o en bien nacional de uso público, insalubres, ruinosas, o provisorias no demolidas a tiempo.
+
+### Mencionado en
+- [[lguc-titulo-3-cap-2-parrafo-2]] — Autorizaciones especiales para edificación: artículos 121 a 125.
+- [[tema-catastrofe-reconstruccion]] — Entrada para construir, reparar o regularizar en zonas de catástrofe: art. 116 bis D LGUC y Título 7 OGUC (permisos, recepciones y declaraciones juradas simplificadas, rol de la SEREMI). GENERADO.
 <!-- generado:fin -->

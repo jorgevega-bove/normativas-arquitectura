@@ -32,3 +32,16 @@ La medida vertical mínima de obra terminada en pasadas peatonales bajo vigas o 
 El estándar de terminaciones de las edificaciones que contemplen locales habitables no podrá ser inferior a las definidas en esta Ordenanza cómo obra gruesa habitable.
 
 Se exceptúan de las disposiciones de este artículo los recintos de cualquier tipo destinados a bodega o instalación de maquinaria y los lugares de registro o mantención de instalaciones.
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Citado por
+- [[oguc-6.1.11]] — Las ampliaciones de viviendas sociales, progresivas e infraestructura sanitaria solo cumplen uso de suelo, riesgo, utilidad pública y normas técnicas básicas; no pueden pasar de 140 m2 totales y tienen trámite simplificado.
+- [[oguc-6.2.9]] — Condominios de densificación predial (ley 21.442): hasta 3 viviendas nuevas más la existente, o 4 en predio vacío (hasta 12 con programa Minvu), en predios de 100 m2 o más, con normas propias de altura, adosamiento, distanciamientos y patio.
+- [[oguc-6.4.1]] — Las condiciones arquitectónicas de la vivienda económica quedan a iniciativa del arquitecto, respetando habitabilidad (4.1.1 a 4.1.3). Fija programa mínimo de recintos y permite 16 m2 exteriores adicionales en regiones del sur y austral.
+
+### Mencionado en
+- [[oguc-titulo-4-cap-1]] — Condiciones de habitabilidad: requisitos de diseño, accesibilidad, iluminación, ventilación y dimensiones de las edificaciones (arts. 4.1.1 a 4.1.17).
+- [[tema-habitabilidad]] — Entrada para habitabilidad (Cap. 4.1 OGUC): locales habitables, altura mínima 2,30 m, ventanas, ductos, acústica, distancias entre edificios de un proyecto, mansarda y exigencias por destino. GENERADO.
+<!-- generado:fin -->

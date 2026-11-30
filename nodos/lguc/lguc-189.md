@@ -20,4 +20,11 @@ relaciones:
 **Artículo 189º.-** Todas las funciones que este cuerpo legal entrega a las Secretarías Regionales del Ministerio de Vivienda y Urbanismo, deberán ejercerse de acuerdo a lo que exprese el Decreto Ley de Reestructuración de dicho Ministerio.
 
 <!-- generado:inicio -->
+## Referenciado por
+
+### Citado por
+- [[ley-20958-1]] — Modifica la LGUC: planos de detalle (art. 28 ter) y Título V (arts. 168-186) con mitigaciones viales (informe IMIV, plazo de 60 días), aportes al espacio público en dinero u obras, planes de inversión y aportes reembolsables.
+
+### Mencionado en
+- [[lguc-titulo-final]] — Título final de la LGUC: artículos 187 a 191.
 <!-- generado:fin -->

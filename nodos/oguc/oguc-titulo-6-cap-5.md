@@ -24,3 +24,16 @@ DE LAS CONSTRUCCIONES CON FINANCIAMIENTO DEL ESTADO
 - [[oguc-6.5.2]]
 - [[oguc-6.5.3]]
 - [[oguc-6.5.4]]
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Contiene
+- [[oguc-6.5.1]] — Los conjuntos de viviendas económicas con participación directa del Estado deben cumplir las disposiciones de este capítulo.
+- [[oguc-6.5.2]] — Sistemas o clases de edificación no previstos en la Ordenanza usados en viviendas económicas requieren aprobación previa del MINVU, salvo los adoptados por la ex CORVI o la ex Fundación de Viviendas.
+- [[oguc-6.5.3]] — Los métodos de cálculo de estructuras son los de las normas del INN o los que fije el MINVU; los métodos especiales exigen control de calidad por laboratorio responsable y constancia en la memoria explicativa.
+- [[oguc-6.5.4]] — Derogado.
+
+### Mencionado en
+- [[oguc-titulo-6]] — Reglamento especial de viviendas económicas: disposiciones y definiciones, urbanización, ejecución de obras, arquitectura, construcciones con financiamiento del Estado y viviendas integradas.
+<!-- generado:fin -->

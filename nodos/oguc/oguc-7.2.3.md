@@ -211,3 +211,28 @@ Los derechos municipales corresponderán a los contemplados en el número 2 del 
 Las obras de reposición de una vivienda que no se emplace en áreas afectas a utilidad pública, áreas de riesgo, áreas, zonas, franjas o radios de restricción, o áreas de protección de recursos de valor natural y patrimonial cultural, deberán ejecutarse previa presentación y archivo de una declaración jurada de inicio de obras ante la Dirección de Obras Municipales de acuerdo con el artículo 1.6.3. de esta Ordenanza, junto con los mismos antecedentes que se exigen para solicitar el permiso y previo pago de los <!-- pág. 535 --> derechos municipales señalados en el número 12 del artículo 130 de la Ley General de Urbanismo y Construcciones.
 
 *[Corregido el 2026-11-30: "áreas, zonas" y "áreas de protección", como dice el número 12.4.2 del D.S. 10 – D.O. 23.02.2026 (CVE 2768519) y LeyChile; la versión MINVU de marzo de 2026 decía "áreas zonas" y "áreas de proyección".]*
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Citado por
+- [[ddu-532]] — Circular DDU 532
+- [[oguc-1.6.3]] — Casos en que basta una declaración jurada de inicio de obras previo pago de derechos: obras menores listadas en 5.1.4, 5.1.6 y 7.2.3, edificaciones complementarias al área verde y piscinas privadas a 1,5 m o menos del deslinde.
+- [[oguc-1.6.5]] — Antecedentes que acompañan la declaración jurada de inicio según el caso; para piscinas a 1,5 m del deslinde: dominio, planos con medianería, especificaciones y presupuesto. Más cálculo de derechos, IMIV y, en ciertos casos, informe SEREMI y SAG.
+- [[oguc-5.1.28]] — El MINVU puede autorizar proyectos tipo, de vivienda o equipamiento vecinal no industrializados y de viviendas industrializadas, ante SEREMI o ministerio, con aprobación previa, planos y especificaciones técnicas.
+- [[oguc-7.2.5]] — Modificación de permisos de reconstrucción antes de la recepción: remite a los arts. 5.1.17, 3.1.9 y 1.6.8; solo dentro del plazo de 2 años, y vencido éste, hasta 5% más de superficie y 20% de lotes con las mismas normas.
+- [[oguc-7.3.1]] — Las normas de los arts. 5.2.1 a 5.2.4 sobre construcción se aplican a obras ejecutadas conforme a los arts. 7.2.2 y 7.2.3 y a las del Capítulo 6 del Título 1.
+- [[oguc-7.3.3]] — Recepción definitiva, total o parcial, de obras de reconstrucción o regularización en zonas de catástrofe (7.2.2 y 7.2.3): se pide a la DOM o Seremi con certificados de instalaciones e informe del arquitecto; debe haber una recepción total.
+- [[oguc-7.4.1]] — La Seremi Minvu puede otorgar permisos y recepciones de zona de catástrofe si la DOM no responde en plazo, hace observaciones improcedentes o la obra está a más de 30 km de la DOM; pide informe a la DOM, que responde en 5 días hábiles.
+
+### Interpretado por
+- [[ddu-553]] — Sobre condominios de densificación predial de hasta 4 viviendas (art. 6.2.9 OGUC) en zonas de catástrofe: se ejecutan con declaración jurada de inicio de obras, no permiso de edificación. Modifica DDU 534.
+
+### Es fundamento de
+- [[tramite-declaracion-jurada-inicio-obras]] — Procedimiento obligatorio, en vez del permiso, para las obras que la OGUC enumera (alteraciones, reparaciones, reconstrucciones y demoliciones fuera de áreas patrimoniales, ampliaciones de vivienda social, ciertas obras nuevas y obras menores, piscinas a ≤1,5 m del deslinde, edificaciones complementarias al área verde, edificación, ampliación, reconstrucción y reposición de viviendas en zonas de catástrofe): formulario, antecedentes, 0,75 % de derechos, archivo sin revisión previa y vigencia de 3 años. GENERADO, no es texto oficial.
+- [[tramite-permiso-alteracion-reparacion-reconstruccion]] — Permiso del art. 5.1.4 N° 3 OGUC para alterar (incluye restauración, rehabilitación y remodelación), reparar o reconstruir un edificio existente: antecedentes de las partes que cambian, derechos del 1 %, y regla clave desde el 25-04-2026: fuera de inmuebles o áreas de protección patrimonial estas obras deben ir por declaración jurada, no por permiso. GENERADO, no es texto oficial.
+
+### Mencionado en
+- [[oguc-titulo-7-cap-2]] — Normas especiales y procedimientos simplificados para permisos de obras en zonas de catástrofe: disposiciones comunes, regularización de construcciones existentes, reparaciones y modificaciones (arts. 7.2.1 a 7.2.5).
+- [[tema-catastrofe-reconstruccion]] — Entrada para construir, reparar o regularizar en zonas de catástrofe: art. 116 bis D LGUC y Título 7 OGUC (permisos, recepciones y declaraciones juradas simplificadas, rol de la SEREMI). GENERADO.
+<!-- generado:fin -->

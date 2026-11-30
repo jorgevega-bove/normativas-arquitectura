@@ -29,3 +29,11 @@ Cuando se dispongan normas especiales según el destino de los edificios en otro
 El artículo 4.2.7. será aplicable a toda edificación, con excepción de las viviendas unifamiliares y de las escaleras interiores de unidades en edificios colectivos.
 
 En aquellas instalaciones destinadas a albergar personas bajo régimen de privación de libertad no serán aplicables las disposiciones de este Capítulo que sean incompatibles con dicha circunstancia, debiendo, en todo caso, contemplarse las medidas especiales de seguridad que correspondan.
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Mencionado en
+- [[oguc-titulo-4-cap-2]] — Condiciones generales de seguridad: carga de ocupación, alturas mínimas, barandas, vías de evacuación, escaleras, pasillos, rampas, puertas de escape y señalización (arts. 4.2.1 a 4.2.29).
+- [[tema-escaleras-rampas-evacuacion]] — Entrada para vías de evacuación (Cap. 4.2 OGUC): número y ancho de escaleras, huella y contrahuella, distancias máximas, pasillos, rampas, puertas de escape, barandas y reglas por destino. GENERADO.
+<!-- generado:fin -->

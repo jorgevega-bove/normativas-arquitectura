@@ -40,3 +40,13 @@ Tratándose de edificios industriales destinados al funcionamiento de establecim
 2. Que los muros exteriores de la edificación industrial, en toda la longitud que quede a menos de 3 m de la construcción complementaria, tengan las características exigidas en el inciso tercero de este artículo.
 
 Para medir los distanciamientos se estará a lo dispuesto en el artículo 2.6.3., y para el caso a que se refiere el número 1, del inciso anterior, se considerarán como deslindes los muros exteriores de la construcción complementaria más cercana a la edificación industrial y los planos imaginarios verticales se levantarán tangentes a la superficie externa de dichos muros.
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Mencionado en
+- [[oguc-titulo-4-cap-3]] — Seguridad contra incendio: resistencia al fuego, clasificación de edificios, compartimentación, extintores, redes, detección y alarma (arts. 4.3.1 a 4.3.29).
+- [[tema-distanciamientos-adosamiento]] — Entrada para distanciamientos a deslindes (tabla del art. 2.6.3), adosamiento (40%, 3,5 m, 45°, muro F-60; art. 2.6.2), vanos hacia el vecino y distancias entre edificios de un mismo proyecto. GENERADO.
+- [[tema-seguridad-incendio]] — Entrada para seguridad contra incendio (Cap. 4.3 OGUC): tipos a–d y resistencia F, muros cortafuego, zona vertical de seguridad, detección, alumbrado, redes, compartimentación y Bomberos. GENERADO.
+- [[tema-sistemas-agrupamiento]] — Entrada para los tipos de agrupamiento (aislada, pareada, continua), el pareo simultáneo, la edificación continua y sus excepciones, aislada sobre continua y ampliaciones de casas pareadas. GENERADO.
+<!-- generado:fin -->

@@ -123,3 +123,57 @@ El piso mecánico no se contabilizará para la altura máxima permitida ni para 
 <!-- pág. 193 -->
 
 Los Planes Reguladores Comunales, según sean las características ambientales, topográficas o de asoleamiento, podrán disponer mayores exigencias que las señaladas en las tablas contenidas en el presente artículo. Excepcionalmente, para las Regiones de Arica y Parinacota, de Tarapacá, de Antofagasta, de Aysén del General Carlos Ibáñez del Campo y de Magallanes y de la Antártica Chilena, los Planes Reguladores Comunales podrán disponer menores exigencias.
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Citado por
+- [[ddu-168]] — Instruye aplicar los arts. 2.6.11 a 2.6.14 OGUC: la edificación aislada puede sobrepasar rasantes si su sombra y altura no superan las del volumen teórico, con distanciamientos desde 10,50 m. Modificada por DDU 456.
+- [[ddu-270]] — Instruye sobre el distanciamiento a predios vecinos (1/6, 1/5 o 1/4 de la altura, desde 10,50 m) que el art. 2.6.12 OGUC exige a edificaciones aisladas acogidas al art. 2.6.11, incluso sobre edificación continua.
+- [[ddu-311]] — Circular DDU 311
+- [[ddu-esp-16-08]] — Circular DDU-Específica N° 16/2008
+- [[ddu-esp-71-07]] — Circular DDU-Específica N° 71/2007
+- [[oguc-2.1.13]] — Enmiendas simplificadas al PRC (art. 45 LGUC) aprobadas por el Concejo: altura y densidad +-20% (50% con incentivos), constructibilidad, ocupación y predial 30% (50%), antejardín hasta 100%, cierros, rasantes, estacionamientos; sin imagen objetivo.
+- [[oguc-2.1.24]] — Los IPT definen los usos de suelo de cada zona entre seis tipos: residencial, equipamiento, actividades productivas, infraestructura, espacio público y área verde. Salas cuna y jardines infantiles siempre admitidos; regula antenas y paneles solares.
+- [[oguc-2.6.2]] — Adosamiento al deslinde: hasta 40% del deslinde común, altura máx. 3,5 m, envolvente de 45°, muro de 2 m mín. con F-60; no en antejardín. Se excede con autorización notarial del vecino; estacionamientos cubiertos hasta 2,5 m.
+- [[oguc-2.6.11]] — Las edificaciones aisladas pueden sobrepasar opcionalmente las rasantes si su sombra sobre los vecinos no supera la del volumen teórico edificable, con un plano comparativo; la DOM no revisa los cálculos.
+- [[oguc-2.6.12]] — Cálculo de sombra: no se cuenta la proyectada sobre espacio público ni se pueden superar las sombras parciales (oriente, poniente, sur) ni la altura del volumen teórico; desde 10,5 m exige distanciamiento de 1/6, 1/5 o 1/4 de la altura.
+- [[oguc-4.1.13]] — Edificios colectivos no contiguos de un mismo proyecto: distancia libre frente a vanos habitables de 1/4, 1/3 o 1/2 de la altura según zona, con mínimos de 4, 6 u 8 m según altura del vano. Contiguos: unidos en 1/3 de su altura.
+- [[oguc-4.3.21]] — Industrias peligrosas deben quedar a 4 m mínimo de los deslindes laterales y posteriores; las no peligrosas, según rasantes y distanciamientos, y los muros a menos de 3 m del deslinde, F-180. Regula construcciones complementarias.
+- [[oguc-5.1.2]] — Lista las obras que no requieren permiso: no estructurales interiores o de fachada, cierros, mantención, piscinas a más de 1,5 m del deslinde, antenas, paneles solares, jardinería; algunas exigen archivar expediente.
+- [[oguc-6.1.10]] — Las viviendas unifamiliares de conjuntos del art. 6.1.8 o de loteos con construcción simultánea en extensión cumplen entre sí las distancias del art. 4.1.15, sin aplicar el art. 2.6.3.
+- [[oguc-6.6.3]] — Los beneficios para viviendas integradas incrementan densidad o capacidad de edificación: constructibilidad, ocupación de suelo, densidad, altura, subdivisión mínima, estacionamientos y rasantes (sin superar los ángulos del art. 2.6.3).
+- [[oguc-7.2.3]] — Permisos simplificados en zonas de catástrofe para reconstruir viviendas o edificaciones dañadas, edificar nuevas dentro de un plan y reponer (aumento máx. 20%); solo normas urbanísticas básicas; declaración jurada de inicio si no hay restricciones.
+
+### Interpretado por
+- [[ddu-109]] — Instruye aplicar rasantes (art. 2.6.3 OGUC) desde el suelo natural en deslindes y al medio del espacio público; con edificación continua sobre el máximo, desde su altura; no aplican si el ancho supera 100 m.
+- [[ddu-354]] — Circular DDU 354
+- [[ddu-456]] — Circular DDU 456
+
+### Ilustrado por
+- [[ddu-109-fig-1]] — Circular DDU 109, Figura 1)
+- [[ddu-109-fig-2a]] — Circular DDU 109, Figura 2a)
+- [[ddu-109-fig-2b]] — Circular DDU 109, Figura 2b)
+- [[ddu-109-fig-3]] — Circular DDU 109, Figura 3)
+- [[ddu-109-fig-4a]] — Circular DDU 109, Figura 4a)
+- [[ddu-109-fig-4b]] — Circular DDU 109, Figura 4b)
+- [[ddu-109-fig-5a]] — Circular DDU 109, Figura 5a)
+- [[ddu-109-fig-5b]] — Circular DDU 109, Figura 5b)
+- [[ddu-109-fig-6a]] — Circular DDU 109, Figura 6a)
+- [[ddu-109-fig-6b]] — Circular DDU 109, Figura 6b)
+- [[ddu-109-fig-7a]] — Circular DDU 109, Figura 7a)
+- [[ddu-109-fig-7b]] — Circular DDU 109, Figura 7b)
+- [[ddu-109-fig-7c]] — Circular DDU 109, Figura 7c)
+- [[ddu-456-fig-1]] — Circular DDU 456, CORTE ESQUEMÁTICO / Sin Escala
+- [[ddu-456-fig-2]] — Circular DDU 456, PLANTA AZOTEA / Sin Escala
+
+### Mencionado en
+- [[oguc-titulo-2-cap-6]] — Agrupamiento de los edificios y su relación con el suelo: sistemas de agrupamiento, rasantes, distanciamientos, alturas, coeficientes, subdivisión, conjuntos armónicos y densidad (arts. 2.6.1 a 2.6.19).
+- [[tema-altura-edificacion]] — Entrada para la altura máxima: cómo se expresa y mide (metros, 3,50 m por piso), mansardas, elementos sobre la azotea, aumentos por conjunto armónico, límites por material y altura sin plan regulador. GENERADO.
+- [[tema-antejardin]] — Entrada para lo que se puede construir en el antejardín (caseta, pérgola, estacionamientos de visita), subterráneos y adosamientos bajo o en él, ochavos y cuerpos salientes (balcones, volados). GENERADO.
+- [[tema-cierros-obras-exteriores]] — Cierros, piscinas, pérgolas, quinchos, elementos en azotea, cuerpos salientes, ochavos, antenas y publicidad: si requieren permiso y qué normas cumplen. GENERADO, no es texto oficial.
+- [[tema-distanciamientos-adosamiento]] — Entrada para distanciamientos a deslindes (tabla del art. 2.6.3), adosamiento (40%, 3,5 m, 45°, muro F-60; art. 2.6.2), vanos hacia el vecino y distancias entre edificios de un mismo proyecto. GENERADO.
+- [[tema-rasantes]] — Entrada para rasantes (80°, 70°, 60° por región), su punto y nivel de aplicación, el volumen teórico y la opción de superarlas por sombra proyectada (arts. 2.6.11 a 2.6.14 OGUC). GENERADO, no es texto oficial.
+- [[tema-sistemas-agrupamiento]] — Entrada para los tipos de agrupamiento (aislada, pareada, continua), el pareo simultáneo, la edificación continua y sus excepciones, aislada sobre continua y ampliaciones de casas pareadas. GENERADO.
+- [[tema-subterraneos]] — Entrada para subterráneos: definición, adosamiento a deslindes y bajo antejardín, ocupación del 70%, constructibilidad, excavaciones y socalzados, evacuación y seguridad. GENERADO.
+<!-- generado:fin -->

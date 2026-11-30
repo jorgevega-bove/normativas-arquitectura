@@ -18,3 +18,11 @@ relaciones:
 ## Texto literal
 
 **Artículo 5.4.6.** Cada edificio se construirá, en general, como un cuerpo o conjunto de cuerpos aislados con sus muros propios independientes, y los edificios en que la acción sísmica deba asimilarse a una vibración horizontal, no podrán construirse formando un sólo cuerpo con los edificios vecinos, salvo que se trate de edificios calculados expresamente para vibrar en conjunto con sus vecinos.
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Mencionado en
+- [[oguc-titulo-5-cap-4]] — Capítulo sobre solicitaciones de las construcciones: cargas y acciones que deben resistir (arts. 5.4.1 a 5.4.7).
+- [[tema-sistemas-agrupamiento]] — Entrada para los tipos de agrupamiento (aislada, pareada, continua), el pareo simultáneo, la edificación continua y sus excepciones, aislada sobre continua y ampliaciones de casas pareadas. GENERADO.
+<!-- generado:fin -->

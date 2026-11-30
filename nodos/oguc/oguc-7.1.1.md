@@ -22,3 +22,11 @@ relaciones:
 El plazo máximo para ingresar al Ministerio de Vivienda y Urbanismo las solicitudes de aprobación o modificación de los planes reguladores a los que se refiere el inciso precedente, será de dos años, contado desde la declaración de zona afectada por catástrofe, aun cuando no se encontraren vigentes los respectivos decretos que las declararon. Dicho plazo se podrá prorrogar, mediante decreto supremo del Ministerio de Vivienda y Urbanismo, hasta por igual período, por una sola vez.
 
 Para la tramitación de estas solicitudes de aprobación o modificación no se requerirán aprobaciones o pronunciamientos de otros organismos de la administración del Estado. Tampoco se requerirán antecedentes adicionales u otros requisitos no contemplados en este Capítulo.
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Mencionado en
+- [[oguc-titulo-7-cap-1]] — Normas especiales y procedimiento para aprobar o modificar planes reguladores comunales, planes seccionales y planes intercomunales o metropolitanos en zonas de catástrofe (arts. 7.1.1 a 7.1.6).
+- [[tema-catastrofe-reconstruccion]] — Entrada para construir, reparar o regularizar en zonas de catástrofe: art. 116 bis D LGUC y Título 7 OGUC (permisos, recepciones y declaraciones juradas simplificadas, rol de la SEREMI). GENERADO.
+<!-- generado:fin -->

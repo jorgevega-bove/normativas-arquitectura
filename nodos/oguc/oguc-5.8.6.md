@@ -18,3 +18,10 @@ relaciones:
 ## Texto literal
 
 **Artículo 5.8.6.** Diez días antes de empezar la demolición de cualquier edificio o muro de cierre en el cual estén colocados faroles de alumbrado público, placas indicadoras de nombres de calles o sentido del tránsito, rosetas y elementos soportantes de líneas telefónicas, telegráficas o de sostenimiento de cables para la suspensión del trolley, u otros, el constructor dará aviso a las empresas respectivas, a fin de que procedan a su retiro, e informará a la Dirección de Obras Municipales de la fecha en que haya cumplido esta obligación.
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Mencionado en
+- [[oguc-titulo-5-cap-8]] — Capítulo sobre faenas constructivas: cierros provisionales, andamios, excavaciones para subterráneos y demoliciones (arts. 5.8.1 a 5.8.12).
+<!-- generado:fin -->

@@ -90,3 +90,16 @@ No transcritas (materia según índice):
 - **Plazo:** 15 días en [[oguc-5.1.4]] (corridos por [[oguc-1.1.1]]) frente a 15 días hábiles en [[lguc-118]] (discrepancia: [[lguc-118]] vs [[oguc-5.1.4]]); prima la ley.
 - **520 UF:** la OGUC no reglamentó las ampliaciones de viviendas de hasta 520 UF del [[lguc-166]]; ver los vacíos del nodo [[tramite-permiso-obra-menor]].
 - **Exento no es libre:** las obras del [[oguc-5.1.2]] igual deben cumplir el plan regulador y las demás normas (inciso final), y no habilitan por sí mismas un destino.
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Mencionado en
+- [[tema-catastrofe-reconstruccion]] — Entrada para construir, reparar o regularizar en zonas de catástrofe: art. 116 bis D LGUC y Título 7 OGUC (permisos, recepciones y declaraciones juradas simplificadas, rol de la SEREMI). GENERADO.
+- [[tema-cierros-obras-exteriores]] — Cierros, piscinas, pérgolas, quinchos, elementos en azotea, cuerpos salientes, ochavos, antenas y publicidad: si requieren permiso y qué normas cumplen. GENERADO, no es texto oficial.
+- [[tema-ley-del-mono-regularizaciones]] — Entrada para regularizar construcciones: Ley 20.898 (viviendas, microempresas y equipamiento social, plazo 31-12-2027), obras anteriores a 1959, recargo del art. 133 LGUC y leyes vencidas. GENERADO.
+- [[tema-monumentos-zonas-tipicas]] — Entrada para obras en monumentos históricos y zonas típicas (Ley 17.288, D.S. 223/2016, Consejo de Monumentos) e inmuebles o zonas de conservación histórica (art. 60 bis LGUC). GENERADO.
+- [[tema-permisos-recepcion]] — Qué requiere permiso, tipos de permiso, CIP, anteproyecto, acta de observaciones, derechos, modificación de proyecto (5.1.17, 5.1.18, D.S. 68), caducidad y recepción definitiva. GENERADO, no es texto oficial.
+- [[tema-plazos-silencio-administrativo]] — Plazos de la DOM (25 días hábiles, art. 118 LGUC), silencio negativo, acta de observaciones, vigencias, reclamo ante la SEREMI y cómputo de días. GENERADO, no es texto oficial.
+- [[tema-revisores]] — Cuándo es obligatorio el revisor independiente o el de cálculo, qué revisan, efecto en plazos y derechos (-30%), responsabilidad e inspector técnico de obra. GENERADO, no es texto oficial.
+<!-- generado:fin -->

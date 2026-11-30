@@ -20,3 +20,10 @@ relaciones:
 **Artículo 5.6.1.** Las disposiciones de este Capítulo no se aplican a las construcciones que puedan quedar sometidas a la acción de cargas extraordinarias o de fuerzas repetidas o vibratorias. Los temblores no están considerados, para este efecto, como cargas repetidas vibratorias. Las dimensiones de las diversas partes constitutivas de tales construcciones, deberán justificarse por el cálculo.
 
 Las disposiciones de este capítulo solamente podrán aplicarse a construcciones de uno y dos pisos.
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Mencionado en
+- [[oguc-titulo-5-cap-6]] — Capítulo sobre condiciones mínimas de elementos sin cálculo de estabilidad: albañilería, pilares, cadenas, dinteles, tabiques, entramados de piso y madera (arts. 5.6.1 a 5.6.13).
+<!-- generado:fin -->

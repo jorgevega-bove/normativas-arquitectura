@@ -19,4 +19,8 @@ relaciones:
 **Artículo 78:** La zona sujeta al Plan se podrá subdividir en zonas territoriales o polígonos de gestión de episodios, los cuales deberán ser definidos cada año, antes de la entrada en vigencia del Plan Operacional de Gestión de Episodios Críticos, mediante resolución de la SEREMI del Medio Ambiente. Estas zonas territoriales deberán ser informadas oportunamente a la ciudadanía.
 
 <!-- generado:inicio -->
+## Referenciado por
+
+### Mencionado en
+- [[ppda-concepcion-cap-7]] — Plan operacional de gestión de episodios críticos (artículos 73 a 84): monitoreo, pronóstico, comunicación, declaración, polígonos, medidas por nivel, exenciones, colegios, deporte y fiscalización.
 <!-- generado:fin -->

@@ -23,4 +23,8 @@ Para este efecto, se entienden por operaciones hipotecarias en trámite las que 
 En el caso de las operaciones hipotecarias aprobadas por el Consejo de la Caja de Previsión de la Marina Mercante Nacional con anterioridad a este decreto con fuerza de ley, se considerarán como operaciones hipotecarias en trámite únicamente aquellas cuyas obras a dicha fecha se encuentren iniciadas y aquellas cuyo financiamiento esté consultado, en todo o parte, en el presupuesto de la institución para el presente año. Asimismo, y en las mismas condiciones quedarán comprendidas en esta disposición las operaciones hipotecarias para compra de propiedades edificadas respecto de los saldos de precios.
 
 <!-- generado:inicio -->
+## Referenciado por
+
+### Mencionado en
+- [[dfl-2-1959-transitorios]] — Agrupa los 18 artículos transitorios del DFL 2/1959: recepción de obras anteriores, rebajas de deudas, régimen de la Ordenanza de Construcciones Económicas, traspaso de personal y contratos de las cajas de previsión.
 <!-- generado:fin -->

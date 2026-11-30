@@ -37,4 +37,13 @@ En los literales a) y b) se considerará la totalidad de ocupantes o habitantes 
 La Ordenanza, al reglamentar estos estándares, reconocerá las condiciones locales y de diversidad territorial.
 
 <!-- generado:inicio -->
+## Referenciado por
+
+### Citado por
+- [[ley-21442-55]] — Los nuevos condominios respetan la trama vial del IPT; si el predio excede la superficie fijada por la OGUC deben incorporar vías públicas y dividirse en sectores, salvo excepción del DOM con informe del arquitecto. Las vías pasan a uso público.
+
+### Mencionado en
+- [[lguc-titulo-2-cap-2-parrafo-preliminar]] — Ámbitos de competencia y medidas de transparencia en la planificación urbana: artículos 28 a 28 undecies.
+- [[tema-copropiedad]] — Entrada para acoger un edificio o conjunto a copropiedad (Ley 21.442, D.S. 7/2025): certificado DOM, planos, exigencias urbanas, estacionamientos, cambio de destino y densificación predial. GENERADO.
+- [[tema-estacionamientos]] — Entrada para estacionamientos: dotación del plan regulador, rebajas, otro predio, medidas 2,5 x 5 m, cuota para discapacidad, bicicletas, accesos y rampas, edificios de estacionamiento. GENERADO.
 <!-- generado:fin -->

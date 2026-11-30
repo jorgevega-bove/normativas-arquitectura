@@ -43,3 +43,21 @@ Excepcionalmente, en aquellas localidades que no formen parte de un Plan Regulad
 5. Equipamiento Vecinal: El que contempla una carga de ocupación de hasta 100 personas y que se podrá ubicar en predios que enfrenten vías locales, de servicio, colectoras, troncales o expresas. Excepcionalmente podrán enfrentar a pasajes, los equipamientos vecinales de clase social según lo dispuesto en el párrafo quinto del numeral 1. <!-- corregido el 2026-11-30: la fuente decía "numeral l." (letra ele); texto según LeyChile --> del artículo 2.3.3. de esta ordenanza.
 
 Por otra parte, las Municipalidades podrán aceptar equipamientos de mayor escala en vías de menor categoría, siempre que se indique en forma expresa en el Instrumento de Planificación Territorial y se encuentre avalado por el respectivo estudio de movilidad urbana contenido en dicho instrumento de planificación.
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Citado por
+- [[oguc-2.1.25]] — El uso Residencial incluye vivienda, hogares de acogida y hospedaje sin servicios comerciales; en zonas no residenciales se admiten viviendas complementarias hasta 5% del predio. Admite siempre ELEAM, jardines infantiles y salas cuna.
+- [[oguc-2.1.32]] — Los IPT pueden distinguir clases de equipamiento y limitar o fomentar actividades; si asignan equipamiento sin especificar clase, se admiten todas según las escalas de los arts. 2.1.33 y 2.1.36.
+- [[oguc-2.3.1]] — La red vial pública la define el instrumento de planificación (trazado y ancho entre líneas oficiales); permite asimilar vías existentes y fija criterios supletorios. Solo son franjas afectas las vías graficadas en el plan.
+- [[oguc-4.8.2]] — Instalaciones deportivas por carga de ocupación: vecinal (hasta 1.000), comunal (1.000-5.000) y regional o nacional (sobre 5.000); ubicación según IPT; camarines accesibles, primeros auxilios sobre 100 espectadores, graderías 0,75 x 0,50 m.
+- [[oguc-7.2.3]] — Permisos simplificados en zonas de catástrofe para reconstruir viviendas o edificaciones dañadas, edificar nuevas dentro de un plan y reponer (aumento máx. 20%); solo normas urbanísticas básicas; declaración jurada de inicio si no hay restricciones.
+- [[oguc-anexo-ds-75-2001]] — Transitorio del D.S. 75/2001: equipamiento admitido según art. 2.1.36 en predios con equipamiento del plan regulador; densidad bruta o neta según art. 1.1.2 (neta si no se indica); rige a los 60 días.
+- [[oguc-anexo-ds-259-2004]] — Transitorio D.S. 259/2004: por un año, se aceptan denominaciones antiguas de escalas y clases de equipamiento, y cuerpos salientes sobre antejardín hasta 2 m (antejardín de 5 m o más) o 1,20 m (menor) si el plan no los regula.
+
+### Mencionado en
+- [[oguc-titulo-2-cap-1]] — Planificación urbana y sus instrumentos: planes intercomunales, comunales y seccionales, límite urbano, imagen objetivo, participación, clases de equipamiento, usos de suelo y normas urbanísticas (arts. 2.1.1 a 2.1.43).
+- [[tema-cambio-destino-usos-suelo]] — Tipos de uso de suelo, clases y escalas de equipamiento, actividades en una vivienda, usos congelados, patentes y autorización de cambio de destino. GENERADO, no es texto oficial.
+- [[tema-carga-ocupacion]] — Entrada para la carga de ocupación: tabla de m² por persona (art. 4.2.4 OGUC) y umbrales que gatillan exigencias de evacuación, incendio, plazos de la DOM, escalas de equipamiento y Bomberos. GENERADO.
+<!-- generado:fin -->

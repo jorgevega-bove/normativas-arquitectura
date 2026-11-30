@@ -20,4 +20,9 @@ relaciones:
 **Artículo 89.-** En aquellos sectores protegidos bajo la categoría de Zona Típica o Zona de Conservación Histórica, o en alguna de las categorías que las reemplacen, deberán resguardarse los valores y atributos por los cuales dichas zonas fueron protegidas. En consecuencia, en tales áreas de protección de recursos de valor patrimonial cultural no podrán implementarse Planes Maestros de Regeneración.
 
 <!-- generado:inicio -->
+## Referenciado por
+
+### Mencionado en
+- [[lguc-titulo-2-cap-8]] — Regeneración de barrios o conjuntos habitacionales de vivienda de interés público altamente segregados o deteriorados: artículos 87 a 91.
+- [[tema-monumentos-zonas-tipicas]] — Entrada para obras en monumentos históricos y zonas típicas (Ley 17.288, D.S. 223/2016, Consejo de Monumentos) e inmuebles o zonas de conservación histórica (art. 60 bis LGUC). GENERADO.
 <!-- generado:fin -->

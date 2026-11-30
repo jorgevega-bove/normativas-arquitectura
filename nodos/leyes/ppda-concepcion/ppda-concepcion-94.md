@@ -29,4 +29,8 @@ Conjuntamente con el informe mencionado, la Superintendencia del Medio Ambiente 
 Dichos informes serán publicados anualmente en la página web del Ministerio del Medio Ambiente y/o en la página web de la SEREMI del Medio Ambiente.
 
 <!-- generado:inicio -->
+## Referenciado por
+
+### Mencionado en
+- [[ppda-concepcion-cap-10-sec-1]] — Fiscalización y verificación del cumplimiento (artículos 93 a 98): rol de la SMA, informes de avance, indicadores de salud, supervisión del monitoreo y plataforma de información ciudadana.
 <!-- generado:fin -->

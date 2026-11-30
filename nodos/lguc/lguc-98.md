@@ -26,4 +26,8 @@ El concejo municipal contará con treinta días hábiles para su pronunciamiento
 Obtenida la aprobación del concejo municipal, de manera expresa o por el vencimiento del plazo, el alcalde podrá sancionar el texto aprobatorio de la propuesta por decreto alcaldicio fundado. En los casos en que se trate de una propuesta de normas urbanísticas especiales que haya debido someterse al procedimiento de evaluación ambiental estratégica, la Secretaría Regional Ministerial de Vivienda y Urbanismo deberá remitir al municipio la resolución de término de dicho procedimiento en forma previa a dictar la resolución que sanciona la propuesta.
 
 <!-- generado:inicio -->
+## Referenciado por
+
+### Mencionado en
+- [[lguc-titulo-2-cap-9]] — Habilitación normativa de terrenos para proyectos de vivienda de interés público u obras que promuevan el acceso equitativo a bienes públicos urbanos relevantes: artículos 92 a 99.
 <!-- generado:fin -->

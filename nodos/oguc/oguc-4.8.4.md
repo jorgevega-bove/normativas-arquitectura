@@ -18,3 +18,11 @@ relaciones:
 ## Texto literal
 
 **Artículo 4.8.4.** Los locales destinados a piscinas públicas se regirán por las disposiciones contenidas en el D.S. N° 327, del Ministerio de Salud, de 1977, normado conforme a las disposiciones del Código Sanitario.
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Mencionado en
+- [[oguc-titulo-4-cap-8]] — Establecimientos deportivos y recreativos (arts. 4.8.1 a 4.8.5).
+- [[tema-cierros-obras-exteriores]] — Cierros, piscinas, pérgolas, quinchos, elementos en azotea, cuerpos salientes, ochavos, antenas y publicidad: si requieren permiso y qué normas cumplen. GENERADO, no es texto oficial.
+<!-- generado:fin -->

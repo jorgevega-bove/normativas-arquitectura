@@ -25,4 +25,8 @@ relaciones:
 En los actos señalados se fijará el plazo dentro del cual los propietarios deberán edificar de acuerdo con las nuevas normas de la zona de remodelación.
 
 <!-- generado:inicio -->
+## Referenciado por
+
+### Mencionado en
+- [[lguc-titulo-2-cap-6-parrafo-1]] — Zonas de remodelación: artículos 72 a 75.
 <!-- generado:fin -->

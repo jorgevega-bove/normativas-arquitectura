@@ -21,3 +21,10 @@ relaciones:
 ## Texto literal
 
 “Sistema de evacuación de personas”: conjunto de elementos arquitectónicos y dispositivos de apoyo con que cuenta una edificación para la evacuación de personas desde su interior.
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Mencionado en
+- [[tema-escaleras-rampas-evacuacion]] — Entrada para vías de evacuación (Cap. 4.2 OGUC): número y ancho de escaleras, huella y contrahuella, distancias máximas, pasillos, rampas, puertas de escape, barandas y reglas por destino. GENERADO.
+<!-- generado:fin -->

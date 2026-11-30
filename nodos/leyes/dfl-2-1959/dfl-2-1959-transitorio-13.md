@@ -19,4 +19,8 @@ modificaciones: []
 Artículo 13. No obstante lo dispuesto en el artículo 76, las instituciones de previsión mencionadas en el artículo 48 podrán, por el presente año, modificar los respectivos presupuestos, en conformidad a las normas legales vigentes al 30 de Julio de 1959.
 
 <!-- generado:inicio -->
+## Referenciado por
+
+### Mencionado en
+- [[dfl-2-1959-transitorios]] — Agrupa los 18 artículos transitorios del DFL 2/1959: recepción de obras anteriores, rebajas de deudas, régimen de la Ordenanza de Construcciones Económicas, traspaso de personal y contratos de las cajas de previsión.
 <!-- generado:fin -->

@@ -22,3 +22,13 @@ relaciones:
 Asimismo, en estos casos el Director de Obras Municipales podrá autorizar excepciones a las disposiciones contenidas en el Capítulo 4 de este mismo Título.
 
 El propietario de una edificación que la considere de interés urbanístico para la Comuna donde ésta se emplaza, podrá solicitar al Concejo Municipal, mediante carta dirigida al Alcalde, la declaración de construcción de interés patrimonial cultural mediante su incorporación, como inmueble de conservación histórica, al Plan Regulador Comunal o Seccional correspondiente. Para tal efecto, el interesado deberá acompañar el informe de un arquitecto especificando las características de la edificación y las cualidades urbanísticas que respaldan la solicitud.
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Mencionado en
+- [[oguc-titulo-2-cap-1]] — Planificación urbana y sus instrumentos: planes intercomunales, comunales y seccionales, límite urbano, imagen objetivo, participación, clases de equipamiento, usos de suelo y normas urbanísticas (arts. 2.1.1 a 2.1.43).
+- [[tema-cambio-destino-usos-suelo]] — Tipos de uso de suelo, clases y escalas de equipamiento, actividades en una vivienda, usos congelados, patentes y autorización de cambio de destino. GENERADO, no es texto oficial.
+- [[tema-monumentos-zonas-tipicas]] — Entrada para obras en monumentos históricos y zonas típicas (Ley 17.288, D.S. 223/2016, Consejo de Monumentos) e inmuebles o zonas de conservación histórica (art. 60 bis LGUC). GENERADO.
+- [[tema-seguridad-incendio]] — Entrada para seguridad contra incendio (Cap. 4.3 OGUC): tipos a–d y resistencia F, muros cortafuego, zona vertical de seguridad, detección, alumbrado, redes, compartimentación y Bomberos. GENERADO.
+<!-- generado:fin -->

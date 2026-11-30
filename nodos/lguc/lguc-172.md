@@ -39,4 +39,18 @@ Sin perjuicio de lo anterior, si se trata de proyectos que exijan la elaboració
 Si vencidos los plazos señalados en los incisos precedentes no se pide la recepción, o si habiendo sido solicitada es rechazada, el titular del proyecto deberá presentar un nuevo informe de mitigación y cumplir las medidas que se dispongan al aprobarlo para obtener la recepción definitiva. Lo anterior no afectará las etapas con mitigaciones parciales ya ejecutadas y recepcionadas, cuando la resolución aprobatoria del informe las haya considerado.
 
 <!-- generado:inicio -->
+## Referenciado por
+
+### Citado por
+- [[ley-20958-1]] — Modifica la LGUC: planos de detalle (art. 28 ter) y Título V (arts. 168-186) con mitigaciones viales (informe IMIV, plazo de 60 días), aportes al espacio público en dinero u obras, planes de inversión y aportes reembolsables.
+- [[ley-20958-2]] — Incorpora a la ley 18.696 el registro de consultores de informes de mitigación de impacto vial: requisitos, inhabilidades, infracciones, multas de 10 a 100 UTM, procedimiento sancionatorio de la Seremi y prescripción.
+- [[lguc-171]] — Los proyectos se registran en un sistema electrónico y la Seremi de Transportes indica si requieren informe de mitigación; el reglamento fija categorías e informes conjuntos. Sin las obras del plan de inversiones no hay recepción.
+- [[lguc-179]] — Los aportes en dinero se pagan antes de la recepción municipal; alternativamente pueden materializarse en estudios, proyectos u obras del plan de inversiones, con presupuesto aprobado por el municipio, ejecutados antes de la recepción.
+- [[oguc-1.5.1]] — Proyectos de crecimiento urbano con impacto relevante en movilidad deben aprobar un IMIV. Se acompaña comprobante o certificado de exención al pedir permiso; el IMIV mayor se exige para el permiso, el básico o intermedio para la recepción.
+- [[oguc-1.5.2]] — La resolución que aprueba el IMIV vigencia 3 años; con permiso se extiende hasta 10 años totales para pedir la recepción definitiva, tras lo cual se exige nuevo informe. No aplica a etapas ya mitigadas y recepcionadas.
+
+### Mencionado en
+- [[lguc-titulo-5-cap-2]] — Mitigaciones directas: artículos 170 a 174.
+- [[tema-aportes-espacio-publico-imiv]] — Aporte al espacio público por densificación (densidad × 11 / 2.000, tope 44%, pago antes de la recepción), IMIV y planes de inversiones (Ley 20.958). GENERADO, no es texto oficial.
+- [[tema-plazos-silencio-administrativo]] — Plazos de la DOM (25 días hábiles, art. 118 LGUC), silencio negativo, acta de observaciones, vigencias, reclamo ante la SEREMI y cómputo de días. GENERADO, no es texto oficial.
 <!-- generado:fin -->

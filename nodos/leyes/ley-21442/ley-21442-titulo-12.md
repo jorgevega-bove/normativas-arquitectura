@@ -25,4 +25,12 @@ DE LOS CONDOMINIOS DE VIVIENDAS DE INTERÉS PÚBLICO
 - [[ley-21442-titulo-12-parrafo-2]] Párrafo 2° Densificación predial
 
 <!-- generado:inicio -->
+## Referenciado por
+
+### Contiene
+- [[ley-21442-titulo-12-parrafo-1]] — Disposiciones especiales para condominios de viviendas de interés público (artículos 65 a 78).
+- [[ley-21442-titulo-12-parrafo-2]] — Densificación predial en condominios de viviendas de interés público (artículos 79 a 81).
+
+### Mencionado en
+- [[ley-21442-articulo-primero]] — Aprueba la ley sobre copropiedad inmobiliaria, en catorce títulos (régimen, derechos, reglamento, administración, bienes, gastos, seguridad, conflictos, constitución, exigencias urbanas y otros), título final y transitorias.
 <!-- generado:fin -->

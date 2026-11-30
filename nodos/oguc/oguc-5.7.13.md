@@ -24,3 +24,12 @@ relaciones:
 No se permitirá construir edificios que se apoyen en suelos movedizos, de tierra vegetal o pantanosos, que no hayan previsto las soluciones de ingeniería necesarias.
 
 Bajo responsabilidad del profesional competente autor del proyecto estructural, se podrá aceptar, también, la formación de un suelo artificial o la consolidación del existente, si se justificare debidamente la solución propuesta para las condiciones locales correspondientes, situación de las que deberá quedar constancia en el Libro de Obras, a falta de indicación al respecto en el citado proyecto.
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Mencionado en
+- [[oguc-titulo-5-cap-7]] — Capítulo sobre fundaciones (arts. 5.7.1 a 5.7.22).
+- [[tema-areas-riesgo]] — Entrada para predios en áreas de riesgo (inundación, remoción, falla geológica, volcán) o zonas no edificables: art. 60 LGUC, 2.1.17 OGUC, estudio fundado de riesgo, protección costera. GENERADO.
+- [[tema-subterraneos]] — Entrada para subterráneos: definición, adosamiento a deslindes y bajo antejardín, ocupación del 70%, constructibilidad, excavaciones y socalzados, evacuación y seguridad. GENERADO.
+<!-- generado:fin -->

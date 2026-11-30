@@ -76,3 +76,16 @@ Mientras no se dicten las demás Normas Técnicas Oficiales sobre sistemas de ro
 Si al solicitarse la recepción definitiva de una edificación, alguno de los elementos, materiales o componentes utilizados en ésta no figura en el Listado Oficial de Comportamiento al Fuego y no cuenta con certificación oficial conforme a este artículo, se deberá presentar una certificación de un profesional especialista, asimilando el elemento, material o componente propuesto a alguno de los tipos que indica el artículo 4.3.3. de este mismo Capítulo y adjuntar la certificación de éstos en el país de origen. Si no fuere posible tal asimilación, el Director de Obras Municipales exigirá que se presente una certificación de ensaye de laboratorio emitido por una Institución Oficial de Control Técnico de Calidad de los Materiales y Elementos Industriales para la Construcción.
 
 Para los efectos del presente Capítulo, se entenderá por componente, aquel producto destinado a la construcción que antes de su instalación presenta su forma definitiva, pero que sólo funciona conectado o formando parte de un elemento, tales como cerraduras, herrajes y rociadores.
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Citado por
+- [[oguc-4.3.3]] — Los edificios se proyectan según uno de cuatro tipos (a, b, c, d) con la resistencia al fuego F exigida a muros cortafuego, cajas de escalera, soportantes, tabiques, escaleras y techumbre; rige la mayor exigencia.
+- [[oguc-4.10.10]] — Centros comerciales cerrados de más de 500 personas: 2 m libres frente a locales, quioscos a 3 m, señales de salida a menos de 30 m, iluminación de emergencia con grupo electrógeno y señalización de prohibición de almacenar.
+- [[oguc-articulo-tercero]] — La OGUC rige 120 días después de su publicación; los incisos tercero y cuarto del art. 4.3.2 rigen desde el 17-06-1993.
+
+### Mencionado en
+- [[oguc-titulo-4-cap-3]] — Seguridad contra incendio: resistencia al fuego, clasificación de edificios, compartimentación, extintores, redes, detección y alarma (arts. 4.3.1 a 4.3.29).
+- [[tema-seguridad-incendio]] — Entrada para seguridad contra incendio (Cap. 4.3 OGUC): tipos a–d y resistencia F, muros cortafuego, zona vertical de seguridad, detección, alumbrado, redes, compartimentación y Bomberos. GENERADO.
+<!-- generado:fin -->

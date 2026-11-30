@@ -33,3 +33,13 @@ Los entramados de acero se constituirán con perfiles laminados. Los espacios in
 Los entramados de acero se apoyarán sobre cadenas de hormigón armado, debiendo recubrirse los extremos de los perfiles con hormigón de igual dosificación que la cadena.
 
 Los entramados de hormigón armado se fabricarán de acuerdo con las normas oficiales de hormigón armado y sus dimensiones deberán justificarse por el cálculo.
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Citado por
+- [[oguc-5.3.2]] — Restricciones por clase: C hasta 4 pisos y 5 m; D, G, H, I hasta 2 pisos y 2,60 m; F un piso y 3,5 m; E y H madera cumplen art. 5.6.8; uniones entre clases con resguardos sísmicos y térmicos.
+
+### Mencionado en
+- [[oguc-titulo-5-cap-6]] — Capítulo sobre condiciones mínimas de elementos sin cálculo de estabilidad: albañilería, pilares, cadenas, dinteles, tabiques, entramados de piso y madera (arts. 5.6.1 a 5.6.13).
+<!-- generado:fin -->

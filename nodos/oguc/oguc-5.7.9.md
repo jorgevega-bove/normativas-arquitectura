@@ -18,3 +18,10 @@ relaciones:
 ## Texto literal
 
 **Artículo 5.7.9.** La dosificación mínima del hormigón simple en cimientos será de 170 kgs de cemento por m3 de hormigón elaborado, sin contar el material desplazador que pueda emplearse.
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Mencionado en
+- [[oguc-titulo-5-cap-7]] — Capítulo sobre fundaciones (arts. 5.7.1 a 5.7.22).
+<!-- generado:fin -->

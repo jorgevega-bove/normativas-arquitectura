@@ -114,3 +114,22 @@ No transcritas (materia según índice). No hay circulares sobre la Ley 21.442 n
 - **Orden de los pasos:** el certificado exige el primer reglamento ya inscrito ([[ley-21442-48]], [[ley-21442-9]]); las unidades no se enajenan antes de la recepción definitiva de la unidad; el certificado sí permite reservas y promesas de compraventa, con la garantía del art. 138 bis ([[ley-21442-48]], [[lguc-138-bis]]).
 - **Vacíos:** la superficie de predio sobre la cual se exige dividir en sectores ([[ley-21442-55]]) la remite la ley a la OGUC y no se identificó el artículo; el grafo no contiene la norma técnica de planes de emergencia ([[ley-21442-transitorio-4]]); el formulario [[form-5.6]] es anterior a la ley (ver [[tramite-copropiedad-inmobiliaria]]).
 - **Transcripción:** el cuadro de quórums del art. 15 de la ley está en imágenes ([[ley-21442-15]]).
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Mencionado en
+- [[tema-accesibilidad-universal]] — Entrada para accesibilidad universal: art. 4.1.7 OGUC (ruta accesible, rampas, puertas, ascensores, baño accesible), espacio público (2.2.8), Ley 20.422 y plazos para edificios existentes. GENERADO.
+- [[tema-cambio-destino-usos-suelo]] — Tipos de uso de suelo, clases y escalas de equipamiento, actividades en una vivienda, usos congelados, patentes y autorización de cambio de destino. GENERADO, no es texto oficial.
+- [[tema-catastrofe-reconstruccion]] — Entrada para construir, reparar o regularizar en zonas de catástrofe: art. 116 bis D LGUC y Título 7 OGUC (permisos, recepciones y declaraciones juradas simplificadas, rol de la SEREMI). GENERADO.
+- [[tema-constructibilidad-ocupacion-densidad]] — Entrada para coeficientes de constructibilidad y ocupación de suelo, densidad (hab/ha, 2,8 y 1,4 hab/vivienda), cómo se calcula la superficie edificada (100%/50%, subterráneos) y predios en dos zonas. GENERADO.
+- [[tema-escaleras-rampas-evacuacion]] — Entrada para vías de evacuación (Cap. 4.2 OGUC): número y ancho de escaleras, huella y contrahuella, distancias máximas, pasillos, rampas, puertas de escape, barandas y reglas por destino. GENERADO.
+- [[tema-estacionamientos]] — Entrada para estacionamientos: dotación del plan regulador, rebajas, otro predio, medidas 2,5 x 5 m, cuota para discapacidad, bicicletas, accesos y rampas, edificios de estacionamiento. GENERADO.
+- [[tema-instalaciones-servicios-higienicos]] — Entrada para instalaciones domiciliarias y su acreditación en la recepción (5.9.x OGUC), aguas grises, ascensores, telecomunicaciones y dotación de servicios higiénicos por destino. GENERADO.
+- [[tema-ley-del-mono-regularizaciones]] — Entrada para regularizar construcciones: Ley 20.898 (viviendas, microempresas y equipamiento social, plazo 31-12-2027), obras anteriores a 1959, recargo del art. 133 LGUC y leyes vencidas. GENERADO.
+- [[tema-permisos-recepcion]] — Qué requiere permiso, tipos de permiso, CIP, anteproyecto, acta de observaciones, derechos, modificación de proyecto (5.1.17, 5.1.18, D.S. 68), caducidad y recepción definitiva. GENERADO, no es texto oficial.
+- [[tema-plazos-silencio-administrativo]] — Plazos de la DOM (25 días hábiles, art. 118 LGUC), silencio negativo, acta de observaciones, vigencias, reclamo ante la SEREMI y cómputo de días. GENERADO, no es texto oficial.
+- [[tema-seguridad-incendio]] — Entrada para seguridad contra incendio (Cap. 4.3 OGUC): tipos a–d y resistencia F, muros cortafuego, zona vertical de seguridad, detección, alumbrado, redes, compartimentación y Bomberos. GENERADO.
+- [[tema-subdivision-loteo-urbanizacion]] — Entrada para dividir predios y urbanizar: subdivisión, loteo con urbanización, divisiones afectas, copropiedad en predio afecto, urbanizaciones voluntarias (D.S. 5/2025), cesiones obligatorias y voluntarias del art. 70 LGUC, urbanizador, garantías, recepción de urbanización y subdivisión rural. GENERADO.
+- [[tema-vivienda-economica-dfl2]] — Entrada para viviendas económicas hasta 140 m² (DFL 2 y Título 6 OGUC): beneficios, conjuntos del art. 6.1.8, loteos DFL 2, vivienda social y progresiva, densificación e integradas. GENERADO.
+<!-- generado:fin -->

@@ -35,4 +35,18 @@ Los Cuerpos de Bomberos, después de recibidas las obras, estarán facultados pa
 Asimismo, después de recepcionadas las obras, las Direcciones de Obras Municipales podrán fiscalizar el cumplimiento de las normas sobre seguridad y conservación de las edificaciones.
 
 <!-- generado:inicio -->
+## Referenciado por
+
+### Citado por
+- [[ley-21442-articulo-segundo]] — Modifica la LGUC: añade al plan de emergencia y a la seguridad en los arts. 18, 105, 142 y 144, reemplazando "plan de evacuación" por "plan de emergencia" y "señalética" por "señalización".
+
+### Es fundamento de
+- [[actor-dom]] — Unidad municipal que emite certificados de informaciones previas, aprueba anteproyectos, otorga permisos, recibe obras, archiva declaraciones juradas y fiscaliza. GENERADO, no es texto oficial.
+- [[tramite-regularizacion-vivienda-ley-20898]] — Cómo regularizar con la Ley del Mono una vivienda existente al 04-02-2016 sin recepción definitiva: modalidad 1 (hasta 90 m² y avalúo 1.000 UF, con rebajas o exención de derechos) y modalidad 2 (hasta 140 m² y 2.000 UF); un solo certificado de la DOM vale como permiso y recepción; solicitudes hasta el 31-12-2027. GENERADO, no es texto oficial.
+
+### Mencionado en
+- [[lguc-titulo-3-cap-2-parrafo-5]] — Inspecciones y recepciones de obras: artículos 142 a 145 bis (incluidos 144 bis y 145 bis).
+- [[tema-permisos-recepcion]] — Qué requiere permiso, tipos de permiso, CIP, anteproyecto, acta de observaciones, derechos, modificación de proyecto (5.1.17, 5.1.18, D.S. 68), caducidad y recepción definitiva. GENERADO, no es texto oficial.
+- [[tema-revisores]] — Cuándo es obligatorio el revisor independiente o el de cálculo, qué revisan, efecto en plazos y derechos (-30%), responsabilidad e inspector técnico de obra. GENERADO, no es texto oficial.
+- [[tema-seguridad-incendio]] — Entrada para seguridad contra incendio (Cap. 4.3 OGUC): tipos a–d y resistencia F, muros cortafuego, zona vertical de seguridad, detección, alumbrado, redes, compartimentación y Bomberos. GENERADO.
 <!-- generado:fin -->

@@ -20,4 +20,8 @@ relaciones:
 **Artículo 52º.-** Se entenderá por límite urbano, para los efectos de la presente ley y de la Ley Orgánica de Municipalidades, la línea imaginaria que delimita las áreas urbanas y de extensión urbana que conforman los centros poblados, diferenciándolos del resto del área comunal.
 
 <!-- generado:inicio -->
+## Referenciado por
+
+### Mencionado en
+- [[lguc-titulo-2-cap-3]] — Límites urbanos: artículos 52 a 56 (incluido el 53 bis).
 <!-- generado:fin -->

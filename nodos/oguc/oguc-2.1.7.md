@@ -70,3 +70,16 @@ b) El reconocimiento de áreas de protección de recursos de valor natural y pat
 c) La definición de subdivisión predial mínima en los casos de los Planes Reguladores Metropolitanos de Santiago, Valparaíso y Concepción.
 
 d) Establecer los usos de suelo, para los efectos de la aplicación del artículo 55° de la Ley General de Urbanismo y Construcciones. Para estos efectos podrán establecerse condiciones adicionales de urbanización o equipamiento, así como condiciones asociadas a obras que aporten al cuidado ambiental, y consideraciones ambientales del desarrollo sustentable relativas a la mitigación y adaptación al cambio climático, conforme al artículo 183 de la Ley General de Urbanismo y Construcciones.
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Citado por
+- [[oguc-2.1.8]] — Documentos del Plan Regulador Intercomunal: Memoria Explicativa (objetivos, diagnóstico, estudios de movilidad, energía, sanitaria, riesgos y protección, participación, EAE), Ordenanza y Planos.
+- [[oguc-2.1.9-bis]] — Enmiendas no sustantivas al plan intercomunal: densidades +-20%, áreas verdes bajo 5%, vialidad, usos productivos; municipios opinan en 30 días, exposición 30 días y observaciones 15 días; aprueba el Consejo Regional sin imagen objetivo.
+- [[oguc-2.1.10-bis]] — Materias del Plan Regulador Comunal: límite urbano, vialidad, utilidad pública, conservación histórica, zonificación (usos, constructibilidad, alturas, rasantes, densidad), integración social, cierros e incentivos (no en zonas típicas).
+
+### Mencionado en
+- [[oguc-titulo-2-cap-1]] — Planificación urbana y sus instrumentos: planes intercomunales, comunales y seccionales, límite urbano, imagen objetivo, participación, clases de equipamiento, usos de suelo y normas urbanísticas (arts. 2.1.1 a 2.1.43).
+- [[tema-areas-riesgo]] — Entrada para predios en áreas de riesgo (inundación, remoción, falla geológica, volcán) o zonas no edificables: art. 60 LGUC, 2.1.17 OGUC, estudio fundado de riesgo, protección costera. GENERADO.
+<!-- generado:fin -->

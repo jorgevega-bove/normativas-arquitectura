@@ -44,4 +44,13 @@ i) Características de diseño, materialidad, resistencia estructural y segurida
 j) Características y condiciones tendientes a prevenir los delitos y garantizar la seguridad de las personas y sus bines <!-- errata en el original --> en el espacio público.
 
 <!-- generado:inicio -->
+## Referenciado por
+
+### Citado por
+- [[ley-21442-articulo-segundo]] — Modifica la LGUC: añade al plan de emergencia y a la seguridad en los arts. 18, 105, 142 y 144, reemplazando "plan de evacuación" por "plan de emergencia" y "señalética" por "señalización".
+
+### Mencionado en
+- [[lguc-titulo-3-cap-1-parrafo-1]] — Diseño de obras de urbanización y edificación: artículos 105 y 106.
+- [[tema-cierros-obras-exteriores]] — Cierros, piscinas, pérgolas, quinchos, elementos en azotea, cuerpos salientes, ochavos, antenas y publicidad: si requieren permiso y qué normas cumplen. GENERADO, no es texto oficial.
+- [[tema-rasantes]] — Entrada para rasantes (80°, 70°, 60° por región), su punto y nivel de aplicación, el volumen teórico y la opción de superarlas por sombra proyectada (arts. 2.6.11 a 2.6.14 OGUC). GENERADO, no es texto oficial.
 <!-- generado:fin -->

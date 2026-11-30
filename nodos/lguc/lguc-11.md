@@ -21,4 +21,12 @@ relaciones:
 **Artículo 11º.-** A falta del Director de Obras los permisos, autorizaciones y certificados establecidos en esta ley o en leyes especiales, incluidas las solicitudes para acogerse al régimen de copropiedad inmobiliaria, serán otorgados por la Secretaría Regional correspondiente del Ministerio de la Vivienda y Urbanismo. En estos casos, la Municipalidad sólo cobrará el 50% de los derechos correspondientes.
 
 <!-- generado:inicio -->
+## Referenciado por
+
+### Citado por
+- [[lguc-118-bis]] — Regula el reclamo ante la SEREMI contra resoluciones de la DOM: plazo de 30 días, contenido del escrito, admisibilidad y plazo de 40 días hábiles para resolver; permite también reposición ante la DOM.
+
+### Mencionado en
+- [[lguc-titulo-1-cap-2]] — Funcionarios: artículos 8 a 15 de la LGUC.
+- [[tema-copropiedad]] — Entrada para acoger un edificio o conjunto a copropiedad (Ley 21.442, D.S. 7/2025): certificado DOM, planos, exigencias urbanas, estacionamientos, cambio de destino y densificación predial. GENERADO.
 <!-- generado:fin -->

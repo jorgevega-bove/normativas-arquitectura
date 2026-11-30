@@ -107,3 +107,13 @@ OFJ/ MEB/ MLC
 
 - (No oficial) Versión modificada publicada por el MINVU: la DDU 271 (Ord. N° 0397, de 23.07.2014) derogó el numeral 4 (tachado en el original) y la DDU 300 (Ord. N° 0553, de 09.12.2015) agregó un numeral 5. Los recuadros rojos agregados se transcriben como notas al margen.
 - (No oficial) El cuerpo de la circular es una imagen escaneada; la capa de texto del PDF solo contiene los recuadros agregados. Por eso el texto principal se revisó completo contra la imagen durante la resolución (no hubo pasada B).
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Es fundamento de
+- [[tramite-modificacion-proyecto]] — Cómo aprobar cambios a un proyecto con permiso vigente antes de la recepción definitiva (art. 5.1.17 OGUC), o a una obra con DJ de inicio archivada (art. 1.6.8): antecedentes, derechos de 0,75 % proporcional más 1,5 % por superficie nueva, regla del 5 % si cambió la norma (art. 5.1.18) y variaciones menores que se aprueban junto con la recepción (art. 5.2.8). GENERADO, no es texto oficial.
+
+### Mencionado en
+- [[tema-conjunto-armonico-fusion]] — Entrada para el conjunto armónico (condiciones de dimensión y localización, aumentos de constructibilidad y altura, proyectos en varios predios) y el +30% de constructibilidad por fusión (art. 63 LGUC). GENERADO.
+<!-- generado:fin -->

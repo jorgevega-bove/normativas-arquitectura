@@ -54,3 +54,14 @@ PDF oficial: <https://www.minvu.gob.cl/wp-content/uploads/2019/07/FORMULARIO-2-3
 ## Fundamento
 
 [[oguc-5.1.4]], [[def-oguc-reconstruccion-de-una-edificacion]], [[oguc-1.6.3]], [[oguc-1.2.2]], [[oguc-1.4.3]], [[lguc-126]], [[lguc-130]], [[lguc-116-bis]], [[oguc-5.1.14]], [[ddu-446]], [[ddu-543]].
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Formulario usado por
+- [[tramite-permiso-alteracion-reparacion-reconstruccion]] — Permiso del art. 5.1.4 N° 3 OGUC para alterar (incluye restauración, rehabilitación y remodelación), reparar o reconstruir un edificio existente: antecedentes de las partes que cambian, derechos del 1 %, y regla clave desde el 25-04-2026: fuera de inmuebles o áreas de protección patrimonial estas obras deben ir por declaración jurada, no por permiso. GENERADO, no es texto oficial.
+
+### Mencionado en
+- [[form-2-1.4]] — Formulario con que el propietario (o promitente comprador) y el arquitecto piden a la DOM aprobar el anteproyecto de reconstrucción total o parcial de una edificación. GENERADO, no es texto oficial.
+- [[form-2-5.4]] — Formulario con que propietario y arquitecto piden a la DOM modificar un permiso de reconstrucción antes de la recepción; sigue el art. 5.1.17 OGUC y deja a la DOM la clasificación para derechos, sin consignación. GENERADO, no es texto oficial.
+<!-- generado:fin -->

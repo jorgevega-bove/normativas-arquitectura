@@ -118,4 +118,9 @@ Corresponderá al profesional competente del PSAT, informar la alternativa adopt
 Las viviendas deberán contar con un sistema de ventilación que garantice la calidad del aire interior. Lo anterior será acreditado por el profesional competente del PSAT al momento del ingreso del proyecto al SERVIU, según lo establecido en las normas NCh3308 y NCh3309, según corresponda. El sistema de ventilación deberá considerar sistemas mecánicos de extracción del aire con control de higrostato en baños y cocinas, pudiendo ser las entradas de aire natural o mecánica.
 
 <!-- generado:inicio -->
+## Referenciado por
+
+### Mencionado en
+- [[ppda-concepcion-cap-3-sec-3-1]] — Subsidios de reacondicionamiento térmico para viviendas existentes (artículos 22 a 24).
+- [[tema-eficiencia-energetica]] — Entrada para acondicionamiento térmico (art. 4.1.10 OGUC, texto D.S. 15 vigente desde 28.11.2025): transmitancia por zona, condensación, infiltración; permiso, recepción y PPDA. GENERADO.
 <!-- generado:fin -->

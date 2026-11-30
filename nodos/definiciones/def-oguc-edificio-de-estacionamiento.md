@@ -21,3 +21,10 @@ relaciones:
 ## Texto literal
 
 "Edificio de estacionamiento": el destinado a guardar vehículos motorizados y/o no motorizados.
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Mencionado en
+- [[tema-estacionamientos]] — Entrada para estacionamientos: dotación del plan regulador, rebajas, otro predio, medidas 2,5 x 5 m, cuota para discapacidad, bicicletas, accesos y rampas, edificios de estacionamiento. GENERADO.
+<!-- generado:fin -->

@@ -20,3 +20,10 @@ relaciones:
 **Artículo 4.13.12** Las estaciones de intercambio modal podrán emplazarse en las zonas en que el Instrumento de Planificación Territorial admita el uso de suelo equipamiento de las clases comercio o servicios. Estas estaciones deberán resolver al interior del predio la totalidad de las circulaciones, estacionamientos y demás componentes que se requieren para su funcionamiento de acuerdo a lo estipulado por el Manual de Vialidad Urbana (REDEVU) y el Manual de Señalización de Tránsito.
 
 En este tipo de terminales no podrán efectuarse servicios de aseo, carga de combustible, mantención o reparación de vehículos, ni podrán contener terminales de vehículos ni depósito de vehículos.
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Mencionado en
+- [[oguc-titulo-4-cap-13]] — Terminales de locomoción colectiva urbana: terminales de vehículos y depósitos, terminales externos y estaciones de intercambio modal (arts. 4.13.1 a 4.13.12).
+<!-- generado:fin -->

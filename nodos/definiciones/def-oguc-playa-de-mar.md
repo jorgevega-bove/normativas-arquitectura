@@ -21,3 +21,10 @@ relaciones:
 ## Texto literal
 
 “Playa de mar”: la extensión de tierra que las olas bañan y desocupan alternativamente hasta donde llegan en las más altas mareas.
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Mencionado en
+- [[tema-areas-riesgo]] — Entrada para predios en áreas de riesgo (inundación, remoción, falla geológica, volcán) o zonas no edificables: art. 60 LGUC, 2.1.17 OGUC, estudio fundado de riesgo, protección costera. GENERADO.
+<!-- generado:fin -->

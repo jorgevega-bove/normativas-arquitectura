@@ -26,3 +26,10 @@ Cumplido el plazo de exposición, el Alcalde dentro del plazo de treinta días s
 <!-- pág. 519 -->
 
 Una vez aprobada la propuesta, y dentro del plazo de treinta días, todos sus antecedentes técnicos y administrativos, junto con el acta de acuerdo del Concejo Municipal, deberán ser remitidos al Ministerio de Vivienda y Urbanismo, el que deberá pronunciarse dentro de los treinta días siguientes pudiendo formular observaciones y estableciendo un plazo para que la Municipalidad las subsane. Una vez recibidos los antecedentes que subsanen las observaciones, el mencionado Ministerio tendrá un plazo de treinta días para dictar el decreto supremo respectivo.
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Mencionado en
+- [[oguc-titulo-7-cap-1]] — Normas especiales y procedimiento para aprobar o modificar planes reguladores comunales, planes seccionales y planes intercomunales o metropolitanos en zonas de catástrofe (arts. 7.1.1 a 7.1.6).
+<!-- generado:fin -->

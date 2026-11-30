@@ -43,3 +43,10 @@ PDF oficial: <https://www.minvu.gob.cl/wp-content/uploads/2019/07/15-1.C-Conjunt
 ## Fundamento
 
 [[oguc-6.1.8]], [[lguc-116-bis]].
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Formulario usado por
+- [[tramite-vivienda-economica-dfl2]] — Qué es una vivienda económica o 'DFL 2' (hasta 140 m² edificados por vivienda), cómo se acoge el proyecto al pedir el permiso, qué normas especiales tiene en la OGUC (art. 6.1.5 superficies comunes, 6.1.8 conjuntos hasta 4 pisos, 6.2.5 loteo DFL 2) y qué beneficios tributarios da (contribuciones, rentas de arriendo, herencias), solo para personas naturales y hasta dos viviendas, desde la recepción definitiva. GENERADO, no es texto oficial.
+<!-- generado:fin -->

@@ -21,3 +21,11 @@ relaciones:
 ## Texto literal
 
 “Espacio público”: bien nacional de uso público, destinado a circulación y esparcimiento entre otros.
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Mencionado en
+- [[tema-aportes-espacio-publico-imiv]] — Aporte al espacio público por densificación (densidad × 11 / 2.000, tope 44%, pago antes de la recepción), IMIV y planes de inversiones (Ley 20.958). GENERADO, no es texto oficial.
+- [[tema-cambio-destino-usos-suelo]] — Tipos de uso de suelo, clases y escalas de equipamiento, actividades en una vivienda, usos congelados, patentes y autorización de cambio de destino. GENERADO, no es texto oficial.
+<!-- generado:fin -->

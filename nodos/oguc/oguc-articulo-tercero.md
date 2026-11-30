@@ -25,3 +25,10 @@ No obstante lo dispuesto en el inciso anterior, los incisos tercero y cuarto del
 Anótese, tómese razón y publíquese. - PATRICIO AYLWIN AZÓCAR, Presidente de la República. - Alberto Etchegaray Aubry, Ministro de Vivienda y Urbanismo.
 
 Lo que transcribo para su conocimiento. - Joan Mac Donald Maier, Subsecretaria de Vivienda y Urbanismo.
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Mencionado en
+- [[oguc]] — Raíz de la OGUC: resumen de modificaciones, artículos primero a tercero, Títulos 1 a 7 (disposiciones, planificación, urbanización, arquitectura, construcción, normas especiales y catástrofes), transitorios y anexo.
+<!-- generado:fin -->

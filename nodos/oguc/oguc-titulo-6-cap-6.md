@@ -30,3 +30,20 @@ DE LOS PROYECTOS DE VIVIENDAS INTEGRADAS.
 - [[oguc-6.6.6]]
 - [[oguc-6.6.7]]
 - [[oguc-6.6.8]]
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Contiene
+- [[oguc-6.6.1]] — El MINVU puede, por resolución, dar beneficios de normas urbanísticas en polígonos a proyectos de viviendas integradas: FSEV, Programa de Integración Social y Territorial, u otros con al menos 20% de viviendas con subsidio.
+- [[oguc-6.6.2]] — Los polígonos de beneficios para viviendas integradas se definen por cercanía a estaciones de transporte mayor (hasta 700 m), ejes de transporte (hasta 500 m) o sectores con cuatro equipamientos o parques y paraderos a 500 m.
+- [[oguc-6.6.3]] — Los beneficios para viviendas integradas incrementan densidad o capacidad de edificación: constructibilidad, ocupación de suelo, densidad, altura, subdivisión mínima, estacionamientos y rasantes (sin superar los ángulos del art. 2.6.3).
+- [[oguc-6.6.4]] — Las Seremi (o la DDU) proponen al Minvu los beneficios de normas urbanísticas, de oficio o a solicitud de municipios o gobiernos regionales (respuesta en 20 días hábiles), con informe de potencial urbano y tope de densidad de 800, 600 o 400 hab/ha.
+- [[oguc-6.6.5]] — La propuesta se consulta a los municipios (60 días, prorrogables 30) y luego el Ministro la aprueba o rechaza por resolución fundada, que se publica en el Diario Oficial y en el sitio del MINVU.
+- [[oguc-6.6.6]] — La resolución que establece los beneficios rige entre 5 y 10 años desde su publicación en el Diario Oficial; el MINVU puede revisarla, dejarla sin efecto o modificarla antes.
+- [[oguc-6.6.7]] — Los beneficios de viviendas integradas no se acumulan con otros (fusión de terrenos, conjunto armónico); el titular debe indicar en su solicitud que se acoge y la DOM lo consigna en permisos y recepciones.
+- [[oguc-6.6.8]] — Se calcula la cantidad de viviendas para beneficiarios de programas del Estado sobre el total del proyecto (fracciones según art. 1.4.8); se singularizan en permiso y recepción, y la primera compraventa debe constar en escritura.
+
+### Mencionado en
+- [[oguc-titulo-6]] — Reglamento especial de viviendas económicas: disposiciones y definiciones, urbanización, ejecución de obras, arquitectura, construcciones con financiamiento del Estado y viviendas integradas.
+<!-- generado:fin -->

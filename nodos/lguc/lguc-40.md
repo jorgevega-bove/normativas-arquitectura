@@ -22,4 +22,8 @@ relaciones:
 En las áreas metropolitanas la Secretaría Regional del Ministerio de la Vivienda y Urbanismo podrá asesorar a las Juntas de Alcaldes que se organicen para el estudio y resolución de problemas comunes a varios municipios, y que se aborden en la forma dispuesta en la Ley Orgánica de Municipalidades.
 
 <!-- generado:inicio -->
+## Referenciado por
+
+### Mencionado en
+- [[lguc-titulo-2-cap-2-parrafo-3]] — Planificación urbana intercomunal: artículos 34 a 40 (incluido el 37 bis).
 <!-- generado:fin -->

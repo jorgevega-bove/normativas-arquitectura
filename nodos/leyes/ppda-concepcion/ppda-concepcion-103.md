@@ -19,4 +19,8 @@ relaciones:
 **Artículo 103:** Durante la vigencia del presente decreto, los organismos y servicios públicos deberán anualmente determinar los requerimientos asociados al cumplimiento de las medidas y actividades establecidas en el presente decreto, a fin de solicitar el financiamiento que asegure dicho cumplimiento.
 
 <!-- generado:inicio -->
+## Referenciado por
+
+### Mencionado en
+- [[ppda-concepcion-cap-11]] — Capítulo de vigencia y otras disposiciones del Plan (artículos 101 a 103).
 <!-- generado:fin -->

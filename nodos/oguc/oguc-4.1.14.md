@@ -27,3 +27,15 @@ relaciones:
 3. Entre las fachadas con vano de recintos no habitables deberá contemplarse una distancia mínima libre horizontal de 3 metros.
 
 Se exceptúan de cumplir con las distancias mínimas establecidas en el inciso anterior, las fachadas con vano de recintos no habitables que se enfrenten a fachadas sin vano y las fachadas sin vano que se enfrenten entre sí.
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Citado por
+- [[oguc-4.1.13]] — Edificios colectivos no contiguos de un mismo proyecto: distancia libre frente a vanos habitables de 1/4, 1/3 o 1/2 de la altura según zona, con mínimos de 4, 6 u 8 m según altura del vano. Contiguos: unidos en 1/3 de su altura.
+
+### Mencionado en
+- [[oguc-titulo-4-cap-1]] — Condiciones de habitabilidad: requisitos de diseño, accesibilidad, iluminación, ventilación y dimensiones de las edificaciones (arts. 4.1.1 a 4.1.17).
+- [[tema-distanciamientos-adosamiento]] — Entrada para distanciamientos a deslindes (tabla del art. 2.6.3), adosamiento (40%, 3,5 m, 45°, muro F-60; art. 2.6.2), vanos hacia el vecino y distancias entre edificios de un mismo proyecto. GENERADO.
+- [[tema-habitabilidad]] — Entrada para habitabilidad (Cap. 4.1 OGUC): locales habitables, altura mínima 2,30 m, ventanas, ductos, acústica, distancias entre edificios de un proyecto, mansarda y exigencias por destino. GENERADO.
+<!-- generado:fin -->

@@ -24,3 +24,10 @@ relaciones:
 <!-- pág. 379 -->
 
 2. Indicación precisa del aprovechamiento de cursos de agua existentes, fuerza motriz y las medidas que se adoptarán para evitar perjuicios a las propiedades vecinas.
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Mencionado en
+- [[oguc-titulo-4-cap-14]] — Establecimientos industriales o de bodegaje (arts. 4.14.1 a 4.14.16).
+<!-- generado:fin -->

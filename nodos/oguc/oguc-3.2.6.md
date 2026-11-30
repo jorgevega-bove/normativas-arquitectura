@@ -28,3 +28,14 @@ relaciones:
 3. Carpetas de concreto asfáltico en caliente.
 
 4. Pavimentos de hormigón de cemento vibrado.
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Citado por
+- [[oguc-5.8.3]] — Medidas obligatorias del responsable de obras de construcción o demolición: control de polvo, aseo del espacio público, programa de horarios y herramientas ruidosas, autorización de explosivos y aviso al vecino por adosamientos subterráneos.
+- [[oguc-6.3.1]] — Urbanización mínima de viviendas sociales en área urbana y de expansión: agua potable, alcantarillado, aguas lluvia, pavimentación y electricidad, con soluciones simplificadas (arranques y uniones comunes para 2 viviendas, postes de madera).
+
+### Mencionado en
+- [[oguc-titulo-3-cap-2]] — Ejecución de obras de urbanización: agua potable, alcantarillado y aguas lluvias, electricidad, alumbrado y gas, telecomunicaciones, pavimentación, regadío y plantaciones (arts. 3.2.1 a 3.2.11).
+<!-- generado:fin -->

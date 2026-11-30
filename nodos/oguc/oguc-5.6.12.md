@@ -24,3 +24,10 @@ relaciones:
 2. Su estructura deberá estar arriostrada tanto en los planos horizontales, como en los verticales e inclinados, mediante diagonales de escuadría mínima de 19mm x 95mm.
 
 3. En zonas de frecuente ocurrencia de nevazones, la pendiente mínima, con respecto al plano horizontal, será de 60%. El diseño deberá impedir que se formen bolsones de nieve.
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Mencionado en
+- [[oguc-titulo-5-cap-6]] — Capítulo sobre condiciones mínimas de elementos sin cálculo de estabilidad: albañilería, pilares, cadenas, dinteles, tabiques, entramados de piso y madera (arts. 5.6.1 a 5.6.13).
+<!-- generado:fin -->

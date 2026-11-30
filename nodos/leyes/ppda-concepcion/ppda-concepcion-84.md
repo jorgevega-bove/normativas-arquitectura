@@ -19,4 +19,8 @@ relaciones:
 **Artículo 84:** Los organismos competentes intensificarán, durante el periodo de Gestión de Episodios Críticos, con los medios disponibles, las actividades de fiscalización que habitualmente realizan.
 
 <!-- generado:inicio -->
+## Referenciado por
+
+### Mencionado en
+- [[ppda-concepcion-cap-7]] — Plan operacional de gestión de episodios críticos (artículos 73 a 84): monitoreo, pronóstico, comunicación, declaración, polígonos, medidas por nivel, exenciones, colegios, deporte y fiscalización.
 <!-- generado:fin -->

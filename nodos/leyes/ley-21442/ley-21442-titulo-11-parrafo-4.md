@@ -24,4 +24,11 @@ De la subdivisión
 - [[ley-21442-64]] Artículo 64
 
 <!-- generado:inicio -->
+## Referenciado por
+
+### Contiene
+- [[ley-21442-64]] — La DOM puede aprobar la subdivisión de condominios existentes con propuesta y plano aprobados por el 66% de los derechos. En viviendas sociales, el 10% de copropietarios o la DOM pueden proponerla, con exención de derechos y de normas urbanísticas.
+
+### Mencionado en
+- [[ley-21442-titulo-11]] — Modificación, ampliación, subdivisión, fusión y demolición de la copropiedad: solicitudes ante la DOM, cambio de destino, demolición y subdivisión.
 <!-- generado:fin -->

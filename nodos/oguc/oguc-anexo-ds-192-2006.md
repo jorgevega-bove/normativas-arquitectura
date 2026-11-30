@@ -20,3 +20,11 @@ relaciones:
 Disposición Transitoria del D.S. 192 – D.O. 04.01.06
 
 Artículo Transitorio. - Lo dispuesto en el artículo 4.1.10. de la Ordenanza General de Urbanismo y Construcciones, en su texto reemplazado por el numeral 2 del artículo único de este decreto, comenzará a regir una vez transcurrido un año desde la fecha de publicación del presente decreto en el Diario Oficial.
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Mencionado en
+- [[oguc-anexo]] — Anexo de la OGUC con los artículos transitorios y las disposiciones de Contraloría de cada decreto modificatorio, desde el D.S. 89 de 1998 hasta el D.S. 29 de 2026.
+- [[tema-eficiencia-energetica]] — Entrada para acondicionamiento térmico (art. 4.1.10 OGUC, texto D.S. 15 vigente desde 28.11.2025): transmitancia por zona, condensación, infiltración; permiso, recepción y PPDA. GENERADO.
+<!-- generado:fin -->

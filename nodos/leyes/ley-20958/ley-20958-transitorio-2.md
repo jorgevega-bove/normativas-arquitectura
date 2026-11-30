@@ -25,4 +25,8 @@ a) El pago de las expropiaciones derivadas de las declaratorias de utilidad púb
 b) Tratándose de comunas que formen parte de áreas metropolitanas o que estén normadas por un plan regulador metropolitano o intercomunal, en los proyectos, obras, medidas y estudios incluidos en el plan intercomunal de inversiones en infraestructura de movilidad y espacio público.
 
 <!-- generado:inicio -->
+## Referenciado por
+
+### Mencionado en
+- [[ley-20958-transitorios]] — Reúne los artículos transitorios 1 a 5: vigencia gradual de aportes y mitigaciones, uso de aportes sin plan, municipios sin plan regulador, consulta pública y plazo del reglamento.
 <!-- generado:fin -->

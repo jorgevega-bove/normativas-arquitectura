@@ -81,3 +81,10 @@ Para edificación de dos pisos o un piso con mansarda, la longitud equivalente d
 9. Cuando los diafragmas reciban la carga de entramados horizontales que tengan sobrecargas mayores a 1,5 kPa (150 kgf/m2), pero menores que 3,0kPa (300 kgf/m2) se deberá duplicar la sección de los pies derechos afectados, o bien, disminuir su espaciamiento a la mitad.
 
 10. En zonas de probables vientos con velocidades superiores a 100 km/h, pero menores de 140 km/h, las alturas de las escuadrías de los pies derechos que conforman los tabiques verticales deberán aumentarse, como mínimo en un 40%.
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Mencionado en
+- [[oguc-titulo-5-cap-6]] — Capítulo sobre condiciones mínimas de elementos sin cálculo de estabilidad: albañilería, pilares, cadenas, dinteles, tabiques, entramados de piso y madera (arts. 5.6.1 a 5.6.13).
+<!-- generado:fin -->

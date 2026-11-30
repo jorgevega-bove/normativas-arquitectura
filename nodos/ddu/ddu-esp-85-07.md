@@ -95,3 +95,10 @@ DISTRIBUCIÓN.
 ## Notas
 
 - (No oficial) En la firma, la parte inferior del anillo del timbre no se lee; se marcó [ilegible] en vez de completarla.
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Mencionado en
+- [[tema-rasantes]] — Entrada para rasantes (80°, 70°, 60° por región), su punto y nivel de aplicación, el volumen teórico y la opción de superarlas por sombra proyectada (arts. 2.6.11 a 2.6.14 OGUC). GENERADO, no es texto oficial.
+<!-- generado:fin -->

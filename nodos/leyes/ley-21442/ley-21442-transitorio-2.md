@@ -23,4 +23,8 @@ Una vez que entre en vigencia el Registro Nacional de Administradores de Condomi
 Los administradores señalados en el inciso primero de este artículo tendrán un plazo de dieciocho meses para acreditar la aprobación de un curso de capacitación u obtener la certificación de competencia laboral referidos en el numeral 2 del inciso segundo del artículo 84, sin perjuicio del cumplimiento de los demás requisitos establecidos en dicho artículo. Si transcurrido ese plazo no se han inscrito en el Registro Nacional, se entenderán inhabilitados para continuar desempeñando el cargo de administrador.
 
 <!-- generado:inicio -->
+## Referenciado por
+
+### Mencionado en
+- [[ley-21442-transitorios]] — Disposiciones transitorias (artículos 1° a 11): reglamento de condominios antiguos, administradores en ejercicio, programas de viviendas sociales, plan de emergencia, seguros, plazos de reglamentos, estacionamientos y registro.
 <!-- generado:fin -->

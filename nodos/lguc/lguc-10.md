@@ -33,4 +33,8 @@ En este sentido, será condición previa el informe favorable del Asesor Urbanis
 c) Estudiar los programas anuales de desarrollo comunal para la materialización de los Planes Reguladores, y que faciliten la confección del presupuesto de inversiones de capital de la comuna.
 
 <!-- generado:inicio -->
+## Referenciado por
+
+### Mencionado en
+- [[lguc-titulo-1-cap-2]] — Funcionarios: artículos 8 a 15 de la LGUC.
 <!-- generado:fin -->

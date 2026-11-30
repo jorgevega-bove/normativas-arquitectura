@@ -67,4 +67,25 @@ Todas las publicaciones que señala este artículo deberán estar disponibles de
 La imagen objetivo aprobada en estos términos podrá utilizarse para tramitar la elaboración de uno o más anteproyectos simultáneamente para distintas porciones del territorio, conforme lo establezca la Ordenanza General. En estos casos no será necesario emitir un nuevo acto de inicio, y los plazos del artículo 27 ter continuarán transcurriendo para los procesos que se tramiten en forma simultánea. Para estos efectos, en caso de corresponder, el organismo encargado deberá adaptar el procedimiento de evaluación ambiental estratégica, y velará por la validación de lo ya realizado, de conformidad con el artículo 27 ter.
 
 <!-- generado:inicio -->
+## Referenciado por
+
+### Citado por
+- [[lguc-28-undecies]] — El Minvu mantiene un Portal Único con un observatorio de precios del suelo (datos del SII), un sistema sobre la elaboración de los IPT y otro sobre el estado de tramitación de permisos. Su incumplimiento es grave falta de probidad.
+- [[lguc-36]] — La Seremi Minvu elabora el anteproyecto de plan intercomunal o metropolitano con imagen objetivo, informe ambiental y consulta pública; las municipalidades opinan en 30 días (silencio es aprobación) y luego pasa al gobierno regional.
+- [[lguc-43]] — El municipio elabora el anteproyecto de plan comunal; opinan el gobierno regional (30 días) y la Seremi (20 días hábiles); luego audiencias (máx. 60 días), exposición de 30 días mínimo y aprobación del concejo en 60 días (silencio aprueba).
+- [[lguc-43-bis]] — En comunas con plan intercomunal o metropolitano, la Seremi revisa el plan comunal o seccional en 30 días y se promulga por decreto alcaldicio en 15 días hábiles; si es objetado, el consejo regional solo puede aprobarlo por acuerdo fundado.
+- [[lguc-43-ter]] — En comunas sin plan intercomunal, el plan comunal o seccional aprobado por el concejo se promulga por decreto alcaldicio y va a Contraloría para toma de razón, que se pronuncia en 3 meses, prorrogables un mes.
+- [[lguc-46]] — En comunas sin plan regulador pueden estudiarse planes seccionales, aprobados conforme a los arts. 28 octies y 43.
+- [[lguc-53]] — Trámite del límite urbano sin plan regulador: imagen objetivo, informe de Seremi Agricultura (15 días), exposición, aprobación del concejo (30 días) y promulgación; rige también para planes de comunas de hasta 20.000 habitantes.
+- [[oguc-2.1.4-ter]] — Los particulares pueden proponer por escrito a municipios o Seremi nuevos IPT o modificaciones, con contenido mínimo (identificación, instrumento, descripción y fundamentos); la autoridad responde fundadamente y la menciona en la memoria.
+- [[oguc-2.1.6]] — Municipios, gobiernos regionales y servicios informan a la Seremi nueve hitos de elaboración y aprobación de planes reguladores (inicio, imagen objetivo, acuerdo, consulta, aprobación, promulgación, publicación), por lo general en 15 días.
+- [[oguc-2.1.9]] — La Seremi Minvu elabora el plan intercomunal o metropolitano: imagen objetivo, consulta pública, municipios opinan en 30 días (silencio es aprobación) y aprueba el Gobierno Regional; sus disposiciones se incorporan a los planes comunales.
+- [[oguc-2.1.9-bis]] — Enmiendas no sustantivas al plan intercomunal: densidades +-20%, áreas verdes bajo 5%, vialidad, usos productivos; municipios opinan en 30 días, exposición 30 días y observaciones 15 días; aprueba el Consejo Regional sin imagen objetivo.
+- [[oguc-2.1.11]] — Tramitación del PRC: imagen objetivo, anteproyecto con informe ambiental, participación (exposición 30 días), concejo en 60 días, informe Seremi en 60 días y aprobación del Gobierno Regional; promulga alcalde o gobernador. Rige para modificaciones.
+- [[oguc-2.1.13]] — Enmiendas simplificadas al PRC (art. 45 LGUC) aprobadas por el Concejo: altura y densidad +-20% (50% con incentivos), constructibilidad, ocupación y predial 30% (50%), antejardín hasta 100%, cierros, rasantes, estacionamientos; sin imagen objetivo.
+- [[oguc-2.1.15]] — Sin PRC vigente se pueden aprobar Planes Seccionales (con vivienda de interés público si son residenciales) y Planes Seccionales de Zona de Remodelación; fija contenido de memoria, ordenanza y planos, exentos de imagen objetivo.
+- [[oguc-6.1.12]] — Define como proyectos Serviu del art. 50 LGUC los dirigidos a la marginalidad habitacional, y su procedimiento para modificar planes reguladores: solicitud a la Seremi, consulta al municipio (30 días), decreto supremo del Minvu y Diario Oficial.
+
+### Mencionado en
+- [[lguc-titulo-2-cap-2-parrafo-preliminar]] — Ámbitos de competencia y medidas de transparencia en la planificación urbana: artículos 28 a 28 undecies.
 <!-- generado:fin -->

@@ -35,3 +35,20 @@ Deberán quedar singularizadas en los respectivos permisos de edificación las v
 Las solicitudes y trámites para la obtención de certificados, autorizaciones y permisos de que trata esta Ordenanza, y los actos y demás documentos de las Direcciones de Obras Municipales, podrán ser efectuados o expedidos mediante medios electrónicos. En tal caso la Dirección de Obras Municipales respectiva y los interesados deberán cumplir con lo dispuesto en la Ley Nº19.799, sobre documentos electrónicos, firma electrónica y servicios de certificación de dicha firma, su reglamento y las normas técnicas vigentes sobre <!-- pág. 56 --> la materia, sin perjuicio del cumplimiento de todos los requisitos que para cada actuación establece esta Ordenanza.
 
 Para los efectos de lo dispuesto en el inciso anterior, los expedientes y documentos ingresados por medios electrónicos deberán almacenarse en un repositorio o archivo electrónico especialmente habilitado para la seguridad y permanencia de dicha documentación, cuya conservación e integridad será resguardada conforme a las normas técnicas sobre seguridad y confidencialidad del documento electrónico.
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Es fundamento de
+- [[doc-permiso-edificacion]] — Resolución de la DOM que autoriza la obra, entregada como cartón identificatorio, boleta y legajo de antecedentes timbrado dentro de 3 días hábiles desde el pago; su fotocopia se pide para modificar el proyecto. GENERADO, no es texto oficial.
+- [[tramite-permiso-alteracion-reparacion-reconstruccion]] — Permiso del art. 5.1.4 N° 3 OGUC para alterar (incluye restauración, rehabilitación y remodelación), reparar o reconstruir un edificio existente: antecedentes de las partes que cambian, derechos del 1 %, y regla clave desde el 25-04-2026: fuera de inmuebles o áreas de protección patrimonial estas obras deben ir por declaración jurada, no por permiso. GENERADO, no es texto oficial.
+- [[tramite-permiso-ampliacion-mayor-100-m2]] — Ampliar una edificación con recepción definitiva en más de 100 m² requiere permiso de edificación con los mismos antecedentes, plazos y derechos (1,5 %) que una obra nueva (art. 5.1.6 OGUC), sobre la parte ampliada. GENERADO, no es texto oficial.
+- [[tramite-permiso-demolicion]] — Demoler total o parcialmente un edificio: desde el 25-04-2026, fuera de inmuebles o áreas de protección patrimonial se hace con declaración jurada de inicio (0,75 %); el permiso (0,5 %) queda para inmuebles protegidos, con informe previo de arquitecto y autorización del CMN o la SEREMI en conservación histórica. Antecedentes del art. 5.1.4 N° 5 OGUC, certificado de desratización en demolición completa. GENERADO, no es texto oficial.
+- [[tramite-permiso-edificacion-obra-nueva]] — Cómo obtener de la DOM el permiso para construir un edificio nuevo: documentos (art. 5.1.6 OGUC), plazos (art. 118 LGUC), derechos (1,5 % del presupuesto), revisor independiente, anteproyecto opcional y casos en que se usa declaración jurada en vez de permiso. GENERADO, no es texto oficial.
+- [[tramite-permiso-obra-menor]] — Cómo ampliar una edificación con recepción definitiva hasta 100 m², modificarla sin tocar la estructura o ampliar una vivienda social con el permiso simplificado del art. 5.1.4 OGUC: antecedentes, plazo de 15 días, derechos, casos que deben ir por declaración jurada y obras del art. 5.1.2 que no necesitan permiso. GENERADO, no es texto oficial.
+
+### Mencionado en
+- [[oguc-titulo-1-cap-4]] — Disposiciones comunes a los permisos de urbanización y edificación (arts. 1.4.1 a 1.4.22): solicitudes, antecedentes, certificados, plazos, vigencia y sistema de información.
+- [[tema-cambio-destino-usos-suelo]] — Tipos de uso de suelo, clases y escalas de equipamiento, actividades en una vivienda, usos congelados, patentes y autorización de cambio de destino. GENERADO, no es texto oficial.
+- [[tema-permisos-recepcion]] — Qué requiere permiso, tipos de permiso, CIP, anteproyecto, acta de observaciones, derechos, modificación de proyecto (5.1.17, 5.1.18, D.S. 68), caducidad y recepción definitiva. GENERADO, no es texto oficial.
+<!-- generado:fin -->

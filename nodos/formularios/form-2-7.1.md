@@ -44,3 +44,13 @@ PDF oficial: <https://www.minvu.gob.cl/wp-content/uploads/2019/07/FORMULARIO-2-7
 ## Fundamento
 
 [[lguc-143]], [[lguc-144]], [[oguc-5.2.5]], [[oguc-5.2.6]].
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Formulario usado por
+- [[tramite-recepcion-definitiva]] — Trámite final ante la DOM para que una obra con permiso pueda habitarse o usarse: cuándo pedirla (obra totalmente terminada o parte habilitable), informes del arquitecto, revisor independiente e ITO, legajo de certificados del art. 5.2.6 OGUC, plan de emergencia, plazos del art. 118 LGUC, 1 cuota CORVI, recepciones parciales, variaciones menores y régimen simplificado de obras menores. GENERADO, no es texto oficial.
+
+### Mencionado en
+- [[form-2-7.2]] — Formulario con que el propietario y el arquitecto piden a la DOM la recepción definitiva, parcial o total, de una ampliación mayor de 100 m² con permiso; lista informes, certificados de instalaciones y modificaciones menores. GENERADO, no es texto oficial.
+<!-- generado:fin -->

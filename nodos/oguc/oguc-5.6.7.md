@@ -19,3 +19,11 @@ relaciones:
 ## Texto literal
 
 **Artículo 5.6.7.** Las edificaciones con estructura de madera que no se sometan a cálculo estructural, podrán tener hasta dos pisos, incluida la cubierta o mansarda, si la hubiere, y con una altura máxima de 7 m.
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Mencionado en
+- [[oguc-titulo-5-cap-6]] — Capítulo sobre condiciones mínimas de elementos sin cálculo de estabilidad: albañilería, pilares, cadenas, dinteles, tabiques, entramados de piso y madera (arts. 5.6.1 a 5.6.13).
+- [[tema-altura-edificacion]] — Entrada para la altura máxima: cómo se expresa y mide (metros, 3,50 m por piso), mansardas, elementos sobre la azotea, aumentos por conjunto armónico, límites por material y altura sin plan regulador. GENERADO.
+<!-- generado:fin -->

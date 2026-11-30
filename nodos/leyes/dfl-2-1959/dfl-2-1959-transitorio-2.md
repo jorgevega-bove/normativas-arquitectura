@@ -21,4 +21,8 @@ Artículo 2.o Las deudas hipotecarias provenientes de mutuos celebrados con ante
 Aquellas cuyo saldo actual está comprendido entre diez mil y veinte mil pesos, podrán ser canceladas con una rebaja de cinco mil pesos, siempre que su pago se haga dentro del mismo plazo.
 
 <!-- generado:inicio -->
+## Referenciado por
+
+### Mencionado en
+- [[dfl-2-1959-transitorios]] — Agrupa los 18 artículos transitorios del DFL 2/1959: recepción de obras anteriores, rebajas de deudas, régimen de la Ordenanza de Construcciones Económicas, traspaso de personal y contratos de las cajas de previsión.
 <!-- generado:fin -->

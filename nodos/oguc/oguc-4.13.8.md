@@ -18,3 +18,10 @@ relaciones:
 ## Texto literal
 
 **Artículo 4.13.8.** Los depósitos de vehículos podrán contener en su interior Terminales de Vehículos dando cumplimiento a la normativa general o específica que resulte aplicable.
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Mencionado en
+- [[oguc-titulo-4-cap-13]] — Terminales de locomoción colectiva urbana: terminales de vehículos y depósitos, terminales externos y estaciones de intercambio modal (arts. 4.13.1 a 4.13.12).
+<!-- generado:fin -->

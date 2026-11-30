@@ -24,4 +24,11 @@ De las infracciones
 - [[ley-21442-87]] Artículo 87
 
 <!-- generado:inicio -->
+## Referenciado por
+
+### Contiene
+- [[ley-21442-87]] — Las SEREMI de Vivienda conocen las infracciones de administradores y las clasifican en gravísimas, graves, menos graves y leves, según incumplimiento de las funciones del art. 20, reincidencia, información falsa o corte de servicios en catástrofe.
+
+### Mencionado en
+- [[ley-21442-titulo-14]] — Infracciones, reclamaciones, sanciones y procedimiento ante el incumplimiento de los administradores de condominios.
 <!-- generado:fin -->

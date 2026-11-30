@@ -21,3 +21,11 @@ relaciones:
 ## Texto literal
 
 "Edificación pareada": la que corresponde a dos edificaciones emplazadas a partir de un deslinde común, manteniendo una misma línea de fachada, altura y longitud de pareo. Las fachadas no pareadas deberán cumplir con las normas previstas para la edificación aislada.
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Mencionado en
+- [[tema-distanciamientos-adosamiento]] — Entrada para distanciamientos a deslindes (tabla del art. 2.6.3), adosamiento (40%, 3,5 m, 45°, muro F-60; art. 2.6.2), vanos hacia el vecino y distancias entre edificios de un mismo proyecto. GENERADO.
+- [[tema-sistemas-agrupamiento]] — Entrada para los tipos de agrupamiento (aislada, pareada, continua), el pareo simultáneo, la edificación continua y sus excepciones, aislada sobre continua y ampliaciones de casas pareadas. GENERADO.
+<!-- generado:fin -->

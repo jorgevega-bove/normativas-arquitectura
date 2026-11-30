@@ -89,3 +89,10 @@ Art. 5.1.10. OGUC coeficiente de ocupación de suelo
 ## Notas
 
 - (No oficial) En la distribución el original dice "Sra. Ministro"; se conserva y se marca como errata.
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Mencionado en
+- [[tema-constructibilidad-ocupacion-densidad]] — Entrada para coeficientes de constructibilidad y ocupación de suelo, densidad (hab/ha, 2,8 y 1,4 hab/vivienda), cómo se calcula la superficie edificada (100%/50%, subterráneos) y predios en dos zonas. GENERADO.
+<!-- generado:fin -->

@@ -28,4 +28,12 @@ Sólo cuando conforme al artículo 19 bis de la Ley General de Telecomunicacione
 Este régimen también será aplicable a la franja de 500 metros contigua al límite entre una zona urbana y rural determinado en el instrumento de planificación territorial que corresponda. 1
 
 <!-- generado:inicio -->
+## Referenciado por
+
+### Citado por
+- [[lguc-116-bis-e]] — Regula torres soporte de antenas de telecomunicaciones en áreas urbanas y rurales, con exigencias especiales en áreas de riesgo y protección y reglas de altura y distancia; remite a los arts. 116 bis F a I.
+
+### Mencionado en
+- [[lguc-titulo-3-cap-2-parrafo-1]] — Permisos: artículos 116 a 120, incluidos los 116 bis A a I, 118 bis, ter y quáter, y 119 bis.
+- [[tema-cierros-obras-exteriores]] — Cierros, piscinas, pérgolas, quinchos, elementos en azotea, cuerpos salientes, ochavos, antenas y publicidad: si requieren permiso y qué normas cumplen. GENERADO, no es texto oficial.
 <!-- generado:fin -->

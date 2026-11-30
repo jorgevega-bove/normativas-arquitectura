@@ -25,4 +25,12 @@ De los condominios de viviendas de interés público
 - [[ds-7-2025-47]] Artículo 47
 
 <!-- generado:inicio -->
+## Referenciado por
+
+### Contiene
+- [[ds-7-2025-46]] — El primer vendedor o el administrador debe comunicar a las empresas de servicios básicos la proporción de gastos comunes de cada unidad, a más tardar en el período de cobro siguiente a la inscripción del reglamento o su modificación.
+- [[ds-7-2025-47]] — En viviendas sociales con autofinanciamiento (arriendo de bienes comunes), la asamblea extraordinaria por mayoría absoluta puede eximir temporalmente del recargo mínimo de 5% y de la periodicidad mensual del fondo de reserva.
+
+### Mencionado en
+- [[ds-7-2025]] — Reglamento de la Ley 21.442 de copropiedad inmobiliaria. Ocho títulos: régimen, derechos y obligaciones, administración, seguridad, constitución, estacionamientos, viviendas de interés público y disposiciones generales.
 <!-- generado:fin -->

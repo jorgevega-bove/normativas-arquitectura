@@ -24,4 +24,11 @@ relaciones: {}
 - [[ppda-concepcion-27]] Artículo 27
 
 <!-- generado:inicio -->
+## Referenciado por
+
+### Contiene
+- [[ppda-concepcion-27]] — En tres años el Ministerio del Medio Ambiente, con Minvu y Energía, evalúa un proyecto de calefacción distrital para un conjunto habitacional en la zona y, si es favorable, solicita financiamiento.
+
+### Mencionado en
+- [[ppda-concepcion-cap-3-sec-3]] — Mejoramiento térmico de las viviendas: subsidios de reacondicionamiento de viviendas existentes, eficiencia térmica de viviendas nuevas, proyectos inmobiliarios y fiscalización y capacitación.
 <!-- generado:fin -->

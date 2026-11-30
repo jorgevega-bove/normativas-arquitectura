@@ -38,3 +38,14 @@ En los sectores destinados a las aposentadurías o a los asientos fijos, según 
 <!-- pág. 341 -->
 
 El diseño de la línea de visión para los espacios libres a los que se refiere el inciso precedente deberá ser similar al previsto para los demás espectadores, no pudiendo ser interrumpida por espectadores de pie en caso que les antecedan una o más filas de graderías, aposentadurías o asientos fijos. Estas mismas reglas se aplicarán a los anfiteatros o las graderías que se consulten al interior de espacios públicos o privados. Si contaren con escenario, se aplicará lo dispuesto sobre esta materia en el artículo 4.7.7. de esta Ordenanza.
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Citado por
+- [[oguc-4.8.1]] — Establecimientos deportivos y recreativos cumplen las condiciones generales de diseño, seguridad y habitabilidad; en graderías incluyen espacios libres de 1,20 x 0,90 m para sillas de ruedas según el art. 4.7.3.
+
+### Mencionado en
+- [[oguc-titulo-4-cap-7]] — Teatros y otros locales de reuniones (arts. 4.7.1 a 4.7.25).
+- [[tema-accesibilidad-universal]] — Entrada para accesibilidad universal: art. 4.1.7 OGUC (ruta accesible, rampas, puertas, ascensores, baño accesible), espacio público (2.2.8), Ley 20.422 y plazos para edificios existentes. GENERADO.
+<!-- generado:fin -->

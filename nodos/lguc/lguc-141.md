@@ -21,4 +21,8 @@ relaciones:
 **Artículo 141º.-** Derogado.
 
 <!-- generado:inicio -->
+## Referenciado por
+
+### Mencionado en
+- [[lguc-titulo-3-cap-2-parrafo-4]] — Obligaciones del urbanizador: artículos 134 a 141, incluido el 138 bis.
 <!-- generado:fin -->

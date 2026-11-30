@@ -25,4 +25,12 @@ De la constitución de la copropiedad inmobiliaria
 - [[ds-7-2025-42]] Artículo 42
 
 <!-- generado:inicio -->
+## Referenciado por
+
+### Contiene
+- [[ds-7-2025-41]] — Para acoger un condominio a copropiedad se presenta a la DOM solicitud, escritura del primer reglamento inscrito y planos. Verificado el cumplimiento normativo, la DOM otorga certificado y aprueba planos, que se archivan en el Conservador.
+- [[ds-7-2025-42]] — Al declararse el término de la copropiedad (art. 52 de la ley), la resolución de la DOM se archiva en el Registro de Propiedad del Conservador y se anota al margen en el reglamento, en las unidades y en el predio.
+
+### Mencionado en
+- [[ds-7-2025]] — Reglamento de la Ley 21.442 de copropiedad inmobiliaria. Ocho títulos: régimen, derechos y obligaciones, administración, seguridad, constitución, estacionamientos, viviendas de interés público y disposiciones generales.
 <!-- generado:fin -->

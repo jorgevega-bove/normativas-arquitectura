@@ -21,3 +21,13 @@ relaciones:
 ## Texto literal
 
 “Coeficiente de ocupación del suelo”: número que, multiplicado por la superficie total del predio, descontadas de esta última las áreas declaradas de utilidad pública, fija el máximo de metros cuadrados posibles de construir en el nivel de primer piso.
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Interpretado por
+- [[ddu-esp-49-07]] — Circular DDU-Específica N° 49/2007
+
+### Mencionado en
+- [[tema-constructibilidad-ocupacion-densidad]] — Entrada para coeficientes de constructibilidad y ocupación de suelo, densidad (hab/ha, 2,8 y 1,4 hab/vivienda), cómo se calcula la superficie edificada (100%/50%, subterráneos) y predios en dos zonas. GENERADO.
+<!-- generado:fin -->

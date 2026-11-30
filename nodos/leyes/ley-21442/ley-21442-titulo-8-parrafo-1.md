@@ -25,4 +25,12 @@ De la resolución judicial
 - [[ley-21442-45]] Artículo 45
 
 <!-- generado:inicio -->
+## Referenciado por
+
+### Contiene
+- [[ley-21442-44]] — Los juzgados de policía local conocen los conflictos de copropiedad: pueden anular el reglamento o acuerdos de asamblea, citar asamblea con notario, exigir rendición de cuentas, convocar elección de comité y actuar como amigable componedor.
+- [[ley-21442-45]] — Las resoluciones dictadas en las gestiones del art. 44 son apelables según el Título III de la ley 18.287.
+
+### Mencionado en
+- [[ley-21442-titulo-8]] — Fórmulas de resolución de conflictos en la copropiedad: judicial, arbitraje y extrajudicial.
 <!-- generado:fin -->

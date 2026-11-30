@@ -22,3 +22,13 @@ DE LAS GARANTÍAS DE LAS OBRAS
 ## Contenido
 
 - [[oguc-3.3.1]]
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Contiene
+- [[oguc-3.3.1]] — Garantía de obras de urbanización pendientes: la DOM fija plazo de ejecución y exige garantía por el monto total; se puede reemplazar o ampliar plazo por fuerza mayor. No procede urbanización garantizada para urbanizaciones voluntarias (2.2.4 Bis).
+
+### Mencionado en
+- [[oguc-titulo-3]] — Urbanización: permisos de las obras y sus trámites, ejecución de las obras, garantías y recepción de obras con sus transferencias e inscripciones.
+<!-- generado:fin -->

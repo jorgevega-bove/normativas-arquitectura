@@ -38,4 +38,15 @@ Tanto a las torres soporte de antenas y sistemas radiantes de transmisión de te
 Sin perjuicio de lo antes señalado, las torres soporte de antenas y sistemas radiantes de transmisión de telecomunicaciones de hasta 18 metros que cumplan con las condiciones de armonización con la arquitectura y el entorno urbano y diseñadas para colocalizar antenas y sistemas radiantes de terceros concesionarios que provean a la comunidad servicio telefónico móvil o de transmisión de datos, se regirán por lo dispuesto en el presente artículo, debiendo acompañar, además de los antecedentes señalados en dicho artículo, los dispuestos en la letra d) del artículo anterior y el acuerdo de colocalización respectivo.
 
 <!-- generado:inicio -->
+## Referenciado por
+
+### Citado por
+- [[lguc-116-bis-e]] — Regula torres soporte de antenas de telecomunicaciones en áreas urbanas y rurales, con exigencias especiales en áreas de riesgo y protección y reglas de altura y distancia; remite a los arts. 116 bis F a I.
+
+### Interpretado por
+- [[ddu-266]] — Circular DDU 266
+
+### Mencionado en
+- [[lguc-titulo-3-cap-2-parrafo-1]] — Permisos: artículos 116 a 120, incluidos los 116 bis A a I, 118 bis, ter y quáter, y 119 bis.
+- [[tema-distanciamientos-adosamiento]] — Entrada para distanciamientos a deslindes (tabla del art. 2.6.3), adosamiento (40%, 3,5 m, 45°, muro F-60; art. 2.6.2), vanos hacia el vecino y distancias entre edificios de un mismo proyecto. GENERADO.
 <!-- generado:fin -->

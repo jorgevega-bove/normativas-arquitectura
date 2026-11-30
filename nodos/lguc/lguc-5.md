@@ -20,4 +20,11 @@ relaciones:
 **Artículo 5º.-** A las Municipalidades corresponderá aplicar esta ley, la Ordenanza General, las Normas Técnicas y demás Reglamentos, en sus acciones administrativas relacionadas con la planificación urbana, urbanización y construcción, y a través de las acciones de los servicios de utilidad pública respectivos, debiendo velar, en todo caso, por el cumplimiento de sus disposiciones.
 
 <!-- generado:inicio -->
+## Referenciado por
+
+### Citado por
+- [[lguc-143]] — El constructor debe aplicar medidas de gestión y control de calidad (documento en obra y declaración jurada final); en edificios de uso público es obligatorio un ITO independiente inscrito. Exige Libro de Obras permanente en faena.
+
+### Mencionado en
+- [[lguc-titulo-1-cap-1]] — Normas de competencia de la LGUC, en los artículos 1 a 7 (incluido el 2 bis).
 <!-- generado:fin -->

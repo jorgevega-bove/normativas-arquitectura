@@ -25,4 +25,9 @@ Disposiciones transitorias de la ley N°20.296, D.O. 23.10.08.
 **Artículo 1°.-** Las modificaciones introducidas por esta ley, también se aplicarán para la mantención y certificación de instalaciones existentes a su entrada en vigencia y comenzarán a regir cuando entre en funcionamiento el Registro a que se refiere el artículo 3°, o en un plazo máximo de dos años.
 
 <!-- generado:inicio -->
+## Referenciado por
+
+### Mencionado en
+- [[lguc-transitorios]] — Artículos transitorios de la LGUC: 49 disposiciones del DFL 458 original y de leyes y decretos posteriores sobre regularizaciones, antenas, zonas de catástrofe, utilidad pública y aportes al espacio público.
+- [[tema-instalaciones-servicios-higienicos]] — Entrada para instalaciones domiciliarias y su acreditación en la recepción (5.9.x OGUC), aguas grises, ascensores, telecomunicaciones y dotación de servicios higiénicos por destino. GENERADO.
 <!-- generado:fin -->

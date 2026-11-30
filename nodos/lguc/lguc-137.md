@@ -30,4 +30,8 @@ Mientras no estén ejecutadas y recibidas las obras de pavimentación de esta se
 Los notarios no autorizarán las escrituras ni los Conservadores de Bienes Raíces inscribirán las transferencias y adjudicaciones que no cumplan con los requisitos señalados en los incisos precedentes, para cuyo efecto aquéllos deberán exigir el correspondiente certificado del Secretario Regional Ministerial o del Director de Obras Municipales, que se insertará en la escritura respectiva.
 
 <!-- generado:inicio -->
+## Referenciado por
+
+### Mencionado en
+- [[lguc-titulo-3-cap-2-parrafo-4]] — Obligaciones del urbanizador: artículos 134 a 141, incluido el 138 bis.
 <!-- generado:fin -->

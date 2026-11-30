@@ -65,3 +65,19 @@ En los edificios colectivos deberá contemplarse al menos un estacionamiento, de
 En caso de edificios de estacionamientos distribuidos en niveles sobre el respectivo predio y/o en el subsuelo de éste, los estacionamientos para personas con discapacidad serán ubicados preferentemente en el nivel que tiene salida peatonal directa al espacio público. Cuando se fraccione esta cuota, éstos se ubicarán en el nivel que tiene salida directa al espacio público y en los niveles inmediatamente sobre o bajo éste, conectándose a través de la ruta accesible y salvando los desniveles que corresponda mediante rampas antideslizantes, las que deberán tener un ancho mínimo de 1,5 m y cumplir con lo establecido en el numeral 2 del artículo 4.1.7. de esta Ordenanza; sin perjuicio que existan ascensores. Esta misma regla se aplicará a los edificios de estacionamientos que se emplacen en el espacio público y/o en el subsuelo de éste.
 
 Los estacionamientos requeridos podrán disponerse como estacionamientos dobles, esto es, uno detrás de otro dispuestos en forma perpendicular a la circulación vehicular, en hasta un 30% del total.
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Citado por
+- [[oguc-2.6.17]] — Condominios tipo B deben dejar terreno común para vialidad, áreas verdes y equipamiento como un loteo; en tipos A y B se exige ruta accesible de 1,20 x 2,10 m y los pavimentos se reciben como obras complementarias.
+- [[oguc-4.8.3]] — Estacionamientos de instalaciones deportivas según el IPT; los de discapacidad son el 50% de los espacios para espectadores en silla de ruedas, mínimo 2, conectados por ruta accesible.
+- [[oguc-6.2.9]] — Condominios de densificación predial (ley 21.442): hasta 3 viviendas nuevas más la existente, o 4 en predio vacío (hasta 12 con programa Minvu), en predios de 100 m2 o más, con normas propias de altura, adosamiento, distanciamientos y patio.
+
+### Mencionado en
+- [[oguc-titulo-2-cap-4]] — Estacionamientos, accesos y salidas vehiculares (arts. 2.4.1 a 2.4.6), incluidos los de bicicletas.
+- [[tema-accesibilidad-universal]] — Entrada para accesibilidad universal: art. 4.1.7 OGUC (ruta accesible, rampas, puertas, ascensores, baño accesible), espacio público (2.2.8), Ley 20.422 y plazos para edificios existentes. GENERADO.
+- [[tema-cambio-destino-usos-suelo]] — Tipos de uso de suelo, clases y escalas de equipamiento, actividades en una vivienda, usos congelados, patentes y autorización de cambio de destino. GENERADO, no es texto oficial.
+- [[tema-estacionamientos]] — Entrada para estacionamientos: dotación del plan regulador, rebajas, otro predio, medidas 2,5 x 5 m, cuota para discapacidad, bicicletas, accesos y rampas, edificios de estacionamiento. GENERADO.
+- [[tema-habitabilidad]] — Entrada para habitabilidad (Cap. 4.1 OGUC): locales habitables, altura mínima 2,30 m, ventanas, ductos, acústica, distancias entre edificios de un proyecto, mansarda y exigencias por destino. GENERADO.
+<!-- generado:fin -->

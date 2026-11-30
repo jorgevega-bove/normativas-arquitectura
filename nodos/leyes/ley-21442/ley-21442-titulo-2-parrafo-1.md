@@ -25,4 +25,12 @@ De los derechos de los copropietarios
 - [[ley-21442-4]] Artículo 4°
 
 <!-- generado:inicio -->
+## Referenciado por
+
+### Contiene
+- [[ley-21442-3]] — Cada copropietario es dueño exclusivo de su unidad y comunero de los bienes comunes; esos derechos son inseparables de la unidad y se fijan en el reglamento según el avalúo fiscal de cada unidad.
+- [[ley-21442-4]] — Uso de los bienes comunes según el reglamento o su naturaleza y destino; vías interiores vehiculares de condominios residenciales son de tránsito calmado a máximo 30 km/h. Protege derechos de ocupantes, en especial de vivienda social.
+
+### Mencionado en
+- [[ley-21442-titulo-2]] — Derechos y obligaciones de los copropietarios.
 <!-- generado:fin -->

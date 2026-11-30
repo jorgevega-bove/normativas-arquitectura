@@ -19,3 +19,18 @@ relaciones:
 ## Texto literal
 
 **Artículo 5.2.3.** Los funcionarios de la Dirección de Obras Municipales, el Revisor Independiente y el Inspector Técnico, tendrán libre acceso a las obras con el fin de verificar el cumplimiento de las disposiciones anteriores.
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Citado por
+- [[oguc-7.3.1]] — Las normas de los arts. 5.2.1 a 5.2.4 sobre construcción se aplican a obras ejecutadas conforme a los arts. 7.2.2 y 7.2.3 y a las del Capítulo 6 del Título 1.
+
+### Es fundamento de
+- [[actor-inspector-tecnico-obra]] — Profesional independiente del constructor, inscrito en el registro MINVU, que supervisa que la obra se ejecute conforme a las normas técnicas, al permiso y a sus modificaciones; obligatorio en edificios de uso público; informa en la recepción definitiva. GENERADO, no es texto oficial.
+- [[actor-revisor-independiente]] — Profesional inscrito en el registro MINVU que revisa e informa a la DOM que el proyecto y la obra cumplen la normativa; obligatorio en edificios de uso público, voluntario en lo demás. Reduce plazos y derechos. GENERADO, no es texto oficial.
+
+### Mencionado en
+- [[oguc-titulo-5-cap-2]] — Capítulo sobre fiscalización de obras y recepciones (arts. 5.2.1 a 5.2.10): inspección de la DOM, recepción definitiva total o parcial, documentos exigidos, ocupación antes de recibir y plano para Bomberos.
+- [[tema-revisores]] — Cuándo es obligatorio el revisor independiente o el de cálculo, qué revisan, efecto en plazos y derechos (-30%), responsabilidad e inspector técnico de obra. GENERADO, no es texto oficial.
+<!-- generado:fin -->

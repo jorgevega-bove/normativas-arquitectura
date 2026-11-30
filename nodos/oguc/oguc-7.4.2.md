@@ -18,3 +18,11 @@ relaciones:
 ## Texto literal
 
 **Artículo 7.4.2.** Otorgado un permiso o recepción definitiva de obras por parte de la Secretaría Regional Ministerial de Vivienda y Urbanismo conforme a lo dispuesto en este Capítulo, dicha Secretaria, para los efectos de archivo y catastro, deberá remitir los planos y antecedentes de la construcción, a la respectiva Dirección de Obras Municipales en un plazo no superior a treinta días contados desde el otorgamiento del permiso o recepción según corresponda, junto con el pago de los derechos municipales correspondientes.
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Mencionado en
+- [[oguc-titulo-7-cap-4]] — Permisos y recepciones de obras otorgados por las SEREMI de Vivienda en zonas de catástrofe (arts. 7.4.1 y 7.4.2).
+- [[tema-catastrofe-reconstruccion]] — Entrada para construir, reparar o regularizar en zonas de catástrofe: art. 116 bis D LGUC y Título 7 OGUC (permisos, recepciones y declaraciones juradas simplificadas, rol de la SEREMI). GENERADO.
+<!-- generado:fin -->

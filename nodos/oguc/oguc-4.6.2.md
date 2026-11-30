@@ -18,3 +18,10 @@ relaciones:
 ## Texto literal
 
 **Artículo 4.6.2.** Los departamentos anexos o los destinados al culto, tales como casas de habitaciones, conventos, salas de congregaciones, locales destinados a la enseñanza, deben cumplir con las condiciones de esta Ordenanza, en cuanto les sean aplicables.
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Mencionado en
+- [[oguc-titulo-4-cap-6]] — Edificios destinados al culto y locales anexos (arts. 4.6.1 y 4.6.2).
+<!-- generado:fin -->

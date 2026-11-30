@@ -37,3 +37,10 @@ Planta esquemática, sin escala, de la azotea del último piso, rectangular, con
 - Abajo a la derecha, otra "Terraza".
 
 Qué ilustra: numeral 3, letras b) y c). Los elementos del inciso vigésimo (salas de máquinas, cajas de escalera, chimeneas, pérgolas, quinchos) ocupan como máximo el 25 % de la azotea; el resto puede destinarse a terrazas, piscinas, vegetación, jardineras y elementos ornamentales (inciso vigésimo primero).
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Mencionado en
+- [[ddu-456]] — Circular DDU 456
+<!-- generado:fin -->

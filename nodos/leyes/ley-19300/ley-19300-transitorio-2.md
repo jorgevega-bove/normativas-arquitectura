@@ -23,4 +23,8 @@ La Comisión Regional del Medio Ambiente de la Región Metropolitana, se constit
 Una vez constituida la Comisión Regional del Medio Ambiente de la Región Metropolitana o vencido el plazo señalado en el inciso anterior, entrará en vigencia el artículo 84 de esta ley y quedará disuelta, automáticamente, la Comisión Especial de Descontaminación de la Región Metropolitana.
 
 <!-- generado:inicio -->
+## Referenciado por
+
+### Mencionado en
+- [[ley-19300-transitorios]] — Artículos transitorios 1 a 7 de la ley 19.300, sobre su aplicación inicial, plazos y sucesión de la Comisión Nacional del Medio Ambiente.
 <!-- generado:fin -->

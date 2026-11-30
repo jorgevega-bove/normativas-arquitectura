@@ -25,4 +25,8 @@ Sólo podrá acreditarse la fecha de iniciación de las obras con el certificado
 El préstamo máximo individual que se otorgue no podrá exceder de ochenta sueldos vitales mensuales del departamento de Santiago, y será reajustable de acuerdo con el régimen del artículo 68.o de este decreto con fuerza de ley. Será requisito para concederlo, además de los que establezcan las leyes y reglamentos de cada institución, el que el interesado transforme las demás deudas hipotecarias que graven la propiedad en favor de cualquiera institución de previsión o de la Corporación de la Vivienda, en deuda reajustable de acuerdo con el régimen del citado artículo 68.o.
 
 <!-- generado:inicio -->
+## Referenciado por
+
+### Mencionado en
+- [[dfl-2-1959-transitorios]] — Agrupa los 18 artículos transitorios del DFL 2/1959: recepción de obras anteriores, rebajas de deudas, régimen de la Ordenanza de Construcciones Económicas, traspaso de personal y contratos de las cajas de previsión.
 <!-- generado:fin -->

@@ -36,3 +36,10 @@ relaciones:
 7. La altura mínima entre el piso y el cielo, medida en el eje del asiento más alto, no será inferior a 2,50 m.
 
 8. La distancia horizontal entre el muro de boca y el asiento más próximo, destinado a los espectadores, no podrá ser inferior a 6 m en los teatros de representaciones, ni a 5 m en las salas de audiciones musicales o exhibiciones cinematográficas y otras salas de reunión. La distancia de la pantalla en las exhibiciones cinematográficas al espectador más próximo será de 10 m como mínimo.
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Mencionado en
+- [[oguc-titulo-4-cap-7]] — Teatros y otros locales de reuniones (arts. 4.7.1 a 4.7.25).
+<!-- generado:fin -->

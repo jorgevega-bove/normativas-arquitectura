@@ -21,4 +21,8 @@ relaciones:
 **Artículo 26º.-** Derogado.
 
 <!-- generado:inicio -->
+## Referenciado por
+
+### Mencionado en
+- [[lguc-titulo-1-cap-4]] — Sanciones: artículos 20 a 26 de la LGUC.
 <!-- generado:fin -->

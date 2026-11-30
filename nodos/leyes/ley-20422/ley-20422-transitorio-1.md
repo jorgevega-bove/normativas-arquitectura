@@ -29,4 +29,9 @@ Las exigencias señaladas en el artículo 31 deberán ser implementadas dentro d
 INCISO DEROGADO.
 
 <!-- generado:inicio -->
+## Referenciado por
+
+### Mencionado en
+- [[ley-20422-transitorios]] — Reúne los artículos transitorios 1 a 6: plazos de accesibilidad, reforma al Código del Trabajo, sucesión de Fonadis y del Registro, y plazos de reglamentos.
+- [[tema-accesibilidad-universal]] — Entrada para accesibilidad universal: art. 4.1.7 OGUC (ruta accesible, rampas, puertas, ascensores, baño accesible), espacio público (2.2.8), Ley 20.422 y plazos para edificios existentes. GENERADO.
 <!-- generado:fin -->

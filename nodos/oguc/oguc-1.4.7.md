@@ -32,3 +32,23 @@ Se entenderá que un proyecto se ajusta íntegramente al anteproyecto aprobado p
 Para los efectos de este artículo se entenderá por elementos sustantivos de un anteproyecto de edificación, el o los destinos contemplados y su volumetría general. La constructibilidad aprobada en el anteproyecto podrá aumentarse sólo hasta un 20% y siempre que ello esté permitido en las disposiciones vigentes del Instrumento de Planificación Territorial respectivo al momento de ingresar la solicitud de permiso.
 
 En el caso de anteproyectos de loteo, se entenderá que se mantienen los elementos sustantivos de estos cuando el número de lotes no se aumenta en más de un 20% y la superficie destinada a vialidad, áreas verdes y equipamiento no se disminuye en más de un 20%.
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Interpretado por
+- [[ddu-esp-01-07]] — Circular DDU-Específica N° 01/2007
+
+### Es fundamento de
+- [[actor-revisor-independiente]] — Profesional inscrito en el registro MINVU que revisa e informa a la DOM que el proyecto y la obra cumplen la normativa; obligatorio en edificios de uso público, voluntario en lo demás. Reduce plazos y derechos. GENERADO, no es texto oficial.
+- [[doc-informe-arquitecto-proyectista]] — En permisos de una sola vivienda, viviendas progresivas o infraestructuras sanitarias, el arquitecto puede presentar un informe bajo declaración jurada en lugar del informe del revisor independiente. GENERADO, no es texto oficial.
+- [[doc-informe-arquitecto-recepcion]] — Informe del arquitecto (y en obras menores, del arquitecto proyectista o supervisor) que certifica que la obra se ejecutó conforme al permiso y sus modificaciones; requisito legal de toda solicitud de recepción definitiva. GENERADO, no es texto oficial.
+- [[doc-resolucion-anteproyecto]] — Resolución de la DOM que aprueba un anteproyecto; su fotocopia se acompaña al permiso para que este se rija por las normas con que se aprobó. GENERADO, no es texto oficial.
+- [[tramite-anteproyecto-edificacion-obra-nueva]] — Trámite opcional previo al permiso: la DOM aprueba los aspectos urbanísticos esenciales de un proyecto y congela las normas con que se aprobó por 180 días (1 año si supera 10.000 m² o requiere pronunciamiento de otro servicio), contados desde la aprobación. Antecedentes del art. 5.1.5 OGUC, plazo de 15 días, consignación de hasta 10 % de los derechos, y regla de ajuste del permiso al anteproyecto (destinos y volumetría, +20 % de constructibilidad). GENERADO, no es texto oficial.
+- [[tramite-permiso-edificacion-obra-nueva]] — Cómo obtener de la DOM el permiso para construir un edificio nuevo: documentos (art. 5.1.6 OGUC), plazos (art. 118 LGUC), derechos (1,5 % del presupuesto), revisor independiente, anteproyecto opcional y casos en que se usa declaración jurada en vez de permiso. GENERADO, no es texto oficial.
+- [[tramite-recepcion-definitiva]] — Trámite final ante la DOM para que una obra con permiso pueda habitarse o usarse: cuándo pedirla (obra totalmente terminada o parte habilitable), informes del arquitecto, revisor independiente e ITO, legajo de certificados del art. 5.2.6 OGUC, plan de emergencia, plazos del art. 118 LGUC, 1 cuota CORVI, recepciones parciales, variaciones menores y régimen simplificado de obras menores. GENERADO, no es texto oficial.
+
+### Mencionado en
+- [[oguc-titulo-1-cap-4]] — Disposiciones comunes a los permisos de urbanización y edificación (arts. 1.4.1 a 1.4.22): solicitudes, antecedentes, certificados, plazos, vigencia y sistema de información.
+- [[tema-revisores]] — Cuándo es obligatorio el revisor independiente o el de cálculo, qué revisan, efecto en plazos y derechos (-30%), responsabilidad e inspector técnico de obra. GENERADO, no es texto oficial.
+<!-- generado:fin -->

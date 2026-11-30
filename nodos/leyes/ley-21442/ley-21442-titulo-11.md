@@ -27,4 +27,14 @@ DE LA MODIFICACIÓN, AMPLIACIÓN, SUBDIVISIÓN, FUSIÓN Y DEMOLICIÓN DE LA COPR
 - [[ley-21442-titulo-11-parrafo-4]] Párrafo 4° De la subdivisión
 
 <!-- generado:inicio -->
+## Referenciado por
+
+### Contiene
+- [[ley-21442-titulo-11-parrafo-1]] — Solicitudes ante la dirección de obras municipales por modificación o ampliación de la copropiedad (artículo 61).
+- [[ley-21442-titulo-11-parrafo-2]] — Cambio de destino de unidades en el condominio (artículo 62).
+- [[ley-21442-titulo-11-parrafo-3]] — Demolición de la copropiedad (artículo 63).
+- [[ley-21442-titulo-11-parrafo-4]] — Subdivisión en la copropiedad (artículo 64).
+
+### Mencionado en
+- [[ley-21442-articulo-primero]] — Aprueba la ley sobre copropiedad inmobiliaria, en catorce títulos (régimen, derechos, reglamento, administración, bienes, gastos, seguridad, conflictos, constitución, exigencias urbanas y otros), título final y transitorias.
 <!-- generado:fin -->

@@ -24,3 +24,14 @@ relaciones:
 Las normas de la Ley General de Urbanismo y Construcciones y de esta Ordenanza priman sobre las disposiciones contempladas en los Instrumentos de Planificación Territorial que traten las mismas materias. Asimismo, estos instrumentos constituyen un sistema en el cual las disposiciones del instrumento de mayor nivel, propias de su ámbito de competencia, tienen primacía y son obligatorias para los de menor nivel.
 
 La Planificación Urbana deberá contemplar, en todos sus niveles, criterios de integración e inclusión social y urbana en la forma dispuesta en esta Ordenanza.
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Citado por
+- [[oguc-anexo-ds-177-2003]] — Transitorio del D.S. 177/2003: por seis meses los municipios pueden aplicar las clases de equipamiento de sus planes aunque difieran del art. 2.1.33; luego rige ese artículo.
+- [[oguc-anexo-ds-259-2004]] — Transitorio D.S. 259/2004: por un año, se aceptan denominaciones antiguas de escalas y clases de equipamiento, y cuerpos salientes sobre antejardín hasta 2 m (antejardín de 5 m o más) o 1,20 m (menor) si el plan no los regula.
+
+### Mencionado en
+- [[oguc-titulo-2-cap-1]] — Planificación urbana y sus instrumentos: planes intercomunales, comunales y seccionales, límite urbano, imagen objetivo, participación, clases de equipamiento, usos de suelo y normas urbanísticas (arts. 2.1.1 a 2.1.43).
+<!-- generado:fin -->

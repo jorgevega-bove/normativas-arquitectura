@@ -30,4 +30,12 @@ Sin perjuicio de lo anterior, los instrumentos podrán establecer, sólo para te
 Excepcionalmente, si un plan regulador intercomunal o metropolitano modifica normas de su ámbito de competencia propio, y deja sin regulación sectores dentro de un territorio planificado por un plan regulador de nivel comunal, podrá establecer disposiciones transitorias con carácter supletorio en dichos sectores con el objeto de evitar un desfase entre los niveles de planificación y permitir su coherencia. Estas disposiciones no serán imperativas para el nivel inferior y quedarán sin efecto al momento de entrar en vigencia la modificación del instrumento de planificación territorial de nivel comunal que contenga las nuevas normas para el sector en cuestión.
 
 <!-- generado:inicio -->
+## Referenciado por
+
+### Citado por
+- [[lguc-93]] — Las normas urbanísticas especiales no modifican el plan comunal ni pueden alterar límite urbano, utilidad pública, riesgos o áreas de protección, ni aplicarse en suelos de valor natural o regidos por plan intercomunal (salvo supletorio).
+- [[oguc-2.1.10-bis]] — Materias del Plan Regulador Comunal: límite urbano, vialidad, utilidad pública, conservación histórica, zonificación (usos, constructibilidad, alturas, rasantes, densidad), integración social, cierros e incentivos (no en zonas típicas).
+
+### Mencionado en
+- [[lguc-titulo-2-cap-2-parrafo-preliminar]] — Ámbitos de competencia y medidas de transparencia en la planificación urbana: artículos 28 a 28 undecies.
 <!-- generado:fin -->

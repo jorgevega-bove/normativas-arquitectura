@@ -24,4 +24,11 @@ Del objeto del reglamento
 - [[ley-21442-8]] Artículo 8°
 
 <!-- generado:inicio -->
+## Referenciado por
+
+### Contiene
+- [[ley-21442-8]] — El reglamento de copropiedad fija derechos, cuotas, multas, administración y bienes comunes (letras a–l). No puede prohibir mascotas ni sistemas contra caídas en ventanas; consta en escritura e inscripción en el conservador.
+
+### Mencionado en
+- [[ley-21442-titulo-3]] — Reglamento de copropiedad: su objeto, el primer reglamento, la acción de impugnación y la aplicación supletoria del reglamento de la ley.
 <!-- generado:fin -->

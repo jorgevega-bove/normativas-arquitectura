@@ -24,4 +24,8 @@ En el caso que se regule la leña como combustible, prevalecerán las exigencias
 La fiscalización de esta medida será competencia de la Superintendencia del Medio Ambiente, en adelante SMA, en conformidad a sus atribuciones.
 
 <!-- generado:inicio -->
+## Referenciado por
+
+### Mencionado en
+- [[ppda-concepcion-cap-3-sec-1]] — Regula el uso y la calidad de la leña (artículos 4 a 11): leña seca, registro de comerciantes, información al comprador, fiscalización y fomento.
 <!-- generado:fin -->

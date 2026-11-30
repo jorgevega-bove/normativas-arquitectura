@@ -18,3 +18,14 @@ relaciones:
 ## Texto literal
 
 **Artículo 1.4.13.** En el caso de denegación presuntiva de un permiso, el Secretario Regional Ministerial de Vivienda y Urbanismo resolverá conforme a los antecedentes que le hayan sido presentados dentro de los plazos que se establecen en el artículo 118 de la Ley General de Urbanismo y Construcciones. Ante la falta de antecedentes entregados por el Director de Obras Municipales, el citado Secretario Regional resolverá con el solo mérito de los antecedentes proporcionados por el reclamante, ordenando, si fuera procedente, el otorgamiento inmediato del permiso requerido.
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Es fundamento de
+- [[tramite-permiso-edificacion-obra-nueva]] — Cómo obtener de la DOM el permiso para construir un edificio nuevo: documentos (art. 5.1.6 OGUC), plazos (art. 118 LGUC), derechos (1,5 % del presupuesto), revisor independiente, anteproyecto opcional y casos en que se usa declaración jurada en vez de permiso. GENERADO, no es texto oficial.
+
+### Mencionado en
+- [[oguc-titulo-1-cap-4]] — Disposiciones comunes a los permisos de urbanización y edificación (arts. 1.4.1 a 1.4.22): solicitudes, antecedentes, certificados, plazos, vigencia y sistema de información.
+- [[tema-plazos-silencio-administrativo]] — Plazos de la DOM (25 días hábiles, art. 118 LGUC), silencio negativo, acta de observaciones, vigencias, reclamo ante la SEREMI y cómputo de días. GENERADO, no es texto oficial.
+<!-- generado:fin -->

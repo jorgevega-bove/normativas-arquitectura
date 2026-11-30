@@ -21,3 +21,10 @@ relaciones:
 ## Texto literal
 
 “Terreno de playa”: la faja de terreno de propiedad del Fisco de hasta 80 metros de ancho, medida desde la línea de la playa de la costa del litoral y desde la ribera en los ríos y lagos.
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Mencionado en
+- [[tema-areas-riesgo]] — Entrada para predios en áreas de riesgo (inundación, remoción, falla geológica, volcán) o zonas no edificables: art. 60 LGUC, 2.1.17 OGUC, estudio fundado de riesgo, protección costera. GENERADO.
+<!-- generado:fin -->

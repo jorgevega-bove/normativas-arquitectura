@@ -19,3 +19,10 @@ relaciones:
 ## Texto literal
 
 **Artículo 4.2.23.** El ancho mínimo requerido conforme al artículo 4.2.5. de este mismo Capítulo debe cumplirse, en el caso de las puertas, sumando los anchos libres de salida de cada una. Dicha medida no podrá ser inferior al ancho mínimo requerido para los pasillos que sirven a las puertas.
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Mencionado en
+- [[oguc-titulo-4-cap-2]] — Condiciones generales de seguridad: carga de ocupación, alturas mínimas, barandas, vías de evacuación, escaleras, pasillos, rampas, puertas de escape y señalización (arts. 4.2.1 a 4.2.29).
+<!-- generado:fin -->

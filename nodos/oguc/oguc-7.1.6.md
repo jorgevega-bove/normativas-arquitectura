@@ -26,3 +26,11 @@ La Memoria Explicativa, la Ordenanza y el o los Planos que componen el plan regu
 Para efectos del cumplimiento de lo dispuesto en la letra b) del artículo 28 undecies de la Ley General de Urbanismo y Construcciones, en lo referido al Sistema de Información de los procesos de elaboración y aprobación de los Instrumentos de Planificación, se deberá dar cumplimiento a lo dispuesto en el artículo 2.1.6. de esta Ordenanza, en lo que corresponda.
 
 En caso que el plan regulador o plan seccional, o su modificación, considere a su vez establecer o modificar el límite urbano, el Alcalde o el Secretario Regional Ministerial de Vivienda y Urbanismo, según corresponda, deberá informar de esta determinación a la oficina regional del Servicio de Impuestos Internos, dentro del plazo de cinco días, contados desde la publicación del decreto promulgatorio, señalando a su vez la zona considerada para estos efectos.
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Mencionado en
+- [[oguc-titulo-7-cap-1]] — Normas especiales y procedimiento para aprobar o modificar planes reguladores comunales, planes seccionales y planes intercomunales o metropolitanos en zonas de catástrofe (arts. 7.1.1 a 7.1.6).
+- [[tema-catastrofe-reconstruccion]] — Entrada para construir, reparar o regularizar en zonas de catástrofe: art. 116 bis D LGUC y Título 7 OGUC (permisos, recepciones y declaraciones juradas simplificadas, rol de la SEREMI). GENERADO.
+<!-- generado:fin -->

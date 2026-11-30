@@ -24,4 +24,9 @@ Como parte del proceso de desarrollo urbano, dichas subdivisiones se controlará
 En las áreas rurales, la subdivisión de dichos terrenos fiscales para una finalidad no agrícola, requerirá el informe previo favorable de la Secretaría Regional correspondiente del Ministerio de la Vivienda y Urbanismo. En estos casos, deberán ejecutarse las obras mínimas de urbanización que señale para cada subdivisión la misma Secretaría Regional.
 
 <!-- generado:inicio -->
+## Referenciado por
+
+### Mencionado en
+- [[lguc-titulo-2-cap-5]] — Subdivisión y urbanización del suelo: artículos 65 a 71.
+- [[tema-subdivision-loteo-urbanizacion]] — Entrada para dividir predios y urbanizar: subdivisión, loteo con urbanización, divisiones afectas, copropiedad en predio afecto, urbanizaciones voluntarias (D.S. 5/2025), cesiones obligatorias y voluntarias del art. 70 LGUC, urbanizador, garantías, recepción de urbanización y subdivisión rural. GENERADO.
 <!-- generado:fin -->

@@ -31,4 +31,14 @@ PARRAFO 3º.- Del Saneamiento de Poblaciones
 - [[lguc-82]] Artículo 82
 
 <!-- generado:inicio -->
+## Referenciado por
+
+### Contiene
+- [[lguc-79]] — Las municipalidades deben desarrollar las acciones de rehabilitación y saneamiento de poblaciones deterioradas o insalubres, coordinadas con los planes del MINVU.
+- [[lguc-80]] — La municipalidad puede, con cargo a su presupuesto, comprar terrenos para erradicar poblaciones mal emplazadas, aportar a obras de agua, alcantarillado, pavimento y electricidad, y hacer áreas verdes; cobra reembolsos en cuotas con la contribución.
+- [[lguc-81]] — Para evitar el deterioro de barrios, la municipalidad puede fijar plazos de reparación, ordenar cierros de sitios eriazos (mín. 6 meses), exigir conexión a redes y demoler construcciones en ruina o ilegales, con multa.
+- [[lguc-82]] — La municipalidad debe promover y organizar la participación de la comunidad en conservación de árboles y aceras, planes anuales de obras vecinales, casetas telefónicas y refugios en paraderos.
+
+### Mencionado en
+- [[lguc-titulo-2-cap-6]] — Renovación urbana: zonas de remodelación, zonas de construcción obligatoria y saneamiento de poblaciones.
 <!-- generado:fin -->

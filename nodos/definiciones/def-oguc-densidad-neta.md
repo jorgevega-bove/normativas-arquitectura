@@ -21,3 +21,10 @@ relaciones:
 ## Texto literal
 
 “Densidad neta”: Número de unidades por unidad de superficie, siendo ésta última la del predio en que se emplaza el proyecto, descontada, en su caso, la parte afecta a declaración de utilidad pública establecida en el respectivo Instrumento de Planificación Territorial.
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Mencionado en
+- [[tema-constructibilidad-ocupacion-densidad]] — Entrada para coeficientes de constructibilidad y ocupación de suelo, densidad (hab/ha, 2,8 y 1,4 hab/vivienda), cómo se calcula la superficie edificada (100%/50%, subterráneos) y predios en dos zonas. GENERADO.
+<!-- generado:fin -->

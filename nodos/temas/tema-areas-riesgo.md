@@ -74,3 +74,13 @@ No transcritas (materia según índice):
 - **Dependencia del IPT:** el área de riesgo y sus normas las fija el plan regulador; sin plan que la declare no se puede exigir el estudio por esta vía. Confirmar en el CIP.
 - **Organismo competente:** el art. 2.1.17 exige aprobación del "organismo competente" sin nombrarlo; según la naturaleza del riesgo puede ser un servicio sectorial (práctica, sin norma). Las profesiones idóneas para falla geológica están en la [[ddu-552]], no transcrita.
 - **No cargadas:** Ley 21.364 (gestión del riesgo de desastres), Decreto 86/2023 y Ley 21.741.
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Mencionado en
+- [[tema-catastrofe-reconstruccion]] — Entrada para construir, reparar o regularizar en zonas de catástrofe: art. 116 bis D LGUC y Título 7 OGUC (permisos, recepciones y declaraciones juradas simplificadas, rol de la SEREMI). GENERADO.
+- [[tema-ley-del-mono-regularizaciones]] — Entrada para regularizar construcciones: Ley 20.898 (viviendas, microempresas y equipamiento social, plazo 31-12-2027), obras anteriores a 1959, recargo del art. 133 LGUC y leyes vencidas. GENERADO.
+- [[tema-monumentos-zonas-tipicas]] — Entrada para obras en monumentos históricos y zonas típicas (Ley 17.288, D.S. 223/2016, Consejo de Monumentos) e inmuebles o zonas de conservación histórica (art. 60 bis LGUC). GENERADO.
+- [[tema-subdivision-loteo-urbanizacion]] — Entrada para dividir predios y urbanizar: subdivisión, loteo con urbanización, divisiones afectas, copropiedad en predio afecto, urbanizaciones voluntarias (D.S. 5/2025), cesiones obligatorias y voluntarias del art. 70 LGUC, urbanizador, garantías, recepción de urbanización y subdivisión rural. GENERADO.
+<!-- generado:fin -->

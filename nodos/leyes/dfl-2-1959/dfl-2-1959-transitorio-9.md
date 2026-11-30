@@ -21,4 +21,8 @@ Artículo 9.o La Dirección General de Impuestos Internos deberá, a requerimien
 La transferencia de estas propiedades estará exenta del impuesto contemplado en el número 37.o del artículo 7.o del decreto con fuerza de ley N.o 371, de 1953.
 
 <!-- generado:inicio -->
+## Referenciado por
+
+### Mencionado en
+- [[dfl-2-1959-transitorios]] — Agrupa los 18 artículos transitorios del DFL 2/1959: recepción de obras anteriores, rebajas de deudas, régimen de la Ordenanza de Construcciones Económicas, traspaso de personal y contratos de las cajas de previsión.
 <!-- generado:fin -->

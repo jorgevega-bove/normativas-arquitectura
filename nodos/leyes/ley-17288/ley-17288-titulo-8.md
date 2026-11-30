@@ -27,4 +27,14 @@ De los canjes y préstamos entre Museos
 - [[ley-17288-36]] Artículo 36 (derogado)
 
 <!-- generado:inicio -->
+## Referenciado por
+
+### Contiene
+- [[ley-17288-33]] — Los Museos del Estado del Servicio Nacional del Patrimonio Cultural pueden canjear o prestarse colecciones repetidas entre sí, con autorización fundada del Director Nacional.
+- [[ley-17288-34]] — Los Museos del Estado pueden canjear o prestar a museos o instituciones científicas privadas solventes, calificadas por el Director Nacional, y prestar o dar en comodato al Congreso y la Corte Suprema a petición de sus presidentes.
+- [[ley-17288-35]] — Los Museos del Estado pueden canjear o prestar piezas a museos extranjeros bajo el artículo 43 de la ley 16.441 y con informe favorable del Consejo de Monumentos Nacionales.
+- [[ley-17288-36]] — Derogado.
+
+### Mencionado en
+- [[ley-17288]] — Ley de Monumentos Nacionales. Cubre monumentos históricos, públicos, arqueológicos y paleontológicos, conservación de caracteres ambientales (zonas típicas), santuarios de la naturaleza, registro y recursos; deroga el DL 651 de 1925.
 <!-- generado:fin -->

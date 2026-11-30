@@ -19,3 +19,10 @@ relaciones:
 ## Texto literal
 
 **Artículo 5.9.6.** Los pavimentos de las calzadas para el tránsito vehicular que se materialicen en predios de carácter privado, estén o no acogidos al régimen de copropiedad inmobiliaria, deberán ejecutarse en conformidad con las Normas Técnicas Oficiales correspondientes, las cuales podrán ser modificadas por el arquitecto del proyecto siempre que en las especificaciones técnicas se aseguren condiciones similares en cuanto a resistencia y durabilidad.
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Mencionado en
+- [[oguc-titulo-5-cap-9]] — Capítulo sobre instalaciones domiciliarias y pavimentación de calzadas interiores: agua potable, alcantarillado, electricidad, gas, calefacción, ascensores y telecomunicaciones (arts. 5.9.1 a 5.9.7).
+<!-- generado:fin -->

@@ -22,4 +22,11 @@ ARTÍCULO TRANSITORIO
 - [[ds-7-2025-transitorio-unico]] Artículo transitorio
 
 <!-- generado:inicio -->
+## Referenciado por
+
+### Contiene
+- [[ds-7-2025-transitorio-unico]] — El comité de administración de cada comunidad debe revisar el reglamento de copropiedad vigente y proponer a la asamblea los ajustes necesarios para cumplir el artículo 100 de la ley.
+
+### Mencionado en
+- [[ds-7-2025]] — Reglamento de la Ley 21.442 de copropiedad inmobiliaria. Ocho títulos: régimen, derechos y obligaciones, administración, seguridad, constitución, estacionamientos, viviendas de interés público y disposiciones generales.
 <!-- generado:fin -->

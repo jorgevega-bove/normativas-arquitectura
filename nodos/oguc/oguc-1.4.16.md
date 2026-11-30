@@ -23,3 +23,16 @@ relaciones:
 En caso de edificios de uso público, a la solicitud de modificación de proyecto deberá acompañarse un informe favorable de Revisor Independiente.
 
 En caso de edificios de uso público y de aquellos que esta Ordenanza determina, a la solicitud de modificación de proyecto deberá acompañarse informe favorable de Revisor de Proyecto de Cálculo Estructural.
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Es fundamento de
+- [[doc-informe-revisor-independiente]] — Informe en formato tipo MINVU (grupo 15) en que el revisor independiente certifica que el proyecto u obra cumple la normativa; reduce plazos y derechos. Obligatorio en edificios de uso público. GENERADO, no es texto oficial.
+- [[tramite-modificacion-proyecto]] — Cómo aprobar cambios a un proyecto con permiso vigente antes de la recepción definitiva (art. 5.1.17 OGUC), o a una obra con DJ de inicio archivada (art. 1.6.8): antecedentes, derechos de 0,75 % proporcional más 1,5 % por superficie nueva, regla del 5 % si cambió la norma (art. 5.1.18) y variaciones menores que se aprueban junto con la recepción (art. 5.2.8). GENERADO, no es texto oficial.
+
+### Mencionado en
+- [[oguc-titulo-1-cap-4]] — Disposiciones comunes a los permisos de urbanización y edificación (arts. 1.4.1 a 1.4.22): solicitudes, antecedentes, certificados, plazos, vigencia y sistema de información.
+- [[tema-permisos-recepcion]] — Qué requiere permiso, tipos de permiso, CIP, anteproyecto, acta de observaciones, derechos, modificación de proyecto (5.1.17, 5.1.18, D.S. 68), caducidad y recepción definitiva. GENERADO, no es texto oficial.
+- [[tema-revisores]] — Cuándo es obligatorio el revisor independiente o el de cálculo, qué revisan, efecto en plazos y derechos (-30%), responsabilidad e inspector técnico de obra. GENERADO, no es texto oficial.
+<!-- generado:fin -->

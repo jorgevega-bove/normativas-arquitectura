@@ -114,3 +114,17 @@ Cuando los locales comerciales a que se refiere la tabla 1, tengan una superfici
 <!-- pág. 303 -->
 
 Para los destinos indicados en la TABLA 3, cuando no se presente un Estudio de Carga Combustible, la edificación deberá proyectarse y construirse de acuerdo al tipo a.
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Citado por
+- [[oguc-4.3.5]] — Reglas para aplicar las resistencias al fuego (4.3.3 y 4.3.4): cómputo de pisos de hasta 3,5 m, usos mixtos, cielos falsos, excepciones por elemento; viviendas de hasta 2 pisos y 140 m2 con F-15 si el muro divisorio cumple.
+- [[oguc-4.3.24]] — Una edificación puede subdividirse en compartimentos con muros F-120 y puertas o registros F-60 con cierre automático, lo que reduce la superficie de cálculo para las tablas del art. 4.3.4.
+- [[oguc-4.12.8]] — Locales de forraje o materiales inflamables deben tener resistencia al fuego equivalente a los establecimientos de bodegaje de la Tabla 3 del art. 4.3.4.
+
+### Mencionado en
+- [[oguc-titulo-4-cap-3]] — Seguridad contra incendio: resistencia al fuego, clasificación de edificios, compartimentación, extintores, redes, detección y alarma (arts. 4.3.1 a 4.3.29).
+- [[tema-carga-ocupacion]] — Entrada para la carga de ocupación: tabla de m² por persona (art. 4.2.4 OGUC) y umbrales que gatillan exigencias de evacuación, incendio, plazos de la DOM, escalas de equipamiento y Bomberos. GENERADO.
+- [[tema-seguridad-incendio]] — Entrada para seguridad contra incendio (Cap. 4.3 OGUC): tipos a–d y resistencia F, muros cortafuego, zona vertical de seguridad, detección, alumbrado, redes, compartimentación y Bomberos. GENERADO.
+<!-- generado:fin -->

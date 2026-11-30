@@ -18,3 +18,11 @@ relaciones:
 ## Texto literal
 
 **Artículo 4.7.23.** Las salas destinadas a los espectadores estarán provistas de dispositivos eficaces o de instalaciones mecánicas de ventilaciones y de calefacción, proyectadas en consideración a las condiciones climáticas locales.
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Mencionado en
+- [[oguc-titulo-4-cap-7]] — Teatros y otros locales de reuniones (arts. 4.7.1 a 4.7.25).
+- [[tema-habitabilidad]] — Entrada para habitabilidad (Cap. 4.1 OGUC): locales habitables, altura mínima 2,30 m, ventanas, ductos, acústica, distancias entre edificios de un proyecto, mansarda y exigencias por destino. GENERADO.
+<!-- generado:fin -->

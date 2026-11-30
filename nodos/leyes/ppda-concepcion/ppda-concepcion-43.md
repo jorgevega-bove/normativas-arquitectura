@@ -46,4 +46,8 @@ Con lo anterior, la SEREMI del Medio Ambiente mantendrá actualizado un catastro
 Contados doce meses desde la entrada en vigencia del presente decreto, la SEREMI del Medio Ambiente, publicará en el Diario Oficial, la resolución que aprueba el procedimiento y plazos para ejecutar el programa de mejoramiento de la información.
 
 <!-- generado:inicio -->
+## Referenciado por
+
+### Mencionado en
+- [[ppda-concepcion-cap-4-sec-5]] — Disposiciones generales para fuentes estacionarias (artículos 33 a 46): acreditación y medición de emisiones, monitoreo continuo, registros, reportes, cambio de combustible y evaluación del cumplimiento.
 <!-- generado:fin -->

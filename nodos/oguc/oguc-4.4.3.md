@@ -52,3 +52,12 @@ Todos los locales estarán provistos de dispositivos eficientes de ventilación.
 La sala de operaciones o de curaciones deberá contar con los anexos para médicos, instrumental, ropas y servicios higiénicos; estará aislada de los demás departamentos y, preferiblemente, en pabellón separado.
 
 Estos establecimientos deberán disponer de una instalación de lavandería y desinfección de ropas.
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Mencionado en
+- [[oguc-titulo-4-cap-4]] — Edificios de asistencia hospitalaria: consultorios y policlínicos, clínicas y casas de salud, sanatorios y hospitales (arts. 4.4.1 a 4.4.4).
+- [[tema-habitabilidad]] — Entrada para habitabilidad (Cap. 4.1 OGUC): locales habitables, altura mínima 2,30 m, ventanas, ductos, acústica, distancias entre edificios de un proyecto, mansarda y exigencias por destino. GENERADO.
+- [[tema-instalaciones-servicios-higienicos]] — Entrada para instalaciones domiciliarias y su acreditación en la recepción (5.9.x OGUC), aguas grises, ascensores, telecomunicaciones y dotación de servicios higiénicos por destino. GENERADO.
+<!-- generado:fin -->

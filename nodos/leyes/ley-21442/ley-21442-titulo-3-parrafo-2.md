@@ -24,4 +24,11 @@ Del primer reglamento de copropiedad
 - [[ley-21442-9]] Artículo 9°
 
 <!-- generado:inicio -->
+## Referenciado por
+
+### Contiene
+- [[ley-21442-9]] — El propietario del condominio dicta el primer reglamento (escritura pública, inscrito en el CBR), designa al primer administrador tras la recepción definitiva y le entrega el archivo; a 66% de unidades vendidas se convoca asamblea.
+
+### Mencionado en
+- [[ley-21442-titulo-3]] — Reglamento de copropiedad: su objeto, el primer reglamento, la acción de impugnación y la aplicación supletoria del reglamento de la ley.
 <!-- generado:fin -->

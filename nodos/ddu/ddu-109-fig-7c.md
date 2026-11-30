@@ -33,3 +33,11 @@ Vista axonométrica de un predio con frente a la "Vía Pública" ("EJE ESPACIO P
 Con líneas discontinuas se dibuja el volumen virtual de la continua que la zona también permite, hasta la "Altura máxima para edificación continua (segun I.P.T.)". Las rasantes nacen a esa altura: "X°" en el eje del espacio público y cuatro marcas pequeñas sobre el plano virtual y en el fondo, no desde el suelo natural.
 
 Qué ilustra: numeral 7, última parte. Si el PRC permite en la misma zona la edificación aislada como agrupamiento adicional a la continua, la rasante de la aislada se aplica desde la altura máxima permitida para la continua, igual que para la aislada sobre la continua.
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Mencionado en
+- [[ddu-109]] — Instruye aplicar rasantes (art. 2.6.3 OGUC) desde el suelo natural en deslindes y al medio del espacio público; con edificación continua sobre el máximo, desde su altura; no aplican si el ancho supera 100 m.
+- [[tema-rasantes]] — Entrada para rasantes (80°, 70°, 60° por región), su punto y nivel de aplicación, el volumen teórico y la opción de superarlas por sombra proyectada (arts. 2.6.11 a 2.6.14 OGUC). GENERADO, no es texto oficial.
+<!-- generado:fin -->

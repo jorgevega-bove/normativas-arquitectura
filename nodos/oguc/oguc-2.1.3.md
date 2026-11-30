@@ -25,3 +25,13 @@ relaciones:
 Sin perjuicio de lo anterior, los Instrumentos de Planificación Territorial podrán establecer, sólo para territorios no planificados, disposiciones transitorias con carácter supletorio sobre las materias propias del otro nivel, las que quedarán sin efecto al momento de entrar en vigencia el instrumento de planificación territorial que contenga las normas correspondientes a su propio nivel. Estas disposiciones transitorias no serán imperativas para el nuevo instrumento.
 
 Para efectos de lo dispuesto en el artículo 28 quinquies de la Ley General de Urbanismo y Construcciones, también se entenderán zonas normadas por un Plan Regulador Comunal o por un Plan Seccional, aquellos territorios que, conforme al inciso anterior, cuenten con disposiciones transitorias con carácter supletorio establecidas por un Plan Regulador Intercomunal o Metropolitano, sobre las materias propias del ámbito de competencia de nivel comunal.
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Citado por
+- [[oguc-2.1.10-bis]] — Materias del Plan Regulador Comunal: límite urbano, vialidad, utilidad pública, conservación histórica, zonificación (usos, constructibilidad, alturas, rasantes, densidad), integración social, cierros e incentivos (no en zonas típicas).
+
+### Mencionado en
+- [[oguc-titulo-2-cap-1]] — Planificación urbana y sus instrumentos: planes intercomunales, comunales y seccionales, límite urbano, imagen objetivo, participación, clases de equipamiento, usos de suelo y normas urbanísticas (arts. 2.1.1 a 2.1.43).
+<!-- generado:fin -->

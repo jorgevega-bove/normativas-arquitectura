@@ -21,3 +21,10 @@ relaciones:
 Disposición transitoria del D.S. 87 – D.O. 09.09.04
 
 Artículo Transitorio. - Lo dispuesto en el nuevo artículo 4.1.6. de la Ordenanza General de Urbanismo y Construcciones incorporado por el presente decreto, comenzará a regir una vez transcurridos 265 días desde la fecha de publicación de este decreto en el Diario Oficial.
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Mencionado en
+- [[oguc-anexo]] — Anexo de la OGUC con los artículos transitorios y las disposiciones de Contraloría de cada decreto modificatorio, desde el D.S. 89 de 1998 hasta el D.S. 29 de 2026.
+<!-- generado:fin -->

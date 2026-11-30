@@ -19,4 +19,8 @@ relaciones:
 **Artículo 71:** En un plazo de doce meses contado desde la entrada en vigencia del presente decreto, la SEREMI de Transportes y Telecomunicaciones deberá diseñar e implementar un Plan de Gestión Integral del Transporte Urbano de la zona sujeta al Plan para mejorar las velocidades de circulación de los vehículos y consecuentemente disminuir las emisiones de MP y NOx en los proyectos de infraestructura vial, transporte público y transporte de carga.
 
 <!-- generado:inicio -->
+## Referenciado por
+
+### Mencionado en
+- [[ppda-concepcion-cap-6]] — Control de emisiones del transporte (artículos 66 a 72): recambio de buses, reducción de emisiones del transporte público, opacidad, revisión técnica, gestión del transporte urbano y transporte de carga.
 <!-- generado:fin -->

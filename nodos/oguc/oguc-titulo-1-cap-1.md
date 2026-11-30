@@ -29,3 +29,19 @@ NORMAS DE COMPETENCIA, DEFINICIONES y PLAZOS
 - [[oguc-1.1.5]]
 - [[oguc-1.1.6]]
 - [[oguc-1.1.7]]
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Contiene
+- [[oguc-1.1.1]] — Fija el objeto de la Ordenanza (procedimiento, planificación, urbanización y construcción), el cómputo de plazos (corridos salvo que se diga hábiles; prórroga si vence en día inhábil) y la facultad del Minvu de proponer modificaciones.
+- [[oguc-1.1.2]] — Glosario de unos 200 términos técnicos de la Ordenanza (antejardín, rasante, altura, coeficientes, superficie edificada, obras, zonas, estudios), con "urbanizar" y "urbanización voluntaria". Prevalecen sobre las definiciones de los IPT.
+- [[oguc-1.1.3]] — Las solicitudes se resuelven con las normas vigentes a la fecha de ingreso; los permisos de la DOM tienen presunción de legalidad. Igual regla para normas técnicas de instalaciones y urbanización.
+- [[oguc-1.1.4]] — Si las SEREMI de Vivienda otorgan permisos de construcción por falta de Director de Obras Municipales, pueden cobrar el 50% de los derechos correspondientes.
+- [[oguc-1.1.5]] — Las SEREMI de Vivienda y Urbanismo deben interpretar los instrumentos de planificación territorial conforme a las reglas generales de interpretación.
+- [[oguc-1.1.6]] — Las SEREMI mantienen a disposición pública sus pronunciamientos e interpretaciones de IPT (publicadas en web), los planos y ordenanzas de planes reguladores de la región y las circulares de la DDU.
+- [[oguc-1.1.7]] — Las DOM deben dar acceso a cualquier persona a los documentos públicos vinculados a la LGUC, la OGUC o los IPT (oficios, actas, resoluciones); las copias son de cargo del solicitante.
+
+### Mencionado en
+- [[oguc-titulo-1]] — Disposiciones generales de la OGUC: competencia, definiciones y plazos; responsabilidades; Direcciones de Obras y otros organismos; procedimientos y técnicas habilitantes (capítulos 1 a 6).
+<!-- generado:fin -->

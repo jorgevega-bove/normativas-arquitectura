@@ -74,3 +74,15 @@ No transcritas (materia según índice):
 - **Dependencia del plan regulador:** la OGUC no da una profundidad general de antejardín; si el IPT no lo exige, no hay antejardín. El IPT también puede prohibir lo que admite el [[oguc-2.5.8]].
 - **Subterráneo bajo el antejardín:** no está permitido por regla general; solo si el IPT lo autoriza ([[oguc-2.6.3]]).
 - **Transitorio D.S. 259/2004:** las medidas de cuerpos salientes sobre antejardines de [[oguc-anexo-ds-259-2004]] rigieron solo un año; hoy se aplica lo que diga el PRC ([[oguc-2.7.11]]).
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Mencionado en
+- [[tema-cierros-obras-exteriores]] — Cierros, piscinas, pérgolas, quinchos, elementos en azotea, cuerpos salientes, ochavos, antenas y publicidad: si requieren permiso y qué normas cumplen. GENERADO, no es texto oficial.
+- [[tema-distanciamientos-adosamiento]] — Entrada para distanciamientos a deslindes (tabla del art. 2.6.3), adosamiento (40%, 3,5 m, 45°, muro F-60; art. 2.6.2), vanos hacia el vecino y distancias entre edificios de un mismo proyecto. GENERADO.
+- [[tema-estacionamientos]] — Entrada para estacionamientos: dotación del plan regulador, rebajas, otro predio, medidas 2,5 x 5 m, cuota para discapacidad, bicicletas, accesos y rampas, edificios de estacionamiento. GENERADO.
+- [[tema-obras-menores-sin-permiso]] — Obras sin permiso (art. 5.1.2), permiso de obra menor (hasta 100 m² acumulados), ampliación de vivienda social y casos de declaración jurada de inicio. GENERADO, no es texto oficial.
+- [[tema-sistemas-agrupamiento]] — Entrada para los tipos de agrupamiento (aislada, pareada, continua), el pareo simultáneo, la edificación continua y sus excepciones, aislada sobre continua y ampliaciones de casas pareadas. GENERADO.
+- [[tema-subterraneos]] — Entrada para subterráneos: definición, adosamiento a deslindes y bajo antejardín, ocupación del 70%, constructibilidad, excavaciones y socalzados, evacuación y seguridad. GENERADO.
+<!-- generado:fin -->

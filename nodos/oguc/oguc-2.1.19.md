@@ -40,3 +40,14 @@ La solicitud ante el Director de Obras Municipales se tramitará conforme al pro
 La Secretaría Regional Ministerial de Vivienda y Urbanismo verificará que las construcciones cumplen con las disposiciones pertinentes del respectivo Instrumento de Planificación Territorial y en el informe favorable se pronunciará acerca de la dotación de servicios de agua potable, alcantarillado y electricidad que proponga el interesado. Para estos efectos, el interesado deberá presentar una memoria explicativa junto con un anteproyecto de edificación, conforme al artículo 5.1.5. de esta Ordenanza. La Secretaría Regional Ministerial respectiva evacuará su informe dentro de 30 días, contados desde el ingreso de la solicitud. El Servicio Agrícola y Ganadero emitirá su informe de acuerdo a la normativa vigente en la materia.
 
 La obtención del permiso de la Dirección de Obras Municipales se sujetará a lo dispuesto en los artículos 118 y 130 de la Ley General de Urbanismo y Construcciones, y en los artículos 1.4.9., 3.1.8. y 5.1.14. de esta Ordenanza.
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Citado por
+- [[oguc-3.1.7]] — Subdivisión y urbanización fuera del límite urbano: trámite ante la Seremi de Agricultura (45 días, informe SAG) y la Seremi Minvu (30 días), luego la DOM. Exige IMIV si genera crecimiento urbano y conexión con una vía pública (2.2.4 Bis A).
+
+### Mencionado en
+- [[oguc-titulo-2-cap-1]] — Planificación urbana y sus instrumentos: planes intercomunales, comunales y seccionales, límite urbano, imagen objetivo, participación, clases de equipamiento, usos de suelo y normas urbanísticas (arts. 2.1.1 a 2.1.43).
+- [[tema-subdivision-loteo-urbanizacion]] — Entrada para dividir predios y urbanizar: subdivisión, loteo con urbanización, divisiones afectas, copropiedad en predio afecto, urbanizaciones voluntarias (D.S. 5/2025), cesiones obligatorias y voluntarias del art. 70 LGUC, urbanizador, garantías, recepción de urbanización y subdivisión rural. GENERADO.
+<!-- generado:fin -->

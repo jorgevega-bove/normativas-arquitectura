@@ -31,4 +31,8 @@ Sus disposiciones se refieren al uso del suelo o zonificación, localización de
 Con todo, para la promoción de la integración e inclusión urbana, los destinos de establecimientos de larga estadía para el adulto mayor, centros diurnos para el adulto mayor, establecimientos deportivos de escala barrial, jardines infantiles y salas cunas se entenderán como complementarios a cualquier destino del uso residencial, incluyendo la vivienda, y por tanto siempre admitidos en zonas que el plan regulador comunal defina con dicho uso de suelo. Cuando sus disposiciones se establezcan en terrenos regulados con normas del ámbito de competencia propio de un plan regulador intercomunal o metropolitano, las normas del nivel comunal deberán ser compatibles con aquellas fijadas por el nivel superior, lo que será supervigilado por la Secretaría Regional Ministerial de Vivienda y Urbanismo en la forma que establece la Ordenanza General.
 
 <!-- generado:inicio -->
+## Referenciado por
+
+### Mencionado en
+- [[lguc-titulo-2-cap-2-parrafo-4]] — Planificación urbana comunal: artículos 41 a 51, incluidos 43 bis y 43 ter.
 <!-- generado:fin -->

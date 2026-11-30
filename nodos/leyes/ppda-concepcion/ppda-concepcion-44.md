@@ -19,4 +19,8 @@ relaciones:
 **Artículo 44:** Los titulares de fuentes estacionarias deberán informar a la Superintendencia del Medio Ambiente, con al menos 24 horas anteriores al hecho, cada cambio de combustible que perdure por más de 96 horas corridas, aun cuando la operación de la fuente sea intermitente en dicho período.
 
 <!-- generado:inicio -->
+## Referenciado por
+
+### Mencionado en
+- [[ppda-concepcion-cap-4-sec-5]] — Disposiciones generales para fuentes estacionarias (artículos 33 a 46): acreditación y medición de emisiones, monitoreo continuo, registros, reportes, cambio de combustible y evaluación del cumplimiento.
 <!-- generado:fin -->

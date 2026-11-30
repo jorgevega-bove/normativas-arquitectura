@@ -31,4 +31,14 @@ En paralelo a la consulta pública se solicitará la opinión de las Municipalid
 Terminadas las consultas anteriores, la secretaría regional ministerial de Vivienda y Urbanismo elaborará un proyecto de Plan Regulador Intercomunal o Metropolitano y lo remitirá, junto al expediente completo, al gobierno regional para continuar su trámite de aprobación en conformidad a las disposiciones de su ley orgánica constitucional. En caso que el proyecto altere la propuesta de modificación del límite urbano contenida en el acuerdo a que se refiere el numeral 5 del artículo 28 octies, la misma autoridad informará de este hecho, dentro de quinto día, al Servicio de Impuestos Internos, señalando la zona afectada.
 
 <!-- generado:inicio -->
+## Referenciado por
+
+### Citado por
+- [[lguc-27-ter]] — El proceso de un IPT parte con acto de inicio y tiene tres etapas (preparación, diseño, aprobación). Termina automáticamente a los 3 años sin acuerdo para consulta pública; prórroga única de hasta la mitad, pedida 30 días antes.
+- [[lguc-60-bis]] — El plan regulador debe señalar inmuebles y zonas de conservación histórica (no se demuelen ni refaccionan sin autorización de la SEREMI) e incluir los humedales urbanos como áreas de protección de valor natural.
+- [[oguc-2.1.6]] — Municipios, gobiernos regionales y servicios informan a la Seremi nueve hitos de elaboración y aprobación de planes reguladores (inicio, imagen objetivo, acuerdo, consulta, aprobación, promulgación, publicación), por lo general en 15 días.
+- [[oguc-anexo-ds-29-2026]] — Transitorio D.S. 29/2026: la exigencia de normas para vivienda de interés público se aplica a planes en trámite sin proceso de aprobación iniciado; otras nuevas exigencias no rigen para procedimientos con acto de inicio previo.
+
+### Mencionado en
+- [[lguc-titulo-2-cap-2-parrafo-3]] — Planificación urbana intercomunal: artículos 34 a 40 (incluido el 37 bis).
 <!-- generado:fin -->

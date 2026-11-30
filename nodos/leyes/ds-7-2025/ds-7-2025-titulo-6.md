@@ -26,4 +26,13 @@ De los estacionamientos y de las asignaciones en uso y goce exclusivo
 - [[ds-7-2025-45]] Artículo 45
 
 <!-- generado:inicio -->
+## Referenciado por
+
+### Contiene
+- [[ds-7-2025-43]] — Condominios de viviendas de interés público: al menos un estacionamiento por vivienda. La DOM puede aprobar menos si hay 50 o menos unidades, pendiente superior a 8%, zonas de conservación histórica o menos de 500 m de transporte público mayor.
+- [[ds-7-2025-44]] — Todo condominio contempla los estacionamientos de bicicletas que exigen las normas y el plan regulador. En nuevos condominios de viviendas de interés público deben ser techados y, si están en otro predio, con acceso autónomo.
+- [[ds-7-2025-45]] — Estacionamientos para personas con discapacidad se asignan en uso y goce exclusivo solo a quienes acrediten su condición (ley 20.422); pueden asignarse temporalmente a otros. Requiere acta, ratificación de asamblea y escritura pública inscrita.
+
+### Mencionado en
+- [[ds-7-2025]] — Reglamento de la Ley 21.442 de copropiedad inmobiliaria. Ocho títulos: régimen, derechos y obligaciones, administración, seguridad, constitución, estacionamientos, viviendas de interés público y disposiciones generales.
 <!-- generado:fin -->

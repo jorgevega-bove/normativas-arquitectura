@@ -28,3 +28,14 @@ Laboratorios de ensaye y los profesionales que acreditan el cumplimiento térmic
 ## Fundamento
 
 [[oguc-5.2.6]], [[oguc-4.1.10]], [[oguc-1.6.13]].
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Requerido por
+- [[tramite-declaracion-jurada-termino-obras]] — Trámite final de las obras ejecutadas con declaración jurada de inicio: el propietario y el arquitecto declaran que se ejecutaron conforme a ella; con el comprobante de archivo la obra puede habitarse y equivale a recepción definitiva para efectos de responsabilidades. No paga derechos. GENERADO, no es texto oficial.
+- [[tramite-recepcion-definitiva]] — Trámite final ante la DOM para que una obra con permiso pueda habitarse o usarse: cuándo pedirla (obra totalmente terminada o parte habilitable), informes del arquitecto, revisor independiente e ITO, legajo de certificados del art. 5.2.6 OGUC, plan de emergencia, plazos del art. 118 LGUC, 1 cuota CORVI, recepciones parciales, variaciones menores y régimen simplificado de obras menores. GENERADO, no es texto oficial.
+
+### Mencionado en
+- [[tema-eficiencia-energetica]] — Entrada para acondicionamiento térmico (art. 4.1.10 OGUC, texto D.S. 15 vigente desde 28.11.2025): transmitancia por zona, condensación, infiltración; permiso, recepción y PPDA. GENERADO.
+<!-- generado:fin -->

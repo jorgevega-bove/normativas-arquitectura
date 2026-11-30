@@ -30,4 +30,13 @@ Normas de diseño
 - [[lguc-titulo-3-cap-1-parrafo-3]] Párrafo 3º. De los edificios y viviendas acogidos a la Ley de Propiedad Horizontal
 
 <!-- generado:inicio -->
+## Referenciado por
+
+### Contiene
+- [[lguc-titulo-3-cap-1-parrafo-1]] — Diseño de obras de urbanización y edificación: artículos 105 y 106.
+- [[lguc-titulo-3-cap-1-parrafo-2]] — Conjuntos armónicos: artículos 107 a 109.
+- [[lguc-titulo-3-cap-1-parrafo-3]] — Edificios y viviendas acogidos a la Ley de Propiedad Horizontal: artículos 110 a 115.
+
+### Mencionado en
+- [[lguc-titulo-3]] — Construcción en la LGUC: normas de diseño y ejecución de obras de urbanización, edificación e instalaciones complementarias.
 <!-- generado:fin -->

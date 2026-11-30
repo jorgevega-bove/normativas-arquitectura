@@ -24,4 +24,11 @@ De los órganos de administración
 - [[ley-21442-12]] Artículo 12
 
 <!-- generado:inicio -->
+## Referenciado por
+
+### Contiene
+- [[ley-21442-12]] — Los órganos de administración del condominio son la asamblea de copropietarios, el comité de administración, el administrador y el subadministrador.
+
+### Mencionado en
+- [[ley-21442-titulo-4]] — Administración de las copropiedades: órganos, asamblea, quórum, citaciones, comité de administración, administrador y subadministraciones.
 <!-- generado:fin -->

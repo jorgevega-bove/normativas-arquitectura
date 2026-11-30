@@ -21,4 +21,8 @@ relaciones:
 **Artículo 91.-** Si durante la ejecución de las obras contempladas en el Plan Maestro de Regeneración, falleciere alguno de los beneficiarios, el Servicio Regional de Vivienda y Urbanización podrá autorizar que las obras continúen hasta su finalización y recepción definitiva, aun cuando se encuentren en trámite los procedimientos de posesión efectiva e identificación de los sustitutos de los beneficiarios fallecidos.
 
 <!-- generado:inicio -->
+## Referenciado por
+
+### Mencionado en
+- [[lguc-titulo-2-cap-8]] — Regeneración de barrios o conjuntos habitacionales de vivienda de interés público altamente segregados o deteriorados: artículos 87 a 91.
 <!-- generado:fin -->

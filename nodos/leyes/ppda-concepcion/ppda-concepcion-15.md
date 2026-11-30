@@ -21,4 +21,8 @@ relaciones:
 La fiscalización de esta medida y sanción en caso de incumplimiento, corresponderá a la SEREMI de Salud, conforme a sus atribuciones.
 
 <!-- generado:inicio -->
+## Referenciado por
+
+### Mencionado en
+- [[ppda-concepcion-cap-3-sec-2]] — Regula el uso y la calidad de los artefactos de calefacción (artículos 12 a 21).
 <!-- generado:fin -->

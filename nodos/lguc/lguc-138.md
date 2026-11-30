@@ -20,4 +20,12 @@ relaciones:
 **Artículo 138º.-** Será sancionado con la pena de presidio menor en su grado máximo a presidio mayor en su grado mínimo el propietario, loteador o urbanizador que realice cualquiera clase de actos o contratos que tengan por finalidad última o inmediata la transferencia del dominio, tales como ventas, promesas de venta, reservas de sitios, adjudicaciones en lote o constitución de comunidades o sociedades tendientes a la formación de nuevas poblaciones, en contravención a lo dispuesto en el presente párrafo.
 
 <!-- generado:inicio -->
+## Referenciado por
+
+### Es fundamento de
+- [[tramite-loteo]] — Cómo aprobar ante la DOM la división de un terreno con apertura de calles: anteproyecto opcional (art. 3.1.4), permiso de loteo y urbanización (art. 3.1.5), cesiones obligatorias del art. 70 LGUC y 2.2.5 OGUC más cesiones voluntarias con autorización municipal (D.S. 5/2025), verificación de la DOM con acta de observaciones y 60 días para subsanar, derechos del 2 % del avalúo fiscal, prohibición de vender lotes antes de recibir o garantizar la urbanización; variantes con construcción simultánea y loteo D.F.L. 2. GENERADO, no es texto oficial.
+
+### Mencionado en
+- [[lguc-titulo-3-cap-2-parrafo-4]] — Obligaciones del urbanizador: artículos 134 a 141, incluido el 138 bis.
+- [[tema-subdivision-loteo-urbanizacion]] — Entrada para dividir predios y urbanizar: subdivisión, loteo con urbanización, divisiones afectas, copropiedad en predio afecto, urbanizaciones voluntarias (D.S. 5/2025), cesiones obligatorias y voluntarias del art. 70 LGUC, urbanizador, garantías, recepción de urbanización y subdivisión rural. GENERADO.
 <!-- generado:fin -->

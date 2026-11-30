@@ -23,3 +23,11 @@ relaciones:
 <!-- pág. 294 -->
 
 Se exceptúan de lo dispuesto en el inciso anterior las puertas giratorias o deslizantes que dispongan de un sistema que permita el abatimiento de sus hojas en el sentido de la evacuación, mediante la aplicación manual de una fuerza no superior a 14 kg.
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Mencionado en
+- [[oguc-titulo-4-cap-2]] — Condiciones generales de seguridad: carga de ocupación, alturas mínimas, barandas, vías de evacuación, escaleras, pasillos, rampas, puertas de escape y señalización (arts. 4.2.1 a 4.2.29).
+- [[tema-escaleras-rampas-evacuacion]] — Entrada para vías de evacuación (Cap. 4.2 OGUC): número y ancho de escaleras, huella y contrahuella, distancias máximas, pasillos, rampas, puertas de escape, barandas y reglas por destino. GENERADO.
+<!-- generado:fin -->

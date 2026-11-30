@@ -23,3 +23,13 @@ relaciones:
 <!-- pág. 352 -->
 
 La excepción a que se refiere el inciso precedente no será aplicable a los establecimientos deportivos que se acojan a Conjunto Armónico. Asimismo, los proyectos de establecimientos deportivos que se acojan a esta norma de excepción no podrán acogerse a lo dispuesto en el artículo 2.6.11. de esta Ordenanza.
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Mencionado en
+- [[oguc-titulo-4-cap-8]] — Establecimientos deportivos y recreativos (arts. 4.8.1 a 4.8.5).
+- [[tema-altura-edificacion]] — Entrada para la altura máxima: cómo se expresa y mide (metros, 3,50 m por piso), mansardas, elementos sobre la azotea, aumentos por conjunto armónico, límites por material y altura sin plan regulador. GENERADO.
+- [[tema-carga-ocupacion]] — Entrada para la carga de ocupación: tabla de m² por persona (art. 4.2.4 OGUC) y umbrales que gatillan exigencias de evacuación, incendio, plazos de la DOM, escalas de equipamiento y Bomberos. GENERADO.
+- [[tema-rasantes]] — Entrada para rasantes (80°, 70°, 60° por región), su punto y nivel de aplicación, el volumen teórico y la opción de superarlas por sombra proyectada (arts. 2.6.11 a 2.6.14 OGUC). GENERADO, no es texto oficial.
+<!-- generado:fin -->

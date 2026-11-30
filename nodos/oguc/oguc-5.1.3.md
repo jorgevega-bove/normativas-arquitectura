@@ -41,3 +41,26 @@ Una vez emitido el comprobante de archivo de la declaración jurada:
 1. El propietario estará habilitado para ejecutar las obras auxiliares, para lo cual deberá ajustarse a lo informado en la declaración y antecedentes archivados. Lo anterior, sin perjuicio de la obtención de las autorizaciones o el cumplimiento de las exigencias que establezcan otras leyes para la ejecución de las mismas.
 
 2. La Dirección de Obras Municipales podrá ejercer las potestades de fiscalización establecidas en los Párrafos 5° y 6° del Capítulo II del Título III de la Ley General de Urbanismo y Construcciones, según corresponda.
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Citado por
+- [[oguc-1.6.2]] — Define la declaración jurada suscrita por propietario, arquitecto y profesionales (tipos: inicio y término de obras, obras auxiliares), los documentos que la acompañan y su aplicación fuera del límite urbano (art. 55 LGUC).
+
+### Es fundamento de
+- [[doc-comprobante-archivo-declaracion-jurada]] — Comprobante timbrado y fechado que emite la DOM al archivar una declaración jurada de inicio de obras (tras el pago de derechos) o de término de ejecución; con el primero se puede construir y con el segundo habitar. GENERADO, no es texto oficial.
+- [[doc-declaracion-dominio]] — Declaración jurada (o simple, según el artículo) en que el propietario afirma ser dueño del predio, con rol y datos de inscripción en el Conservador. GENERADO, no es texto oficial.
+- [[doc-presupuesto-obras]] — Presupuesto de las obras que se exige en obras menores, alteraciones, reparaciones, demoliciones, modificaciones con obras complementarias, obras auxiliares y declaraciones juradas; base del cálculo de derechos municipales. GENERADO, no es texto oficial.
+- [[form-5.1.2.0.1]] — Declaración jurada con que se ejecutan obras auxiliares (instalación de faenas, grúa, excavaciones) según el art. 5.1.3 OGUC, certificada por arquitecto y, si corresponde, calculista y constructor. GENERADO, no es texto oficial.
+- [[form-5.8]] — Solicitud al DOM de autorización de obras preliminares (faenas, grúa, excavaciones) y/o demolición, con antecedentes y derechos; formulario previo al D.S. 10. GENERADO, no es texto oficial.
+- [[form-5.9]] — Resolución de la DOM que otorga la autorización de obras preliminares y/o demolición, con partes, tipo de obra, superficie a demoler y pago de derechos. GENERADO, no es texto oficial.
+- [[tramite-declaracion-jurada-inicio-obras]] — Procedimiento obligatorio, en vez del permiso, para las obras que la OGUC enumera (alteraciones, reparaciones, reconstrucciones y demoliciones fuera de áreas patrimoniales, ampliaciones de vivienda social, ciertas obras nuevas y obras menores, piscinas a ≤1,5 m del deslinde, edificaciones complementarias al área verde, edificación, ampliación, reconstrucción y reposición de viviendas en zonas de catástrofe): formulario, antecedentes, 0,75 % de derechos, archivo sin revisión previa y vigencia de 3 años. GENERADO, no es texto oficial.
+- [[tramite-permiso-demolicion]] — Demoler total o parcialmente un edificio: desde el 25-04-2026, fuera de inmuebles o áreas de protección patrimonial se hace con declaración jurada de inicio (0,75 %); el permiso (0,5 %) queda para inmuebles protegidos, con informe previo de arquitecto y autorización del CMN o la SEREMI en conservación histórica. Antecedentes del art. 5.1.4 N° 5 OGUC, certificado de desratización en demolición completa. GENERADO, no es texto oficial.
+- [[tramite-permiso-edificacion-obra-nueva]] — Cómo obtener de la DOM el permiso para construir un edificio nuevo: documentos (art. 5.1.6 OGUC), plazos (art. 118 LGUC), derechos (1,5 % del presupuesto), revisor independiente, anteproyecto opcional y casos en que se usa declaración jurada en vez de permiso. GENERADO, no es texto oficial.
+
+### Mencionado en
+- [[oguc-titulo-5-cap-1]] — Capítulo sobre permisos de edificación y trámites (arts. 5.1.1 a 5.1.28): obras exentas, obra menor, anteproyecto, permiso de obra nueva, cálculo estructural, derechos, modificaciones, paralización y proyectos tipo.
+- [[tema-cierros-obras-exteriores]] — Cierros, piscinas, pérgolas, quinchos, elementos en azotea, cuerpos salientes, ochavos, antenas y publicidad: si requieren permiso y qué normas cumplen. GENERADO, no es texto oficial.
+- [[tema-obras-menores-sin-permiso]] — Obras sin permiso (art. 5.1.2), permiso de obra menor (hasta 100 m² acumulados), ampliación de vivienda social y casos de declaración jurada de inicio. GENERADO, no es texto oficial.
+<!-- generado:fin -->

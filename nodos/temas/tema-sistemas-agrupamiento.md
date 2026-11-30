@@ -71,3 +71,13 @@ No transcritas (materia según índice):
 - **Dependencia del plan regulador:** el agrupamiento, la altura y la profundidad de la continua los fija el PRC; si no los fija, el agrupamiento es de libre determinación ([[oguc-2.6.1]]).
 - **Pareo simultáneo:** la pareada solo se acepta si ambas edificaciones se ejecutan a la vez; una sola casa junto al deslinde se rige por el adosamiento ([[oguc-2.6.1]], [[oguc-2.6.2]]).
 - **DDU 360:** quedó sin efecto por la DDU 391 (materia según índice); no citarla.
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Mencionado en
+- [[tema-antejardin]] — Entrada para lo que se puede construir en el antejardín (caseta, pérgola, estacionamientos de visita), subterráneos y adosamientos bajo o en él, ochavos y cuerpos salientes (balcones, volados). GENERADO.
+- [[tema-conjunto-armonico-fusion]] — Entrada para el conjunto armónico (condiciones de dimensión y localización, aumentos de constructibilidad y altura, proyectos en varios predios) y el +30% de constructibilidad por fusión (art. 63 LGUC). GENERADO.
+- [[tema-distanciamientos-adosamiento]] — Entrada para distanciamientos a deslindes (tabla del art. 2.6.3), adosamiento (40%, 3,5 m, 45°, muro F-60; art. 2.6.2), vanos hacia el vecino y distancias entre edificios de un mismo proyecto. GENERADO.
+- [[tema-rasantes]] — Entrada para rasantes (80°, 70°, 60° por región), su punto y nivel de aplicación, el volumen teórico y la opción de superarlas por sombra proyectada (arts. 2.6.11 a 2.6.14 OGUC). GENERADO, no es texto oficial.
+<!-- generado:fin -->

@@ -33,3 +33,11 @@ Las clases D y E se aceptarán como pisos superiores de construcciones clase C o
 Las construcciones con estructura soportante de madera y las prefabricadas de madera a que se refieren las clases E y H, deberán cumplir con las disposiciones del artículo 5.6.8. de esta Ordenanza. Igualmente las piezas o elementos de madera, ya sea estructural o de terminación, sometidos o no a cálculo estructural que contengan las demás clases de construcción, deberán cumplir con las disposiciones de los artículos 5.6.6. y 5.6.8. de esta Ordenanza.
 
 En todos los casos que en una misma construcción se empleen dos o más clases, deberán adoptarse los resguardos necesarios en las uniones de materiales, considerando su diferente comportamiento tanto en los sismos como en los cambios de temperatura.
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Mencionado en
+- [[oguc-titulo-5-cap-3]] — Capítulo sobre clasificación de las construcciones (arts. 5.3.1 y 5.3.2).
+- [[tema-altura-edificacion]] — Entrada para la altura máxima: cómo se expresa y mide (metros, 3,50 m por piso), mansardas, elementos sobre la azotea, aumentos por conjunto armónico, límites por material y altura sin plan regulador. GENERADO.
+<!-- generado:fin -->

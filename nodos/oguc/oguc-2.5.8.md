@@ -19,3 +19,12 @@ relaciones:
 ## Texto literal
 
 **Artículo 2.5.8.** Siempre que el Instrumento de Planificación Territorial no lo prohíba, en los antejardines se podrá consultar caseta de portería, pérgola u otras de similar naturaleza, además de estacionamientos de visitas hasta en un tercio de su frente.
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Mencionado en
+- [[oguc-titulo-2-cap-5]] — Cierros, propiedades abandonadas, líneas de edificación, ochavos y antejardines (arts. 2.5.1 a 2.5.8).
+- [[tema-antejardin]] — Entrada para lo que se puede construir en el antejardín (caseta, pérgola, estacionamientos de visita), subterráneos y adosamientos bajo o en él, ochavos y cuerpos salientes (balcones, volados). GENERADO.
+- [[tema-estacionamientos]] — Entrada para estacionamientos: dotación del plan regulador, rebajas, otro predio, medidas 2,5 x 5 m, cuota para discapacidad, bicicletas, accesos y rampas, edificios de estacionamiento. GENERADO.
+<!-- generado:fin -->

@@ -52,3 +52,14 @@ d) Los aspectos urbanísticos relevantes del entorno con el objeto de apreciar s
 4. Planos, que grafiquen las nuevas condiciones de la zona.
 
 Los procedimientos de aprobación del Plan a que se refiere el inciso anterior y la fijación de las zonas de remodelación serán los señalados en los artículos 2.1.39. y 2.1.40. de este mismo Capítulo, los que estarán exentos de cumplir con lo dispuesto en el artículo 28 octies de la Ley General de Urbanismo y Construcciones, referido a la imagen objetivo, debiendo en todo caso dar cumplimiento a lo dispuesto en el artículo 28 septies de dicha Ley General, referido al acceso a la información de los Instrumentos de Planificación Territorial.
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Citado por
+- [[oguc-2.1.39]] — Procedimiento para que un municipio con PRC fije una Zona de Remodelación: Plan Seccional, consulta a Intendente e instituciones fiscales (60 días), decreto supremo del Minvu y publicación en el Diario Oficial.
+- [[oguc-2.1.40]] — Procedimiento para que la Seremi Minvu fije una Zona de Remodelación: Plan Seccional, consulta a Intendente, municipios e instituciones fiscales (60 días), decreto supremo con plazos, estímulos e impuestos y publicación en el Diario Oficial.
+
+### Mencionado en
+- [[oguc-titulo-2-cap-1]] — Planificación urbana y sus instrumentos: planes intercomunales, comunales y seccionales, límite urbano, imagen objetivo, participación, clases de equipamiento, usos de suelo y normas urbanísticas (arts. 2.1.1 a 2.1.43).
+<!-- generado:fin -->

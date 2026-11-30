@@ -28,4 +28,8 @@ Conforme a lo anterior, deberán presentar a la Superintendencia del Medio Ambie
 | 1000 ≤ P | 2 | 15 de marzo y 15 de septiembre de cada año. | 30 de diciembre de cada año. |
 
 <!-- generado:inicio -->
+## Referenciado por
+
+### Mencionado en
+- [[ppda-concepcion-cap-4-sec-7]] — Control de emisiones de grupos electrógenos (artículos 59 a 61): límites de emisión, mantenciones y relación con una eventual norma nacional.
 <!-- generado:fin -->

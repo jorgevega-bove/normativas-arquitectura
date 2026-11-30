@@ -18,3 +18,11 @@ relaciones:
 ## Texto literal
 
 **Artículo 1.4.12.** Si con ocasión de las reclamaciones que se interpongan conforme a los artículos 12 y 118 de la Ley General de Urbanismo y Construcciones, la Secretaría Regional Ministerial de Vivienda y Urbanismo estimare que las resoluciones, actos u omisiones del Director de Obras Municipales fueren ilegales o arbitrarias, deberá solicitar el correspondiente sumario a la Contraloría General de la República en cumplimiento del artículo 15 del mismo cuerpo legal.
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Mencionado en
+- [[oguc-titulo-1-cap-4]] — Disposiciones comunes a los permisos de urbanización y edificación (arts. 1.4.1 a 1.4.22): solicitudes, antecedentes, certificados, plazos, vigencia y sistema de información.
+- [[tema-plazos-silencio-administrativo]] — Plazos de la DOM (25 días hábiles, art. 118 LGUC), silencio negativo, acta de observaciones, vigencias, reclamo ante la SEREMI y cómputo de días. GENERADO, no es texto oficial.
+<!-- generado:fin -->

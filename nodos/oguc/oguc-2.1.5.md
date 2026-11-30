@@ -59,3 +59,21 @@ La elaboración de la imagen objetivo se realizará conforme al siguiente proced
 - Tanto el informe elaborado como el acuerdo adoptado deberán estar disponibles en el sitio electrónico de la Municipalidad o la Secretaría Regional Ministerial de Vivienda y Urbanismo, según corresponda, En caso que este acuerdo considere una modificación del límite urbano, la misma autoridad deberá informar de este hecho al Servicio de Impuestos Internos, a más tardar dentro de quinto día posterior a la fecha del acuerdo, señalando la zona considerada para estos efectos.
 
 Todas las publicaciones que señala este artículo deberán estar disponibles dentro de los mecanismos de participación ciudadana que exige el artículo 7 del artículo primero de la ley N°20.285, sobre Acceso a la Información Pública.
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Citado por
+- [[def-oguc-imagen-objetivo]] — Propuesta de desarrollo urbano del territorio a planificar para cumplir los objetivos de planificación; su contenido y procedimiento están en el artículo 2.1.5 de la Ordenanza.
+- [[oguc-1.1.2]] — Glosario de unos 200 términos técnicos de la Ordenanza (antejardín, rasante, altura, coeficientes, superficie edificada, obras, zonas, estudios), con "urbanizar" y "urbanización voluntaria". Prevalecen sobre las definiciones de los IPT.
+- [[oguc-2.1.8]] — Documentos del Plan Regulador Intercomunal: Memoria Explicativa (objetivos, diagnóstico, estudios de movilidad, energía, sanitaria, riesgos y protección, participación, EAE), Ordenanza y Planos.
+- [[oguc-2.1.9]] — La Seremi Minvu elabora el plan intercomunal o metropolitano: imagen objetivo, consulta pública, municipios opinan en 30 días (silencio es aprobación) y aprueba el Gobierno Regional; sus disposiciones se incorporan a los planes comunales.
+- [[oguc-2.1.10]] — El PRC lo elabora la Municipalidad y consta de memoria explicativa (diagnóstico, estudios técnicos), estudio de factibilidad sanitaria, ordenanza local y planos (1:20.000 a 1:2.500), con firma del Alcalde, Asesor Urbanista y arquitecto director.
+- [[oguc-2.1.11]] — Tramitación del PRC: imagen objetivo, anteproyecto con informe ambiental, participación (exposición 30 días), concejo en 60 días, informe Seremi en 60 días y aprobación del Gobierno Regional; promulga alcalde o gobernador. Rige para modificaciones.
+
+### Interpretado por
+- [[ddu-155]] — Precisa la estructura de componentes del Plan Regional de Desarrollo Urbano (naturaleza indicativa, memoria, imagen objetivo, etc.) según el art. 2.1.5 OGUC; complementa la DDU 9.
+
+### Mencionado en
+- [[oguc-titulo-2-cap-1]] — Planificación urbana y sus instrumentos: planes intercomunales, comunales y seccionales, límite urbano, imagen objetivo, participación, clases de equipamiento, usos de suelo y normas urbanísticas (arts. 2.1.1 a 2.1.43).
+<!-- generado:fin -->

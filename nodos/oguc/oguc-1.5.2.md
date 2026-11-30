@@ -26,3 +26,11 @@ Si vencido ese plazo no se solicita la recepción definitiva o, si habiendo sido
 Lo señalado en este artículo no será aplicable a las etapas con mitigaciones parciales ya ejecutadas y recepcionadas, cuando la resolución aprobatoria del Informe de Mitigación las hubiere considerado.
 
 De las recepciones definitivas y parciales de los proyectos que contemplen Mitigaciones directas y/o estudios, proyectos, obras y medidas aprobados para materializar Aportes al Espacio Público
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Mencionado en
+- [[oguc-titulo-1-cap-5]] — Mitigaciones directas y vigencia de los Informes de Mitigación de Impacto Vial exigidos a proyectos de urbanización y edificación (arts. 1.5.1 a 1.5.4).
+- [[tema-aportes-espacio-publico-imiv]] — Aporte al espacio público por densificación (densidad × 11 / 2.000, tope 44%, pago antes de la recepción), IMIV y planes de inversiones (Ley 20.958). GENERADO, no es texto oficial.
+<!-- generado:fin -->

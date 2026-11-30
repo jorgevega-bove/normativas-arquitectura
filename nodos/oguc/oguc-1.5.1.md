@@ -34,3 +34,14 @@ Cuando el IMIV aprobado sea requisito para otorgar el permiso, si ello no se efe
 *[Modificado por D.S. 68 – D.O. 02.10.2026, sustituye los incisos tercero y cuarto.]*
 
 Producida esta última circunstancia, el Director de Obras Municipales podrá, por una segunda y última vez y dentro del plazo de 15 días desde el ingreso del referido documento emitido por el SEIM, observar la falta de aprobación del IMIV, entendiéndose que el interesado tendrá, excepcionalmente, un nuevo plazo de 60 días para subsanar esa observación.
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Citado por
+- [[oguc-2.2.4-bis-a]] — Proyectos aprobados en área rural (art. 55 LGUC) sin conexión vial deben unirse a una vía pública con tierra estabilizada y aguas lluvia; en área urbana desvinculada, pavimentar frente al predio hasta el eje (máx. 7 m). Exige mitigaciones IMIV.
+
+### Mencionado en
+- [[oguc-titulo-1-cap-5]] — Mitigaciones directas y vigencia de los Informes de Mitigación de Impacto Vial exigidos a proyectos de urbanización y edificación (arts. 1.5.1 a 1.5.4).
+- [[tema-aportes-espacio-publico-imiv]] — Aporte al espacio público por densificación (densidad × 11 / 2.000, tope 44%, pago antes de la recepción), IMIV y planes de inversiones (Ley 20.958). GENERADO, no es texto oficial.
+<!-- generado:fin -->

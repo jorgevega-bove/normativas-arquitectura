@@ -33,3 +33,12 @@ En el área urbana, excluidas las áreas de extensión urbana, cuando la zona af
 En los casos en que los Instrumentos de Planificación Territorial no contengan disposiciones sobre superficie predial mínima, ésta será libre, según lo determine el arquitecto autor del proyecto, salvo que se trate de proyectos de loteo acogidos al D.F.L. N°2, de 1959, en cuyo caso deberá estarse a su Reglamento Especial.
 
 En las áreas rurales la superficie predial mínima será la que determine el respectivo Instrumento de Planificación Territorial.
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Mencionado en
+- [[oguc-titulo-2-cap-1]] — Planificación urbana y sus instrumentos: planes intercomunales, comunales y seccionales, límite urbano, imagen objetivo, participación, clases de equipamiento, usos de suelo y normas urbanísticas (arts. 2.1.1 a 2.1.43).
+- [[tema-areas-riesgo]] — Entrada para predios en áreas de riesgo (inundación, remoción, falla geológica, volcán) o zonas no edificables: art. 60 LGUC, 2.1.17 OGUC, estudio fundado de riesgo, protección costera. GENERADO.
+- [[tema-subdivision-loteo-urbanizacion]] — Entrada para dividir predios y urbanizar: subdivisión, loteo con urbanización, divisiones afectas, copropiedad en predio afecto, urbanizaciones voluntarias (D.S. 5/2025), cesiones obligatorias y voluntarias del art. 70 LGUC, urbanizador, garantías, recepción de urbanización y subdivisión rural. GENERADO.
+<!-- generado:fin -->

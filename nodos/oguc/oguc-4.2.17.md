@@ -19,3 +19,14 @@ relaciones:
 ## Texto literal
 
 **Artículo 4.2.17.** Cuando los pasillos de un edificio queden en situación de fondo de saco con respecto a la escalera de evacuación, las puertas de acceso a las unidades no podrán ubicarse a una distancia superior a 10 m respecto de la escalera, salvo que el pasillo esté protegido contra el fuego de acuerdo al artículo 4.3.27. de este mismo Título.
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Citado por
+- [[oguc-4.2.13]] — Distancia máxima de 40 m desde la puerta de un departamento, oficina o local hasta la escalera de evacuación en pisos distintos al de salida; 60 m con rociadores automáticos y Estudio de Seguridad.
+
+### Mencionado en
+- [[oguc-titulo-4-cap-2]] — Condiciones generales de seguridad: carga de ocupación, alturas mínimas, barandas, vías de evacuación, escaleras, pasillos, rampas, puertas de escape y señalización (arts. 4.2.1 a 4.2.29).
+- [[tema-escaleras-rampas-evacuacion]] — Entrada para vías de evacuación (Cap. 4.2 OGUC): número y ancho de escaleras, huella y contrahuella, distancias máximas, pasillos, rampas, puertas de escape, barandas y reglas por destino. GENERADO.
+<!-- generado:fin -->

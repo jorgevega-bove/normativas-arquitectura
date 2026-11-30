@@ -32,3 +32,11 @@ ANCHOS LIBRES EXIGIBLES EN CIRCULACIONES HORIZONTALES
 En el nivel parvulario, si la circulación sirve a salas de actividades que tienen además puertas de salida directa al exterior, el ancho libre de la circulación, sea con recintos a uno o a ambos lados, podrá ser de 0,90 m.
 
 Las circulaciones horizontales exteriores de los pisos superiores al primero, deberán tener una baranda de una altura mínima de 0,90 m, que no permita el paso de los alumnos ni su escalamiento. La baranda deberá diseñarse de manera que no pueda ser usada como asiento.
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Mencionado en
+- [[oguc-titulo-4-cap-5]] — Locales escolares y hogares estudiantiles (arts. 4.5.1 a 4.5.14).
+- [[tema-escaleras-rampas-evacuacion]] — Entrada para vías de evacuación (Cap. 4.2 OGUC): número y ancho de escaleras, huella y contrahuella, distancias máximas, pasillos, rampas, puertas de escape, barandas y reglas por destino. GENERADO.
+<!-- generado:fin -->

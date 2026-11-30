@@ -19,4 +19,8 @@ modificaciones: []
 Artículo 1.o Las poblaciones, viviendas o urbanizaciones construídas con anterioridad al presente decreto con fuerza de ley tendrán para los efectos de su recepción municipal el mismo tratamiento del artículo 7.o de este decreto con fuerza de ley, considerándose para estos fines como fecha de la solicitud respectiva la de vigencia de este decreto con fuerza de ley.
 
 <!-- generado:inicio -->
+## Referenciado por
+
+### Mencionado en
+- [[dfl-2-1959-transitorios]] — Agrupa los 18 artículos transitorios del DFL 2/1959: recepción de obras anteriores, rebajas de deudas, régimen de la Ordenanza de Construcciones Económicas, traspaso de personal y contratos de las cajas de previsión.
 <!-- generado:fin -->

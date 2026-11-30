@@ -93,3 +93,25 @@ Para estos efectos, la Dirección de Obras Municipales deberá dar cumplimiento 
 11. Las edificaciones con destinos complementarios al área verde, contemplados en el artículo 2.1.30. de esta Ordenanza, que corresponda a miradores, juegos infantiles u obras de paisajismo.
 
 En todos los casos previstos en este artículo, la ejecución de las obras que no requieren permiso del Director de Obras Municipales, no exime al propietario del cumplimento de todas y cada una de las normas legales, reglamentarias o técnicas aplicables a estas obras, así como tampoco lo exime de la obligación de contar con los profesionales competentes o técnicos responsables que señale esa misma normativa.
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Citado por
+- [[oguc-1.3.2]] — Infracciones sancionables con multa, entre otras: obra sin permiso o disconforme con él, adulterar planos, faltar profesionales, revisor, ITO o Libro de Obras, cambiar destino sin autorización, negar acceso. Las aplica el Juzgado de Policía Local.
+- [[oguc-5.1.19]] — No puede iniciarse obra alguna sin el permiso o autorización de la DOM, salvo las exentas del art. 5.1.2 o que la ley no sujeta a permiso.
+
+### Es fundamento de
+- [[doc-certificados-instalaciones]] — Certificados y declaraciones de las instalaciones interiores ejecutadas, emitidos por la empresa sanitaria o autoridad, la SEC o los instaladores; se exigen para la recepción definitiva, la DJ de término y el expediente de obras sin permiso del art. 5.1.2. GENERADO, no es texto oficial.
+- [[doc-declaracion-arquitecto-obra-menor]] — Declaración simple del arquitecto (o del profesional competente) de que la obra menor cumple la LGUC y la OGUC; en la ampliación de vivienda social, informe que certifica cómo cumple las normas reducidas del art. 166 LGUC. GENERADO, no es texto oficial.
+- [[doc-especificaciones-tecnicas]] — Especificaciones de las partidas del proyecto, en especial seguridad contra incendio y acondicionamiento térmico; en vivienda, educación y salud se agregan informes o soluciones del Listado Oficial, o precalificación energética en vivienda. GENERADO, no es texto oficial.
+- [[form-5.1.2.1.2]] — Declaración jurada de inicio para edificaciones complementarias al área verde (sombreaderos, pérgolas, servicios higiénicos, pañoles), con cumplimiento de normas urbanísticas y cálculo de derechos. GENERADO, no es texto oficial.
+- [[tramite-permiso-obra-menor]] — Cómo ampliar una edificación con recepción definitiva hasta 100 m², modificarla sin tocar la estructura o ampliar una vivienda social con el permiso simplificado del art. 5.1.4 OGUC: antecedentes, plazo de 15 días, derechos, casos que deben ir por declaración jurada y obras del art. 5.1.2 que no necesitan permiso. GENERADO, no es texto oficial.
+
+### Mencionado en
+- [[oguc-titulo-5-cap-1]] — Capítulo sobre permisos de edificación y trámites (arts. 5.1.1 a 5.1.28): obras exentas, obra menor, anteproyecto, permiso de obra nueva, cálculo estructural, derechos, modificaciones, paralización y proyectos tipo.
+- [[tema-carga-ocupacion]] — Entrada para la carga de ocupación: tabla de m² por persona (art. 4.2.4 OGUC) y umbrales que gatillan exigencias de evacuación, incendio, plazos de la DOM, escalas de equipamiento y Bomberos. GENERADO.
+- [[tema-cierros-obras-exteriores]] — Cierros, piscinas, pérgolas, quinchos, elementos en azotea, cuerpos salientes, ochavos, antenas y publicidad: si requieren permiso y qué normas cumplen. GENERADO, no es texto oficial.
+- [[tema-monumentos-zonas-tipicas]] — Entrada para obras en monumentos históricos y zonas típicas (Ley 17.288, D.S. 223/2016, Consejo de Monumentos) e inmuebles o zonas de conservación histórica (art. 60 bis LGUC). GENERADO.
+- [[tema-obras-menores-sin-permiso]] — Obras sin permiso (art. 5.1.2), permiso de obra menor (hasta 100 m² acumulados), ampliación de vivienda social y casos de declaración jurada de inicio. GENERADO, no es texto oficial.
+<!-- generado:fin -->

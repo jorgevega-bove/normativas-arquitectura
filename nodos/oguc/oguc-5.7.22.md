@@ -18,3 +18,10 @@ relaciones:
 ## Texto literal
 
 **Artículo 5.7.22.** La Dirección de Obras Municipales podrá aceptar otros procedimientos de fundación no especificados en este Capítulo, justificados por el proyectista, si las características del terreno lo aconsejan.
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Mencionado en
+- [[oguc-titulo-5-cap-7]] — Capítulo sobre fundaciones (arts. 5.7.1 a 5.7.22).
+<!-- generado:fin -->

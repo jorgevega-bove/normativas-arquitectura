@@ -23,3 +23,14 @@ relaciones:
 Asimismo, estos edificios deberán cumplir con las disposiciones del artículo 4.1.7. de esta Ordenanza, en todo lo que corresponda. La ruta accesible conectará los accesos del edificio con las salas de clases, talleres, laboratorios, bibliotecas, salas de actividades, las salas del personal docente y administrativo, los servicios higiénicos, el o los patios, la cancha o la multicancha, el gimnasio y el auditorio, si contare con estos. Igualmente, deberá conectar el o los estacionamientos para personas con discapacidad, cuando el proyecto los contemple.
 
 Sin perjuicio de lo anterior, los establecimientos educacionales que optaren a las subvenciones que otorga el D.L. N°3.476, de 1980, deberán además, cumplir con los requisitos establecidos en dicho cuerpo legal o en sus reglamentos, siendo de responsabilidad del Ministerio de Educación Pública verificar su cumplimiento.
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Citado por
+- [[oguc-4.1.7]] — Edificios de uso público, de servicio a la comunidad y colectivos deben ser accesibles: ruta accesible (mín. 1,10 x 2,10 m), rampas (8% hasta 9 m), puertas de 0,90 m, mesones, baño preferencial, ascensores y baño en salas de más de 50 personas.
+
+### Mencionado en
+- [[oguc-titulo-4-cap-5]] — Locales escolares y hogares estudiantiles (arts. 4.5.1 a 4.5.14).
+- [[tema-accesibilidad-universal]] — Entrada para accesibilidad universal: art. 4.1.7 OGUC (ruta accesible, rampas, puertas, ascensores, baño accesible), espacio público (2.2.8), Ley 20.422 y plazos para edificios existentes. GENERADO.
+<!-- generado:fin -->

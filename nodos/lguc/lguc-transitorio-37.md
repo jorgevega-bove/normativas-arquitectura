@@ -23,4 +23,8 @@ relaciones:
 **Artículo transitorio.-** El plazo de dos años establecido en el inciso primero del artículo 1° de la ley N° 20.671 se contará a partir de la publicación de la presente ley.
 
 <!-- generado:inicio -->
+## Referenciado por
+
+### Mencionado en
+- [[lguc-transitorios]] — Artículos transitorios de la LGUC: 49 disposiciones del DFL 458 original y de leyes y decretos posteriores sobre regularizaciones, antenas, zonas de catástrofe, utilidad pública y aportes al espacio público.
 <!-- generado:fin -->

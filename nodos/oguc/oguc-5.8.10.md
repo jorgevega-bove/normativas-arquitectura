@@ -26,3 +26,10 @@ Podrá exigir, además, una iluminación artificial adecuada.
 <!-- pág. 466 -->
 
 En caso de paralización de la obra, los andamios se retirarán dentro del plazo que fije la Dirección de Obras Municipales.
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Mencionado en
+- [[oguc-titulo-5-cap-8]] — Capítulo sobre faenas constructivas: cierros provisionales, andamios, excavaciones para subterráneos y demoliciones (arts. 5.8.1 a 5.8.12).
+<!-- generado:fin -->

@@ -47,4 +47,17 @@ Cuando se haya dado lugar al reclamo, el particular interesado podrá presentars
 Contra la sentencia que resuelve el reclamo sólo procederán los recursos de casación en la forma y el fondo. Dichos recursos deberán interponerse dentro del plazo de diez días hábiles, contado desde la notificación de la sentencia.
 
 <!-- generado:inicio -->
+## Referenciado por
+
+### Citado por
+- [[ley-21442-53]] — El Director de Obras Municipales debe pronunciarse en 30 días corridos sobre las solicitudes de acogimiento (art. 48) o de modificación o término (art. 52); se aplican los arts. 118 bis, ter y quáter de la LGUC.
+- [[lguc-116-bis-f]] — Torres de antenas de más de 12 m exigen permiso de instalación de la DOM, con requisitos de diseño, notificación a vecinos y distanciamientos; municipios fijan zonas preferentes en espacio público.
+- [[lguc-118-bis]] — Regula el reclamo ante la SEREMI contra resoluciones de la DOM: plazo de 30 días, contenido del escrito, admisibilidad y plazo de 40 días hábiles para resolver; permite también reposición ante la DOM.
+
+### Es fundamento de
+- [[tramite-copropiedad-inmobiliaria]] — Cómo obtener de la DOM el certificado que acoge un edificio o conjunto al régimen de copropiedad (condominio tipo A de unidades en terreno común, o tipo B de sitios urbanizados): primer reglamento por escritura pública inscrito en el Conservador, planos de copropiedad, cumplimiento de exigencias urbanas de la Ley 21.442; plazo de 30 días corridos; archivo de planos y certificado en el Conservador. GENERADO, no es texto oficial.
+
+### Mencionado en
+- [[lguc-titulo-3-cap-2-parrafo-1]] — Permisos: artículos 116 a 120, incluidos los 116 bis A a I, 118 bis, ter y quáter, y 119 bis.
+- [[tema-plazos-silencio-administrativo]] — Plazos de la DOM (25 días hábiles, art. 118 LGUC), silencio negativo, acta de observaciones, vigencias, reclamo ante la SEREMI y cómputo de días. GENERADO, no es texto oficial.
 <!-- generado:fin -->

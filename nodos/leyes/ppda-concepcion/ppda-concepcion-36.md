@@ -21,4 +21,8 @@ relaciones:
 Dichos métodos, deberán ser oficializados por la Superintendencia del Medio Ambiente, antes de cumplirse seis meses de publicado el presente decreto.
 
 <!-- generado:inicio -->
+## Referenciado por
+
+### Mencionado en
+- [[ppda-concepcion-cap-4-sec-5]] — Disposiciones generales para fuentes estacionarias (artículos 33 a 46): acreditación y medición de emisiones, monitoreo continuo, registros, reportes, cambio de combustible y evaluación del cumplimiento.
 <!-- generado:fin -->

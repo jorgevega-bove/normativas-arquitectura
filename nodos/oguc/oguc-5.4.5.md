@@ -22,3 +22,10 @@ relaciones:
 <!-- pág. 435 -->
 
 Las solicitaciones provenientes, entre otros, del peso propio, sobrecarga, temperatura, viento, asentamiento de apoyos, con exclusión de la acción sísmica, deben quedar, al mismo tiempo, dentro de los límites fijados en las normas para estas solicitaciones.
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Mencionado en
+- [[oguc-titulo-5-cap-4]] — Capítulo sobre solicitaciones de las construcciones: cargas y acciones que deben resistir (arts. 5.4.1 a 5.4.7).
+<!-- generado:fin -->

@@ -30,3 +30,11 @@ Lo anterior, con excepción de las modificaciones introducidas por el presente d
 Artículo segundo. - Los primeros planes comunales de inversiones en infraestructura de movilidad y espacio público que se elaboren en cada comuna, deberán ser sometidos por la municipalidad a una consulta pública durante treinta días, antes de iniciarse su proceso de aprobación.
 
 Artículo tercero. - Los primeros planes intercomunales de inversiones en infraestructura de movilidad y espacio público que se elaboren en cada territorio intercomunal o metropolitano, deberán ser sometidos por la autoridad que los elabore a una consulta pública durante treinta días, antes de iniciarse su proceso de aprobación.
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Mencionado en
+- [[oguc-anexo]] — Anexo de la OGUC con los artículos transitorios y las disposiciones de Contraloría de cada decreto modificatorio, desde el D.S. 89 de 1998 hasta el D.S. 29 de 2026.
+- [[tema-aportes-espacio-publico-imiv]] — Aporte al espacio público por densificación (densidad × 11 / 2.000, tope 44%, pago antes de la recepción), IMIV y planes de inversiones (Ley 20.958). GENERADO, no es texto oficial.
+<!-- generado:fin -->

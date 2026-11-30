@@ -52,4 +52,24 @@ De la Planificación Urbana
 - [[lguc-104]] Artículo 104
 
 <!-- generado:inicio -->
+## Referenciado por
+
+### Contiene
+- [[lguc-100]] — Derogado.
+- [[lguc-101]] — Derogado.
+- [[lguc-102]] — Derogado.
+- [[lguc-103]] — Derogado.
+- [[lguc-104]] — Derogado.
+- [[lguc-titulo-2-cap-1]] — Definiciones de planificación urbana en la LGUC: artículos 27, 27 bis y 27 ter.
+- [[lguc-titulo-2-cap-2]] — Planificación urbana en particular: ámbitos de competencia y transparencia, y planificación nacional, intercomunal y comunal.
+- [[lguc-titulo-2-cap-3]] — Límites urbanos: artículos 52 a 56 (incluido el 53 bis).
+- [[lguc-titulo-2-cap-4]] — Uso del suelo urbano: artículos 57 a 64 (incluidos 59 bis y 60 bis).
+- [[lguc-titulo-2-cap-5]] — Subdivisión y urbanización del suelo: artículos 65 a 71.
+- [[lguc-titulo-2-cap-6]] — Renovación urbana: zonas de remodelación, zonas de construcción obligatoria y saneamiento de poblaciones.
+- [[lguc-titulo-2-cap-7]] — Expropiaciones: artículos 83 a 86.
+- [[lguc-titulo-2-cap-8]] — Regeneración de barrios o conjuntos habitacionales de vivienda de interés público altamente segregados o deteriorados: artículos 87 a 91.
+- [[lguc-titulo-2-cap-9]] — Habilitación normativa de terrenos para proyectos de vivienda de interés público u obras que promuevan el acceso equitativo a bienes públicos urbanos relevantes: artículos 92 a 99.
+
+### Mencionado en
+- [[lguc]] — Ley General de Urbanismo y Construcciones (DFL 458): resumen de modificaciones y Títulos I a V (disposiciones generales, planificación urbana, construcción, viviendas económicas, aportes al espacio público), Título Final y transitorios.
 <!-- generado:fin -->

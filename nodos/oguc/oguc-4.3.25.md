@@ -19,3 +19,11 @@ relaciones:
 ## Texto literal
 
 **Artículo 4.3.25.** Las tapas de registro de cámaras o ductos de instalaciones susceptibles de originar o transmitir un incendio, tendrán una resistencia al fuego al menos igual a la mitad de la exigida al elemento delimitador del mismo.
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Mencionado en
+- [[oguc-titulo-4-cap-3]] — Seguridad contra incendio: resistencia al fuego, clasificación de edificios, compartimentación, extintores, redes, detección y alarma (arts. 4.3.1 a 4.3.29).
+- [[tema-seguridad-incendio]] — Entrada para seguridad contra incendio (Cap. 4.3 OGUC): tipos a–d y resistencia F, muros cortafuego, zona vertical de seguridad, detección, alumbrado, redes, compartimentación y Bomberos. GENERADO.
+<!-- generado:fin -->

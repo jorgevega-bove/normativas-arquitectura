@@ -21,3 +21,13 @@ relaciones:
 ## Texto literal
 
 “Altura de edificación”: la distancia vertical, expresada en metros, entre el suelo natural y un plano paralelo superior al mismo.
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Citado por
+- [[ddu-497]] — Circular DDU 497
+
+### Mencionado en
+- [[tema-altura-edificacion]] — Entrada para la altura máxima: cómo se expresa y mide (metros, 3,50 m por piso), mansardas, elementos sobre la azotea, aumentos por conjunto armónico, límites por material y altura sin plan regulador. GENERADO.
+<!-- generado:fin -->

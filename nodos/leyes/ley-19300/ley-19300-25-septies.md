@@ -31,4 +31,8 @@ Los pronunciamientos de los órganos de la Administración del Estado con compet
 Adicionalmente, para la evaluación de impacto ambiental de proyectos o actividades que además hayan sido planificados específicamente mediante un instrumento evaluado conforme al Párrafo 1° bis del Título II, el Servicio de Evaluación Ambiental reconocerá la información contenida en el informe ambiental al que hace referencia el artículo 7° bis. En estos casos, el Servicio adoptará las medidas de gestión necesarias para reducir los plazos de su evaluación.
 
 <!-- generado:inicio -->
+## Referenciado por
+
+### Mencionado en
+- [[ley-19300-titulo-2-parrafo-2]] — Párrafo sobre el SEIA: proyectos sometidos (art. 10 y 11), contenido de EIA y DIA, plazos de evaluación, RCA, recursos de reclamación, caducidad, silencio positivo y régimen especial.
 <!-- generado:fin -->

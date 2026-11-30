@@ -33,3 +33,10 @@ Mismo esquema que la Figura 2a, pero con la calzada desplazada hacia la izquierd
 El eje y el origen de las dos rasantes (X°) siguen en el punto medio entre las líneas oficiales, no en el eje de la calzada.
 
 Qué ilustra: numeral 2, última parte. La rasante se levanta en el punto medio entre líneas oficiales aunque la vía no esté en el eje del espacio público.
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Mencionado en
+- [[ddu-109]] — Instruye aplicar rasantes (art. 2.6.3 OGUC) desde el suelo natural en deslindes y al medio del espacio público; con edificación continua sobre el máximo, desde su altura; no aplican si el ancho supera 100 m.
+<!-- generado:fin -->

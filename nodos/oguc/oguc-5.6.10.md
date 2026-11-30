@@ -67,3 +67,10 @@ a) Duplicar la base y aumentar la altura en un 40%.
 b) Duplicar la altura de la viga.
 
 c) Cuadruplicar la base de la viga.
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Mencionado en
+- [[oguc-titulo-5-cap-6]] — Capítulo sobre condiciones mínimas de elementos sin cálculo de estabilidad: albañilería, pilares, cadenas, dinteles, tabiques, entramados de piso y madera (arts. 5.6.1 a 5.6.13).
+<!-- generado:fin -->

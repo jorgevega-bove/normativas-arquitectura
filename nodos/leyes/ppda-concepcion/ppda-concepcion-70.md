@@ -19,4 +19,8 @@ relaciones:
 **Artículo 70:** A partir de la entrada en vigencia del presente decreto, la SEREMI de Transportes y Telecomunicaciones solicitará a las plantas de revisión técnica de la zona sujeta al Plan, que le informen semestralmente la cantidad de vehículos que se someten a revisión técnica y los niveles de cumplimiento de los límites de emisión aplicables.
 
 <!-- generado:inicio -->
+## Referenciado por
+
+### Mencionado en
+- [[ppda-concepcion-cap-6]] — Control de emisiones del transporte (artículos 66 a 72): recambio de buses, reducción de emisiones del transporte público, opacidad, revisión técnica, gestión del transporte urbano y transporte de carga.
 <!-- generado:fin -->

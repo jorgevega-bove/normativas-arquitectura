@@ -21,3 +21,10 @@ relaciones:
 ## Texto literal
 
 “Saldo predial”: sitio cuya superficie, por efecto de una expropiación o cesión obligatoria, resulta menor a la subdivisión predial mínima establecida en el Instrumento de Planificación Territorial respectivo.
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Mencionado en
+- [[tema-subdivision-loteo-urbanizacion]] — Entrada para dividir predios y urbanizar: subdivisión, loteo con urbanización, divisiones afectas, copropiedad en predio afecto, urbanizaciones voluntarias (D.S. 5/2025), cesiones obligatorias y voluntarias del art. 70 LGUC, urbanizador, garantías, recepción de urbanización y subdivisión rural. GENERADO.
+<!-- generado:fin -->

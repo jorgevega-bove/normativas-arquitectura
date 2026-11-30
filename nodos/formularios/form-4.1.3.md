@@ -48,3 +48,15 @@ PDF oficial: <https://www.minvu.gob.cl/wp-content/uploads/2019/07/4.1.3-Solicitu
 ## Fundamento
 
 [[oguc-3.1.3]], [[oguc-3.1.2]], [[lguc-130]], [[lguc-126]], [[oguc-1.2.2]], [[lguc-55]], [[ddu-548]].
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Formulario usado por
+- [[tramite-fusion-predial]] — Cómo unir dos o más predios en uno ante la DOM: solicitud con declaración de dominio y plano firmado por propietario y arquitecto; la DOM aprueba sin más trámite (15 días hábiles según art. 118 LGUC); da 30 % más de constructibilidad y, desde 2.500 m², acceso a conjunto armónico (cuyas obras de vía y espacio público se tramitan con permiso de urbanización del art. 3.1.6); incluye la subdivisión y fusión simultánea. GENERADO, no es texto oficial.
+- [[tramite-subdivision-predial]] — Cómo dividir un predio urbano en lotes sin abrir calles: permiso de subdivisión de la DOM (art. 3.1.2 OGUC), lotes con acceso a espacio público y superficie predial mínima, derechos del 2 % del avalúo fiscal, acta de observaciones con 60 días para subsanar; si el predio está afecto a utilidad pública es 'división afecta' (permiso con el legajo del art. 3.1.5) y obliga a urbanizar y ceder la franja afecta hasta 30 %, más cesiones voluntarias con autorización municipal; casos rurales, lotes de 2 ha y vivienda económica. GENERADO, no es texto oficial.
+
+### Mencionado en
+- [[form-4.1.1]] — Formulario único nacional para pedir a la DOM la aprobación de una subdivisión sin obras de urbanización (art. 3.1.2 OGUC); trae predio y afectaciones, edificaciones existentes, predios resultantes vs. mínimos del IPT, consignación sobre el 2 % del avalúo fiscal y lista de antecedentes y planos. GENERADO, no es texto oficial.
+- [[form-4.1.2]] — Formulario único nacional para pedir a la DOM la fusión de dos o más predios (art. 3.1.3 OGUC); trae declaración de dominio de cada predio, tabla de predios y del predio resultante, derecho de 1 cuota de ahorro CORVI y lista de planos. GENERADO, no es texto oficial.
+<!-- generado:fin -->

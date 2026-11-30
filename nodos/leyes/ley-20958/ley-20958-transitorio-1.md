@@ -23,4 +23,9 @@ Las mitigaciones directas que establece el Capítulo II del Título V que esta l
 Mientras no se cumpla el plazo señalado en el inciso segundo, las secretarías regionales ministeriales de Transportes y Telecomunicaciones evaluarán los estudios de impacto sobre el transporte urbano conforme a la resolución exenta N° 2.379, de 2003, del Ministerio de Vivienda y Urbanismo, y a lo establecido en los artículos 2.4.3., 4.5.4., 4.8.3. y 4.13.4. de la Ordenanza General de Urbanismo y Construcciones, y los informes viales básicos, de acuerdo al decreto supremo N° 83, de 1985, y a la resolución exenta N° 511, de 2012, ambos del Ministerio de Transportes y Telecomunicaciones.
 
 <!-- generado:inicio -->
+## Referenciado por
+
+### Mencionado en
+- [[ley-20958-transitorios]] — Reúne los artículos transitorios 1 a 5: vigencia gradual de aportes y mitigaciones, uso de aportes sin plan, municipios sin plan regulador, consulta pública y plazo del reglamento.
+- [[tema-aportes-espacio-publico-imiv]] — Aporte al espacio público por densificación (densidad × 11 / 2.000, tope 44%, pago antes de la recepción), IMIV y planes de inversiones (Ley 20.958). GENERADO, no es texto oficial.
 <!-- generado:fin -->

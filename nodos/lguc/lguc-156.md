@@ -22,4 +22,11 @@ relaciones:
 En este caso, deberán hacerse constar en un acta los trabajos que se ejecuten, los gastos que éstos originen y los demás antecedentes e informaciones que procedan. Esta acta será firmada por el Director de Obras Municipales, el Jefe de Carabineros del Sector y un actuario o ministro de fe, que designará el Alcalde.
 
 <!-- generado:inicio -->
+## Referenciado por
+
+### Citado por
+- [[lguc-154]] — El propietario puede reclamar la demolición ante la justicia ordinaria en 10 días hábiles desde la notificación; sin orden de no innovar el alcalde demuele; con ella se suspende hasta fallo. Rige sin perjuicio del art. 156.
+
+### Mencionado en
+- [[lguc-titulo-3-cap-2-parrafo-7]] — Demoliciones: artículos 148 a 157.
 <!-- generado:fin -->

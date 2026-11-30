@@ -21,3 +21,10 @@ relaciones:
 ## Texto literal
 
 - Proyecto de viviendas integradas: proyecto residencial que induce o colabora a mejorar los niveles de integración social urbana debido a que está conformado por viviendas destinadas a beneficiarios de los programas habitacionales del Estado o que contempla el porcentaje mínimo de tales viviendas requerido para ser calificado como tal, conforme a lo establecido en el artículo 6.6.1. de esta Ordenanza.
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Mencionado en
+- [[tema-vivienda-economica-dfl2]] — Entrada para viviendas económicas hasta 140 m² (DFL 2 y Título 6 OGUC): beneficios, conjuntos del art. 6.1.8, loteos DFL 2, vivienda social y progresiva, densificación e integradas. GENERADO.
+<!-- generado:fin -->

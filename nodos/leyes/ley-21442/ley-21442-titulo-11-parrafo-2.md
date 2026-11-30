@@ -24,4 +24,11 @@ Del cambio de destino
 - [[ley-21442-62]] Artículo 62
 
 <!-- generado:inicio -->
+## Referenciado por
+
+### Contiene
+- [[ley-21442-62]] — Cambiar el destino de una unidad exige que el nuevo uso lo permita el IPT, permiso de la DOM y acuerdo previo de la asamblea.
+
+### Mencionado en
+- [[ley-21442-titulo-11]] — Modificación, ampliación, subdivisión, fusión y demolición de la copropiedad: solicitudes ante la DOM, cambio de destino, demolición y subdivisión.
 <!-- generado:fin -->

@@ -29,4 +29,11 @@ Cuando el plan seccional de remodelación establezca un nuevo sector residencial
 El mismo procedimiento contemplado en este párrafo podrá aplicarse en el caso de zonas de interés público que hayan sido fijadas por el Ministerio de Vivienda y Urbanismo de acuerdo con sus facultades. En aquellas se priorizará la inversión pública urbana. En estos casos, cuando se requiera elaborar y aprobar un "plan seccional" para llevar a cabo las acciones y obras contempladas para la zona de interés público, se entenderá que existe la necesidad de modificar la situación existente y establecer una política de renovación de dicha zona.
 
 <!-- generado:inicio -->
+## Referenciado por
+
+### Citado por
+- [[oguc-2.1.15]] — Sin PRC vigente se pueden aprobar Planes Seccionales (con vivienda de interés público si son residenciales) y Planes Seccionales de Zona de Remodelación; fija contenido de memoria, ordenanza y planos, exentos de imagen objetivo.
+
+### Mencionado en
+- [[lguc-titulo-2-cap-6-parrafo-1]] — Zonas de remodelación: artículos 72 a 75.
 <!-- generado:fin -->

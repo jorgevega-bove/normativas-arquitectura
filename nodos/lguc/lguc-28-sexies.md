@@ -28,4 +28,18 @@ El incumplimiento de los deberes señalados en este artículo será considerado 
 La Ordenanza General de Urbanismo y Construcciones podrá establecer indicadores de seguimiento y criterios de actualización y rediseño mínimos, y al reglamentar estos indicadores y criterios reconocerá las condiciones locales y de diversidad territorial
 
 <!-- generado:inicio -->
+## Referenciado por
+
+### Citado por
+- [[ddu-518]] — Circular DDU 518
+- [[def-oguc-actualizacion-de-un-instrumento-de-planificacion-territorial]] — Modificación, integral o no, de un IPT que resulta directamente de aplicar el artículo 28 sexies de la LGUC, según el procedimiento del artículo 2.1.4 bis de la OGUC.
+- [[lguc-27]] — Define la planificación urbana; los nuevos IPT y sus actualizaciones deben resguardar o incentivar viviendas de interés público (definidas aquí), con acceso a bienes públicos, participación comunitaria y reporte de seguimiento.
+- [[lguc-35]] — El Plan Regulador Intercomunal se compone de memoria explicativa (con indicadores de seguimiento), ordenanza y planos (zonificación, vialidad, riesgo, límite de extensión urbana, densidades), como un solo cuerpo normativo.
+- [[lguc-42]] — El Plan Regulador Comunal se compone de memoria explicativa (con indicadores), estudio de factibilidad de agua potable y alcantarillado, ordenanza local y planos, como un solo cuerpo normativo.
+- [[oguc-1.1.2]] — Glosario de unos 200 términos técnicos de la Ordenanza (antejardín, rasante, altura, coeficientes, superficie edificada, obras, zonas, estudios), con "urbanizar" y "urbanización voluntaria". Prevalecen sobre las definiciones de los IPT.
+- [[oguc-2.1.4-bis]] — Municipios y Seremi deben actualizar los IPT en máximo diez años: informe fundado, pronunciamiento en 60 días, respuesta en 30 e inicio de la actualización en 180 días; la Seremi puede evaluar de oficio un plan comunal.
+- [[oguc-2.1.13-ter]] — Cuando la actualización del PRC se hace por enmienda, la Seremi Minvu informa en 30 días sobre integración social; puede observar (20 días para subsanar) y el proyecto solo se promulga con su informe favorable.
+
+### Mencionado en
+- [[lguc-titulo-2-cap-2-parrafo-preliminar]] — Ámbitos de competencia y medidas de transparencia en la planificación urbana: artículos 28 a 28 undecies.
 <!-- generado:fin -->

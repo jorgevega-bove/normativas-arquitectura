@@ -19,4 +19,8 @@ modificaciones: []
 Artículo 7°.- El mayor gasto fiscal que represente la aplicación de esta ley, durante el primer año presupuestario de vigencia, se financiará con cargo al presupuesto del Ministerio de Vivienda y Urbanismo y, en lo que faltare, con cargo a los recursos de la partida presupuestaria Tesoro Público de la Ley de Presupuestos del Sector Público.
 
 <!-- generado:inicio -->
+## Referenciado por
+
+### Mencionado en
+- [[ley-21442-transitorios]] — Disposiciones transitorias (artículos 1° a 11): reglamento de condominios antiguos, administradores en ejercicio, programas de viviendas sociales, plan de emergencia, seguros, plazos de reglamentos, estacionamientos y registro.
 <!-- generado:fin -->

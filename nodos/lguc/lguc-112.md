@@ -20,4 +20,8 @@ relaciones:
 **Artículo 112º.-** Derogado.
 
 <!-- generado:inicio -->
+## Referenciado por
+
+### Mencionado en
+- [[lguc-titulo-3-cap-1-parrafo-3]] — Edificios y viviendas acogidos a la Ley de Propiedad Horizontal: artículos 110 a 115.
 <!-- generado:fin -->

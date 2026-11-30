@@ -68,3 +68,11 @@ NCh 2369 Diseño Sísmico de Estructuras e Instalaciones Industriales. NCh 2577 
 El Revisor de Proyecto de Cálculo Estructural informará favorablemente el respectivo proyecto si éste cumple con lo señalado en el inciso precedente. En caso contrario, formulará observaciones, debiendo ponerlas en conocimiento del proyectista de cálculo estructural, por escrito, en un solo acto, indicando la totalidad de las observaciones que deben ser aclaradas o subsanadas para dar curso al informe favorable, remitiendo copia de las observaciones al propietario.
 
 En casos en que se justifique debidamente que no existen normas técnicas aplicables a la materia, los proyectos de cálculo estructural deberán ser realizados sobre la base de normas técnicas extranjeras, cuya aplicación se adecue más al proyecto, a criterio del Revisor del Proyecto de Cálculo Estructural.
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Mencionado en
+- [[oguc-titulo-5-cap-1]] — Capítulo sobre permisos de edificación y trámites (arts. 5.1.1 a 5.1.28): obras exentas, obra menor, anteproyecto, permiso de obra nueva, cálculo estructural, derechos, modificaciones, paralización y proyectos tipo.
+- [[tema-revisores]] — Cuándo es obligatorio el revisor independiente o el de cálculo, qué revisan, efecto en plazos y derechos (-30%), responsabilidad e inspector técnico de obra. GENERADO, no es texto oficial.
+<!-- generado:fin -->

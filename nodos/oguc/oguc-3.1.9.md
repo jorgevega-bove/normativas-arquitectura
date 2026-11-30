@@ -51,3 +51,20 @@ Una vez aprobados, y para todos los efectos legales, los nuevos antecedentes ree
 En caso de modificaciones de proyectos de loteo que involucren aumento o disminución de los sitios generados, deberá acompañarse un nuevo cálculo de cesiones.
 
 En caso de loteos que cuenten con recepciones parciales de las obras de urbanización, sólo podrán modificarse las partes que no hubieren sido recepcionadas.
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Citado por
+- [[oguc-1.2.5]] — Los revisores independientes responden subsidiariamente con el proyectista si su informe favorable acompaña la solicitud. No pueden actuar donde tengan otro rol (salvo vivienda única) y en recepciones informan la conformidad con el proyecto.
+- [[oguc-1.4.16]] — Las modificaciones al proyecto después del permiso se tramitan según arts. 3.1.9 y 5.1.17. En edificios de uso público exigen informe favorable de revisor independiente y de revisor de cálculo estructural.
+- [[oguc-7.2.5]] — Modificación de permisos de reconstrucción antes de la recepción: remite a los arts. 5.1.17, 3.1.9 y 1.6.8; solo dentro del plazo de 2 años, y vencido éste, hasta 5% más de superficie y 20% de lotes con las mismas normas.
+
+### Es fundamento de
+- [[doc-plano-loteo]] — Plano del loteo o de la división afecta a escala no menor de 1:1.000 con curvas de nivel, lotes, trazados y perfiles de vías nuevas, accesibilidad, cesiones, riesgos y cuadro de superficies con porcentajes de cesiones obligatorias y voluntarias (art. 3.1.4 N° 5 OGUC); al recibir las obras se entrega el plano definitivo. GENERADO, no es texto oficial.
+- [[tramite-loteo]] — Cómo aprobar ante la DOM la división de un terreno con apertura de calles: anteproyecto opcional (art. 3.1.4), permiso de loteo y urbanización (art. 3.1.5), cesiones obligatorias del art. 70 LGUC y 2.2.5 OGUC más cesiones voluntarias con autorización municipal (D.S. 5/2025), verificación de la DOM con acta de observaciones y 60 días para subsanar, derechos del 2 % del avalúo fiscal, prohibición de vender lotes antes de recibir o garantizar la urbanización; variantes con construcción simultánea y loteo D.F.L. 2. GENERADO, no es texto oficial.
+
+### Mencionado en
+- [[oguc-titulo-3-cap-1]] — Permisos de obras de urbanización y sus trámites: loteos, subdivisiones y modificaciones (arts. 3.1.1 a 3.1.9).
+- [[tema-subdivision-loteo-urbanizacion]] — Entrada para dividir predios y urbanizar: subdivisión, loteo con urbanización, divisiones afectas, copropiedad en predio afecto, urbanizaciones voluntarias (D.S. 5/2025), cesiones obligatorias y voluntarias del art. 70 LGUC, urbanizador, garantías, recepción de urbanización y subdivisión rural. GENERADO.
+<!-- generado:fin -->

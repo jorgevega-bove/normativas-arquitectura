@@ -21,4 +21,8 @@ relaciones:
 **Artículo 116 bis B).-** Derogado.
 
 <!-- generado:inicio -->
+## Referenciado por
+
+### Mencionado en
+- [[lguc-titulo-3-cap-2-parrafo-1]] — Permisos: artículos 116 a 120, incluidos los 116 bis A a I, 118 bis, ter y quáter, y 119 bis.
 <!-- generado:fin -->

@@ -29,4 +29,12 @@ Para la ejecución de las obras incluidas en los planes intercomunales de invers
 El gobernador regional someterá este proyecto a la aprobación de los alcaldes de las comunas incluidas en el área correspondiente. Obtenida la conformidad de la mayoría absoluta de aquellos, el plan será presentado al consejo regional y promulgado por el gobernador regional luego de su aprobación, remitiendo copia a las municipalidades respectivas, y publicándolo en el sitio electrónico del Gobierno Regional.
 
 <!-- generado:inicio -->
+## Referenciado por
+
+### Citado por
+- [[ley-20958-1]] — Modifica la LGUC: planos de detalle (art. 28 ter) y Título V (arts. 168-186) con mitigaciones viales (informe IMIV, plazo de 60 días), aportes al espacio público en dinero u obras, planes de inversión y aportes reembolsables.
+
+### Mencionado en
+- [[lguc-titulo-5-cap-3]] — Aportes al espacio público: artículos 175 a 182.
+- [[tema-aportes-espacio-publico-imiv]] — Aporte al espacio público por densificación (densidad × 11 / 2.000, tope 44%, pago antes de la recepción), IMIV y planes de inversiones (Ley 20.958). GENERADO, no es texto oficial.
 <!-- generado:fin -->

@@ -140,3 +140,11 @@ Los depósitos de vehículos deberán contar con una cantidad mínima de servici
 | --- | --- | --- | --- | --- |
 | Lavamanos | 2 | 1 cada 100 vehículos | 1 | 1 cada 100 vehículos |
 | Inodoro | 2 | 1 cada 100 vehículos | 1 | 1 cada 100 vehículos |
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Mencionado en
+- [[oguc-titulo-4-cap-13]] — Terminales de locomoción colectiva urbana: terminales de vehículos y depósitos, terminales externos y estaciones de intercambio modal (arts. 4.13.1 a 4.13.12).
+- [[tema-antejardin]] — Entrada para lo que se puede construir en el antejardín (caseta, pérgola, estacionamientos de visita), subterráneos y adosamientos bajo o en él, ochavos y cuerpos salientes (balcones, volados). GENERADO.
+<!-- generado:fin -->

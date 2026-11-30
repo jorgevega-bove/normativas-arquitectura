@@ -34,3 +34,20 @@ relaciones:
 6. Plano con graficación de la subdivisión predial existente y la propuesta.
 
 Los planos indicados en los números 5 y 6 de este artículo podrán omitirse si la información correspondiente se incluye en el plano general de subdivisión señalado en el número 4. Todos los planos mencionados deberán ir firmados por el propietario y por el arquitecto proyectista.
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Es fundamento de
+- [[doc-certificado-avaluo-fiscal]] — Certificado del Servicio de Impuestos Internos con el avalúo fiscal del predio; base de los derechos de subdivisión y loteo (2 %) y prueba del tope de avalúo en la Ley 20.898. GENERADO, no es texto oficial.
+- [[doc-declaracion-dominio]] — Declaración jurada (o simple, según el artículo) en que el propietario afirma ser dueño del predio, con rol y datos de inscripción en el Conservador. GENERADO, no es texto oficial.
+- [[doc-plano-subdivision]] — Plano firmado por propietario y arquitecto que muestra el predio original y los lotes resultantes de una subdivisión, con escala, curvas de nivel, dimensiones, cuadro de superficies y restricciones (art. 3.1.2 OGUC). GENERADO, no es texto oficial.
+- [[form-1-1.5]] — Formulario (versión 2021) para pedir como obra menor el permiso de hasta 3 viviendas nuevas adicionales en un predio con vivienda económica (radicación, antiguo inciso 2° del art. 6.2.9). El art. 6.2.9 fue reemplazado en 2025 por los condominios de densificación predial; el formulario está desactualizado y el sitio MINVU enlaza otro archivo. GENERADO, no es texto oficial.
+- [[form-4.1.1]] — Formulario único nacional para pedir a la DOM la aprobación de una subdivisión sin obras de urbanización (art. 3.1.2 OGUC); trae predio y afectaciones, edificaciones existentes, predios resultantes vs. mínimos del IPT, consignación sobre el 2 % del avalúo fiscal y lista de antecedentes y planos. GENERADO, no es texto oficial.
+- [[form-4.1.3]] — Formulario único nacional para subdividir un predio y fusionar el retazo con otro en un mismo acto (art. 3.1.3 incisos 3° a 5° OGUC); trae situación existente, intermedia y final, predios resultantes vs. mínimos del IPT, derechos de subdivisión (2 % del avalúo) más 1 cuota CORVI y lista de planos. GENERADO, no es texto oficial.
+- [[tramite-subdivision-predial]] — Cómo dividir un predio urbano en lotes sin abrir calles: permiso de subdivisión de la DOM (art. 3.1.2 OGUC), lotes con acceso a espacio público y superficie predial mínima, derechos del 2 % del avalúo fiscal, acta de observaciones con 60 días para subsanar; si el predio está afecto a utilidad pública es 'división afecta' (permiso con el legajo del art. 3.1.5) y obliga a urbanizar y ceder la franja afecta hasta 30 %, más cesiones voluntarias con autorización municipal; casos rurales, lotes de 2 ha y vivienda económica. GENERADO, no es texto oficial.
+
+### Mencionado en
+- [[oguc-titulo-3-cap-1]] — Permisos de obras de urbanización y sus trámites: loteos, subdivisiones y modificaciones (arts. 3.1.1 a 3.1.9).
+- [[tema-subdivision-loteo-urbanizacion]] — Entrada para dividir predios y urbanizar: subdivisión, loteo con urbanización, divisiones afectas, copropiedad en predio afecto, urbanizaciones voluntarias (D.S. 5/2025), cesiones obligatorias y voluntarias del art. 70 LGUC, urbanizador, garantías, recepción de urbanización y subdivisión rural. GENERADO.
+<!-- generado:fin -->

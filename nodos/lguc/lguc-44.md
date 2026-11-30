@@ -21,4 +21,8 @@ relaciones:
 **Artículo 44º.-** El estudio y aprobación del Plan Regulador Comunal, así como sus revisiones, y modificaciones posteriores, se efectuarán de acuerdo con las disposiciones de esta ley y con las normas para confección de planes reguladores que establezca el Ministerio de la Vivienda y Urbanismo, según la población y rango regional de las comunas.
 
 <!-- generado:inicio -->
+## Referenciado por
+
+### Mencionado en
+- [[lguc-titulo-2-cap-2-parrafo-4]] — Planificación urbana comunal: artículos 41 a 51, incluidos 43 bis y 43 ter.
 <!-- generado:fin -->

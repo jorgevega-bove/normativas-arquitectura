@@ -29,3 +29,10 @@ relaciones:
 | 4 pisos | 11,0 cm2 |
 
 Si los muros que se apoyan directamente en las fundaciones son de hormigón armado, la armadura horizontal a nivel inferior del suelo más bajo podrá considerarse como parte de la sección estipulada como mínima necesaria, de acuerdo con los valores fijados anteriormente.
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Mencionado en
+- [[oguc-titulo-5-cap-7]] — Capítulo sobre fundaciones (arts. 5.7.1 a 5.7.22).
+<!-- generado:fin -->

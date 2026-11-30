@@ -35,4 +35,15 @@ TITULO FINAL
 - [[lguc-191]] Artículo 191
 
 <!-- generado:inicio -->
+## Referenciado por
+
+### Contiene
+- [[lguc-187]] — El Minvu fija por decreto supremo el nuevo texto de la Ordenanza General, que deroga y reemplaza totalmente la anterior.
+- [[lguc-188]] — Deroga el DFL 224 de 1953 en lo referido a la Ley General de Construcciones, deja vigente la Ley 6.071 (propiedad horizontal) mientras no haya nuevo texto, y deroga los arts. 22 y 23 de la Ley 17.235 y normas contrarias.
+- [[lguc-189]] — Las funciones que la ley entrega a las Secretarías Regionales del Minvu se ejercen según el decreto ley de reestructuración del Ministerio.
+- [[lguc-190]] — Los plazos de días de la ley son corridos salvo que se indique que son hábiles; si el último día es inhábil se prorroga al primer día hábil siguiente.
+- [[lguc-191]] — Las Seremi de Salud deben pronunciarse en 20 días (prorrogable una vez por otros 20) sobre viviendas y equipamientos según los arts. 69, 71 y 78 del Código Sanitario; si no responden, el proyecto se tiene por aprobado.
+
+### Mencionado en
+- [[lguc]] — Ley General de Urbanismo y Construcciones (DFL 458): resumen de modificaciones y Títulos I a V (disposiciones generales, planificación urbana, construcción, viviendas económicas, aportes al espacio público), Título Final y transitorios.
 <!-- generado:fin -->

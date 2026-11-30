@@ -27,4 +27,8 @@ En línea con lo anterior, las inscripciones, anotaciones y archivos de planos p
 En consecuencia, para el otorgamiento del o los permisos de edificación y/o de urbanización de las obras que contemple el Plan Maestro no se requerirá acreditar que se han efectuado las correspondientes inscripciones, anotaciones y archivos de planos ante el Conservador de Bienes Raíces, el Servicio de Impuestos Internos u otro órgano con competencias en la materia, sin perjuicio que el inicio de las obras requerirá el ingreso de las mencionadas solicitudes ante dichos órganos, y que la recepción definitiva de tales obras quedará condicionada a la acreditación de que los referidos trámites han sido efectuados.
 
 <!-- generado:inicio -->
+## Referenciado por
+
+### Mencionado en
+- [[lguc-titulo-2-cap-8]] — Regeneración de barrios o conjuntos habitacionales de vivienda de interés público altamente segregados o deteriorados: artículos 87 a 91.
 <!-- generado:fin -->

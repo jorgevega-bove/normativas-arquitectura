@@ -22,3 +22,10 @@ relaciones:
 Si vencido dicho plazo o su prórroga, las municipalidades no han presentado observaciones, la propuesta será remitida al Ministro, para su eventual aprobación mediante resolución fundada. En caso que los municipios presentaren observaciones, la Secretaría Regional Ministerial o la División de Desarrollo Urbano, según corresponda, tendrá un plazo de 30 días para analizarlas y, eventualmente, modificar la propuesta, remitiendo al Ministro la propuesta definitiva para su aprobación o rechazo mediante resolución fundada.
 
 El Ministerio de Vivienda y Urbanismo publicará en el Diario Oficial y en el sitio electrónico institucional las resoluciones que aprueben el establecimiento de beneficios de normas urbanísticas para predios ubicados dentro en un determinado polígono, que se destinen a la construcción de proyectos de viviendas integradas.
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Mencionado en
+- [[oguc-titulo-6-cap-6]] — Proyectos de viviendas integradas (arts. 6.6.1 a 6.6.8).
+<!-- generado:fin -->

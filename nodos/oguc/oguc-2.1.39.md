@@ -24,3 +24,13 @@ relaciones:
 2. En el decreto supremo se establecerán los plazos y demás condiciones que procedan, conforme al artículo 74 de la Ley General de Urbanismo y Construcciones.
 
 3. La Municipalidad publicará en el Diario Oficial el decreto supremo correspondiente, y remitirá copia de esta publicación al Servicio de Impuestos Internos para los efectos previstos en el citado artículo 74 de la Ley General y a la Secretaría Regional Ministerial de Vivienda y Urbanismo respectiva, con todos sus antecedentes.
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Citado por
+- [[oguc-2.1.15]] — Sin PRC vigente se pueden aprobar Planes Seccionales (con vivienda de interés público si son residenciales) y Planes Seccionales de Zona de Remodelación; fija contenido de memoria, ordenanza y planos, exentos de imagen objetivo.
+
+### Mencionado en
+- [[oguc-titulo-2-cap-1]] — Planificación urbana y sus instrumentos: planes intercomunales, comunales y seccionales, límite urbano, imagen objetivo, participación, clases de equipamiento, usos de suelo y normas urbanísticas (arts. 2.1.1 a 2.1.43).
+<!-- generado:fin -->

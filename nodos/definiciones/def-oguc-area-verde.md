@@ -21,3 +21,10 @@ relaciones:
 ## Texto literal
 
 “Área verde”: superficie de terreno destinada preferentemente al esparcimiento o circulación peatonal, conformada generalmente por especies vegetales y otros elementos complementarios.
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Mencionado en
+- [[tema-cambio-destino-usos-suelo]] — Tipos de uso de suelo, clases y escalas de equipamiento, actividades en una vivienda, usos congelados, patentes y autorización de cambio de destino. GENERADO, no es texto oficial.
+<!-- generado:fin -->

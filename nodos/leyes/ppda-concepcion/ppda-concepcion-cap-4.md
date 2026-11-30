@@ -36,4 +36,17 @@ relaciones: {}
 - [[ppda-concepcion-cap-4-sec-7]] IV.7 Control de emisión para grupos electrógenos
 
 <!-- generado:inicio -->
+## Referenciado por
+
+### Contiene
+- [[ppda-concepcion-cap-4-sec-1]] — Control de emisiones de material particulado de fuentes estacionarias (artículo 29).
+- [[ppda-concepcion-cap-4-sec-2]] — Control de emisiones de dióxido de azufre, SO2 (artículo 30).
+- [[ppda-concepcion-cap-4-sec-3]] — Control de emisiones de óxidos de nitrógeno, NOx (artículo 31).
+- [[ppda-concepcion-cap-4-sec-4]] — Límites de emisión para centrales termoeléctricas (artículo 32).
+- [[ppda-concepcion-cap-4-sec-5]] — Disposiciones generales para fuentes estacionarias (artículos 33 a 46): acreditación y medición de emisiones, monitoreo continuo, registros, reportes, cambio de combustible y evaluación del cumplimiento.
+- [[ppda-concepcion-cap-4-sec-6]] — Control de emisiones de grandes establecimientos industriales y compensación de emisiones, en dos subsecciones (artículos 47 a 58).
+- [[ppda-concepcion-cap-4-sec-7]] — Control de emisiones de grupos electrógenos (artículos 59 a 61): límites de emisión, mantenciones y relación con una eventual norma nacional.
+
+### Mencionado en
+- [[ppda-concepcion]] — Plan de Prevención y Descontaminación Atmosférica de Concepción Metropolitano: calefacción domiciliaria, fuentes estacionarias, quemas, transporte, episodios críticos, áreas verdes y ciclovías, fiscalización y vigencia.
 <!-- generado:fin -->

@@ -21,3 +21,10 @@ relaciones:
 ## Texto literal
 
 “Elementos de construcción no combustibles”: aquellos que no se encienden ni alimentan la combustión bajo la acción del fuego, o bien, tienen una base estructural incombustible cubierta por un revestimiento de menos de 3 mm de espesor en el cual la propagación de la llama tiene una velocidad inferior a 5 m/min.
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Mencionado en
+- [[tema-seguridad-incendio]] — Entrada para seguridad contra incendio (Cap. 4.3 OGUC): tipos a–d y resistencia F, muros cortafuego, zona vertical de seguridad, detección, alumbrado, redes, compartimentación y Bomberos. GENERADO.
+<!-- generado:fin -->

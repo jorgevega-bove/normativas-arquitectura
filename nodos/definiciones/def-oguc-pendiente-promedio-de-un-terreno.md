@@ -21,3 +21,10 @@ relaciones:
 ## Texto literal
 
 “Pendiente promedio de un terreno”: porcentaje que señala la o las inclinaciones de un terreno con respecto al plano horizontal, calculado de acuerdo a un método geográfico o geométrico generalmente aceptado.
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Mencionado en
+- [[tema-rasantes]] — Entrada para rasantes (80°, 70°, 60° por región), su punto y nivel de aplicación, el volumen teórico y la opción de superarlas por sombra proyectada (arts. 2.6.11 a 2.6.14 OGUC). GENERADO, no es texto oficial.
+<!-- generado:fin -->

@@ -25,4 +25,11 @@ PARRAFO 1º.- De la Planificación Urbana Nacional
 - [[lguc-29]] Artículo 29
 
 <!-- generado:inicio -->
+## Referenciado por
+
+### Contiene
+- [[lguc-29]] — El MINVU planifica el desarrollo urbano nacional y la OGUC fija las normas para estudiar, aprobar y modificar los instrumentos de planificación; estos tienen fuerza legal, incluso para reparticiones públicas.
+
+### Mencionado en
+- [[lguc-titulo-2-cap-2]] — Planificación urbana en particular: ámbitos de competencia y transparencia, y planificación nacional, intercomunal y comunal.
 <!-- generado:fin -->

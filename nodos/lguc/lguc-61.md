@@ -22,4 +22,9 @@ relaciones:
 La desafectación de bienes nacionales de uso público se tramitará, por consiguiente, como una modificación del Plan Regulador. El decreto de desafectación dispondrá, además, la inscripción de dominio del predio a nombre del Servicio Metropolitano o Regional de la Vivienda y Urbanización que corresponda.
 
 <!-- generado:inicio -->
+## Referenciado por
+
+### Mencionado en
+- [[lguc-titulo-2-cap-4]] — Uso del suelo urbano: artículos 57 a 64 (incluidos 59 bis y 60 bis).
+- [[tema-cambio-destino-usos-suelo]] — Tipos de uso de suelo, clases y escalas de equipamiento, actividades en una vivienda, usos congelados, patentes y autorización de cambio de destino. GENERADO, no es texto oficial.
 <!-- generado:fin -->

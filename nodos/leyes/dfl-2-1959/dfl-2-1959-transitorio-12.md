@@ -21,4 +21,8 @@ Artículo 12. Para los efectos de lo dispuesto en el artículo 26 del decreto co
 El actual Arquitecto Jefe de Departamento, 4a. Categoría, continuará desempeñándose como Jefe del Departamento de Construcción, sin perjuicio de la facultad de remoción del Consejo prevenida en el inciso 4.o del artículo 26 del decreto con fuerza de ley N.o 285, de 1953, citado.
 
 <!-- generado:inicio -->
+## Referenciado por
+
+### Mencionado en
+- [[dfl-2-1959-transitorios]] — Agrupa los 18 artículos transitorios del DFL 2/1959: recepción de obras anteriores, rebajas de deudas, régimen de la Ordenanza de Construcciones Económicas, traspaso de personal y contratos de las cajas de previsión.
 <!-- generado:fin -->

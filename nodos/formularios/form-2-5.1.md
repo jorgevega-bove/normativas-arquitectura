@@ -75,3 +75,15 @@ PDF oficial: <https://www.minvu.gob.cl/wp-content/uploads/2019/07/FORMULARIO-2-5
 ## Fundamento
 
 [[oguc-5.1.17]], [[def-oguc-modificacion-de-proyecto]], [[oguc-5.1.18]], [[oguc-5.1.20]], [[oguc-5.1.6]], [[oguc-1.2.2]], [[oguc-1.4.3]], [[lguc-130]], [[lguc-126]], [[oguc-5.1.14]], [[lguc-116-bis]], [[ddu-446]].
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Formulario usado por
+- [[tramite-modificacion-proyecto]] — Cómo aprobar cambios a un proyecto con permiso vigente antes de la recepción definitiva (art. 5.1.17 OGUC), o a una obra con DJ de inicio archivada (art. 1.6.8): antecedentes, derechos de 0,75 % proporcional más 1,5 % por superficie nueva, regla del 5 % si cambió la norma (art. 5.1.18) y variaciones menores que se aprueban junto con la recepción (art. 5.2.8). GENERADO, no es texto oficial.
+
+### Mencionado en
+- [[form-2-5.2]] — Formulario con que propietario y arquitecto piden a la DOM modificar un permiso de ampliación mayor a 100 m² antes de la recepción; sigue el art. 5.1.17 OGUC y deja a la DOM la clasificación para derechos, sin consignación. GENERADO, no es texto oficial.
+- [[form-2-5.3]] — Formulario con que propietario y arquitecto piden a la DOM modificar un permiso de alteración antes de la recepción; sigue el art. 5.1.17 OGUC y deja a la DOM la clasificación para derechos, sin consignación. GENERADO, no es texto oficial.
+- [[form-2-5.4]] — Formulario con que propietario y arquitecto piden a la DOM modificar un permiso de reconstrucción antes de la recepción; sigue el art. 5.1.17 OGUC y deja a la DOM la clasificación para derechos, sin consignación. GENERADO, no es texto oficial.
+<!-- generado:fin -->

@@ -39,3 +39,10 @@ Pasaje vertical en fondo de saco con remate en forma de ensanche rectangular des
 - la del Lote 5 llega hasta la calle oblicua.
 
 Qué ilustra: numerales 4 y 5. Aplicación de las franjas con remates irregulares y con una calle no ortogonal al pasaje.
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Mencionado en
+- [[ddu-esp-13-09]] — Circular DDU-Específica N° 13/2009
+<!-- generado:fin -->

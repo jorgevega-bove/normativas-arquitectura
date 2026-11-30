@@ -24,3 +24,11 @@ Artículo Transitorio. - Las modificaciones introducidas al artículo 2.3.3. de 
 Cursa con alcance el D.S. 10, de 2009, de Vivienda y Urbanismo Por N°25.405 de 15.05.09 de la Contraloría General de la República.
 
 Esta Contraloría General ha tomado razón del decreto de la suma, por el que se modifica el decreto N°47, de 1992, de ese Ministerio, que aprueba la Ordenanza General de Urbanismo y Construcciones, y cumple con hacer presente que entiende, de acuerdo a los antecedentes adjuntos -en particular, de lo indicado en la Minuta N°473, de 2009, de la Subsecretaría de esa Cartera, dirigida a esta Entidad de Control-, que la referencia que se efectúa a las “áreas de riesgo”, en el N°3 de la letra c), del artículo 2.1.10. de la aludida Ordenanza, debe entenderse efectuada a las “áreas restringidas al desarrollo urbano”, de acuerdo con la modificación que el presente decreto introduce al artículo 2.1.17., del mismo cuerpo reglamentario.
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Mencionado en
+- [[oguc-anexo]] — Anexo de la OGUC con los artículos transitorios y las disposiciones de Contraloría de cada decreto modificatorio, desde el D.S. 89 de 1998 hasta el D.S. 29 de 2026.
+- [[tema-areas-riesgo]] — Entrada para predios en áreas de riesgo (inundación, remoción, falla geológica, volcán) o zonas no edificables: art. 60 LGUC, 2.1.17 OGUC, estudio fundado de riesgo, protección costera. GENERADO.
+<!-- generado:fin -->

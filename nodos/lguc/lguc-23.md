@@ -24,4 +24,8 @@ relaciones:
 Será causal de remoción de los Alcaldes el incumplimiento de las obligaciones que impone la presente ley, especialmente en los casos de interferencia en el procedimiento de denuncia y sanciones contemplado en este Capítulo.
 
 <!-- generado:inicio -->
+## Referenciado por
+
+### Mencionado en
+- [[lguc-titulo-1-cap-4]] — Sanciones: artículos 20 a 26 de la LGUC.
 <!-- generado:fin -->

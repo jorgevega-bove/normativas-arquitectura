@@ -43,3 +43,16 @@ relaciones:
 9. Publicación del acto administrativo que promulga el Plan o su modificación. El plazo para informar será de 15 días contados desde la publicación.
 
 Junto con la información señalada en el inciso anterior, se deberá dar cuenta de los sitios electrónicos a que se refieren los artículos 28 septies y 28 octies, en que estará disponible la información de respaldo y los actos administrativos, asociados a dichos hitos.
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Citado por
+- [[oguc-7.1.6]] — El decreto supremo que aprueba planes o modificaciones por catástrofe se publica en el Diario Oficial con la ordenanza y los documentos se archivan en varios organismos; si cambia el límite urbano se informa al SII en 5 días.
+
+### Interpretado por
+- [[ddu-155]] — Precisa la estructura de componentes del Plan Regional de Desarrollo Urbano (naturaleza indicativa, memoria, imagen objetivo, etc.) según el art. 2.1.5 OGUC; complementa la DDU 9.
+
+### Mencionado en
+- [[oguc-titulo-2-cap-1]] — Planificación urbana y sus instrumentos: planes intercomunales, comunales y seccionales, límite urbano, imagen objetivo, participación, clases de equipamiento, usos de suelo y normas urbanísticas (arts. 2.1.1 a 2.1.43).
+<!-- generado:fin -->

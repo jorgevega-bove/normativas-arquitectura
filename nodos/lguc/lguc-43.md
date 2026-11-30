@@ -45,4 +45,23 @@ El concejo comunal deberá pronunciarse sobre las proposiciones que contenga el 
 La Ordenanza General contemplará normas relativas a los "conjuntos armónicos de edificación" en base a los cuales se podrán autorizar excepciones a la Ordenanza Local del plan regulador comunal.
 
 <!-- generado:inicio -->
+## Referenciado por
+
+### Citado por
+- [[ley-20958-1]] — Modifica la LGUC: planos de detalle (art. 28 ter) y Título V (arts. 168-186) con mitigaciones viales (informe IMIV, plazo de 60 días), aportes al espacio público en dinero u obras, planes de inversión y aportes reembolsables.
+- [[lguc-27-ter]] — El proceso de un IPT parte con acto de inicio y tiene tres etapas (preparación, diseño, aprobación). Termina automáticamente a los 3 años sin acuerdo para consulta pública; prórroga única de hasta la mitad, pedida 30 días antes.
+- [[lguc-28-ter]] — Los planos de detalle también fijan diseño de espacios públicos, límites de zonas, agrupamiento y arquitectura en sectores con monumentos, conservación histórica o estilo exigido. Exigen audiencias y exposición de 30 días.
+- [[lguc-43-bis]] — En comunas con plan intercomunal o metropolitano, la Seremi revisa el plan comunal o seccional en 30 días y se promulga por decreto alcaldicio en 15 días hábiles; si es objetado, el consejo regional solo puede aprobarlo por acuerdo fundado.
+- [[lguc-45]] — Las modificaciones al plan comunal siguen los arts. 43, 43 bis y 43 ter; once tipos de enmienda (equipamiento vecinal, vialidad local, incentivos, áreas de protección) se simplifican sin informe Seremi y se promulgan por decreto alcaldicio.
+- [[lguc-46]] — En comunas sin plan regulador pueden estudiarse planes seccionales, aprobados conforme a los arts. 28 octies y 43.
+- [[lguc-47]] — Deben tener y mantener actualizado el plan comunal las comunas sujetas a planificación intercomunal, los centros poblados de 7.000 hab. o más, los afectados por destrucción y los que la SEREMI disponga por resolución.
+- [[lguc-53]] — Trámite del límite urbano sin plan regulador: imagen objetivo, informe de Seremi Agricultura (15 días), exposición, aprobación del concejo (30 días) y promulgación; rige también para planes de comunas de hasta 20.000 habitantes.
+- [[lguc-60-bis]] — El plan regulador debe señalar inmuebles y zonas de conservación histórica (no se demuelen ni refaccionan sin autorización de la SEREMI) e incluir los humedales urbanos como áreas de protección de valor natural.
+- [[oguc-2.1.6]] — Municipios, gobiernos regionales y servicios informan a la Seremi nueve hitos de elaboración y aprobación de planes reguladores (inicio, imagen objetivo, acuerdo, consulta, aprobación, promulgación, publicación), por lo general en 15 días.
+- [[oguc-2.1.13]] — Enmiendas simplificadas al PRC (art. 45 LGUC) aprobadas por el Concejo: altura y densidad +-20% (50% con incentivos), constructibilidad, ocupación y predial 30% (50%), antejardín hasta 100%, cierros, rasantes, estacionamientos; sin imagen objetivo.
+- [[oguc-2.1.15]] — Sin PRC vigente se pueden aprobar Planes Seccionales (con vivienda de interés público si son residenciales) y Planes Seccionales de Zona de Remodelación; fija contenido de memoria, ordenanza y planos, exentos de imagen objetivo.
+- [[oguc-anexo-ds-29-2026]] — Transitorio D.S. 29/2026: la exigencia de normas para vivienda de interés público se aplica a planes en trámite sin proceso de aprobación iniciado; otras nuevas exigencias no rigen para procedimientos con acto de inicio previo.
+
+### Mencionado en
+- [[lguc-titulo-2-cap-2-parrafo-4]] — Planificación urbana comunal: artículos 41 a 51, incluidos 43 bis y 43 ter.
 <!-- generado:fin -->

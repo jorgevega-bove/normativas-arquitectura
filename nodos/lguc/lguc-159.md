@@ -20,4 +20,8 @@ relaciones:
 **Artículo 159º.-** Los propietarios de los establecimientos industriales, comerciales o de edificios de cualquiera índole que no ofrecieren las debidas garantías de salubridad, higiene o seguridad estarán obligados a efectuar en dichos establecimientos o edificios, dentro del plazo que señale la Municipalidad, todas aquellas mejoras o reparaciones que determine la Dirección de Obras Municipales, de acuerdo con la Ordenanza General o Local.
 
 <!-- generado:inicio -->
+## Referenciado por
+
+### Mencionado en
+- [[lguc-titulo-3-cap-2-parrafo-8]] — Seguridad, conservación y reparación de edificios: artículos 158 a 161 bis (incluidos 159 bis y 161 bis).
 <!-- generado:fin -->

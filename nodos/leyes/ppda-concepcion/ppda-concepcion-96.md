@@ -19,4 +19,8 @@ relaciones:
 **Artículo 96.** A partir de doce meses contados desde la entrada en vigencia del presente decreto, los establecimientos que tienen la obligación de monitorear la calidad del aire mediante estaciones de monitoreo de calidad del aire con representatividad poblacional, deberán entregar la supervisión de éstas al Ministerio del Medio Ambiente, para velar por su correcto funcionamiento y entrega oportuna de información a la ciudadanía y los órganos fiscalizadores.
 
 <!-- generado:inicio -->
+## Referenciado por
+
+### Mencionado en
+- [[ppda-concepcion-cap-10-sec-1]] — Fiscalización y verificación del cumplimiento (artículos 93 a 98): rol de la SMA, informes de avance, indicadores de salud, supervisión del monitoreo y plataforma de información ciudadana.
 <!-- generado:fin -->

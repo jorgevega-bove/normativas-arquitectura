@@ -38,4 +38,15 @@ LEY GENERAL DE URBANISMO Y CONSTRUCCIONES
 - [[lguc-transitorios]] Artículos transitorios
 
 <!-- generado:inicio -->
+## Referenciado por
+
+### Contiene
+- [[lguc-resumen-modificaciones]] — Tabla cronológica de leyes y decretos que han modificado o rectificado la LGUC desde 1976 hasta 2026, con fecha de publicación y materia (calidad de la construcción, aportes al espacio público, copropiedad, permisos, etc.).
+- [[lguc-titulo-1]] — Disposiciones generales de la LGUC: normas de competencia, funcionarios, profesionales y sanciones.
+- [[lguc-titulo-2]] — Planificación urbana en la LGUC: definiciones, planificación en particular, límites urbanos, uso del suelo, subdivisión y urbanización, renovación urbana, expropiaciones, regeneración de barrios y habilitación normativa de terrenos.
+- [[lguc-titulo-3]] — Construcción en la LGUC: normas de diseño y ejecución de obras de urbanización, edificación e instalaciones complementarias.
+- [[lguc-titulo-4]] — Viviendas económicas: artículos 162 a 167 de la LGUC.
+- [[lguc-titulo-5]] — Mitigaciones y aportes al espacio público: principios, mitigaciones directas, aportes al espacio público, mitigación e incentivos en los IPT y aportes urbanos reembolsables.
+- [[lguc-titulo-final]] — Título final de la LGUC: artículos 187 a 191.
+- [[lguc-transitorios]] — Artículos transitorios de la LGUC: 49 disposiciones del DFL 458 original y de leyes y decretos posteriores sobre regularizaciones, antenas, zonas de catástrofe, utilidad pública y aportes al espacio público.
 <!-- generado:fin -->

@@ -24,4 +24,8 @@ relaciones:
 La clausura sólo podrá ser alzada para dar lugar al cumplimiento de las observaciones formuladas, subsanadas las cuales podrá continuarse la ejecución de la obra.
 
 <!-- generado:inicio -->
+## Referenciado por
+
+### Mencionado en
+- [[lguc-titulo-3-cap-2-parrafo-6]] — Paralización de obras: artículos 146 y 147.
 <!-- generado:fin -->

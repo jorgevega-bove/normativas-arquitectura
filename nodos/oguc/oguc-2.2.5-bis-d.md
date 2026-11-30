@@ -26,3 +26,12 @@ En caso que el proyecto consulte recepciones definitivas parciales, el propietar
 Tratándose de cambios de destino o modificaciones o ampliaciones del giro de una patente comercial de una propiedad que incrementen los habitantes, ocupantes o metros cuadrados construidos, los Aportes al Espacio Público deberán pagarse antes del otorgamiento de la autorización respectiva.
 
 Cumplimiento de Cesiones combinando con Aportes al Espacio Público en dinero, estudios, proyectos, obras, medidas y/o suelo.
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Mencionado en
+- [[oguc-titulo-2-cap-2]] — Normas de urbanización, estándares de obras fuera del terreno propio, cesiones y aportes al espacio público (incluido su cumplimiento alternativo y pago en dinero) (arts. 2.2.1 a 2.2.10).
+- [[tema-aportes-espacio-publico-imiv]] — Aporte al espacio público por densificación (densidad × 11 / 2.000, tope 44%, pago antes de la recepción), IMIV y planes de inversiones (Ley 20.958). GENERADO, no es texto oficial.
+- [[tema-cambio-destino-usos-suelo]] — Tipos de uso de suelo, clases y escalas de equipamiento, actividades en una vivienda, usos congelados, patentes y autorización de cambio de destino. GENERADO, no es texto oficial.
+<!-- generado:fin -->

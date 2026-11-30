@@ -19,4 +19,8 @@ modificaciones: []
 Artículo 10.- Los condominios que incluyan unidades con destino habitacional existentes a la fecha de publicación de esta ley, deberán incorporarse en el registro señalado en el artículo 98 en el plazo de dos años contados desde la referida publicación.".
 
 <!-- generado:inicio -->
+## Referenciado por
+
+### Mencionado en
+- [[ley-21442-transitorios]] — Disposiciones transitorias (artículos 1° a 11): reglamento de condominios antiguos, administradores en ejercicio, programas de viviendas sociales, plan de emergencia, seguros, plazos de reglamentos, estacionamientos y registro.
 <!-- generado:fin -->

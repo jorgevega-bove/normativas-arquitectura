@@ -20,3 +20,13 @@ relaciones:
 ## Texto literal
 
 "Densidad": número de unidades (personas, familias, viviendas, locales, metros cuadrados construidos, etc.), por unidad de superficie (predio, lote, manzana, hectárea, etc.).
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Interpretado por
+- [[ddu-esp-03-08]] — El beneficio de fusión predial del art. 63 LGUC (+30% de coeficiente de constructibilidad) no permite aumentar la densidad máxima fijada por el plan regulador; esta solo se aumenta por las vías que la circular indica.
+
+### Mencionado en
+- [[tema-constructibilidad-ocupacion-densidad]] — Entrada para coeficientes de constructibilidad y ocupación de suelo, densidad (hab/ha, 2,8 y 1,4 hab/vivienda), cómo se calcula la superficie edificada (100%/50%, subterráneos) y predios en dos zonas. GENERADO.
+<!-- generado:fin -->

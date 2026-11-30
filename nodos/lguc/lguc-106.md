@@ -25,4 +25,8 @@ relaciones:
 Las empresas a las que corresponda proveer a la obra de servicios sanitarios y de servicios energéticos que señale la Ordenanza General deberán acompañar toda la información que sea requerida por el proyecto de construcción en el plazo de diez días, contado desde que se les formule la solicitud por medio de sus canales institucionales.
 
 <!-- generado:inicio -->
+## Referenciado por
+
+### Mencionado en
+- [[lguc-titulo-3-cap-1-parrafo-1]] — Diseño de obras de urbanización y edificación: artículos 105 y 106.
 <!-- generado:fin -->

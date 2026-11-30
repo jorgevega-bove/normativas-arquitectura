@@ -19,4 +19,8 @@ relaciones:
 **Artículo 37:** En el caso de mediciones discretas, éstas deberán ser informadas con al menos 15 días de anticipación a la Superintendencia del Medio Ambiente y en caso de suspenderse, debe informarse hasta dos días después de ocurrida la cancelación. Los resultados de estas mediciones deberán ser reportados por el titular a la Superintendencia del Medio Ambiente, a través de los mecanismos que ésta disponga para estos efectos, en un plazo máximo de 60 días corridos desde efectuada la medición.
 
 <!-- generado:inicio -->
+## Referenciado por
+
+### Mencionado en
+- [[ppda-concepcion-cap-4-sec-5]] — Disposiciones generales para fuentes estacionarias (artículos 33 a 46): acreditación y medición de emisiones, monitoreo continuo, registros, reportes, cambio de combustible y evaluación del cumplimiento.
 <!-- generado:fin -->

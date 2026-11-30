@@ -21,3 +21,10 @@ relaciones:
 ## Texto literal
 
 "Vereda": Espacio continuo de la acera, pavimentado y libre de obstáculos, destinado exclusivamente al tránsito y uso de peatones, cuyo ancho y características mínimas corresponderá al que para cada caso disponga la presente Ordenanza
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Mencionado en
+- [[tema-accesibilidad-universal]] — Entrada para accesibilidad universal: art. 4.1.7 OGUC (ruta accesible, rampas, puertas, ascensores, baño accesible), espacio público (2.2.8), Ley 20.422 y plazos para edificios existentes. GENERADO.
+<!-- generado:fin -->

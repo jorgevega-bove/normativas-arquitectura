@@ -25,4 +25,8 @@ Disposición transitoria de la ley N°19.748, D.O. 23.08.01.
 **Artículo transitorio. -** Dentro del plazo de ciento ochenta días, contado desde la publicación de esta ley, se deberá modificar la Ordenanza General de Urbanismo y Construcciones con el objeto de adecuarla a lo dispuesto en el número 1. del artículo único de esta ley.
 
 <!-- generado:inicio -->
+## Referenciado por
+
+### Mencionado en
+- [[lguc-transitorios]] — Artículos transitorios de la LGUC: 49 disposiciones del DFL 458 original y de leyes y decretos posteriores sobre regularizaciones, antenas, zonas de catástrofe, utilidad pública y aportes al espacio público.
 <!-- generado:fin -->

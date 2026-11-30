@@ -27,4 +27,8 @@ El programa deberá publicarse en el Diario Oficial y mantenerse permanentemente
 El programa será dictado mediante resolución exenta del Ministerio del Medio Ambiente, a lo menos cada dos años. El Ministro del Medio Ambiente, anualmente, dará cuenta pública en la sala de ambas cámaras del Congreso Nacional sobre el estado de avance de dicho programa. Los presidentes de la Cámara de Diputados y del Senado, respectivamente, citarán a una sesión especial para dicho efecto.
 
 <!-- generado:inicio -->
+## Referenciado por
+
+### Mencionado en
+- [[ley-19300-titulo-2-parrafo-1-ter]] — Párrafo sobre el programa de regulación ambiental del Ministerio del Medio Ambiente (art. 7 quinquies).
 <!-- generado:fin -->

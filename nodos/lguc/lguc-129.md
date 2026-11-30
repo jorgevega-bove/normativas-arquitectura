@@ -27,4 +27,19 @@ Las instituciones bancarias y aseguradoras, que hubieren emitido el respectivo d
 En las urbanizaciones que ejecuten los Servicios Regionales o Metropolitano del Sector Vivienda, por sí o a través de terceros, bastará que dichas Instituciones otorguen a la respectiva Municipalidad una carta de resguardo que garantice que las obras de urbanización se ejecutarán conforme a los proyectos aprobados, para que la Dirección de Obras Municipales proceda a la autorización de ventas y adjudicaciones de lotes antes de estar ejecutada y recibida la urbanización, o a la emisión de certificados de informaciones previas de ellos, o a la recepción definitiva de las viviendas, locales comerciales y obras de equipamiento comunitario que se encuentren terminadas y ejecutadas conforme a los correspondientes permisos o sus <!-- pág. 106 --> modificaciones. Se señalará en estos casos, en los certificados de recepción, que las obras de urbanización se han garantizado conforme a lo dispuesto en este inciso.
 
 <!-- generado:inicio -->
+## Referenciado por
+
+### Citado por
+- [[ley-20958-1]] — Modifica la LGUC: planos de detalle (art. 28 ter) y Título V (arts. 168-186) con mitigaciones viales (informe IMIV, plazo de 60 días), aportes al espacio público en dinero u obras, planes de inversión y aportes reembolsables.
+- [[lguc-136]] — Mientras no estén ejecutadas las obras de urbanización no se puede enajenar ni prometer en venta lotes ni constituir comunidades; el DOM puede autorizar con garantía del art. 129, y el CBR exige certificado de urbanización.
+- [[lguc-140]] — El DOM puede autorizar, solo en zona urbana, subdividir y vender lotes de al menos 2 hectáreas frente a calles existentes sin urbanizar, si se ceden los espacios públicos y se rinde garantía; cada lote solo se enajena a una persona.
+
+### Es fundamento de
+- [[doc-garantia-urbanizacion]] — Documento de garantía por el monto total de las obras de urbanización pendientes (boleta bancaria, póliza de seguro o valores hipotecarios reajustables) que permite a la DOM autorizar ventas de lotes antes de la recepción; también la garantía por el total de las obras que exige la urbanización voluntaria en el espacio público (art. 2.2.4 Bis), que no da certificado de urbanización garantizada. GENERADO, no es texto oficial.
+- [[form-3.1.4.1]] — Formulario para pedir a la DOM que acepte garantizar (total o parcialmente) las obras de urbanización pendientes de un loteo y así autorizar la venta de lotes o la recepción de edificaciones; trae lotes a enajenar, presupuestos por partida y datos del instrumento de garantía y su reemplazo. Es el antiguo formulario 3.8, que se mantiene vigente. GENERADO, no es texto oficial.
+- [[tramite-garantia-obras-urbanizacion]] — Cómo garantizar ante la DOM las obras de urbanización pendientes de un loteo, división afecta o predio afecto en copropiedad (boleta bancaria, póliza o valores hipotecarios por el monto total) para vender lotes antes de terminarlas: la DOM fija plazo, emite certificado de urbanización garantizada y, en loteos con construcción simultánea, puede recibir las viviendas si pueden habilitarse independientemente; no procede en urbanizaciones voluntarias (D.S. 5/2025). GENERADO, no es texto oficial.
+
+### Mencionado en
+- [[lguc-titulo-3-cap-2-parrafo-3]] — Derechos municipales y garantías: artículos 126 a 133.
+- [[tema-subdivision-loteo-urbanizacion]] — Entrada para dividir predios y urbanizar: subdivisión, loteo con urbanización, divisiones afectas, copropiedad en predio afecto, urbanizaciones voluntarias (D.S. 5/2025), cesiones obligatorias y voluntarias del art. 70 LGUC, urbanizador, garantías, recepción de urbanización y subdivisión rural. GENERADO.
 <!-- generado:fin -->

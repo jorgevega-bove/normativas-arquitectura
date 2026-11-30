@@ -20,3 +20,10 @@ relaciones:
 ## Texto literal
 
 "Elemento de estructura": todo elemento resistente u orgánico de una construcción, como cimientos, muros soportantes, suelos, pilares, techumbres, torres y otros análogos.
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Mencionado en
+- [[tema-seguridad-incendio]] — Entrada para seguridad contra incendio (Cap. 4.3 OGUC): tipos a–d y resistencia F, muros cortafuego, zona vertical de seguridad, detección, alumbrado, redes, compartimentación y Bomberos. GENERADO.
+<!-- generado:fin -->

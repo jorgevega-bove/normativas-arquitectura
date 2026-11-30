@@ -51,3 +51,20 @@ PDF oficial: <https://www.minvu.gob.cl/wp-content/uploads/2019/07/FORMULARIO-2-3
 ## Fundamento
 
 [[oguc-5.1.6]], [[oguc-1.4.3]], [[oguc-1.2.1]], [[oguc-1.2.2]], [[lguc-126]], [[lguc-130]], [[ddu-446]].
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Formulario usado por
+- [[tramite-permiso-demolicion]] — Demoler total o parcialmente un edificio: desde el 25-04-2026, fuera de inmuebles o áreas de protección patrimonial se hace con declaración jurada de inicio (0,75 %); el permiso (0,5 %) queda para inmuebles protegidos, con informe previo de arquitecto y autorización del CMN o la SEREMI en conservación histórica. Antecedentes del art. 5.1.4 N° 5 OGUC, certificado de desratización en demolición completa. GENERADO, no es texto oficial.
+- [[tramite-permiso-edificacion-obra-nueva]] — Cómo obtener de la DOM el permiso para construir un edificio nuevo: documentos (art. 5.1.6 OGUC), plazos (art. 118 LGUC), derechos (1,5 % del presupuesto), revisor independiente, anteproyecto opcional y casos en que se usa declaración jurada en vez de permiso. GENERADO, no es texto oficial.
+- [[tramite-vivienda-economica-dfl2]] — Qué es una vivienda económica o 'DFL 2' (hasta 140 m² edificados por vivienda), cómo se acoge el proyecto al pedir el permiso, qué normas especiales tiene en la OGUC (art. 6.1.5 superficies comunes, 6.1.8 conjuntos hasta 4 pisos, 6.2.5 loteo DFL 2) y qué beneficios tributarios da (contribuciones, rentas de arriendo, herencias), solo para personas naturales y hasta dos viviendas, desde la recepción definitiva. GENERADO, no es texto oficial.
+
+### Mencionado en
+- [[actor-revisor-independiente]] — Profesional inscrito en el registro MINVU que revisa e informa a la DOM que el proyecto y la obra cumplen la normativa; obligatorio en edificios de uso público, voluntario en lo demás. Reduce plazos y derechos. GENERADO, no es texto oficial.
+- [[doc-declaracion-dominio]] — Declaración jurada (o simple, según el artículo) en que el propietario afirma ser dueño del predio, con rol y datos de inscripción en el Conservador. GENERADO, no es texto oficial.
+- [[form-1-1.5]] — Formulario (versión 2021) para pedir como obra menor el permiso de hasta 3 viviendas nuevas adicionales en un predio con vivienda económica (radicación, antiguo inciso 2° del art. 6.2.9). El art. 6.2.9 fue reemplazado en 2025 por los condominios de densificación predial; el formulario está desactualizado y el sitio MINVU enlaza otro archivo. GENERADO, no es texto oficial.
+- [[form-2-5.1]] — Formulario con que propietario y arquitecto piden a la DOM modificar un permiso de obra nueva antes de la recepción; sigue los 12 numerales del art. 5.1.17 OGUC y deja a la DOM la clasificación para derechos (0,75 %), sin consignación. GENERADO, no es texto oficial.
+- [[form-7-ine]] — Formulario estadístico del INE que acompaña los permisos y recepciones de edificación (antecedente n.º 3 del art. 5.1.6 OGUC); hoy se exige el certificado de ingreso en línea. GENERADO, no es texto oficial.
+- [[tramite-intervencion-monumento-nacional]] — Cómo obtener la autorización previa del CMN para obras en un monumento histórico (arts. 11-12 Ley 17.288) o en una zona típica (art. 30 y D.S. 223/2016): expediente técnico con carta, memoria, CIP, planimetría con demoliciones en amarillo y obra nueva en rojo, fotomontaje y especificaciones; vigencia de 3 años; luego el permiso de la DOM, que exige la autorización. Aclara que el art. 26 bis (intervenciones menores sin autorización) se refiere al patrimonio arqueológico y paleontológico. GENERADO, no es texto oficial.
+<!-- generado:fin -->

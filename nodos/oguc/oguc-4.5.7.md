@@ -52,3 +52,11 @@ En casos calificados por el Director de Obras Municipales, previo informe favora
 <!-- pág. 329 -->
 
 En los casos señalados en el inciso anterior, el Director de Obras Municipales deberá autorizar la construcción del proyecto, si los patios considerados cumplen con las disposiciones de este artículo y si las respectivas Secretarías Regionales Ministeriales de Educación y de Vivienda y Urbanismo han informado favorablemente la disminución de dicho estándar.
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Mencionado en
+- [[oguc-titulo-4-cap-5]] — Locales escolares y hogares estudiantiles (arts. 4.5.1 a 4.5.14).
+- [[tema-habitabilidad]] — Entrada para habitabilidad (Cap. 4.1 OGUC): locales habitables, altura mínima 2,30 m, ventanas, ductos, acústica, distancias entre edificios de un proyecto, mansarda y exigencias por destino. GENERADO.
+<!-- generado:fin -->

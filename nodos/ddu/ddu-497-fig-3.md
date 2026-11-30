@@ -35,3 +35,10 @@ Planta esquemática, sin escala, con el mismo predio (tres "DESLINDE", "LÍNEA O
 Las sombras, con trama, se proyectan según las orientaciones geográficas y quedan como franjas oblicuas que cruzan los deslindes: "PROYECCIÓN SOMBRA PONIENTE" hacia arriba a la izquierda, "PROYECCIÓN SOMBRA ORIENTE" hacia abajo a la derecha, más allá de la calle, y "PROYECCIÓN SOMBRA SUR" hacia abajo a la izquierda.
 
 Qué ilustra: numeral 3, letra a). La regla general vale para todo tipo de edificio: sin planta ortogonal, las sombras siempre siguen la orientación geográfica.
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Mencionado en
+- [[ddu-497]] — Circular DDU 497
+<!-- generado:fin -->

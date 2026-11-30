@@ -31,3 +31,10 @@ Corte de un espacio público muy ancho. Entre dos "Linea Oficial" hay dos calzad
 No se dibuja ninguna rasante desde el centro de ese espacio. La única rasante ("X°") del dibujo nace a nivel de terreno en el eje de otra "calle", más angosta, en el extremo izquierdo, y se inclina sobre el edificio de la izquierda.
 
 Qué ilustra: numeral 4, primera parte. Cuando el ancho entre líneas oficiales supera 100 m, no se aplican rasantes en ese frente; sí en los demás frentes.
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Mencionado en
+- [[ddu-109]] — Instruye aplicar rasantes (art. 2.6.3 OGUC) desde el suelo natural en deslindes y al medio del espacio público; con edificación continua sobre el máximo, desde su altura; no aplican si el ancho supera 100 m.
+<!-- generado:fin -->

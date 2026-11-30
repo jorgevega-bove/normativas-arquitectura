@@ -19,3 +19,12 @@ relaciones:
 ## Texto literal
 
 **Artículo 4.14.9.** Los establecimientos industriales podrán consultar faenas en subterráneos o pisos bajo el nivel de las calles, siempre que los locales correspondientes cumplan con las condiciones exigidas para los locales habitables en el Título 4 Capítulos 1 y 3 de esta Ordenanza.
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Mencionado en
+- [[oguc-titulo-4-cap-14]] — Establecimientos industriales o de bodegaje (arts. 4.14.1 a 4.14.16).
+- [[tema-habitabilidad]] — Entrada para habitabilidad (Cap. 4.1 OGUC): locales habitables, altura mínima 2,30 m, ventanas, ductos, acústica, distancias entre edificios de un proyecto, mansarda y exigencias por destino. GENERADO.
+- [[tema-subterraneos]] — Entrada para subterráneos: definición, adosamiento a deslindes y bajo antejardín, ocupación del 70%, constructibilidad, excavaciones y socalzados, evacuación y seguridad. GENERADO.
+<!-- generado:fin -->

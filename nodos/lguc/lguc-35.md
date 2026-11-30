@@ -33,4 +33,11 @@ c) Los planos, que expresen gráficamente las disposiciones sobre zonificación 
 Para los efectos de su aprobación, modificación y aplicación, estos documentos constituirán un solo cuerpo normativo.
 
 <!-- generado:inicio -->
+## Referenciado por
+
+### Citado por
+- [[oguc-6.1.12]] — Define como proyectos Serviu del art. 50 LGUC los dirigidos a la marginalidad habitacional, y su procedimiento para modificar planes reguladores: solicitud a la Seremi, consulta al municipio (30 días), decreto supremo del Minvu y Diario Oficial.
+
+### Mencionado en
+- [[lguc-titulo-2-cap-2-parrafo-3]] — Planificación urbana intercomunal: artículos 34 a 40 (incluido el 37 bis).
 <!-- generado:fin -->

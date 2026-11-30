@@ -19,4 +19,8 @@ relaciones:
 **Artículo 20:** Desde la entrada en vigencia del presente decreto, la SEREMI del Medio Ambiente apoyará a los municipios de la zona sujeta al Plan en la elaboración de una Ordenanza que permita establecer medidas de control y fiscalización del comercio, calidad de la leña y del uso de calefactores a leña, pellets y otros derivados de la madera conforme a lo dispuesto en el presente decreto.
 
 <!-- generado:inicio -->
+## Referenciado por
+
+### Mencionado en
+- [[ppda-concepcion-cap-3-sec-2]] — Regula el uso y la calidad de los artefactos de calefacción (artículos 12 a 21).
 <!-- generado:fin -->

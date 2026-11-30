@@ -24,3 +24,13 @@ Regularización de microempresas por el Título II de la Ley 20.898 [[ley-20898-
 ## Fundamento
 
 [[ley-20898-6]], [[ley-20898-7]], [[ddu-521]].
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Requerido por
+- [[tramite-regularizacion-microempresa-equipamiento-ley-20898]] — Cómo regularizar con la Ley 20.898 una edificación existente al 04-02-2016 destinada a microempresa inofensiva (hasta 250 m²) o equipamiento social (hasta 400 m²), aunque su uso no calce con el plan regulador: un solo certificado de la DOM vale como permiso y recepción; la DOM tiene 180 días hábiles; solicitudes hasta el 31-12-2027. GENERADO, no es texto oficial.
+
+### Mencionado en
+- [[form-12.6]] — Solicitud única de permiso y recepción simultánea para regularizar edificaciones de microempresas inofensivas (hasta 250 m²) o de equipamiento social (hasta 400 m²) por el Título II de la Ley 20.898; trae casillas de emplazamiento, normas de habitabilidad, incendio, seguridad y estabilidad, y lista de antecedentes. GENERADO, no es texto oficial.
+<!-- generado:fin -->

@@ -94,3 +94,13 @@ OFJ/MLG/CRR
 ## Notas
 
 - (No oficial) En el numeral 3 el original dice "Ordenanza Ganeral"; se conserva y se marca como errata.
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Citado por
+- [[ddu-354]] — Circular DDU 354
+
+### Mencionado en
+- [[tema-rasantes]] — Entrada para rasantes (80°, 70°, 60° por región), su punto y nivel de aplicación, el volumen teórico y la opción de superarlas por sombra proyectada (arts. 2.6.11 a 2.6.14 OGUC). GENERADO, no es texto oficial.
+<!-- generado:fin -->

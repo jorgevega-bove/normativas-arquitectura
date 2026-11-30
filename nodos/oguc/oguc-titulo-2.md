@@ -30,3 +30,20 @@ DE LA PLANIFICACIÓN Y DE LOS PLANES DE INVERSIONES EN INFRAESTRUCTURA DE MOVILI
 - [[oguc-titulo-2-cap-6]]
 - [[oguc-titulo-2-cap-7]]
 - [[oguc-titulo-2-cap-8]]
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Contiene
+- [[oguc-titulo-2-cap-1]] — Planificación urbana y sus instrumentos: planes intercomunales, comunales y seccionales, límite urbano, imagen objetivo, participación, clases de equipamiento, usos de suelo y normas urbanísticas (arts. 2.1.1 a 2.1.43).
+- [[oguc-titulo-2-cap-2]] — Normas de urbanización, estándares de obras fuera del terreno propio, cesiones y aportes al espacio público (incluido su cumplimiento alternativo y pago en dinero) (arts. 2.2.1 a 2.2.10).
+- [[oguc-titulo-2-cap-3]] — Trazados viales urbanos: clasificación y características de las vías (arts. 2.3.1 a 2.3.10).
+- [[oguc-titulo-2-cap-4]] — Estacionamientos, accesos y salidas vehiculares (arts. 2.4.1 a 2.4.6), incluidos los de bicicletas.
+- [[oguc-titulo-2-cap-5]] — Cierros, propiedades abandonadas, líneas de edificación, ochavos y antejardines (arts. 2.5.1 a 2.5.8).
+- [[oguc-titulo-2-cap-6]] — Agrupamiento de los edificios y su relación con el suelo: sistemas de agrupamiento, rasantes, distanciamientos, alturas, coeficientes, subdivisión, conjuntos armónicos y densidad (arts. 2.6.1 a 2.6.19).
+- [[oguc-titulo-2-cap-7]] — Salientes y decoraciones de la edificación sobre la línea de edificación y espacios públicos (arts. 2.7.1 a 2.7.11).
+- [[oguc-titulo-2-cap-8]] — Planes comunales e intercomunales de inversiones en infraestructura de movilidad y espacio público (arts. 2.8.1 a 2.8.3).
+
+### Mencionado en
+- [[oguc]] — Raíz de la OGUC: resumen de modificaciones, artículos primero a tercero, Títulos 1 a 7 (disposiciones, planificación, urbanización, arquitectura, construcción, normas especiales y catástrofes), transitorios y anexo.
+<!-- generado:fin -->

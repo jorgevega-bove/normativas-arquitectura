@@ -28,3 +28,14 @@ Las solicitudes de modificación de proyectos de loteo o loteo con construcción
 Las solicitudes de modificación de los permisos antes referidos solo podrán ser ingresadas durante la vigencia del plazo máximo de dos años, o su prórroga, al que hace referencia el artículo 7.2.1. de esta Ordenanza.
 
 Una vez vencido el plazo antes señalado y hasta antes de la recepción definitiva de las obras, excepcionalmente el propietario podrá solicitar la modificación del permiso del proyecto en base a las mismas normas con que éste fue aprobado, siempre que la modificación no contemple un aumento de superficie edificada mayor al 5% o nuevos destinos no admitidos por la normativa vigente al momento de solicitar la modificación. En el caso de <!-- pág. 536 --> proyectos de loteo o loteo con construcción simultánea, el número de lotes no se podrá aumentar en más de un 20% y la superficie destinada a vialidad, áreas verdes y equipamiento no se disminuya en más de un 20%.
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Es fundamento de
+- [[form-2.1.2.2.1]] — Formulario para modificar, por nueva declaración jurada, una obra nueva habilitada por DJ de inicio (vivienda rural DS 10 en sitio del residente u obras rurales de apoyo hasta 100 m²) antes de la DJ de término (art. 1.6.8 OGUC). GENERADO, no es texto oficial.
+
+### Mencionado en
+- [[oguc-titulo-7-cap-2]] — Normas especiales y procedimientos simplificados para permisos de obras en zonas de catástrofe: disposiciones comunes, regularización de construcciones existentes, reparaciones y modificaciones (arts. 7.2.1 a 7.2.5).
+- [[tema-catastrofe-reconstruccion]] — Entrada para construir, reparar o regularizar en zonas de catástrofe: art. 116 bis D LGUC y Título 7 OGUC (permisos, recepciones y declaraciones juradas simplificadas, rol de la SEREMI). GENERADO.
+<!-- generado:fin -->

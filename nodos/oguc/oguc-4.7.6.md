@@ -18,3 +18,11 @@ relaciones:
 ## Texto literal
 
 **Artículo 4.7.6.** La capacidad volumétrica de los locales destinados a los espectadores no será inferior a 3 m3 por persona, debiendo, en todo caso, establecerse la ventilación de manera que se aseguren las condiciones higiénicas que prescriban las normas oficiales correspondientes. No obstante, podrá disminuirse esta capacidad cúbica en caso de emplearse medios mecánicos adecuados.
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Mencionado en
+- [[oguc-titulo-4-cap-7]] — Teatros y otros locales de reuniones (arts. 4.7.1 a 4.7.25).
+- [[tema-habitabilidad]] — Entrada para habitabilidad (Cap. 4.1 OGUC): locales habitables, altura mínima 2,30 m, ventanas, ductos, acústica, distancias entre edificios de un proyecto, mansarda y exigencias por destino. GENERADO.
+<!-- generado:fin -->

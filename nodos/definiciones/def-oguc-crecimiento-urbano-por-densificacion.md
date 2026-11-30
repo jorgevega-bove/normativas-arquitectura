@@ -21,3 +21,10 @@ relaciones:
 ## Texto literal
 
 "Crecimiento urbano por densificación": el proceso que incrementa la intensidad de ocupación del suelo, sea como consecuencia del aumento de sus habitantes, de sus ocupantes o de su edificación, dentro de los límites urbanos o fuera de ellos, en los casos autorizados conforme a la Ley General de Urbanismo y Construcciones.
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Mencionado en
+- [[tema-aportes-espacio-publico-imiv]] — Aporte al espacio público por densificación (densidad × 11 / 2.000, tope 44%, pago antes de la recepción), IMIV y planes de inversiones (Ley 20.958). GENERADO, no es texto oficial.
+<!-- generado:fin -->

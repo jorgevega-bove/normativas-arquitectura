@@ -20,4 +20,8 @@ relaciones:
 **Artículo 65:** Desde la entrada en vigencia del presente decreto, la Corporación Nacional Forestal (CONAF) y el Servicio Agrícola y Ganadero (SAG), realizarán un plan de difusión a través de charlas y entrega de material, sobre las prohibiciones relativas al uso del fuego a que se refiere el artículo 63.
 
 <!-- generado:inicio -->
+## Referenciado por
+
+### Mencionado en
+- [[ppda-concepcion-cap-5]] — Control de emisiones por quemas agrícolas, forestales y domiciliarias (artículos 62 a 65): prohibiciones de quema, excepciones y difusión.
 <!-- generado:fin -->

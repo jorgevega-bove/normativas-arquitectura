@@ -19,3 +19,11 @@ relaciones:
 ## Texto literal
 
 **Artículo 4.2.26.** Las puertas de escape deben abrir en el sentido de la evacuación siempre que el área que sirvan tenga una carga de ocupación superior a 50 personas.
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Mencionado en
+- [[oguc-titulo-4-cap-2]] — Condiciones generales de seguridad: carga de ocupación, alturas mínimas, barandas, vías de evacuación, escaleras, pasillos, rampas, puertas de escape y señalización (arts. 4.2.1 a 4.2.29).
+- [[tema-carga-ocupacion]] — Entrada para la carga de ocupación: tabla de m² por persona (art. 4.2.4 OGUC) y umbrales que gatillan exigencias de evacuación, incendio, plazos de la DOM, escalas de equipamiento y Bomberos. GENERADO.
+<!-- generado:fin -->

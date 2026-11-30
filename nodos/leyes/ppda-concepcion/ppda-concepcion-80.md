@@ -29,4 +29,8 @@ iv. Las calderas y hornos que usen un combustible gaseoso, con un contenido infe
 v. Las calderas y hornos que, por condiciones de seguridad, ambientales y/o tecnológicas no puedan paralizar en días de episodios. Para ello deberán presentar dentro de 2 meses de publicado el presente decreto, a la SEREMI del Medio Ambiente, una propuesta de Plan de Ajuste Operacional para reducir sus emisiones mientras dure el periodo de Gestión de Episodios Críticos (GEC), el cual contendrá la identificación, cuantificación y seguimiento de las medidas a implementar. Esta exención se hará efectiva siempre y cuando el Plan de ajuste operacional haya sido aprobado por la SEREMI del Medio Ambiente, quien dispondrá de 30 días para aprobar, observar o rechazar el citado Plan de ajuste operacional. En caso de presentarse observaciones, el titular dispondrá de 10 días para presentar correcciones al mismo y la SEREMI a su vez 15 días para pronunciarse sobre esta corrección.
 
 <!-- generado:inicio -->
+## Referenciado por
+
+### Mencionado en
+- [[ppda-concepcion-cap-7]] — Plan operacional de gestión de episodios críticos (artículos 73 a 84): monitoreo, pronóstico, comunicación, declaración, polígonos, medidas por nivel, exenciones, colegios, deporte y fiscalización.
 <!-- generado:fin -->

@@ -24,4 +24,8 @@ Este mecanismo excepcional sólo podrá ser aplicado respecto de terrenos que se
 En los casos referidos en los incisos precedentes, las normas urbanísticas especiales que se establezcan para el o los terrenos sólo podrán ser aplicadas para la construcción del o los proyectos que justificaron el uso de esta facultad excepcional y no para la ejecución de proyectos que tengan un objeto distinto.
 
 <!-- generado:inicio -->
+## Referenciado por
+
+### Mencionado en
+- [[lguc-titulo-2-cap-9]] — Habilitación normativa de terrenos para proyectos de vivienda de interés público u obras que promuevan el acceso equitativo a bienes públicos urbanos relevantes: artículos 92 a 99.
 <!-- generado:fin -->

@@ -18,3 +18,11 @@ relaciones:
 ## Texto literal
 
 **Artículo 4.7.4.** Los locales o salas destinadas a los usos a que se refiere el presente Capítulo deberán estar totalmente rodeados de muros cortafuego.
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Mencionado en
+- [[oguc-titulo-4-cap-7]] — Teatros y otros locales de reuniones (arts. 4.7.1 a 4.7.25).
+- [[tema-seguridad-incendio]] — Entrada para seguridad contra incendio (Cap. 4.3 OGUC): tipos a–d y resistencia F, muros cortafuego, zona vertical de seguridad, detección, alumbrado, redes, compartimentación y Bomberos. GENERADO.
+<!-- generado:fin -->

@@ -23,3 +23,10 @@ relaciones:
 1. La realización de ciertas faenas ruidosas dentro de un recinto cerrado y la disposición de otras medidas de mitigación del impacto del ruido.
 
 2. Las horas del día en que podrán realizarse faenas de carga y descarga en el espacio público y la obligatoriedad de señalizar dichas faenas.
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Mencionado en
+- [[oguc-titulo-5-cap-8]] — Capítulo sobre faenas constructivas: cierros provisionales, andamios, excavaciones para subterráneos y demoliciones (arts. 5.8.1 a 5.8.12).
+<!-- generado:fin -->

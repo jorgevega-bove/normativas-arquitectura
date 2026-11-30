@@ -20,3 +20,10 @@ relaciones:
 **Artículo 4.12.6.** Las caballerizas y establos tendrán dimensiones mínimas de 2,20m por 1,30m de superficie por cada animal; un ancho mínimo de 5 m en caso de una sola fila de animales y un ancho mínimo de 8 m en caso de doble fila.
 
 Tendrán una salida directa a la calle, de un ancho mínimo de 2,50 m.
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Mencionado en
+- [[oguc-titulo-4-cap-12]] — Caballerizas y establos (arts. 4.12.1 a 4.12.10).
+<!-- generado:fin -->

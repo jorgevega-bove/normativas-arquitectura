@@ -38,3 +38,10 @@ Corte de un predio privado que colinda con un área verde pública y, más allá
 - En el extremo izquierdo se ven además un eje vertical y una rasante del otro deslinde del predio, sin rótulo.
 
 Qué ilustra: numeral 3. Si el predio colinda con un área verde pública definida en el IPT, la rasante se aplica en el deslinde entre el predio y el área verde, no en el eje del espacio público.
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Mencionado en
+- [[ddu-109]] — Instruye aplicar rasantes (art. 2.6.3 OGUC) desde el suelo natural en deslindes y al medio del espacio público; con edificación continua sobre el máximo, desde su altura; no aplican si el ancho supera 100 m.
+<!-- generado:fin -->

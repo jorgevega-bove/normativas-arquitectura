@@ -20,3 +20,10 @@ relaciones:
 Disposición transitoria del D.S. 183 – D.O. 22.03.05
 
 Artículo Transitorio. - La modificación introducida por la letra b) del número 11 del artículo único del presente decreto al numeral 4. del artículo 4.3.7. de la Ordenanza General de Urbanismo y Construcciones, comenzará a regir una vez transcurrido un año desde la fecha de publicación del presente decreto en el Diario Oficial.
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Mencionado en
+- [[oguc-anexo]] — Anexo de la OGUC con los artículos transitorios y las disposiciones de Contraloría de cada decreto modificatorio, desde el D.S. 89 de 1998 hasta el D.S. 29 de 2026.
+<!-- generado:fin -->

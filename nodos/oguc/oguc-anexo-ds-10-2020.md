@@ -22,3 +22,11 @@ Disposición Transitoria del D.S. 10 – D.O. 17-12-2020.
 Artículo primero.- El presente decreto entrará en vigencia en el plazo de 180 días, contado desde la fecha de entrada en vigencia del reglamento señalado en el artículo 3 de la ley N°21.075, sobre condiciones sanitarias que deben cumplir los sistemas de reutilización de aguas grises.
 
 Artículo segundo.- Las disposiciones de este decreto solo serán exigibles a aquellos proyectos que cuenten o deban contar con sistemas de reutilización de aguas grises, cuyos permisos de edificación se soliciten a partir de la entrada en vigencia del mismo.
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Mencionado en
+- [[oguc-anexo]] — Anexo de la OGUC con los artículos transitorios y las disposiciones de Contraloría de cada decreto modificatorio, desde el D.S. 89 de 1998 hasta el D.S. 29 de 2026.
+- [[tema-instalaciones-servicios-higienicos]] — Entrada para instalaciones domiciliarias y su acreditación en la recepción (5.9.x OGUC), aguas grises, ascensores, telecomunicaciones y dotación de servicios higiénicos por destino. GENERADO.
+<!-- generado:fin -->

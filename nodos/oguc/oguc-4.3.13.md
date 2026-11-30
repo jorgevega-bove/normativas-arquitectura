@@ -21,3 +21,11 @@ relaciones:
 **Artículo 4.3.13.** En los edificios que cuenten con sistema central de aire acondicionado, se deberá disponer de detectores de humo en los ductos principales, que actúen desconectando automáticamente el sistema.
 
 Se dispondrá, además, de un tablero de desconexión del sistema central de aire acondicionado ubicado adyacente al tablero general eléctrico.
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Mencionado en
+- [[oguc-titulo-4-cap-3]] — Seguridad contra incendio: resistencia al fuego, clasificación de edificios, compartimentación, extintores, redes, detección y alarma (arts. 4.3.1 a 4.3.29).
+- [[tema-seguridad-incendio]] — Entrada para seguridad contra incendio (Cap. 4.3 OGUC): tipos a–d y resistencia F, muros cortafuego, zona vertical de seguridad, detección, alumbrado, redes, compartimentación y Bomberos. GENERADO.
+<!-- generado:fin -->

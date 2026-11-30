@@ -31,4 +31,8 @@ a) Gran establecimiento existente, aquellos que se encuentren operando a la fech
 b) Gran establecimiento nuevo, aquellos que entren en operación doce meses después de la entrada en vigencia del presente decreto.
 
 <!-- generado:inicio -->
+## Referenciado por
+
+### Mencionado en
+- [[ppda-concepcion-cap-4-sec-6-1]] — Grandes establecimientos industriales (artículos 47 a 52): definición, caracterización, meta de reducción de MP, plan de reducción, equivalencias y seguimiento anual.
 <!-- generado:fin -->

@@ -50,3 +50,13 @@ PDF oficial: <https://www.minvu.gob.cl/wp-content/uploads/2019/07/3.1.0.1-Solici
 ## Fundamento
 
 [[oguc-3.1.4]], [[oguc-1.4.11]], [[oguc-1.2.2]], [[oguc-1.4.8]], [[oguc-2.2.5]], [[oguc-2.3.6]], [[lguc-70]], [[lguc-126]], [[lguc-130]], [[oguc-1.4.2]], [[ddu-548]].
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Formulario usado por
+- [[tramite-loteo]] — Cómo aprobar ante la DOM la división de un terreno con apertura de calles: anteproyecto opcional (art. 3.1.4), permiso de loteo y urbanización (art. 3.1.5), cesiones obligatorias del art. 70 LGUC y 2.2.5 OGUC más cesiones voluntarias con autorización municipal (D.S. 5/2025), verificación de la DOM con acta de observaciones y 60 días para subsanar, derechos del 2 % del avalúo fiscal, prohibición de vender lotes antes de recibir o garantizar la urbanización; variantes con construcción simultánea y loteo D.F.L. 2. GENERADO, no es texto oficial.
+
+### Mencionado en
+- [[form-3.1.1.1]] — Formulario único nacional para pedir el permiso de loteo y de ejecución de obras de urbanización (art. 3.1.5 OGUC); trae profesionales (arquitecto, constructor, ITO, revisor), cesiones, proyectos de urbanización con sus responsables, cálculo de derechos (2 % del avalúo fiscal, menos 30 % con revisor independiente) y lista de antecedentes. GENERADO, no es texto oficial.
+<!-- generado:fin -->

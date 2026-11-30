@@ -27,3 +27,10 @@ relaciones:
 3. Plano, que contenga su graficación.
 
 La proposición del nuevo límite urbano o la modificación del límite urbano existente, se someterá al mismo procedimiento contemplado para la tramitación y aprobación de un Plan Regulador Comunal, previo informe de la Secretaría Regional Ministerial de Agricultura, organismo que deberá emitirlo dentro del plazo de 15 días, contado desde que le sea requerido por la Municipalidad. Vencido dicho plazo, se tendrá por evacuado sin observaciones.
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Mencionado en
+- [[oguc-titulo-2-cap-1]] — Planificación urbana y sus instrumentos: planes intercomunales, comunales y seccionales, límite urbano, imagen objetivo, participación, clases de equipamiento, usos de suelo y normas urbanísticas (arts. 2.1.1 a 2.1.43).
+<!-- generado:fin -->

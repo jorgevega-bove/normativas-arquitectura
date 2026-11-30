@@ -19,3 +19,11 @@ relaciones:
 ## Texto literal
 
 **Artículo 5.7.18.** Cuando se ejecuten construcciones que no cuenten con proyecto de estructuras, en los términos previstos en el artículo 5.1.7. de esta Ordenanza, la Dirección de Obras Municipales podrá exigir un reconocimiento del suelo para determinar el tipo de fundación, la profundidad más conveniente y la carga unitaria admisible, en todos aquellos casos en que se desconozcan las condiciones geológicas e hidrológicas del subsuelo. Estos reconocimientos serán de cuenta exclusiva del propietario.
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Mencionado en
+- [[oguc-titulo-5-cap-7]] — Capítulo sobre fundaciones (arts. 5.7.1 a 5.7.22).
+- [[tema-areas-riesgo]] — Entrada para predios en áreas de riesgo (inundación, remoción, falla geológica, volcán) o zonas no edificables: art. 60 LGUC, 2.1.17 OGUC, estudio fundado de riesgo, protección costera. GENERADO.
+<!-- generado:fin -->

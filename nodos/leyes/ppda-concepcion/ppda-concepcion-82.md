@@ -19,4 +19,8 @@ relaciones:
 **Artículo 82:** La SEREMI de Educación, podrá recomendar modificar la actividad física, abordando objetivos de aprendizaje que impliquen menor desplazamiento, idealmente realizándolas bajo techo. La medida que adopte dicha SEREMI, no implicará pérdida de la subvención escolar. Eventualmente, la SEREMI de Educación, podrá suspender las clases de Educación Física.
 
 <!-- generado:inicio -->
+## Referenciado por
+
+### Mencionado en
+- [[ppda-concepcion-cap-7]] — Plan operacional de gestión de episodios críticos (artículos 73 a 84): monitoreo, pronóstico, comunicación, declaración, polígonos, medidas por nivel, exenciones, colegios, deporte y fiscalización.
 <!-- generado:fin -->

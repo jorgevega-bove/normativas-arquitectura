@@ -32,3 +32,10 @@ relaciones:
 <!-- pág. 452 -->
 
 6. Los demás aspectos atingentes a la resistencia del edificio, que no estén contemplados en las presentes disposiciones, tales como el anclaje de los tabiques al sobrecimiento, los ensambles estructurales y la fijación de la techumbre, entre otros, serán de responsabilidad del proyectista o del constructor, según corresponda.
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Mencionado en
+- [[oguc-titulo-5-cap-6]] — Capítulo sobre condiciones mínimas de elementos sin cálculo de estabilidad: albañilería, pilares, cadenas, dinteles, tabiques, entramados de piso y madera (arts. 5.6.1 a 5.6.13).
+<!-- generado:fin -->

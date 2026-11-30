@@ -18,3 +18,10 @@ relaciones:
 ## Texto literal
 
 **Artículo 5.8.9.** El andamio debe mantenerse en perfectas condiciones de estabilidad y de conservación durante todo el tiempo de ejecución de la obra y dispuesto de modo que se eviten molestias y perjuicios a los transeúntes y propiedades vecinas.
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Mencionado en
+- [[oguc-titulo-5-cap-8]] — Capítulo sobre faenas constructivas: cierros provisionales, andamios, excavaciones para subterráneos y demoliciones (arts. 5.8.1 a 5.8.12).
+<!-- generado:fin -->

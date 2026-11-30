@@ -38,3 +38,10 @@ Hay cinco marcas "X°":
 - dos en el fondo del predio, a nivel de suelo, fuera de la profundidad de continuidad.
 
 Qué ilustra: numeral 6, segunda parte. La rasante se aplica desde la altura máxima de la continua en toda la profundidad permitida aunque el proyecto no use el máximo de profundidad ni de altura.
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Mencionado en
+- [[ddu-109]] — Instruye aplicar rasantes (art. 2.6.3 OGUC) desde el suelo natural en deslindes y al medio del espacio público; con edificación continua sobre el máximo, desde su altura; no aplican si el ancho supera 100 m.
+<!-- generado:fin -->

@@ -19,3 +19,11 @@ relaciones:
 ## Texto literal
 
 **Artículo 6.2.7.** En el caso de una vivienda interior, cuyo proyecto corresponda a la densificación de un predio con una vivienda existente, que no permita la configuración de un pasaje de 2,50 m de ancho mínimo, según lo dispone la presente Ordenanza, el mínimo indicado se podrá rebajar hasta 0,80 m libres si no se consultan entradas vehiculares.
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Mencionado en
+- [[oguc-titulo-6-cap-2]] — Normas de urbanización aplicables a las viviendas económicas (arts. 6.2.1 a 6.2.9).
+- [[tema-vivienda-economica-dfl2]] — Entrada para viviendas económicas hasta 140 m² (DFL 2 y Título 6 OGUC): beneficios, conjuntos del art. 6.1.8, loteos DFL 2, vivienda social y progresiva, densificación e integradas. GENERADO.
+<!-- generado:fin -->

@@ -28,4 +28,15 @@ De la igualdad de oportunidades
 - [[ley-20422-8-quater]] Artículo 8 QUATER
 
 <!-- generado:inicio -->
+## Referenciado por
+
+### Contiene
+- [[ley-20422-7]] — Define igualdad de oportunidades para personas con discapacidad como ausencia de discriminación más medidas de acción positiva que compensen desventajas para participar en la vida social.
+- [[ley-20422-8]] — El Estado establece medidas contra la discriminación: exigencias de accesibilidad (accesibilidad universal), ajustes necesarios sin carga desproporcionada y prevención del acoso.
+- [[ley-20422-8-bis]] — Instituciones públicas y privadas deben permitir que personas con discapacidad concurran con intérpretes de lengua de señas o guías intérpretes, previa acreditación.
+- [[ley-20422-8-quater]] — Personas con credencial de discapacidad vigente y sus cuidadores tienen derecho a atención preferente y oportuna en instituciones públicas y privadas con atención al público; su infracción es discriminación arbitraria.
+- [[ley-20422-8-ter]] — El Estado promueve la formación y capacitación continua de guías intérpretes según estándares fijados por reglamento del Ministerio de Desarrollo Social y Familia.
+
+### Mencionado en
+- [[ley-20422-titulo-1]] — Agrupa el derecho a la igualdad de oportunidades: el párrafo 1 sobre igualdad de oportunidades y el párrafo 2 sobre personas con discapacidad en especial vulnerabilidad.
 <!-- generado:fin -->

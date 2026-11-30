@@ -33,4 +33,8 @@ Le corresponderá, también, aprobar por decreto supremo las Normas Técnicas qu
 El decreto supremo mencionado en el inciso precedente se dictará por el Ministerio de la Vivienda y Urbanismo, por orden del Presidente de la República.
 
 <!-- generado:inicio -->
+## Referenciado por
+
+### Mencionado en
+- [[lguc-titulo-1-cap-1]] — Normas de competencia de la LGUC, en los artículos 1 a 7 (incluido el 2 bis).
 <!-- generado:fin -->

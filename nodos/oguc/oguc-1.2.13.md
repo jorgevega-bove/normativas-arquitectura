@@ -20,3 +20,10 @@ relaciones:
 **Artículo 1.2.13.** Se entenderán incorporadas al contrato de compraventa, las condiciones ofrecidas en la publicidad vigentes al momento del cierre del negocio, promesa de compraventa o compraventa, según corresponda. De concurrir en un mismo caso las tres operaciones antes mencionadas lo dispuesto en este artículo se aplicará respecto de la primera de dichas operaciones.
 
 Toda publicidad se entenderá que es indefinida salvo que se señalare su plazo de vigencia.
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Mencionado en
+- [[oguc-titulo-1-cap-2]] — Responsabilidades de los distintos actores de la construcción (arts. 1.2.1 a 1.2.17): propietario, arquitecto, constructor, revisores, DOM y otros profesionales.
+<!-- generado:fin -->

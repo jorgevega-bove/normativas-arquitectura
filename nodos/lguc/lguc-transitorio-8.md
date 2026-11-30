@@ -29,4 +29,8 @@ Las viviendas y obras de equipamiento comunitario construidos por el Ministerio 
 En los casos en que dichas viviendas o equipamiento no contaren con el permiso de edificación, será suficiente la presentación de los planos respectivos para el otorgamiento simultáneo del permiso y la recepción final.
 
 <!-- generado:inicio -->
+## Referenciado por
+
+### Mencionado en
+- [[lguc-transitorios]] — Artículos transitorios de la LGUC: 49 disposiciones del DFL 458 original y de leyes y decretos posteriores sobre regularizaciones, antenas, zonas de catástrofe, utilidad pública y aportes al espacio público.
 <!-- generado:fin -->

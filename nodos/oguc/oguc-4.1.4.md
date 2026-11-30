@@ -22,3 +22,17 @@ relaciones:
 La ventilación de tales recintos puede efectuarse también por medios mecánicos que funcionen sin interrupción y satisfactoriamente durante las horas de trabajo.
 
 Los locales comerciales que tengan accesos por galerías comerciales techadas y que no cuenten con ventilación directa al exterior, deberán ventilarse mediante conductos (shafts) de sección no inferior a 0.20 m2. Cuando estos locales se destinen a preparación y venta de alimentos, reparaciones (eléctricas, ópticas, calzados), talleres fotográficos, lavasecos u otros usos que produzcan olores o emanaciones, dicha ventilación deberá activarse por medios mecánicos durante las horas de trabajo.
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Citado por
+- [[ley-20898-5]] — Requisitos para regularizar microempresas inofensivas (hasta 250 m2) y equipamiento social (hasta 400 m2): anteriores a la ley, fuera de áreas de riesgo, sin reclamos, con normas de habitabilidad, fuego F-30, seguridad y estabilidad.
+
+### Es fundamento de
+- [[tramite-regularizacion-microempresa-equipamiento-ley-20898]] — Cómo regularizar con la Ley 20.898 una edificación existente al 04-02-2016 destinada a microempresa inofensiva (hasta 250 m²) o equipamiento social (hasta 400 m²), aunque su uso no calce con el plan regulador: un solo certificado de la DOM vale como permiso y recepción; la DOM tiene 180 días hábiles; solicitudes hasta el 31-12-2027. GENERADO, no es texto oficial.
+
+### Mencionado en
+- [[oguc-titulo-4-cap-1]] — Condiciones de habitabilidad: requisitos de diseño, accesibilidad, iluminación, ventilación y dimensiones de las edificaciones (arts. 4.1.1 a 4.1.17).
+- [[tema-habitabilidad]] — Entrada para habitabilidad (Cap. 4.1 OGUC): locales habitables, altura mínima 2,30 m, ventanas, ductos, acústica, distancias entre edificios de un proyecto, mansarda y exigencias por destino. GENERADO.
+<!-- generado:fin -->

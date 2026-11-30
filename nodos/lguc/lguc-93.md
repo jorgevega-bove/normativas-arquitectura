@@ -34,4 +34,8 @@ No podrá aplicarse este mecanismo especial en terrenos que se encuentren emplaz
 La habilitación normativa no podrá aplicarse sobre terrenos regulados por instrumentos de planificación de nivel intercomunal, salvo que se encuentren regidos por normas transitorias con carácter supletorio, conforme con el artículo 28.
 
 <!-- generado:inicio -->
+## Referenciado por
+
+### Mencionado en
+- [[lguc-titulo-2-cap-9]] — Habilitación normativa de terrenos para proyectos de vivienda de interés público u obras que promuevan el acceso equitativo a bienes públicos urbanos relevantes: artículos 92 a 99.
 <!-- generado:fin -->

@@ -20,3 +20,12 @@ relaciones:
 ## Texto literal
 
 ARTÍCULO TRANSITORIO.- Se entenderán prorrogados por treinta meses adicionales, aquellos permisos de construcción que, encontrándose vigentes a la fecha de entrada en vigencia de esta norma, no han iniciado las obras correspondientes.
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Mencionado en
+- [[oguc-transitorios]] — Artículos transitorios de la OGUC: accesibilidad en edificios existentes (D.S. 50/2016), transición EISTU a IMIV (D.S. 12/2021), prórroga de permisos (D.S. 33/2024) y modificación de permisos (D.S. 68/2026).
+- [[tema-permisos-recepcion]] — Qué requiere permiso, tipos de permiso, CIP, anteproyecto, acta de observaciones, derechos, modificación de proyecto (5.1.17, 5.1.18, D.S. 68), caducidad y recepción definitiva. GENERADO, no es texto oficial.
+- [[tema-plazos-silencio-administrativo]] — Plazos de la DOM (25 días hábiles, art. 118 LGUC), silencio negativo, acta de observaciones, vigencias, reclamo ante la SEREMI y cómputo de días. GENERADO, no es texto oficial.
+<!-- generado:fin -->

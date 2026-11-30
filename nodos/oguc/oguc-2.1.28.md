@@ -25,3 +25,14 @@ relaciones:
 Las actividades productivas señaladas en el inciso anterior pueden ser calificadas como inofensivas, molestas, insalubres, contaminantes o peligrosas por la Secretaría Regional Ministerial de Salud correspondiente. Sin embargo, las que cuenten con calificación de dicha Secretaría Regional Ministerial como actividad inofensiva podrán asimilarse al uso de suelo Equipamiento de clase comercio o servicios.
 
 En aquellos casos en que el instrumento de planificación territorial permita la actividad de industria, estará admitido el emplazamiento de las instalaciones o edificaciones destinadas a infraestructura que sean calificadas conforme al artículo 4.14.2. de esta Ordenanza, en forma idéntica o con menor riesgo al de la actividad permitida. Con todo, el instrumento de planificación territorial que corresponda podrá prohibir la aplicación de este inciso dentro de su territorio.
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Citado por
+- [[oguc-5.1.4]] — Antecedentes y trámite para obra menor (15 días), ampliación de vivienda social, regularización anterior a 1959, alteración, reparación, reconstrucción, cambio de destino, demolición e instalaciones de residuos; algunas con declaración jurada.
+
+### Mencionado en
+- [[oguc-titulo-2-cap-1]] — Planificación urbana y sus instrumentos: planes intercomunales, comunales y seccionales, límite urbano, imagen objetivo, participación, clases de equipamiento, usos de suelo y normas urbanísticas (arts. 2.1.1 a 2.1.43).
+- [[tema-cambio-destino-usos-suelo]] — Tipos de uso de suelo, clases y escalas de equipamiento, actividades en una vivienda, usos congelados, patentes y autorización de cambio de destino. GENERADO, no es texto oficial.
+<!-- generado:fin -->

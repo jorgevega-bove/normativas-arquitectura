@@ -34,4 +34,14 @@ Si el informe de la Secretaría Regional Ministerial es negativo por no ajustars
 En caso de ser aprobado el proyecto de plan regulador mediante acuerdo fundado del consejo regional en la forma establecida en el inciso anterior, será promulgado por resolución del Gobernador Regional.
 
 <!-- generado:inicio -->
+## Referenciado por
+
+### Citado por
+- [[lguc-28-octies]] — Exige imagen objetivo con consulta pública (observaciones 30 días, 2 audiencias; concejo responde en 30 días, silencio vale) antes del anteproyecto de planes intercomunales, comunales y modificaciones integrales, de límite urbano o del 50%.
+- [[lguc-45]] — Las modificaciones al plan comunal siguen los arts. 43, 43 bis y 43 ter; once tipos de enmienda (equipamiento vecinal, vialidad local, incentivos, áreas de protección) se simplifican sin informe Seremi y se promulgan por decreto alcaldicio.
+- [[lguc-47]] — Deben tener y mantener actualizado el plan comunal las comunas sujetas a planificación intercomunal, los centros poblados de 7.000 hab. o más, los afectados por destrucción y los que la SEREMI disponga por resolución.
+- [[lguc-53]] — Trámite del límite urbano sin plan regulador: imagen objetivo, informe de Seremi Agricultura (15 días), exposición, aprobación del concejo (30 días) y promulgación; rige también para planes de comunas de hasta 20.000 habitantes.
+
+### Mencionado en
+- [[lguc-titulo-2-cap-2-parrafo-4]] — Planificación urbana comunal: artículos 41 a 51, incluidos 43 bis y 43 ter.
 <!-- generado:fin -->

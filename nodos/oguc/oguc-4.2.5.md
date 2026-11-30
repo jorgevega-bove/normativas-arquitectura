@@ -29,3 +29,16 @@ Se exceptúan de lo indicado en este artículo las escaleras, cuyo ancho mínimo
 Las vías de evacuación pueden tener ancho variable siempre que se cumplan los anchos mínimos para cada tramo de ellas.
 
 Cuando se contemplen dos o más vías de salida, la superficie servida por dichas vías se dividirá según el número de salidas.
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Citado por
+- [[oguc-4.2.18]] — Pasillos con ancho libre mínimo de 0,5 cm por persona según carga de ocupación, y no menor a 1,10 m; en ocupaciones bajo 50 personas o subterráneos de servicio, 1,10 m.
+- [[oguc-4.2.23]] — En puertas de escape, el ancho mínimo requerido se cumple sumando los anchos libres de cada puerta, sin ser inferior al ancho mínimo de los pasillos que las sirven.
+
+### Mencionado en
+- [[oguc-titulo-4-cap-2]] — Condiciones generales de seguridad: carga de ocupación, alturas mínimas, barandas, vías de evacuación, escaleras, pasillos, rampas, puertas de escape y señalización (arts. 4.2.1 a 4.2.29).
+- [[tema-carga-ocupacion]] — Entrada para la carga de ocupación: tabla de m² por persona (art. 4.2.4 OGUC) y umbrales que gatillan exigencias de evacuación, incendio, plazos de la DOM, escalas de equipamiento y Bomberos. GENERADO.
+- [[tema-escaleras-rampas-evacuacion]] — Entrada para vías de evacuación (Cap. 4.2 OGUC): número y ancho de escaleras, huella y contrahuella, distancias máximas, pasillos, rampas, puertas de escape, barandas y reglas por destino. GENERADO.
+<!-- generado:fin -->

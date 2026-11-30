@@ -34,3 +34,10 @@ Corte de un espacio público entre dos "Linea Oficial", con "X = Espacio Públic
 Las dos rasantes ("X°") nacen en el eje del espacio público, a la altura de esa línea y no al nivel de la calzada.
 
 Qué ilustra: numeral 5, espacio público. Con edificación aislada sobre la continua, el nivel de aplicación de las rasantes en el espacio público es la altura máxima permitida para la continua.
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Mencionado en
+- [[ddu-109]] — Instruye aplicar rasantes (art. 2.6.3 OGUC) desde el suelo natural en deslindes y al medio del espacio público; con edificación continua sobre el máximo, desde su altura; no aplican si el ancho supera 100 m.
+<!-- generado:fin -->

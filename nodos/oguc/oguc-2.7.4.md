@@ -18,3 +18,10 @@ relaciones:
 ## Texto literal
 
 **Artículo 2.7.4.** Las fachadas secundarias visibles desde los espacios públicos deberán guardar armonía con la fachada principal.
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Mencionado en
+- [[oguc-titulo-2-cap-7]] — Salientes y decoraciones de la edificación sobre la línea de edificación y espacios públicos (arts. 2.7.1 a 2.7.11).
+<!-- generado:fin -->

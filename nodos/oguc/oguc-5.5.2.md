@@ -18,3 +18,10 @@ relaciones:
 ## Texto literal
 
 **Artículo 5.5.2.** La aplicación de las normas se hará en forma que estimule el uso de materiales y elementos industriales de mejores características técnicas y económicas.
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Mencionado en
+- [[oguc-titulo-5-cap-5]] — Capítulo sobre materiales de construcción (arts. 5.5.1 a 5.5.7).
+<!-- generado:fin -->

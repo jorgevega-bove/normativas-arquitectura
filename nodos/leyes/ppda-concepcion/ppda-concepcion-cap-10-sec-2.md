@@ -26,4 +26,12 @@ relaciones: {}
 - [[ppda-concepcion-100]] Artículo 100
 
 <!-- generado:inicio -->
+## Referenciado por
+
+### Contiene
+- [[ppda-concepcion-99]] — El decreto se revisa y actualiza a los cinco años de su entrada en vigencia, para complementar instrumentos y medidas y cumplir las metas de reducción.
+- [[ppda-concepcion-100]] — La SEREMI del Medio Ambiente actualiza cada cinco años el inventario de emisiones de MP10, MP2,5, SO2, NOx, CO, COV y NH3 de la zona sujeta al Plan.
+
+### Mencionado en
+- [[ppda-concepcion-cap-10]] — Fiscalización, verificación del cumplimiento y actualización del Plan: seguimiento de medidas, indicadores, monitoreo de calidad del aire y revisión a los cinco años.
 <!-- generado:fin -->

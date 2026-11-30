@@ -27,4 +27,8 @@ Disposición transitoria de la ley Nº19.472, D.O. 16.09.96
 Las modificaciones que se introducen por esta ley al decreto con fuerza de ley Nº 458, de 1975, Ley General de Urbanismo y Construcciones, sólo se aplicarán a los permisos que se otorguen con posterioridad a su vigencia.
 
 <!-- generado:inicio -->
+## Referenciado por
+
+### Mencionado en
+- [[lguc-transitorios]] — Artículos transitorios de la LGUC: 49 disposiciones del DFL 458 original y de leyes y decretos posteriores sobre regularizaciones, antenas, zonas de catástrofe, utilidad pública y aportes al espacio público.
 <!-- generado:fin -->

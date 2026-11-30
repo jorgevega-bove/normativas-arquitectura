@@ -21,3 +21,10 @@ relaciones:
 **Artículo 6.3.2.** Las Empresas Concesionarias de Servicios Sanitarios regionales, como asimismo las empresas concesionarias de otros servicios de utilidad pública, no podrán formular mayores exigencias que las señaladas como normas mínimas de urbanización en este Título.
 
 Sin perjuicio de lo anterior y respecto del urbanizador, loteador o propietario, regirán las obligaciones y prohibiciones establecidas en los artículos 134, 135 y 136 de la Ley General de Urbanismo y Construcciones.
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Mencionado en
+- [[oguc-titulo-6-cap-3]] — Ejecución de las obras de urbanización de viviendas económicas (arts. 6.3.1 a 6.3.4).
+<!-- generado:fin -->

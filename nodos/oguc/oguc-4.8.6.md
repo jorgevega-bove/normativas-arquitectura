@@ -19,3 +19,10 @@ relaciones:
 ## Texto literal
 
 **Artículo 4.8.6.** Derogado.
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Mencionado en
+- [[oguc-titulo-4-cap-8]] — Establecimientos deportivos y recreativos (arts. 4.8.1 a 4.8.5).
+<!-- generado:fin -->

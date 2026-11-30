@@ -23,3 +23,11 @@ relaciones:
 Sin perjuicio de lo expuesto en el inciso anterior, la autoridad sanitaria reglamentará la forma y condiciones en que los canales de regadío puedan atravesar sectores poblados.
 
 El riego de las plazas, jardines y huertos, se hará siempre usando aguas que no contravengan las disposiciones sanitarias vigentes.
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Mencionado en
+- [[oguc-titulo-3-cap-2]] — Ejecución de obras de urbanización: agua potable, alcantarillado y aguas lluvias, electricidad, alumbrado y gas, telecomunicaciones, pavimentación, regadío y plantaciones (arts. 3.2.1 a 3.2.11).
+- [[tema-subdivision-loteo-urbanizacion]] — Entrada para dividir predios y urbanizar: subdivisión, loteo con urbanización, divisiones afectas, copropiedad en predio afecto, urbanizaciones voluntarias (D.S. 5/2025), cesiones obligatorias y voluntarias del art. 70 LGUC, urbanizador, garantías, recepción de urbanización y subdivisión rural. GENERADO.
+<!-- generado:fin -->

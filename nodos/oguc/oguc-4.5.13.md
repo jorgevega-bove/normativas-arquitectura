@@ -27,3 +27,10 @@ El ancho mínimo de la hoja de puerta será el que se indica en la tabla siguien
 | General Básico, Medio, Superior,<br>Educación de Adultos y Hogar Estudiantil | 0,90 m | 0,60 m cada hoja |
 
 En los hogares estudiantiles, los dormitorios con capacidad de hasta 40 alumnos, deberán contar, a lo menos, con dos salidas de un ancho mínimo de 0,90 m cada una. Sobre los 40 alumnos, una de las puertas consultará 2 hojas de 0,60 m cada una. Por cada 40 alumnos adicionales se deberá consultar, además, otra puerta de 0,90 m de ancho. Estas puertas deberán ubicarse distanciadas, de manera de garantizar una evacuación alternativa.
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Mencionado en
+- [[oguc-titulo-4-cap-5]] — Locales escolares y hogares estudiantiles (arts. 4.5.1 a 4.5.14).
+<!-- generado:fin -->

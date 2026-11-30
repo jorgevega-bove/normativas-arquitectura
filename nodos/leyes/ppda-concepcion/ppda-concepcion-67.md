@@ -19,4 +19,8 @@ relaciones:
 **Artículo 67:** En el plazo máximo de cinco años, contado desde la entrada en vigencia del presente decreto, el Ministerio de Transportes y Telecomunicaciones deberá incorporar en las medidas de ordenamiento, gestión y mejoras tecnológicas del transporte público de la zona sujeta al Plan, exigencias orientadas a reducir las emisiones de MP y NOx provenientes del sistema de transporte público en un 60% y 20% respectivamente. Para cumplir con dicha reducción, se podrán contemplar incentivos para incorporación de flotas de vehículos con menores emisiones, sistemas de post tratamiento de emisiones y otras alternativas tecnológicas a los combustibles tradicionales, entre otros.
 
 <!-- generado:inicio -->
+## Referenciado por
+
+### Mencionado en
+- [[ppda-concepcion-cap-6]] — Control de emisiones del transporte (artículos 66 a 72): recambio de buses, reducción de emisiones del transporte público, opacidad, revisión técnica, gestión del transporte urbano y transporte de carga.
 <!-- generado:fin -->

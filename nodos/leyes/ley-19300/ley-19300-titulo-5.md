@@ -26,4 +26,13 @@ Del Fondo de Protección Ambiental
 - [[ley-19300-68]] Artículo 68
 
 <!-- generado:inicio -->
+## Referenciado por
+
+### Contiene
+- [[ley-19300-66]] — El Ministerio del Medio Ambiente administra un Fondo de Protección Ambiental que financia total o parcialmente proyectos de protección o reparación ambiental, desarrollo sustentable y conservación.
+- [[ley-19300-67]] — Los proyectos del Fondo de Protección Ambiental de hasta 500 UF los selecciona el Subsecretario; los mayores se asignan por concurso público con bases generales y audiencia del Consejo Consultivo.
+- [[ley-19300-68]] — El Fondo de Protección Ambiental se forma con herencias, legados y donaciones (con beneficios tributarios), recursos de la Ley de Presupuestos, aportes de otras leyes y otros aportes públicos o privados.
+
+### Mencionado en
+- [[ley-19300]] — Ley sobre Bases Generales del Medio Ambiente (1994): instrumentos de gestión ambiental, responsabilidad por daño ambiental, fiscalización, Fondo de Protección Ambiental y Ministerio del Medio Ambiente. Incluye transitorios.
 <!-- generado:fin -->

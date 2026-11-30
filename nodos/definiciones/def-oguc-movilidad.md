@@ -21,3 +21,10 @@ relaciones:
 ## Texto literal
 
 "Movilidad: Conjunto de desplazamientos de personas y bienes, realizados por modos motorizados o no motorizados, para satisfacer el acceso a actividades y lugares.
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Mencionado en
+- [[tema-aportes-espacio-publico-imiv]] — Aporte al espacio público por densificación (densidad × 11 / 2.000, tope 44%, pago antes de la recepción), IMIV y planes de inversiones (Ley 20.958). GENERADO, no es texto oficial.
+<!-- generado:fin -->

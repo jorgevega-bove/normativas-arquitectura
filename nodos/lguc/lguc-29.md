@@ -22,4 +22,8 @@ relaciones:
 Estos instrumentos, sancionados por la autoridad correspondiente, tendrán fuerza legal en su aplicación, incluso para las reparticiones públicas.
 
 <!-- generado:inicio -->
+## Referenciado por
+
+### Mencionado en
+- [[lguc-titulo-2-cap-2-parrafo-1]] — Planificación urbana nacional (artículo 29).
 <!-- generado:fin -->

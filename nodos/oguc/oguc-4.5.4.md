@@ -19,3 +19,13 @@ relaciones:
 ## Texto literal
 
 **Artículo 4.5.4.** Derogado.
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Citado por
+- [[lguc-transitorio-44]] — Los aportes al espacio público exigibles 18 meses después del reglamento del artículo 171, y las mitigaciones directas 30 meses después; entre tanto se evalúan los EISTU e informes viales con las normas anteriores.
+
+### Mencionado en
+- [[oguc-titulo-4-cap-5]] — Locales escolares y hogares estudiantiles (arts. 4.5.1 a 4.5.14).
+<!-- generado:fin -->

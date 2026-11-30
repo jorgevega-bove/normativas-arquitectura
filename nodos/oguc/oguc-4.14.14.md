@@ -18,3 +18,10 @@ relaciones:
 ## Texto literal
 
 **Artículo 4.14.14.** Los pavimentos de los locales en que se manipulen sustancias orgánicas, deben ser impermeables y fácilmente lavables.
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Mencionado en
+- [[oguc-titulo-4-cap-14]] — Establecimientos industriales o de bodegaje (arts. 4.14.1 a 4.14.16).
+<!-- generado:fin -->

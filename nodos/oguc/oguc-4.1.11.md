@@ -158,3 +158,28 @@ Los muros de la caja de montacargas tendrán la resistencia al fuego asignada a 
 
 3. Escaleras o rampas mecánicas.  
 Los proyectos que contemplen escaleras o rampas mecánicas, deberán adjuntar a la solicitud de permiso de edificación el plano y las especificaciones técnicas de estas instalaciones, suscritos por el fabricante o representante oficial, indicando la cantidad a instalarse y las características de la instalación, señalando su capacidad de transporte, debiendo cumplir con las especificaciones técnicas del fabricante y con las normas técnicas oficiales vigentes.
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Citado por
+- [[oguc-4.1.7]] — Edificios de uso público, de servicio a la comunidad y colectivos deben ser accesibles: ruta accesible (mín. 1,10 x 2,10 m), rampas (8% hasta 9 m), puertas de 0,90 m, mesones, baño preferencial, ascensores y baño en salas de más de 50 personas.
+- [[oguc-5.1.4]] — Antecedentes y trámite para obra menor (15 días), ampliación de vivienda social, regularización anterior a 1959, alteración, reparación, reconstrucción, cambio de destino, demolición e instalaciones de residuos; algunas con declaración jurada.
+- [[oguc-5.1.28]] — El MINVU puede autorizar proyectos tipo, de vivienda o equipamiento vecinal no industrializados y de viviendas industrializadas, ante SEREMI o ministerio, con aprobación previa, planos y especificaciones técnicas.
+- [[oguc-5.9.5]] — Instalación, mantención mensual y certificación (cada 1 o 2 años según destino) de ascensores, montacargas y escaleras mecánicas: normas NCh, registro Ley 20.296, plano general con número único, documentos de recepción y carpeta de ascensores.
+- [[oguc-anexo-ds-37-2016]] — Transitorio D.S. 37/2016: ascensores y escaleras mecánicas existentes o en trámite quedan sujetos a mantención y certificación (art. 5.9.5), en el mes según último dígito del número municipal; fija primera certificación, carpeta y defectos graves.
+- [[oguc-transitorio-1]] — Transitorio D.S. 50/2016: edificios anteriores al 14-01-1994 y colectivos de vivienda con permiso pedido hasta 10-02-2010 cumplen exigencias mínimas de accesibilidad en alteraciones o ampliaciones (puerta de 0,90 m, rampas 12%, pasillos 1,40 m).
+
+### Es fundamento de
+- [[tramite-permiso-alteracion-reparacion-reconstruccion]] — Permiso del art. 5.1.4 N° 3 OGUC para alterar (incluye restauración, rehabilitación y remodelación), reparar o reconstruir un edificio existente: antecedentes de las partes que cambian, derechos del 1 %, y regla clave desde el 25-04-2026: fuera de inmuebles o áreas de protección patrimonial estas obras deben ir por declaración jurada, no por permiso. GENERADO, no es texto oficial.
+
+### Mencionado en
+- [[oguc-titulo-4-cap-1]] — Condiciones de habitabilidad: requisitos de diseño, accesibilidad, iluminación, ventilación y dimensiones de las edificaciones (arts. 4.1.1 a 4.1.17).
+- [[tema-accesibilidad-universal]] — Entrada para accesibilidad universal: art. 4.1.7 OGUC (ruta accesible, rampas, puertas, ascensores, baño accesible), espacio público (2.2.8), Ley 20.422 y plazos para edificios existentes. GENERADO.
+- [[tema-cambio-destino-usos-suelo]] — Tipos de uso de suelo, clases y escalas de equipamiento, actividades en una vivienda, usos congelados, patentes y autorización de cambio de destino. GENERADO, no es texto oficial.
+- [[tema-carga-ocupacion]] — Entrada para la carga de ocupación: tabla de m² por persona (art. 4.2.4 OGUC) y umbrales que gatillan exigencias de evacuación, incendio, plazos de la DOM, escalas de equipamiento y Bomberos. GENERADO.
+- [[tema-escaleras-rampas-evacuacion]] — Entrada para vías de evacuación (Cap. 4.2 OGUC): número y ancho de escaleras, huella y contrahuella, distancias máximas, pasillos, rampas, puertas de escape, barandas y reglas por destino. GENERADO.
+- [[tema-instalaciones-servicios-higienicos]] — Entrada para instalaciones domiciliarias y su acreditación en la recepción (5.9.x OGUC), aguas grises, ascensores, telecomunicaciones y dotación de servicios higiénicos por destino. GENERADO.
+- [[tema-seguridad-incendio]] — Entrada para seguridad contra incendio (Cap. 4.3 OGUC): tipos a–d y resistencia F, muros cortafuego, zona vertical de seguridad, detección, alumbrado, redes, compartimentación y Bomberos. GENERADO.
+- [[tema-subterraneos]] — Entrada para subterráneos: definición, adosamiento a deslindes y bajo antejardín, ocupación del 70%, constructibilidad, excavaciones y socalzados, evacuación y seguridad. GENERADO.
+<!-- generado:fin -->

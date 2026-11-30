@@ -43,3 +43,10 @@ Sobre la azotea, de izquierda a derecha:
 Todos los elementos quedan dentro de las rasantes.
 
 Qué ilustra: numerales 3 y 4. Incisos vigésimo a vigésimo segundo del art. 2.6.3 OGUC: salas de máquinas, cajas de escalera, chimeneas, pérgolas y quinchos pueden sobrepasar la altura máxima, cumpliendo rasantes, hasta 3,5 m en pérgolas y construcciones; barandas o paramentos perimetrales hasta 1,5 m; terrazas, piscinas, jardineras y elementos ornamentales hasta la mitad de la altura de la baranda.
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Mencionado en
+- [[ddu-456]] — Circular DDU 456
+<!-- generado:fin -->

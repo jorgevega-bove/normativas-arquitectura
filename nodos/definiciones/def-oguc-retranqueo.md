@@ -21,3 +21,14 @@ relaciones:
 ## Texto literal
 
 “Retranqueo”: escalonamiento vertical que adopta la fachada de un edificio hacia el interior del predio.
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Citado por
+- [[ddu-497]] — Circular DDU 497
+
+### Mencionado en
+- [[tema-rasantes]] — Entrada para rasantes (80°, 70°, 60° por región), su punto y nivel de aplicación, el volumen teórico y la opción de superarlas por sombra proyectada (arts. 2.6.11 a 2.6.14 OGUC). GENERADO, no es texto oficial.
+- [[tema-sistemas-agrupamiento]] — Entrada para los tipos de agrupamiento (aislada, pareada, continua), el pareo simultáneo, la edificación continua y sus excepciones, aislada sobre continua y ampliaciones de casas pareadas. GENERADO.
+<!-- generado:fin -->

@@ -21,4 +21,8 @@ relaciones:
 El titular de la fuente podrá medir a una capacidad de funcionamiento diferente de la señalada en el inciso anterior, debiendo acreditar que no la supera, mediante instrumentos de registro aprobados por la Superintendencia del Medio Ambiente. Esta capacidad de funcionamiento será considerada como plena carga de la fuente.
 
 <!-- generado:inicio -->
+## Referenciado por
+
+### Mencionado en
+- [[ppda-concepcion-cap-4-sec-5]] — Disposiciones generales para fuentes estacionarias (artículos 33 a 46): acreditación y medición de emisiones, monitoreo continuo, registros, reportes, cambio de combustible y evaluación del cumplimiento.
 <!-- generado:fin -->

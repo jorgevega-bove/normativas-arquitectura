@@ -27,3 +27,16 @@ relaciones:
 3. Molesto: aquel cuyo proceso de tratamientos de insumos, fabricación o almacenamiento de materias primas o productos finales, pueden ocasionalmente causar daños a la salud o la propiedad, y que normalmente quedan circunscritos al predio de la propia instalación, o bien, aquellos que puedan atraer insectos o roedores, producir ruidos o vibraciones, u otras consecuencias, causando con ello molestias que se prolonguen en cualquier período del día o de la noche.
 
 4. Inofensivo: aquel que no produce daños ni molestias a la comunidad, personas o entorno, controlando y neutralizando los efectos del proceso productivo o de acopio, siempre dentro del propio predio e instalaciones, resultando éste inocuo.
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Citado por
+- [[oguc-2.1.9-bis]] — Enmiendas no sustantivas al plan intercomunal: densidades +-20%, áreas verdes bajo 5%, vialidad, usos productivos; municipios opinan en 30 días, exposición 30 días y observaciones 15 días; aprueba el Consejo Regional sin imagen objetivo.
+- [[oguc-2.1.28]] — El uso Actividades Productivas abarca industrias e instalaciones de impacto similar; la Seremi de Salud las califica (inofensiva a peligrosa) y las inofensivas se asimilan a equipamiento comercio o servicios.
+- [[oguc-2.1.29]] — El uso Infraestructura abarca instalaciones y redes de transporte, sanitarias y energéticas; las redes y trazados siempre se admiten; en área rural intercomunal las instalaciones también. Con transformación las califica la Seremi de Salud.
+
+### Mencionado en
+- [[oguc-titulo-4-cap-14]] — Establecimientos industriales o de bodegaje (arts. 4.14.1 a 4.14.16).
+- [[tema-cambio-destino-usos-suelo]] — Tipos de uso de suelo, clases y escalas de equipamiento, actividades en una vivienda, usos congelados, patentes y autorización de cambio de destino. GENERADO, no es texto oficial.
+<!-- generado:fin -->

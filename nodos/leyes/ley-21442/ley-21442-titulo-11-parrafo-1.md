@@ -24,4 +24,11 @@ De las solicitudes ante la dirección de obras municipales
 - [[ley-21442-61]] Artículo 61
 
 <!-- generado:inicio -->
+## Referenciado por
+
+### Contiene
+- [[ley-21442-61]] — Las solicitudes ante la DOM por permisos de la LGUC o de esta ley deben acreditar la facultad de representar al condominio (reglamento, acta extraordinaria o mandato especial); se tramitan según la OGUC.
+
+### Mencionado en
+- [[ley-21442-titulo-11]] — Modificación, ampliación, subdivisión, fusión y demolición de la copropiedad: solicitudes ante la DOM, cambio de destino, demolición y subdivisión.
 <!-- generado:fin -->

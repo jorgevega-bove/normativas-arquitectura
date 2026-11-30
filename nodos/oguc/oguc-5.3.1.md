@@ -37,3 +37,13 @@ Clase G: Construcciones prefabricadas con estructura metálica. Paneles de mader
 Clase H: Construcciones prefabricadas de madera. Paneles de madera, yesocartón, fibrocemento o similares.
 
 Clase I: Construcciones de placas o paneles prefabricados. Paneles de hormigón liviano, fibrocemento o paneles de poliestireno entre malla de acero para recibir mortero proyectado.
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Citado por
+- [[oguc-4.7.3]] — Teatros y locales de reunión: prevalecen las normas de su capítulo; clase A o B si superan 1.000 personas o tienen más de un piso de aposentadurías; espacios para sillas de ruedas de 1,20 x 0,90 m según número de asientos (1 hasta 50, 5 hasta 500).
+
+### Mencionado en
+- [[oguc-titulo-5-cap-3]] — Capítulo sobre clasificación de las construcciones (arts. 5.3.1 y 5.3.2).
+<!-- generado:fin -->

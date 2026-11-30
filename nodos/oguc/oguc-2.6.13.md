@@ -45,3 +45,22 @@ Para trazar la sombra proyectada en cada orientación, se podrá dividir la altu
 | 28° dividir la altura por 0,53 | 26° dividir la altura por 0,49 | 24° dividir la altura por 0,45 |
 
 Sobre el trazado resultante se calculará la superficie de cada una de las tres sombras sobre los predios vecinos y la suma de ellas, para efectos de verificar el cumplimiento de los requisitos anteriormente señalados.
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Interpretado por
+- [[ddu-168]] — Instruye aplicar los arts. 2.6.11 a 2.6.14 OGUC: la edificación aislada puede sobrepasar rasantes si su sombra y altura no superan las del volumen teórico, con distanciamientos desde 10,50 m. Modificada por DDU 456.
+- [[ddu-311]] — Circular DDU 311
+- [[ddu-497]] — Circular DDU 497
+
+### Ilustrado por
+- [[ddu-497-fig-2]] — Circular DDU 497, Esquema 2, Regla General (sin escala)
+- [[ddu-497-fig-3]] — Circular DDU 497, Esquema 3, Regla General (sin escala)
+- [[ddu-497-fig-4]] — Circular DDU 497, Esquema 4, Excepción aplicable solo a edificios de planta ortogonal (sin escala)
+
+### Mencionado en
+- [[oguc-titulo-2-cap-6]] — Agrupamiento de los edificios y su relación con el suelo: sistemas de agrupamiento, rasantes, distanciamientos, alturas, coeficientes, subdivisión, conjuntos armónicos y densidad (arts. 2.6.1 a 2.6.19).
+- [[tema-rasantes]] — Entrada para rasantes (80°, 70°, 60° por región), su punto y nivel de aplicación, el volumen teórico y la opción de superarlas por sombra proyectada (arts. 2.6.11 a 2.6.14 OGUC). GENERADO, no es texto oficial.
+- [[tema-sistemas-agrupamiento]] — Entrada para los tipos de agrupamiento (aislada, pareada, continua), el pareo simultáneo, la edificación continua y sus excepciones, aislada sobre continua y ampliaciones de casas pareadas. GENERADO.
+<!-- generado:fin -->

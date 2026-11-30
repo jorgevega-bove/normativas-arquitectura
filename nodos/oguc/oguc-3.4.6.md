@@ -26,3 +26,19 @@ En caso de recepción definitiva parcial, la autorización para transferir sólo
 <!-- pág. 235 -->
 
 La restricción indicada en el inciso primero de este artículo no afectará el archivo de planos de loteo o subdivisión. Tampoco afectará la inscripción de transferencias de dominio de lotes resultantes de subdivisiones, siempre que el plano aprobado especifique que se trata de una subdivisión y no de un loteo.
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Es fundamento de
+- [[doc-plano-loteo]] — Plano del loteo o de la división afecta a escala no menor de 1:1.000 con curvas de nivel, lotes, trazados y perfiles de vías nuevas, accesibilidad, cesiones, riesgos y cuadro de superficies con porcentajes de cesiones obligatorias y voluntarias (art. 3.1.4 N° 5 OGUC); al recibir las obras se entrega el plano definitivo. GENERADO, no es texto oficial.
+- [[doc-plano-subdivision]] — Plano firmado por propietario y arquitecto que muestra el predio original y los lotes resultantes de una subdivisión, con escala, curvas de nivel, dimensiones, cuadro de superficies y restricciones (art. 3.1.2 OGUC). GENERADO, no es texto oficial.
+- [[tramite-garantia-obras-urbanizacion]] — Cómo garantizar ante la DOM las obras de urbanización pendientes de un loteo, división afecta o predio afecto en copropiedad (boleta bancaria, póliza o valores hipotecarios por el monto total) para vender lotes antes de terminarlas: la DOM fija plazo, emite certificado de urbanización garantizada y, en loteos con construcción simultánea, puede recibir las viviendas si pueden habilitarse independientemente; no procede en urbanizaciones voluntarias (D.S. 5/2025). GENERADO, no es texto oficial.
+- [[tramite-loteo]] — Cómo aprobar ante la DOM la división de un terreno con apertura de calles: anteproyecto opcional (art. 3.1.4), permiso de loteo y urbanización (art. 3.1.5), cesiones obligatorias del art. 70 LGUC y 2.2.5 OGUC más cesiones voluntarias con autorización municipal (D.S. 5/2025), verificación de la DOM con acta de observaciones y 60 días para subsanar, derechos del 2 % del avalúo fiscal, prohibición de vender lotes antes de recibir o garantizar la urbanización; variantes con construcción simultánea y loteo D.F.L. 2. GENERADO, no es texto oficial.
+- [[tramite-recepcion-obras-urbanizacion]] — Cómo pedir a la DOM la recepción total o parcial de las obras de urbanización de un loteo, división afecta, predio afecto en copropiedad o urbanización voluntaria: certificados de ejecución de pavimentación (SERVIU), sanitarios, eléctricos, gas, ornato y otros; plano definitivo; efectos: calles y áreas verdes pasan a bien nacional de uso público y al plan regulador, terrenos de equipamiento al municipio, y la DOM autoriza transferir los lotes. GENERADO, no es texto oficial.
+- [[tramite-subdivision-predial]] — Cómo dividir un predio urbano en lotes sin abrir calles: permiso de subdivisión de la DOM (art. 3.1.2 OGUC), lotes con acceso a espacio público y superficie predial mínima, derechos del 2 % del avalúo fiscal, acta de observaciones con 60 días para subsanar; si el predio está afecto a utilidad pública es 'división afecta' (permiso con el legajo del art. 3.1.5) y obliga a urbanizar y ceder la franja afecta hasta 30 %, más cesiones voluntarias con autorización municipal; casos rurales, lotes de 2 ha y vivienda económica. GENERADO, no es texto oficial.
+
+### Mencionado en
+- [[oguc-titulo-3-cap-4]] — Recepción de obras de urbanización, sus transferencias e inscripciones (arts. 3.4.1 a 3.4.7).
+- [[tema-subdivision-loteo-urbanizacion]] — Entrada para dividir predios y urbanizar: subdivisión, loteo con urbanización, divisiones afectas, copropiedad en predio afecto, urbanizaciones voluntarias (D.S. 5/2025), cesiones obligatorias y voluntarias del art. 70 LGUC, urbanizador, garantías, recepción de urbanización y subdivisión rural. GENERADO.
+<!-- generado:fin -->

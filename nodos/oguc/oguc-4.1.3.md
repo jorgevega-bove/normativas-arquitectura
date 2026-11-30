@@ -27,3 +27,15 @@ Estos ductos serán exclusivos para ventilación, no podrán servir a baños y c
 La sección mínima indicada en el inciso primero podrá reducirse en caso de contemplarse tiraje forzado, debiendo justificarse técnicamente la sección proyectada.
 
 La salida del ducto al exterior, salvo especificación distinta contemplada en el respectivo proyecto, deberá sobresalir al menos 1 m de la cubierta y situarse a una distancia libre no menor a 3 m de cualquier elemento que entorpezca la ventilación por dos o más de sus costados.
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Citado por
+- [[oguc-6.4.1]] — Las condiciones arquitectónicas de la vivienda económica quedan a iniciativa del arquitecto, respetando habitabilidad (4.1.1 a 4.1.3). Fija programa mínimo de recintos y permite 16 m2 exteriores adicionales en regiones del sur y austral.
+
+### Mencionado en
+- [[oguc-titulo-4-cap-1]] — Condiciones de habitabilidad: requisitos de diseño, accesibilidad, iluminación, ventilación y dimensiones de las edificaciones (arts. 4.1.1 a 4.1.17).
+- [[tema-habitabilidad]] — Entrada para habitabilidad (Cap. 4.1 OGUC): locales habitables, altura mínima 2,30 m, ventanas, ductos, acústica, distancias entre edificios de un proyecto, mansarda y exigencias por destino. GENERADO.
+- [[tema-instalaciones-servicios-higienicos]] — Entrada para instalaciones domiciliarias y su acreditación en la recepción (5.9.x OGUC), aguas grises, ascensores, telecomunicaciones y dotación de servicios higiénicos por destino. GENERADO.
+<!-- generado:fin -->

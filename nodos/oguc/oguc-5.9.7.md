@@ -19,3 +19,14 @@ relaciones:
 ## Texto literal
 
 **Artículo 5.9.7.** En las edificaciones que deban contar con proyecto de telecomunicaciones, conforme al Reglamento al que se refiere el artículo 7° quáter de la ley N° 18.168, las respectivas instalaciones de telecomunicaciones deberán cumplir con las especificaciones técnicas señaladas en dicho Reglamento.
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Citado por
+- [[oguc-7.2.3]] — Permisos simplificados en zonas de catástrofe para reconstruir viviendas o edificaciones dañadas, edificar nuevas dentro de un plan y reponer (aumento máx. 20%); solo normas urbanísticas básicas; declaración jurada de inicio si no hay restricciones.
+
+### Mencionado en
+- [[oguc-titulo-5-cap-9]] — Capítulo sobre instalaciones domiciliarias y pavimentación de calzadas interiores: agua potable, alcantarillado, electricidad, gas, calefacción, ascensores y telecomunicaciones (arts. 5.9.1 a 5.9.7).
+- [[tema-instalaciones-servicios-higienicos]] — Entrada para instalaciones domiciliarias y su acreditación en la recepción (5.9.x OGUC), aguas grises, ascensores, telecomunicaciones y dotación de servicios higiénicos por destino. GENERADO.
+<!-- generado:fin -->

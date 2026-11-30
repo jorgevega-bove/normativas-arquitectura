@@ -78,3 +78,18 @@ DDU (materia según índice): [[ddu-368]], [[ddu-esp-08-10]], [[ddu-320]], [[ddu
 
 - El valor de la "cuota de ahorro CORVI" no está en el grafo (unidad histórica del D.F.L. 2; su equivalencia actual se fija fuera de la LGUC).
 - Ninguna DDU sobre fusión está transcrita; la forma de aplicar el +30 % de constructibilidad (art. 63) depende de circulares no leídas.
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Alternativa a
+- [[tramite-subdivision-predial]] — Cómo dividir un predio urbano en lotes sin abrir calles: permiso de subdivisión de la DOM (art. 3.1.2 OGUC), lotes con acceso a espacio público y superficie predial mínima, derechos del 2 % del avalúo fiscal, acta de observaciones con 60 días para subsanar; si el predio está afecto a utilidad pública es 'división afecta' (permiso con el legajo del art. 3.1.5) y obliga a urbanizar y ceder la franja afecta hasta 30 %, más cesiones voluntarias con autorización municipal; casos rurales, lotes de 2 ha y vivienda económica. GENERADO, no es texto oficial.
+
+### Mencionado en
+- [[doc-plano-fusion]] — Plano firmado por propietario y arquitecto con la situación anterior y la propuesta de los lotes que se fusionan: roles, medidas perimetrales, ubicación y cuadro de superficies (art. 3.1.3 OGUC). GENERADO, no es texto oficial.
+- [[form-4.1.2]] — Formulario único nacional para pedir a la DOM la fusión de dos o más predios (art. 3.1.3 OGUC); trae declaración de dominio de cada predio, tabla de predios y del predio resultante, derecho de 1 cuota de ahorro CORVI y lista de planos. GENERADO, no es texto oficial.
+- [[form-4.1.3]] — Formulario único nacional para subdividir un predio y fusionar el retazo con otro en un mismo acto (art. 3.1.3 incisos 3° a 5° OGUC); trae situación existente, intermedia y final, predios resultantes vs. mínimos del IPT, derechos de subdivisión (2 % del avalúo) más 1 cuota CORVI y lista de planos. GENERADO, no es texto oficial.
+- [[tema-conjunto-armonico-fusion]] — Entrada para el conjunto armónico (condiciones de dimensión y localización, aumentos de constructibilidad y altura, proyectos en varios predios) y el +30% de constructibilidad por fusión (art. 63 LGUC). GENERADO.
+- [[tema-constructibilidad-ocupacion-densidad]] — Entrada para coeficientes de constructibilidad y ocupación de suelo, densidad (hab/ha, 2,8 y 1,4 hab/vivienda), cómo se calcula la superficie edificada (100%/50%, subterráneos) y predios en dos zonas. GENERADO.
+- [[tema-subdivision-loteo-urbanizacion]] — Entrada para dividir predios y urbanizar: subdivisión, loteo con urbanización, divisiones afectas, copropiedad en predio afecto, urbanizaciones voluntarias (D.S. 5/2025), cesiones obligatorias y voluntarias del art. 70 LGUC, urbanizador, garantías, recepción de urbanización y subdivisión rural. GENERADO.
+<!-- generado:fin -->

@@ -28,3 +28,10 @@ relaciones:
 4. La dirección del viento se supondrá horizontal y se considerará en techos con pendientes hasta de 45 grados; y sólo cuando haya posibilidades de acumulación de nieve en los puntos de concurrencia de varios techos, en casos de pendientes superiores.
 
 5. Se tomará como acción del viento por unidad de superficie la establecida en las normas oficiales sobre construcciones de hormigón armado.
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Mencionado en
+- [[oguc-titulo-5-cap-4]] — Capítulo sobre solicitaciones de las construcciones: cargas y acciones que deben resistir (arts. 5.4.1 a 5.4.7).
+<!-- generado:fin -->

@@ -55,3 +55,11 @@ Producida esta última circunstancia, el Director de Obras Municipales podrá, p
 En caso que el EISTU que estaba en trámite sea aprobado y, producto de ello, se otorgue el correspondiente permiso por la Dirección de Obras Municipales, el acto administrativo que aprobó el Estudio estará vigente hasta completar, como máximo, un total de diez años para efectos de solicitar la recepción definitiva de las obras. Si vencido ese plazo no se pide la recepción, o si habiendo sido solicitada ésta es rechazada, se deberá presentar ante la Seremitt un IMIV a través del SEIM. En la resolución que apruebe dicho informe se establecerán las medidas de mitigación que deberán cumplirse para obtener la recepción definitiva. Lo anterior, no afectará las etapas con mitigaciones parciales ya ejecutadas y recibidas, las que deberán ser consideradas como parte de la situación con proyecto mitigado.
 
 Lo señalado en este numeral será aplicable a toda solicitud de permiso en que se acompañe el certificado de admisibilidad a trámite del EISTU, incluidas aquellas solicitudes respecto de las cuales la Dirección de Obras Municipales deba pronunciarse antes de la entrada en vigencia del SEIM.
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Mencionado en
+- [[oguc-transitorios]] — Artículos transitorios de la OGUC: accesibilidad en edificios existentes (D.S. 50/2016), transición EISTU a IMIV (D.S. 12/2021), prórroga de permisos (D.S. 33/2024) y modificación de permisos (D.S. 68/2026).
+- [[tema-aportes-espacio-publico-imiv]] — Aporte al espacio público por densificación (densidad × 11 / 2.000, tope 44%, pago antes de la recepción), IMIV y planes de inversiones (Ley 20.958). GENERADO, no es texto oficial.
+<!-- generado:fin -->

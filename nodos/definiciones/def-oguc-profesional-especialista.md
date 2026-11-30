@@ -21,3 +21,11 @@ relaciones:
 ## Texto literal
 
 “Profesional especialista”: profesional competente o bien otros profesionales tales como ingenieros de tránsito, ingenieros mecánicos, ingenieros agrónomos, ingenieros químicos, ingenieros forestales, geógrafos, geólogos, u otros cuyas especialidades tengan directa relación con el estudio que suscriben.
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Mencionado en
+- [[tema-areas-riesgo]] — Entrada para predios en áreas de riesgo (inundación, remoción, falla geológica, volcán) o zonas no edificables: art. 60 LGUC, 2.1.17 OGUC, estudio fundado de riesgo, protección costera. GENERADO.
+- [[tema-eficiencia-energetica]] — Entrada para acondicionamiento térmico (art. 4.1.10 OGUC, texto D.S. 15 vigente desde 28.11.2025): transmitancia por zona, condensación, infiltración; permiso, recepción y PPDA. GENERADO.
+<!-- generado:fin -->

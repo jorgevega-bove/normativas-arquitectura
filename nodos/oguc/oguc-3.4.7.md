@@ -23,3 +23,10 @@ relaciones:
 Si en el respectivo contrato de promesa, el promitente comprador paga en ese acto todo o parte del precio de la compraventa o se obliga a pagarlo antes de la formalización del contrato de compraventa prometido, cada anticipo deberá ser caucionado mediante boleta bancaria de garantía o póliza de seguro con carácter irrevocable, por un monto equivalente a la suma entregada, cuya vigencia deberá exceder a lo menos en sesenta días el plazo estipulado para la celebración del contrato de compraventa prometido. Con todo, estas garantías se mantendrán vigentes hasta que se exhiba a la institución bancaria o aseguradora que otorgó la garantía copia autorizada de la inscripción de dominio del inmueble a favor del promitente comprador en el registro de propiedad del Conservador de Bienes Raíces.
 
 Para los efectos de la identificación de la garantía establecida en el contrato de promesa de compraventa, su constitución a favor del promitente comprador se acreditará ante el notario respectivo mediante certificado emitido por la entidad bancaria o aseguradora, el cual contendrá, a lo menos, la identificación de la entidad bancaria o aseguradora, el número de la boleta bancaria o de la póliza de seguro, el nombre del promitente comprador a cuyo favor está constituida, monto de la misma, su carácter irrevocable y período de vigencia. Si no se da cumplimiento a lo dispuesto en este inciso, los notarios no autorizarán los contratos de promesa de compraventa a que se refiere este artículo.
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Mencionado en
+- [[oguc-titulo-3-cap-4]] — Recepción de obras de urbanización, sus transferencias e inscripciones (arts. 3.4.1 a 3.4.7).
+<!-- generado:fin -->

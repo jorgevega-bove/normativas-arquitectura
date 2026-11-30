@@ -18,3 +18,11 @@ relaciones:
 ## Texto literal
 
 **Artículo 2.7.5.** Las partes de un muro divisorio que queda visibles desde los espacios públicos deberán terminarse de manera que su aspecto guarde relación con el resto de la edificación.
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Mencionado en
+- [[oguc-titulo-2-cap-7]] — Salientes y decoraciones de la edificación sobre la línea de edificación y espacios públicos (arts. 2.7.1 a 2.7.11).
+- [[tema-sistemas-agrupamiento]] — Entrada para los tipos de agrupamiento (aislada, pareada, continua), el pareo simultáneo, la edificación continua y sus excepciones, aislada sobre continua y ampliaciones de casas pareadas. GENERADO.
+<!-- generado:fin -->

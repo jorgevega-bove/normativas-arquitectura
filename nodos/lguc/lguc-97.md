@@ -23,4 +23,8 @@ relaciones:
 Los proyectos que posteriormente se ejecuten en dichos terrenos deberán dar cumplimiento a la normativa general que les resulte aplicable y someterse al Sistema de Evaluación de Impacto Ambiental cuando ello sea exigible conforme a la normativa vigente.
 
 <!-- generado:inicio -->
+## Referenciado por
+
+### Mencionado en
+- [[lguc-titulo-2-cap-9]] — Habilitación normativa de terrenos para proyectos de vivienda de interés público u obras que promuevan el acceso equitativo a bienes públicos urbanos relevantes: artículos 92 a 99.
 <!-- generado:fin -->

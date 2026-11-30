@@ -50,4 +50,16 @@ El cambio de destinación en estos casos hará caducar de pleno derecho las fran
 Sin perjuicio de lo señalado en los incisos anteriores, en las viviendas económicas podrá también instalarse un jardín infantil, sin necesidad de cambio de destino y sin perder las franquicias otorgadas por el decreto con fuerza de ley Nº2, del Ministerio de Hacienda, de 1959. El uso de una vivienda económica como jardín infantil será incompatible con cualquier otro uso, sea éste habitacional, de pequeño comercio o para taller.
 
 <!-- generado:inicio -->
+## Referenciado por
+
+### Citado por
+- [[lguc-59-bis]] — Mientras no se expropie la parte afecta a utilidad pública, no puede aumentarse el volumen existente; se permite reconstruir tras fuerza mayor y una vivienda de hasta dos pisos en lotes sin construcciones; excepciones por el art. 121.
+
+### Es fundamento de
+- [[tramite-vivienda-economica-dfl2]] — Qué es una vivienda económica o 'DFL 2' (hasta 140 m² edificados por vivienda), cómo se acoge el proyecto al pedir el permiso, qué normas especiales tiene en la OGUC (art. 6.1.5 superficies comunes, 6.1.8 conjuntos hasta 4 pisos, 6.2.5 loteo DFL 2) y qué beneficios tributarios da (contribuciones, rentas de arriendo, herencias), solo para personas naturales y hasta dos viviendas, desde la recepción definitiva. GENERADO, no es texto oficial.
+
+### Mencionado en
+- [[lguc-titulo-4]] — Viviendas económicas: artículos 162 a 167 de la LGUC.
+- [[tema-cambio-destino-usos-suelo]] — Tipos de uso de suelo, clases y escalas de equipamiento, actividades en una vivienda, usos congelados, patentes y autorización de cambio de destino. GENERADO, no es texto oficial.
+- [[tema-vivienda-economica-dfl2]] — Entrada para viviendas económicas hasta 140 m² (DFL 2 y Título 6 OGUC): beneficios, conjuntos del art. 6.1.8, loteos DFL 2, vivienda social y progresiva, densificación e integradas. GENERADO.
 <!-- generado:fin -->

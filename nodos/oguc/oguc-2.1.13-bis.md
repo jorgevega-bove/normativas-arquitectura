@@ -37,3 +37,13 @@ Para efectos de la aplicación del artículo 45 de la Ley General de Urbanismo y
 En aquellos sectores que se encuentren dentro del área definida por los parámetros precedentemente citados, se entenderá que ellos poseen un potencial de densificación que puede aumentarse, caso en el cual podrá aplicarse el numeral 6 del artículo 45 de la Ley General de Urbanismo y Construcciones. En este caso, los incentivos en las normas urbanísticas que se establezcan deberán quedar condicionados a la incorporación de viviendas de interés público, sin perjuicio de la posibilidad de establecer otras condiciones adicionales destinadas a promover el acceso equitativo por parte de la población a bienes públicos urbanos relevantes.
 
 Las enmiendas reguladas en este artículo solo podrán tramitarse en sectores en los que el respectivo plan regulador comunal ya admite el uso de suelo residencial destino vivienda.
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Citado por
+- [[oguc-2.1.13]] — Enmiendas simplificadas al PRC (art. 45 LGUC) aprobadas por el Concejo: altura y densidad +-20% (50% con incentivos), constructibilidad, ocupación y predial 30% (50%), antejardín hasta 100%, cierros, rasantes, estacionamientos; sin imagen objetivo.
+
+### Mencionado en
+- [[oguc-titulo-2-cap-1]] — Planificación urbana y sus instrumentos: planes intercomunales, comunales y seccionales, límite urbano, imagen objetivo, participación, clases de equipamiento, usos de suelo y normas urbanísticas (arts. 2.1.1 a 2.1.43).
+<!-- generado:fin -->

@@ -25,4 +25,12 @@ De la Responsabilidad por Daño Ambiental
 - [[ley-19300-titulo-3-parrafo-2]] Párrafo 2° Del Procedimiento
 
 <!-- generado:inicio -->
+## Referenciado por
+
+### Contiene
+- [[ley-19300-titulo-3-parrafo-1]] — Párrafo sobre daño ambiental: responsabilidad por culpa o dolo, presunción por infracciones, acción de reparación, legitimados y efecto del cumplimiento de planes. Arts. 56 a 59 derogados.
+- [[ley-19300-titulo-3-parrafo-2]] — Párrafo sobre el procedimiento por daño ambiental: competencia del Tribunal Ambiental y prescripción de cinco años. Arts. 61 y 62 derogados.
+
+### Mencionado en
+- [[ley-19300]] — Ley sobre Bases Generales del Medio Ambiente (1994): instrumentos de gestión ambiental, responsabilidad por daño ambiental, fiscalización, Fondo de Protección Ambiental y Ministerio del Medio Ambiente. Incluye transitorios.
 <!-- generado:fin -->

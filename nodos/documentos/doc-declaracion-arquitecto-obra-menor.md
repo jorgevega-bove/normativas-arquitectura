@@ -29,3 +29,10 @@ En los permisos de obra menor y en las DJ de obra menor [[oguc-5.1.4]] → [[tra
 ## Fundamento
 
 [[oguc-5.1.4]], [[lguc-166]], [[oguc-5.1.2]].
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Requerido por
+- [[tramite-permiso-obra-menor]] — Cómo ampliar una edificación con recepción definitiva hasta 100 m², modificarla sin tocar la estructura o ampliar una vivienda social con el permiso simplificado del art. 5.1.4 OGUC: antecedentes, plazo de 15 días, derechos, casos que deben ir por declaración jurada y obras del art. 5.1.2 que no necesitan permiso. GENERADO, no es texto oficial.
+<!-- generado:fin -->

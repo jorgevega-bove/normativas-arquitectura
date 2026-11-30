@@ -21,4 +21,8 @@ relaciones:
 **Artículo 32º.-** Derogado.
 
 <!-- generado:inicio -->
+## Referenciado por
+
+### Mencionado en
+- [[lguc-titulo-2-cap-2-parrafo-2]] — Párrafo sin título propio, artículos 30 a 33 de la LGUC, dentro de la planificación urbana en particular.
 <!-- generado:fin -->

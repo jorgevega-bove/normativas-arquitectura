@@ -40,4 +40,8 @@ Cuando las emisiones contengan únicamente gases de combustión, éstas deberán
 Las correcciones en el cálculo y expresión de unidades de concentración de las emisiones, se referirán a 25ºC y 1 atm.
 
 <!-- generado:inicio -->
+## Referenciado por
+
+### Mencionado en
+- [[ppda-concepcion-cap-4-sec-5]] — Disposiciones generales para fuentes estacionarias (artículos 33 a 46): acreditación y medición de emisiones, monitoreo continuo, registros, reportes, cambio de combustible y evaluación del cumplimiento.
 <!-- generado:fin -->

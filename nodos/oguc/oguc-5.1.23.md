@@ -31,3 +31,17 @@ En estos casos se estará al siguiente procedimiento:
 Cumplido lo anterior, el Director de Obras Municipales otorgará la recepción definitiva parcial de la obra, incorporando los antecedentes citados al expediente.
 
 En la solicitud de recepción definitiva parcial se deberán adjuntar los certificados de servicios que corresponda. Para estos efectos, las empresas de servicios otorgarán los respectivos certificados parciales que correspondan.
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Es fundamento de
+- [[doc-certificado-recepcion-definitiva]] — Certificado que emite la DOM al recibir una obra (total o parcial); habilita su uso, consigna mitigaciones y condiciones garantizadas y viviendas de interés público, y paga 1 cuota de ahorro CORVI. GENERADO, no es texto oficial.
+- [[doc-certificados-instalaciones]] — Certificados y declaraciones de las instalaciones interiores ejecutadas, emitidos por la empresa sanitaria o autoridad, la SEC o los instaladores; se exigen para la recepción definitiva, la DJ de término y el expediente de obras sin permiso del art. 5.1.2. GENERADO, no es texto oficial.
+- [[doc-cuadro-superficies]] — Cuadro con superficies parciales del proyecto y la carga de ocupación según destinos; base para normas urbanísticas, derechos y plazos. GENERADO, no es texto oficial.
+- [[tramite-recepcion-definitiva]] — Trámite final ante la DOM para que una obra con permiso pueda habitarse o usarse: cuándo pedirla (obra totalmente terminada o parte habilitable), informes del arquitecto, revisor independiente e ITO, legajo de certificados del art. 5.2.6 OGUC, plan de emergencia, plazos del art. 118 LGUC, 1 cuota CORVI, recepciones parciales, variaciones menores y régimen simplificado de obras menores. GENERADO, no es texto oficial.
+
+### Mencionado en
+- [[oguc-titulo-5-cap-1]] — Capítulo sobre permisos de edificación y trámites (arts. 5.1.1 a 5.1.28): obras exentas, obra menor, anteproyecto, permiso de obra nueva, cálculo estructural, derechos, modificaciones, paralización y proyectos tipo.
+- [[tema-permisos-recepcion]] — Qué requiere permiso, tipos de permiso, CIP, anteproyecto, acta de observaciones, derechos, modificación de proyecto (5.1.17, 5.1.18, D.S. 68), caducidad y recepción definitiva. GENERADO, no es texto oficial.
+<!-- generado:fin -->

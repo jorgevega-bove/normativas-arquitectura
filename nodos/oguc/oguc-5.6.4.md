@@ -50,3 +50,13 @@ Los dinteles de las puertas y ventanas en los muros de albañilería se constitu
 Las dimensiones y armaduras de los dinteles de más de 2 m de luz, o que estén sometidos a una carga concentrada, deberán justificarse por el cálculo.
 
 El hormigón que se emplee en dinteles y cadenas deberá dosificarse con un mínimo de 255 kgs. de cemento por m3.
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Citado por
+- [[oguc-5.6.3]] — Pilares de hormigón armado en intersecciones de muros, intermedios si la distancia supera 1,8 veces la altura o 6 m; sección mínima 400 cm2, armaduras, estribos de 6 mm cada 0,20 m, hormigón de 255 kg cemento/m3.
+
+### Mencionado en
+- [[oguc-titulo-5-cap-6]] — Capítulo sobre condiciones mínimas de elementos sin cálculo de estabilidad: albañilería, pilares, cadenas, dinteles, tabiques, entramados de piso y madera (arts. 5.6.1 a 5.6.13).
+<!-- generado:fin -->

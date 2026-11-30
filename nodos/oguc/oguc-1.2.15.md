@@ -23,3 +23,10 @@ relaciones:
 En las solicitudes de permiso siempre deberá identificarse al Supervisor de las obras, aún cuando sea también el autor del proyecto.
 
 La responsabilidad del supervisor es sin perjuicio de las responsabilidades que corresponde en estas mismas materias al constructor, a los profesionales que informan de las medidas de gestión y control de calidad y a los inspectores técnicos cuando proceda.
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Mencionado en
+- [[oguc-titulo-1-cap-2]] — Responsabilidades de los distintos actores de la construcción (arts. 1.2.1 a 1.2.17): propietario, arquitecto, constructor, revisores, DOM y otros profesionales.
+<!-- generado:fin -->

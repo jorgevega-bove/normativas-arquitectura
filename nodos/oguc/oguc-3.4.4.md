@@ -19,3 +19,14 @@ relaciones:
 ## Texto literal
 
 **Artículo 3.4.4.** En igual forma que lo indicado en el artículo anterior se entenderá recibida la apertura de nuevas calles de tránsito público y cualquier otra gestión que requiera la ejecución de obras de urbanización.
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Es fundamento de
+- [[tramite-recepcion-obras-urbanizacion]] — Cómo pedir a la DOM la recepción total o parcial de las obras de urbanización de un loteo, división afecta, predio afecto en copropiedad o urbanización voluntaria: certificados de ejecución de pavimentación (SERVIU), sanitarios, eléctricos, gas, ornato y otros; plano definitivo; efectos: calles y áreas verdes pasan a bien nacional de uso público y al plan regulador, terrenos de equipamiento al municipio, y la DOM autoriza transferir los lotes. GENERADO, no es texto oficial.
+
+### Mencionado en
+- [[oguc-titulo-3-cap-4]] — Recepción de obras de urbanización, sus transferencias e inscripciones (arts. 3.4.1 a 3.4.7).
+- [[tema-subdivision-loteo-urbanizacion]] — Entrada para dividir predios y urbanizar: subdivisión, loteo con urbanización, divisiones afectas, copropiedad en predio afecto, urbanizaciones voluntarias (D.S. 5/2025), cesiones obligatorias y voluntarias del art. 70 LGUC, urbanizador, garantías, recepción de urbanización y subdivisión rural. GENERADO.
+<!-- generado:fin -->

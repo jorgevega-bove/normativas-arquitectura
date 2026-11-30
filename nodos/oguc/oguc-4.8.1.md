@@ -21,3 +21,12 @@ relaciones:
 **Artículo 4.8.1.** Los establecimientos deportivos y recreativos deberán cumplir, en cuanto les sean aplicables, las condiciones generales de diseño, seguridad y habitabilidad de esta Ordenanza.
 
 Cuando estos establecimientos consideren graderías para espectadores, incluirán en ellas espacios libres horizontales de 1,20 m de largo por 0,90 m de ancho reservados para personas con discapacidad, los que deberán considerar las medidas, requisitos y características señaladas en el artículo 4.7.3. de esta Ordenanza.
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Mencionado en
+- [[oguc-titulo-4-cap-8]] — Establecimientos deportivos y recreativos (arts. 4.8.1 a 4.8.5).
+- [[tema-accesibilidad-universal]] — Entrada para accesibilidad universal: art. 4.1.7 OGUC (ruta accesible, rampas, puertas, ascensores, baño accesible), espacio público (2.2.8), Ley 20.422 y plazos para edificios existentes. GENERADO.
+- [[tema-escaleras-rampas-evacuacion]] — Entrada para vías de evacuación (Cap. 4.2 OGUC): número y ancho de escaleras, huella y contrahuella, distancias máximas, pasillos, rampas, puertas de escape, barandas y reglas por destino. GENERADO.
+<!-- generado:fin -->

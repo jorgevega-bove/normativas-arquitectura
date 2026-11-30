@@ -41,4 +41,18 @@ De la ejecución de obras de urbanización, edificación e instalaciones complem
 - [[lguc-titulo-3-cap-2-parrafo-8]] Párrafo 8º. De la seguridad, conservación y reparación de edificios
 
 <!-- generado:inicio -->
+## Referenciado por
+
+### Contiene
+- [[lguc-titulo-3-cap-2-parrafo-1]] — Permisos: artículos 116 a 120, incluidos los 116 bis A a I, 118 bis, ter y quáter, y 119 bis.
+- [[lguc-titulo-3-cap-2-parrafo-2]] — Autorizaciones especiales para edificación: artículos 121 a 125.
+- [[lguc-titulo-3-cap-2-parrafo-3]] — Derechos municipales y garantías: artículos 126 a 133.
+- [[lguc-titulo-3-cap-2-parrafo-4]] — Obligaciones del urbanizador: artículos 134 a 141, incluido el 138 bis.
+- [[lguc-titulo-3-cap-2-parrafo-5]] — Inspecciones y recepciones de obras: artículos 142 a 145 bis (incluidos 144 bis y 145 bis).
+- [[lguc-titulo-3-cap-2-parrafo-6]] — Paralización de obras: artículos 146 y 147.
+- [[lguc-titulo-3-cap-2-parrafo-7]] — Demoliciones: artículos 148 a 157.
+- [[lguc-titulo-3-cap-2-parrafo-8]] — Seguridad, conservación y reparación de edificios: artículos 158 a 161 bis (incluidos 159 bis y 161 bis).
+
+### Mencionado en
+- [[lguc-titulo-3]] — Construcción en la LGUC: normas de diseño y ejecución de obras de urbanización, edificación e instalaciones complementarias.
 <!-- generado:fin -->

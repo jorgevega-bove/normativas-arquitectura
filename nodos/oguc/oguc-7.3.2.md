@@ -22,3 +22,13 @@ relaciones:
 **Artículo 7.3.2.** Las recepciones o las declaraciones juradas de término de ejecución, a las que se refiere este Capítulo, no requerirán autorizaciones o pronunciamientos de otros organismos del Estado, salvo que se trate de modificaciones de cauces a los que se refiere el artículo 116 bis D) de la Ley General de Urbanismo y Construcciones.
 
 *[Corregido el 2026-11-30: "este Capítulo", como dice el número 16 del D.S. 10 – D.O. 23.02.2026 (CVE 2768519) y LeyChile; la versión MINVU de marzo de 2026 decía "esta Capítulo".]*
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Citado por
+- [[oguc-7.4.1]] — La Seremi Minvu puede otorgar permisos y recepciones de zona de catástrofe si la DOM no responde en plazo, hace observaciones improcedentes o la obra está a más de 30 km de la DOM; pide informe a la DOM, que responde en 5 días hábiles.
+
+### Mencionado en
+- [[oguc-titulo-7-cap-3]] — Recepciones de obras en zonas decretadas afectadas por catástrofe (arts. 7.3.1 a 7.3.4).
+<!-- generado:fin -->

@@ -19,3 +19,11 @@ relaciones:
 ## Texto literal
 
 **Artículo 4.11.3.** Los edificios de estacionamiento podrán consultar recintos destinados a otros usos, asegurando la independencia de las distintas actividades.
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Mencionado en
+- [[oguc-titulo-4-cap-11]] — Edificios de estacionamiento, centros de reparación automotor y estaciones de servicio automotor (arts. 4.11.1 a 4.11.9).
+- [[tema-estacionamientos]] — Entrada para estacionamientos: dotación del plan regulador, rebajas, otro predio, medidas 2,5 x 5 m, cuota para discapacidad, bicicletas, accesos y rampas, edificios de estacionamiento. GENERADO.
+<!-- generado:fin -->

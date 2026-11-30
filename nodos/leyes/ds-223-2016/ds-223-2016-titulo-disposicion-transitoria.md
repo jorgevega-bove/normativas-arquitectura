@@ -22,4 +22,11 @@ DISPOSICIÓN TRANSITORIA
 - [[ds-223-2016-transitorio-1]] Artículo 1° transitorio
 
 <!-- generado:inicio -->
+## Referenciado por
+
+### Contiene
+- [[ds-223-2016-transitorio-1]] — Las solicitudes en trámite se adecuan al reglamento; las zonas típicas ya declaradas deben tener lineamientos de intervención aprobados en dos años desde su publicación.
+
+### Mencionado en
+- [[ds-223-2016-articulo-unico]] — Aprueba el Reglamento de Zonas Típicas o Pintorescas de la ley 17.288, ordenado en cuatro títulos (generales, declaratoria, normas de intervención e intervenciones) y una disposición transitoria.
 <!-- generado:fin -->

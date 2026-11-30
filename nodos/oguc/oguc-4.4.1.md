@@ -28,3 +28,15 @@ Los establecimientos de salud, sean éstos hospitales, clínicas, consultorios, 
 Asimismo, cuando dichos establecimientos de salud cuenten con secciones destinadas al hospedaje de pacientes en hospitales y clínicas, deberán contemplar este tipo de recinto por cada 50 pacientes.
 
 En todos estos casos, los servicios higiénicos a los que se refieren los incisos anteriores, deberán instalarse en las áreas destinadas a atención de público. Cuando no sea posible, se conectarán con dicha área a través de la ruta accesible.
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Citado por
+- [[oguc-4.4.3]] — Hospedaje de enfermos: 8 m2 por enfermo en sala común y 12 m2 en pieza individual, orientación NE-SW, 2 horas de sol, un baño por cada 5 enfermos, calefacción a 16 °C, sala mortuoria, aislamiento infeccioso y accesos separados.
+
+### Mencionado en
+- [[oguc-titulo-4-cap-4]] — Edificios de asistencia hospitalaria: consultorios y policlínicos, clínicas y casas de salud, sanatorios y hospitales (arts. 4.4.1 a 4.4.4).
+- [[tema-accesibilidad-universal]] — Entrada para accesibilidad universal: art. 4.1.7 OGUC (ruta accesible, rampas, puertas, ascensores, baño accesible), espacio público (2.2.8), Ley 20.422 y plazos para edificios existentes. GENERADO.
+- [[tema-instalaciones-servicios-higienicos]] — Entrada para instalaciones domiciliarias y su acreditación en la recepción (5.9.x OGUC), aguas grises, ascensores, telecomunicaciones y dotación de servicios higiénicos por destino. GENERADO.
+<!-- generado:fin -->

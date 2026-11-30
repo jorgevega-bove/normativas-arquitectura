@@ -23,4 +23,8 @@ a) Información relativa a áreas verdes consolidadas, sitios eriazos, cobertura
 b) Un diseño de la red de áreas verdes más eficaz (arborización de especies con hoja perenne, entre otras) para la obtención de los objetivos ambientales (ventilación, descontaminación) y sociales (recreación, esparcimiento) esperados.
 
 <!-- generado:inicio -->
+## Referenciado por
+
+### Mencionado en
+- [[ppda-concepcion-cap-9]] — Generación de áreas verdes y ciclovías (artículos 88 a 92): arborización urbana, índice de áreas verdes por habitante, exigencias a proyectos inmobiliarios, estudios y 50 km de ciclovías.
 <!-- generado:fin -->

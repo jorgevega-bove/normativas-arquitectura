@@ -57,3 +57,17 @@ A la solicitud de autorización de cualquiera de los proyectos tipo a los que re
 Cuando se solicite el permiso de edificación de un proyecto tipo ante la respectiva Dirección de Obras Municipales, deberán presentarse los antecedentes requeridos por los artículos 5.1.6. y 7.2.3. de esta Ordenanza, según corresponda, pudiendo reemplazar solo los documentos equivalentes a los singularizados en el inciso anterior. Para estos casos, la solicitud de permiso será suscrita por el propietario y el constructor.
 
 Para estos efectos, se entenderá por proyectos tipo, conforme a lo dispuesto en el decreto ley N° 1.305, aquellos aprobados por los Servicios de Vivienda y Urbanización o las Municipalidades, junto con sus especificaciones técnicas, conforme a los requisitos establecidos en esta Ordenanza, los cuales una vez aprobados podrán ser construidos sin necesidad de contar con proyectos específicos de acuerdo con lo previsto en este artículo. En el caso de viviendas industrializadas, estas corresponden a una especie de proyecto tipo, y están compuestos por elementos prefabricados de forma estandarizada y modularizada, bajo una secuencia de fabricación en serie.
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Citado por
+- [[oguc-5.1.6]] — Documentos para el permiso de obra nueva: solicitud, CIP, planos, cuadro de superficies, cálculo estructural, especificaciones, topografía e informes de revisores; regla simplificada para proyectos menores.
+- [[oguc-7.2.3]] — Permisos simplificados en zonas de catástrofe para reconstruir viviendas o edificaciones dañadas, edificar nuevas dentro de un plan y reponer (aumento máx. 20%); solo normas urbanísticas básicas; declaración jurada de inicio si no hay restricciones.
+
+### Es fundamento de
+- [[form-2.1.2.2.1]] — Formulario para modificar, por nueva declaración jurada, una obra nueva habilitada por DJ de inicio (vivienda rural DS 10 en sitio del residente u obras rurales de apoyo hasta 100 m²) antes de la DJ de término (art. 1.6.8 OGUC). GENERADO, no es texto oficial.
+
+### Mencionado en
+- [[oguc-titulo-5-cap-1]] — Capítulo sobre permisos de edificación y trámites (arts. 5.1.1 a 5.1.28): obras exentas, obra menor, anteproyecto, permiso de obra nueva, cálculo estructural, derechos, modificaciones, paralización y proyectos tipo.
+<!-- generado:fin -->

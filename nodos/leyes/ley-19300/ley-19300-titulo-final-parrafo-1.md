@@ -25,4 +25,12 @@ Naturaleza y Funciones
 - [[ley-19300-70]] Artículo 70
 
 <!-- generado:inicio -->
+## Referenciado por
+
+### Contiene
+- [[ley-19300-69]] — Crea el Ministerio del Medio Ambiente, Secretaría de Estado que colabora con el Presidente en políticas, planes y programas ambientales y en la conservación de la biodiversidad y los recursos naturales renovables e hídricos.
+- [[ley-19300-70]] — Enumera las funciones del Ministerio del Medio Ambiente: políticas ambientales, normas de calidad y emisión, planes de descontaminación, cambio climático, residuos, áreas protegidas, informes del estado del ambiente, RETC y certificaciones.
+
+### Mencionado en
+- [[ley-19300-titulo-final]] — Título final sobre el Ministerio del Medio Ambiente: naturaleza y funciones, Consejo de Ministros, organización, consejos consultivos, personal y Servicio de Evaluación Ambiental.
 <!-- generado:fin -->

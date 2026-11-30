@@ -18,3 +18,13 @@ relaciones:
 ## Texto literal
 
 **Artículo 1.2.3.** El propietario primer vendedor de una construcción será responsable por todos los daños y perjuicios que provengan de fallas o defectos en ella producidos como consecuencia de su diseño y/o de su construcción, sea durante su ejecución o después de terminada, sin perjuicio de su derecho a repetir en contra de quienes él estime responsables.
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Es fundamento de
+- [[actor-propietario]] — Dueño del predio: solicita el permiso, firma la solicitud y los planos, declara el dominio, paga derechos, informa cambios de profesionales y pide la recepción. GENERADO, no es texto oficial.
+
+### Mencionado en
+- [[oguc-titulo-1-cap-2]] — Responsabilidades de los distintos actores de la construcción (arts. 1.2.1 a 1.2.17): propietario, arquitecto, constructor, revisores, DOM y otros profesionales.
+<!-- generado:fin -->

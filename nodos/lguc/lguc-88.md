@@ -34,4 +34,8 @@ b) El Plan Maestro de Regeneración podrá contemplar la modificación de las no
 Para que el Plan Maestro de Regeneración produzca cualquiera de los efectos señalados en las letras precedentes se requiere que sea publicado en el Diario Oficial, previa aprobación del concejo municipal, y que sea promulgado mediante decreto alcaldicio. En el decreto respectivo podrán contemplarse las materias señaladas en el artículo 74, en lo que sea procedente.
 
 <!-- generado:inicio -->
+## Referenciado por
+
+### Mencionado en
+- [[lguc-titulo-2-cap-8]] — Regeneración de barrios o conjuntos habitacionales de vivienda de interés público altamente segregados o deteriorados: artículos 87 a 91.
 <!-- generado:fin -->

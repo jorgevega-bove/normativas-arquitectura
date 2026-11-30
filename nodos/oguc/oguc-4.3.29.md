@@ -25,3 +25,11 @@ relaciones:
 Los inspectores de la Dirección de Obras Municipales podrán ser acompañados por miembros designados por la Superintendencia del Cuerpo de Bomberos, debidamente acreditados. Será deber del propietario mantener el edificio o local accesible y expuesto a los propósitos de la inspección.
 
 El entorpecimiento de la labor de inspección periódica, el entrabamiento al libre acceso de los citados funcionarios y la constatación de infracciones a las normas contenidas en el presente Título que impliquen un riesgo no cubierto, será motivo suficiente para aplicar lo prescrito en el artículo 1.3.1. de la presente Ordenanza.
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Mencionado en
+- [[oguc-titulo-4-cap-3]] — Seguridad contra incendio: resistencia al fuego, clasificación de edificios, compartimentación, extintores, redes, detección y alarma (arts. 4.3.1 a 4.3.29).
+- [[tema-seguridad-incendio]] — Entrada para seguridad contra incendio (Cap. 4.3 OGUC): tipos a–d y resistencia F, muros cortafuego, zona vertical de seguridad, detección, alumbrado, redes, compartimentación y Bomberos. GENERADO.
+<!-- generado:fin -->

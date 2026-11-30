@@ -24,4 +24,11 @@ De los bienes de derecho exclusivo
 - [[ley-21442-25]] Artículo 25
 
 <!-- generado:inicio -->
+## Referenciado por
+
+### Contiene
+- [[ley-21442-25]] — Las unidades pueden hipotecarse o gravarse sin acuerdo de la asamblea, y la hipoteca incluye los derechos en bienes comunes. Permite hipotecar unidades en proyecto o construcción con plano provisional archivado en el conservador.
+
+### Mencionado en
+- [[ley-21442-titulo-5]] — Bienes de la copropiedad: bienes de derecho exclusivo, bienes comunes, su uso y el uso y goce exclusivo de bienes comunes.
 <!-- generado:fin -->

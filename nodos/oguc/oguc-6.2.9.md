@@ -114,3 +114,32 @@ Al momento de solicitarse los respectivos permisos, deberá acreditarse que el p
 A los proyectos referidos en este artículo que contemplen hasta 3 pisos de altura, no les será aplicable lo dispuesto en el artículo 5.1.25. de esta Ordenanza, no obstante, cuando se trate de proyectos sobre 3 pisos corresponderá la contratación de un Revisor de Proyecto de Cálculo Estructural, en los términos de dicho artículo.
 
 Del mismo modo, a los condominios de densificación predial que contemplen hasta cuatro unidades, no les será aplicable la obligación de urbanizar a que se refiere el numeral 2 del artículo 2.2.4. de la presente Ordenanza debiendo solo cumplir con la obligación de ceder aquellas áreas del predio que se encuentren afectas a utilidad pública por el respectivo Instrumento de Planificación Territorial, no obstante, la obligación de urbanizar referida precedentemente será plenamente aplicable a los condominios de densificación predial que contemplen sobre cuatro unidades.
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Citado por
+- [[oguc-2.6.17]] — Condominios tipo B deben dejar terreno común para vialidad, áreas verdes y equipamiento como un loteo; en tipos A y B se exige ruta accesible de 1,20 x 2,10 m y los pavimentos se reciben como obras complementarias.
+- [[oguc-7.2.3]] — Permisos simplificados en zonas de catástrofe para reconstruir viviendas o edificaciones dañadas, edificar nuevas dentro de un plan y reponer (aumento máx. 20%); solo normas urbanísticas básicas; declaración jurada de inicio si no hay restricciones.
+
+### Interpretado por
+- [[ddu-553]] — Sobre condominios de densificación predial de hasta 4 viviendas (art. 6.2.9 OGUC) en zonas de catástrofe: se ejecutan con declaración jurada de inicio de obras, no permiso de edificación. Modifica DDU 534.
+
+### Es fundamento de
+- [[form-1-1.5]] — Formulario (versión 2021) para pedir como obra menor el permiso de hasta 3 viviendas nuevas adicionales en un predio con vivienda económica (radicación, antiguo inciso 2° del art. 6.2.9). El art. 6.2.9 fue reemplazado en 2025 por los condominios de densificación predial; el formulario está desactualizado y el sitio MINVU enlaza otro archivo. GENERADO, no es texto oficial.
+- [[form-1-3.3]] — Formulario para modificar un permiso de 'proyecto de radicación' del inciso 2° del antiguo art. 6.2.9 OGUC (hasta 3 viviendas económicas adicionales en predio con vivienda económica u Operación Sitio). El art. 6.2.9 fue reemplazado en 2025 (condominios de densificación predial): formulario desactualizado. GENERADO, no es texto oficial.
+- [[form-1-5.4]] — Formulario para pedir la recepción definitiva de un 'proyecto de radicación' del inciso 2° del antiguo art. 6.2.9 OGUC (hasta 3 viviendas económicas adicionales). El art. 6.2.9 fue reemplazado en 2025 por los condominios de densificación predial: formulario desactualizado. GENERADO, no es texto oficial.
+- [[tramite-permiso-obra-menor]] — Cómo ampliar una edificación con recepción definitiva hasta 100 m², modificarla sin tocar la estructura o ampliar una vivienda social con el permiso simplificado del art. 5.1.4 OGUC: antecedentes, plazo de 15 días, derechos, casos que deben ir por declaración jurada y obras del art. 5.1.2 que no necesitan permiso. GENERADO, no es texto oficial.
+
+### Mencionado en
+- [[oguc-titulo-6-cap-2]] — Normas de urbanización aplicables a las viviendas económicas (arts. 6.2.1 a 6.2.9).
+- [[tema-accesibilidad-universal]] — Entrada para accesibilidad universal: art. 4.1.7 OGUC (ruta accesible, rampas, puertas, ascensores, baño accesible), espacio público (2.2.8), Ley 20.422 y plazos para edificios existentes. GENERADO.
+- [[tema-altura-edificacion]] — Entrada para la altura máxima: cómo se expresa y mide (metros, 3,50 m por piso), mansardas, elementos sobre la azotea, aumentos por conjunto armónico, límites por material y altura sin plan regulador. GENERADO.
+- [[tema-antejardin]] — Entrada para lo que se puede construir en el antejardín (caseta, pérgola, estacionamientos de visita), subterráneos y adosamientos bajo o en él, ochavos y cuerpos salientes (balcones, volados). GENERADO.
+- [[tema-catastrofe-reconstruccion]] — Entrada para construir, reparar o regularizar en zonas de catástrofe: art. 116 bis D LGUC y Título 7 OGUC (permisos, recepciones y declaraciones juradas simplificadas, rol de la SEREMI). GENERADO.
+- [[tema-constructibilidad-ocupacion-densidad]] — Entrada para coeficientes de constructibilidad y ocupación de suelo, densidad (hab/ha, 2,8 y 1,4 hab/vivienda), cómo se calcula la superficie edificada (100%/50%, subterráneos) y predios en dos zonas. GENERADO.
+- [[tema-copropiedad]] — Entrada para acoger un edificio o conjunto a copropiedad (Ley 21.442, D.S. 7/2025): certificado DOM, planos, exigencias urbanas, estacionamientos, cambio de destino y densificación predial. GENERADO.
+- [[tema-distanciamientos-adosamiento]] — Entrada para distanciamientos a deslindes (tabla del art. 2.6.3), adosamiento (40%, 3,5 m, 45°, muro F-60; art. 2.6.2), vanos hacia el vecino y distancias entre edificios de un mismo proyecto. GENERADO.
+- [[tema-estacionamientos]] — Entrada para estacionamientos: dotación del plan regulador, rebajas, otro predio, medidas 2,5 x 5 m, cuota para discapacidad, bicicletas, accesos y rampas, edificios de estacionamiento. GENERADO.
+- [[tema-vivienda-economica-dfl2]] — Entrada para viviendas económicas hasta 140 m² (DFL 2 y Título 6 OGUC): beneficios, conjuntos del art. 6.1.8, loteos DFL 2, vivienda social y progresiva, densificación e integradas. GENERADO.
+<!-- generado:fin -->

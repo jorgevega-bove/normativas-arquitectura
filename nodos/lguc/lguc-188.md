@@ -29,4 +29,11 @@ Subsistirán las disposiciones del cuerpo legal que se deroga, en la parte relat
 Deróganse, asimismo, los artículos 22º y 23º de la Ley Nº 17.235 y las disposiciones de otras leyes o cuerpos legales que fueren contrarias a las de la presente Ley General de Urbanismo y Construcciones.
 
 <!-- generado:inicio -->
+## Referenciado por
+
+### Citado por
+- [[ley-20958-1]] — Modifica la LGUC: planos de detalle (art. 28 ter) y Título V (arts. 168-186) con mitigaciones viales (informe IMIV, plazo de 60 días), aportes al espacio público en dinero u obras, planes de inversión y aportes reembolsables.
+
+### Mencionado en
+- [[lguc-titulo-final]] — Título final de la LGUC: artículos 187 a 191.
 <!-- generado:fin -->

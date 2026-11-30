@@ -21,3 +21,11 @@ relaciones:
 ## Texto literal
 
 “Ochavo”: chaflán que se aplica a un edificio o cierro situado en la esquina de vías de circulación vehicular o peatonal y que en los predios de esquinas rectangulares se constituye como servidumbre de vista.
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Mencionado en
+- [[tema-antejardin]] — Entrada para lo que se puede construir en el antejardín (caseta, pérgola, estacionamientos de visita), subterráneos y adosamientos bajo o en él, ochavos y cuerpos salientes (balcones, volados). GENERADO.
+- [[tema-cierros-obras-exteriores]] — Cierros, piscinas, pérgolas, quinchos, elementos en azotea, cuerpos salientes, ochavos, antenas y publicidad: si requieren permiso y qué normas cumplen. GENERADO, no es texto oficial.
+<!-- generado:fin -->

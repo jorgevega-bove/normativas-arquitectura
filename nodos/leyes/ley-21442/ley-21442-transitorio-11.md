@@ -25,4 +25,9 @@ Artículo 11.- Lo dispuesto en el inciso primero del artículo 70 no será exigi
 3. Cuenten con un anteproyecto aprobado por la Dirección de Obras Municipales respectiva o lo hayan ingresado para su aprobación o para el otorgamiento del permiso de edificación.
 
 <!-- generado:inicio -->
+## Referenciado por
+
+### Mencionado en
+- [[ley-21442-transitorios]] — Disposiciones transitorias (artículos 1° a 11): reglamento de condominios antiguos, administradores en ejercicio, programas de viviendas sociales, plan de emergencia, seguros, plazos de reglamentos, estacionamientos y registro.
+- [[tema-copropiedad]] — Entrada para acoger un edificio o conjunto a copropiedad (Ley 21.442, D.S. 7/2025): certificado DOM, planos, exigencias urbanas, estacionamientos, cambio de destino y densificación predial. GENERADO.
 <!-- generado:fin -->

@@ -45,4 +45,9 @@ En lo referido a la aplicación de este artículo, los funcionarios municipales 
 Los derechos municipales a que se refiere este artículo, serán los establecidos en el artículo 130 de la Ley General de Urbanismo y Construcciones, rebajados, a lo menos, en 50%.
 
 <!-- generado:inicio -->
+## Referenciado por
+
+### Mencionado en
+- [[lguc-transitorios]] — Artículos transitorios de la LGUC: 49 disposiciones del DFL 458 original y de leyes y decretos posteriores sobre regularizaciones, antenas, zonas de catástrofe, utilidad pública y aportes al espacio público.
+- [[tema-ley-del-mono-regularizaciones]] — Entrada para regularizar construcciones: Ley 20.898 (viviendas, microempresas y equipamiento social, plazo 31-12-2027), obras anteriores a 1959, recargo del art. 133 LGUC y leyes vencidas. GENERADO.
 <!-- generado:fin -->

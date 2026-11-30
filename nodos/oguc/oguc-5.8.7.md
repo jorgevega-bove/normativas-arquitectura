@@ -28,3 +28,11 @@ La Dirección de Obras Municipales podrá exigir la ejecución de obras provisio
 El cierro podrá retirarse una vez que el muro de fachada haya alcanzado la altura del primer piso y recolocarse al ejecutar el estuco de la muralla de la planta baja.
 
 La Dirección de Obras de la Municipalidad podrá exigir que el cierro sea cubierto con un techo protector resistente e inclinado hacia el interior cuando el edificio en construcción tenga más de dos pisos.
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Mencionado en
+- [[oguc-titulo-5-cap-8]] — Capítulo sobre faenas constructivas: cierros provisionales, andamios, excavaciones para subterráneos y demoliciones (arts. 5.8.1 a 5.8.12).
+- [[tema-cierros-obras-exteriores]] — Cierros, piscinas, pérgolas, quinchos, elementos en azotea, cuerpos salientes, ochavos, antenas y publicidad: si requieren permiso y qué normas cumplen. GENERADO, no es texto oficial.
+<!-- generado:fin -->

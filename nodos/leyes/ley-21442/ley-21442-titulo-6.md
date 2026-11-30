@@ -25,4 +25,12 @@ DE LAS OBLIGACIONES ECONÓMICAS
 - [[ley-21442-titulo-6-parrafo-2]] Párrafo 2° Fondo común de reserva
 
 <!-- generado:inicio -->
+## Referenciado por
+
+### Contiene
+- [[ley-21442-titulo-6-parrafo-1]] — Cobro de los gastos comunes (artículos 31 a 38).
+- [[ley-21442-titulo-6-parrafo-2]] — Fondo común de reserva (artículo 39).
+
+### Mencionado en
+- [[ley-21442-articulo-primero]] — Aprueba la ley sobre copropiedad inmobiliaria, en catorce títulos (régimen, derechos, reglamento, administración, bienes, gastos, seguridad, conflictos, constitución, exigencias urbanas y otros), título final y transitorias.
 <!-- generado:fin -->

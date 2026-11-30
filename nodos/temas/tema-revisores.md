@@ -87,3 +87,11 @@ No transcritas (materia según índice):
 - **Plazos:** [[oguc-1.4.10]] dice que con revisor el plazo es 15 días (corridos); [[lguc-118]] dice 15 días hábiles. Prima la ley.
 - **Formato tipo obligatorio:** desde la Ley 21.718, un informe que no siga el formato tipo es causal de rechazo del ingreso ([[lguc-116-bis]]); los formularios vigentes son los de las DDU 514 y 545.
 - **Edificio de uso público:** la obligatoriedad depende de esa calificación ([[def-oguc-edificio-de-uso-publico]]); en proyectos mixtos el revisor puede informar solo la parte de uso público ([[oguc-1.2.5]]).
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Mencionado en
+- [[tema-permisos-recepcion]] — Qué requiere permiso, tipos de permiso, CIP, anteproyecto, acta de observaciones, derechos, modificación de proyecto (5.1.17, 5.1.18, D.S. 68), caducidad y recepción definitiva. GENERADO, no es texto oficial.
+- [[tema-plazos-silencio-administrativo]] — Plazos de la DOM (25 días hábiles, art. 118 LGUC), silencio negativo, acta de observaciones, vigencias, reclamo ante la SEREMI y cómputo de días. GENERADO, no es texto oficial.
+<!-- generado:fin -->

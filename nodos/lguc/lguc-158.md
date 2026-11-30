@@ -23,4 +23,8 @@ relaciones:
 Del mismo modo, podrá la Dirección de Obras exigir fundadamente que sean reparados los edificios que presenten daños que comprometan su estabilidad, o bien que, por su vetustez o mal estado de conservación, hicieren desmerecer el aspecto general de la vía o espacio público que enfrentan, o implicaren riesgo de daño a terceros.
 
 <!-- generado:inicio -->
+## Referenciado por
+
+### Mencionado en
+- [[lguc-titulo-3-cap-2-parrafo-8]] — Seguridad, conservación y reparación de edificios: artículos 158 a 161 bis (incluidos 159 bis y 161 bis).
 <!-- generado:fin -->

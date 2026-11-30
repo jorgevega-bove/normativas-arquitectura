@@ -25,4 +25,9 @@ b. La quema en calefactores y cocinas de leña, de: carbón mineral, carbón veg
 La fiscalización de esta medida, corresponderá a la SEREMI Salud, conforme a sus atribuciones.
 
 <!-- generado:inicio -->
+## Referenciado por
+
+### Mencionado en
+- [[ppda-concepcion-cap-3-sec-2]] — Regula el uso y la calidad de los artefactos de calefacción (artículos 12 a 21).
+- [[tema-eficiencia-energetica]] — Entrada para acondicionamiento térmico (art. 4.1.10 OGUC, texto D.S. 15 vigente desde 28.11.2025): transmitancia por zona, condensación, infiltración; permiso, recepción y PPDA. GENERADO.
 <!-- generado:fin -->

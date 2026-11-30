@@ -37,3 +37,11 @@ El Plan Regulador Comunal o el Plan Seccional, podrá establecer mayores exigenc
 Con todo, las construcciones existentes en las propiedades abandonadas que no ofrezcan las debidas garantías de salubridad y seguridad, o que amenacen ruina, podrán ser demolidas en conformidad con el Título III Capítulo II Párrafo 7º de la Ley General de Urbanismo y Construcciones.
 
 En todo caso, el afectado por la declaración de abandono de su propiedad, si varían las circunstancias que la motivaron, siempre conservará el derecho para requerir a la respectiva Municipalidad, que ponga término a la referida declaración de abandono.
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Mencionado en
+- [[oguc-titulo-2-cap-5]] — Cierros, propiedades abandonadas, líneas de edificación, ochavos y antejardines (arts. 2.5.1 a 2.5.8).
+- [[tema-cierros-obras-exteriores]] — Cierros, piscinas, pérgolas, quinchos, elementos en azotea, cuerpos salientes, ochavos, antenas y publicidad: si requieren permiso y qué normas cumplen. GENERADO, no es texto oficial.
+<!-- generado:fin -->

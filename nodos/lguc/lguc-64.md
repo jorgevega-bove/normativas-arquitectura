@@ -21,4 +21,8 @@ relaciones:
 **Artículo 64º.-** En las áreas urbanas, los bienes nacionales de uso público que correspondan a terrenos de playa o riberas de mar, de humedales, de ríos y de lagos navegables, se usarán en concordancia con lo dispuesto en el Plan Regulador y su Ordenanza Local. Las concesiones que la Dirección del Litoral otorgare sobre ellos requerirán el informe previo favorable de la Dirección de Obras Municipales respectiva.
 
 <!-- generado:inicio -->
+## Referenciado por
+
+### Mencionado en
+- [[lguc-titulo-2-cap-4]] — Uso del suelo urbano: artículos 57 a 64 (incluidos 59 bis y 60 bis).
 <!-- generado:fin -->

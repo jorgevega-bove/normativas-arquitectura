@@ -64,3 +64,12 @@ f) Las calderas de calefacción, de provisión de agua caliente, carboneras, mot
 g) En locales cerrados deberá consultarse la aislación acústica necesaria conforme al D.S. N° 38, del Ministerio del Medio Ambiente, de 2011.
 
 h) En caso de contar con piscina, deberán contemplar dispositivos adecuados para su utilización por personas con discapacidad.
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Mencionado en
+- [[oguc-titulo-4-cap-8]] — Establecimientos deportivos y recreativos (arts. 4.8.1 a 4.8.5).
+- [[tema-accesibilidad-universal]] — Entrada para accesibilidad universal: art. 4.1.7 OGUC (ruta accesible, rampas, puertas, ascensores, baño accesible), espacio público (2.2.8), Ley 20.422 y plazos para edificios existentes. GENERADO.
+- [[tema-carga-ocupacion]] — Entrada para la carga de ocupación: tabla de m² por persona (art. 4.2.4 OGUC) y umbrales que gatillan exigencias de evacuación, incendio, plazos de la DOM, escalas de equipamiento y Bomberos. GENERADO.
+<!-- generado:fin -->

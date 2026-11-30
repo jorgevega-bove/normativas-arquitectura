@@ -21,3 +21,10 @@ relaciones:
 ## Texto literal
 
 "Aportes al Espacio Público: Cantidad equivalente al avalúo fiscal del porcentaje de terreno a ceder a la municipalidad respectiva que deba pagarse en dinero para reemplazar las cesiones que exige el artículo 70 de la Ley General de Urbanismo y Construcciones, o materializarse en la ejecución de estudios, proyectos, obras y medidas que tengan un valor equivalente al del aporte en dinero, en los términos establecidos en el artículo 179 de dicha ley.
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Mencionado en
+- [[tema-aportes-espacio-publico-imiv]] — Aporte al espacio público por densificación (densidad × 11 / 2.000, tope 44%, pago antes de la recepción), IMIV y planes de inversiones (Ley 20.958). GENERADO, no es texto oficial.
+<!-- generado:fin -->

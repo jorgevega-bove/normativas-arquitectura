@@ -19,4 +19,8 @@ modificaciones: ["Texto vigente desde 2010-01-26 según BCN"]
 Artículo 25 sexies.- Cuando una resolución de calificación ambiental sea modificada por una o más resoluciones, el Servicio de oficio o a petición del proponente, podrá establecer el texto refundido, coordinado y sistematizado de dicha resolución. En ejercicio de esta facultad, podrá introducirle los cambios de forma que sean indispensables, sin alterar, en caso alguno, su verdadero sentido y alcance.
 
 <!-- generado:inicio -->
+## Referenciado por
+
+### Mencionado en
+- [[ley-19300-titulo-2-parrafo-2]] — Párrafo sobre el SEIA: proyectos sometidos (art. 10 y 11), contenido de EIA y DIA, plazos de evaluación, RCA, recursos de reclamación, caducidad, silencio positivo y régimen especial.
 <!-- generado:fin -->

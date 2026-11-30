@@ -42,3 +42,10 @@ relaciones:
 10. Suelos de patios en que circulan vehículos, siempre que no actúen fuerzas concentradas extraordinarias 800kg/m2
 
 11. En las barandas de escaleras y balcones se considerará una fuerza horizontal de 50 kg por metro lineal dirigida hacia el exterior y aplicada a la altura del pasamanos. En los teatros y otras salas de reunión, edificios deportivos y tribunas, esta fuerza se tomará igual a 100 kg por metro lineal.
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Mencionado en
+- [[oguc-titulo-5-cap-4]] — Capítulo sobre solicitaciones de las construcciones: cargas y acciones que deben resistir (arts. 5.4.1 a 5.4.7).
+<!-- generado:fin -->

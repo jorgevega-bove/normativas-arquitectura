@@ -30,3 +30,11 @@ Las salas para enfermos tendrán una cabida máxima de 30 camas y deberán cumpl
 3. La superficie total mínima de ventanas en cada sala será equivalente a 1/5 de la superficie del piso y un 40% de esa superficie deberá abrir fácilmente en su parte superior.
 
 Los sanatorios y hospitales deberán estar totalmente separados de los edificios colindantes por muros cortafuego.
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Mencionado en
+- [[oguc-titulo-4-cap-4]] — Edificios de asistencia hospitalaria: consultorios y policlínicos, clínicas y casas de salud, sanatorios y hospitales (arts. 4.4.1 a 4.4.4).
+- [[tema-habitabilidad]] — Entrada para habitabilidad (Cap. 4.1 OGUC): locales habitables, altura mínima 2,30 m, ventanas, ductos, acústica, distancias entre edificios de un proyecto, mansarda y exigencias por destino. GENERADO.
+<!-- generado:fin -->

@@ -26,4 +26,12 @@ relaciones: {}
 - [[ppda-concepcion-cap-4-sec-6-2]] IV.6.2 Compensación de Emisiones
 
 <!-- generado:inicio -->
+## Referenciado por
+
+### Contiene
+- [[ppda-concepcion-cap-4-sec-6-1]] — Grandes establecimientos industriales (artículos 47 a 52): definición, caracterización, meta de reducción de MP, plan de reducción, equivalencias y seguimiento anual.
+- [[ppda-concepcion-cap-4-sec-6-2]] — Compensación de emisiones (artículos 53 a 58): obligación para proyectos del SEIA, programa de compensación, caso inmobiliario, publicación y fiscalización.
+
+### Mencionado en
+- [[ppda-concepcion-cap-4]] — Control de emisiones de fuentes estacionarias: material particulado, SO2, NOx, centrales termoeléctricas, disposiciones generales, grandes establecimientos con compensación de emisiones y grupos electrógenos.
 <!-- generado:fin -->

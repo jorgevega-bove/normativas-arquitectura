@@ -22,3 +22,15 @@ relaciones:
 **Artículo 2.6.19.** Los incrementos de altura y constructibilidad señalados en los artículos 2.6.5., 2.6.7. y 2.6.9. de esta Ordenanza, para los proyectos acogidos a Conjunto Armónico, podrán ser disminuidos hasta en un 25% por los planes reguladores comunales, siempre que estos se ubiquen en una zona de conservación histórica.
 
 *[Modificado por D.S. 68 – D.O. 02.10.2026, sustituye el artículo.]*
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Citado por
+- [[oguc-anexo-ds-103-2007]] — Transitorio del D.S. 103/2007: la facultad del art. 2.6.19 puede ejercerse hasta por dos años desde su publicación, con el procedimiento del art. 2.1.14 inciso segundo.
+
+### Mencionado en
+- [[oguc-titulo-2-cap-6]] — Agrupamiento de los edificios y su relación con el suelo: sistemas de agrupamiento, rasantes, distanciamientos, alturas, coeficientes, subdivisión, conjuntos armónicos y densidad (arts. 2.6.1 a 2.6.19).
+- [[tema-altura-edificacion]] — Entrada para la altura máxima: cómo se expresa y mide (metros, 3,50 m por piso), mansardas, elementos sobre la azotea, aumentos por conjunto armónico, límites por material y altura sin plan regulador. GENERADO.
+- [[tema-conjunto-armonico-fusion]] — Entrada para el conjunto armónico (condiciones de dimensión y localización, aumentos de constructibilidad y altura, proyectos en varios predios) y el +30% de constructibilidad por fusión (art. 63 LGUC). GENERADO.
+<!-- generado:fin -->

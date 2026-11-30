@@ -49,3 +49,36 @@ Tratándose de Condominios Tipo B, que consideren o no acoger simultáneamente e
 Las cesiones a que se refiere el inciso primero de este artículo serán también aplicables a los proyectos autorizados conforme al artículo 55 de la Ley General de Urbanismo y Construcciones que conlleven crecimiento urbano por densificación.
 
 Crecimiento urbano por densificación en sitios resultantes de condominios tipo B y en lotes resultantes de un loteo.
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Citado por
+- [[oguc-2.2.4-bis]] — Regula las urbanizaciones voluntarias desvinculadas de la división del suelo, en espacio público o dentro de un predio: requieren aprobación municipal previa y permiso DOM, con requisitos de trazado, conexión, garantía, cesión y plano con memoria.
+- [[oguc-2.2.5-bis-b]] — La obligación de ceder por densificación puede cumplirse con aporte en dinero equivalente al avalúo fiscal del terreno a ceder, o con estudios, proyectos, obras y medidas por igual valor (aportes reembolsables posibles).
+- [[oguc-2.2.5-bis-c]] — Tope de cesiones o aportes por densificación: 44% del terreno original o su avalúo fiscal, acumulativo por terreno; fija el criterio de mismo predio, ajuste por beneficios de constructibilidad y regla de conjunto armónico en varios predios.
+- [[oguc-2.2.5-bis-e]] — Permite cumplir la cesión por densificación combinando terreno con aportes en dinero, estudios, proyectos, obras o medidas, según el artículo 179 LGUC.
+- [[oguc-5.1.6]] — Documentos para el permiso de obra nueva: solicitud, CIP, planos, cuadro de superficies, cálculo estructural, especificaciones, topografía e informes de revisores; regla simplificada para proyectos menores.
+
+### Es fundamento de
+- [[form-1-1.1]] — Formulario con que propietario y arquitecto piden a la DOM el permiso de obra menor para ampliar hasta 100 m² (art. 5.1.4 N° 1 letra A); trae superficies, normas urbanísticas, cesión o aporte, lista de antecedentes y cálculo de derechos (1,5 %). GENERADO, no es texto oficial.
+- [[form-1-1.2]] — Formulario para pedir a la DOM el permiso de obra menor de obras interiores o de fachada que no alteran la estructura (art. 5.1.4 N° 1 letra B): descripción de obras, cesión o aporte, antecedentes y derechos de 1 % del presupuesto. GENERADO, no es texto oficial.
+- [[form-1-1.5]] — Formulario (versión 2021) para pedir como obra menor el permiso de hasta 3 viviendas nuevas adicionales en un predio con vivienda económica (radicación, antiguo inciso 2° del art. 6.2.9). El art. 6.2.9 fue reemplazado en 2025 por los condominios de densificación predial; el formulario está desactualizado y el sitio MINVU enlaza otro archivo. GENERADO, no es texto oficial.
+- [[form-2-1.2]] — Formulario con que el propietario (o promitente comprador) y el arquitecto piden a la DOM aprobar el anteproyecto de una ampliación mayor a 100 m²; compara superficies y normas del permiso anterior con la ampliación y estima la consignación de derechos. GENERADO, no es texto oficial.
+- [[form-2-1.3]] — Formulario con que el propietario (o promitente comprador) y el arquitecto piden a la DOM aprobar el anteproyecto de una alteración (supresión o adición en estructura o fachada, restauración, remodelación, rehabilitación). GENERADO, no es texto oficial.
+- [[form-2-1.4]] — Formulario con que el propietario (o promitente comprador) y el arquitecto piden a la DOM aprobar el anteproyecto de reconstrucción total o parcial de una edificación. GENERADO, no es texto oficial.
+- [[form-2-3.2]] — Formulario único nacional con que propietario y arquitecto piden a la DOM el permiso de una ampliación mayor a 100 m²; sigue los antecedentes del art. 5.1.6 OGUC y calcula derechos al 1,5 % con rebajas por unidades repetidas y revisor independiente. GENERADO, no es texto oficial.
+- [[form-2-3.3]] — Formulario único nacional para pedir a la DOM el permiso de alteración (art. 5.1.4 n.º 3 OGUC); anterior al D.S. 10, no advierte que fuera de zonas patrimoniales estas obras van hoy por declaración jurada; calcula derechos al 1,0 %. GENERADO, no es texto oficial.
+- [[form-2-3.4]] — Formulario único nacional para pedir a la DOM el permiso de reconstrucción total o parcial (art. 5.1.4 n.º 3 OGUC); anterior al D.S. 10, no advierte que fuera de zonas patrimoniales va hoy por declaración jurada; derechos al 1,0 % sobre Tabla de Costos Unitarios. GENERADO, no es texto oficial.
+- [[form-2-5.1]] — Formulario con que propietario y arquitecto piden a la DOM modificar un permiso de obra nueva antes de la recepción; sigue los 12 numerales del art. 5.1.17 OGUC y deja a la DOM la clasificación para derechos (0,75 %), sin consignación. GENERADO, no es texto oficial.
+- [[form-2-5.2]] — Formulario con que propietario y arquitecto piden a la DOM modificar un permiso de ampliación mayor a 100 m² antes de la recepción; sigue el art. 5.1.17 OGUC y deja a la DOM la clasificación para derechos, sin consignación. GENERADO, no es texto oficial.
+- [[form-2-5.3]] — Formulario con que propietario y arquitecto piden a la DOM modificar un permiso de alteración antes de la recepción; sigue el art. 5.1.17 OGUC y deja a la DOM la clasificación para derechos, sin consignación. GENERADO, no es texto oficial.
+- [[form-2-5.4]] — Formulario con que propietario y arquitecto piden a la DOM modificar un permiso de reconstrucción antes de la recepción; sigue el art. 5.1.17 OGUC y deja a la DOM la clasificación para derechos, sin consignación. GENERADO, no es texto oficial.
+- [[form-12.4]] — Solicitud única de permiso y recepción simultánea para viviendas de hasta 140 m² y 2.000 UF (art. 3° Ley 20.898); además de la declaración y los planos, trae el cuadro de normas urbanísticas eximidas y el cálculo de cesión o aporte al espacio público por densificación. GENERADO, no es texto oficial.
+- [[tramite-urbanizacion-voluntaria]] — Cómo ejecutar obras de urbanización por iniciativa propia sin dividir el suelo (D.S. 5/2025): en el espacio público existente (cualquier interesado, con garantía por el total de las obras) o al interior del propio predio (propietario, con cesión gratuita de lo urbanizado); casos permitidos del art. 2.2.4 Bis, autorización previa de la municipalidad, permiso de la DOM con los antecedentes del art. 3.1.6, recepción definitiva y sin certificado de urbanización garantizada. GENERADO, no es texto oficial.
+
+### Mencionado en
+- [[oguc-titulo-2-cap-2]] — Normas de urbanización, estándares de obras fuera del terreno propio, cesiones y aportes al espacio público (incluido su cumplimiento alternativo y pago en dinero) (arts. 2.2.1 a 2.2.10).
+- [[tema-aportes-espacio-publico-imiv]] — Aporte al espacio público por densificación (densidad × 11 / 2.000, tope 44%, pago antes de la recepción), IMIV y planes de inversiones (Ley 20.958). GENERADO, no es texto oficial.
+- [[tema-carga-ocupacion]] — Entrada para la carga de ocupación: tabla de m² por persona (art. 4.2.4 OGUC) y umbrales que gatillan exigencias de evacuación, incendio, plazos de la DOM, escalas de equipamiento y Bomberos. GENERADO.
+<!-- generado:fin -->

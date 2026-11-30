@@ -62,4 +62,20 @@ Cualquier procedimiento especial y/o simplificado de modificación de un plan re
 La subsanación de los errores de copia, de referencia, de cálculos numéricos y, en general, los puramente materiales o de hechos que aparezcan de manifiesto en el plan regulador, se regirá por lo dispuesto en el Párrafo 4° del Capítulo IV de la ley N° 19.880.
 
 <!-- generado:inicio -->
+## Referenciado por
+
+### Citado por
+- [[lguc-60]] — El plan regulador señala terrenos con riesgo (algunos no edificables ni subdivisibles) y franjas de restricción por infraestructura (aeropuertos, alta tensión, ductos) o actividades peligrosas; si se desafectan, rige la zona adyacente predominante.
+- [[lguc-184-bis]] — Las viviendas de interés público originadas en incentivos o condiciones se singularizan en permisos y recepciones; las pagadas solo con apoyo estatal solo se revenden a beneficiarios, y antes de la prohibición exigen autorización del Serviu.
+- [[oguc-1.4.1]] — Toda construcción, reconstrucción, reparación, alteración, ampliación o demolición, urbana o rural, requiere permiso de la DOM, que lo otorga si cumple IPT, LGUC y OGUC. Aprueba el uso o destino y singulariza viviendas de interés público.
+- [[oguc-2.1.13]] — Enmiendas simplificadas al PRC (art. 45 LGUC) aprobadas por el Concejo: altura y densidad +-20% (50% con incentivos), constructibilidad, ocupación y predial 30% (50%), antejardín hasta 100%, cierros, rasantes, estacionamientos; sin imagen objetivo.
+- [[oguc-2.1.13-bis]] — Enmiendas del PRC (art. 45 LGUC): cuota de vivienda de interés público como condición de la capacidad máxima, o incentivos en sectores definidos por cercanía a transporte (700 m), dos equipamientos (500 m) y área verde de 5.000 m2 (500 m).
+- [[oguc-5.1.4]] — Antecedentes y trámite para obra menor (15 días), ampliación de vivienda social, regularización anterior a 1959, alteración, reparación, reconstrucción, cambio de destino, demolición e instalaciones de residuos; algunas con declaración jurada.
+- [[oguc-5.1.5]] — Antecedentes para pedir a la DOM aprobar un anteproyecto de edificación: solicitud, CIP, planos, sombras, cuadro de superficies; en loteo con construcción simultánea suma los numerales 1, 2, 4 a 8 del 3.1.4. Revisor independiente voluntario.
+- [[oguc-5.1.6]] — Documentos para el permiso de obra nueva: solicitud, CIP, planos, cuadro de superficies, cálculo estructural, especificaciones, topografía e informes de revisores; regla simplificada para proyectos menores.
+- [[oguc-5.2.5]] — Recepción definitiva total o parcial: la pide el propietario; con revisor independiente la DOM revisa solo lo urbanístico (obligatorio en edificios de uso público); deben acompañarse los certificados del art. 5.2.6.
+- [[oguc-5.2.6]] — La recepción definitiva solo se pide con la obra terminada y la urbanización recibida; se acompañan el expediente completo y certificados de agua, electricidad, gas, ascensores, informe de control de calidad y otros.
+
+### Mencionado en
+- [[lguc-titulo-2-cap-2-parrafo-4]] — Planificación urbana comunal: artículos 41 a 51, incluidos 43 bis y 43 ter.
 <!-- generado:fin -->

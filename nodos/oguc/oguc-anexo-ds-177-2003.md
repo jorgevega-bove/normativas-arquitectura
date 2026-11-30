@@ -26,3 +26,10 @@ Artículo Transitorio. - Durante el plazo de seis meses, contado desde la fecha 
 Las Municipalidades que en el mismo plazo señalado en el inciso anterior adecuaren sus Planes Reguladores Comunales o Seccionales en lo referente a clases de equipamiento, a las normas del precepto de la Ordenanza General de Urbanismo y Construcciones citado en el inciso precedente, podrán utilizar al efecto el procedimiento establecido en el artículo 2.1.13. de dicha Ordenanza General.
 
 Vencido el plazo señalado en los incisos precedentes, las Municipalidades deberán aplicar las normas sobre clases de equipamiento contenidas en el artículo 2.1.33. de la Ordenanza General de Urbanismo y Construcciones, acorde a lo dispuesto en el inciso segundo del artículo 2.1.1. de la misma Ordenanza General.
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Mencionado en
+- [[oguc-anexo]] — Anexo de la OGUC con los artículos transitorios y las disposiciones de Contraloría de cada decreto modificatorio, desde el D.S. 89 de 1998 hasta el D.S. 29 de 2026.
+<!-- generado:fin -->

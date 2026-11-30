@@ -19,3 +19,14 @@ relaciones:
 ## Texto literal
 
 **Artículo 2.4.3.** Derogado.
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Citado por
+- [[ley-20958-transitorio-1]] — Los aportes al espacio público son exigibles 18 meses después de publicado el reglamento del art. 171 LGUC y las mitigaciones directas a los 30 meses; mientras tanto rigen los estudios de impacto sobre transporte urbano anteriores.
+- [[lguc-transitorio-44]] — Los aportes al espacio público exigibles 18 meses después del reglamento del artículo 171, y las mitigaciones directas 30 meses después; entre tanto se evalúan los EISTU e informes viales con las normas anteriores.
+
+### Mencionado en
+- [[oguc-titulo-2-cap-4]] — Estacionamientos, accesos y salidas vehiculares (arts. 2.4.1 a 2.4.6), incluidos los de bicicletas.
+<!-- generado:fin -->

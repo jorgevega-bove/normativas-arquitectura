@@ -30,3 +30,11 @@ relaciones:
 Los locales incluidos en el primer grupo en su totalidad y los del segundo grupo que se encuentren ubicados en barrios con alto nivel sonoro medio, de acuerdo con la clasificación que adopte la Dirección de Obras Municipales, deberán someterse a las exigencias establecidas en las Normas Oficiales sobre condiciones acústicas de los locales.
 
 Los edificios del cuarto grupo no podrán construirse en sectores habitacionales ni a distancias menores de 100 m de los edificios del grupo uno. Cumplirán, por lo demás, con las disposiciones de las Normas Oficiales en materia de aislamiento antisonórico de los locales que dichas normas especifiquen.
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Mencionado en
+- [[oguc-titulo-4-cap-1]] — Condiciones de habitabilidad: requisitos de diseño, accesibilidad, iluminación, ventilación y dimensiones de las edificaciones (arts. 4.1.1 a 4.1.17).
+- [[tema-habitabilidad]] — Entrada para habitabilidad (Cap. 4.1 OGUC): locales habitables, altura mínima 2,30 m, ventanas, ductos, acústica, distancias entre edificios de un proyecto, mansarda y exigencias por destino. GENERADO.
+<!-- generado:fin -->

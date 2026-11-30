@@ -102,3 +102,30 @@ DDU leídas del PDF: [[ddu-542]], [[ddu-431]]. Solo materia según índice: [[dd
 - El art. 5.1.4 N° 5 no fija plazo propio ni exige CIP; tampoco hay recepción de la demolición.
 - El formulario 5.8 ("obras preliminares y/o demolición") es anterior al D.S. 10 de 2025; su vigencia no está confirmada por una circular leída.
 - Los nodos de los formularios 5.8, 5.9 y 5.1.2.1.1 (grupo 5) corresponden a otro agente y pueden no existir aún.
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Precedido por
+- [[tramite-intervencion-monumento-nacional]] — Cómo obtener la autorización previa del CMN para obras en un monumento histórico (arts. 11-12 Ley 17.288) o en una zona típica (art. 30 y D.S. 223/2016): expediente técnico con carta, memoria, CIP, planimetría con demoliciones en amarillo y obra nueva en rojo, fotomontaje y especificaciones; vigencia de 3 años; luego el permiso de la DOM, que exige la autorización. Aclara que el art. 26 bis (intervenciones menores sin autorización) se refiere al patrimonio arqueológico y paleontológico. GENERADO, no es texto oficial.
+
+### Alternativa a
+- [[tramite-declaracion-jurada-inicio-obras]] — Procedimiento obligatorio, en vez del permiso, para las obras que la OGUC enumera (alteraciones, reparaciones, reconstrucciones y demoliciones fuera de áreas patrimoniales, ampliaciones de vivienda social, ciertas obras nuevas y obras menores, piscinas a ≤1,5 m del deslinde, edificaciones complementarias al área verde, edificación, ampliación, reconstrucción y reposición de viviendas en zonas de catástrofe): formulario, antecedentes, 0,75 % de derechos, archivo sin revisión previa y vigencia de 3 años. GENERADO, no es texto oficial.
+
+### Mencionado en
+- [[actor-dom]] — Unidad municipal que emite certificados de informaciones previas, aprueba anteproyectos, otorga permisos, recibe obras, archiva declaraciones juradas y fiscaliza. GENERADO, no es texto oficial.
+- [[doc-autorizacion-seremi-conservacion-historica]] — Autorización previa de la SEREMI MINVU para demoler o refaccionar edificios en inmuebles o zonas de conservación histórica fijados por el plan regulador (art. 60 bis LGUC); se presenta a la DOM con el permiso de alteración o demolición. GENERADO, no es texto oficial.
+- [[doc-certificado-desratizacion]] — Certificado del Servicio de Salud que debe adjuntarse antes de pagar los derechos de una demolición completa. GENERADO, no es texto oficial.
+- [[doc-cuadro-superficies]] — Cuadro con superficies parciales del proyecto y la carga de ocupación según destinos; base para normas urbanísticas, derechos y plazos. GENERADO, no es texto oficial.
+- [[doc-declaracion-dominio]] — Declaración jurada (o simple, según el artículo) en que el propietario afirma ser dueño del predio, con rol y datos de inscripción en el Conservador. GENERADO, no es texto oficial.
+- [[doc-informe-fundado-demolicion-ich]] — Informe de un arquitecto, previo a la solicitud de demolición de un inmueble de conservación histórica o en zona de conservación histórica, que fundamenta las razones de seguridad o fuerza mayor que la harían recomendable; con él la DOM resuelve si procede la demolición. GENERADO, no es texto oficial.
+- [[doc-informe-pareo-demolicion]] — Informe de profesional competente que se exige en la solicitud (o DJ) de demolición cuando la edificación está pareada con otra. GENERADO, no es texto oficial.
+- [[doc-planos-arquitectura]] — Planos numerados de ubicación, emplazamiento, plantas, cortes y elevaciones, cubiertas y cierro, a escala 1:50 (o 1:100 si la planta mide más de 50 m). GENERADO, no es texto oficial.
+- [[doc-presupuesto-obras]] — Presupuesto de las obras que se exige en obras menores, alteraciones, reparaciones, demoliciones, modificaciones con obras complementarias, obras auxiliares y declaraciones juradas; base del cálculo de derechos municipales. GENERADO, no es texto oficial.
+- [[form-5.1.2.0.1]] — Declaración jurada con que se ejecutan obras auxiliares (instalación de faenas, grúa, excavaciones) según el art. 5.1.3 OGUC, certificada por arquitecto y, si corresponde, calculista y constructor. GENERADO, no es texto oficial.
+- [[form-5.1.2.1.1]] — Declaración jurada de inicio de demolición, vía obligatoria cuando el inmueble no está en área ni categoría de protección patrimonial. GENERADO, no es texto oficial.
+- [[form-5.8]] — Solicitud al DOM de autorización de obras preliminares (faenas, grúa, excavaciones) y/o demolición, con antecedentes y derechos; formulario previo al D.S. 10. GENERADO, no es texto oficial.
+- [[form-5.9]] — Resolución de la DOM que otorga la autorización de obras preliminares y/o demolición, con partes, tipo de obra, superficie a demoler y pago de derechos. GENERADO, no es texto oficial.
+- [[tema-monumentos-zonas-tipicas]] — Entrada para obras en monumentos históricos y zonas típicas (Ley 17.288, D.S. 223/2016, Consejo de Monumentos) e inmuebles o zonas de conservación histórica (art. 60 bis LGUC). GENERADO.
+- [[tema-permisos-recepcion]] — Qué requiere permiso, tipos de permiso, CIP, anteproyecto, acta de observaciones, derechos, modificación de proyecto (5.1.17, 5.1.18, D.S. 68), caducidad y recepción definitiva. GENERADO, no es texto oficial.
+<!-- generado:fin -->

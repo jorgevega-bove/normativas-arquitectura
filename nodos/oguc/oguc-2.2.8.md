@@ -202,3 +202,23 @@ Tratándose de proyectos de repavimentación, reparación, remodelación o repos
 En los casos señalados en el inciso anterior, si por las características topográficas del terreno, por las dimensiones mínimas de las aceras existentes y/o porque estas se encuentran con obstáculos que no sea posible retirar, tales como árboles, postes de alumbrado público o de telecomunicaciones u otros elementos similares, y por ello no fuere factible dar cumplimiento a las disposiciones de este artículo, en el respectivo proyecto se deberán materializar otras soluciones permanentes que aseguren el desplazamiento de todas las personas. En estos casos, el ancho de la ruta accesible podrá ser rebajado a no menos de 0,90 m.
 
 Con todo, si las aceras existentes fuesen inferiores a 0,90 m de ancho y/o por la presencia de los obstáculos señalados en el inciso precedente no fuere factible dar cumplimiento a las disposiciones de este artículo, no será exigible al proyecto el cumplimiento de las disposiciones de este artículo referidas al ancho mínimo de la ruta accesible.
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Citado por
+- [[oguc-2.3.2]] — Clasifica las vías vehiculares (expresa, troncal, colectora, de servicio, local) con estándares mínimos: líneas oficiales 50/30/20/15/11 m, calzadas 21/14/14/7/7 m, aceras 4 a 2 m. Fija mínimos en obras de adecuación de vías existentes.
+- [[oguc-2.3.2-bis]] — Las ciclovías nuevas o adecuadas deben cumplir el DS 102/2019 del MTT y no pueden afectar la ruta accesible del artículo 2.2.8.
+- [[oguc-2.6.17]] — Condominios tipo B deben dejar terreno común para vialidad, áreas verdes y equipamiento como un loteo; en tipos A y B se exige ruta accesible de 1,20 x 2,10 m y los pavimentos se reciben como obras complementarias.
+- [[oguc-3.1.4]] — Antecedentes para aprobar anteproyectos de loteo ante la DOM: solicitud con declaración jurada, avalúo, CIP, planos (1:1.000; lotes, vías, cesiones, accesibilidad), cuadro de superficies y autorización municipal de cesiones voluntarias.
+- [[oguc-3.1.6]] — Antecedentes para el permiso de urbanización en copropiedad con predio afecto a utilidad pública y en urbanizaciones voluntarias: solicitud con declaración jurada, CIP, autorización municipal, planos, memoria y accesibilidad.
+- [[oguc-3.2.5]] — La pavimentación de vías y obras complementarias es de cargo del urbanizador (arts. 2.2.4 y 2.2.4 Bis); fija anchos mínimos de calzada y vereda por tipo de vía, pavimento definitivo (hormigón 0,12 m) y soluciones para veredas.
+- [[oguc-4.1.7]] — Edificios de uso público, de servicio a la comunidad y colectivos deben ser accesibles: ruta accesible (mín. 1,10 x 2,10 m), rampas (8% hasta 9 m), puertas de 0,90 m, mesones, baño preferencial, ascensores y baño en salas de más de 50 personas.
+- [[oguc-anexo-ds-30-2023]] — Transitorio del D.S. 30/2023: la exigencia de servicios higiénicos del numeral 10 del art. 2.2.8 rige 24 meses después de su publicación.
+
+### Mencionado en
+- [[oguc-titulo-2-cap-2]] — Normas de urbanización, estándares de obras fuera del terreno propio, cesiones y aportes al espacio público (incluido su cumplimiento alternativo y pago en dinero) (arts. 2.2.1 a 2.2.10).
+- [[tema-accesibilidad-universal]] — Entrada para accesibilidad universal: art. 4.1.7 OGUC (ruta accesible, rampas, puertas, ascensores, baño accesible), espacio público (2.2.8), Ley 20.422 y plazos para edificios existentes. GENERADO.
+- [[tema-instalaciones-servicios-higienicos]] — Entrada para instalaciones domiciliarias y su acreditación en la recepción (5.9.x OGUC), aguas grises, ascensores, telecomunicaciones y dotación de servicios higiénicos por destino. GENERADO.
+- [[tema-subdivision-loteo-urbanizacion]] — Entrada para dividir predios y urbanizar: subdivisión, loteo con urbanización, divisiones afectas, copropiedad en predio afecto, urbanizaciones voluntarias (D.S. 5/2025), cesiones obligatorias y voluntarias del art. 70 LGUC, urbanizador, garantías, recepción de urbanización y subdivisión rural. GENERADO.
+<!-- generado:fin -->

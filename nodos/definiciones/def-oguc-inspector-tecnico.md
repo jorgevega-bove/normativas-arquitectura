@@ -21,3 +21,15 @@ relaciones:
 ## Texto literal
 
 “Inspector técnico”: profesional competente, independiente del constructor, que fiscaliza que las obras se ejecuten conforme a las normas de construcción que le sean aplicables y al permiso de construcción aprobado. Se entenderá también como tal, la persona jurídica en cuyo objeto social esté comprendido el servicio de fiscalización de obras y que para estos efectos actúe a través de un profesional competente. Tratándose de construcciones que ejecuta el Estado, por cuenta propia o de terceros, podrá el inspector fiscal desempeñarse como inspector técnico.
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Es fundamento de
+- [[actor-inspector-tecnico-obra]] — Profesional independiente del constructor, inscrito en el registro MINVU, que supervisa que la obra se ejecute conforme a las normas técnicas, al permiso y a sus modificaciones; obligatorio en edificios de uso público; informa en la recepción definitiva. GENERADO, no es texto oficial.
+- [[doc-informe-ito]] — Informe del ITO, cuando la obra lo tuvo, que señala que se construyó conforme a las normas técnicas y al permiso con sus modificaciones; se acompaña a la recepción definitiva. El ITO es obligatorio en edificios de uso público. GENERADO, no es texto oficial.
+- [[tramite-recepcion-definitiva]] — Trámite final ante la DOM para que una obra con permiso pueda habitarse o usarse: cuándo pedirla (obra totalmente terminada o parte habilitable), informes del arquitecto, revisor independiente e ITO, legajo de certificados del art. 5.2.6 OGUC, plan de emergencia, plazos del art. 118 LGUC, 1 cuota CORVI, recepciones parciales, variaciones menores y régimen simplificado de obras menores. GENERADO, no es texto oficial.
+
+### Mencionado en
+- [[tema-revisores]] — Cuándo es obligatorio el revisor independiente o el de cálculo, qué revisan, efecto en plazos y derechos (-30%), responsabilidad e inspector técnico de obra. GENERADO, no es texto oficial.
+<!-- generado:fin -->

@@ -21,3 +21,10 @@ relaciones:
 ## Texto literal
 
 “Norma Técnica Oficial”: la elaborada por el Instituto Nacional de Normalización, aprobada por decreto supremo.
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Mencionado en
+- [[tema-eficiencia-energetica]] — Entrada para acondicionamiento térmico (art. 4.1.10 OGUC, texto D.S. 15 vigente desde 28.11.2025): transmitancia por zona, condensación, infiltración; permiso, recepción y PPDA. GENERADO.
+<!-- generado:fin -->

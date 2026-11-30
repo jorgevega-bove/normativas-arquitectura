@@ -95,3 +95,12 @@ Cuando el local escolar consulte una capacidad no superior a 60 alumnos, sumados
 Cuando el local escolar de nivel general básico atienda además a alumnos de Jardín Infantil, deberá contar con un recinto de servicios higiénicos independiente para el uso exclusivo de los alumnos del jardín, con las características consultadas en el presente artículo en el número 1. letra b), exceptuada la tineta.
 
 Los locales escolares de nivel general básico y los hogares estudiantiles ubicados en el sector rural, donde no exista red de agua potable podrán disponer como única fuente de la misma de un pilón proveniente de una noria o pozo sanitario u otro sistema aprobado por la autoridad sanitaria, sin que les sean exigibles los lavamanos y duchas señalados en el presente artículo en los números 2. y 3. Cuando en estas mismas edificaciones no se puedan instalar servicios higiénicos con arrastre de agua, deberán disponer de instalación de letrinas sanitarias en número necesario para proceder al reemplazo de los inodoros indicados en el presente artículo en los números 2. y 3., sin que les sea exigible un número de letrinas en reemplazo de los urinarios a que dichos puntos se refieren.
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Mencionado en
+- [[oguc-titulo-4-cap-5]] — Locales escolares y hogares estudiantiles (arts. 4.5.1 a 4.5.14).
+- [[tema-accesibilidad-universal]] — Entrada para accesibilidad universal: art. 4.1.7 OGUC (ruta accesible, rampas, puertas, ascensores, baño accesible), espacio público (2.2.8), Ley 20.422 y plazos para edificios existentes. GENERADO.
+- [[tema-instalaciones-servicios-higienicos]] — Entrada para instalaciones domiciliarias y su acreditación en la recepción (5.9.x OGUC), aguas grises, ascensores, telecomunicaciones y dotación de servicios higiénicos por destino. GENERADO.
+<!-- generado:fin -->

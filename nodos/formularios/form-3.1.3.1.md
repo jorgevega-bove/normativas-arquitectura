@@ -49,3 +49,13 @@ PDF oficial: <https://www.minvu.gob.cl/wp-content/uploads/2019/07/3.1.3.1-Solici
 ## Fundamento
 
 [[oguc-3.4.1]], [[oguc-3.4.1-bis]], [[oguc-3.4.3]], [[lguc-144]], [[lguc-143]], [[oguc-5.2.8]], [[ddu-548]].
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Formulario usado por
+- [[tramite-recepcion-obras-urbanizacion]] — Cómo pedir a la DOM la recepción total o parcial de las obras de urbanización de un loteo, división afecta, predio afecto en copropiedad o urbanización voluntaria: certificados de ejecución de pavimentación (SERVIU), sanitarios, eléctricos, gas, ornato y otros; plano definitivo; efectos: calles y áreas verdes pasan a bien nacional de uso público y al plan regulador, terrenos de equipamiento al municipio, y la DOM autoriza transferir los lotes. GENERADO, no es texto oficial.
+
+### Mencionado en
+- [[form-3.1.1.1]] — Formulario único nacional para pedir el permiso de loteo y de ejecución de obras de urbanización (art. 3.1.5 OGUC); trae profesionales (arquitecto, constructor, ITO, revisor), cesiones, proyectos de urbanización con sus responsables, cálculo de derechos (2 % del avalúo fiscal, menos 30 % con revisor independiente) y lista de antecedentes. GENERADO, no es texto oficial.
+<!-- generado:fin -->

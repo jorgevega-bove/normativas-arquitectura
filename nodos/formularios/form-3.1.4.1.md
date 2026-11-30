@@ -52,3 +52,14 @@ PDF oficial: <https://www.minvu.gob.cl/wp-content/uploads/2019/07/3.1.4.1.pdf> �
 ## Fundamento
 
 [[oguc-3.3.1]], [[lguc-129]], [[lguc-136]], [[oguc-3.4.3]], [[oguc-3.1.4]], [[oguc-5.2.8]], [[ddu-548]].
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Formulario usado por
+- [[tramite-garantia-obras-urbanizacion]] — Cómo garantizar ante la DOM las obras de urbanización pendientes de un loteo, división afecta o predio afecto en copropiedad (boleta bancaria, póliza o valores hipotecarios por el monto total) para vender lotes antes de terminarlas: la DOM fija plazo, emite certificado de urbanización garantizada y, en loteos con construcción simultánea, puede recibir las viviendas si pueden habilitarse independientemente; no procede en urbanizaciones voluntarias (D.S. 5/2025). GENERADO, no es texto oficial.
+
+### Mencionado en
+- [[form-3.1.1.1]] — Formulario único nacional para pedir el permiso de loteo y de ejecución de obras de urbanización (art. 3.1.5 OGUC); trae profesionales (arquitecto, constructor, ITO, revisor), cesiones, proyectos de urbanización con sus responsables, cálculo de derechos (2 % del avalúo fiscal, menos 30 % con revisor independiente) y lista de antecedentes. GENERADO, no es texto oficial.
+- [[form-3.1.3.1]] — Formulario único nacional para pedir la recepción definitiva total o parcial de las obras de urbanización de un loteo (art. 3.4.1 OGUC); trae lotes cuya transferencia se pide autorizar, superficies de cesión a recibir, informes de arquitecto, revisor e ITO y el cuadro de certificados de ejecución por servicio. GENERADO, no es texto oficial.
+<!-- generado:fin -->

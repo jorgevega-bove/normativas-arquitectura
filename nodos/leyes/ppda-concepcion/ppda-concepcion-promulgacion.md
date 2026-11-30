@@ -20,4 +20,8 @@ Anótese, tómese razón y publíquese.- MICHELLE BACHELET JERIA, Presidenta de 
 Lo que transcribo para Ud. para los fines que estime pertinentes.- Paulina Sandoval Valdés, Subsecretaria (S) del Medio Ambiente.
 
 <!-- generado:inicio -->
+## Referenciado por
+
+### Mencionado en
+- [[ppda-concepcion]] — Plan de Prevención y Descontaminación Atmosférica de Concepción Metropolitano: calefacción domiciliaria, fuentes estacionarias, quemas, transporte, episodios críticos, áreas verdes y ciclovías, fiscalización y vigencia.
 <!-- generado:fin -->

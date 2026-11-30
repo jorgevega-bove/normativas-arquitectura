@@ -63,3 +63,13 @@ PDF descrito (URL del sitio MINVU no enlazada desde la página de formularios): 
 ## Fundamento
 
 [[oguc-6.2.9]], [[ley-21442-79]], [[oguc-5.1.4]], [[oguc-5.1.6]], [[oguc-5.1.7]], [[oguc-5.1.25]], [[oguc-3.1.2]], [[oguc-1.2.1]], [[oguc-1.2.2]], [[oguc-1.4.3]], [[lguc-130]], [[lguc-116-bis]], [[lguc-126]], [[lguc-143]], [[lguc-70]], [[oguc-2.2.5-bis]], [[oguc-2.2.5-bis-c]], [[ddu-458]].
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Formulario usado por
+- [[tramite-permiso-obra-menor]] — Cómo ampliar una edificación con recepción definitiva hasta 100 m², modificarla sin tocar la estructura o ampliar una vivienda social con el permiso simplificado del art. 5.1.4 OGUC: antecedentes, plazo de 15 días, derechos, casos que deben ir por declaración jurada y obras del art. 5.1.2 que no necesitan permiso. GENERADO, no es texto oficial.
+
+### Mencionado en
+- [[form-1-1.4]] — Formulario para pedir a la DOM el certificado de regularización de una edificación (o ampliación) de cualquier destino construida antes del 31-07-1959 (art. 5.1.4 N° 2 letra B): prueba de data, informe de habitabilidad, seguridad, estabilidad e instalaciones, y derechos de 1,5 %. GENERADO, no es texto oficial.
+<!-- generado:fin -->

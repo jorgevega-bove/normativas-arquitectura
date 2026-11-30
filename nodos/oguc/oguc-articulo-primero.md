@@ -37,3 +37,10 @@ D.F.L. Nº 458, (V. y U.), de 1975, Ley General de Urbanismo y Construcciones; e
 D E C R E T O:
 
 ARTÍCULO PRIMERO. - Fijase el nuevo texto de la Ordenanza General de la Ley General de Urbanismo y Construcciones, que reemplaza totalmente la Ordenanza General de Construcciones y Urbanización, por la siguiente Ordenanza General de Urbanismo y Construcciones:
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Mencionado en
+- [[oguc]] — Raíz de la OGUC: resumen de modificaciones, artículos primero a tercero, Títulos 1 a 7 (disposiciones, planificación, urbanización, arquitectura, construcción, normas especiales y catástrofes), transitorios y anexo.
+<!-- generado:fin -->

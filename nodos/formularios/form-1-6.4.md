@@ -49,3 +49,10 @@ PDF oficial: <https://www.minvu.gob.cl/wp-content/uploads/2019/07/Formulario-1-6
 ## Fundamento
 
 [[oguc-5.1.1]], [[oguc-5.1.4]], [[oguc-1.2.1]], [[lguc-144]], [[lguc-166]], [[ddu-458]], [[ddu-520]].
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Mencionado en
+- [[tramite-regularizacion-edificacion-anterior-1959]] — Cómo regularizar ante la DOM un edificio de cualquier uso construido antes del 31-07-1959: permiso de obra menor simplificado que solo exige uso de suelo, riesgo, protección y utilidad pública del plan regulador, más normas técnicas de habitabilidad, seguridad, estabilidad e instalaciones; prueba de antigüedad; plazo de obra menor; derechos con rebaja del 50 % según la LGUC. Incluye otras vías de regularización vigentes. GENERADO, no es texto oficial.
+<!-- generado:fin -->

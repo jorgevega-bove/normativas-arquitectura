@@ -21,3 +21,10 @@ relaciones:
 ## Texto literal
 
 “Publicidad”: acción que se realiza a través de medios de difusión para promover la venta de inmuebles.
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Mencionado en
+- [[tema-cierros-obras-exteriores]] — Cierros, piscinas, pérgolas, quinchos, elementos en azotea, cuerpos salientes, ochavos, antenas y publicidad: si requieren permiso y qué normas cumplen. GENERADO, no es texto oficial.
+<!-- generado:fin -->

@@ -28,4 +28,19 @@ Estos documentos, junto con su memoria explicativa y el informe ambiental, deber
 . Con el objeto de facilitar el acceso a los textos y planos vigentes de los instrumentos de planificación territorial que hayan sido modificados, la autoridad facultada para promulgarlos podrá aprobar versiones actualizadas de los planos; deberá fijar el texto refundido, coordinado y sistematizado de las ordenanzas, y podrá introducirles los cambios de forma que sean indispensables, mediante decreto alcaldicio o resolución, según se trate de municipalidades o gobiernos regionales, respectivamente, siempre que con ello no se altere, en caso alguno, su verdadero sentido y alcance. Los actos administrativos que promulguen estas versiones actualizadas no se someterán al procedimiento de evaluación ambiental estratégica.
 
 <!-- generado:inicio -->
+## Referenciado por
+
+### Citado por
+- [[lguc-28-undecies]] — El Minvu mantiene un Portal Único con un observatorio de precios del suelo (datos del SII), un sistema sobre la elaboración de los IPT y otro sobre el estado de tramitación de permisos. Su incumplimiento es grave falta de probidad.
+- [[oguc-2.1.4]] — Los IPT y sus modificaciones rigen desde la publicación del acto promulgatorio y su ordenanza en el sitio web del organismo (salvo vigencia diferida), con aviso en prensa o radio y Diario Oficial; se archivan en CBR, Minvu y municipio.
+- [[oguc-2.1.6]] — Municipios, gobiernos regionales y servicios informan a la Seremi nueve hitos de elaboración y aprobación de planes reguladores (inicio, imagen objetivo, acuerdo, consulta, aprobación, promulgación, publicación), por lo general en 15 días.
+- [[oguc-2.1.9-bis]] — Enmiendas no sustantivas al plan intercomunal: densidades +-20%, áreas verdes bajo 5%, vialidad, usos productivos; municipios opinan en 30 días, exposición 30 días y observaciones 15 días; aprueba el Consejo Regional sin imagen objetivo.
+- [[oguc-2.1.11]] — Tramitación del PRC: imagen objetivo, anteproyecto con informe ambiental, participación (exposición 30 días), concejo en 60 días, informe Seremi en 60 días y aprobación del Gobierno Regional; promulga alcalde o gobernador. Rige para modificaciones.
+- [[oguc-2.1.13]] — Enmiendas simplificadas al PRC (art. 45 LGUC) aprobadas por el Concejo: altura y densidad +-20% (50% con incentivos), constructibilidad, ocupación y predial 30% (50%), antejardín hasta 100%, cierros, rasantes, estacionamientos; sin imagen objetivo.
+- [[oguc-2.1.15]] — Sin PRC vigente se pueden aprobar Planes Seccionales (con vivienda de interés público si son residenciales) y Planes Seccionales de Zona de Remodelación; fija contenido de memoria, ordenanza y planos, exentos de imagen objetivo.
+- [[oguc-6.1.12]] — Define como proyectos Serviu del art. 50 LGUC los dirigidos a la marginalidad habitacional, y su procedimiento para modificar planes reguladores: solicitud a la Seremi, consulta al municipio (30 días), decreto supremo del Minvu y Diario Oficial.
+- [[oguc-anexo-ds-57-2023]] — Transitorio D.S. 57/2023: las nuevas exigencias no rigen para planes iniciados antes de su publicación; regula el envío mensual de información de las DOM, y la actualización a 10 años de planes (2 años; 5 si es modificación integral).
+
+### Mencionado en
+- [[lguc-titulo-2-cap-2-parrafo-preliminar]] — Ámbitos de competencia y medidas de transparencia en la planificación urbana: artículos 28 a 28 undecies.
 <!-- generado:fin -->

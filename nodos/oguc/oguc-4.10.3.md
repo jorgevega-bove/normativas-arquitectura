@@ -22,3 +22,12 @@ relaciones:
 Para los efectos de este Capítulo, las ferias, mercados persas y similares, se considerarán centros comerciales abiertos.
 
 Los centros comerciales abiertos de dos o más pisos deberán cumplir, en los pisos diferentes al primero, con las disposiciones previstas para centros comerciales cerrados.
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Mencionado en
+- [[oguc-titulo-4-cap-10]] — Centros comerciales abiertos y cerrados y supermercados (arts. 4.10.1 a 4.10.14).
+- [[tema-carga-ocupacion]] — Entrada para la carga de ocupación: tabla de m² por persona (art. 4.2.4 OGUC) y umbrales que gatillan exigencias de evacuación, incendio, plazos de la DOM, escalas de equipamiento y Bomberos. GENERADO.
+- [[tema-escaleras-rampas-evacuacion]] — Entrada para vías de evacuación (Cap. 4.2 OGUC): número y ancho de escaleras, huella y contrahuella, distancias máximas, pasillos, rampas, puertas de escape, barandas y reglas por destino. GENERADO.
+<!-- generado:fin -->

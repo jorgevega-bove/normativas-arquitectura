@@ -18,3 +18,13 @@ relaciones:
 ## Texto literal
 
 **Artículo 1.3.1** Las infracciones a las normas contenidas en la presente Ordenanza, quedarán sujetas a las disposiciones y multas previstas en el Capítulo IV del Título I, de la Ley General de Urbanismo y Construcciones.
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Citado por
+- [[oguc-4.3.29]] — La DOM puede inspeccionar periódicamente edificios y locales de uso público ya recepcionados, con Bomberos, para verificar seguridad general e incendio; el entorpecimiento o infracciones con riesgo se sancionan según el art. 1.3.1.
+
+### Mencionado en
+- [[oguc-titulo-1-cap-3]] — Sanciones por infracción a la OGUC (arts. 1.3.1 y 1.3.2).
+<!-- generado:fin -->

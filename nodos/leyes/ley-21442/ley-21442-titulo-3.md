@@ -27,4 +27,14 @@ DEL REGLAMENTO DE COPROPIEDAD
 - [[ley-21442-titulo-3-parrafo-4]] Párrafo 4° De la aplicación supletoria del reglamento de la ley
 
 <!-- generado:inicio -->
+## Referenciado por
+
+### Contiene
+- [[ley-21442-titulo-3-parrafo-1]] — Objeto del reglamento de copropiedad (artículo 8°).
+- [[ley-21442-titulo-3-parrafo-2]] — Primer reglamento de copropiedad (artículo 9°).
+- [[ley-21442-titulo-3-parrafo-3]] — Acción de impugnación del reglamento de copropiedad (artículo 10).
+- [[ley-21442-titulo-3-parrafo-4]] — Aplicación supletoria del reglamento de la ley (artículo 11).
+
+### Mencionado en
+- [[ley-21442-articulo-primero]] — Aprueba la ley sobre copropiedad inmobiliaria, en catorce títulos (régimen, derechos, reglamento, administración, bienes, gastos, seguridad, conflictos, constitución, exigencias urbanas y otros), título final y transitorias.
 <!-- generado:fin -->

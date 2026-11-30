@@ -18,3 +18,10 @@ relaciones:
 ## Texto literal
 
 **Artículo 1.2.12.** La responsabilidad civil a que se refieren los artículos precedentes de este capítulo, tratándose de personas jurídicas que se hayan disuelto, se hará efectiva respecto de quienes eran sus representantes legales a la fecha de celebración del contrato.
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Mencionado en
+- [[oguc-titulo-1-cap-2]] — Responsabilidades de los distintos actores de la construcción (arts. 1.2.1 a 1.2.17): propietario, arquitecto, constructor, revisores, DOM y otros profesionales.
+<!-- generado:fin -->

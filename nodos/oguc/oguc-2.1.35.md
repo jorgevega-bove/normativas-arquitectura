@@ -19,3 +19,15 @@ relaciones:
 ## Texto literal
 
 **Artículo 2.1.35.** Las escalas o niveles de equipamiento se refieren a la magnitud o tamaño de las construcciones con tal destino, de acuerdo al número de personas contemplado según carga de ocupación y al tipo de vía existente que enfrentan. Para los efectos de lo dispuesto en el presente artículo, se entenderá como vía existente aquella vía materializada y conectada con otra vía existente cuyo ancho de calzada sea igual o superior.
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Citado por
+- [[oguc-anexo-ds-259-2004]] — Transitorio D.S. 259/2004: por un año, se aceptan denominaciones antiguas de escalas y clases de equipamiento, y cuerpos salientes sobre antejardín hasta 2 m (antejardín de 5 m o más) o 1,20 m (menor) si el plan no los regula.
+
+### Mencionado en
+- [[oguc-titulo-2-cap-1]] — Planificación urbana y sus instrumentos: planes intercomunales, comunales y seccionales, límite urbano, imagen objetivo, participación, clases de equipamiento, usos de suelo y normas urbanísticas (arts. 2.1.1 a 2.1.43).
+- [[tema-cambio-destino-usos-suelo]] — Tipos de uso de suelo, clases y escalas de equipamiento, actividades en una vivienda, usos congelados, patentes y autorización de cambio de destino. GENERADO, no es texto oficial.
+- [[tema-carga-ocupacion]] — Entrada para la carga de ocupación: tabla de m² por persona (art. 4.2.4 OGUC) y umbrales que gatillan exigencias de evacuación, incendio, plazos de la DOM, escalas de equipamiento y Bomberos. GENERADO.
+<!-- generado:fin -->

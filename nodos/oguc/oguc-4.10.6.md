@@ -18,3 +18,10 @@ relaciones:
 ## Texto literal
 
 **Artículo 4.10.6.** El ancho libre mínimo de cualquier vía de evacuación de un centro comercial cerrado será de 1,80 m. Cuando se trate de un pasillo con locales sólo a un costado, dicho ancho mínimo será de 2 m y cuándo tenga locales a ambos costados, será de 4 m.
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Mencionado en
+- [[oguc-titulo-4-cap-10]] — Centros comerciales abiertos y cerrados y supermercados (arts. 4.10.1 a 4.10.14).
+<!-- generado:fin -->

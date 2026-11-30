@@ -20,4 +20,12 @@ relaciones:
 **Artículo 58º.-** Igualmente, el otorgamiento de patentes municipales será concordante con dicho uso del suelo. Las patentes, no regidas por normas especiales diversas, requerirán el informe previo favorable de la Dirección de Obras Municipales. El otorgamiento de patentes que vulneren el uso del suelo establecido en la planificación urbana acarreará la caducidad automática de éstas, y será causal de destitución del funcionario o autoridad municipal que las hubiere otorgado.
 
 <!-- generado:inicio -->
+## Referenciado por
+
+### Citado por
+- [[oguc-2.1.24]] — Los IPT definen los usos de suelo de cada zona entre seis tipos: residencial, equipamiento, actividades productivas, infraestructura, espacio público y área verde. Salas cuna y jardines infantiles siempre admitidos; regula antenas y paneles solares.
+
+### Mencionado en
+- [[lguc-titulo-2-cap-4]] — Uso del suelo urbano: artículos 57 a 64 (incluidos 59 bis y 60 bis).
+- [[tema-cambio-destino-usos-suelo]] — Tipos de uso de suelo, clases y escalas de equipamiento, actividades en una vivienda, usos congelados, patentes y autorización de cambio de destino. GENERADO, no es texto oficial.
 <!-- generado:fin -->

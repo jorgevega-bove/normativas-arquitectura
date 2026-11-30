@@ -34,3 +34,11 @@ e) Línea de edificación del Plano Regulador Comunal.
 f) Acotaciones que permitan establecer el porcentaje de edificación fuera de línea.
 
 2. Además, se acompañará una memoria explicativa donde se expongan las consideraciones y conveniencias de esta iniciativa.
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Mencionado en
+- [[oguc-titulo-2-cap-5]] — Cierros, propiedades abandonadas, líneas de edificación, ochavos y antejardines (arts. 2.5.1 a 2.5.8).
+- [[tema-antejardin]] — Entrada para lo que se puede construir en el antejardín (caseta, pérgola, estacionamientos de visita), subterráneos y adosamientos bajo o en él, ochavos y cuerpos salientes (balcones, volados). GENERADO.
+<!-- generado:fin -->

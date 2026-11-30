@@ -25,4 +25,12 @@ Del Registro Nacional de la Discapacidad
 - [[ley-20422-56]] Artículo 56
 
 <!-- generado:inicio -->
+## Referenciado por
+
+### Contiene
+- [[ley-20422-55]] — El Registro Nacional de la Discapacidad, a cargo del Registro Civil, reúne antecedentes de personas con discapacidad y organismos del área; su estructura la fija un reglamento.
+- [[ley-20422-56]] — Funciones del Registro Nacional de la Discapacidad: inscribir personas con discapacidad certificada, prestadores de apoyo y personas jurídicas del área; otorgar credenciales y certificados; cancelar inscripciones.
+
+### Mencionado en
+- [[ley-20422]] — Ley de igualdad de oportunidades e inclusión social de personas con discapacidad. Contiene título preliminar, derecho a la igualdad, calificación, prevención, medidas de accesibilidad, registro, acciones especiales y Senadis.
 <!-- generado:fin -->

@@ -25,3 +25,10 @@ relaciones:
 2. Una sala de baño con tina o ducha y lavamanos por cada cuatro habitaciones o por cada cinco personas que pueda hospedar el establecimiento.
 
 3. Un inodoro independiente por cada 5 habitaciones, consultándose, en todo caso, uno en cada piso.
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Mencionado en
+- [[oguc-titulo-4-cap-9]] — Hoteles, residenciales, hogares y hospederías (arts. 4.9.1 a 4.9.14).
+<!-- generado:fin -->

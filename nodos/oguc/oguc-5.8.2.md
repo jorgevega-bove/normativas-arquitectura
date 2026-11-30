@@ -27,3 +27,11 @@ En el área urbana, las faenas exteriores de reparación, alteración o mantenci
 En los mismos términos del inciso anterior, deberán informarse a la Dirección de Obras Municipales correspondiente los trabajos exteriores visibles desde la vía pública, en zonas en que la ordenanza del Instrumento de Planificación Territorial contempla disposiciones relativas a las fachadas de los edificios.
 
 La información señalada en los incisos precedentes no requerirá aprobación o permiso por parte de la Dirección de Obras Municipales.
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Mencionado en
+- [[oguc-titulo-5-cap-8]] — Capítulo sobre faenas constructivas: cierros provisionales, andamios, excavaciones para subterráneos y demoliciones (arts. 5.8.1 a 5.8.12).
+- [[tema-cierros-obras-exteriores]] — Cierros, piscinas, pérgolas, quinchos, elementos en azotea, cuerpos salientes, ochavos, antenas y publicidad: si requieren permiso y qué normas cumplen. GENERADO, no es texto oficial.
+<!-- generado:fin -->

@@ -65,4 +65,8 @@ El incumplimiento de las normas contempladas en este artículo habilitará a la 
 En el caso que se declare un territorio saturado conforme al artículo 116 bis I de la Ley General de Urbanismo y Construcciones, el plazo de 90 días a que se refiere el inciso cuarto del presente artículo y el de doce meses establecido en el inciso quinto se contará desde la notificación de la correspondiente declaración.
 
 <!-- generado:inicio -->
+## Referenciado por
+
+### Mencionado en
+- [[lguc-transitorios]] — Artículos transitorios de la LGUC: 49 disposiciones del DFL 458 original y de leyes y decretos posteriores sobre regularizaciones, antenas, zonas de catástrofe, utilidad pública y aportes al espacio público.
 <!-- generado:fin -->

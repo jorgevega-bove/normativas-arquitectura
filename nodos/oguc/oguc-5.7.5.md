@@ -25,3 +25,10 @@ relaciones:
 La profundidad mínima de los cimientos de hormigón o de albañilería será de 0,60 m, debiendo penetrar éstos, a lo menos, 0,20 m en las capas no removidas del terreno, siempre que éste sea capaz de soportar las tasas previstas.
 
 Bajo responsabilidad del profesional competente autor del proyecto estructural se admitirán profundidades menores u otras soluciones técnicamente adecuadas, situación de la que deberá quedar constancia en el Libro de Obras, a falta de indicación al respecto en el citado proyecto.
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Mencionado en
+- [[oguc-titulo-5-cap-7]] — Capítulo sobre fundaciones (arts. 5.7.1 a 5.7.22).
+<!-- generado:fin -->

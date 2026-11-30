@@ -19,4 +19,8 @@ relaciones:
 **Artículo 92:** Durante la vigencia del presente decreto, la SEREMI de Vivienda y Urbanismo, en coordinación con los municipios de la zona sujeta al Plan, implementarán al menos 50 kilómetros de redes de ciclovías o de vialidad ciclo-inclusiva, con el objetivo de permitir la integración entre modos no motorizados y transporte público fomentando un cambio modal en la zona sujeta al Plan.
 
 <!-- generado:inicio -->
+## Referenciado por
+
+### Mencionado en
+- [[ppda-concepcion-cap-9]] — Generación de áreas verdes y ciclovías (artículos 88 a 92): arborización urbana, índice de áreas verdes por habitante, exigencias a proyectos inmobiliarios, estudios y 50 km de ciclovías.
 <!-- generado:fin -->

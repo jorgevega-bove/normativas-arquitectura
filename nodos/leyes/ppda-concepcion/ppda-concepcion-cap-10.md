@@ -26,4 +26,12 @@ relaciones: {}
 - [[ppda-concepcion-cap-10-sec-2]] X.2 Actualización del Plan de Prevención y Descontaminación Atmosférica
 
 <!-- generado:inicio -->
+## Referenciado por
+
+### Contiene
+- [[ppda-concepcion-cap-10-sec-1]] — Fiscalización y verificación del cumplimiento (artículos 93 a 98): rol de la SMA, informes de avance, indicadores de salud, supervisión del monitoreo y plataforma de información ciudadana.
+- [[ppda-concepcion-cap-10-sec-2]] — Actualización del Plan (artículos 99 y 100): revisión y actualización del decreto.
+
+### Mencionado en
+- [[ppda-concepcion]] — Plan de Prevención y Descontaminación Atmosférica de Concepción Metropolitano: calefacción domiciliaria, fuentes estacionarias, quemas, transporte, episodios críticos, áreas verdes y ciclovías, fiscalización y vigencia.
 <!-- generado:fin -->

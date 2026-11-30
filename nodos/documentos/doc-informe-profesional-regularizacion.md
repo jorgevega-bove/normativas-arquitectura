@@ -28,3 +28,17 @@ Informe técnico que certifica que la edificación cumple las normas que la ley 
 ## Fundamento
 
 [[ley-20898-2]], [[ley-20898-3]], [[ley-20898-6]], [[ley-20898-13]], [[lguc-17]], [[lguc-166]], [[oguc-5.1.4]], [[ddu-521]].
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Requerido por
+- [[tramite-regularizacion-edificacion-anterior-1959]] — Cómo regularizar ante la DOM un edificio de cualquier uso construido antes del 31-07-1959: permiso de obra menor simplificado que solo exige uso de suelo, riesgo, protección y utilidad pública del plan regulador, más normas técnicas de habitabilidad, seguridad, estabilidad e instalaciones; prueba de antigüedad; plazo de obra menor; derechos con rebaja del 50 % según la LGUC. Incluye otras vías de regularización vigentes. GENERADO, no es texto oficial.
+- [[tramite-regularizacion-microempresa-equipamiento-ley-20898]] — Cómo regularizar con la Ley 20.898 una edificación existente al 04-02-2016 destinada a microempresa inofensiva (hasta 250 m²) o equipamiento social (hasta 400 m²), aunque su uso no calce con el plan regulador: un solo certificado de la DOM vale como permiso y recepción; la DOM tiene 180 días hábiles; solicitudes hasta el 31-12-2027. GENERADO, no es texto oficial.
+- [[tramite-regularizacion-vivienda-ley-20898]] — Cómo regularizar con la Ley del Mono una vivienda existente al 04-02-2016 sin recepción definitiva: modalidad 1 (hasta 90 m² y avalúo 1.000 UF, con rebajas o exención de derechos) y modalidad 2 (hasta 140 m² y 2.000 UF); un solo certificado de la DOM vale como permiso y recepción; solicitudes hasta el 31-12-2027. GENERADO, no es texto oficial.
+
+### Mencionado en
+- [[form-12.1]] — Solicitud única de permiso y recepción definitiva simultánea para regularizar viviendas de hasta 90 m² y avalúo fiscal de hasta 1.000 UF por la Ley 20.898 (plazo hasta el 31-12-2027); trae declaración jurada, casillas de exención por edad o discapacidad, tabla de normas de habitabilidad, incendio y estabilidad, y lista de antecedentes. GENERADO, no es texto oficial.
+- [[form-12.4]] — Solicitud única de permiso y recepción simultánea para viviendas de hasta 140 m² y 2.000 UF (art. 3° Ley 20.898); además de la declaración y los planos, trae el cuadro de normas urbanísticas eximidas y el cálculo de cesión o aporte al espacio público por densificación. GENERADO, no es texto oficial.
+- [[form-12.6]] — Solicitud única de permiso y recepción simultánea para regularizar edificaciones de microempresas inofensivas (hasta 250 m²) o de equipamiento social (hasta 400 m²) por el Título II de la Ley 20.898; trae casillas de emplazamiento, normas de habitabilidad, incendio, seguridad y estabilidad, y lista de antecedentes. GENERADO, no es texto oficial.
+<!-- generado:fin -->

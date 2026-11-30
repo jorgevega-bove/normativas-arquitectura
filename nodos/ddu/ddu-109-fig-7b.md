@@ -33,3 +33,10 @@ Misma situación que la Figura 7a ("Profundidad 100 %", "Vía Pública", "EJE ES
 Con líneas discontinuas se dibuja el volumen virtual de la continua permitida en todo el fondo. Las rasantes nacen sobre ese plano virtual, a la altura máxima de la continua: "X°" en el eje del espacio público y cuatro marcas pequeñas, dos sobre el plano y dos en el fondo del predio.
 
 Qué ilustra: numeral 7. El nivel de aplicación es la altura máxima de la continua, use o no el proyecto toda la profundidad y la altura permitidas.
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Mencionado en
+- [[ddu-109]] — Instruye aplicar rasantes (art. 2.6.3 OGUC) desde el suelo natural en deslindes y al medio del espacio público; con edificación continua sobre el máximo, desde su altura; no aplican si el ancho supera 100 m.
+<!-- generado:fin -->

@@ -100,3 +100,10 @@ OFJ / MEB / MSB.
 
 - (No oficial) El numeral 4 fue reemplazado por la Circular DDU 498 (Ord. N° 214, de 02.05.2024); el texto original aparece tachado y el nuevo en rojo, transcrito como nota al margen.
 - (No oficial) La pág. 1 es un escaneo con capa OCR y recuadros nativos agregados (no una página nativa); su cotejo contra la capa se resolvió mirando la imagen.
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Mencionado en
+- [[tema-rasantes]] — Entrada para rasantes (80°, 70°, 60° por región), su punto y nivel de aplicación, el volumen teórico y la opción de superarlas por sombra proyectada (arts. 2.6.11 a 2.6.14 OGUC). GENERADO, no es texto oficial.
+<!-- generado:fin -->

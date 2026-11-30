@@ -20,3 +20,10 @@ relaciones:
 **Artículo 5.7.12.** Cuando el cimiento sea del tipo de pilares en terrenos sueltos, se dispondrán amarras horizontales de hormigón armado que aseguren la trabazón de aquéllos.
 
 Estas amarras vincularán todas las partes de la fundación en dos direcciones aproximadamente normales. Cada amarra de hormigón armado, será capaz de transmitir, por tracción y compresión, por lo menos el 10% de la carga vertical total soportada por el más solicitado de los apoyos vinculados.
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Mencionado en
+- [[oguc-titulo-5-cap-7]] — Capítulo sobre fundaciones (arts. 5.7.1 a 5.7.22).
+<!-- generado:fin -->

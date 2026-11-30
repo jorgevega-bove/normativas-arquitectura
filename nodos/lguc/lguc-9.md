@@ -24,4 +24,11 @@ a) Estudiar los antecedentes, dar los permisos de ejecución de obras, conocer d
 b) Dirigir las construcciones municipales que ejecute directamente el Municipio, y supervigilar estas construcciones cuando se contraten con terceros.
 
 <!-- generado:inicio -->
+## Referenciado por
+
+### Citado por
+- [[lguc-2-bis]] — Permite que la OGUC fije casos en que una técnica habilitante (p. ej. declaración o aviso) sustituya a permisos o autorizaciones de la ley, si basta para proteger su objeto, según la Ley Marco de Autorizaciones Sectoriales.
+
+### Mencionado en
+- [[lguc-titulo-1-cap-2]] — Funcionarios: artículos 8 a 15 de la LGUC.
 <!-- generado:fin -->

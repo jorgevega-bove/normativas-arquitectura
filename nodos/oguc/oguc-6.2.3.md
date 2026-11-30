@@ -19,3 +19,11 @@ relaciones:
 ## Texto literal
 
 **Artículo 6.2.3.** En las viviendas sociales la puerta de acceso de los edificios colectivos o de las viviendas unifamiliares no podrá distar más de 50 m del acceso a una vía de tránsito público o espacio público. Dicha distancia se medirá a través del recorrido peatonal entre ambos puntos.
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Mencionado en
+- [[oguc-titulo-6-cap-2]] — Normas de urbanización aplicables a las viviendas económicas (arts. 6.2.1 a 6.2.9).
+- [[tema-vivienda-economica-dfl2]] — Entrada para viviendas económicas hasta 140 m² (DFL 2 y Título 6 OGUC): beneficios, conjuntos del art. 6.1.8, loteos DFL 2, vivienda social y progresiva, densificación e integradas. GENERADO.
+<!-- generado:fin -->

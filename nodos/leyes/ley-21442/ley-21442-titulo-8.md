@@ -26,4 +26,13 @@ FÓRMULAS DE RESOLUCIÓN DE CONFLICTOS
 - [[ley-21442-titulo-8-parrafo-3]] Párrafo 3° De la resolución extrajudicial
 
 <!-- generado:inicio -->
+## Referenciado por
+
+### Contiene
+- [[ley-21442-titulo-8-parrafo-1]] — Resolución judicial de conflictos de copropiedad (artículos 44 y 45).
+- [[ley-21442-titulo-8-parrafo-2]] — Arbitraje en conflictos de copropiedad (artículo 46).
+- [[ley-21442-titulo-8-parrafo-3]] — Resolución extrajudicial de conflictos de copropiedad (artículo 47).
+
+### Mencionado en
+- [[ley-21442-articulo-primero]] — Aprueba la ley sobre copropiedad inmobiliaria, en catorce títulos (régimen, derechos, reglamento, administración, bienes, gastos, seguridad, conflictos, constitución, exigencias urbanas y otros), título final y transitorias.
 <!-- generado:fin -->

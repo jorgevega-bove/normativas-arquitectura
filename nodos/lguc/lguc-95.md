@@ -30,4 +30,8 @@ Los proyectos de equipamiento deberán cumplir con las normas generales aplicabl
 En caso de que los terrenos se encuentren emplazados en áreas de riesgo o en áreas de protección, identificadas como tales en el respectivo instrumento de planificación territorial, deberán incluirse en el diagnóstico todos los antecedentes relacionados con dicha condición, con el objeto de contar con la información necesaria para determinar las medidas de subsanación, mitigación o resguardo, referidas en el artículo siguiente.
 
 <!-- generado:inicio -->
+## Referenciado por
+
+### Mencionado en
+- [[lguc-titulo-2-cap-9]] — Habilitación normativa de terrenos para proyectos de vivienda de interés público u obras que promuevan el acceso equitativo a bienes públicos urbanos relevantes: artículos 92 a 99.
 <!-- generado:fin -->

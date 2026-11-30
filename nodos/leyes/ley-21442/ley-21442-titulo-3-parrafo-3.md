@@ -24,4 +24,11 @@ De la acción de impugnación del reglamento
 - [[ley-21442-10]] Artículo 10
 
 <!-- generado:inicio -->
+## Referenciado por
+
+### Contiene
+- [[ley-21442-10]] — Son nulas las disposiciones del reglamento de copropiedad contrarias a la ley o a las características del condominio; la nulidad es judicial, total o parcial, y el tribunal puede proponer enmiendas. Fija quién puede pedirla y el procedimiento.
+
+### Mencionado en
+- [[ley-21442-titulo-3]] — Reglamento de copropiedad: su objeto, el primer reglamento, la acción de impugnación y la aplicación supletoria del reglamento de la ley.
 <!-- generado:fin -->

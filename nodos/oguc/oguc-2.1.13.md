@@ -72,3 +72,22 @@ Las enmiendas que alteren los márgenes en cada condición de edificación podr�
 Las enmiendas reglamentadas en el presente artículo se sujetarán al procedimiento previsto en los numerales 1 al 6 del inciso segundo del artículo 43° de la Ley General de Urbanismo y Construcciones y en los incisos tercero a quinto del mismo artículo. Una vez aprobadas tales enmiendas por el Concejo, serán promulgadas por decreto alcaldicio.
 
 Las enmiendas estarán exentas de cumplir con lo dispuesto en el artículo 28° octies de la referida Ley General, debiendo en todo caso dar cumplimiento a lo dispuesto en el artículo 28 septies de dicha ley, referido al acceso a la información de los Instrumentos de Planificación Territorial.
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Citado por
+- [[ddu-esp-03-08]] — El beneficio de fusión predial del art. 63 LGUC (+30% de coeficiente de constructibilidad) no permite aumentar la densidad máxima fijada por el plan regulador; esta solo se aumenta por las vías que la circular indica.
+- [[oguc-2.1.9-bis]] — Enmiendas no sustantivas al plan intercomunal: densidades +-20%, áreas verdes bajo 5%, vialidad, usos productivos; municipios opinan en 30 días, exposición 30 días y observaciones 15 días; aprueba el Consejo Regional sin imagen objetivo.
+- [[oguc-2.1.13-ter]] — Cuando la actualización del PRC se hace por enmienda, la Seremi Minvu informa en 30 días sobre integración social; puede observar (20 días para subsanar) y el proyecto solo se promulga con su informe favorable.
+- [[oguc-anexo-ds-177-2003]] — Transitorio del D.S. 177/2003: por seis meses los municipios pueden aplicar las clases de equipamiento de sus planes aunque difieran del art. 2.1.33; luego rige ese artículo.
+
+### Mencionado en
+- [[oguc-titulo-2-cap-1]] — Planificación urbana y sus instrumentos: planes intercomunales, comunales y seccionales, límite urbano, imagen objetivo, participación, clases de equipamiento, usos de suelo y normas urbanísticas (arts. 2.1.1 a 2.1.43).
+- [[tema-altura-edificacion]] — Entrada para la altura máxima: cómo se expresa y mide (metros, 3,50 m por piso), mansardas, elementos sobre la azotea, aumentos por conjunto armónico, límites por material y altura sin plan regulador. GENERADO.
+- [[tema-antejardin]] — Entrada para lo que se puede construir en el antejardín (caseta, pérgola, estacionamientos de visita), subterráneos y adosamientos bajo o en él, ochavos y cuerpos salientes (balcones, volados). GENERADO.
+- [[tema-cierros-obras-exteriores]] — Cierros, piscinas, pérgolas, quinchos, elementos en azotea, cuerpos salientes, ochavos, antenas y publicidad: si requieren permiso y qué normas cumplen. GENERADO, no es texto oficial.
+- [[tema-constructibilidad-ocupacion-densidad]] — Entrada para coeficientes de constructibilidad y ocupación de suelo, densidad (hab/ha, 2,8 y 1,4 hab/vivienda), cómo se calcula la superficie edificada (100%/50%, subterráneos) y predios en dos zonas. GENERADO.
+- [[tema-distanciamientos-adosamiento]] — Entrada para distanciamientos a deslindes (tabla del art. 2.6.3), adosamiento (40%, 3,5 m, 45°, muro F-60; art. 2.6.2), vanos hacia el vecino y distancias entre edificios de un mismo proyecto. GENERADO.
+- [[tema-rasantes]] — Entrada para rasantes (80°, 70°, 60° por región), su punto y nivel de aplicación, el volumen teórico y la opción de superarlas por sombra proyectada (arts. 2.6.11 a 2.6.14 OGUC). GENERADO, no es texto oficial.
+<!-- generado:fin -->

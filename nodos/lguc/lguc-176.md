@@ -30,4 +30,13 @@ Las municipalidades podrán solicitar al gobierno regional la elaboración de es
 Para la ejecución de las obras incluidas en los planes comunales de inversiones en infraestructura de movilidad y espacio público podrán contemplarse recursos adicionales a los aportes a que se refiere el artículo 175, que provengan de otros órganos de la Administración del Estado.
 
 <!-- generado:inicio -->
+## Referenciado por
+
+### Citado por
+- [[ley-20958-1]] — Modifica la LGUC: planos de detalle (art. 28 ter) y Título V (arts. 168-186) con mitigaciones viales (informe IMIV, plazo de 60 días), aportes al espacio público en dinero u obras, planes de inversión y aportes reembolsables.
+- [[oguc-2.8.1]] — Cada municipio debe elaborar un plan comunal de inversiones en infraestructura de movilidad y espacio público (cartera priorizada y plano), aprobado por el Concejo, publicado en el Diario Oficial y actualizado al menos cada 10 años.
+
+### Mencionado en
+- [[lguc-titulo-5-cap-3]] — Aportes al espacio público: artículos 175 a 182.
+- [[tema-aportes-espacio-publico-imiv]] — Aporte al espacio público por densificación (densidad × 11 / 2.000, tope 44%, pago antes de la recepción), IMIV y planes de inversiones (Ley 20.958). GENERADO, no es texto oficial.
 <!-- generado:fin -->

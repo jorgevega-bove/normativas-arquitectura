@@ -22,4 +22,8 @@ relaciones:
 **Artículo 2°.-** El reglamento del Registro Nacional de personas naturales y jurídicas que presten servicios de instalación, mantención y certificación de ascensores, tanto verticales como inclinados o funiculares, montacargas y escaleras o rampas mecánicas, deberá ser dictado dentro del plazo de 180 días contado desde la publicación de esta ley.
 
 <!-- generado:inicio -->
+## Referenciado por
+
+### Mencionado en
+- [[lguc-transitorios]] — Artículos transitorios de la LGUC: 49 disposiciones del DFL 458 original y de leyes y decretos posteriores sobre regularizaciones, antenas, zonas de catástrofe, utilidad pública y aportes al espacio público.
 <!-- generado:fin -->

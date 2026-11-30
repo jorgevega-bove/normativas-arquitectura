@@ -36,3 +36,14 @@ El mismo procedimiento se utilizará para sus modificaciones y actualizaciones. 
 El plan intercomunal de inversiones en infraestructura de movilidad y espacio público, deberá actualizarse periódicamente en un plazo no mayor a diez años, y cada vez que se apruebe un nuevo instrumento de planificación intercomunal.
 
 Materialización de estudios, proyectos, obras y medidas consideradas o no en los Planes Comunales e Intercomunales de Inversiones en Infraestructura de Movilidad y Espacio Público
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Citado por
+- [[oguc-anexo-ds-14-2018]] — Transitorio del D.S. 14/2018: sus modificaciones rigen a 18 o 30 meses del reglamento del art. 171 LGUC (según numeral); los primeros planes de inversiones en movilidad requieren consulta pública de 30 días.
+
+### Mencionado en
+- [[oguc-titulo-2-cap-8]] — Planes comunales e intercomunales de inversiones en infraestructura de movilidad y espacio público (arts. 2.8.1 a 2.8.3).
+- [[tema-aportes-espacio-publico-imiv]] — Aporte al espacio público por densificación (densidad × 11 / 2.000, tope 44%, pago antes de la recepción), IMIV y planes de inversiones (Ley 20.958). GENERADO, no es texto oficial.
+<!-- generado:fin -->

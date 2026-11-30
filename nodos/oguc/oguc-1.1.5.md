@@ -19,3 +19,10 @@ relaciones:
 ## Texto literal
 
 **Artículo 1.1.5.** Las Secretarías Regionales Ministeriales de Vivienda y Urbanismo deberán interpretar las disposiciones de los instrumentos de planificación territorial en conformidad con las reglas generales de interpretación.
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Mencionado en
+- [[oguc-titulo-1-cap-1]] — Normas de competencia, definiciones y plazos de la OGUC (arts. 1.1.1 a 1.1.7).
+<!-- generado:fin -->

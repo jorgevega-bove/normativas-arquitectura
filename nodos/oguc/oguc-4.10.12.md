@@ -22,3 +22,11 @@ relaciones:
 **Artículo 4.10.12.** En establecimientos en los que esté previsto el uso de carros para transporte de mercaderías, los puntos de paso a través de cajas registradoras no podrán considerarse como vías de evacuación. En dichos casos, se dispondrán salidas intercaladas en la batería de cajas con una separación entre ellas de no más de 40 m.
 
 En los establecimientos en que no esté previsto el uso de carros, los puntos de paso a través de las cajas podrán considerarse como salida de evacuación, siempre que su ancho libre no sea inferior a 0,90 m, requerido para el paso de personas con discapacidad, en silla de ruedas.
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Mencionado en
+- [[oguc-titulo-4-cap-10]] — Centros comerciales abiertos y cerrados y supermercados (arts. 4.10.1 a 4.10.14).
+- [[tema-accesibilidad-universal]] — Entrada para accesibilidad universal: art. 4.1.7 OGUC (ruta accesible, rampas, puertas, ascensores, baño accesible), espacio público (2.2.8), Ley 20.422 y plazos para edificios existentes. GENERADO.
+<!-- generado:fin -->

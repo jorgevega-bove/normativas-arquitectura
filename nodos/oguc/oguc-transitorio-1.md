@@ -68,3 +68,11 @@ Todo establecimiento educacional sin importar su carga de ocupación como, asimi
 14. Cuando existan teléfonos de uso público, al menos 1 de cada 5 de ellos, con un mínimo de 1, deberá permitir el uso de personas en silla de ruedas.
 
 Tratándose de inmuebles definidos como áreas de protección de recursos de valor patrimonial cultural, el Director de Obras Municipales podrá, previa solicitud fundada por parte del propietario, autorizar excepciones a las disposiciones de este artículo. Dicha solicitud deberá fundarse en aspectos estructurales, constructivos o que afecten al valor patrimonial cultural del inmueble.
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Mencionado en
+- [[oguc-transitorios]] — Artículos transitorios de la OGUC: accesibilidad en edificios existentes (D.S. 50/2016), transición EISTU a IMIV (D.S. 12/2021), prórroga de permisos (D.S. 33/2024) y modificación de permisos (D.S. 68/2026).
+- [[tema-accesibilidad-universal]] — Entrada para accesibilidad universal: art. 4.1.7 OGUC (ruta accesible, rampas, puertas, ascensores, baño accesible), espacio público (2.2.8), Ley 20.422 y plazos para edificios existentes. GENERADO.
+<!-- generado:fin -->

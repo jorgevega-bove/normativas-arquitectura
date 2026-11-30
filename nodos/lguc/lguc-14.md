@@ -20,4 +20,8 @@ relaciones:
 **Artículo 14º.-** Los Directores de Obras y Asesores Urbanistas deberán representar al Secretario Regional de Vivienda y Urbanismo y a la Contraloría General de la República las acciones ilegales del Municipio, que vulneren las disposiciones legales y reglamentarias que les corresponde aplicar.
 
 <!-- generado:inicio -->
+## Referenciado por
+
+### Mencionado en
+- [[lguc-titulo-1-cap-2]] — Funcionarios: artículos 8 a 15 de la LGUC.
 <!-- generado:fin -->

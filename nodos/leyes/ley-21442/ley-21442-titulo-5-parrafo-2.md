@@ -24,4 +24,11 @@ De los bienes comunes
 - [[ley-21442-26]] Artículo 26
 
 <!-- generado:inicio -->
+## Referenciado por
+
+### Contiene
+- [[ley-21442-26]] — Los bienes comunes del art. 2 n.º 3 pueden arrendarse, cederse o gravarse con acuerdo de asamblea, y enajenarse si pierden sus características. Obras que afecten ventilación, gas o ascensores exigen entidad autorizada, acuerdo y permiso DOM.
+
+### Mencionado en
+- [[ley-21442-titulo-5]] — Bienes de la copropiedad: bienes de derecho exclusivo, bienes comunes, su uso y el uso y goce exclusivo de bienes comunes.
 <!-- generado:fin -->

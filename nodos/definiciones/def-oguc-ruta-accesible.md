@@ -21,3 +21,11 @@ relaciones:
 ## Texto literal
 
 “Ruta accesible”: Espacio libre y continuo, con las dimensiones mínimas que para cada caso establece esta Ordenanza, destinado a la circulación de personas en una vereda, en el espacio público, o al interior de una edificación; libre de obstáculos, gradas u otro tipo de barreras que dificulten el desplazamiento y la percepción del mismo, de superficie estable y homogénea, antideslizante en seco y en mojado, y apto para el desplazamiento en forma segura de todas las personas.
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Mencionado en
+- [[tema-accesibilidad-universal]] — Entrada para accesibilidad universal: art. 4.1.7 OGUC (ruta accesible, rampas, puertas, ascensores, baño accesible), espacio público (2.2.8), Ley 20.422 y plazos para edificios existentes. GENERADO.
+- [[tema-estacionamientos]] — Entrada para estacionamientos: dotación del plan regulador, rebajas, otro predio, medidas 2,5 x 5 m, cuota para discapacidad, bicicletas, accesos y rampas, edificios de estacionamiento. GENERADO.
+<!-- generado:fin -->

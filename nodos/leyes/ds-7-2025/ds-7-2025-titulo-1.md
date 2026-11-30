@@ -27,4 +27,14 @@ Del régimen de copropiedad inmobiliaria
 - [[ds-7-2025-4]] Artículo 4
 
 <!-- generado:inicio -->
+## Referenciado por
+
+### Contiene
+- [[ds-7-2025-1]] — El reglamento se aplica a los condominios acogidos a la ley 21.442, a las comunidades acogidas a la ley 19.537 y a las que indica el art. 99 de la ley.
+- [[ds-7-2025-2]] — Define términos del reglamento de copropiedad: administrador, administrador provisional, libros de actas y novedades, órganos de administración, registros, reglamento de copropiedad, Secretaría Ejecutiva de Condominios y subadministrador.
+- [[ds-7-2025-3]] — Para acoger un condominio al régimen se presenta a la DOM la escritura del primer reglamento de copropiedad con su inscripción en Hipotecas y Gravámenes; igual para sus modificaciones. Plano y certificado se archivan después.
+- [[ds-7-2025-4]] — El reglamento se aplica supletoriamente en lo no regulado por el reglamento de copropiedad. Son absolutamente nulas las cláusulas contrarias a la ley, a este reglamento o a las características del condominio.
+
+### Mencionado en
+- [[ds-7-2025]] — Reglamento de la Ley 21.442 de copropiedad inmobiliaria. Ocho títulos: régimen, derechos y obligaciones, administración, seguridad, constitución, estacionamientos, viviendas de interés público y disposiciones generales.
 <!-- generado:fin -->

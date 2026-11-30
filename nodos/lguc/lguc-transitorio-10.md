@@ -23,4 +23,8 @@ relaciones:
 **Artículo 10.-** La arborización de las áreas verdes, calles y obras de ornato, que debieron ejecutarse en los loteos y urbanizaciones iniciados con anterioridad a la publicación de la presente ley, se regirán por las disposiciones vigentes en la fecha del respectivo permiso de urbanización.
 
 <!-- generado:inicio -->
+## Referenciado por
+
+### Mencionado en
+- [[lguc-transitorios]] — Artículos transitorios de la LGUC: 49 disposiciones del DFL 458 original y de leyes y decretos posteriores sobre regularizaciones, antenas, zonas de catástrofe, utilidad pública y aportes al espacio público.
 <!-- generado:fin -->

@@ -18,3 +18,10 @@ relaciones:
 ## Texto literal
 
 **Artículo 4.9.7.** En caso de consultarse salas de baño independientes para cada habitación, éstas deberán tener ducha, lavamanos e inodoro.
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Mencionado en
+- [[oguc-titulo-4-cap-9]] — Hoteles, residenciales, hogares y hospederías (arts. 4.9.1 a 4.9.14).
+<!-- generado:fin -->

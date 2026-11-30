@@ -34,3 +34,10 @@ Los locales estarán dotados:
 2. De servicio de desagüe a la red de alcantarillado público, o a fosas sépticas, si no existiere alcantarillado.
 
 3. De estanque de agua con capacidad equivalente al consumo del establecimiento durante 24 horas.
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Mencionado en
+- [[oguc-titulo-4-cap-4]] — Edificios de asistencia hospitalaria: consultorios y policlínicos, clínicas y casas de salud, sanatorios y hospitales (arts. 4.4.1 a 4.4.4).
+<!-- generado:fin -->

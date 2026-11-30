@@ -27,4 +27,14 @@ DE LOS BIENES DE LA COPROPIEDAD
 - [[ley-21442-titulo-5-parrafo-4]] Párrafo 4° Uso y goce exclusivo de bienes comunes
 
 <!-- generado:inicio -->
+## Referenciado por
+
+### Contiene
+- [[ley-21442-titulo-5-parrafo-1]] — Bienes de derecho exclusivo (artículo 25).
+- [[ley-21442-titulo-5-parrafo-2]] — Bienes comunes (artículo 26).
+- [[ley-21442-titulo-5-parrafo-3]] — Uso de los bienes de la copropiedad (artículo 27).
+- [[ley-21442-titulo-5-parrafo-4]] — Uso y goce exclusivo de bienes comunes (artículos 28 a 30).
+
+### Mencionado en
+- [[ley-21442-articulo-primero]] — Aprueba la ley sobre copropiedad inmobiliaria, en catorce títulos (régimen, derechos, reglamento, administración, bienes, gastos, seguridad, conflictos, constitución, exigencias urbanas y otros), título final y transitorias.
 <!-- generado:fin -->

@@ -87,3 +87,12 @@ No transcritas (materia según índice):
 - **D.S. 10 de 2025:** cambió el régimen de piscinas junto al deslinde y otras obras exentas; las DDU específicas de 2007 son anteriores.
 - **Pérgolas:** la DDU 546 (materia según índice) es la circular vigente sobre pérgolas sin cimientos; una pérgola con fundaciones o una construcción cerrada requiere permiso.
 - **Medianería civil:** los cierros entre vecinos y la medianería también se rigen por el Código Civil, que no está en el grafo.
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Mencionado en
+- [[tema-antejardin]] — Entrada para lo que se puede construir en el antejardín (caseta, pérgola, estacionamientos de visita), subterráneos y adosamientos bajo o en él, ochavos y cuerpos salientes (balcones, volados). GENERADO.
+- [[tema-distanciamientos-adosamiento]] — Entrada para distanciamientos a deslindes (tabla del art. 2.6.3), adosamiento (40%, 3,5 m, 45°, muro F-60; art. 2.6.2), vanos hacia el vecino y distancias entre edificios de un mismo proyecto. GENERADO.
+- [[tema-obras-menores-sin-permiso]] — Obras sin permiso (art. 5.1.2), permiso de obra menor (hasta 100 m² acumulados), ampliación de vivienda social y casos de declaración jurada de inicio. GENERADO, no es texto oficial.
+<!-- generado:fin -->

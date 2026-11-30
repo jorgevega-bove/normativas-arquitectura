@@ -20,3 +20,10 @@ relaciones:
 **Artículo 4.7.15.** Las puertas de los locales destinados al público deberán abrirse hacia afuera y estar provistas de dispositivos de suspensión que permitan abrirlas o eliminarlas con toda rapidez en los casos de alarma.
 
 Estas puertas de acceso para las personas serán independientes de las que se consulten para el servicio de vehículos.
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Mencionado en
+- [[oguc-titulo-4-cap-7]] — Teatros y otros locales de reuniones (arts. 4.7.1 a 4.7.25).
+<!-- generado:fin -->

@@ -52,3 +52,14 @@ PDF oficial: <https://www.minvu.gob.cl/wp-content/uploads/2019/07/FORMULARIO-2-3
 ## Fundamento
 
 [[oguc-5.1.6]], [[def-oguc-ampliacion]], [[def-oguc-obra-menor]], [[oguc-1.2.1]], [[oguc-1.2.2]], [[oguc-1.4.3]], [[lguc-126]], [[lguc-130]], [[lguc-116-bis]], [[oguc-5.1.14]], [[ddu-446]].
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Formulario usado por
+- [[tramite-permiso-ampliacion-mayor-100-m2]] — Ampliar una edificación con recepción definitiva en más de 100 m² requiere permiso de edificación con los mismos antecedentes, plazos y derechos (1,5 %) que una obra nueva (art. 5.1.6 OGUC), sobre la parte ampliada. GENERADO, no es texto oficial.
+
+### Mencionado en
+- [[form-2-1.2]] — Formulario con que el propietario (o promitente comprador) y el arquitecto piden a la DOM aprobar el anteproyecto de una ampliación mayor a 100 m²; compara superficies y normas del permiso anterior con la ampliación y estima la consignación de derechos. GENERADO, no es texto oficial.
+- [[form-2-5.2]] — Formulario con que propietario y arquitecto piden a la DOM modificar un permiso de ampliación mayor a 100 m² antes de la recepción; sigue el art. 5.1.17 OGUC y deja a la DOM la clasificación para derechos, sin consignación. GENERADO, no es texto oficial.
+<!-- generado:fin -->

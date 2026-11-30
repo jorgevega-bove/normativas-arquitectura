@@ -19,3 +19,12 @@ relaciones:
 ## Texto literal
 
 **Artículo 4.11.9.** Las estaciones de servicio automotor que consulten recintos con atención de público, deberán considerar una ruta accesible que conecte dichos recintos con otros espacios e instalaciones para personas con discapacidad que señala esta Ordenanza. La ruta accesible se considerará accediendo tanto desde el espacio público como desde la zona de estacionamientos.
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Mencionado en
+- [[oguc-titulo-4-cap-11]] — Edificios de estacionamiento, centros de reparación automotor y estaciones de servicio automotor (arts. 4.11.1 a 4.11.9).
+- [[tema-accesibilidad-universal]] — Entrada para accesibilidad universal: art. 4.1.7 OGUC (ruta accesible, rampas, puertas, ascensores, baño accesible), espacio público (2.2.8), Ley 20.422 y plazos para edificios existentes. GENERADO.
+- [[tema-estacionamientos]] — Entrada para estacionamientos: dotación del plan regulador, rebajas, otro predio, medidas 2,5 x 5 m, cuota para discapacidad, bicicletas, accesos y rampas, edificios de estacionamiento. GENERADO.
+<!-- generado:fin -->

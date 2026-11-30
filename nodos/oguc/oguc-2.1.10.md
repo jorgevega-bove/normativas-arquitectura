@@ -79,3 +79,17 @@ No obstante, lo dispuesto en el inciso segundo del artículo 2.1.9., los Planes 
 Los planos que conformen el Plan Regulador Comunal, sus modificaciones o enmiendas, deberán llevar la firma del Alcalde, del Asesor Urbanista y del arquitecto director del estudio.
 
 Los estudios o trabajos complementarios del Plan deberán ser suscritos por los profesionales especialistas que los hubieren elaborado.
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Citado por
+- [[ddu-518]] — Circular DDU 518
+- [[oguc-2.1.11]] — Tramitación del PRC: imagen objetivo, anteproyecto con informe ambiental, participación (exposición 30 días), concejo en 60 días, informe Seremi en 60 días y aprobación del Gobierno Regional; promulga alcalde o gobernador. Rige para modificaciones.
+- [[oguc-2.1.43]] — Fija los requisitos para declarar zonas o inmuebles de conservación histórica (valor cultural, relevancia urbanística, hito arquitectónico, relación con monumentos nacionales); pueden regirse por normas especiales del art. 2.1.10.
+- [[oguc-anexo-ds-10-2009]] — Transitorio del D.S. 10/2009: los cambios al art. 2.3.3 rigen 180 días tras su publicación. Contraloría entiende "áreas de riesgo" del art. 2.1.10 como "áreas restringidas al desarrollo urbano".
+- [[oguc-anexo-ds-57-2023]] — Transitorio D.S. 57/2023: las nuevas exigencias no rigen para planes iniciados antes de su publicación; regula el envío mensual de información de las DOM, y la actualización a 10 años de planes (2 años; 5 si es modificación integral).
+
+### Mencionado en
+- [[oguc-titulo-2-cap-1]] — Planificación urbana y sus instrumentos: planes intercomunales, comunales y seccionales, límite urbano, imagen objetivo, participación, clases de equipamiento, usos de suelo y normas urbanísticas (arts. 2.1.1 a 2.1.43).
+<!-- generado:fin -->

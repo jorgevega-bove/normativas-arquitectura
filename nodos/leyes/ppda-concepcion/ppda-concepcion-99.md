@@ -19,4 +19,8 @@ relaciones:
 **Artículo 99:** Con el propósito de complementar, en lo que sea necesario, los instrumentos y medidas, a fin de cumplir las metas de reducción de emisiones planteadas, se establece para la revisión y actualización del presente decreto un plazo de cinco años desde la entrada en vigencia del mismo.
 
 <!-- generado:inicio -->
+## Referenciado por
+
+### Mencionado en
+- [[ppda-concepcion-cap-10-sec-2]] — Actualización del Plan (artículos 99 y 100): revisión y actualización del decreto.
 <!-- generado:fin -->

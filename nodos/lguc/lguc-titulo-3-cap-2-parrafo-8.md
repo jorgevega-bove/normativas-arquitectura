@@ -35,4 +35,16 @@ PARRAFO 8º.- De la seguridad, conservación y reparación de edificios
 - [[lguc-161-bis]] Artículo 161 bis
 
 <!-- generado:inicio -->
+## Referenciado por
+
+### Contiene
+- [[lguc-158]] — El DOM puede exigir terminar obras paralizadas que den mal aspecto o riesgo a terceros, y reparar edificios con daños de estabilidad o vetustez que deterioren la vía pública o impliquen riesgo.
+- [[lguc-159]] — Los propietarios de establecimientos o edificios sin garantías de salubridad, higiene o seguridad deben hacer las mejoras o reparaciones que determine el DOM en el plazo fijado por la municipalidad.
+- [[lguc-159-bis]] — Ascensores, montacargas y escaleras o rampas mecánicas deben instalarse y mantenerse por inscritos en registro Minvu, con certificación periódica visible e ingresada a la DOM. Multa de hasta 150 UF al propietario.
+- [[lguc-160]] — Para industrias o bodegas con peligro de explosión o incendio, o con emanaciones, ruidos o molestias, la municipalidad fija, previo informe Seremi y Salud, un plazo de retiro del sector no inferior a un año.
+- [[lguc-161]] — La Alcaldía puede clausurar establecimientos o locales comerciales o industriales que contravengan la ley, la OGUC o las ordenanzas locales.
+- [[lguc-161-bis]] — Previo informe fundado de la DOM, la municipalidad puede decretar la inhabitabilidad parcial o total de edificios con daños de estabilidad y ordenar desalojo; la parte inhabitable no se usa hasta recepción de reparaciones.
+
+### Mencionado en
+- [[lguc-titulo-3-cap-2]] — Ejecución de obras de urbanización, edificación e instalaciones: permisos, autorizaciones especiales, derechos y garantías, urbanizador, recepciones, paralización, demoliciones y seguridad de edificios.
 <!-- generado:fin -->

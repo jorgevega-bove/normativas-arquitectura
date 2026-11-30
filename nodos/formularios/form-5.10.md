@@ -43,3 +43,11 @@ PDF oficial: <https://www.minvu.gob.cl/wp-content/uploads/2019/06/5.10-F.C.T.P.p
 ## Fundamento
 
 [[oguc-1.4.2]], [[oguc-1.4.9]], [[lguc-116]], [[ddu-165]].
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Mencionado en
+- [[form-5.11]] — Ficha interna que la DOM agrega al expediente de recepción definitiva para registrar fechas de ingreso, visita de inspección, observaciones, acta y certificado de recepción. La llena la DOM. GENERADO, no es texto oficial.
+- [[form-5.12]] — Formato del acta con que el Director de Obras comunica en un solo acto todas las observaciones a una solicitud de permiso o aprobación, indicando la norma no cumplida. La emite la DOM. GENERADO, no es texto oficial.
+<!-- generado:fin -->

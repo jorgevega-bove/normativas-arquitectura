@@ -18,3 +18,10 @@ relaciones:
 ## Texto literal
 
 **Artículo 1.4.6.** Las Direcciones de Obras Municipales no aceptarán ningún documento en que se infrinja la ley del sistema métrico decimal.
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Mencionado en
+- [[oguc-titulo-1-cap-4]] — Disposiciones comunes a los permisos de urbanización y edificación (arts. 1.4.1 a 1.4.22): solicitudes, antecedentes, certificados, plazos, vigencia y sistema de información.
+<!-- generado:fin -->

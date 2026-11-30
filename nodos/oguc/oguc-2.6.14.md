@@ -29,3 +29,17 @@ relaciones:
 3. Se indicarán las medidas y superficie de las sombras y la pendiente promedio del terreno.
 
 4. Se indicarán las variaciones parciales y totales de las sombras y la altura permitida para las construcciones en los predios vecinos.
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Citado por
+- [[oguc-2.6.11]] — Las edificaciones aisladas pueden sobrepasar opcionalmente las rasantes si su sombra sobre los vecinos no supera la del volumen teórico edificable, con un plano comparativo; la DOM no revisa los cálculos.
+
+### Interpretado por
+- [[ddu-168]] — Instruye aplicar los arts. 2.6.11 a 2.6.14 OGUC: la edificación aislada puede sobrepasar rasantes si su sombra y altura no superan las del volumen teórico, con distanciamientos desde 10,50 m. Modificada por DDU 456.
+
+### Mencionado en
+- [[oguc-titulo-2-cap-6]] — Agrupamiento de los edificios y su relación con el suelo: sistemas de agrupamiento, rasantes, distanciamientos, alturas, coeficientes, subdivisión, conjuntos armónicos y densidad (arts. 2.6.1 a 2.6.19).
+- [[tema-rasantes]] — Entrada para rasantes (80°, 70°, 60° por región), su punto y nivel de aplicación, el volumen teórico y la opción de superarlas por sombra proyectada (arts. 2.6.11 a 2.6.14 OGUC). GENERADO, no es texto oficial.
+<!-- generado:fin -->

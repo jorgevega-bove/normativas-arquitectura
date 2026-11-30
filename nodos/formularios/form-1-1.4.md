@@ -55,3 +55,14 @@ PDF oficial: <https://www.minvu.gob.cl/wp-content/uploads/2019/07/Formulario-1-1
 ## Fundamento
 
 [[oguc-5.1.4]], [[lguc-166]], [[lguc-130]], [[lguc-116-bis]], [[lguc-126]], [[lguc-17]], [[oguc-1.2.2]], [[oguc-1.4.3]], [[oguc-5.1.6]], [[oguc-1.6.3]], [[ddu-458]], [[ddu-520]].
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Formulario usado por
+- [[tramite-regularizacion-edificacion-anterior-1959]] — Cómo regularizar ante la DOM un edificio de cualquier uso construido antes del 31-07-1959: permiso de obra menor simplificado que solo exige uso de suelo, riesgo, protección y utilidad pública del plan regulador, más normas técnicas de habitabilidad, seguridad, estabilidad e instalaciones; prueba de antigüedad; plazo de obra menor; derechos con rebaja del 50 % según la LGUC. Incluye otras vías de regularización vigentes. GENERADO, no es texto oficial.
+
+### Mencionado en
+- [[form-1-1.5]] — Formulario (versión 2021) para pedir como obra menor el permiso de hasta 3 viviendas nuevas adicionales en un predio con vivienda económica (radicación, antiguo inciso 2° del art. 6.2.9). El art. 6.2.9 fue reemplazado en 2025 por los condominios de densificación predial; el formulario está desactualizado y el sitio MINVU enlaza otro archivo. GENERADO, no es texto oficial.
+- [[form-1-6.4]] — Formato del certificado que emite la DOM al regularizar una edificación construida antes del 31-07-1959 (art. 5.1.4 N° 2 B OGUC); vale como permiso y recepción definitiva. Lo llena y firma la DOM. GENERADO, no es texto oficial.
+<!-- generado:fin -->

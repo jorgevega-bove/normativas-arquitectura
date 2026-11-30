@@ -19,3 +19,10 @@ relaciones:
 ## Texto literal
 
 **Artículo 4.9.10.** Todo establecimiento que suministre comidas a sus huéspedes deberá contar con un recinto destinado a cocina de superficie equivalente a 1,5 m2 por cada una de las primeras 20 habitaciones, más 1 m2 por cada cinco habitaciones suplementarias o fracción de esta cifra. La superficie mínima de la cocina será de 20 m2.
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Mencionado en
+- [[oguc-titulo-4-cap-9]] — Hoteles, residenciales, hogares y hospederías (arts. 4.9.1 a 4.9.14).
+<!-- generado:fin -->

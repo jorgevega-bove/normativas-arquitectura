@@ -24,4 +24,11 @@ relaciones: {}
 - [[ppda-concepcion-32]] Artículo 32
 
 <!-- generado:inicio -->
+## Referenciado por
+
+### Contiene
+- [[ppda-concepcion-32]] — En doce meses las centrales termoeléctricas con combustibles sólidos regidas por el D.S. 13/2011 cumplen un límite de material particulado de 30 mg/m3N.
+
+### Mencionado en
+- [[ppda-concepcion-cap-4]] — Control de emisiones de fuentes estacionarias: material particulado, SO2, NOx, centrales termoeléctricas, disposiciones generales, grandes establecimientos con compensación de emisiones y grupos electrógenos.
 <!-- generado:fin -->

@@ -31,4 +31,38 @@ Las interpretaciones de los instrumentos de planificación territorial que las s
 Las interpretaciones emitidas por la División de Desarrollo Urbano y las Secretarías Regionales Ministeriales de Vivienda y Urbanismo en el ámbito de sus competencias serán obligatorias para la aplicación de la norma o texto interpretado. Los cambios que puedan producirse en dichas interpretaciones sólo producirán efectos en los casos ocurridos con posterioridad a la publicación de la nueva interpretación en el respectivo sitio electrónico, sin afectar situaciones acaecidas durante la vigencia de la interpretación sustituida.
 
 <!-- generado:inicio -->
+## Referenciado por
+
+### Citado por
+- [[ddu-032]] — Circular DDU 32
+- [[ddu-075]] — Circular DDU 75
+- [[ddu-091]] — Para el límite de uso no habitacional en viviendas económicas (art. 165 LGUC: 20% o 30%), la superficie edificada se calcula sobre el terreno natural, excluyendo los pisos subterráneos del art. 6.1.7 OGUC.
+- [[ddu-109]] — Instruye aplicar rasantes (art. 2.6.3 OGUC) desde el suelo natural en deslindes y al medio del espacio público; con edificación continua sobre el máximo, desde su altura; no aplican si el ancho supera 100 m.
+- [[ddu-155]] — Precisa la estructura de componentes del Plan Regional de Desarrollo Urbano (naturaleza indicativa, memoria, imagen objetivo, etc.) según el art. 2.1.5 OGUC; complementa la DDU 9.
+- [[ddu-156]] — Circular DDU 156
+- [[ddu-168]] — Instruye aplicar los arts. 2.6.11 a 2.6.14 OGUC: la edificación aislada puede sobrepasar rasantes si su sombra y altura no superan las del volumen teórico, con distanciamientos desde 10,50 m. Modificada por DDU 456.
+- [[ddu-227]] — Circular DDU 227
+- [[ddu-266]] — Circular DDU 266
+- [[ddu-270]] — Instruye sobre el distanciamiento a predios vecinos (1/6, 1/5 o 1/4 de la altura, desde 10,50 m) que el art. 2.6.12 OGUC exige a edificaciones aisladas acogidas al art. 2.6.11, incluso sobre edificación continua.
+- [[ddu-311]] — Circular DDU 311
+- [[ddu-325]] — Circular DDU 325
+- [[ddu-354]] — Circular DDU 354
+- [[ddu-456]] — Circular DDU 456
+- [[ddu-497]] — Circular DDU 497
+- [[ddu-518]] — Circular DDU 518
+- [[ddu-532]] — Circular DDU 532
+- [[ddu-553]] — Sobre condominios de densificación predial de hasta 4 viviendas (art. 6.2.9 OGUC) en zonas de catástrofe: se ejecutan con declaración jurada de inicio de obras, no permiso de edificación. Modifica DDU 534.
+- [[ddu-esp-01-07]] — Circular DDU-Específica N° 01/2007
+- [[ddu-esp-03-08]] — El beneficio de fusión predial del art. 63 LGUC (+30% de coeficiente de constructibilidad) no permite aumentar la densidad máxima fijada por el plan regulador; esta solo se aumenta por las vías que la circular indica.
+- [[ddu-esp-03-14]] — Circular DDU-Específica N° 03/2014
+- [[ddu-esp-13-09]] — Circular DDU-Específica N° 13/2009
+- [[ddu-esp-16-08]] — Circular DDU-Específica N° 16/2008
+- [[ddu-esp-49-07]] — Circular DDU-Específica N° 49/2007
+- [[ddu-esp-71-07]] — Circular DDU-Específica N° 71/2007
+- [[ddu-esp-85-07]] — Para aplicar rasantes en terrenos intervenidos, el suelo natural se determina con la topografía anterior o, si no existe, con la topografía circundante en un plano de profesional competente (art. 5.1.13 OGUC).
+- [[ddu-esp-95-07]] — Circular DDU-Específica N° 95/2007
+- [[lguc-116]] — Exige permiso de la DOM, a solicitud del propietario, para construir, ampliar, alterar, reparar o demoler edificios y urbanizar (urbano o rural); fija excepciones y condiciones de otorgamiento y rechazo.
+
+### Mencionado en
+- [[lguc-titulo-1-cap-1]] — Normas de competencia de la LGUC, en los artículos 1 a 7 (incluido el 2 bis).
 <!-- generado:fin -->

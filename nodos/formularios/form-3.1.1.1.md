@@ -49,3 +49,16 @@ PDF oficial: <https://www.minvu.gob.cl/wp-content/uploads/2019/07/3.1.1.1-Solici
 ## Fundamento
 
 [[oguc-3.1.5]], [[oguc-3.1.4]], [[oguc-3.1.8]], [[oguc-2.2.4]], [[oguc-2.2.5]], [[lguc-70]], [[lguc-126]], [[lguc-130]], [[lguc-116-bis]], [[ddu-548]].
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Formulario usado por
+- [[tramite-loteo]] — Cómo aprobar ante la DOM la división de un terreno con apertura de calles: anteproyecto opcional (art. 3.1.4), permiso de loteo y urbanización (art. 3.1.5), cesiones obligatorias del art. 70 LGUC y 2.2.5 OGUC más cesiones voluntarias con autorización municipal (D.S. 5/2025), verificación de la DOM con acta de observaciones y 60 días para subsanar, derechos del 2 % del avalúo fiscal, prohibición de vender lotes antes de recibir o garantizar la urbanización; variantes con construcción simultánea y loteo D.F.L. 2. GENERADO, no es texto oficial.
+- [[tramite-vivienda-economica-dfl2]] — Qué es una vivienda económica o 'DFL 2' (hasta 140 m² edificados por vivienda), cómo se acoge el proyecto al pedir el permiso, qué normas especiales tiene en la OGUC (art. 6.1.5 superficies comunes, 6.1.8 conjuntos hasta 4 pisos, 6.2.5 loteo DFL 2) y qué beneficios tributarios da (contribuciones, rentas de arriendo, herencias), solo para personas naturales y hasta dos viviendas, desde la recepción definitiva. GENERADO, no es texto oficial.
+
+### Mencionado en
+- [[form-3.1.0.1]] — Formulario único nacional para pedir a la DOM la aprobación del anteproyecto de loteo (art. 3.1.4 OGUC); trae datos del predio y afectaciones, lotes resultantes, cuadro de cesiones obligatorias y voluntarias, trámites previos, consignación sobre el 2 % del avalúo fiscal y lista de antecedentes. GENERADO, no es texto oficial.
+- [[form-3.1.1.2]] — Formulario único nacional para subdividir un predio afecto a utilidad pública por el IPT, que obliga a urbanizar y ceder la franja afecta (máx. 30 %); trae cuadro de cesiones por circulación, plaza y parque, obras de urbanización, cálculo de derechos (2 % del avalúo fiscal) y lista de antecedentes. GENERADO, no es texto oficial.
+- [[form-4.1.1]] — Formulario único nacional para pedir a la DOM la aprobación de una subdivisión sin obras de urbanización (art. 3.1.2 OGUC); trae predio y afectaciones, edificaciones existentes, predios resultantes vs. mínimos del IPT, consignación sobre el 2 % del avalúo fiscal y lista de antecedentes y planos. GENERADO, no es texto oficial.
+<!-- generado:fin -->

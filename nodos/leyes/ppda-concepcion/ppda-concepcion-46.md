@@ -23,4 +23,8 @@ relaciones:
 Se excluyen de esta exigencia, aquellas fuentes reguladas por el D.S. Nº13, de 2011, del Ministerio del Medio Ambiente, las que se regirán por lo allí establecido, respecto de los criterios para la verificación de límites de emisión, con excepción de lo dispuesto en el artículo 32 del presente decreto.
 
 <!-- generado:inicio -->
+## Referenciado por
+
+### Mencionado en
+- [[ppda-concepcion-cap-4-sec-5]] — Disposiciones generales para fuentes estacionarias (artículos 33 a 46): acreditación y medición de emisiones, monitoreo continuo, registros, reportes, cambio de combustible y evaluación del cumplimiento.
 <!-- generado:fin -->

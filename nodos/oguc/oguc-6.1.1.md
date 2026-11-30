@@ -20,3 +20,14 @@ relaciones:
 **Artículo 6.1.1.** El presente Título fija el texto del Reglamento Especial de Viviendas Económicas a que se refieren el artículo 1° del D.F.L. N° 2, de 1959 y el TITULO IV de la Ley General de Urbanismo y Construcciones, establece las condiciones que deberá cumplir una vivienda para que sea considerada vivienda económica, las normas por las cuales se regirá su urbanización y dispone los preceptos que se considerarán en la aprobación de los proyectos que las incluyen.
 
 En todo lo que no aparezca expresamente regulado en el presente Título, las viviendas económicas se regirán por lo dispuesto en la Ley General de Urbanismo y Construcciones, en la presente Ordenanza y en los Instrumentos de Planificación Territorial respectivos.
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Es fundamento de
+- [[tramite-vivienda-economica-dfl2]] — Qué es una vivienda económica o 'DFL 2' (hasta 140 m² edificados por vivienda), cómo se acoge el proyecto al pedir el permiso, qué normas especiales tiene en la OGUC (art. 6.1.5 superficies comunes, 6.1.8 conjuntos hasta 4 pisos, 6.2.5 loteo DFL 2) y qué beneficios tributarios da (contribuciones, rentas de arriendo, herencias), solo para personas naturales y hasta dos viviendas, desde la recepción definitiva. GENERADO, no es texto oficial.
+
+### Mencionado en
+- [[oguc-titulo-6-cap-1]] — Disposiciones generales y definiciones del reglamento de viviendas económicas (arts. 6.1.1 a 6.1.12).
+- [[tema-vivienda-economica-dfl2]] — Entrada para viviendas económicas hasta 140 m² (DFL 2 y Título 6 OGUC): beneficios, conjuntos del art. 6.1.8, loteos DFL 2, vivienda social y progresiva, densificación e integradas. GENERADO.
+<!-- generado:fin -->

@@ -24,4 +24,11 @@ De la resolución extrajudicial
 - [[ley-21442-47]] Artículo 47
 
 <!-- generado:inicio -->
+## Referenciado por
+
+### Contiene
+- [[ley-21442-47]] — La municipalidad puede mediar extrajudicialmente conflictos de copropietarios, comité o administrador no resueltos en asamblea, con actas autorizadas por el secretario municipal; no actúa si ya se recurrió al juez de policía local o a un árbitro.
+
+### Mencionado en
+- [[ley-21442-titulo-8]] — Fórmulas de resolución de conflictos en la copropiedad: judicial, arbitraje y extrajudicial.
 <!-- generado:fin -->

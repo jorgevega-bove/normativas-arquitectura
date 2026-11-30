@@ -29,4 +29,8 @@ a) El pago de las expropiaciones derivadas de las declaratorias de utilidad púb
 b) Tratándose de comunas que formen parte de áreas metropolitanas o que estén normadas por un plan regulador metropolitano o intercomunal, en los proyectos, obras, medidas y estudios incluidos en el plan intercomunal de inversiones en infraestructura de movilidad y espacio público.
 
 <!-- generado:inicio -->
+## Referenciado por
+
+### Mencionado en
+- [[lguc-transitorios]] — Artículos transitorios de la LGUC: 49 disposiciones del DFL 458 original y de leyes y decretos posteriores sobre regularizaciones, antenas, zonas de catástrofe, utilidad pública y aportes al espacio público.
 <!-- generado:fin -->

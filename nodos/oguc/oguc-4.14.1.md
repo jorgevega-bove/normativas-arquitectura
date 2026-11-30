@@ -19,3 +19,10 @@ relaciones:
 ## Texto literal
 
 **Artículo 4.14.1.** Los establecimientos industriales o de bodegaje se clasificarán según su rubro o giro de actividad para los efectos de la respectiva patente.
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Mencionado en
+- [[oguc-titulo-4-cap-14]] — Establecimientos industriales o de bodegaje (arts. 4.14.1 a 4.14.16).
+<!-- generado:fin -->

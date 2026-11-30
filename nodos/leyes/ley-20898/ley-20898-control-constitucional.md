@@ -28,4 +28,8 @@ Que este Tribunal Constitucional no emite pronunciamiento, en examen preventivo 
 Santiago, 21 de enero de 2016.- Rodrigo Pica Flores, Secretario.
 
 <!-- generado:inicio -->
+## Referenciado por
+
+### Mencionado en
+- [[ley-20898]] — Ley del Mono: regularización simplificada de viviendas de autoconstrucción, edificaciones de microempresa inofensiva o equipamiento social y viviendas con subsidio del terremoto de 2010; incluye disposiciones generales.
 <!-- generado:fin -->

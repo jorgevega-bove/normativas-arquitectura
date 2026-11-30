@@ -45,3 +45,14 @@ PDF oficial: <https://www.minvu.gob.cl/wp-content/uploads/2019/06/5.8-S.O.P.D.pd
 ## Fundamento
 
 [[oguc-5.1.3]] [[oguc-5.1.4]] [[oguc-1.2.2]] [[lguc-130]].
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Formulario usado por
+- [[tramite-permiso-demolicion]] — Demoler total o parcialmente un edificio: desde el 25-04-2026, fuera de inmuebles o áreas de protección patrimonial se hace con declaración jurada de inicio (0,75 %); el permiso (0,5 %) queda para inmuebles protegidos, con informe previo de arquitecto y autorización del CMN o la SEREMI en conservación histórica. Antecedentes del art. 5.1.4 N° 5 OGUC, certificado de desratización en demolición completa. GENERADO, no es texto oficial.
+
+### Mencionado en
+- [[form-5.1.2.1.1]] — Declaración jurada de inicio de demolición, vía obligatoria cuando el inmueble no está en área ni categoría de protección patrimonial. GENERADO, no es texto oficial.
+- [[form-5.9]] — Resolución de la DOM que otorga la autorización de obras preliminares y/o demolición, con partes, tipo de obra, superficie a demoler y pago de derechos. GENERADO, no es texto oficial.
+<!-- generado:fin -->

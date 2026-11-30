@@ -33,3 +33,13 @@ Recepción definitiva total o parcial de obras de urbanización de loteos, divis
 ## Fundamento
 
 [[oguc-3.4.1]], [[oguc-3.4.1-bis]], [[oguc-3.4.2]].
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Requerido por
+- [[tramite-recepcion-obras-urbanizacion]] — Cómo pedir a la DOM la recepción total o parcial de las obras de urbanización de un loteo, división afecta, predio afecto en copropiedad o urbanización voluntaria: certificados de ejecución de pavimentación (SERVIU), sanitarios, eléctricos, gas, ornato y otros; plano definitivo; efectos: calles y áreas verdes pasan a bien nacional de uso público y al plan regulador, terrenos de equipamiento al municipio, y la DOM autoriza transferir los lotes. GENERADO, no es texto oficial.
+
+### Mencionado en
+- [[form-3.1.3.1]] — Formulario único nacional para pedir la recepción definitiva total o parcial de las obras de urbanización de un loteo (art. 3.4.1 OGUC); trae lotes cuya transferencia se pide autorizar, superficies de cesión a recibir, informes de arquitecto, revisor e ITO y el cuadro de certificados de ejecución por servicio. GENERADO, no es texto oficial.
+<!-- generado:fin -->

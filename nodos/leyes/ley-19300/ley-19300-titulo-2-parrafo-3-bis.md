@@ -26,4 +26,13 @@ Del Acceso a la Información Ambiental
 - [[ley-19300-31-quater]] Artículo 31 QUATER
 
 <!-- generado:inicio -->
+## Referenciado por
+
+### Contiene
+- [[ley-19300-31-bis]] — Toda persona tiene derecho a acceder a la información ambiental en poder de la Administración, conforme a la ley 20.285; define información ambiental (estado del ambiente, factores, actos administrativos, informes de cumplimiento, estudios).
+- [[ley-19300-31-quater]] — Quien se estime lesionado en su derecho a acceder a información ambiental puede recurrir según la ley 20.285 de Acceso a la Información Pública.
+- [[ley-19300-31-ter]] — El Ministerio del Medio Ambiente administra un Sistema Nacional de Información Ambiental regionalizado, con normas, informes del estado del ambiente, autorizaciones, dictámenes de Contraloría y sentencias ambientales.
+
+### Mencionado en
+- [[ley-19300-titulo-2]] — Título II, instrumentos de gestión ambiental: educación, evaluación ambiental estratégica, SEIA, participación, acceso a información, normas de calidad y emisión, planes de manejo y descontaminación, certificación y reclamos.
 <!-- generado:fin -->

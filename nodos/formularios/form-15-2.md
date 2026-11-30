@@ -45,3 +45,14 @@ PDF oficial: <https://www.minvu.gob.cl/wp-content/uploads/2019/07/15-2-Solicitud
 ## Fundamento
 
 [[lguc-116-bis]] [[ddu-514]] [[ddu-545]].
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Formulario usado por
+- [[tramite-modificacion-proyecto]] — Cómo aprobar cambios a un proyecto con permiso vigente antes de la recepción definitiva (art. 5.1.17 OGUC), o a una obra con DJ de inicio archivada (art. 1.6.8): antecedentes, derechos de 0,75 % proporcional más 1,5 % por superficie nueva, regla del 5 % si cambió la norma (art. 5.1.18) y variaciones menores que se aprueban junto con la recepción (art. 5.2.8). GENERADO, no es texto oficial.
+
+### Mencionado en
+- [[doc-informe-revisor-independiente]] — Informe en formato tipo MINVU (grupo 15) en que el revisor independiente certifica que el proyecto u obra cumple la normativa; reduce plazos y derechos. Obligatorio en edificios de uso público. GENERADO, no es texto oficial.
+- [[form-15-3]] — Formato obligatorio del informe favorable del revisor independiente para la recepción definitiva o la declaración jurada de término de ejecución. GENERADO, no es texto oficial.
+<!-- generado:fin -->

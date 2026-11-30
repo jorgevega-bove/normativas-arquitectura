@@ -28,4 +28,17 @@ TITULO II
 - [[ley-17288-8]] Artículo 8
 
 <!-- generado:inicio -->
+## Referenciado por
+
+### Contiene
+- [[ley-17288-2]] — Composición del Consejo de Monumentos Nacionales (organismo técnico presidido por el Subsecretario del Patrimonio), con representantes de MINVU, Colegio de Arquitectos y otros; designación cada tres años y dieta de 8 UF.
+- [[ley-17288-3]] — El Consejo tiene un Secretario, ministro de fe, que redacta actas y tramita acuerdos; debe publicar las actas de sesiones plenarias y comisiones técnicas en el sitio web en 5 días hábiles desde su aprobación.
+- [[ley-17288-4]] — El Consejo designa cada año de su seno un Visitador General, además de los Visitadores Especiales que nombre para casos determinados.
+- [[ley-17288-5]] — El Consejo sesiona con 8 miembros en primera citación o 5 en segunda y decide por mayoría simple; debe sesionar al menos dos veces al mes, grabar y transmitir las sesiones plenarias. Se puede declarar reserva por dos tercios.
+- [[ley-17288-6]] — Atribuciones del Consejo: proponer declaratorias de monumentos, elaborar normas de restauración y conservación, gestionar adquisición estatal, reglamentar el acceso y autorizar excavaciones históricas, arqueológicas y paleontológicas.
+- [[ley-17288-7]] — El Consejo puede además editar monografías sobre los Monumentos Nacionales y organizar exposiciones de difusión cultural del patrimonio.
+- [[ley-17288-8]] — Las autoridades civiles, militares y de carabineros deben cooperar con el Consejo en la conservación, cuidado y vigilancia de los Monumentos Nacionales.
+
+### Mencionado en
+- [[ley-17288]] — Ley de Monumentos Nacionales. Cubre monumentos históricos, públicos, arqueológicos y paleontológicos, conservación de caracteres ambientales (zonas típicas), santuarios de la naturaleza, registro y recursos; deroga el DL 651 de 1925.
 <!-- generado:fin -->

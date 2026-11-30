@@ -55,3 +55,14 @@ PDF oficial: <https://www.minvu.gob.cl/wp-content/uploads/2019/07/2.1.2.2.3-DJ-d
 ## Fundamento
 
 [[lguc-119-bis]], [[lguc-130]], [[oguc-1.6.4]], [[oguc-1.6.6]], [[oguc-1.6.8]], [[oguc-1.6.9]], [[oguc-1.6.10]], [[oguc-5.1.4]], [[oguc-5.1.6]], [[oguc-5.1.17]], [[oguc-5.1.18]], [[oguc-5.1.20]], [[def-oguc-alteracion]], [[def-oguc-modificacion-de-proyecto]], [[ddu-543]].
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Formulario usado por
+- [[tramite-modificacion-proyecto]] — Cómo aprobar cambios a un proyecto con permiso vigente antes de la recepción definitiva (art. 5.1.17 OGUC), o a una obra con DJ de inicio archivada (art. 1.6.8): antecedentes, derechos de 0,75 % proporcional más 1,5 % por superficie nueva, regla del 5 % si cambió la norma (art. 5.1.18) y variaciones menores que se aprueban junto con la recepción (art. 5.2.8). GENERADO, no es texto oficial.
+
+### Mencionado en
+- [[form-2.1.2.1.3]] — Formulario obligatorio para habilitar por declaración jurada (sin permiso) la alteración de un edificio que no esté en área de protección patrimonial ni sea inmueble protegido (art. 5.1.4 n.º 3 OGUC, D.S. 10 de 2025); derechos 0,75 %. GENERADO, no es texto oficial.
+- [[form-2.1.2.3.3]] — Formulario con que el propietario y el arquitecto declaran terminada una alteración habilitada por DJ de inicio; su archivo, sin derechos, equivale a la recepción definitiva. Pide los antecedentes del art. 5.2.6 y la nómina de profesionales. GENERADO, no es texto oficial.
+<!-- generado:fin -->

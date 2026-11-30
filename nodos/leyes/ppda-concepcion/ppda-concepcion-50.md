@@ -30,4 +30,8 @@ Estos planes podrán ser aprobados, observados o rechazados por la SEREMI del Me
 En caso de presentarse modificaciones al Plan de Reducción de Emisiones aprobado, antes de cumplido el plazo para hacer efectiva la reducción de emisiones del artículo 49, se deberá presentar nuevamente el Plan ante la SEREMI del Medio Ambiente, el que podrá ser aprobado, observado o rechazado conforme a los plazos establecidos en el presente artículo.
 
 <!-- generado:inicio -->
+## Referenciado por
+
+### Mencionado en
+- [[ppda-concepcion-cap-4-sec-6-1]] — Grandes establecimientos industriales (artículos 47 a 52): definición, caracterización, meta de reducción de MP, plan de reducción, equivalencias y seguimiento anual.
 <!-- generado:fin -->

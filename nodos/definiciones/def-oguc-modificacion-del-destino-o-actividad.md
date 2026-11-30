@@ -21,3 +21,11 @@ relaciones:
 ## Texto literal
 
 “Modificación del destino o actividad”: variar el destino o actividad establecida en el permiso de edificación concedido, a otro destino o actividad permitida por el uso de suelo admitido en el respectivo instrumento de planificación territorial, mediante un permiso de obra menor, reconstrucción, reparación, alteración o ampliación.
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Mencionado en
+- [[tema-cambio-destino-usos-suelo]] — Tipos de uso de suelo, clases y escalas de equipamiento, actividades en una vivienda, usos congelados, patentes y autorización de cambio de destino. GENERADO, no es texto oficial.
+- [[tema-obras-menores-sin-permiso]] — Obras sin permiso (art. 5.1.2), permiso de obra menor (hasta 100 m² acumulados), ampliación de vivienda social y casos de declaración jurada de inicio. GENERADO, no es texto oficial.
+<!-- generado:fin -->

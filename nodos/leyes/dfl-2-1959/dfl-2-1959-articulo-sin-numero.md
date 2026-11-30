@@ -19,4 +19,8 @@ modificaciones: ["Texto vigente desde 1991-01-04 según BCN"]
 Artículo... 'Las Sociedades de Viviendas Económicas autorizadas para recibir aportes imputables en conformidadad a lo dispuesto en el inciso 6° del artículo 20° del decreto con fuerza de ley 285, del año 1953 (838) (839), tendrán plazo hasta el 31 de octubre de 1961, para presentar a la Corporación de la Vivienda los planes que contengan los proyectos, presupuestos y plazos de ejecución de las obras que deban ejecutarse con los aportes disponibles que reciban durante el año 1961.
 
 <!-- generado:inicio -->
+## Referenciado por
+
+### Mencionado en
+- [[dfl-2-1959]] — Texto definitivo del DFL 2/1959 sobre Plan Habitacional (D.S. 1.101 de 1960). Organiza viviendas económicas, beneficios, ahorro, radicación, Corporación de la Vivienda, viviendas campesinas y disposiciones generales.
 <!-- generado:fin -->

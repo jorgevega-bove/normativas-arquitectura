@@ -32,3 +32,12 @@ relaciones:
 6. Dotación de estacionamientos; y
 
 7. Rasantes, solo en aquellos casos en que el ángulo máximo señalado en el plan regulador sea inferior al establecido en el artículo 2.6.3. de esta Ordenanza. Los parámetros o incrementos que se propongan no podrán superar los ángulos máximos establecidos para cada región en el mencionado artículo.
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Mencionado en
+- [[oguc-titulo-6-cap-6]] — Proyectos de viviendas integradas (arts. 6.6.1 a 6.6.8).
+- [[tema-altura-edificacion]] — Entrada para la altura máxima: cómo se expresa y mide (metros, 3,50 m por piso), mansardas, elementos sobre la azotea, aumentos por conjunto armónico, límites por material y altura sin plan regulador. GENERADO.
+- [[tema-constructibilidad-ocupacion-densidad]] — Entrada para coeficientes de constructibilidad y ocupación de suelo, densidad (hab/ha, 2,8 y 1,4 hab/vivienda), cómo se calcula la superficie edificada (100%/50%, subterráneos) y predios en dos zonas. GENERADO.
+<!-- generado:fin -->

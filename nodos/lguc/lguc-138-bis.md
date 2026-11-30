@@ -40,4 +40,16 @@ En los casos previstos en las letras a) y b) del inciso tercero deberá estipula
 Las disposiciones anteriores se aplicarán a cualquier acto jurídico que implique la entrega de una determinada cantidad de dinero para la adquisición del dominio de una vivienda, local comercial u oficina, que no cuente con recepción definitiva, excepto a aquellos regidos por la Ley General de Cooperativas o la ley Nº19.281, sobre arrendamiento de viviendas con promesa de compraventa, aun cuando no cuenten con recepción definitiva. En todo caso, las disposiciones contenidas en el presente artículo se aplicarán a las compraventas de viviendas, locales comerciales u oficinas cuando al momento de celebrarse dicho contrato el inmueble se encuentre hipotecado, en cuyo evento la garantía que se otorgue se mantendrá vigente mientras no se proceda al alzamiento de dicha hipoteca, salvo que el acreedor hipotecario concurra a la escritura de compraventa alzando la hipoteca y la prohibición de gravar o enajenar si la hubiere. 3
 
 <!-- generado:inicio -->
+## Referenciado por
+
+### Citado por
+- [[ley-21442-48]] — Para acogerse a copropiedad el condominio cumple ley, LGUC, OGUC e IPT; el DOM emite el certificado, remite copia a la Secretaría Ejecutiva y archiva expediente. Regula acogimiento de proyectos aprobados y venta tras recepción.
+- [[oguc-3.4.7]] — Las promesas de compraventa de viviendas, locales u oficinas de inmobiliarias deben cumplir el art. 138 bis LGUC; los anticipos se caucionan con boleta o póliza irrevocable por el monto entregado, vigente 60 días más que el plazo.
+
+### Es fundamento de
+- [[tramite-copropiedad-inmobiliaria]] — Cómo obtener de la DOM el certificado que acoge un edificio o conjunto al régimen de copropiedad (condominio tipo A de unidades en terreno común, o tipo B de sitios urbanizados): primer reglamento por escritura pública inscrito en el Conservador, planos de copropiedad, cumplimiento de exigencias urbanas de la Ley 21.442; plazo de 30 días corridos; archivo de planos y certificado en el Conservador. GENERADO, no es texto oficial.
+
+### Mencionado en
+- [[lguc-titulo-3-cap-2-parrafo-4]] — Obligaciones del urbanizador: artículos 134 a 141, incluido el 138 bis.
+- [[tema-copropiedad]] — Entrada para acoger un edificio o conjunto a copropiedad (Ley 21.442, D.S. 7/2025): certificado DOM, planos, exigencias urbanas, estacionamientos, cambio de destino y densificación predial. GENERADO.
 <!-- generado:fin -->

@@ -33,4 +33,11 @@ d) Procedimiento para la declaración de episodios críticos de contaminación.
 e) Medidas de prevención y mitigación durante el periodo de gestión de episodios críticos.
 
 <!-- generado:inicio -->
+## Referenciado por
+
+### Citado por
+- [[ppda-concepcion-102]] — Si el decreto entra en vigor después del inicio del período de gestión de episodios críticos (art. 73), las medidas de ese período se suspenden hasta el período del año siguiente.
+
+### Mencionado en
+- [[ppda-concepcion-cap-7]] — Plan operacional de gestión de episodios críticos (artículos 73 a 84): monitoreo, pronóstico, comunicación, declaración, polígonos, medidas por nivel, exenciones, colegios, deporte y fiscalización.
 <!-- generado:fin -->

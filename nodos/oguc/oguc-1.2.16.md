@@ -21,3 +21,10 @@ relaciones:
 **Artículo 1.2.16.** Para que un profesional que no sea arquitecto, ingeniero civil o constructor civil pueda suscribir un estudio en calidad de profesional especialista, deberá acreditar experiencia no menor a 2 años en dicho campo mediante los documentos pertinentes, la que será evaluada por el Director de Obras Municipales correspondiente.
 
 Los resultados de dichos estudios y las recomendaciones técnicas que contengan serán de responsabilidad del profesional especialista que los suscriba.
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Mencionado en
+- [[oguc-titulo-1-cap-2]] — Responsabilidades de los distintos actores de la construcción (arts. 1.2.1 a 1.2.17): propietario, arquitecto, constructor, revisores, DOM y otros profesionales.
+<!-- generado:fin -->

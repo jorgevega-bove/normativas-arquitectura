@@ -21,3 +21,10 @@ relaciones:
 ## Texto literal
 
 "Sistemas de reutilización de aguas grises": conjunto de instalaciones destinadas a la recolección, tratamiento, almacenamiento y conducción de las aguas grises para su uso en la alternativa de reutilización que se proyecte. Incluye, además, instalaciones para el uso del efluente tratado, el cual debe cumplir con la calidad para el uso previsto definida en la reglamentación.
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Mencionado en
+- [[tema-instalaciones-servicios-higienicos]] — Entrada para instalaciones domiciliarias y su acreditación en la recepción (5.9.x OGUC), aguas grises, ascensores, telecomunicaciones y dotación de servicios higiénicos por destino. GENERADO.
+<!-- generado:fin -->

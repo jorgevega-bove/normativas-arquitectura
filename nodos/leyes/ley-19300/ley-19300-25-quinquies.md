@@ -23,4 +23,8 @@ Con tal finalidad se deberá instruir un procedimiento administrativo, que se in
 El acto administrativo que realice la revisión podrá ser reclamado de conformidad a lo señalado en el artículo 20.
 
 <!-- generado:inicio -->
+## Referenciado por
+
+### Mencionado en
+- [[ley-19300-titulo-2-parrafo-2]] — Párrafo sobre el SEIA: proyectos sometidos (art. 10 y 11), contenido de EIA y DIA, plazos de evaluación, RCA, recursos de reclamación, caducidad, silencio positivo y régimen especial.
 <!-- generado:fin -->

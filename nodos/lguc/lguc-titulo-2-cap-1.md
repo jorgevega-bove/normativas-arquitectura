@@ -30,4 +30,13 @@ Definiciones
 - [[lguc-27-ter]] Artículo 27 ter
 
 <!-- generado:inicio -->
+## Referenciado por
+
+### Contiene
+- [[lguc-27]] — Define la planificación urbana; los nuevos IPT y sus actualizaciones deben resguardar o incentivar viviendas de interés público (definidas aquí), con acceso a bienes públicos, participación comunitaria y reporte de seguimiento.
+- [[lguc-27-bis]] — La Política Nacional considera las necesidades de las personas según sexo, edad o discapacidad, e impulsa espacios públicos seguros y accesibles con prevención situacional, visibilidad y seguridad.
+- [[lguc-27-ter]] — El proceso de un IPT parte con acto de inicio y tiene tres etapas (preparación, diseño, aprobación). Termina automáticamente a los 3 años sin acuerdo para consulta pública; prórroga única de hasta la mitad, pedida 30 días antes.
+
+### Mencionado en
+- [[lguc-titulo-2]] — Planificación urbana en la LGUC: definiciones, planificación en particular, límites urbanos, uso del suelo, subdivisión y urbanización, renovación urbana, expropiaciones, regeneración de barrios y habilitación normativa de terrenos.
 <!-- generado:fin -->

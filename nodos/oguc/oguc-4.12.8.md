@@ -19,3 +19,11 @@ relaciones:
 ## Texto literal
 
 **Artículo 4.12.8.** Los locales destinados a depósitos de forraje o materiales que se puedan inflamar, deben ser construidos con una resistencia mínima al fuego equivalente a los establecimientos de bodegaje que señala la Tabla 3 del artículo 4.3.4. de este mismo Capítulo.
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Mencionado en
+- [[oguc-titulo-4-cap-12]] — Caballerizas y establos (arts. 4.12.1 a 4.12.10).
+- [[tema-seguridad-incendio]] — Entrada para seguridad contra incendio (Cap. 4.3 OGUC): tipos a–d y resistencia F, muros cortafuego, zona vertical de seguridad, detección, alumbrado, redes, compartimentación y Bomberos. GENERADO.
+<!-- generado:fin -->

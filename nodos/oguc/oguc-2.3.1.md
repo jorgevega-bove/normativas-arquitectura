@@ -30,3 +30,14 @@ En cada caso, los Planes Reguladores Comunales o Seccionales deberán considerar
 Para efectos de la aplicación del artículo 2.1.36. de esta Ordenanza, en los casos en que el Plan Regulador no haya clasificado la totalidad de la red vial pública, se aplicarán supletoriamente los criterios que se establecen en el artículo 2.3.2. en lo relativo a anchos mínimos de sus calzadas pavimentadas y distancia entre líneas oficiales. Dicha información deberá ser consignada en el Certificado de Informaciones Previas.
 
 De conformidad al artículo 59 de la Ley General de Urbanismo y Construcciones, sólo se considerarán franjas afectas a utilidad pública los terrenos definidos como vías en la Ordenanza del Plan Regulador Comunal o Intercomunal, y graficados en sus respectivos planos.
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Citado por
+- [[oguc-2.1.7]] — Planificación intercomunal: el plan regulador intercomunal rige unidades urbanas de varias comunas (metropolitana si supera 500.000 habitantes) y define límites de extensión urbana, vialidad, parques, densidades, riesgos, artículo 55 rural, etc.
+- [[oguc-2.1.10-bis]] — Materias del Plan Regulador Comunal: límite urbano, vialidad, utilidad pública, conservación histórica, zonificación (usos, constructibilidad, alturas, rasantes, densidad), integración social, cierros e incentivos (no en zonas típicas).
+
+### Mencionado en
+- [[oguc-titulo-2-cap-3]] — Trazados viales urbanos: clasificación y características de las vías (arts. 2.3.1 a 2.3.10).
+<!-- generado:fin -->

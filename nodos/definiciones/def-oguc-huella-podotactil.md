@@ -21,3 +21,10 @@ relaciones:
 ## Texto literal
 
 “Huella podotáctil”: Recorrido conformado por pavimentos que destacan por su diferenciación de texturas y contraste cromático respecto del pavimento circundante, cuyo propósito es guiar y/o alertar de los cambios de dirección, cambios de nivel, discontinuidad espacial, peligro u otras situaciones en la ruta accesible.
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Mencionado en
+- [[tema-accesibilidad-universal]] — Entrada para accesibilidad universal: art. 4.1.7 OGUC (ruta accesible, rampas, puertas, ascensores, baño accesible), espacio público (2.2.8), Ley 20.422 y plazos para edificios existentes. GENERADO.
+<!-- generado:fin -->

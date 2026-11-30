@@ -27,4 +27,21 @@ La Ordenanza General de Urbanismo y Construcciones establecerá el alcance, las 
 En el desempeño de sus funciones, el revisor del proyecto de cálculo estructural será solidariamente responsable con el profesional competente que realizó el proyecto de cálculo estructural, debiendo verificar que los planos, la memoria de cálculo, incluida en ésta el protocolo de inspección que se defina en la norma técnica, y las especificaciones técnicas, cumplan con todas las normas aplicables.
 
 <!-- generado:inicio -->
+## Referenciado por
+
+### Citado por
+- [[oguc-1.2.5]] — Los revisores independientes responden subsidiariamente con el proyectista si su informe favorable acompaña la solicitud. No pueden actuar donde tengan otro rol (salvo vivienda única) y en recepciones informan la conformidad con el proyecto.
+- [[oguc-1.4.7]] — Cuando la DOM omite verificar antecedentes (art. 116 bis A LGUC), la responsabilidad recae en el revisor independiente o arquitecto. Define "sin más trámite" (15 días) y ajuste al anteproyecto (constructibilidad hasta +20%).
+- [[oguc-5.2.5]] — Recepción definitiva total o parcial: la pide el propietario; con revisor independiente la DOM revisa solo lo urbanístico (obligatorio en edificios de uso público); deben acompañarse los certificados del art. 5.2.6.
+
+### Es fundamento de
+- [[actor-revisor-independiente]] — Profesional inscrito en el registro MINVU que revisa e informa a la DOM que el proyecto y la obra cumplen la normativa; obligatorio en edificios de uso público, voluntario en lo demás. Reduce plazos y derechos. GENERADO, no es texto oficial.
+- [[doc-informe-arquitecto-recepcion]] — Informe del arquitecto (y en obras menores, del arquitecto proyectista o supervisor) que certifica que la obra se ejecutó conforme al permiso y sus modificaciones; requisito legal de toda solicitud de recepción definitiva. GENERADO, no es texto oficial.
+- [[doc-informe-revisor-calculo-estructural]] — Informe de un revisor inscrito, distinto del calculista, que verifica el proyecto de cálculo estructural; obligatorio en edificios de uso público, conjuntos de 3+ pisos y otros casos del art. 5.1.25. GENERADO, no es texto oficial.
+- [[tramite-permiso-edificacion-obra-nueva]] — Cómo obtener de la DOM el permiso para construir un edificio nuevo: documentos (art. 5.1.6 OGUC), plazos (art. 118 LGUC), derechos (1,5 % del presupuesto), revisor independiente, anteproyecto opcional y casos en que se usa declaración jurada en vez de permiso. GENERADO, no es texto oficial.
+- [[tramite-recepcion-definitiva]] — Trámite final ante la DOM para que una obra con permiso pueda habitarse o usarse: cuándo pedirla (obra totalmente terminada o parte habilitable), informes del arquitecto, revisor independiente e ITO, legajo de certificados del art. 5.2.6 OGUC, plan de emergencia, plazos del art. 118 LGUC, 1 cuota CORVI, recepciones parciales, variaciones menores y régimen simplificado de obras menores. GENERADO, no es texto oficial.
+
+### Mencionado en
+- [[lguc-titulo-3-cap-2-parrafo-1]] — Permisos: artículos 116 a 120, incluidos los 116 bis A a I, 118 bis, ter y quáter, y 119 bis.
+- [[tema-revisores]] — Cuándo es obligatorio el revisor independiente o el de cálculo, qué revisan, efecto en plazos y derechos (-30%), responsabilidad e inspector técnico de obra. GENERADO, no es texto oficial.
 <!-- generado:fin -->

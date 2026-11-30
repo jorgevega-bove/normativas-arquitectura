@@ -19,3 +19,10 @@ relaciones:
 ## Texto literal
 
 **Artículo 1.1.4.** Cuando las Secretarías Ministeriales de Vivienda y Urbanismo otorguen permisos de construcción a falta del Director de Obras Municipales, tendrán derecho a cobrar el 50% de los derechos correspondientes.
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Mencionado en
+- [[oguc-titulo-1-cap-1]] — Normas de competencia, definiciones y plazos de la OGUC (arts. 1.1.1 a 1.1.7).
+<!-- generado:fin -->

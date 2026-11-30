@@ -285,3 +285,26 @@ En este último caso, el aviso debe contener la siguiente información:
 - N° inscripción del certificador en el Registro de la Ley N° 20.296.
 
 La Dirección de Obras Municipales, archivará los certificados ingresados en la oportunidad señalada en la Carpeta de Ascensores e Instalaciones similares, contenida en el expediente correspondiente al respectivo permiso de edificación. El no ingreso oportuno de estos certificados, también deberá ser puesto en conocimiento por la Dirección de Obras Municipales al Juzgado de Policía Local.
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Citado por
+- [[oguc-5.1.4]] — Antecedentes y trámite para obra menor (15 días), ampliación de vivienda social, regularización anterior a 1959, alteración, reparación, reconstrucción, cambio de destino, demolición e instalaciones de residuos; algunas con declaración jurada.
+- [[oguc-5.1.6]] — Documentos para el permiso de obra nueva: solicitud, CIP, planos, cuadro de superficies, cálculo estructural, especificaciones, topografía e informes de revisores; regla simplificada para proyectos menores.
+- [[oguc-5.2.6]] — La recepción definitiva solo se pide con la obra terminada y la urbanización recibida; se acompañan el expediente completo y certificados de agua, electricidad, gas, ascensores, informe de control de calidad y otros.
+- [[oguc-5.2.9]] — Después de la recepción definitiva la DOM puede fiscalizar en cualquier momento seguridad, conservación, accesibilidad universal y la mantención y certificación de ascensores y escaleras mecánicas.
+- [[oguc-7.2.2]] — Regularización simplificada de construcciones sin permiso ni recepción en zona de catástrofe, dañadas y parte de un plan de reconstrucción: solo normas urbanísticas básicas, habitabilidad, estructura e instalaciones; la DOM resuelve en 30 días.
+- [[oguc-7.2.3]] — Permisos simplificados en zonas de catástrofe para reconstruir viviendas o edificaciones dañadas, edificar nuevas dentro de un plan y reponer (aumento máx. 20%); solo normas urbanísticas básicas; declaración jurada de inicio si no hay restricciones.
+- [[oguc-anexo-ds-37-2016]] — Transitorio D.S. 37/2016: ascensores y escaleras mecánicas existentes o en trámite quedan sujetos a mantención y certificación (art. 5.9.5), en el mes según último dígito del número municipal; fija primera certificación, carpeta y defectos graves.
+
+### Es fundamento de
+- [[doc-carpeta-ascensores]] — Plano general, especificaciones y estudio de ascensores, montacargas, escaleras o rampas mecánicas, cuando el proyecto los contempla. GENERADO, no es texto oficial.
+- [[doc-certificados-instalaciones]] — Certificados y declaraciones de las instalaciones interiores ejecutadas, emitidos por la empresa sanitaria o autoridad, la SEC o los instaladores; se exigen para la recepción definitiva, la DJ de término y el expediente de obras sin permiso del art. 5.1.2. GENERADO, no es texto oficial.
+- [[tramite-permiso-alteracion-reparacion-reconstruccion]] — Permiso del art. 5.1.4 N° 3 OGUC para alterar (incluye restauración, rehabilitación y remodelación), reparar o reconstruir un edificio existente: antecedentes de las partes que cambian, derechos del 1 %, y regla clave desde el 25-04-2026: fuera de inmuebles o áreas de protección patrimonial estas obras deben ir por declaración jurada, no por permiso. GENERADO, no es texto oficial.
+- [[tramite-recepcion-definitiva]] — Trámite final ante la DOM para que una obra con permiso pueda habitarse o usarse: cuándo pedirla (obra totalmente terminada o parte habilitable), informes del arquitecto, revisor independiente e ITO, legajo de certificados del art. 5.2.6 OGUC, plan de emergencia, plazos del art. 118 LGUC, 1 cuota CORVI, recepciones parciales, variaciones menores y régimen simplificado de obras menores. GENERADO, no es texto oficial.
+
+### Mencionado en
+- [[oguc-titulo-5-cap-9]] — Capítulo sobre instalaciones domiciliarias y pavimentación de calzadas interiores: agua potable, alcantarillado, electricidad, gas, calefacción, ascensores y telecomunicaciones (arts. 5.9.1 a 5.9.7).
+- [[tema-instalaciones-servicios-higienicos]] — Entrada para instalaciones domiciliarias y su acreditación en la recepción (5.9.x OGUC), aguas grises, ascensores, telecomunicaciones y dotación de servicios higiénicos por destino. GENERADO.
+<!-- generado:fin -->

@@ -21,3 +21,10 @@ relaciones:
 ## Texto literal
 
 “Límite urbano”: línea imaginaria que delimita las áreas urbanas y de extensión urbana establecidas en los instrumentos de planificación territorial, diferenciándolos del resto del área comunal.
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Mencionado en
+- [[tema-subdivision-loteo-urbanizacion]] — Entrada para dividir predios y urbanizar: subdivisión, loteo con urbanización, divisiones afectas, copropiedad en predio afecto, urbanizaciones voluntarias (D.S. 5/2025), cesiones obligatorias y voluntarias del art. 70 LGUC, urbanizador, garantías, recepción de urbanización y subdivisión rural. GENERADO.
+<!-- generado:fin -->

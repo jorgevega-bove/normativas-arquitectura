@@ -20,4 +20,8 @@ relaciones:
 **Artículo 149º.-** Cualquiera persona podrá denunciar a la Municipalidad las obras que amenacen ruina o que, por el mal estado de ciertas partes de ella, pudieren originar la caída de materiales o elementos de la construcción, sin perjuicio de la obligación de la Dirección de Obras Municipales de solicitar del Alcalde que ordene la demolición del todo o parte de dichas obras.
 
 <!-- generado:inicio -->
+## Referenciado por
+
+### Mencionado en
+- [[lguc-titulo-3-cap-2-parrafo-7]] — Demoliciones: artículos 148 a 157.
 <!-- generado:fin -->

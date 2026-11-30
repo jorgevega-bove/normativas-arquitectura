@@ -18,3 +18,11 @@ relaciones:
 ## Texto literal
 
 **Artículo 6.5.3.** Los métodos de cálculo de estructuras serán los indicados en las normas del Instituto Nacional de Normalización o los que determine el Ministerio de Vivienda y Urbanismo, de acuerdo con las normas especiales. Dichas normas deberán aceptar el empleo de métodos especiales de cálculo, exigiéndose en estos casos un completo control de la calidad de los materiales por parte de un laboratorio de ensayes responsable y que se deje establecido dicho método en la memoria explicativa.
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Mencionado en
+- [[oguc-titulo-6-cap-5]] — Construcciones con financiamiento del Estado (arts. 6.5.1 a 6.5.4).
+- [[tema-vivienda-economica-dfl2]] — Entrada para viviendas económicas hasta 140 m² (DFL 2 y Título 6 OGUC): beneficios, conjuntos del art. 6.1.8, loteos DFL 2, vivienda social y progresiva, densificación e integradas. GENERADO.
+<!-- generado:fin -->

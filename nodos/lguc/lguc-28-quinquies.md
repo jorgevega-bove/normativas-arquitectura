@@ -39,4 +39,20 @@ Las normas precedentes se aplicarán también cuando se declare la nulidad total
 Lo dispuesto en este artículo regirá sin perjuicio de las normas que respecto de las áreas de extensión urbana establezcan los Planes Reguladores Intercomunales.
 
 <!-- generado:inicio -->
+## Referenciado por
+
+### Citado por
+- [[oguc-1.4.4]] — La DOM emite el Certificado de Informaciones Previas (CIP) en 7 días (15 sin catastro) con las normas urbanísticas del predio; vale mientras no cambie la normativa. Detalla su contenido y el reclamo ante la Seremi.
+- [[oguc-2.1.2]] — Enumera los IPT por ámbito de competencia: plan regulador intercomunal o metropolitano, comunal, seccional y límite urbano. Define las normas supletorias aplicables donde no hay plan regulador comunal o seccional.
+- [[oguc-2.1.3]] — Cada IPT se elabora según su ámbito de competencia; en territorios no planificados puede fijar disposiciones transitorias supletorias del otro nivel, que caducan al entrar en vigencia el instrumento propio y no obligan al nuevo.
+- [[oguc-6.6.4]] — Las Seremi (o la DDU) proponen al Minvu los beneficios de normas urbanísticas, de oficio o a solicitud de municipios o gobiernos regionales (respuesta en 20 días hábiles), con informe de potencial urbano y tope de densidad de 800, 600 o 400 hab/ha.
+
+### Es fundamento de
+- [[tramite-certificado-informaciones-previas]] — Cómo pedir a la DOM el certificado con las normas urbanísticas que rigen un predio: quién puede pedirlo (cualquier interesado), formulario 5.1 con croquis, plazo de 7 días (15 sin catastro), contenido, vigencia mientras no cambien las normas, y reclamo ante la SEREMI si no se ajusta a derecho. Sirve también como certificado de número y de afectación a utilidad pública. GENERADO, no es texto oficial.
+
+### Mencionado en
+- [[lguc-titulo-2-cap-2-parrafo-preliminar]] — Ámbitos de competencia y medidas de transparencia en la planificación urbana: artículos 28 a 28 undecies.
+- [[tema-altura-edificacion]] — Entrada para la altura máxima: cómo se expresa y mide (metros, 3,50 m por piso), mansardas, elementos sobre la azotea, aumentos por conjunto armónico, límites por material y altura sin plan regulador. GENERADO.
+- [[tema-constructibilidad-ocupacion-densidad]] — Entrada para coeficientes de constructibilidad y ocupación de suelo, densidad (hab/ha, 2,8 y 1,4 hab/vivienda), cómo se calcula la superficie edificada (100%/50%, subterráneos) y predios en dos zonas. GENERADO.
+- [[tema-sistemas-agrupamiento]] — Entrada para los tipos de agrupamiento (aislada, pareada, continua), el pareo simultáneo, la edificación continua y sus excepciones, aislada sobre continua y ampliaciones de casas pareadas. GENERADO.
 <!-- generado:fin -->

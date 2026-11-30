@@ -29,4 +29,8 @@ d) Coordinar acciones de socialización y capacitación para jóvenes líderes d
 e) Informar en los colegios y difundir en los mismos, el Plan de Gestión de Episodios Críticos durante el invierno con apoyo de los comités ambientales de las Unidades Educativas.
 
 <!-- generado:inicio -->
+## Referenciado por
+
+### Mencionado en
+- [[ppda-concepcion-cap-8]] — Programa de difusión y educación (artículos 85 a 87): educación ambiental, calidad del aire, certificación ambiental escolar y educación no formal.
 <!-- generado:fin -->

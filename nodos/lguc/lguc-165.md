@@ -33,4 +33,19 @@ La limitación de los porcentajes antes señalados no regirá en las zonas en qu
 La falta de concordancia entre los destinos admitidos en el inciso primero y los permitidos por el plan regulador no será causal para la denegación o caducidad de las patentes municipales requeridas para el funcionamiento de tales destinos. No podrán acogerse a esta disposición los comercios que tengan por objeto el expendio y/o venta de bebidas alcohólicas, el establecimiento de juegos electrónicos, salones de pool, juegos de azar, la exhibición de videos u otros que provoquen ruidos molestos.
 
 <!-- generado:inicio -->
+## Referenciado por
+
+### Citado por
+- [[oguc-6.1.6]] — En proyectos con usos no habitacionales (art. 165 LGUC) se distingue la superficie común habitacional, ligada a las viviendas, de la común no habitacional, que sirve a otros usos.
+
+### Interpretado por
+- [[ddu-091]] — Para el límite de uso no habitacional en viviendas económicas (art. 165 LGUC: 20% o 30%), la superficie edificada se calcula sobre el terreno natural, excluyendo los pisos subterráneos del art. 6.1.7 OGUC.
+
+### Es fundamento de
+- [[tramite-vivienda-economica-dfl2]] — Qué es una vivienda económica o 'DFL 2' (hasta 140 m² edificados por vivienda), cómo se acoge el proyecto al pedir el permiso, qué normas especiales tiene en la OGUC (art. 6.1.5 superficies comunes, 6.1.8 conjuntos hasta 4 pisos, 6.2.5 loteo DFL 2) y qué beneficios tributarios da (contribuciones, rentas de arriendo, herencias), solo para personas naturales y hasta dos viviendas, desde la recepción definitiva. GENERADO, no es texto oficial.
+
+### Mencionado en
+- [[lguc-titulo-4]] — Viviendas económicas: artículos 162 a 167 de la LGUC.
+- [[tema-cambio-destino-usos-suelo]] — Tipos de uso de suelo, clases y escalas de equipamiento, actividades en una vivienda, usos congelados, patentes y autorización de cambio de destino. GENERADO, no es texto oficial.
+- [[tema-vivienda-economica-dfl2]] — Entrada para viviendas económicas hasta 140 m² (DFL 2 y Título 6 OGUC): beneficios, conjuntos del art. 6.1.8, loteos DFL 2, vivienda social y progresiva, densificación e integradas. GENERADO.
 <!-- generado:fin -->

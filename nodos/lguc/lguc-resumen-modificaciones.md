@@ -84,4 +84,8 @@ RESUMEN DE MODIFICACIONES Y RECTIFICACIONES DE LA LEY GENERAL DE URBANISMO Y CON
 | Ley 21.826 | D.O. 24.06.26 | Modifica textos legales que indica para agilizar la obtención de permisos de urbanización y edificación. |
 
 <!-- generado:inicio -->
+## Referenciado por
+
+### Mencionado en
+- [[lguc]] — Ley General de Urbanismo y Construcciones (DFL 458): resumen de modificaciones y Títulos I a V (disposiciones generales, planificación urbana, construcción, viviendas económicas, aportes al espacio público), Título Final y transitorios.
 <!-- generado:fin -->

@@ -21,4 +21,8 @@ Artículo 3.o Para la aplicación de este decreto con fuerza de ley y mientras s
 Podrán acogerse también a los beneficios de la presente ley las viviendas cuya construcción se inicie entre la fecha de vigencia de este decreto con fuerza de ley y el 31 de Diciembre de 1959, y cuyos proyectos se hayan ajustado a la ley número 9,135, su reglamento y sus modificaciones posteriores. La fecha de iniciación se probará con el certificado de permiso de construcción otorgado por la Municipalidad correspondiente.
 
 <!-- generado:inicio -->
+## Referenciado por
+
+### Mencionado en
+- [[dfl-2-1959-transitorios]] — Agrupa los 18 artículos transitorios del DFL 2/1959: recepción de obras anteriores, rebajas de deudas, régimen de la Ordenanza de Construcciones Económicas, traspaso de personal y contratos de las cajas de previsión.
 <!-- generado:fin -->

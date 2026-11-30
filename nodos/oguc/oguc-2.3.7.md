@@ -22,3 +22,14 @@ relaciones:
 **Artículo 2.3.7.** Las Secretarías Regionales Ministeriales de Vivienda y Urbanismo, al efectuar los estudios de la vialidad urbana necesarios para la elaboración de los Planes Reguladores Intercomunales o Metropolitanos, considerarán en su calidad de carácter indicativo, las recomendaciones contenidas en el Manual de Vialidad Urbana, aprobado por D.S. N° 827, de 2008, del Ministerio de Vivienda y Urbanismo, o en el instrumento que lo reemplace, en tanto tales indicaciones no se contrapongan con esta Ordenanza.
 
 Asimismo, los Planes Reguladores Intercomunales o Metropolitanos podrán disponer las condiciones de diseño que deberán considerar los Planes Reguladores Comunales o Seccionales en las intervenciones que contemplaren sobre las vías propias del nivel superior de planificación territorial.
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Citado por
+- [[oguc-2.3.9]] — Los proyectos de pavimentación de vías públicas deben ceñirse a los arts. 2.3.7 y 2.3.8 y contar con patrocinio de un profesional competente.
+- [[oguc-2.3.10]] — Los profesionales que proyectan vías públicas deben cumplir las normas oficiales y pueden usar complementariamente el Manual de Vialidad Urbana y el Manual de Carreteras del MOP.
+
+### Mencionado en
+- [[oguc-titulo-2-cap-3]] — Trazados viales urbanos: clasificación y características de las vías (arts. 2.3.1 a 2.3.10).
+<!-- generado:fin -->

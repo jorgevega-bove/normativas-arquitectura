@@ -25,3 +25,10 @@ Para la demolición de muros, cierros y demás elementos constructivos contiguos
 <!-- pág. 467 -->
 
 Los escombros o desechos de la demolición deberán depositarse en lugares autorizados. El incumplimiento será sancionado por el Juzgado de Policía Local correspondiente.
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Mencionado en
+- [[oguc-titulo-5-cap-8]] — Capítulo sobre faenas constructivas: cierros provisionales, andamios, excavaciones para subterráneos y demoliciones (arts. 5.8.1 a 5.8.12).
+<!-- generado:fin -->

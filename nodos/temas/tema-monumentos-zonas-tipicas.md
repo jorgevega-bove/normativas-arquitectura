@@ -86,3 +86,14 @@ No transcritas (materia según índice):
 - **La autorización es previa:** la del CMN se obtiene antes de ejecutar ([[ley-17288-30]]); las obras iniciadas sin ella se denuncian como obra nueva ([[ds-223-2016-29]]).
 - **Obras sin permiso municipal:** aunque una obra no requiera permiso de la DOM ([[oguc-5.1.2]]), en zona típica la mera conservación igual requiere autorización del CMN ([[ley-17288-30]]).
 - **Dependencia del IPT y de la declaratoria:** las reglas de cada zona están en su decreto, en los lineamientos de intervención del CMN o en el PRC, fuera del grafo.
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Mencionado en
+- [[tema-areas-riesgo]] — Entrada para predios en áreas de riesgo (inundación, remoción, falla geológica, volcán) o zonas no edificables: art. 60 LGUC, 2.1.17 OGUC, estudio fundado de riesgo, protección costera. GENERADO.
+- [[tema-conjunto-armonico-fusion]] — Entrada para el conjunto armónico (condiciones de dimensión y localización, aumentos de constructibilidad y altura, proyectos en varios predios) y el +30% de constructibilidad por fusión (art. 63 LGUC). GENERADO.
+- [[tema-estacionamientos]] — Entrada para estacionamientos: dotación del plan regulador, rebajas, otro predio, medidas 2,5 x 5 m, cuota para discapacidad, bicicletas, accesos y rampas, edificios de estacionamiento. GENERADO.
+- [[tema-seguridad-incendio]] — Entrada para seguridad contra incendio (Cap. 4.3 OGUC): tipos a–d y resistencia F, muros cortafuego, zona vertical de seguridad, detección, alumbrado, redes, compartimentación y Bomberos. GENERADO.
+- [[tema-sistemas-agrupamiento]] — Entrada para los tipos de agrupamiento (aislada, pareada, continua), el pareo simultáneo, la edificación continua y sus excepciones, aislada sobre continua y ampliaciones de casas pareadas. GENERADO.
+<!-- generado:fin -->

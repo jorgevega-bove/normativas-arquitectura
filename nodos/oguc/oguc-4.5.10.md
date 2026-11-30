@@ -35,3 +35,10 @@ En cada piso, la distancia de las escaleras desde su última grada hasta la puer
 Las cajas de escaleras que sirvan pisos donde se ubiquen recintos correspondientes a sala cuna, deberán tener una protección no escalable, de una altura mínima de 1,40 m, diseñada de manera de impedir la caída de los niños por la escalera o al vacío.
 
 Todas las escaleras a que se refiere el presente artículo deberán tener siempre un recubrimiento de material antideslizante.
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Mencionado en
+- [[oguc-titulo-4-cap-5]] — Locales escolares y hogares estudiantiles (arts. 4.5.1 a 4.5.14).
+<!-- generado:fin -->

@@ -21,4 +21,8 @@ relaciones:
 **Artículo 153º.-** Transcurrido el plazo a que se refiere el artículo 150º o desechada la solicitud de reposición en el caso del artículo precedente, la Alcaldía dispondrá que se proceda sin más trámite, a la demolición de la obra ruinosa o de la parte de la misma que corresponda, por cuenta del propietario y con el auxilio de la fuerza pública, previo desalojo de los ocupantes del inmueble.
 
 <!-- generado:inicio -->
+## Referenciado por
+
+### Mencionado en
+- [[lguc-titulo-3-cap-2-parrafo-7]] — Demoliciones: artículos 148 a 157.
 <!-- generado:fin -->

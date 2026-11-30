@@ -30,3 +30,15 @@ Profesional competente, independiente del constructor, que fiscaliza que las obr
 ## Responsabilidad
 
 Si incumple sus funciones de supervisión, responde subsidiariamente con el constructor por los daños derivados de fallas o defectos [[lguc-143]]; ver también el art. 18 LGUC [[lguc-18]].
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Emite
+- [[doc-informe-ito]] — Informe del ITO, cuando la obra lo tuvo, que señala que se construyó conforme a las normas técnicas y al permiso con sus modificaciones; se acompaña a la recepción definitiva. El ITO es obligatorio en edificios de uso público. GENERADO, no es texto oficial.
+
+### Mencionado en
+- [[actor-constructor]] — Profesional competente (o empresa que actúa por uno) a cargo de ejecutar la obra: mantiene en obra el Libro de Obras, el legajo y las medidas de gestión y control de calidad, informa y declara su cumplimiento al terminar y responde por fallas de construcción. GENERADO, no es texto oficial.
+- [[doc-libro-obras]] — Libro que se mantiene en la obra desde su inicio, donde arquitecto, calculista, constructor, ITO e inspectores municipales registran instrucciones y observaciones; se presenta a la DOM con la recepción o la DJ de término junto con las medidas de gestión y control de calidad. GENERADO, no es texto oficial.
+- [[tramite-recepcion-definitiva]] — Trámite final ante la DOM para que una obra con permiso pueda habitarse o usarse: cuándo pedirla (obra totalmente terminada o parte habilitable), informes del arquitecto, revisor independiente e ITO, legajo de certificados del art. 5.2.6 OGUC, plan de emergencia, plazos del art. 118 LGUC, 1 cuota CORVI, recepciones parciales, variaciones menores y régimen simplificado de obras menores. GENERADO, no es texto oficial.
+<!-- generado:fin -->

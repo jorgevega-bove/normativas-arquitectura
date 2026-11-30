@@ -24,3 +24,14 @@ relaciones:
 <!-- pág. 238 -->
 
 Los locales no habitables sin ventanas o con ventanas fijas deberán ventilarse a través de un local habitable, o bien contemplar algún sistema de renovación de aire.
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Citado por
+- [[oguc-6.4.1]] — Las condiciones arquitectónicas de la vivienda económica quedan a iniciativa del arquitecto, respetando habitabilidad (4.1.1 a 4.1.3). Fija programa mínimo de recintos y permite 16 m2 exteriores adicionales en regiones del sur y austral.
+
+### Mencionado en
+- [[oguc-titulo-4-cap-1]] — Condiciones de habitabilidad: requisitos de diseño, accesibilidad, iluminación, ventilación y dimensiones de las edificaciones (arts. 4.1.1 a 4.1.17).
+- [[tema-habitabilidad]] — Entrada para habitabilidad (Cap. 4.1 OGUC): locales habitables, altura mínima 2,30 m, ventanas, ductos, acústica, distancias entre edificios de un proyecto, mansarda y exigencias por destino. GENERADO.
+<!-- generado:fin -->

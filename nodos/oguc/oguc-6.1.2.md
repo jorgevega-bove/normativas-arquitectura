@@ -34,3 +34,26 @@ relaciones:
 - Informe de potencial urbano: análisis fundado, efectuado a partir de los elementos de diagnóstico referidos en el artículo 6.6.4. de esta Ordenanza, que sirve de antecedente para el establecimiento de beneficios de normas urbanísticas a los predios ubicados dentro en un determinado polígono, que se destinen a la construcción de proyectos de viviendas integradas.
 
 - Proyecto de viviendas integradas: proyecto residencial que induce o colabora a mejorar los niveles de integración social urbana debido a que está conformado por viviendas destinadas a beneficiarios de los programas habitacionales del Estado o que contempla el porcentaje mínimo de tales viviendas requerido para ser calificado como tal, conforme a lo establecido en el artículo 6.6.1. de esta Ordenanza.
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Contiene
+- [[def-oguc-informe-de-potencial-urbano]] — Análisis fundado, basado en el diagnóstico del artículo 6.6.4, que sirve para establecer beneficios de normas urbanísticas a predios de un polígono destinados a viviendas integradas.
+- [[def-oguc-infraestructura-sanitaria]] — Etapa inicial de un proyecto de vivienda social: unidad sanitaria con cocina y baño (inodoro, lavamanos, ducha) en sitio de al menos 100 m² (un piso) o 60 m² (dos o más pisos).
+- [[def-oguc-proyecto-de-viviendas-integradas]] — Proyecto residencial que mejora la integración social urbana por tener viviendas para beneficiarios de programas habitacionales del Estado o el porcentaje mínimo del artículo 6.6.1.
+- [[def-oguc-vivienda-economica]] — Vivienda construida según el DFL 2 de 1959, por ex Corporaciones o SERVIU, o edificios rehabilitados convertidos en vivienda, con superficie edificada hasta 140 m2.
+- [[def-oguc-vivienda-progresiva]] — Vivienda definida en el D.S. Nº 140 del Minvu de 1990.
+- [[def-oguc-vivienda-social]] — Vivienda económica de carácter definitivo con valor de tasación hasta 400 UF (hasta un 30% más en condominios de viviendas sociales), con características técnicas del título.
+
+### Citado por
+- [[oguc-2.1.19]] — Predios rústicos: subdivisión libre en lotes de 0,5 ha o más (DL 3.516, con certificado SAG); lotes menores y construcciones del art. 55 LGUC requieren informe Seremi Minvu y autorización Agricultura; vivienda hasta 1.000 UF (presupuesto +30%).
+- [[oguc-6.4.1]] — Las condiciones arquitectónicas de la vivienda económica quedan a iniciativa del arquitecto, respetando habitabilidad (4.1.1 a 4.1.3). Fija programa mínimo de recintos y permite 16 m2 exteriores adicionales en regiones del sur y austral.
+
+### Es fundamento de
+- [[tramite-vivienda-economica-dfl2]] — Qué es una vivienda económica o 'DFL 2' (hasta 140 m² edificados por vivienda), cómo se acoge el proyecto al pedir el permiso, qué normas especiales tiene en la OGUC (art. 6.1.5 superficies comunes, 6.1.8 conjuntos hasta 4 pisos, 6.2.5 loteo DFL 2) y qué beneficios tributarios da (contribuciones, rentas de arriendo, herencias), solo para personas naturales y hasta dos viviendas, desde la recepción definitiva. GENERADO, no es texto oficial.
+
+### Mencionado en
+- [[oguc-titulo-6-cap-1]] — Disposiciones generales y definiciones del reglamento de viviendas económicas (arts. 6.1.1 a 6.1.12).
+- [[tema-vivienda-economica-dfl2]] — Entrada para viviendas económicas hasta 140 m² (DFL 2 y Título 6 OGUC): beneficios, conjuntos del art. 6.1.8, loteos DFL 2, vivienda social y progresiva, densificación e integradas. GENERADO.
+<!-- generado:fin -->

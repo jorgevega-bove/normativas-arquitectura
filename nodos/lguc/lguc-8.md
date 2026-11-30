@@ -22,4 +22,8 @@ relaciones:
 Cuando no hubiere oponentes al cargo, o cuando los ingresos municipales no fueren suficientes para costearlo, la Municipalidad deberá contratar, por un período determinado, los servicios de un profesional particular o que desempeñe otro cargo en la misma comuna o provincia. La remuneración por estos servicios se fijará de acuerdo al arancel de honorarios del Colegio respectivo, y será compatible con la de otros cargos que desempeñe.
 
 <!-- generado:inicio -->
+## Referenciado por
+
+### Mencionado en
+- [[lguc-titulo-1-cap-2]] — Funcionarios: artículos 8 a 15 de la LGUC.
 <!-- generado:fin -->

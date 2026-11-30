@@ -29,4 +29,13 @@ PARRAFO 2º.- De los conjuntos armónicos.
 - [[lguc-109]] Artículo 109
 
 <!-- generado:inicio -->
+## Referenciado por
+
+### Contiene
+- [[lguc-107]] — Los planes reguladores pueden variarse en agrupación, constructibilidad, alturas y tamaño de predio para proyectos de conjunto armónico, agrupaciones relacionadas que forman una unidad espacial distinta del sector.
+- [[lguc-108]] — Los Asesores Urbanistas pueden autorizar excepciones a la ordenanza local en conjuntos armónicos si no se afectan espacios públicos, línea de edificación, destino ni asoleamiento de colindantes; dudas se consultan a la Seremi.
+- [[lguc-109]] — Las condiciones mínimas para aplicar el concepto de conjunto armónico se reglamentan en la Ordenanza General.
+
+### Mencionado en
+- [[lguc-titulo-3-cap-1]] — Normas de diseño: diseño de obras de urbanización y edificación, conjuntos armónicos, y edificios acogidos a la Ley de Propiedad Horizontal.
 <!-- generado:fin -->

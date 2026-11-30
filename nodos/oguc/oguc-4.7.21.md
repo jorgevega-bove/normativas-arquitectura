@@ -34,3 +34,12 @@ relaciones:
 Además de los artefactos indicados en los números 1. al 4., habrá un lavamanos por cada inodoro independiente y cuando éstos estén agrupados en una sola unidad, habrá como mínimo un lavamanos por cada 4 inodoros.
 
 Los teatros y otros locales de reuniones, deberán contar con un recinto independiente destinado a servicio higiénico para personas con discapacidad conforme a los requisitos y características establecidas en el artículo 4.1.7. de esta Ordenanza, debiendo agregarse un recinto más por cada 200 personas o fracción que exceda de esa cantidad.
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Mencionado en
+- [[oguc-titulo-4-cap-7]] — Teatros y otros locales de reuniones (arts. 4.7.1 a 4.7.25).
+- [[tema-accesibilidad-universal]] — Entrada para accesibilidad universal: art. 4.1.7 OGUC (ruta accesible, rampas, puertas, ascensores, baño accesible), espacio público (2.2.8), Ley 20.422 y plazos para edificios existentes. GENERADO.
+- [[tema-instalaciones-servicios-higienicos]] — Entrada para instalaciones domiciliarias y su acreditación en la recepción (5.9.x OGUC), aguas grises, ascensores, telecomunicaciones y dotación de servicios higiénicos por destino. GENERADO.
+<!-- generado:fin -->

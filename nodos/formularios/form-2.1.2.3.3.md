@@ -57,3 +57,18 @@ PDF oficial: <https://www.minvu.gob.cl/wp-content/uploads/2019/07/2.1.2.3.3-DJ-d
 ## Fundamento
 
 [[lguc-143]], [[lguc-144]], [[lguc-144-bis]], [[oguc-1.6.7]], [[oguc-1.6.8]], [[oguc-1.6.11]], [[oguc-1.6.12]], [[oguc-1.6.13]], [[oguc-1.6.14]], [[oguc-5.2.6]], [[def-oguc-alteracion]], [[ddu-543]].
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Formulario usado por
+- [[tramite-declaracion-jurada-termino-obras]] — Trámite final de las obras ejecutadas con declaración jurada de inicio: el propietario y el arquitecto declaran que se ejecutaron conforme a ella; con el comprobante de archivo la obra puede habitarse y equivale a recepción definitiva para efectos de responsabilidades. No paga derechos. GENERADO, no es texto oficial.
+
+### Mencionado en
+- [[form-2-7.2]] — Formulario con que el propietario y el arquitecto piden a la DOM la recepción definitiva, parcial o total, de una ampliación mayor de 100 m² con permiso; lista informes, certificados de instalaciones y modificaciones menores. GENERADO, no es texto oficial.
+- [[form-2-7.3]] — Formulario con que el propietario y el arquitecto piden a la DOM la recepción definitiva, parcial o total, de una obra de alteración ejecutada con permiso; lista informes, certificados de instalaciones y modificaciones menores. GENERADO, no es texto oficial.
+- [[form-2-7.4]] — Formulario con que el propietario y el arquitecto piden a la DOM la recepción definitiva, parcial o total, de una obra de reconstrucción ejecutada con permiso; lista informes, certificados de instalaciones y modificaciones menores. GENERADO, no es texto oficial.
+- [[form-2-7.5]] — Formulario con que el propietario y el arquitecto piden a la DOM la recepción definitiva, parcial o total, de una obra de reparación ejecutada con permiso; lista informes, certificados de instalaciones y modificaciones menores. GENERADO, no es texto oficial.
+- [[form-2.1.2.1.3]] — Formulario obligatorio para habilitar por declaración jurada (sin permiso) la alteración de un edificio que no esté en área de protección patrimonial ni sea inmueble protegido (art. 5.1.4 n.º 3 OGUC, D.S. 10 de 2025); derechos 0,75 %. GENERADO, no es texto oficial.
+- [[form-2.1.2.3.5]] — Formulario con que el propietario y el arquitecto declaran terminada una reparación habilitada por DJ de inicio; su archivo, sin derechos, equivale a la recepción definitiva. Pide los antecedentes del art. 5.2.6 y la nómina de profesionales. GENERADO, no es texto oficial.
+<!-- generado:fin -->

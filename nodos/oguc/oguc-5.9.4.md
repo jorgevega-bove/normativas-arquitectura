@@ -54,3 +54,12 @@ Los conductos de humo deberán tener en su base una puerta de registro de ajuste
 9. En las instalaciones de vapor de baja presión deberán instalarse trampas de vapor en los retornos de los radiadores.
 
 10. Las cañerías de alimentación de los radiadores deberán instalarse de manera que puedan dilatarse libremente y en los cruces de losas o muros deberán dejarse pasos entubados para las cañerías.
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Mencionado en
+- [[oguc-titulo-5-cap-9]] — Capítulo sobre instalaciones domiciliarias y pavimentación de calzadas interiores: agua potable, alcantarillado, electricidad, gas, calefacción, ascensores y telecomunicaciones (arts. 5.9.1 a 5.9.7).
+- [[tema-instalaciones-servicios-higienicos]] — Entrada para instalaciones domiciliarias y su acreditación en la recepción (5.9.x OGUC), aguas grises, ascensores, telecomunicaciones y dotación de servicios higiénicos por destino. GENERADO.
+- [[tema-seguridad-incendio]] — Entrada para seguridad contra incendio (Cap. 4.3 OGUC): tipos a–d y resistencia F, muros cortafuego, zona vertical de seguridad, detección, alumbrado, redes, compartimentación y Bomberos. GENERADO.
+<!-- generado:fin -->

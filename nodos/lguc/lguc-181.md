@@ -27,4 +27,12 @@ relaciones:
 Se incluirán dentro de esta rendición las medidas de mitigación a que se refiere el artículo 170, y los estudios, proyectos, obras y medidas que regula el artículo 179, recepcionadas y garantizadas, y las incluidas en los permisos aprobados, consignando las garantías a que alude el artículo 173 que obren en poder del municipio y la situación de los fondos obtenidos por el cobro de garantías.
 
 <!-- generado:inicio -->
+## Referenciado por
+
+### Citado por
+- [[ley-20958-1]] — Modifica la LGUC: planos de detalle (art. 28 ter) y Título V (arts. 168-186) con mitigaciones viales (informe IMIV, plazo de 60 días), aportes al espacio público en dinero u obras, planes de inversión y aportes reembolsables.
+
+### Mencionado en
+- [[lguc-titulo-5-cap-3]] — Aportes al espacio público: artículos 175 a 182.
+- [[tema-aportes-espacio-publico-imiv]] — Aporte al espacio público por densificación (densidad × 11 / 2.000, tope 44%, pago antes de la recepción), IMIV y planes de inversiones (Ley 20.958). GENERADO, no es texto oficial.
 <!-- generado:fin -->

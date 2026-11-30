@@ -50,3 +50,19 @@ relaciones:
 Los servicios artesanales y los profesionales se entenderán siempre incluidos en cualquier uso de suelo destinado a equipamiento. Asimismo, los demás servicios se entenderán también incluidos en cualquier tipo de equipamiento, salvo prohibición expresa del Instrumento de Planificación Territorial respectivo.
 
 Cuando un proyecto contemple actividades de dos o más tipos de equipamiento, se admitirán todas ellas si al menos dos tercios de la superficie edificada con tal destino fuere compatible con uso de suelo contemplado en el Instrumento de Planificación Territorial, y las demás actividades no estuvieren expresamente prohibidas en el mismo.
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Citado por
+- [[oguc-2.1.32]] — Los IPT pueden distinguir clases de equipamiento y limitar o fomentar actividades; si asignan equipamiento sin especificar clase, se admiten todas según las escalas de los arts. 2.1.33 y 2.1.36.
+- [[oguc-4.1.10]] — Acondicionamiento térmico de la envolvente en uso residencial y equipamiento de educación y salud: transmitancia U máxima por zona térmica A a I (NCh 1079) para techumbre, muros, piso y puertas; ventanas, condensación, infiltración y ventilación.
+- [[oguc-4.8.2]] — Instalaciones deportivas por carga de ocupación: vecinal (hasta 1.000), comunal (1.000-5.000) y regional o nacional (sobre 5.000); ubicación según IPT; camarines accesibles, primeros auxilios sobre 100 espectadores, graderías 0,75 x 0,50 m.
+- [[oguc-5.1.4]] — Antecedentes y trámite para obra menor (15 días), ampliación de vivienda social, regularización anterior a 1959, alteración, reparación, reconstrucción, cambio de destino, demolición e instalaciones de residuos; algunas con declaración jurada.
+- [[oguc-anexo-ds-177-2003]] — Transitorio del D.S. 177/2003: por seis meses los municipios pueden aplicar las clases de equipamiento de sus planes aunque difieran del art. 2.1.33; luego rige ese artículo.
+- [[oguc-anexo-ds-259-2004]] — Transitorio D.S. 259/2004: por un año, se aceptan denominaciones antiguas de escalas y clases de equipamiento, y cuerpos salientes sobre antejardín hasta 2 m (antejardín de 5 m o más) o 1,20 m (menor) si el plan no los regula.
+
+### Mencionado en
+- [[oguc-titulo-2-cap-1]] — Planificación urbana y sus instrumentos: planes intercomunales, comunales y seccionales, límite urbano, imagen objetivo, participación, clases de equipamiento, usos de suelo y normas urbanísticas (arts. 2.1.1 a 2.1.43).
+- [[tema-cambio-destino-usos-suelo]] — Tipos de uso de suelo, clases y escalas de equipamiento, actividades en una vivienda, usos congelados, patentes y autorización de cambio de destino. GENERADO, no es texto oficial.
+<!-- generado:fin -->

@@ -28,3 +28,17 @@ a) Que correspondan a proyectos de viviendas, cuyas unidades no superen los 90 m
 b) Que se emplacen en predios que enfrenten vías expresas o troncales en al menos 20 metros.
 
 *[Modificado por D.S. 68 – D.O. 02.10.2026, elimina la expresión "y/o de uso" y agrega inciso segundo.]*
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Citado por
+- [[oguc-2.6.10]] — En conjuntos armónicos, subir el coeficiente de constructibilidad no permite exceder las alturas incrementadas (art. 2.6.9), ni el aumento de altura excede el coeficiente; ambos siguen sujetos a rasantes y distanciamientos.
+- [[oguc-2.6.16]] — En conjuntos armónicos en varios predios no rigen rasantes ni distanciamientos entre predios del proyecto y se puede redistribuir la capacidad de edificación; modificar exige aceptación de los demás propietarios.
+- [[oguc-2.6.19]] — Los planes reguladores comunales pueden reducir hasta en 25% los incrementos de altura y constructibilidad del conjunto armónico (arts. 2.6.5, 2.6.7 y 2.6.9) si se ubican en zona de conservación histórica.
+
+### Mencionado en
+- [[oguc-titulo-2-cap-6]] — Agrupamiento de los edificios y su relación con el suelo: sistemas de agrupamiento, rasantes, distanciamientos, alturas, coeficientes, subdivisión, conjuntos armónicos y densidad (arts. 2.6.1 a 2.6.19).
+- [[tema-altura-edificacion]] — Entrada para la altura máxima: cómo se expresa y mide (metros, 3,50 m por piso), mansardas, elementos sobre la azotea, aumentos por conjunto armónico, límites por material y altura sin plan regulador. GENERADO.
+- [[tema-conjunto-armonico-fusion]] — Entrada para el conjunto armónico (condiciones de dimensión y localización, aumentos de constructibilidad y altura, proyectos en varios predios) y el +30% de constructibilidad por fusión (art. 63 LGUC). GENERADO.
+<!-- generado:fin -->

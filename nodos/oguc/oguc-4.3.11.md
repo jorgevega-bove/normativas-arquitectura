@@ -22,3 +22,11 @@ relaciones:
 La red eléctrica sin tensión tendrá a lo menos una salida de cada piso, ubicada en un lugar visible, que diste no más de 40 m de cualquier punto de dicho piso y con terminal de conexión de acuerdo a lo que sugiera al efecto el Cuerpo de Bomberos.
 
 Las canalizaciones eléctricas de dichos sistemas deberán ser construidas con resistencia mínima a la acción del fuego correspondiente a la clase F-120.
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Mencionado en
+- [[oguc-titulo-4-cap-3]] — Seguridad contra incendio: resistencia al fuego, clasificación de edificios, compartimentación, extintores, redes, detección y alarma (arts. 4.3.1 a 4.3.29).
+- [[tema-seguridad-incendio]] — Entrada para seguridad contra incendio (Cap. 4.3 OGUC): tipos a–d y resistencia F, muros cortafuego, zona vertical de seguridad, detección, alumbrado, redes, compartimentación y Bomberos. GENERADO.
+<!-- generado:fin -->

@@ -38,4 +38,18 @@ relaciones: {}
 - [[ppda-concepcion-11]] Artículo 11
 
 <!-- generado:inicio -->
+## Referenciado por
+
+### Contiene
+- [[ppda-concepcion-4]] — Toda la leña comercializada en la zona del Plan debe cumplir la NCh2907 (leña seca) y su humedad se verifica según NCh2965; fiscaliza la SMA. Prevalece la norma de leña como combustible si es más exigente.
+- [[ppda-concepcion-5]] — Los comerciantes de leña de la zona del Plan deben inscribirse en un registro obligatorio de la SEREMI de Medio Ambiente en 6 meses e informar mensualmente su stock de leña seca. La SEREMI reporta cada marzo a la SMA.
+- [[ppda-concepcion-6]] — La SEREMI de Medio Ambiente, municipios y SERNAC publican mensualmente en sus sitios web los establecimientos con stock de leña seca NCh2907, según el registro de comerciantes.
+- [[ppda-concepcion-7]] — En 6 meses los comerciantes de leña deben exhibir tablas de conversión de energía, informar por escrito unidades vendidas y humedad, y tener un xilohigrómetro calibrado con electrodos de al menos 20 mm. Fiscaliza la SMA.
+- [[ppda-concepcion-8]] — CONAF coordina en 6 meses una mesa de fiscalización forestal con municipios, SII, Carabineros, SMA y SEREMI para fiscalizar producción, transporte, comercialización y uso de leña.
+- [[ppda-concepcion-9]] — En 12 meses las SEREMI de Agricultura y Economía (CONAF, INDAP, CORFO, SERCOTEC) diseñan programas anuales de fomento para formalizar y mejorar infraestructura y producción de productores y comerciantes de leña.
+- [[ppda-concepcion-10]] — La SEREMI de Economía, con CORFO y SERCOTEC, solicita anualmente recursos desde los seis meses de vigencia para programas que promuevan combustibles sólidos de madera distintos a leña.
+- [[ppda-concepcion-11]] — En doce meses, la SEREMI de Economía con CORFO y SERCOTEC fomenta y prioriza proyectos de inversión regional de energía para calefacción con energías renovables no convencionales.
+
+### Mencionado en
+- [[ppda-concepcion-cap-3]] — Regulación de emisiones por calefacción domiciliaria: calidad de la leña, calidad de los artefactos y mejoramiento térmico de viviendas (subsidios, viviendas nuevas, proyectos inmobiliarios, fiscalización).
 <!-- generado:fin -->

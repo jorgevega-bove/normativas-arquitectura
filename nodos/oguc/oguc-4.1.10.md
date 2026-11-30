@@ -764,3 +764,22 @@ Las edificaciones de la clase educación deberán contar con un sistema de venti
 La tasa de ventilación mínima y los requisitos del sistema de ventilación, necesarios para proveer una calidad de aire interior aceptable, se acreditarán mediante un Informe de cumplimiento de la tasa de ventilación conforme lo señala la NCh 3308.
 
 Las edificaciones de la clase salud estarán eximidas del cumplimiento de las exigencias de ventilación.
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Citado por
+- [[oguc-5.1.6]] — Documentos para el permiso de obra nueva: solicitud, CIP, planos, cuadro de superficies, cálculo estructural, especificaciones, topografía e informes de revisores; regla simplificada para proyectos menores.
+- [[oguc-5.2.6]] — La recepción definitiva solo se pide con la obra terminada y la urbanización recibida; se acompañan el expediente completo y certificados de agua, electricidad, gas, ascensores, informe de control de calidad y otros.
+- [[oguc-anexo-ds-115-1999]] — Transitorio del D.S. 115/1999: el art. 4.1.10 rige 180 días corridos después de la publicación del decreto.
+- [[oguc-anexo-ds-192-2006]] — Transitorio del D.S. 192/2006: el art. 4.1.10 en su nuevo texto rige un año después de publicado el decreto.
+
+### Es fundamento de
+- [[doc-ensayes-hormigon-acondicionamiento-termico]] — Certificados de ensaye de los hormigones de la obra según normas oficiales y, según el destino, informe de precalificación energética, informe de ensayo, memoria de cálculo o descripción de las soluciones constructivas que acreditan el acondicionamiento térmico del art. 4.1.10. GENERADO, no es texto oficial.
+- [[doc-especificaciones-tecnicas]] — Especificaciones de las partidas del proyecto, en especial seguridad contra incendio y acondicionamiento térmico; en vivienda, educación y salud se agregan informes o soluciones del Listado Oficial, o precalificación energética en vivienda. GENERADO, no es texto oficial.
+- [[tramite-recepcion-definitiva]] — Trámite final ante la DOM para que una obra con permiso pueda habitarse o usarse: cuándo pedirla (obra totalmente terminada o parte habilitable), informes del arquitecto, revisor independiente e ITO, legajo de certificados del art. 5.2.6 OGUC, plan de emergencia, plazos del art. 118 LGUC, 1 cuota CORVI, recepciones parciales, variaciones menores y régimen simplificado de obras menores. GENERADO, no es texto oficial.
+
+### Mencionado en
+- [[oguc-titulo-4-cap-1]] — Condiciones de habitabilidad: requisitos de diseño, accesibilidad, iluminación, ventilación y dimensiones de las edificaciones (arts. 4.1.1 a 4.1.17).
+- [[tema-eficiencia-energetica]] — Entrada para acondicionamiento térmico (art. 4.1.10 OGUC, texto D.S. 15 vigente desde 28.11.2025): transmitancia por zona, condensación, infiltración; permiso, recepción y PPDA. GENERADO.
+<!-- generado:fin -->

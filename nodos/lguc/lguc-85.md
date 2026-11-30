@@ -21,4 +21,11 @@ relaciones:
 **Artículo 85º.-** La Municipalidad podrá vender en pública subasta, los terrenos sobrantes que hubiere adquirido en cualquiera forma con motivo de la aplicación de este Capítulo. También podrá dar opción a los propietarios colindantes para adquirir estos terrenos, previo informe de la Dirección de Obras Municipales, la que a su vez fijará el precio de ellos, tomando como base el valor de la expropiación o adquisición, reajustado al valor comercial. Cuando se trate de apropiaciones de retazos en favor de un mismo expropiado, los valores de aquéllas serán determinados en forma análoga a los de la expropiación.
 
 <!-- generado:inicio -->
+## Referenciado por
+
+### Citado por
+- [[lguc-125]] — El DOM no da curso a permisos de edificación de los arts. 121, 122 y 123 en terrenos que la municipalidad haya resuelto expropiar según el art. 85.
+
+### Mencionado en
+- [[lguc-titulo-2-cap-7]] — Expropiaciones: artículos 83 a 86.
 <!-- generado:fin -->

@@ -20,3 +20,10 @@ relaciones:
 **Artículo 5.7.6.** Ningún cimiento podrá tener un espesor menor que el del muro que soporte, incluso sus salientes estructurales.
 
 El espesor mínimo de los cimientos de hormigón será de 0,20m y el de los de albañilería de 0,30m.
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Mencionado en
+- [[oguc-titulo-5-cap-7]] — Capítulo sobre fundaciones (arts. 5.7.1 a 5.7.22).
+<!-- generado:fin -->

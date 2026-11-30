@@ -29,3 +29,11 @@ relaciones:
 3. Construir un nuevo piso sobre un edificio existente, en cualquiera extensión de la parte comprendida entre la línea de edificación existente y la línea oficial; si el edificio estuviere ubicado de acuerdo con esta última línea, podrá autorizarse la edificación de un nuevo piso, conjuntamente con la ejecución de las obras de refuerzo que fueren necesarias en el edificio existente.
 
 No se autorizarán construcciones de ningún tipo debajo de las líneas de alta tensión ni dentro de la franja de servidumbre de las mismas.
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Mencionado en
+- [[oguc-titulo-5-cap-1]] — Capítulo sobre permisos de edificación y trámites (arts. 5.1.1 a 5.1.28): obras exentas, obra menor, anteproyecto, permiso de obra nueva, cálculo estructural, derechos, modificaciones, paralización y proyectos tipo.
+- [[tema-antejardin]] — Entrada para lo que se puede construir en el antejardín (caseta, pérgola, estacionamientos de visita), subterráneos y adosamientos bajo o en él, ochavos y cuerpos salientes (balcones, volados). GENERADO.
+<!-- generado:fin -->

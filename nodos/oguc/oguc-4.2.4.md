@@ -86,3 +86,17 @@ Los destinos no considerados en la tabla anterior deberán asimilarse a los all�
 En locales con asientos fijos se tomará el número de asientos. En aposentadurías corridas se considerará 0,45 m por persona.
 
 En caso de edificaciones con dos o más destinos se calculará la carga de ocupación correspondiente a cada sector según su destino. Cuando en un mismo sector se contemplen usos alternados deberá considerarse la carga de ocupación más exigente.
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Citado por
+- [[oguc-2.2.5-bis]] — Cesiones por densificación: % = (densidad de ocupación x 11)/2.000 hasta 8.000 personas/ha y 44% sobre ese valor; solo cuenta el incremento de carga de ocupación; el equipamiento no menor a 200 m2; se perfecciona en la recepción.
+- [[oguc-4.1.11]] — Ascensor obligatorio desde 6 pisos en vivienda y 5 en otros usos (2 en hospitales y larga estadía); exige estudio de ascensores y fija cabina mínima 1,40 x 1,10 m, puertas de 0,90 m, caja, sala de máquinas, pozo, sensor sísmico y montacargas.
+
+### Mencionado en
+- [[oguc-titulo-4-cap-2]] — Condiciones generales de seguridad: carga de ocupación, alturas mínimas, barandas, vías de evacuación, escaleras, pasillos, rampas, puertas de escape y señalización (arts. 4.2.1 a 4.2.29).
+- [[tema-aportes-espacio-publico-imiv]] — Aporte al espacio público por densificación (densidad × 11 / 2.000, tope 44%, pago antes de la recepción), IMIV y planes de inversiones (Ley 20.958). GENERADO, no es texto oficial.
+- [[tema-carga-ocupacion]] — Entrada para la carga de ocupación: tabla de m² por persona (art. 4.2.4 OGUC) y umbrales que gatillan exigencias de evacuación, incendio, plazos de la DOM, escalas de equipamiento y Bomberos. GENERADO.
+- [[tema-escaleras-rampas-evacuacion]] — Entrada para vías de evacuación (Cap. 4.2 OGUC): número y ancho de escaleras, huella y contrahuella, distancias máximas, pasillos, rampas, puertas de escape, barandas y reglas por destino. GENERADO.
+<!-- generado:fin -->

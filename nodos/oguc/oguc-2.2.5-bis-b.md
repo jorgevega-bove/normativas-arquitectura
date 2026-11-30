@@ -18,3 +18,17 @@ relaciones:
 ## Texto literal
 
 **Artículo 2.2.5. Bis B.** La obligación indicada en el artículo 2.2.5. Bis. también podrá cumplirse a través de un aporte en dinero equivalente al avalúo fiscal vigente del porcentaje del terreno que debería ceder, o materializarse mediante la ejecución de estudios, proyectos, obras y medidas por el mismo valor, conforme admite el inciso segundo del artículo 179 de la Ley General de Urbanismo y Construcciones. En este último caso podrá emplearse la modalidad de aportes reembolsables cuando se cumplan los requisitos que establecen los artículos 185 y 186 de la Ley General de Urbanismo y Construcciones.
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Citado por
+- [[oguc-2.2.5-bis-a]] — Los proyectos en sitios de condominios tipo B ya acogidos, o en lotes de un loteo recibido, que aumenten la intensidad de ocupación del suelo se consideran densificación y deben ceder o aportar.
+- [[oguc-2.2.5-bis-c]] — Tope de cesiones o aportes por densificación: 44% del terreno original o su avalúo fiscal, acumulativo por terreno; fija el criterio de mismo predio, ajuste por beneficios de constructibilidad y regla de conjunto armónico en varios predios.
+- [[oguc-2.2.5-bis-d]] — El aporte en dinero por densificación se paga al municipio antes de la recepción definitiva (proporcional si es parcial) y, en cambios de destino o ampliaciones de patente, antes de la autorización respectiva.
+- [[oguc-5.1.4]] — Antecedentes y trámite para obra menor (15 días), ampliación de vivienda social, regularización anterior a 1959, alteración, reparación, reconstrucción, cambio de destino, demolición e instalaciones de residuos; algunas con declaración jurada.
+
+### Mencionado en
+- [[oguc-titulo-2-cap-2]] — Normas de urbanización, estándares de obras fuera del terreno propio, cesiones y aportes al espacio público (incluido su cumplimiento alternativo y pago en dinero) (arts. 2.2.1 a 2.2.10).
+- [[tema-aportes-espacio-publico-imiv]] — Aporte al espacio público por densificación (densidad × 11 / 2.000, tope 44%, pago antes de la recepción), IMIV y planes de inversiones (Ley 20.958). GENERADO, no es texto oficial.
+<!-- generado:fin -->

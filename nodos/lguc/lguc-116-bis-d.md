@@ -58,4 +58,17 @@ Durante el plazo establecido en el inciso séptimo del presente artículo, las r
 El Ministro de Vivienda y Urbanismo, mediante resolución, podrá asignar a un proyecto de construcción específico la calificación de “proyecto de interés público”. Se entenderá que dichos proyectos forman parte de las nuevas construcciones a que se refiere el inciso primero del presente artículo.
 
 <!-- generado:inicio -->
+## Referenciado por
+
+### Citado por
+- [[oguc-7.2.1]] — En zonas de catástrofe, permisos y recepciones simplificados para reconstruir, reponer o regularizar; solicitud dentro de 2 años del decreto (prórroga igual), DOM resuelve en 30 días; reposición con aumento máximo de 20%.
+- [[oguc-7.2.2]] — Regularización simplificada de construcciones sin permiso ni recepción en zona de catástrofe, dañadas y parte de un plan de reconstrucción: solo normas urbanísticas básicas, habitabilidad, estructura e instalaciones; la DOM resuelve en 30 días.
+- [[oguc-7.2.3]] — Permisos simplificados en zonas de catástrofe para reconstruir viviendas o edificaciones dañadas, edificar nuevas dentro de un plan y reponer (aumento máx. 20%); solo normas urbanísticas básicas; declaración jurada de inicio si no hay restricciones.
+- [[oguc-7.3.2]] — Las recepciones o declaraciones juradas de término de ejecución del capítulo de catástrofe no requieren autorizaciones de otros organismos, salvo modificación de cauces (art. 116 bis D LGUC).
+- [[oguc-7.5.1]] — El MINVU puede calificar por resolución fundada, publicada en el Diario Oficial, un proyecto como de interés público para acogerse a las normas y procedimientos simplificados del Título 7 aunque no esté en un plan de reconstrucción.
+- [[oguc-anexo-ds-2-2011]] — Transitorio D.S. 2/2011: por 4 años, permiso y recepción simplificados (DOM en 15 días) para viviendas unifamiliares de damnificados del terremoto de 2010, con solo normas esenciales; exentas de derechos las sociales o de hasta 520 UF.
+
+### Mencionado en
+- [[lguc-titulo-3-cap-2-parrafo-1]] — Permisos: artículos 116 a 120, incluidos los 116 bis A a I, 118 bis, ter y quáter, y 119 bis.
+- [[tema-catastrofe-reconstruccion]] — Entrada para construir, reparar o regularizar en zonas de catástrofe: art. 116 bis D LGUC y Título 7 OGUC (permisos, recepciones y declaraciones juradas simplificadas, rol de la SEREMI). GENERADO.
 <!-- generado:fin -->

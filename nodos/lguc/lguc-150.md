@@ -22,4 +22,11 @@ relaciones:
 La Alcaldía, con el informe de la Dirección de Obras Municipales, fijará al propietario un plazo prudencial para la demolición de ésta o de la parte de la misma que amenazare derrumbarse.
 
 <!-- generado:inicio -->
+## Referenciado por
+
+### Citado por
+- [[lguc-153]] — Vencido el plazo o rechazada la reposición, la Alcaldía manda demoler la obra ruinosa sin más trámite, a cuenta del propietario, con fuerza pública y previo desalojo de ocupantes.
+
+### Mencionado en
+- [[lguc-titulo-3-cap-2-parrafo-7]] — Demoliciones: artículos 148 a 157.
 <!-- generado:fin -->

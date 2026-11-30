@@ -25,4 +25,12 @@ La SEREMI del Medio Ambiente deberá calcular e informar a los grandes estableci
 La meta de reducción de emisiones señalada podrá alcanzarse mediante mecanismos de compensación de emisiones y/o utilización de la Tabla Nº26 de equivalencias entre contaminantes.
 
 <!-- generado:inicio -->
+## Referenciado por
+
+### Citado por
+- [[ppda-concepcion-50]] — En 24 meses los grandes establecimientos existentes presentan a la SEREMI un Plan de Reducción de Emisiones (medidas, emisiones estimadas, cronograma); ella aprueba, observa o rechaza en 6 meses, con plazos de correcciones.
+- [[ppda-concepcion-52]] — Cada junio la SMA notifica a cada gran establecimiento su cumplimiento de la reducción y revisa emisiones reportadas; en agosto informa a la SEREMI el estado por establecimiento y sector.
+
+### Mencionado en
+- [[ppda-concepcion-cap-4-sec-6-1]] — Grandes establecimientos industriales (artículos 47 a 52): definición, caracterización, meta de reducción de MP, plan de reducción, equivalencias y seguimiento anual.
 <!-- generado:fin -->

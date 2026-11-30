@@ -41,4 +41,17 @@ Las medidas propuestas en el informe, en conjunto con la ejecución de las consi
 Corresponderá al Ministerio de Transportes y Telecomunicaciones, a través de la Di visión de Normas y Operaciones, impartir las instrucciones para la aplicación e implementación del sistema electrónico a que se refiere el inciso final del artículo 170 y el reglamento al que alude el inciso primero de este artículo, mediante circulares que se mantendrán a disposición de cualquier interesado.
 
 <!-- generado:inicio -->
+## Referenciado por
+
+### Citado por
+- [[ley-20958-1]] — Modifica la LGUC: planos de detalle (art. 28 ter) y Título V (arts. 168-186) con mitigaciones viales (informe IMIV, plazo de 60 días), aportes al espacio público en dinero u obras, planes de inversión y aportes reembolsables.
+- [[ley-20958-transitorio-5]] — El proyecto de reglamento del art. 171 LGUC se publica y somete a consulta pública por treinta días; debe dictarse dentro de seis meses desde la publicación de la ley.
+- [[lguc-170]] — Proyectos de extensión o densificación con impacto relevante en movilidad deben mitigarlo con obras de transporte y vialidad; área de influencia hasta la 8.ª intersección (12.ª en casos de gran flujo o proyectos conjuntos; 20.ª en loteos).
+- [[lguc-179]] — Los aportes en dinero se pagan antes de la recepción municipal; alternativamente pueden materializarse en estudios, proyectos u obras del plan de inversiones, con presupuesto aprobado por el municipio, ejecutados antes de la recepción.
+- [[oguc-1.5.1]] — Proyectos de crecimiento urbano con impacto relevante en movilidad deben aprobar un IMIV. Se acompaña comprobante o certificado de exención al pedir permiso; el IMIV mayor se exige para el permiso, el básico o intermedio para la recepción.
+- [[oguc-anexo-ds-14-2018]] — Transitorio del D.S. 14/2018: sus modificaciones rigen a 18 o 30 meses del reglamento del art. 171 LGUC (según numeral); los primeros planes de inversiones en movilidad requieren consulta pública de 30 días.
+
+### Mencionado en
+- [[lguc-titulo-5-cap-2]] — Mitigaciones directas: artículos 170 a 174.
+- [[tema-aportes-espacio-publico-imiv]] — Aporte al espacio público por densificación (densidad × 11 / 2.000, tope 44%, pago antes de la recepción), IMIV y planes de inversiones (Ley 20.958). GENERADO, no es texto oficial.
 <!-- generado:fin -->

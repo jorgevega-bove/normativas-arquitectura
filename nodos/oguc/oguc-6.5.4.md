@@ -19,3 +19,10 @@ relaciones:
 ## Texto literal
 
 **Artículo 6.5.4.** Derogado.
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Mencionado en
+- [[oguc-titulo-6-cap-5]] — Construcciones con financiamiento del Estado (arts. 6.5.1 a 6.5.4).
+<!-- generado:fin -->

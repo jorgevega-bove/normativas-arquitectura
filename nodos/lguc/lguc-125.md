@@ -24,4 +24,8 @@ relaciones:
 **Artículo 125º.-** La Dirección de Obras Municipales no dará curso a los permisos de edificación que se soliciten de acuerdo con los artículos 121º, 122º y 123º en aquellos terrenos en que la Municipalidad hubiere resuelto su expropiación, de conformidad al artículo 85º de esta ley.
 
 <!-- generado:inicio -->
+## Referenciado por
+
+### Mencionado en
+- [[lguc-titulo-3-cap-2-parrafo-2]] — Autorizaciones especiales para edificación: artículos 121 a 125.
 <!-- generado:fin -->

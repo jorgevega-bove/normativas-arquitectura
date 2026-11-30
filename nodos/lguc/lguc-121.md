@@ -25,4 +25,13 @@ relaciones:
 En caso de incumplimiento del interesado, la Municipalidad podrá desalojar el edificio con el auxilio de la fuerza pública y demolerlo en la parte que corresponda por cuenta del propietario, sin perjuicio de las acciones legales que correspondan, hasta el reintegro total de los costos del desalojo y la demolición. Los gastos de la demolición y desalojo podrán imputarse al valor de la expropiación.
 
 <!-- generado:inicio -->
+## Referenciado por
+
+### Citado por
+- [[lguc-59-bis]] — Mientras no se expropie la parte afecta a utilidad pública, no puede aumentarse el volumen existente; se permite reconstruir tras fuerza mayor y una vivienda de hasta dos pisos en lotes sin construcciones; excepciones por el art. 121.
+- [[lguc-125]] — El DOM no da curso a permisos de edificación de los arts. 121, 122 y 123 en terrenos que la municipalidad haya resuelto expropiar según el art. 85.
+- [[lguc-148]] — El alcalde, a petición del DOM, puede ordenar demoler a costa del propietario obras disconformes con la ley o OGUC, fuera de la línea de cierro o en bien nacional de uso público, insalubres, ruinosas, o provisorias no demolidas a tiempo.
+
+### Mencionado en
+- [[lguc-titulo-3-cap-2-parrafo-2]] — Autorizaciones especiales para edificación: artículos 121 a 125.
 <!-- generado:fin -->

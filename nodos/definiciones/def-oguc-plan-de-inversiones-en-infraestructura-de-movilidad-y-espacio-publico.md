@@ -21,3 +21,10 @@ relaciones:
 ## Texto literal
 
 "Plan de inversiones en infraestructura de movilidad y espacio público: Instrumento de nivel comunal o intercomunal, según sea el caso, que contiene una cartera de proyectos, obras y medidas incluidas en los instrumentos de planificación territorial o asociadas a éstos, debidamente priorizadas, para mejorar sus condiciones de conectividad, accesibilidad, operación y movilidad, así como la calidad de sus espacios públicos y la cohesión social y sustentabilidad urbana, referidas a áreas verdes, aceras y circulaciones peatonales, pasos para peatones, calzadas, ciclovías, luminarias y alumbrado público, soterramiento de redes, paraderos de buses, señalética, áreas de juegos infantiles, baños públicos, mobiliario urbano tales como bancos o escaños, basureros o contenedores de basura, estacionamientos de bicicletas, kioscos, pérgolas, entre otros.
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Mencionado en
+- [[tema-aportes-espacio-publico-imiv]] — Aporte al espacio público por densificación (densidad × 11 / 2.000, tope 44%, pago antes de la recepción), IMIV y planes de inversiones (Ley 20.958). GENERADO, no es texto oficial.
+<!-- generado:fin -->

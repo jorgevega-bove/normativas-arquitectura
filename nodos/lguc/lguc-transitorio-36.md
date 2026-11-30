@@ -22,4 +22,8 @@ relaciones:
 **Artículo 3°.-** Al Ministerio de Vivienda y Urbanismo corresponderá, a través de la División de Desarrollo Urbano, impartir, mediante circulares que se mantendrán a disposición de cualquier interesado, las instrucciones para la aplicación de las disposiciones de esta ley.
 
 <!-- generado:inicio -->
+## Referenciado por
+
+### Mencionado en
+- [[lguc-transitorios]] — Artículos transitorios de la LGUC: 49 disposiciones del DFL 458 original y de leyes y decretos posteriores sobre regularizaciones, antenas, zonas de catástrofe, utilidad pública y aportes al espacio público.
 <!-- generado:fin -->

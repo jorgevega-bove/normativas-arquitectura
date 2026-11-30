@@ -57,4 +57,12 @@ La imagen objetivo podrá ser utilizada para iniciar un nuevo proceso si cuenta 
 En esos casos, el acto de inicio del proceso deberá indicar expresamente los antecedentes que se utilizarán y que forman parte de un proceso de planificación anterior que ha terminado.
 
 <!-- generado:inicio -->
+## Referenciado por
+
+### Citado por
+- [[lguc-28-octies]] — Exige imagen objetivo con consulta pública (observaciones 30 días, 2 audiencias; concejo responde en 30 días, silencio vale) antes del anteproyecto de planes intercomunales, comunales y modificaciones integrales, de límite urbano o del 50%.
+- [[lguc-53]] — Trámite del límite urbano sin plan regulador: imagen objetivo, informe de Seremi Agricultura (15 días), exposición, aprobación del concejo (30 días) y promulgación; rige también para planes de comunas de hasta 20.000 habitantes.
+
+### Mencionado en
+- [[lguc-titulo-2-cap-1]] — Definiciones de planificación urbana en la LGUC: artículos 27, 27 bis y 27 ter.
 <!-- generado:fin -->

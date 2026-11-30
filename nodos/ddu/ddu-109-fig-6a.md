@@ -36,3 +36,10 @@ Vista axonométrica de un predio con frente a la "Vía Pública"; a la izquierda
   - otra nace a nivel de suelo natural en el fondo del predio, fuera de la profundidad de continuidad.
 
 Qué ilustra: numeral 6. Si el PRC fija una profundidad máxima para la continua menor que el largo del predio, la rasante de la edificación aislada se aplica desde la altura máxima de la continua en toda la profundidad permitida, y desde el suelo natural en el resto.
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Mencionado en
+- [[ddu-109]] — Instruye aplicar rasantes (art. 2.6.3 OGUC) desde el suelo natural en deslindes y al medio del espacio público; con edificación continua sobre el máximo, desde su altura; no aplican si el ancho supera 100 m.
+<!-- generado:fin -->

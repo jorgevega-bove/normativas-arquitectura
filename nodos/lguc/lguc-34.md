@@ -32,4 +32,19 @@ En cumplimiento de lo anterior, los nuevos planes reguladores intercomunales o m
 Las disposiciones de los artículos siguientes, referentes al Plan Regulador Intercomunal, regirán igualmente para los Planes Reguladores Metropolitanos.
 
 <!-- generado:inicio -->
+## Referenciado por
+
+### Citado por
+- [[lguc-45]] — Las modificaciones al plan comunal siguen los arts. 43, 43 bis y 43 ter; once tipos de enmienda (equipamiento vecinal, vialidad local, incentivos, áreas de protección) se simplifican sin informe Seremi y se promulgan por decreto alcaldicio.
+- [[lguc-184-bis]] — Las viviendas de interés público originadas en incentivos o condiciones se singularizan en permisos y recepciones; las pagadas solo con apoyo estatal solo se revenden a beneficiarios, y antes de la prohibición exigen autorización del Serviu.
+- [[oguc-1.4.1]] — Toda construcción, reconstrucción, reparación, alteración, ampliación o demolición, urbana o rural, requiere permiso de la DOM, que lo otorga si cumple IPT, LGUC y OGUC. Aprueba el uso o destino y singulariza viviendas de interés público.
+- [[oguc-2.1.8]] — Documentos del Plan Regulador Intercomunal: Memoria Explicativa (objetivos, diagnóstico, estudios de movilidad, energía, sanitaria, riesgos y protección, participación, EAE), Ordenanza y Planos.
+- [[oguc-5.1.4]] — Antecedentes y trámite para obra menor (15 días), ampliación de vivienda social, regularización anterior a 1959, alteración, reparación, reconstrucción, cambio de destino, demolición e instalaciones de residuos; algunas con declaración jurada.
+- [[oguc-5.1.5]] — Antecedentes para pedir a la DOM aprobar un anteproyecto de edificación: solicitud, CIP, planos, sombras, cuadro de superficies; en loteo con construcción simultánea suma los numerales 1, 2, 4 a 8 del 3.1.4. Revisor independiente voluntario.
+- [[oguc-5.1.6]] — Documentos para el permiso de obra nueva: solicitud, CIP, planos, cuadro de superficies, cálculo estructural, especificaciones, topografía e informes de revisores; regla simplificada para proyectos menores.
+- [[oguc-5.2.5]] — Recepción definitiva total o parcial: la pide el propietario; con revisor independiente la DOM revisa solo lo urbanístico (obligatorio en edificios de uso público); deben acompañarse los certificados del art. 5.2.6.
+- [[oguc-5.2.6]] — La recepción definitiva solo se pide con la obra terminada y la urbanización recibida; se acompañan el expediente completo y certificados de agua, electricidad, gas, ascensores, informe de control de calidad y otros.
+
+### Mencionado en
+- [[lguc-titulo-2-cap-2-parrafo-3]] — Planificación urbana intercomunal: artículos 34 a 40 (incluido el 37 bis).
 <!-- generado:fin -->

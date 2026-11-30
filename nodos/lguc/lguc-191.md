@@ -24,4 +24,9 @@ relaciones:
 **Artículo 191.-** En cumplimiento de las obligaciones establecidas en los artículos 69, 71 y 78 del Código Sanitario, en lo referido a viviendas y equipamientos complementarios, las Secretarías Regionales Ministeriales de Salud deberán pronunciarse dentro del plazo de veinte días, prorrogable por una sola vez por otros veinte días, si así se ordena por resolución fundada. Si la Secretaría Regional Ministerial de Salud respectiva no se pronuncia dentro de plazo, se tendrá por aprobado el proyecto para todos los efectos legales.
 
 <!-- generado:inicio -->
+## Referenciado por
+
+### Mencionado en
+- [[lguc-titulo-final]] — Título final de la LGUC: artículos 187 a 191.
+- [[tema-plazos-silencio-administrativo]] — Plazos de la DOM (25 días hábiles, art. 118 LGUC), silencio negativo, acta de observaciones, vigencias, reclamo ante la SEREMI y cómputo de días. GENERADO, no es texto oficial.
 <!-- generado:fin -->

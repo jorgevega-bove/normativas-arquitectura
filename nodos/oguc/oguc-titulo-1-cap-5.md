@@ -31,3 +31,16 @@ DISPOSICIONES COMUNES A LOS PERMISOS DE URBANIZACIÓN Y EDIFICACIÓN PARA PROYEC
 - [[oguc-1.5.2]]
 - [[oguc-1.5.3]]
 - [[oguc-1.5.4]]
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Contiene
+- [[oguc-1.5.1]] — Proyectos de crecimiento urbano con impacto relevante en movilidad deben aprobar un IMIV. Se acompaña comprobante o certificado de exención al pedir permiso; el IMIV mayor se exige para el permiso, el básico o intermedio para la recepción.
+- [[oguc-1.5.2]] — La resolución que aprueba el IMIV vigencia 3 años; con permiso se extiende hasta 10 años totales para pedir la recepción definitiva, tras lo cual se exige nuevo informe. No aplica a etapas ya mitigadas y recepcionadas.
+- [[oguc-1.5.3]] — La DOM no cursa la recepción definitiva de proyectos con IMIV si no se acredita la ejecución de las medidas o su garantía; aplica por etapas y a aportes al espacio público. El certificado consigna las medidas garantizadas.
+- [[oguc-1.5.4]] — Garantías de mitigaciones directas del IMIV: boleta o póliza con presupuestos aprobados (la DOM puede subir el valor hasta 50%), por 1 año desde la recepción, prorrogable una vez; si no se ejecutan, se cobran. Rige también para aportes en obras.
+
+### Mencionado en
+- [[oguc-titulo-1]] — Disposiciones generales de la OGUC: competencia, definiciones y plazos; responsabilidades; Direcciones de Obras y otros organismos; procedimientos y técnicas habilitantes (capítulos 1 a 6).
+<!-- generado:fin -->

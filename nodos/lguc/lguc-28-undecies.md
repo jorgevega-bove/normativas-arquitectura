@@ -33,4 +33,21 @@ c) Un sistema de información sobre el estado de tramitación de los permisos de
 La infracción de los deberes señalados en el inciso anterior será considerada una grave vulneración del principio de probidad administrativa.
 
 <!-- generado:inicio -->
+## Referenciado por
+
+### Citado por
+- [[lguc-27-ter]] — El proceso de un IPT parte con acto de inicio y tiene tres etapas (preparación, diseño, aprobación). Termina automáticamente a los 3 años sin acuerdo para consulta pública; prórroga única de hasta la mitad, pedida 30 días antes.
+- [[lguc-28-octies]] — Exige imagen objetivo con consulta pública (observaciones 30 días, 2 audiencias; concejo responde en 30 días, silencio vale) antes del anteproyecto de planes intercomunales, comunales y modificaciones integrales, de límite urbano o del 50%.
+- [[lguc-28-sexies]] — Los instrumentos de planificación deben actualizarse: el organismo encargado elabora un informe bienal de monitoreo con indicadores, concluye si se requiere actualizar y lo publica en el último trimestre del año.
+- [[lguc-43-bis]] — En comunas con plan intercomunal o metropolitano, la Seremi revisa el plan comunal o seccional en 30 días y se promulga por decreto alcaldicio en 15 días hábiles; si es objetado, el consejo regional solo puede aprobarlo por acuerdo fundado.
+- [[lguc-43-ter]] — En comunas sin plan intercomunal, el plan comunal o seccional aprobado por el concejo se promulga por decreto alcaldicio y va a Contraloría para toma de razón, que se pronuncia en 3 meses, prorrogables un mes.
+- [[lguc-53]] — Trámite del límite urbano sin plan regulador: imagen objetivo, informe de Seremi Agricultura (15 días), exposición, aprobación del concejo (30 días) y promulgación; rige también para planes de comunas de hasta 20.000 habitantes.
+- [[oguc-1.4.22]] — Las DOM y SEREMI deben enviar cada mes, hasta el día 15, al sistema en línea del Minvu la información de solicitudes y aprobaciones de anteproyectos, permisos, loteos, divisiones afectas, modificaciones y recepciones.
+- [[oguc-2.1.6]] — Municipios, gobiernos regionales y servicios informan a la Seremi nueve hitos de elaboración y aprobación de planes reguladores (inicio, imagen objetivo, acuerdo, consulta, aprobación, promulgación, publicación), por lo general en 15 días.
+- [[oguc-2.1.9]] — La Seremi Minvu elabora el plan intercomunal o metropolitano: imagen objetivo, consulta pública, municipios opinan en 30 días (silencio es aprobación) y aprueba el Gobierno Regional; sus disposiciones se incorporan a los planes comunales.
+- [[oguc-2.1.11]] — Tramitación del PRC: imagen objetivo, anteproyecto con informe ambiental, participación (exposición 30 días), concejo en 60 días, informe Seremi en 60 días y aprobación del Gobierno Regional; promulga alcalde o gobernador. Rige para modificaciones.
+- [[oguc-7.1.6]] — El decreto supremo que aprueba planes o modificaciones por catástrofe se publica en el Diario Oficial con la ordenanza y los documentos se archivan en varios organismos; si cambia el límite urbano se informa al SII en 5 días.
+
+### Mencionado en
+- [[lguc-titulo-2-cap-2-parrafo-preliminar]] — Ámbitos de competencia y medidas de transparencia en la planificación urbana: artículos 28 a 28 undecies.
 <!-- generado:fin -->

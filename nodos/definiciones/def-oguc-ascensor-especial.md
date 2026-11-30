@@ -21,3 +21,11 @@ relaciones:
 ## Texto literal
 
 “Ascensor especial”: ascensor vertical destinado preferentemente a personas con discapacidad o movilidad reducida, cuya cabina permite el ingreso de una silla de ruedas, soporta una carga nominal de hasta 400 kg y circula a una velocidad nominal no superior a 0,4 m/seg. ni inferior a 0,15 m/seg.
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Mencionado en
+- [[tema-accesibilidad-universal]] — Entrada para accesibilidad universal: art. 4.1.7 OGUC (ruta accesible, rampas, puertas, ascensores, baño accesible), espacio público (2.2.8), Ley 20.422 y plazos para edificios existentes. GENERADO.
+- [[tema-instalaciones-servicios-higienicos]] — Entrada para instalaciones domiciliarias y su acreditación en la recepción (5.9.x OGUC), aguas grises, ascensores, telecomunicaciones y dotación de servicios higiénicos por destino. GENERADO.
+<!-- generado:fin -->

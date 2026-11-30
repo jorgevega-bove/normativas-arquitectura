@@ -21,4 +21,8 @@ relaciones:
 **Artículo 84º.-** Tratándose de expropiaciones parciales se deducirá o imputará del monto de la indemnización el cambio de valor que adquiera la parte no expropiada como consecuencia de las inversiones que realice el Estado vinculadas con dicha expropiación, o del plan o instrumento de planificación que declaró la utilidad pública.
 
 <!-- generado:inicio -->
+## Referenciado por
+
+### Mencionado en
+- [[lguc-titulo-2-cap-7]] — Expropiaciones: artículos 83 a 86.
 <!-- generado:fin -->

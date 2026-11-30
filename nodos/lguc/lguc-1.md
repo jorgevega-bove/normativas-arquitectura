@@ -20,4 +20,8 @@ relaciones:
 **Artículo 1º.-** Las disposiciones de la presente ley, relativas a planificación urbana, urbanización y construcción, y las de la Ordenanza que sobre la materia dicte el Presidente de la República, regirán en todo el territorio nacional.
 
 <!-- generado:inicio -->
+## Referenciado por
+
+### Mencionado en
+- [[lguc-titulo-1-cap-1]] — Normas de competencia de la LGUC, en los artículos 1 a 7 (incluido el 2 bis).
 <!-- generado:fin -->

@@ -21,3 +21,21 @@ relaciones:
 ## Texto literal
 
 “Densidad bruta”: Número de unidades por unidad de superficie, en que la superficie a considerar es la del predio en que se emplaza el proyecto, más la superficie exterior, hasta el eje del espacio público adyacente, sea éste existente o previsto en el Instrumento de Planificación Territorial, en una franja de un ancho máximo de 30 m.
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Interpretado por
+- [[ddu-esp-13-09]] — Circular DDU-Específica N° 13/2009
+
+### Ilustrado por
+- [[ddu-esp-13-09-fig-1]] — Circular DDU-Específica N° 13/2009, CASO 1
+- [[ddu-esp-13-09-fig-2]] — Circular DDU-Específica N° 13/2009, CASO 2
+- [[ddu-esp-13-09-fig-3]] — Circular DDU-Específica N° 13/2009, CASO 3
+- [[ddu-esp-13-09-fig-4]] — Circular DDU-Específica N° 13/2009, CASO 4
+- [[ddu-esp-13-09-fig-5]] — Circular DDU-Específica N° 13/2009, CASO 5
+
+### Mencionado en
+- [[tema-constructibilidad-ocupacion-densidad]] — Entrada para coeficientes de constructibilidad y ocupación de suelo, densidad (hab/ha, 2,8 y 1,4 hab/vivienda), cómo se calcula la superficie edificada (100%/50%, subterráneos) y predios en dos zonas. GENERADO.
+- [[tema-subdivision-loteo-urbanizacion]] — Entrada para dividir predios y urbanizar: subdivisión, loteo con urbanización, divisiones afectas, copropiedad en predio afecto, urbanizaciones voluntarias (D.S. 5/2025), cesiones obligatorias y voluntarias del art. 70 LGUC, urbanizador, garantías, recepción de urbanización y subdivisión rural. GENERADO.
+<!-- generado:fin -->

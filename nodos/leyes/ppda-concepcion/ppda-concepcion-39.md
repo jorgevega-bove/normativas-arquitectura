@@ -24,4 +24,8 @@ Las fuentes existentes que cuentan con sistemas de monitoreo continuo de emision
 Las fuentes a que se refiere el artículo 38, deberán conectarse en línea con los sistemas de información de la Superintendencia del Medio Ambiente, al momento de la validación del mencionado sistema de medición.
 
 <!-- generado:inicio -->
+## Referenciado por
+
+### Mencionado en
+- [[ppda-concepcion-cap-4-sec-5]] — Disposiciones generales para fuentes estacionarias (artículos 33 a 46): acreditación y medición de emisiones, monitoreo continuo, registros, reportes, cambio de combustible y evaluación del cumplimiento.
 <!-- generado:fin -->

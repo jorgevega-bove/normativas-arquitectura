@@ -21,4 +21,8 @@ Artículo 25 quáter.- La resolución que califique favorablemente el Estudio o 
 La Superintendencia del Medio Ambiente administrará un registro público de resoluciones de calificación ambiental en el que se identifique el proyecto, su localización geográfica, la fecha de su otorgamiento, el titular, el objetivo del mismo y su estado. Dicho registro deberá mantenerse actualizado en el sitio web de la Superintendencia semestralmente, debiendo los titulares de proyectos informar regularmente acerca del estado de los mismos. Un reglamento determinará el contenido del registro, las formas y plazos en virtud de los cuales se actualizará.
 
 <!-- generado:inicio -->
+## Referenciado por
+
+### Mencionado en
+- [[ley-19300-titulo-2-parrafo-2]] — Párrafo sobre el SEIA: proyectos sometidos (art. 10 y 11), contenido de EIA y DIA, plazos de evaluación, RCA, recursos de reclamación, caducidad, silencio positivo y régimen especial.
 <!-- generado:fin -->

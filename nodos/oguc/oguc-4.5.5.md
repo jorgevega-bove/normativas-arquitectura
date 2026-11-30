@@ -41,3 +41,11 @@ Las ventanas de los recintos docentes ubicados en pisos superiores al del terren
 Los vanos para ventilación deberán permitir, preferentemente, una aireación por la parte superior de los recintos.
 
 En salas cunas, ubicadas en pisos superiores al del terreno natural, las ventanas, balcones y terrazas, deberán contar con una protección no escalable de una altura mínima de 1,40 m.
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Mencionado en
+- [[oguc-titulo-4-cap-5]] — Locales escolares y hogares estudiantiles (arts. 4.5.1 a 4.5.14).
+- [[tema-habitabilidad]] — Entrada para habitabilidad (Cap. 4.1 OGUC): locales habitables, altura mínima 2,30 m, ventanas, ductos, acústica, distancias entre edificios de un proyecto, mansarda y exigencias por destino. GENERADO.
+<!-- generado:fin -->

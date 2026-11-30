@@ -22,4 +22,18 @@ relaciones:
 El Director de Obras podrá otorgar facilidades para el pago de derechos por permisos de edificación, mediante cuotas bimestrales o trimestrales, que se reajustarán según el Indice de Precios al Consumidor de la Dirección Nacional de Estadística. Estos derechos, en todo caso, deberán cancelarse íntegramente antes de la recepción definitiva de la obra.
 
 <!-- generado:inicio -->
+## Referenciado por
+
+### Citado por
+- [[lguc-116]] — Exige permiso de la DOM, a solicitud del propietario, para construir, ampliar, alterar, reparar o demoler edificios y urbanizar (urbano o rural); fija excepciones y condiciones de otorgamiento y rechazo.
+- [[oguc-1.6.6]] — Presentada la declaración jurada de inicio, la DOM emite el giro de derechos en 3 días hábiles; pagado, la archiva y emite comprobante, desde lo cual pueden ejecutarse las obras. No hay facilidades de pago.
+- [[oguc-5.1.14]] — Procedimiento para calcular los derechos municipales del art. 130 LGUC: tabla de costos MINVU, descuentos de 10% a 50% por unidades repetidas, facilidades de pago y rebaja de 30% con revisor independiente.
+
+### Es fundamento de
+- [[tramite-permiso-edificacion-obra-nueva]] — Cómo obtener de la DOM el permiso para construir un edificio nuevo: documentos (art. 5.1.6 OGUC), plazos (art. 118 LGUC), derechos (1,5 % del presupuesto), revisor independiente, anteproyecto opcional y casos en que se usa declaración jurada en vez de permiso. GENERADO, no es texto oficial.
+- [[tramite-recepcion-definitiva]] — Trámite final ante la DOM para que una obra con permiso pueda habitarse o usarse: cuándo pedirla (obra totalmente terminada o parte habilitable), informes del arquitecto, revisor independiente e ITO, legajo de certificados del art. 5.2.6 OGUC, plan de emergencia, plazos del art. 118 LGUC, 1 cuota CORVI, recepciones parciales, variaciones menores y régimen simplificado de obras menores. GENERADO, no es texto oficial.
+
+### Mencionado en
+- [[lguc-titulo-3-cap-2-parrafo-3]] — Derechos municipales y garantías: artículos 126 a 133.
+- [[tema-permisos-recepcion]] — Qué requiere permiso, tipos de permiso, CIP, anteproyecto, acta de observaciones, derechos, modificación de proyecto (5.1.17, 5.1.18, D.S. 68), caducidad y recepción definitiva. GENERADO, no es texto oficial.
 <!-- generado:fin -->

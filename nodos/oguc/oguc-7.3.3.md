@@ -23,3 +23,18 @@ relaciones:
 A la solicitud de recepción definitiva parcial o total de las obras, se deberá adjuntar los certificados de recepción de las instalaciones de electricidad, agua potable, alcantarillado, gas o telecomunicaciones, cuando corresponda, emitidos por la autoridad competente, y un informe del arquitecto, y del revisor independiente cuando sea obligatoria su participación en el respectivo permiso, señalando que la obra fue construida de conformidad al permiso otorgado, incluidas sus modificaciones, y a las normas señaladas en los artículos 7.2.2. y 7.2.3. de esta Ordenanza. La recepción definitiva de las obras de reparación que se ejecuten en conformidad al artículo 7.2.2., comprenderá la regularización de la construcción.
 
 *[Modificado por D.S. 5 – D.O. 22.05.2026, elimina el vocablo "existente" en el inciso final (vigente desde el 22.06.2026).]*
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Citado por
+- [[oguc-1.6.13]] — Con la declaración de término se presentan: antecedentes de recepción de obra menor, pago de aportes (art. 179 LGUC), ejecución de mitigaciones del IMIV y nómina de profesionales con posible responsabilidad.
+- [[oguc-7.4.1]] — La Seremi Minvu puede otorgar permisos y recepciones de zona de catástrofe si la DOM no responde en plazo, hace observaciones improcedentes o la obra está a más de 30 km de la DOM; pide informe a la DOM, que responde en 5 días hábiles.
+
+### Es fundamento de
+- [[tramite-declaracion-jurada-termino-obras]] — Trámite final de las obras ejecutadas con declaración jurada de inicio: el propietario y el arquitecto declaran que se ejecutaron conforme a ella; con el comprobante de archivo la obra puede habitarse y equivale a recepción definitiva para efectos de responsabilidades. No paga derechos. GENERADO, no es texto oficial.
+
+### Mencionado en
+- [[oguc-titulo-7-cap-3]] — Recepciones de obras en zonas decretadas afectadas por catástrofe (arts. 7.3.1 a 7.3.4).
+- [[tema-catastrofe-reconstruccion]] — Entrada para construir, reparar o regularizar en zonas de catástrofe: art. 116 bis D LGUC y Título 7 OGUC (permisos, recepciones y declaraciones juradas simplificadas, rol de la SEREMI). GENERADO.
+<!-- generado:fin -->

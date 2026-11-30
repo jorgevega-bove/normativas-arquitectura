@@ -22,4 +22,12 @@ relaciones:
 Cuando se amplíe el límite urbano de un Plan Regulador, se definirá simultáneamente el uso del suelo, que corresponda a los terrenos que se incorporen al área urbana.
 
 <!-- generado:inicio -->
+## Referenciado por
+
+### Citado por
+- [[ddu-esp-03-08]] — El beneficio de fusión predial del art. 63 LGUC (+30% de coeficiente de constructibilidad) no permite aumentar la densidad máxima fijada por el plan regulador; esta solo se aumenta por las vías que la circular indica.
+- [[lguc-19]] — Las causas por fallas del art. 18 van por juicio sumario o árbitro (5 años de ejercicio); si el inmueble comparte permiso de edificación se aplica la acción colectiva de la Ley del Consumidor, con mínimo 6 propietarios.
+
+### Mencionado en
+- [[lguc-titulo-2-cap-3]] — Límites urbanos: artículos 52 a 56 (incluido el 53 bis).
 <!-- generado:fin -->

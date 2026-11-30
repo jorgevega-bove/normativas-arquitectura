@@ -49,3 +49,13 @@ PDF oficial: <https://www.minvu.gob.cl/wp-content/uploads/2019/07/Formulario-12.
 ## Fundamento
 
 [[ley-20898-4]], [[ley-20898-5]], [[ley-20898-6]], [[ley-20898-7]], [[ley-20898-8]], [[ley-20898-1]], [[ley-20898-14]], [[lguc-130]], [[ddu-521]].
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Formulario usado por
+- [[tramite-regularizacion-microempresa-equipamiento-ley-20898]] — Cómo regularizar con la Ley 20.898 una edificación existente al 04-02-2016 destinada a microempresa inofensiva (hasta 250 m²) o equipamiento social (hasta 400 m²), aunque su uso no calce con el plan regulador: un solo certificado de la DOM vale como permiso y recepción; la DOM tiene 180 días hábiles; solicitudes hasta el 31-12-2027. GENERADO, no es texto oficial.
+
+### Mencionado en
+- [[form-12.1]] — Solicitud única de permiso y recepción definitiva simultánea para regularizar viviendas de hasta 90 m² y avalúo fiscal de hasta 1.000 UF por la Ley 20.898 (plazo hasta el 31-12-2027); trae declaración jurada, casillas de exención por edad o discapacidad, tabla de normas de habitabilidad, incendio y estabilidad, y lista de antecedentes. GENERADO, no es texto oficial.
+<!-- generado:fin -->

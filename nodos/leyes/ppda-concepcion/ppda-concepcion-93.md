@@ -19,4 +19,8 @@ relaciones:
 **Artículo 93:** La fiscalización del permanente cumplimiento de las medidas que establece el presente decreto será efectuada por la Superintendencia del Medio Ambiente, sin perjuicio de las atribuciones de los organismos sectoriales que participan en la implementación del Plan.
 
 <!-- generado:inicio -->
+## Referenciado por
+
+### Mencionado en
+- [[ppda-concepcion-cap-10-sec-1]] — Fiscalización y verificación del cumplimiento (artículos 93 a 98): rol de la SMA, informes de avance, indicadores de salud, supervisión del monitoreo y plataforma de información ciudadana.
 <!-- generado:fin -->

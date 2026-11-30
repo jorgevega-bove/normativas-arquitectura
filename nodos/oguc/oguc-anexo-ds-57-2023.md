@@ -64,3 +64,10 @@ La Contraloría General ha dado curso al instrumento de la suma, que modifica el
 No obstante, cumple con hacer presente que la referencia efectuada en la letra d) del numeral 1 del inciso primero del artículo 2.1.10. de la OGUC que se reemplaza –contenido en el punto 14, acápite 14.1. del decreto en examen–, debe comprenderse realizada al artículo 2.1.10. bis de ese texto reglamentario.
 
 Con el alcance que antecede, se ha tomado razón del acto administrativo del rubro.
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Mencionado en
+- [[oguc-anexo]] — Anexo de la OGUC con los artículos transitorios y las disposiciones de Contraloría de cada decreto modificatorio, desde el D.S. 89 de 1998 hasta el D.S. 29 de 2026.
+<!-- generado:fin -->

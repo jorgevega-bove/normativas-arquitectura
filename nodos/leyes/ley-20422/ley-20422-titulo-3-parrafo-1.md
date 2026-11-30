@@ -25,4 +25,12 @@ Prevención
 - [[ley-20422-20]] Artículo 20
 
 <!-- generado:inicio -->
+## Referenciado por
+
+### Contiene
+- [[ley-20422-19]] — Define prevención de la discapacidad como toda acción pública o privada que evite una deficiencia que restrinja la participación o limite actividades esenciales; considera el entorno que agrava o atenúa la deficiencia.
+- [[ley-20422-20]] — Los planes de prevención atienden factores de riesgo (enfermedades, accidentes viales y laborales, violencia, calidad ambiental, sedentarismo, drogas, etc.) y el Estado informa públicamente sobre ellos.
+
+### Mencionado en
+- [[ley-20422-titulo-3]] — Agrupa el artículo 18 y dos párrafos: prevención y rehabilitación de la discapacidad.
 <!-- generado:fin -->

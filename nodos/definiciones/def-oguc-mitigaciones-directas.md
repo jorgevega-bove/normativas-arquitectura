@@ -21,3 +21,10 @@ relaciones:
 ## Texto literal
 
 "Mitigaciones directas: Medidas u obras que conforme a lo establecido en el artículo 170 de la Ley General de Urbanismo y Construcciones, deben realizar los proyectos que conlleven crecimiento urbano por extensión o densificación y ocasionen impactos relevantes sobre la movilidad local, conforme sea definido en el respectivo Informe de Mitigación de Impacto Vial (IMIV).
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Mencionado en
+- [[tema-aportes-espacio-publico-imiv]] — Aporte al espacio público por densificación (densidad × 11 / 2.000, tope 44%, pago antes de la recepción), IMIV y planes de inversiones (Ley 20.958). GENERADO, no es texto oficial.
+<!-- generado:fin -->

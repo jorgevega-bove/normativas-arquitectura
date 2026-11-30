@@ -40,4 +40,18 @@ Normas de Competencia
 - [[lguc-7]] Artículo 7
 
 <!-- generado:inicio -->
+## Referenciado por
+
+### Contiene
+- [[lguc-1]] — Las normas de la ley sobre planificación urbana, urbanización y construcción, y las de su Ordenanza, rigen en todo el territorio nacional.
+- [[lguc-2]] — La legislación urbanística se estructura en tres niveles: Ley General (principios y atribuciones), Ordenanza General (reglamento y procedimientos) y Normas Técnicas, que deben publicarse gratis en internet.
+- [[lguc-2-bis]] — Permite que la OGUC fije casos en que una técnica habilitante (p. ej. declaración o aviso) sustituya a permisos o autorizaciones de la ley, si basta para proteger su objeto, según la Ley Marco de Autorizaciones Sectoriales.
+- [[lguc-3]] — El Ministerio de Vivienda y Urbanismo propone al Presidente las modificaciones a la ley, estudia las de la OGUC y aprueba por decreto supremo las normas técnicas del INN y las de pavimentación.
+- [[lguc-4]] — La DDU del Minvu interpreta la LGUC y la OGUC y emite circulares (aviso mensual en el Diario Oficial); las Seremi interpretan los IPT por resolución. Las interpretaciones son obligatorias y rigen solo hacia futuro.
+- [[lguc-5]] — Las municipalidades aplican la ley, la OGUC, las normas técnicas y reglamentos en sus acciones de planificación urbana, urbanización y construcción, y velan por su cumplimiento.
+- [[lguc-6]] — Intendentes y gobernadores supervigilan que los bienes nacionales de uso público se conserven como tales, impiden su ocupación con otros fines y exigen su restitución.
+- [[lguc-7]] — La LGUC prevalece sobre otras leyes que traten las mismas materias, salvo el DL de reestructuración del MINVU y la Ley Marco de Autorizaciones Sectoriales; deroga las contrarias.
+
+### Mencionado en
+- [[lguc-titulo-1]] — Disposiciones generales de la LGUC: normas de competencia, funcionarios, profesionales y sanciones.
 <!-- generado:fin -->

@@ -23,3 +23,10 @@ Disposición transitoria del D.S. 115 – D.O. 03.08.02
 Artículo Primero Transitorio. - Las modificaciones introducidas por el presente decreto a la Ordenanza General de Urbanismo y Construcciones comenzarán a regir una vez transcurridos 180 días desde la fecha de publicación de este decreto en el Diario Oficial o desde la fecha en que entre a operar el Registro de Revisores de Proyecto de Cálculo Estructural que mantendrá el Ministerio de Vivienda y Urbanismo, si ésta fuere posterior.
 
 Artículo Segundo Transitorio. - Durante los primeros dos años de vigencia del presente decreto las construcciones a que se refieren los números 3, 4 y 5 del artículo 5.1.25. no estarán sujetas a la obligación de contar con revisión de proyecto de cálculo estructural.
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Mencionado en
+- [[oguc-anexo]] — Anexo de la OGUC con los artículos transitorios y las disposiciones de Contraloría de cada decreto modificatorio, desde el D.S. 89 de 1998 hasta el D.S. 29 de 2026.
+<!-- generado:fin -->

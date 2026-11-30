@@ -31,3 +31,11 @@ En lo demás, y en cuanto resulte compatible con la naturaleza de esta disposici
 La facultad establecida en este artículo podrá ejercerse dentro del plazo de dos años contado desde la entrada en vigencia del presente decreto, transcurrido el cual los permisos deberán ajustarse íntegramente a las normas vigentes al momento de su otorgamiento.
 
 *[Agregado por D.S. 68 – D.O. 02.10.2026: disposición transitoria del decreto (no se incorpora al texto de la OGUC); texto tomado del Diario Oficial N° 44.564-B, CVE 2882089.]*
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Mencionado en
+- [[oguc-anexo]] — Anexo de la OGUC con los artículos transitorios y las disposiciones de Contraloría de cada decreto modificatorio, desde el D.S. 89 de 1998 hasta el D.S. 29 de 2026.
+- [[tema-permisos-recepcion]] — Qué requiere permiso, tipos de permiso, CIP, anteproyecto, acta de observaciones, derechos, modificación de proyecto (5.1.17, 5.1.18, D.S. 68), caducidad y recepción definitiva. GENERADO, no es texto oficial.
+<!-- generado:fin -->

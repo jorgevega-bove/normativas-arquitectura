@@ -18,3 +18,10 @@ relaciones:
 ## Texto literal
 
 **Artículo 4.12.10.** Las disposiciones anteriores no rigen para las construcciones destinadas a contener uno o dos animales para el uso del ocupante de la respectiva vivienda; pero, en todo caso, deberán cumplir con las disposiciones que consulte el Código Sanitario y demás que rijan sobre el particular.
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Mencionado en
+- [[oguc-titulo-4-cap-12]] — Caballerizas y establos (arts. 4.12.1 a 4.12.10).
+<!-- generado:fin -->

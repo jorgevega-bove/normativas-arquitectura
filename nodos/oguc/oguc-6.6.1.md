@@ -26,3 +26,16 @@ relaciones:
 3. Proyectos no incluidos en los numerales anteriores, pero que contemplan viviendas destinadas a la aplicación de subsidios habitacionales. En tal caso, para ser considerado un proyecto de viviendas integradas se deberá dar cumplimiento al porcentaje mínimo de viviendas para familias con subsidio que establezca la resolución que apruebe los beneficios de normas urbanísticas, la que también determinará los programas habitacionales que podrían aplicarse y, eventualmente, la distribución de tales viviendas entre dichos programas. Con todo, la resolución deberá establecer que al menos el 20% de las viviendas del proyecto deberán estar destinadas a familias beneficiarias de subsidio, de las cuales al menos la mitad deberá corresponder a familias ubicadas en el tramo del 40% más vulnerable de la población, conforme a la información del Registro Social de Hogares o del instrumento de caracterización socioeconómica aplicable.
 
 Sin perjuicio de lo señalado en los numerales precedentes, tratándose de sectores con un porcentaje superior al 60% de familias ubicadas en el tramo del 40% más vulnerable de la población, la resolución que apruebe los beneficios de normas urbanísticas podrá establecer un porcentaje máximo de viviendas destinadas a familias ubicadas en dicho tramo.
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Citado por
+- [[def-oguc-proyecto-de-viviendas-integradas]] — Proyecto residencial que mejora la integración social urbana por tener viviendas para beneficiarios de programas habitacionales del Estado o el porcentaje mínimo del artículo 6.6.1.
+- [[oguc-6.1.2]] — Define vivienda económica (hasta 140 m2), vivienda social (tasación hasta 400 UF, +30% en condominios), vivienda progresiva, infraestructura sanitaria, informe de potencial urbano y proyecto de viviendas integradas.
+- [[oguc-6.6.4]] — Las Seremi (o la DDU) proponen al Minvu los beneficios de normas urbanísticas, de oficio o a solicitud de municipios o gobiernos regionales (respuesta en 20 días hábiles), con informe de potencial urbano y tope de densidad de 800, 600 o 400 hab/ha.
+
+### Mencionado en
+- [[oguc-titulo-6-cap-6]] — Proyectos de viviendas integradas (arts. 6.6.1 a 6.6.8).
+- [[tema-vivienda-economica-dfl2]] — Entrada para viviendas económicas hasta 140 m² (DFL 2 y Título 6 OGUC): beneficios, conjuntos del art. 6.1.8, loteos DFL 2, vivienda social y progresiva, densificación e integradas. GENERADO.
+<!-- generado:fin -->

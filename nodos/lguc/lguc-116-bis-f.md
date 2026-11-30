@@ -96,4 +96,17 @@ El Director de Obras, una vez instalada la torre, deberá verificar que la insta
 Los propietarios de los inmuebles emplazados en el radio a que se refiere la letra e) del presente artículo que fueren contribuyentes de impuesto territorial podrán solicitar una retasación del avalúo fiscal de sus propiedades para obtener una disminución de contribuciones, salvo que la instalación de la torre soporte de antenas o un sistema radiante que constituye el factor que disminuye considerablemente el valor de la propiedad le sea imputable al propietario u ocupante. Lo anterior, de acuerdo al artículo 10, letra e), de la ley Nº 17.235 sobre Impuesto Territorial.
 
 <!-- generado:inicio -->
+## Referenciado por
+
+### Citado por
+- [[lguc-116-bis-e]] — Regula torres soporte de antenas de telecomunicaciones en áreas urbanas y rurales, con exigencias especiales en áreas de riesgo y protección y reglas de altura y distancia; remite a los arts. 116 bis F a I.
+- [[lguc-116-bis-g]] — Torres de antenas de más de 3 y hasta 12 m requieren permiso del DOM, con aviso a vecinos 15 días antes y posible diseño alternativo; no se puede denegar por saturación.
+- [[lguc-116-bis-h]] — Torres de antenas de 3 m o menos, las sobre edificios de más de cinco pisos y las rurales requieren solo aviso de instalación a la DOM; colocalizar en torre existente no requiere permiso ni aviso.
+
+### Interpretado por
+- [[ddu-266]] — Circular DDU 266
+
+### Mencionado en
+- [[lguc-titulo-3-cap-2-parrafo-1]] — Permisos: artículos 116 a 120, incluidos los 116 bis A a I, 118 bis, ter y quáter, y 119 bis.
+- [[tema-distanciamientos-adosamiento]] — Entrada para distanciamientos a deslindes (tabla del art. 2.6.3), adosamiento (40%, 3,5 m, 45°, muro F-60; art. 2.6.2), vanos hacia el vecino y distancias entre edificios de un mismo proyecto. GENERADO.
 <!-- generado:fin -->

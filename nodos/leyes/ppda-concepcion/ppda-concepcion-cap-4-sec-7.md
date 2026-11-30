@@ -28,4 +28,13 @@ relaciones: {}
 - [[ppda-concepcion-61]] Artículo 61
 
 <!-- generado:inicio -->
+## Referenciado por
+
+### Contiene
+- [[ppda-concepcion-59]] — Grupos electrógenos nuevos con motor diésel deben cumplir límites de CO, HC, NOx y MP (Tablas 28-33) desde 2023 y más estrictos desde 2026, según cilindrada y potencia, con certificación ISO 8178 o medición en terreno US-EPA.
+- [[ppda-concepcion-60]] — Grupos electrógenos nuevos y existentes de más de 50 kW con combustible líquido deben mantenerse (1 o 2 veces al año según horas, Tabla 34) e informar a la SMA, con horómetro digital sellado.
+- [[ppda-concepcion-61]] — Los grupos electrógenos cumplen los límites en los plazos del decreto, salvo que antes del plazo del artículo 59 se publique una norma de emisión nacional, que entonces prevalece.
+
+### Mencionado en
+- [[ppda-concepcion-cap-4]] — Control de emisiones de fuentes estacionarias: material particulado, SO2, NOx, centrales termoeléctricas, disposiciones generales, grandes establecimientos con compensación de emisiones y grupos electrógenos.
 <!-- generado:fin -->

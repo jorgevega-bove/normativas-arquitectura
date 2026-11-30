@@ -54,3 +54,13 @@ Se entenderá cumplido el requisito de existencia de los equipamientos y espacio
 <!-- pág. 512 -->
 
 Se entenderá cumplido el requisito de existencia de los equipamientos a que se refieren las letras c) y d) del párrafo primero de este numeral en caso que exista un área continua de locales comerciales y de oficinas que presten servicios de interés público, de escala menor y básica, cuya carga de ocupación sumada sea equivalente a la de un equipamiento comercial o de clase servicios de escala mediana o mayor, respectivamente.
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Citado por
+- [[oguc-6.6.4]] — Las Seremi (o la DDU) proponen al Minvu los beneficios de normas urbanísticas, de oficio o a solicitud de municipios o gobiernos regionales (respuesta en 20 días hábiles), con informe de potencial urbano y tope de densidad de 800, 600 o 400 hab/ha.
+
+### Mencionado en
+- [[oguc-titulo-6-cap-6]] — Proyectos de viviendas integradas (arts. 6.6.1 a 6.6.8).
+<!-- generado:fin -->

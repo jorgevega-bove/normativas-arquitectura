@@ -21,4 +21,11 @@ relaciones:
 **Artículo 33.-** Derogado.
 
 <!-- generado:inicio -->
+## Referenciado por
+
+### Citado por
+- [[lguc-116-bis-c]] — Obliga a la municipalidad a publicar en su sitio web, antes del quinto día hábil de cada mes, la resolución con los permisos otorgados el mes anterior; desde entonces se presumen conocidos para reclamar.
+
+### Mencionado en
+- [[lguc-titulo-2-cap-2-parrafo-2]] — Párrafo sin título propio, artículos 30 a 33 de la LGUC, dentro de la planificación urbana en particular.
 <!-- generado:fin -->

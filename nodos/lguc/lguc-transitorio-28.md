@@ -23,4 +23,8 @@ relaciones:
 **Artículo 3°.-** Para el cumplimiento de lo dispuesto en el inciso tercero del artículo 7° de la ley Nº 18.168, General de Telecomunicaciones, la Subsecretaría de Telecomunicaciones o el organismo que la reemplace contará con un plazo de 12 meses contado desde la publicación de esta ley en el Diario Oficial.
 
 <!-- generado:inicio -->
+## Referenciado por
+
+### Mencionado en
+- [[lguc-transitorios]] — Artículos transitorios de la LGUC: 49 disposiciones del DFL 458 original y de leyes y decretos posteriores sobre regularizaciones, antenas, zonas de catástrofe, utilidad pública y aportes al espacio público.
 <!-- generado:fin -->

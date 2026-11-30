@@ -30,3 +30,10 @@ Deben ser construidos con elementos sanos y ejecutados por personas idóneas; se
 Para cargas pesadas o alturas mayores de 12 m se usarán andamios especialmente reforzados y se acompañarán sus planos y cálculos justificativos de acuerdo con las normas oficiales.
 
 Las empresas constructoras podrán pedir que los planos que presenten sean declarados tipos, a fin de ser empleados en otros casos similares. Para justificar el uso de estos planos tipos, el interesado deberá acompañar un certificado del profesional a cargo de la obra, como que son enteramente aplicables.
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Mencionado en
+- [[oguc-titulo-5-cap-8]] — Capítulo sobre faenas constructivas: cierros provisionales, andamios, excavaciones para subterráneos y demoliciones (arts. 5.8.1 a 5.8.12).
+<!-- generado:fin -->

@@ -30,3 +30,15 @@ DE LOS PLANES DE INVERSIONES EN INFRAESTRUCTURA DE MOVILIDAD Y ESPACIO PÚBLICO.
 
 - [[oguc-2.8.2]]
 - [[oguc-2.8.3]]
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Contiene
+- [[oguc-2.8.1]] — Cada municipio debe elaborar un plan comunal de inversiones en infraestructura de movilidad y espacio público (cartera priorizada y plano), aprobado por el Concejo, publicado en el Diario Oficial y actualizado al menos cada 10 años.
+- [[oguc-2.8.2]] — En áreas metropolitanas o con plan intercomunal, las Seremis Minvu y Transportes elaboran el plan intercomunal de inversiones en movilidad y espacio público; al menos 40% de los aportes se destina a sus obras; se actualiza cada 10 años.
+- [[oguc-2.8.3]] — Cuando se apruebe que el Aporte al Espacio Público se cumpla ejecutando estudios, proyectos, obras y medidas (art. 179 LGUC), estos pasan a integrar la cartera priorizada de los planes de inversiones.
+
+### Mencionado en
+- [[oguc-titulo-2]] — Planificación urbana y sus instrumentos, normas de urbanización y aportes al espacio público, vialidad, estacionamientos, cierros y antejardines, agrupamiento de edificios, salientes y planes de inversiones en movilidad.
+<!-- generado:fin -->

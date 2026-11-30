@@ -59,4 +59,8 @@ Las fuentes industriales sujetas a detención en días de episodios, deberán ac
 (15) http://airechile.mma.gob.cl/download/Guia-MINSAL-recomendaciones-en-GEC.pdf
 
 <!-- generado:inicio -->
+## Referenciado por
+
+### Mencionado en
+- [[ppda-concepcion-cap-7]] — Plan operacional de gestión de episodios críticos (artículos 73 a 84): monitoreo, pronóstico, comunicación, declaración, polígonos, medidas por nivel, exenciones, colegios, deporte y fiscalización.
 <!-- generado:fin -->

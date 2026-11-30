@@ -24,4 +24,11 @@ De las citaciones y lugar de realización de las asambleas
 - [[ley-21442-16]] Artículo 16
 
 <!-- generado:inicio -->
+## Referenciado por
+
+### Contiene
+- [[ley-21442-16]] — Citación a asamblea por el comité o el administrador, con 5 a 15 días de anticipación, por carta o correo electrónico. Las sesiones pueden ser presenciales, telemáticas o mixtas, en la misma comuna; fija quién las preside.
+
+### Mencionado en
+- [[ley-21442-titulo-4]] — Administración de las copropiedades: órganos, asamblea, quórum, citaciones, comité de administración, administrador y subadministraciones.
 <!-- generado:fin -->

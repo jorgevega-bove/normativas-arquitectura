@@ -20,3 +20,11 @@ relaciones:
 **Artículo 2.1.37.** Los Instrumentos de Planificación Territorial contemplarán preferentemente usos de suelo mixtos, reservando los usos de suelo exclusivos sólo para casos de excepción.
 
 En predios que enfrenten vías expresas o troncales, los citados instrumentos preferentemente admitirán, dos o más tipos de uso de suelo, distintos del uso Espacio Público.
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Mencionado en
+- [[oguc-titulo-2-cap-1]] — Planificación urbana y sus instrumentos: planes intercomunales, comunales y seccionales, límite urbano, imagen objetivo, participación, clases de equipamiento, usos de suelo y normas urbanísticas (arts. 2.1.1 a 2.1.43).
+- [[tema-cambio-destino-usos-suelo]] — Tipos de uso de suelo, clases y escalas de equipamiento, actividades en una vivienda, usos congelados, patentes y autorización de cambio de destino. GENERADO, no es texto oficial.
+<!-- generado:fin -->

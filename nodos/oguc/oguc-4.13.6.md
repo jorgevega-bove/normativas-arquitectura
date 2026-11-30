@@ -47,3 +47,10 @@ Buses
 La superficie del terreno neto, se determinará descontando a la superficie total del predio, la que está afecta a utilidad pública, antejardines y las franjas destinadas a áreas verdes exigidas en el siguiente artículo.
 
 La parte de la superficie de terreno neto que se destine a maniobra y circulación de los vehículos deberá ser segregada del resto del área mediante soleras y pavimentarse de acuerdo con las exigencias contempladas en la presente Ordenanza.
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Mencionado en
+- [[oguc-titulo-4-cap-13]] — Terminales de locomoción colectiva urbana: terminales de vehículos y depósitos, terminales externos y estaciones de intercambio modal (arts. 4.13.1 a 4.13.12).
+<!-- generado:fin -->

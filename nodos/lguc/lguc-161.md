@@ -20,4 +20,8 @@ relaciones:
 **Artículo 161º.-** La Alcaldía podrá clausurar los establecimientos o locales comerciales o industriales que contravinieren las disposiciones de la presente ley, de la Ordenanza General y de las Ordenanzas Locales.
 
 <!-- generado:inicio -->
+## Referenciado por
+
+### Mencionado en
+- [[lguc-titulo-3-cap-2-parrafo-8]] — Seguridad, conservación y reparación de edificios: artículos 158 a 161 bis (incluidos 159 bis y 161 bis).
 <!-- generado:fin -->

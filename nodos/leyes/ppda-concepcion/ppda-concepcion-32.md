@@ -28,4 +28,11 @@ relaciones:
 La evaluación del cumplimiento de los límites establecidos en la tabla anterior se realizará considerando los criterios establecidos en dicho decreto.
 
 <!-- generado:inicio -->
+## Referenciado por
+
+### Citado por
+- [[ppda-concepcion-46]] — Con monitoreo continuo, el cumplimiento de límites se evalúa con promedios horarios, que deben cumplirse en el 95% de las horas válidas (sin encendido y apagado). Se excluyen fuentes del DS 13/2011 MMA.
+
+### Mencionado en
+- [[ppda-concepcion-cap-4-sec-4]] — Límites de emisión para centrales termoeléctricas (artículo 32).
 <!-- generado:fin -->

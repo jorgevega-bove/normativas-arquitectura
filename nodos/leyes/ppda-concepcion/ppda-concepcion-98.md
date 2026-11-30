@@ -27,4 +27,8 @@ c) Información meteorológica y de ventilación.
 Los sistemas de monitoreo de la calidad del aire y de emisiones en chimenea deben permitir el acceso a los datos como promedios horarios. Para tal efecto, cada establecimiento que tenga o deba implementar un sistema de monitoreo continuo de emisiones deberá proporcionar la información pertinente conforme a los requerimientos que le efectúe el Ministerio del Medio Ambiente.
 
 <!-- generado:inicio -->
+## Referenciado por
+
+### Mencionado en
+- [[ppda-concepcion-cap-10-sec-1]] — Fiscalización y verificación del cumplimiento (artículos 93 a 98): rol de la SMA, informes de avance, indicadores de salud, supervisión del monitoreo y plataforma de información ciudadana.
 <!-- generado:fin -->

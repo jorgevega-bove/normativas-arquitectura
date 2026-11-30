@@ -19,3 +19,10 @@ relaciones:
 ## Texto literal
 
 **Artículo 4.6.1.** Estos edificios deben cumplir, en cuanto les sean aplicables, las disposiciones generales de esta Ordenanza, en especial las relativas a edificios de uso público y las señaladas en los Capítulos 1, 2 y 3 de este mismo Título.
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Mencionado en
+- [[oguc-titulo-4-cap-6]] — Edificios destinados al culto y locales anexos (arts. 4.6.1 y 4.6.2).
+<!-- generado:fin -->

@@ -32,4 +32,14 @@ Disposiciones Generales
 - [[lguc-titulo-1-cap-4]] Capítulo IV. De las sanciones
 
 <!-- generado:inicio -->
+## Referenciado por
+
+### Contiene
+- [[lguc-titulo-1-cap-1]] — Normas de competencia de la LGUC, en los artículos 1 a 7 (incluido el 2 bis).
+- [[lguc-titulo-1-cap-2]] — Funcionarios: artículos 8 a 15 de la LGUC.
+- [[lguc-titulo-1-cap-3]] — Profesionales: artículos 16 a 19 de la LGUC.
+- [[lguc-titulo-1-cap-4]] — Sanciones: artículos 20 a 26 de la LGUC.
+
+### Mencionado en
+- [[lguc]] — Ley General de Urbanismo y Construcciones (DFL 458): resumen de modificaciones y Títulos I a V (disposiciones generales, planificación urbana, construcción, viviendas económicas, aportes al espacio público), Título Final y transitorios.
 <!-- generado:fin -->

@@ -27,4 +27,14 @@ DE LA SEGURIDAD DEL CONDOMINIO
 - [[ley-21442-titulo-7-parrafo-4]] Párrafo 4° De las medidas adicionales de seguridad destinadas a prevenir caídas accidentales.
 
 <!-- generado:inicio -->
+## Referenciado por
+
+### Contiene
+- [[ley-21442-titulo-7-parrafo-1]] — Plan de emergencia y planos del condominio (artículo 40).
+- [[ley-21442-titulo-7-parrafo-2]] — Revisiones y certificaciones en las unidades (artículos 41 y 42).
+- [[ley-21442-titulo-7-parrafo-3]] — Seguros del condominio (artículo 43).
+- [[ley-21442-titulo-7-parrafo-4]] — Medidas adicionales de seguridad para prevenir caídas accidentales (artículo 43 bis).
+
+### Mencionado en
+- [[ley-21442-articulo-primero]] — Aprueba la ley sobre copropiedad inmobiliaria, en catorce títulos (régimen, derechos, reglamento, administración, bienes, gastos, seguridad, conflictos, constitución, exigencias urbanas y otros), título final y transitorias.
 <!-- generado:fin -->

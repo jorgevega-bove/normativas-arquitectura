@@ -59,3 +59,15 @@ El Informe de Inspección deberá especificar en detalle los materiales y la sol
 Dicho informe deberá ser emitido por una entidad con inscripción vigente en el Registro Nacional de Consultores del Ministerio de Vivienda y Urbanismo, reglamentado por D.S. Nº 135 (V. y U.), de 1978, en el Rubro Estudios de Proyectos, Especialidad Otros Estudios, Subespecialidad Acústica o por un laboratorio con inscripción vigente en el Registro Oficial de Laboratorios de Control Técnico de Calidad de la Construcción del Ministerio de Vivienda y Urbanismo, reglamentado por el D.S. Nº 10 (V. y U.), de 2002.
 
 Las ventanas, puertas y estructura de techumbre, estarán exentas de cumplir con las exigencias acústicas señaladas en el presente artículo, salvo cuando se trate de estructura de techumbre habitable, en cuyo caso las exigencias de este artículo se aplicarán sólo a los muros medianeros o divisorios que separen unidades de viviendas.
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Citado por
+- [[oguc-anexo-ds-87-2004]] — Transitorio del D.S. 87/2004: el nuevo art. 4.1.6 rige 265 días después de publicado el decreto.
+
+### Mencionado en
+- [[oguc-titulo-4-cap-1]] — Condiciones de habitabilidad: requisitos de diseño, accesibilidad, iluminación, ventilación y dimensiones de las edificaciones (arts. 4.1.1 a 4.1.17).
+- [[tema-habitabilidad]] — Entrada para habitabilidad (Cap. 4.1 OGUC): locales habitables, altura mínima 2,30 m, ventanas, ductos, acústica, distancias entre edificios de un proyecto, mansarda y exigencias por destino. GENERADO.
+- [[tema-sistemas-agrupamiento]] — Entrada para los tipos de agrupamiento (aislada, pareada, continua), el pareo simultáneo, la edificación continua y sus excepciones, aislada sobre continua y ampliaciones de casas pareadas. GENERADO.
+<!-- generado:fin -->

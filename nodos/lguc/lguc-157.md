@@ -32,4 +32,8 @@ La reclamación se someterá a los trámites indicados en el artículo 155º.
 Los gastos que irrogue la aplicación de este artículo serán de cargo a los fondos consultados en el presupuesto del Servicio Regional respectivo.
 
 <!-- generado:inicio -->
+## Referenciado por
+
+### Mencionado en
+- [[lguc-titulo-3-cap-2-parrafo-7]] — Demoliciones: artículos 148 a 157.
 <!-- generado:fin -->

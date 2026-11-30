@@ -23,3 +23,14 @@ relaciones:
 <!-- pág. 170 -->
 
 Con todo, las ciclovías no podrán afectar la ruta accesible a que se refiere el artículo 2.2.8. de la presente Ordenanza.
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Citado por
+- [[oguc-2.3.2]] — Clasifica las vías vehiculares (expresa, troncal, colectora, de servicio, local) con estándares mínimos: líneas oficiales 50/30/20/15/11 m, calzadas 21/14/14/7/7 m, aceras 4 a 2 m. Fija mínimos en obras de adecuación de vías existentes.
+
+### Mencionado en
+- [[oguc-titulo-2-cap-3]] — Trazados viales urbanos: clasificación y características de las vías (arts. 2.3.1 a 2.3.10).
+- [[tema-accesibilidad-universal]] — Entrada para accesibilidad universal: art. 4.1.7 OGUC (ruta accesible, rampas, puertas, ascensores, baño accesible), espacio público (2.2.8), Ley 20.422 y plazos para edificios existentes. GENERADO.
+<!-- generado:fin -->

@@ -22,3 +22,11 @@ relaciones:
 **Artículo 7.2.4.** Las reparaciones que sea necesario efectuar a una edificación dañada por una catástrofe, excluidas aquellas referidas en el artículo anterior, deberán tramitarse mediante permisos de reparación o habilitarse mediante la presentación y archivo de una declaración jurada de inicio de obra, conforme a lo establecido en el primer y el último párrafo del numeral 3 del artículo 5.1.4. de esta Ordenanza.
 
 *[Corregido el 2026-11-30: "el primer y el último párrafo", como dice el número 13 del D.S. 10 – D.O. 23.02.2026 (CVE 2768519) y LeyChile; la versión MINVU de marzo de 2026 omitía "el".]*
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Mencionado en
+- [[oguc-titulo-7-cap-2]] — Normas especiales y procedimientos simplificados para permisos de obras en zonas de catástrofe: disposiciones comunes, regularización de construcciones existentes, reparaciones y modificaciones (arts. 7.2.1 a 7.2.5).
+- [[tema-catastrofe-reconstruccion]] — Entrada para construir, reparar o regularizar en zonas de catástrofe: art. 116 bis D LGUC y Título 7 OGUC (permisos, recepciones y declaraciones juradas simplificadas, rol de la SEREMI). GENERADO.
+<!-- generado:fin -->

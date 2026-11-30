@@ -28,3 +28,10 @@ Cuando el terminal externo se emplace en el espacio público, si éste correspon
 Cuando el terminal externo se emplace en un bien nacional de uso público destinado a plazas y áreas verdes públicas, como asimismo, cuando se emplace en predios de dominio privado, la superficie de operación no podrá ser superior a los 450 metros cuadrados para buses y los 250 metros cuadrados para automóviles.
 
 Con todo, los terminales externos sólo podrán localizarse en predios de dominio privado cuando se realice en ellos movimiento de pasajeros y siempre que en el mismo predio se emplace un edificio de uso público.
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Mencionado en
+- [[oguc-titulo-4-cap-13]] — Terminales de locomoción colectiva urbana: terminales de vehículos y depósitos, terminales externos y estaciones de intercambio modal (arts. 4.13.1 a 4.13.12).
+<!-- generado:fin -->

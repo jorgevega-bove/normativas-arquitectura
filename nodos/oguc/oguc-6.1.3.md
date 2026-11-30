@@ -18,3 +18,11 @@ relaciones:
 ## Texto literal
 
 **Artículo 6.1.3.** A la infraestructura sanitaria definida en el artículo anterior, por constituir obras que forman parte de un proyecto de vivienda económica de tipo social, le serán aplicables las normas del D.F.L. N° 2, de 1959, y las del presente Título referidas a las viviendas sociales.
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Mencionado en
+- [[oguc-titulo-6-cap-1]] — Disposiciones generales y definiciones del reglamento de viviendas económicas (arts. 6.1.1 a 6.1.12).
+- [[tema-vivienda-economica-dfl2]] — Entrada para viviendas económicas hasta 140 m² (DFL 2 y Título 6 OGUC): beneficios, conjuntos del art. 6.1.8, loteos DFL 2, vivienda social y progresiva, densificación e integradas. GENERADO.
+<!-- generado:fin -->

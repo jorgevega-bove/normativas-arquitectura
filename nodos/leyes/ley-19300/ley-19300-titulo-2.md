@@ -34,4 +34,21 @@ De los Instrumentos de Gestión Ambiental
 - [[ley-19300-titulo-2-parrafo-7]] Párrafo 7° Del procedimiento de reclamo
 
 <!-- generado:inicio -->
+## Referenciado por
+
+### Contiene
+- [[ley-19300-titulo-2-parrafo-1]] — Párrafo sobre educación e investigación ambiental: el proceso educativo incorpora valores ambientales y los fondos de investigación pueden financiar proyectos ambientales.
+- [[ley-19300-titulo-2-parrafo-1-bis]] — Párrafo sobre evaluación ambiental estratégica: políticas y planes sometidos a EAE (incluidos planes reguladores), su resolución de aprobación y el reglamento de procedimiento.
+- [[ley-19300-titulo-2-parrafo-1-ter]] — Párrafo sobre el programa de regulación ambiental del Ministerio del Medio Ambiente (art. 7 quinquies).
+- [[ley-19300-titulo-2-parrafo-2]] — Párrafo sobre el SEIA: proyectos sometidos (art. 10 y 11), contenido de EIA y DIA, plazos de evaluación, RCA, recursos de reclamación, caducidad, silencio positivo y régimen especial.
+- [[ley-19300-titulo-2-parrafo-3]] — Párrafo sobre participación de la comunidad en el SEIA: mecanismos, acceso al proyecto, publicación de extractos, observaciones al EIA y DIA, avisos radiales y envío a municipios.
+- [[ley-19300-titulo-2-parrafo-3-bis]] — Párrafo sobre acceso a la información ambiental: derecho de acceso, definición de información ambiental, Sistema Nacional de Información Ambiental y recurso por vulneración.
+- [[ley-19300-titulo-2-parrafo-4]] — Párrafo sobre normas de calidad ambiental, áreas protegidas, clasificación e inventario de especies y uso racional del suelo.
+- [[ley-19300-titulo-2-parrafo-5]] — Párrafo sobre normas de emisión (art. 40): decreto supremo, ámbito territorial y solicitud ciudadana.
+- [[ley-19300-titulo-2-parrafo-6]] — Párrafo sobre planes de manejo, zonas latentes y saturadas, medidas provisionales y planes de prevención y descontaminación, con sus instrumentos y permisos de emisión transables.
+- [[ley-19300-titulo-2-parrafo-6-bis]] — Párrafo sobre certificación, rotulación y etiquetado ambiental (art. 48 ter).
+- [[ley-19300-titulo-2-parrafo-7]] — Párrafo sobre el procedimiento de reclamo: publicación de decretos ambientales y su reclamación ante el Tribunal Ambiental en 30 días.
+
+### Mencionado en
+- [[ley-19300]] — Ley sobre Bases Generales del Medio Ambiente (1994): instrumentos de gestión ambiental, responsabilidad por daño ambiental, fiscalización, Fondo de Protección Ambiental y Ministerio del Medio Ambiente. Incluye transitorios.
 <!-- generado:fin -->

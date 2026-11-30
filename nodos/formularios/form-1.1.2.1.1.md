@@ -69,3 +69,17 @@ PDF oficial: <https://www.minvu.gob.cl/wp-content/uploads/2019/07/1.1.2.1.1-DJ-d
 ## Fundamento
 
 [[oguc-5.1.4]], [[oguc-1.6.2]], [[oguc-1.6.3]], [[oguc-1.6.4]], [[oguc-1.6.5]], [[oguc-1.6.6]], [[oguc-1.6.7]], [[lguc-119-bis]], [[lguc-130]], [[oguc-1.2.2]], [[oguc-5.1.7]], [[def-oguc-obra-menor]], [[ddu-543]].
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Formulario usado por
+- [[tramite-declaracion-jurada-inicio-obras]] — Procedimiento obligatorio, en vez del permiso, para las obras que la OGUC enumera (alteraciones, reparaciones, reconstrucciones y demoliciones fuera de áreas patrimoniales, ampliaciones de vivienda social, ciertas obras nuevas y obras menores, piscinas a ≤1,5 m del deslinde, edificaciones complementarias al área verde, edificación, ampliación, reconstrucción y reposición de viviendas en zonas de catástrofe): formulario, antecedentes, 0,75 % de derechos, archivo sin revisión previa y vigencia de 3 años. GENERADO, no es texto oficial.
+- [[tramite-permiso-obra-menor]] — Cómo ampliar una edificación con recepción definitiva hasta 100 m², modificarla sin tocar la estructura o ampliar una vivienda social con el permiso simplificado del art. 5.1.4 OGUC: antecedentes, plazo de 15 días, derechos, casos que deben ir por declaración jurada y obras del art. 5.1.2 que no necesitan permiso. GENERADO, no es texto oficial.
+
+### Mencionado en
+- [[form-1-5.2]] — Formulario con que propietario y arquitecto piden la recepción definitiva de una obra menor sin ampliación, que no altera la estructura (art. 5.1.4 N° 1 B OGUC); sin calculista ni revisor de cálculo; pide breve descripción de las obras. GENERADO, no es texto oficial.
+- [[form-1.1.2.1.3]] — Formulario obligatorio para habilitar por declaración jurada (sin permiso) la ampliación de vivienda social, vivienda progresiva, vivienda de hasta 520 UF o infraestructura sanitaria (art. 5.1.4 N° 2 A OGUC y art. 166 LGUC), fuera de áreas de riesgo, protección, restricción o utilidad pública; derechos 0,75 % rebajados 50 %. GENERADO, no es texto oficial.
+- [[form-1.1.2.2.1]] — Formulario para modificar, antes de la DJ de término, una obra menor habilitada con la declaración jurada de inicio 1.1.2.1.1 (obras del subsidio rural DS 10 o ampliaciones de equipamiento hasta 100 personas con revisor independiente); repite las certificaciones de la DJ de inicio y pide los antecedentes del art. 5.1.17. GENERADO, no es texto oficial.
+- [[form-1.1.2.3.1]] — Formulario con que propietario y arquitecto declaran terminada una obra menor de ampliación habilitada con la DJ de inicio 1.1.2.1.1; su archivo no paga derechos y equivale a la recepción definitiva. Es de término aunque el sitio MINVU lo rotule como modificación. GENERADO, no es texto oficial.
+<!-- generado:fin -->

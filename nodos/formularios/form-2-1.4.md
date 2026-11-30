@@ -53,3 +53,14 @@ PDF oficial: <https://www.minvu.gob.cl/wp-content/uploads/2026/03/FORMULARIO-2-1
 ## Fundamento
 
 [[oguc-5.1.5]], [[oguc-1.4.11]], [[oguc-1.2.2]], [[oguc-1.4.2]], [[def-oguc-reconstruccion-de-una-edificacion]], [[lguc-126]], [[lguc-130]], [[oguc-5.1.14]], [[ddu-446]].
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Formulario usado por
+- [[tramite-anteproyecto-edificacion-obra-nueva]] — Trámite opcional previo al permiso: la DOM aprueba los aspectos urbanísticos esenciales de un proyecto y congela las normas con que se aprobó por 180 días (1 año si supera 10.000 m² o requiere pronunciamiento de otro servicio), contados desde la aprobación. Antecedentes del art. 5.1.5 OGUC, plazo de 15 días, consignación de hasta 10 % de los derechos, y regla de ajuste del permiso al anteproyecto (destinos y volumetría, +20 % de constructibilidad). GENERADO, no es texto oficial.
+- [[tramite-permiso-alteracion-reparacion-reconstruccion]] — Permiso del art. 5.1.4 N° 3 OGUC para alterar (incluye restauración, rehabilitación y remodelación), reparar o reconstruir un edificio existente: antecedentes de las partes que cambian, derechos del 1 %, y regla clave desde el 25-04-2026: fuera de inmuebles o áreas de protección patrimonial estas obras deben ir por declaración jurada, no por permiso. GENERADO, no es texto oficial.
+
+### Mencionado en
+- [[form-2-3.4]] — Formulario único nacional para pedir a la DOM el permiso de reconstrucción total o parcial (art. 5.1.4 n.º 3 OGUC); anterior al D.S. 10, no advierte que fuera de zonas patrimoniales va hoy por declaración jurada; derechos al 1,0 % sobre Tabla de Costos Unitarios. GENERADO, no es texto oficial.
+<!-- generado:fin -->

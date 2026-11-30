@@ -18,3 +18,10 @@ relaciones:
 ## Texto literal
 
 **Artículo 4.7.17.** Se establecerán escaleras o rampas independientes de la sala misma, para las aposentadurías superiores o inferiores, sean éstas balcones o galerías.
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Mencionado en
+- [[oguc-titulo-4-cap-7]] — Teatros y otros locales de reuniones (arts. 4.7.1 a 4.7.25).
+<!-- generado:fin -->

@@ -18,3 +18,10 @@ relaciones:
 ## Texto literal
 
 ARTÍCULO SEGUNDO. - Derogase el D.F.L. N° 345, de 1931 y el D.S. N° 884 (M.O.P.), de 1949, que conforman la Ordenanza General de Construcciones y Urbanización cuyo texto se reemplaza por el que fija el artículo primero de este decreto; derogase asimismo el D.S. N° 168, (V. y U.), de 1984, que fijó el texto actualizado del Reglamento Especial de Viviendas Económicas a que se refiere el artículo 1° del D.F.L. N° 2, de 1959.
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Mencionado en
+- [[oguc]] — Raíz de la OGUC: resumen de modificaciones, artículos primero a tercero, Títulos 1 a 7 (disposiciones, planificación, urbanización, arquitectura, construcción, normas especiales y catástrofes), transitorios y anexo.
+<!-- generado:fin -->

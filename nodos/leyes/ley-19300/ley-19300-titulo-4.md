@@ -25,4 +25,12 @@ De la Fiscalización
 - [[ley-19300-65]] Artículo 65
 
 <!-- generado:inicio -->
+## Referenciado por
+
+### Contiene
+- [[ley-19300-64]] — La Superintendencia del Medio Ambiente fiscaliza el cumplimiento permanente de las condiciones de EIA y DIA, planes de prevención y descontaminación y normas de calidad y emisión.
+- [[ley-19300-65]] — Las municipalidades reciben denuncias ciudadanas por incumplimiento de normas ambientales y las remiten a la SMA, solicitan informe del trámite y, tras 30 días sin informe, informan al Ministerio del Medio Ambiente.
+
+### Mencionado en
+- [[ley-19300]] — Ley sobre Bases Generales del Medio Ambiente (1994): instrumentos de gestión ambiental, responsabilidad por daño ambiental, fiscalización, Fondo de Protección Ambiental y Ministerio del Medio Ambiente. Incluye transitorios.
 <!-- generado:fin -->

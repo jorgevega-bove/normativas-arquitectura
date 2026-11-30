@@ -75,3 +75,18 @@ El incumplimiento de las condiciones garantizadas dentro del año siguiente a la
 La verificación del incumplimiento que conlleva la caducidad de las autorizaciones o permisos otorgados deberá realizarse por parte de la respectiva Dirección de Obras Municipales, mediante un procedimiento administrativo tramitado conforme a la ley N° 19.880. El procedimiento podrá iniciarse de oficio, a solicitud de otro órgano de la Administración del Estado o por denuncia de uno o más interesados. En todos los casos se deberán aportar los antecedentes para tener por incumplida la condición pertinente. La Dirección de Obras podrá solicitar informe a otros órganos de la Administración del Estado, quienes deberán informar dentro del plazo máximo de treinta días contados desde la solicitud. En dicho procedimiento administrativo siempre deberá darse audiencia previa, y traslado al interesado titular del proyecto.
 
 La Dirección de Obras Municipales tendrá un plazo máximo de sesenta días hábiles contados desde el inicio del procedimiento para pronunciarse. Si resuelve tener por acreditado el incumplimiento de la condición respectiva, informará en el mismo acto la caducidad de dicha autorización. La caducidad no afectará a las obras que contaren con recepciones definitivas parciales.
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Citado por
+- [[oguc-3.1.5]] — Legajo para permiso de loteo o división afecta y sus obras de urbanización: anteproyecto, plano, proyectos de urbanización, factibilidad sanitaria, memoria, mitigación vial (IMIV) y estudio de impacto urbano si corresponde.
+- [[oguc-5.1.6]] — Documentos para el permiso de obra nueva: solicitud, CIP, planos, cuadro de superficies, cálculo estructural, especificaciones, topografía e informes de revisores; regla simplificada para proyectos menores.
+
+### Es fundamento de
+- [[doc-estudio-impacto-urbano]] — Estudio aprobado por la SEREMI MINVU, exigido en el permiso cuando corresponde según el art. 183 LGUC y el art. 2.1.7 bis OGUC. GENERADO, no es texto oficial.
+
+### Mencionado en
+- [[oguc-titulo-2-cap-1]] — Planificación urbana y sus instrumentos: planes intercomunales, comunales y seccionales, límite urbano, imagen objetivo, participación, clases de equipamiento, usos de suelo y normas urbanísticas (arts. 2.1.1 a 2.1.43).
+- [[tema-aportes-espacio-publico-imiv]] — Aporte al espacio público por densificación (densidad × 11 / 2.000, tope 44%, pago antes de la recepción), IMIV y planes de inversiones (Ley 20.958). GENERADO, no es texto oficial.
+<!-- generado:fin -->

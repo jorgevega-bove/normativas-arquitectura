@@ -31,4 +31,25 @@ Los flujos vehiculares y peatonales inducidos por el proyecto corresponderán al
 La estimación de los flujos vehiculares y peatonales inducidos por el proyecto, en los términos indicados anteriormente, será implementada en un sistema electrónico que establecerán para este efecto los ministerios de Vivienda y Urbanismo y de Transportes y Telecomunicaciones.
 
 <!-- generado:inicio -->
+## Referenciado por
+
+### Citado por
+- [[def-oguc-mitigaciones-directas]] — Medidas u obras que, según el artículo 170 de la LGUC, deben ejecutar proyectos con crecimiento urbano por extensión o densificación que impacten la movilidad local, definidas en el IMIV.
+- [[ley-20958-1]] — Modifica la LGUC: planos de detalle (art. 28 ter) y Título V (arts. 168-186) con mitigaciones viales (informe IMIV, plazo de 60 días), aportes al espacio público en dinero u obras, planes de inversión y aportes reembolsables.
+- [[lguc-119-bis]] — Permite ejecutar ciertas obras con declaración jurada de inicio de obras firmada por arquitecto, archivada por la DOM con comprobante, sin permiso; la OGUC fija qué obras; cambios menores se informan al término.
+- [[lguc-171]] — Los proyectos se registran en un sistema electrónico y la Seremi de Transportes indica si requieren informe de mitigación; el reglamento fija categorías e informes conjuntos. Sin las obras del plan de inversiones no hay recepción.
+- [[lguc-174]] — Los informes de mitigación y sus resoluciones finales son públicos en los sitios electrónicos del Ministerio de Transportes y de los municipios, según la Ley de Transparencia.
+- [[lguc-179]] — Los aportes en dinero se pagan antes de la recepción municipal; alternativamente pueden materializarse en estudios, proyectos u obras del plan de inversiones, con presupuesto aprobado por el municipio, ejecutados antes de la recepción.
+- [[lguc-181]] — Las municipalidades deben informar y publicar en su rendición de cuentas anual el uso de los aportes, las mitigaciones, obras y garantías vinculadas, conforme a la Ley de Transparencia.
+- [[oguc-1.1.2]] — Glosario de unos 200 términos técnicos de la Ordenanza (antejardín, rasante, altura, coeficientes, superficie edificada, obras, zonas, estudios), con "urbanizar" y "urbanización voluntaria". Prevalecen sobre las definiciones de los IPT.
+- [[oguc-1.5.1]] — Proyectos de crecimiento urbano con impacto relevante en movilidad deben aprobar un IMIV. Se acompaña comprobante o certificado de exención al pedir permiso; el IMIV mayor se exige para el permiso, el básico o intermedio para la recepción.
+- [[oguc-1.6.5]] — Antecedentes que acompañan la declaración jurada de inicio según el caso; para piscinas a 1,5 m del deslinde: dominio, planos con medianería, especificaciones y presupuesto. Más cálculo de derechos, IMIV y, en ciertos casos, informe SEREMI y SAG.
+
+### Es fundamento de
+- [[doc-comprobante-imiv]] — Documento emitido por el sistema electrónico de evaluación de impacto en movilidad (SEIM): comprobante de ingreso del Informe de Mitigación de Impacto Vial o certificado de que el proyecto no lo requiere. GENERADO, no es texto oficial.
+- [[tramite-declaracion-jurada-inicio-obras]] — Procedimiento obligatorio, en vez del permiso, para las obras que la OGUC enumera (alteraciones, reparaciones, reconstrucciones y demoliciones fuera de áreas patrimoniales, ampliaciones de vivienda social, ciertas obras nuevas y obras menores, piscinas a ≤1,5 m del deslinde, edificaciones complementarias al área verde, edificación, ampliación, reconstrucción y reposición de viviendas en zonas de catástrofe): formulario, antecedentes, 0,75 % de derechos, archivo sin revisión previa y vigencia de 3 años. GENERADO, no es texto oficial.
+
+### Mencionado en
+- [[lguc-titulo-5-cap-2]] — Mitigaciones directas: artículos 170 a 174.
+- [[tema-aportes-espacio-publico-imiv]] — Aporte al espacio público por densificación (densidad × 11 / 2.000, tope 44%, pago antes de la recepción), IMIV y planes de inversiones (Ley 20.958). GENERADO, no es texto oficial.
 <!-- generado:fin -->

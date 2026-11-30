@@ -20,3 +20,10 @@ relaciones:
 **Artículo 4.12.5.** Los locales destinados a los animales, en las caballerizas y establos, no podrán situarse a menor distancia de 10 m de la línea de edificación de las calles o espacios públicos.
 
 Las habitaciones de empleados no podrán ubicarse a una distancia inferior a 5 m de los locales destinados a animales, separándose completamente de éstos en su construcción.
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Mencionado en
+- [[oguc-titulo-4-cap-12]] — Caballerizas y establos (arts. 4.12.1 a 4.12.10).
+<!-- generado:fin -->

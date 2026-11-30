@@ -24,4 +24,11 @@ De las definiciones
 - [[ley-21442-2]] Artículo 2°
 
 <!-- generado:inicio -->
+## Referenciado por
+
+### Contiene
+- [[ley-21442-2]] — Define los términos de la ley de copropiedad: condominio, unidad, bienes comunes (letras a–e), asamblea, comité, administrador, subadministración, gastos comunes, fondos, copropietario hábil y sitio urbanizado.
+
+### Mencionado en
+- [[ley-21442-titulo-1]] — Régimen de copropiedad inmobiliaria: naturaleza jurídica y clasificación de los condominios, y definiciones.
 <!-- generado:fin -->

@@ -29,3 +29,14 @@ Cuando los Instrumentos de Planificación Territorial existentes se refieran a u
 En los predios ubicados en zonas en que no esté permitido el uso de suelo residencial, se podrán localizar las viviendas necesarias para complementar la actividad permitida. En estos casos, la superficie construida total de las viviendas no podrá superar el 5% de la superficie total del predio.
 
 Los destinos correspondientes a establecimientos de larga estadía para el adulto mayor, centros diurnos para el adulto mayor, establecimientos deportivos de escala barrial asimilables a equipamiento básico conforme a lo establecido en el artículo 2.1.36. de esta Ordenanza, jardines infantiles y salas cunas, se entenderán como complementarios a cualquier destino del uso residencial, incluyendo la vivienda, por lo tanto, siempre serán admitidos en zonas o subzonas que el plan regulador comunal defina con dicho uso de suelo.
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Citado por
+- [[oguc-4.1.10]] — Acondicionamiento térmico de la envolvente en uso residencial y equipamiento de educación y salud: transmitancia U máxima por zona térmica A a I (NCh 1079) para techumbre, muros, piso y puertas; ventanas, condensación, infiltración y ventilación.
+
+### Mencionado en
+- [[oguc-titulo-2-cap-1]] — Planificación urbana y sus instrumentos: planes intercomunales, comunales y seccionales, límite urbano, imagen objetivo, participación, clases de equipamiento, usos de suelo y normas urbanísticas (arts. 2.1.1 a 2.1.43).
+- [[tema-cambio-destino-usos-suelo]] — Tipos de uso de suelo, clases y escalas de equipamiento, actividades en una vivienda, usos congelados, patentes y autorización de cambio de destino. GENERADO, no es texto oficial.
+<!-- generado:fin -->

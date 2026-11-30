@@ -21,3 +21,10 @@ relaciones:
 ## Texto literal
 
 “Edificio con protección activa”: aquel que cuenta con un sistema automático de extinción de incendio diseñado y recepcionado por un profesional competente.
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Mencionado en
+- [[tema-seguridad-incendio]] — Entrada para seguridad contra incendio (Cap. 4.3 OGUC): tipos a–d y resistencia F, muros cortafuego, zona vertical de seguridad, detección, alumbrado, redes, compartimentación y Bomberos. GENERADO.
+<!-- generado:fin -->

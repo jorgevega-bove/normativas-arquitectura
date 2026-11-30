@@ -43,3 +43,13 @@ PDF oficial: <https://www.minvu.gob.cl/wp-content/uploads/2019/06/5.11-F.C.T.R.p
 ## Fundamento
 
 [[oguc-1.4.2]], [[lguc-144]], [[oguc-5.2.5]], [[oguc-5.2.6]], [[ddu-165]].
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Formulario usado por
+- [[tramite-recepcion-definitiva]] — Trámite final ante la DOM para que una obra con permiso pueda habitarse o usarse: cuándo pedirla (obra totalmente terminada o parte habilitable), informes del arquitecto, revisor independiente e ITO, legajo de certificados del art. 5.2.6 OGUC, plan de emergencia, plazos del art. 118 LGUC, 1 cuota CORVI, recepciones parciales, variaciones menores y régimen simplificado de obras menores. GENERADO, no es texto oficial.
+
+### Mencionado en
+- [[form-5.10]] — Ficha interna que la DOM agrega a cada expediente de permiso o aprobación para registrar las fechas de cada hito (ingreso, acta de observaciones, respuesta, pago de derechos, otorgamiento y entrega). La llena la DOM. GENERADO, no es texto oficial.
+<!-- generado:fin -->

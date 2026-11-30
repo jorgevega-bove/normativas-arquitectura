@@ -26,4 +26,8 @@ b) Cumplimiento de las revisiones técnicas, especialmente las revisiones de gas
 c) Cumplimiento de los niveles de opacidad permitidos en vías.
 
 <!-- generado:inicio -->
+## Referenciado por
+
+### Mencionado en
+- [[ppda-concepcion-cap-6]] — Control de emisiones del transporte (artículos 66 a 72): recambio de buses, reducción de emisiones del transporte público, opacidad, revisión técnica, gestión del transporte urbano y transporte de carga.
 <!-- generado:fin -->

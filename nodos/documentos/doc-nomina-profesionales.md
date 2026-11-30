@@ -26,3 +26,10 @@ Con la **declaración jurada de término de ejecución** [[oguc-1.6.13]] → [[t
 ## Fundamento
 
 [[lguc-144-bis]], [[oguc-1.6.13]], [[lguc-18]].
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Requerido por
+- [[tramite-declaracion-jurada-termino-obras]] — Trámite final de las obras ejecutadas con declaración jurada de inicio: el propietario y el arquitecto declaran que se ejecutaron conforme a ella; con el comprobante de archivo la obra puede habitarse y equivale a recepción definitiva para efectos de responsabilidades. No paga derechos. GENERADO, no es texto oficial.
+<!-- generado:fin -->

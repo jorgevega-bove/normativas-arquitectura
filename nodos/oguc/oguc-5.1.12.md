@@ -22,3 +22,15 @@ relaciones:
 **Artículo 5.1.12.** Para la aplicación del coeficiente de constructibilidad debe presentarse el cálculo de superficie edificada separado en superficie edificada sobre el terreno natural o el suelo resultante del proyecto si éste fuere más bajo que el terreno natural y superficie edificada en subterráneo, para los efectos de no contabilizar ésta última.
 
 Con todo, cuando en los subterráneos se contemplen unidades con destino residencial, las superficies útiles de estas unidades deberán contabilizarse para el coeficiente de constructibilidad.
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Es fundamento de
+- [[doc-cuadro-superficies]] — Cuadro con superficies parciales del proyecto y la carga de ocupación según destinos; base para normas urbanísticas, derechos y plazos. GENERADO, no es texto oficial.
+
+### Mencionado en
+- [[oguc-titulo-5-cap-1]] — Capítulo sobre permisos de edificación y trámites (arts. 5.1.1 a 5.1.28): obras exentas, obra menor, anteproyecto, permiso de obra nueva, cálculo estructural, derechos, modificaciones, paralización y proyectos tipo.
+- [[tema-constructibilidad-ocupacion-densidad]] — Entrada para coeficientes de constructibilidad y ocupación de suelo, densidad (hab/ha, 2,8 y 1,4 hab/vivienda), cómo se calcula la superficie edificada (100%/50%, subterráneos) y predios en dos zonas. GENERADO.
+- [[tema-subterraneos]] — Entrada para subterráneos: definición, adosamiento a deslindes y bajo antejardín, ocupación del 70%, constructibilidad, excavaciones y socalzados, evacuación y seguridad. GENERADO.
+<!-- generado:fin -->

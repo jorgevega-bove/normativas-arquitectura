@@ -24,4 +24,11 @@ relaciones: {}
 - [[ppda-concepcion-3]] Artículo 3
 
 <!-- generado:inicio -->
+## Referenciado por
+
+### Contiene
+- [[ppda-concepcion-3]] — Definiciones del Plan: combustibles y artefactos a leña, calderas, fuentes estacionarias, normas NCh, transmitancia térmica U, R100, vivienda nueva y existente (permiso o anteproyecto ingresado hasta 12 meses desde la vigencia).
+
+### Mencionado en
+- [[ppda-concepcion]] — Plan de Prevención y Descontaminación Atmosférica de Concepción Metropolitano: calefacción domiciliaria, fuentes estacionarias, quemas, transporte, episodios críticos, áreas verdes y ciclovías, fiscalización y vigencia.
 <!-- generado:fin -->

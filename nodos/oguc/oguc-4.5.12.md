@@ -24,3 +24,10 @@ El ancho mínimo libre de los vanos no podrá ser inferior a 1,40 m, debiendo la
 El ancho mínimo libre de la o las puertas de los cierros exteriores que se consulten en la línea oficial, deberá ser igual a la suma de los anchos de las puertas de salida al exterior de los edificios que enfrenten dichos cierros.
 
 Los hogares estudiantiles de hasta 100 alumnos deberán consultar una puerta de escape al exterior, con una hoja de 0,90 m de ancho, ubicada distante de la puerta principal, de manera de garantizar una evacuación alternativa. Por cada 100 alumnos adicionales se consultará otra puerta de escape, de iguales características.
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Mencionado en
+- [[oguc-titulo-4-cap-5]] — Locales escolares y hogares estudiantiles (arts. 4.5.1 a 4.5.14).
+<!-- generado:fin -->

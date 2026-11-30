@@ -19,3 +19,10 @@ relaciones:
 ## Texto literal
 
 **Artículo 4.12.3.** La altura mínima libre de los establos y caballerizas será de 3 m.
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Mencionado en
+- [[oguc-titulo-4-cap-12]] — Caballerizas y establos (arts. 4.12.1 a 4.12.10).
+<!-- generado:fin -->

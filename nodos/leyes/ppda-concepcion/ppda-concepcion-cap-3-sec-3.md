@@ -30,4 +30,14 @@ relaciones: {}
 - [[ppda-concepcion-cap-3-sec-3-4]] III.3.4 Fiscalización y capacitación de los programas de mejoramiento térmico.
 
 <!-- generado:inicio -->
+## Referenciado por
+
+### Contiene
+- [[ppda-concepcion-cap-3-sec-3-1]] — Subsidios de reacondicionamiento térmico para viviendas existentes (artículos 22 a 24).
+- [[ppda-concepcion-cap-3-sec-3-2]] — Eficiencia térmica de viviendas nuevas (artículos 25 y 26).
+- [[ppda-concepcion-cap-3-sec-3-3]] — Regulación referida a proyectos inmobiliarios en materia de calefacción y eficiencia (artículo 27).
+- [[ppda-concepcion-cap-3-sec-3-4]] — Fiscalización y capacitación de los programas de mejoramiento térmico (artículo 28).
+
+### Mencionado en
+- [[ppda-concepcion-cap-3]] — Regulación de emisiones por calefacción domiciliaria: calidad de la leña, calidad de los artefactos y mejoramiento térmico de viviendas (subsidios, viviendas nuevas, proyectos inmobiliarios, fiscalización).
 <!-- generado:fin -->

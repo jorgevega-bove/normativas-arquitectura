@@ -39,4 +39,13 @@ Sin perjuicio de lo señalado en el inciso precedente, el Director Regional resp
 Lo señalado en los dos incisos precedentes será aplicable tanto a las viviendas referidas en el inciso primero como a cualquier otra vivienda financiada total o parcialmente con recursos del Estado.
 
 <!-- generado:inicio -->
+## Referenciado por
+
+### Citado por
+- [[oguc-5.2.1]] — Corresponde a la DOM fiscalizar toda construcción de su comuna y comprobar el destino de los edificios, incluidas las viviendas de interés público singularizadas en permisos y recepciones.
+- [[oguc-6.6.8]] — Se calcula la cantidad de viviendas para beneficiarios de programas del Estado sobre el total del proyecto (fracciones según art. 1.4.8); se singularizan en permiso y recepción, y la primera compraventa debe constar en escritura.
+
+### Mencionado en
+- [[lguc-titulo-5-cap-4]] — Mitigación e incentivos en los instrumentos de planificación territorial: artículos 183, 184 y 184 bis.
+- [[tema-aportes-espacio-publico-imiv]] — Aporte al espacio público por densificación (densidad × 11 / 2.000, tope 44%, pago antes de la recepción), IMIV y planes de inversiones (Ley 20.958). GENERADO, no es texto oficial.
 <!-- generado:fin -->

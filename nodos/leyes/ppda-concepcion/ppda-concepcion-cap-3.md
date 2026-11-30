@@ -28,4 +28,13 @@ relaciones: {}
 - [[ppda-concepcion-cap-3-sec-3]] III.3 Regulación referida al mejoramiento térmico de las viviendas.
 
 <!-- generado:inicio -->
+## Referenciado por
+
+### Contiene
+- [[ppda-concepcion-cap-3-sec-1]] — Regula el uso y la calidad de la leña (artículos 4 a 11): leña seca, registro de comerciantes, información al comprador, fiscalización y fomento.
+- [[ppda-concepcion-cap-3-sec-2]] — Regula el uso y la calidad de los artefactos de calefacción (artículos 12 a 21).
+- [[ppda-concepcion-cap-3-sec-3]] — Mejoramiento térmico de las viviendas: subsidios de reacondicionamiento de viviendas existentes, eficiencia térmica de viviendas nuevas, proyectos inmobiliarios y fiscalización y capacitación.
+
+### Mencionado en
+- [[ppda-concepcion]] — Plan de Prevención y Descontaminación Atmosférica de Concepción Metropolitano: calefacción domiciliaria, fuentes estacionarias, quemas, transporte, episodios críticos, áreas verdes y ciclovías, fiscalización y vigencia.
 <!-- generado:fin -->

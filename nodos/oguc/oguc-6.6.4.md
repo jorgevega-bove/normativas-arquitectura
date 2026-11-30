@@ -52,3 +52,15 @@ La densidad bruta admisible que se indique en el informe de potencial urbano ser
 Para efectos de lo señalado en los tres incisos precedentes, la Secretaría Regional Ministerial de Vivienda y Urbanismo o la División de Desarrollo Urbano, según corresponda, podrá considerar los antecedentes contenidos en la memoria explicativa y demás documentos que conforman el respectivo plan regulador; los datos incluidos en el Sistema de Indicadores y Estándares del Desarrollo Urbano (SIEDU), administrado por el Instituto Nacional de Estadísticas; o la información requerida a otros órganos de la Administración del Estado, conforme a lo establecido en los artículos 37, 37 bis y 38 de la Ley N° 19.880; entre otros antecedentes.
 
 Tomando en consideración las conclusiones del informe de potencial urbano, la propuesta deberá especificar los beneficios de normas urbanísticas que se estima pertinente establecer y los predios que podrían acogerse a éstos, delimitando el correspondiente polígono y precisando, respecto de los proyectos indicados en el numeral 3 del artículo 6.6.1., el o los porcentajes de viviendas destinadas a beneficiarios de los programas habitacionales del Estado que serían exigibles a los proyectos como condición para acceder a tales beneficios y, eventualmente, la distribución que debería hacerse de tales viviendas entre los distintos programas habitacionales aplicables. En caso de proyectos que contemplen recepciones definitivas parciales, cada sección de la obra que se habilite deberá dar cumplimiento a los referidos porcentajes y a las exigencias de distribución de las viviendas, si las hubiere.
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Citado por
+- [[def-oguc-informe-de-potencial-urbano]] — Análisis fundado, basado en el diagnóstico del artículo 6.6.4, que sirve para establecer beneficios de normas urbanísticas a predios de un polígono destinados a viviendas integradas.
+- [[oguc-6.1.2]] — Define vivienda económica (hasta 140 m2), vivienda social (tasación hasta 400 UF, +30% en condominios), vivienda progresiva, infraestructura sanitaria, informe de potencial urbano y proyecto de viviendas integradas.
+- [[oguc-6.6.2]] — Los polígonos de beneficios para viviendas integradas se definen por cercanía a estaciones de transporte mayor (hasta 700 m), ejes de transporte (hasta 500 m) o sectores con cuatro equipamientos o parques y paraderos a 500 m.
+
+### Mencionado en
+- [[oguc-titulo-6-cap-6]] — Proyectos de viviendas integradas (arts. 6.6.1 a 6.6.8).
+<!-- generado:fin -->

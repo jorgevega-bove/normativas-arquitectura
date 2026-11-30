@@ -20,3 +20,18 @@ relaciones:
 **Artículo 1.6.1.** Las técnicas habilitantes alternativas son instrumentos que, en los casos que señala la Ley General de Urbanismo y Construcciones y la presente Ordenanza, habilitan la ejecución de una obra sin requerir la dictación previa de un permiso o autorización por parte de la Dirección de Obras Municipales, entre las cuales se encuentra la presentación y archivo de una declaración jurada ante dicha repartición.
 
 La habilitación mediante dichas técnicas no exime al propietario, al arquitecto y a los demás profesionales que intervengan del cumplimiento de las demás disposiciones legales, reglamentarias o de normas técnicas aplicables a aquellas obras que sí requieren autorización o permiso, en tanto no resulte contrario a lo establecido en el presente capítulo.
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Citado por
+- [[ddu-553]] — Sobre condominios de densificación predial de hasta 4 viviendas (art. 6.2.9 OGUC) en zonas de catástrofe: se ejecutan con declaración jurada de inicio de obras, no permiso de edificación. Modifica DDU 534.
+
+### Es fundamento de
+- [[tramite-declaracion-jurada-inicio-obras]] — Procedimiento obligatorio, en vez del permiso, para las obras que la OGUC enumera (alteraciones, reparaciones, reconstrucciones y demoliciones fuera de áreas patrimoniales, ampliaciones de vivienda social, ciertas obras nuevas y obras menores, piscinas a ≤1,5 m del deslinde, edificaciones complementarias al área verde, edificación, ampliación, reconstrucción y reposición de viviendas en zonas de catástrofe): formulario, antecedentes, 0,75 % de derechos, archivo sin revisión previa y vigencia de 3 años. GENERADO, no es texto oficial.
+
+### Mencionado en
+- [[oguc-titulo-1-cap-6]] — Técnicas habilitantes alternativas al permiso: declaraciones juradas de inicio de obras, su ejecución y vigencia, y declaraciones de término de ejecución (arts. 1.6.1 a 1.6.14).
+- [[tema-obras-menores-sin-permiso]] — Obras sin permiso (art. 5.1.2), permiso de obra menor (hasta 100 m² acumulados), ampliación de vivienda social y casos de declaración jurada de inicio. GENERADO, no es texto oficial.
+- [[tema-permisos-recepcion]] — Qué requiere permiso, tipos de permiso, CIP, anteproyecto, acta de observaciones, derechos, modificación de proyecto (5.1.17, 5.1.18, D.S. 68), caducidad y recepción definitiva. GENERADO, no es texto oficial.
+<!-- generado:fin -->

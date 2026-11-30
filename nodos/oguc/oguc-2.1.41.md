@@ -26,3 +26,10 @@ relaciones:
 3. En el decreto supremo se establecerán los plazos y demás condiciones que procedan, conforme a los artículos 76 y 77 de la Ley General de Urbanismo y Construcciones.
 
 4. La Municipalidad publicará en el Diario Oficial el decreto supremo correspondiente y remitirá copia de esta publicación al Servicio de Impuestos Internos para los efectos previstos en los artículos 74 y 76 de la citada Ley General y a la Secretaría Regional Ministerial de Vivienda y Urbanismo respectiva, con todos sus antecedentes.
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Mencionado en
+- [[oguc-titulo-2-cap-1]] — Planificación urbana y sus instrumentos: planes intercomunales, comunales y seccionales, límite urbano, imagen objetivo, participación, clases de equipamiento, usos de suelo y normas urbanísticas (arts. 2.1.1 a 2.1.43).
+<!-- generado:fin -->

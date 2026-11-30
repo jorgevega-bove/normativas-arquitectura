@@ -29,3 +29,10 @@ relaciones:
 4. Sin embargo, todos los locales con cabida inferior a 1.000 personas podrán tener acceso a calle por medio de dos pasillos independientes de ancho no menor de 3 m, o por un espacio libre de ancho no menor a 5 m, siempre que los edificios que rodean los pasillos o espacios libres sean asísmicos y construidos con resistencia mínima al fuego de tipo b.
 
 Los anchos fijados para los patios, pasillos y otros espacios libres se medirán entre paramentos de columnas u otros elementos salientes de la construcción.
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Mencionado en
+- [[oguc-titulo-4-cap-7]] — Teatros y otros locales de reuniones (arts. 4.7.1 a 4.7.25).
+<!-- generado:fin -->

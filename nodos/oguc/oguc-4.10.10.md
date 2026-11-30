@@ -28,3 +28,11 @@ relaciones:
 4. Estar provistos de una red de iluminación interior de emergencia conectada a un grupo electrógeno automático ubicado en una sala especial en el perímetro de la edificación o bien en el exterior.
 
 5. En los vestíbulos de escaleras y pasillos debe contemplarse señalización visible que indique la prohibición de almacenar, en ellos, productos o envases de cualquier tipo.
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Mencionado en
+- [[oguc-titulo-4-cap-10]] — Centros comerciales abiertos y cerrados y supermercados (arts. 4.10.1 a 4.10.14).
+- [[tema-carga-ocupacion]] — Entrada para la carga de ocupación: tabla de m² por persona (art. 4.2.4 OGUC) y umbrales que gatillan exigencias de evacuación, incendio, plazos de la DOM, escalas de equipamiento y Bomberos. GENERADO.
+<!-- generado:fin -->

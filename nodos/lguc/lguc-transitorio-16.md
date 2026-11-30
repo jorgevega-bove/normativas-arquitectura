@@ -27,4 +27,8 @@ Disposición transitoria de la Ley Nº20.016, D.O. 27.05.05.
 Las modificaciones que introduce esta ley en el decreto con fuerza de ley Nº458, de 1975, Ley General de Urbanismo y Construcciones, sólo se aplicarán a los permisos y autorizaciones que ingresen a tramitación con posterioridad a su entrada en vigencia.
 
 <!-- generado:inicio -->
+## Referenciado por
+
+### Mencionado en
+- [[lguc-transitorios]] — Artículos transitorios de la LGUC: 49 disposiciones del DFL 458 original y de leyes y decretos posteriores sobre regularizaciones, antenas, zonas de catástrofe, utilidad pública y aportes al espacio público.
 <!-- generado:fin -->

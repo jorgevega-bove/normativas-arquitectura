@@ -31,4 +31,8 @@ Cuando el o los predios cuya habilitación normativa se evalúa se encuentren em
 El resultado del análisis de pertinencia deberá ser notificado al órgano de la Administración del Estado, empresa pública o sociedad del Estado solicitante.
 
 <!-- generado:inicio -->
+## Referenciado por
+
+### Mencionado en
+- [[lguc-titulo-2-cap-9]] — Habilitación normativa de terrenos para proyectos de vivienda de interés público u obras que promuevan el acceso equitativo a bienes públicos urbanos relevantes: artículos 92 a 99.
 <!-- generado:fin -->

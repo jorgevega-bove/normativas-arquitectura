@@ -21,3 +21,11 @@ relaciones:
 ## Texto literal
 
 “Símbolo Internacional de Accesibilidad (SIA)”: Símbolo gráfico, conforme a la NCh 3180, correspondiente a la silueta de una persona sentada en una silla de ruedas, en color blanco sobre un fondo azul, Pantone 294C, orientado a identificar zonas o áreas adaptadas o reservadas a las personas con discapacidad.
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Mencionado en
+- [[tema-accesibilidad-universal]] — Entrada para accesibilidad universal: art. 4.1.7 OGUC (ruta accesible, rampas, puertas, ascensores, baño accesible), espacio público (2.2.8), Ley 20.422 y plazos para edificios existentes. GENERADO.
+- [[tema-estacionamientos]] — Entrada para estacionamientos: dotación del plan regulador, rebajas, otro predio, medidas 2,5 x 5 m, cuota para discapacidad, bicicletas, accesos y rampas, edificios de estacionamiento. GENERADO.
+<!-- generado:fin -->

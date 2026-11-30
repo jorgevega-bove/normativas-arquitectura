@@ -35,3 +35,10 @@ En los diferentes pisos a contar de la techumbre hacia abajo, las secciones mín
 Los estribos se harán con barras de 6 mm de diámetro, a lo menos, y se colocarán a distancia no superior a 0,20 m una de otra.
 
 La dimensión de un pilar, en el sentido del paramento, no será inferior a 0,20 m. Se exceptúan de esta disposición los pilares no aislados de las construcciones de la Clase D y las construcciones de un piso a que aluden los incisos octavo y noveno del artículo 5.6.4. de la presente Ordenanza, en las que el menor ancho del pilar podrá ser de 0,15 m pero, en ningún caso, menor que el espesor del muro.
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Mencionado en
+- [[oguc-titulo-5-cap-6]] — Capítulo sobre condiciones mínimas de elementos sin cálculo de estabilidad: albañilería, pilares, cadenas, dinteles, tabiques, entramados de piso y madera (arts. 5.6.1 a 5.6.13).
+<!-- generado:fin -->

@@ -19,4 +19,8 @@ relaciones:
 **Artículo 11:** En el plazo de doce meses contado desde la entrada en vigencia del presente decreto, la SEREMI de Economía, en conjunto con CORFO y/o SERCOTEC, en el marco de sus competencias, y conforme a la asignación de recursos que se obtenga para aquello, fomentarán y priorizarán los proyectos de inversión en la región orientados a la generación de energía para calefacción a través de Energías Renovables No Convencionales.
 
 <!-- generado:inicio -->
+## Referenciado por
+
+### Mencionado en
+- [[ppda-concepcion-cap-3-sec-1]] — Regula el uso y la calidad de la leña (artículos 4 a 11): leña seca, registro de comerciantes, información al comprador, fiscalización y fomento.
 <!-- generado:fin -->

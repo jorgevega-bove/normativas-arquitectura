@@ -30,3 +30,10 @@ La transmisión de las cargas a los pilotes se realizará por medio de un cabeza
 Los pilotes se deben disponer de tal manera que la resultante de las cargas coincida con la resultante de las reacciones, suponiendo que aquéllos absorban uniformemente las cargas consideradas.
 
 Los esfuerzos sísmicos horizontales deberán considerarse especialmente en los pilotajes, recomendándose el empleo de pilotes inclinados.
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Mencionado en
+- [[oguc-titulo-5-cap-7]] — Capítulo sobre fundaciones (arts. 5.7.1 a 5.7.22).
+<!-- generado:fin -->

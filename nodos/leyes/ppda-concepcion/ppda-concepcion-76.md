@@ -29,4 +29,8 @@ d) Enviar diariamente información a los organismos que deben implementar medida
 e) Poner a disposición de la población un canal de comunicación para hacer denuncias en los días de episodios.
 
 <!-- generado:inicio -->
+## Referenciado por
+
+### Mencionado en
+- [[ppda-concepcion-cap-7]] — Plan operacional de gestión de episodios críticos (artículos 73 a 84): monitoreo, pronóstico, comunicación, declaración, polígonos, medidas por nivel, exenciones, colegios, deporte y fiscalización.
 <!-- generado:fin -->

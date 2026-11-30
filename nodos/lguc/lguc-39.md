@@ -24,4 +24,8 @@ relaciones:
 (b) Las comunas que, para los efectos de la confección del Plan Regulador Comunal, estén sujetas a la aprobación previa del Plan Regulador Intercomunal.
 
 <!-- generado:inicio -->
+## Referenciado por
+
+### Mencionado en
+- [[lguc-titulo-2-cap-2-parrafo-3]] — Planificación urbana intercomunal: artículos 34 a 40 (incluido el 37 bis).
 <!-- generado:fin -->

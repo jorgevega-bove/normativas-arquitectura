@@ -31,3 +31,14 @@ Profesional competente que tiene a su cargo la ejecución de una obra sometida a
 
 - Responde por las fallas, errores o defectos en la construcción, incluidas las obras de subcontratistas y los materiales defectuosos [[lguc-18]].
 - Si la obra no tiene constructor a cargo, la DOM puede paralizarla [[oguc-5.1.21]]. Si cesa en sus funciones, se aplica el procedimiento de reemplazo del art. 5.1.20 [[oguc-5.1.20]].
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Emite
+- [[doc-informe-gestion-control-calidad]] — Informe del constructor, o de la empresa o profesional distinto contratado, que detalla las medidas de gestión y control de calidad adoptadas durante la obra y certifica su cumplimiento; la ley exige además que el constructor declare bajo juramento que se aplicaron. GENERADO, no es texto oficial.
+- [[doc-libro-obras]] — Libro que se mantiene en la obra desde su inicio, donde arquitecto, calculista, constructor, ITO e inspectores municipales registran instrucciones y observaciones; se presenta a la DOM con la recepción o la DJ de término junto con las medidas de gestión y control de calidad. GENERADO, no es texto oficial.
+
+### Mencionado en
+- [[tramite-recepcion-definitiva]] — Trámite final ante la DOM para que una obra con permiso pueda habitarse o usarse: cuándo pedirla (obra totalmente terminada o parte habilitable), informes del arquitecto, revisor independiente e ITO, legajo de certificados del art. 5.2.6 OGUC, plan de emergencia, plazos del art. 118 LGUC, 1 cuota CORVI, recepciones parciales, variaciones menores y régimen simplificado de obras menores. GENERADO, no es texto oficial.
+<!-- generado:fin -->

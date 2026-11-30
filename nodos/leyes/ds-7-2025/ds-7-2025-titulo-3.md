@@ -25,4 +25,12 @@ De la administración de las copropiedades
 - [[ds-7-2025-titulo-3-parrafo-2]] Párrafo 2° De los otros órganos de administración
 
 <!-- generado:inicio -->
+## Referenciado por
+
+### Contiene
+- [[ds-7-2025-titulo-3-parrafo-1]] — Regula las asambleas de copropietarios en los artículos 11 a 17.
+- [[ds-7-2025-titulo-3-parrafo-2]] — Regula otros órganos de administración (arts. 18 a 32): comité, administrador y su ausencia, contabilidad, primer administrador, deber de cuidado, suspensión de servicios, rendición de cuentas, libro de novedades, subadministraciones y subcomités.
+
+### Mencionado en
+- [[ds-7-2025]] — Reglamento de la Ley 21.442 de copropiedad inmobiliaria. Ocho títulos: régimen, derechos y obligaciones, administración, seguridad, constitución, estacionamientos, viviendas de interés público y disposiciones generales.
 <!-- generado:fin -->

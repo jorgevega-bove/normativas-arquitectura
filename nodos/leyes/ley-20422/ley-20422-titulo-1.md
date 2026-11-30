@@ -25,4 +25,12 @@ Derecho a la igualdad de oportunidades
 - [[ley-20422-titulo-1-parrafo-2]] Párrafo 2° De las personas con discapacidad en situación de especial vulnerabilidad
 
 <!-- generado:inicio -->
+## Referenciado por
+
+### Contiene
+- [[ley-20422-titulo-1-parrafo-1]] — Reúne los artículos 7, 8, 8 bis, 8 ter y 8 quater sobre igualdad de oportunidades, medidas contra la discriminación, intérpretes y atención preferente.
+- [[ley-20422-titulo-1-parrafo-2]] — Reúne los artículos 9 a 12 sobre personas con discapacidad en situación de especial vulnerabilidad.
+
+### Mencionado en
+- [[ley-20422]] — Ley de igualdad de oportunidades e inclusión social de personas con discapacidad. Contiene título preliminar, derecho a la igualdad, calificación, prevención, medidas de accesibilidad, registro, acciones especiales y Senadis.
 <!-- generado:fin -->

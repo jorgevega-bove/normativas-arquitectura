@@ -50,4 +50,8 @@ c) Las fuentes estacionarias sujetas al cumplimiento del D.S. Nº13, de 2011, de
 d) Hornos de vidrio, en modo de operación para fabricación de vidrios especiales, registrados para estos efectos ante la Superintendencia del Medio Ambiente, en cuyo caso los límites máximos de emisión de NOx que les aplicarán a las fuentes existentes y nuevas serán 700 ppmv y 300 ppmv, respectivamente.
 
 <!-- generado:inicio -->
+## Referenciado por
+
+### Mencionado en
+- [[ppda-concepcion-cap-4-sec-3]] — Control de emisiones de óxidos de nitrógeno, NOx (artículo 31).
 <!-- generado:fin -->

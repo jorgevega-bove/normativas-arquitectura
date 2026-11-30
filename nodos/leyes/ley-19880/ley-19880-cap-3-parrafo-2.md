@@ -25,4 +25,12 @@ Publicación
 - [[ley-19880-49]] Artículo 49
 
 <!-- generado:inicio -->
+## Referenciado por
+
+### Contiene
+- [[ley-19880-48]] — Deben publicarse en el Diario Oficial los actos de aplicación general o interés general, los que interesen a personas indeterminadas, a quienes tienen paradero ignorado (días 1 o 15), los que ordene el Presidente y los que la ley señale.
+- [[ley-19880-49]] — Los actos publicados en el Diario Oficial se tienen por auténticos y oficialmente notificados y obligan desde esa fecha, salvo otra fecha de vigencia.
+
+### Mencionado en
+- [[ley-19880-cap-3]] — Publicidad y ejecutividad de los actos: notificación, publicación en el Diario Oficial y ejecución (título, ejecutoriedad y retroactividad).
 <!-- generado:fin -->

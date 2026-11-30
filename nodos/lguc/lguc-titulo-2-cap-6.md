@@ -30,4 +30,13 @@ De la Renovación Urbana
 - [[lguc-titulo-2-cap-6-parrafo-3]] Párrafo 3º. Del Saneamiento de Poblaciones
 
 <!-- generado:inicio -->
+## Referenciado por
+
+### Contiene
+- [[lguc-titulo-2-cap-6-parrafo-1]] — Zonas de remodelación: artículos 72 a 75.
+- [[lguc-titulo-2-cap-6-parrafo-2]] — Zonas de construcción obligatoria: artículos 76 a 78.
+- [[lguc-titulo-2-cap-6-parrafo-3]] — Saneamiento de poblaciones: artículos 79 a 82.
+
+### Mencionado en
+- [[lguc-titulo-2]] — Planificación urbana en la LGUC: definiciones, planificación en particular, límites urbanos, uso del suelo, subdivisión y urbanización, renovación urbana, expropiaciones, regeneración de barrios y habilitación normativa de terrenos.
 <!-- generado:fin -->

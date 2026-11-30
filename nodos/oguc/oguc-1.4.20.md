@@ -51,3 +51,14 @@ Tratándose de anteproyectos o permisos de edificación, reconstrucción, repara
 Transcurridos treinta días desde la publicación en el Diario Oficial, la Municipalidad a petición del propietario, emitirá en un plazo máximo de 5 días hábiles, un certificado en que deje constancia que, hasta la fecha de su emisión, no han ingresado a la Municipalidad reclamos ni se le han notificado judicialmente recursos que recaigan sobre la gestión publicitada.
 
 El propietario al momento de la solicitud del certificado, deberá acompañar copia de las publicaciones realizadas en los números 4 y 5, cuando este último corresponda.
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Es fundamento de
+- [[tramite-permiso-edificacion-obra-nueva]] — Cómo obtener de la DOM el permiso para construir un edificio nuevo: documentos (art. 5.1.6 OGUC), plazos (art. 118 LGUC), derechos (1,5 % del presupuesto), revisor independiente, anteproyecto opcional y casos en que se usa declaración jurada en vez de permiso. GENERADO, no es texto oficial.
+
+### Mencionado en
+- [[oguc-titulo-1-cap-4]] — Disposiciones comunes a los permisos de urbanización y edificación (arts. 1.4.1 a 1.4.22): solicitudes, antecedentes, certificados, plazos, vigencia y sistema de información.
+- [[tema-permisos-recepcion]] — Qué requiere permiso, tipos de permiso, CIP, anteproyecto, acta de observaciones, derechos, modificación de proyecto (5.1.17, 5.1.18, D.S. 68), caducidad y recepción definitiva. GENERADO, no es texto oficial.
+<!-- generado:fin -->

@@ -20,4 +20,8 @@ relaciones:
 **Artículo 16º.-** Toda obra sometida a las disposiciones de la presente ley deberá ser proyectada y ejecutada por profesionales legalmente autorizados para ello, de acuerdo a las normas que señale la Ordenanza General.
 
 <!-- generado:inicio -->
+## Referenciado por
+
+### Mencionado en
+- [[lguc-titulo-1-cap-3]] — Profesionales: artículos 16 a 19 de la LGUC.
 <!-- generado:fin -->

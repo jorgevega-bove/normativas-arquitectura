@@ -22,3 +22,10 @@ relaciones:
 <!-- pág. 340 -->
 
 Estos patios o espacios libres tendrán su piso o pavimento en un solo plano. Podrán tener rejas de todo su ancho en la línea de la calle, dispuestas de manera que puedan mantenerse abiertas durante los espectáculos o reuniones.
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Mencionado en
+- [[oguc-titulo-4-cap-7]] — Teatros y otros locales de reuniones (arts. 4.7.1 a 4.7.25).
+<!-- generado:fin -->

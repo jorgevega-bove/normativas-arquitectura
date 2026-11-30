@@ -25,4 +25,8 @@ relaciones:
 A una distancia mayor a 40 y menor a 80 metros de los establecimientos o áreas indicadas en el inciso anterior, sólo se permitirán torres soporte de antenas y sistemas radiantes de hasta 25 metros de altura, sujetos a la obligación de colocalizar a otros concesionarios, debiendo ajustarse el concesionario a esta disposición en el plazo de seis meses desde la publicación de esta ley. Por su parte, las torres ya emplazadas a una distancia mayor a 80 metros y hasta 120 metros quedarán sujetas a la obligación de colocalización, aplicándose en la especie lo establecido en el artículo 19 bis de la Ley General de Telecomunicaciones para el caso que el concesionario requerido se negare a proceder a ello.
 
 <!-- generado:inicio -->
+## Referenciado por
+
+### Mencionado en
+- [[lguc-transitorios]] — Artículos transitorios de la LGUC: 49 disposiciones del DFL 458 original y de leyes y decretos posteriores sobre regularizaciones, antenas, zonas de catástrofe, utilidad pública y aportes al espacio público.
 <!-- generado:fin -->

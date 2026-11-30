@@ -64,3 +64,15 @@ c) Nombre del constructor responsable y número telefónico de la obra, si lo hu
 6. En los casos que la faena contemple adosamientos en subterráneos, con anterioridad al inicio de la construcción de la parte adosada, el constructor deberá informar al vecino, señalando las medidas de seguridad y de estabilidad estructural adoptadas y, los profesionales responsables de la obra.
 
 Estas exigencias serán registradas en el informe de las medidas de gestión y de control de calidad que debe presentar el constructor a cargo de la obra ante la Dirección de Obras Municipales correspondiente.
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Citado por
+- [[oguc-5.2.6]] — La recepción definitiva solo se pide con la obra terminada y la urbanización recibida; se acompañan el expediente completo y certificados de agua, electricidad, gas, ascensores, informe de control de calidad y otros.
+- [[oguc-anexo-ds-89-1998]] — Transitorio del D.S. 89/1998: las modificaciones rigen 180 días tras su publicación, salvo el nuevo art. 5.8.3 que rige de inmediato.
+
+### Mencionado en
+- [[oguc-titulo-5-cap-8]] — Capítulo sobre faenas constructivas: cierros provisionales, andamios, excavaciones para subterráneos y demoliciones (arts. 5.8.1 a 5.8.12).
+- [[tema-subterraneos]] — Entrada para subterráneos: definición, adosamiento a deslindes y bajo antejardín, ocupación del 70%, constructibilidad, excavaciones y socalzados, evacuación y seguridad. GENERADO.
+<!-- generado:fin -->

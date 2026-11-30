@@ -24,3 +24,10 @@ No se permitirá confeccionar pilotes de hormigón armado de más de 15 m de lon
 <!-- pág. 459 -->
 
 Los pilotes de acero deben cumplir con las especificaciones para materiales metálicos.
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Mencionado en
+- [[oguc-titulo-5-cap-7]] — Capítulo sobre fundaciones (arts. 5.7.1 a 5.7.22).
+<!-- generado:fin -->

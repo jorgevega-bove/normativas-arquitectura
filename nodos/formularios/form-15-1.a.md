@@ -47,3 +47,10 @@ PDF oficial: <https://www.minvu.gob.cl/wp-content/uploads/2019/07/15-1.A-Copropi
 ## Fundamento
 
 [[lguc-116-bis]], [[ley-21442-48]], [[ley-21442-54]], [[ley-21442-55]], [[ley-21442-57]], [[ley-21442-58]], [[ley-21442-59]], [[ley-21442-60]].
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Formulario usado por
+- [[tramite-copropiedad-inmobiliaria]] — Cómo obtener de la DOM el certificado que acoge un edificio o conjunto al régimen de copropiedad (condominio tipo A de unidades en terreno común, o tipo B de sitios urbanizados): primer reglamento por escritura pública inscrito en el Conservador, planos de copropiedad, cumplimiento de exigencias urbanas de la Ley 21.442; plazo de 30 días corridos; archivo de planos y certificado en el Conservador. GENERADO, no es texto oficial.
+<!-- generado:fin -->

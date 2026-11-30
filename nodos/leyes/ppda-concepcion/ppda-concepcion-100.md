@@ -19,4 +19,8 @@ relaciones:
 **Artículo 100:** La SEREMI del Medio Ambiente, cada cinco años, actualizará el inventario de emisiones de los principales contaminantes atmosféricos (MP10, MP2,5, SO2, NOx, CO, COV, NH3) de la zona sujeta al Plan.
 
 <!-- generado:inicio -->
+## Referenciado por
+
+### Mencionado en
+- [[ppda-concepcion-cap-10-sec-2]] — Actualización del Plan (artículos 99 y 100): revisión y actualización del decreto.
 <!-- generado:fin -->

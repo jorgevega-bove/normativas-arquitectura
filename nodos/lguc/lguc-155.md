@@ -20,4 +20,11 @@ relaciones:
 **Artículo 155º.-** Las reclamaciones se deducirán ante el Juzgado de Letras de turno de Mayor Cuantía en Lo Civil del departamento en que estuviere situado el inmueble y la substanciación de ellas se someterá a los trámites del juicio sumario.
 
 <!-- generado:inicio -->
+## Referenciado por
+
+### Citado por
+- [[lguc-157]] — El Seremi Minvu puede ordenar paralizar y demoler obras que contravengan el plan regulador o sin permiso, con solo informe del DOM (15 días). Reclamo ante la justicia en 10 días hábiles; si no, el Serviu demuele.
+
+### Mencionado en
+- [[lguc-titulo-3-cap-2-parrafo-7]] — Demoliciones: artículos 148 a 157.
 <!-- generado:fin -->

@@ -28,3 +28,13 @@ relaciones:
 4. Tener depósitos de desperdicios, guano u otros, cerrados y protegidos de moscas y otros insectos.
 
 5. Tener espacios libres para luz y ventilación de un área mínima igual al 50% del área edificada.
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Citado por
+- [[oguc-4.12.9]] — Ferias de animales cumplen el art. 4.12.4 (números 1 a 4) y deben tener un baño de patas para animales que cubra todo el ancho del acceso a los corrales.
+
+### Mencionado en
+- [[oguc-titulo-4-cap-12]] — Caballerizas y establos (arts. 4.12.1 a 4.12.10).
+<!-- generado:fin -->

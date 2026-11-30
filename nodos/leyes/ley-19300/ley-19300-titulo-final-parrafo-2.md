@@ -26,4 +26,13 @@ Del Consejo de Ministros para la Sustentabilidad y el Cambio Climático, Natural
 - [[ley-19300-73]] Artículo 73
 
 <!-- generado:inicio -->
+## Referenciado por
+
+### Contiene
+- [[ley-19300-71]] — Crea el Consejo de Ministros para la Sustentabilidad y el Cambio Climático, presidido por el Ministro del Medio Ambiente e integrado por 13 ministros (incluye Vivienda y Obras Públicas); propone políticas y se pronuncia sobre áreas protegidas.
+- [[ley-19300-72]] — El Consejo de Ministros sesiona cuando lo convoca su Presidente, con quórum de seis y acuerdos por mayoría absoluta, al menos dos veces al año; las sesiones se transmiten en directo, se publican en 24 horas y las actas en 10 días hábiles.
+- [[ley-19300-73]] — El Consejo de Ministros sesiona en el Ministerio del Medio Ambiente, con un secretario funcionario; sus acuerdos se expiden por ese Ministerio y son obligatorios para los organismos a los que se dirigen.
+
+### Mencionado en
+- [[ley-19300-titulo-final]] — Título final sobre el Ministerio del Medio Ambiente: naturaleza y funciones, Consejo de Ministros, organización, consejos consultivos, personal y Servicio de Evaluación Ambiental.
 <!-- generado:fin -->

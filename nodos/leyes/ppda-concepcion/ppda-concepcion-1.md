@@ -19,4 +19,8 @@ relaciones:
 **Artículo 1:** El presente Plan de Prevención y Descontaminación Atmosférica (PPDA), en adelante el Plan, regirá en las comunas de Concepción Metropolitano, éstas son Lota, Coronel, San Pedro de la Paz, Hualqui, Chiguayante, Concepción, Penco, Tomé, Hualpén y Talcahuano, y tiene por objetivo dar cumplimiento a la norma primaria de calidad ambiental por MP2,5, en un plazo de 10 años y no sobrepasar los límites de latencia de la norma primaria de calidad ambiental por MP10.
 
 <!-- generado:inicio -->
+## Referenciado por
+
+### Mencionado en
+- [[ppda-concepcion-cap-1]] — Capítulo de introducción y antecedentes generales del Plan; contiene los artículos 1 y 2.
 <!-- generado:fin -->

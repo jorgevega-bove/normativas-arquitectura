@@ -24,4 +24,11 @@ Del plan de emergencia y de los planos del condominio
 - [[ley-21442-40]] Artículo 40
 
 <!-- generado:inicio -->
+## Referenciado por
+
+### Contiene
+- [[ley-21442-40]] — Todo condominio debe tener plan de emergencia y de evacuación, firmado por ingeniero en prevención de riesgos. El primero se presenta con la recepción definitiva; la evacuación se actualiza cada año y se entrega a Carabineros y Bomberos.
+
+### Mencionado en
+- [[ley-21442-titulo-7]] — Seguridad del condominio: plan de emergencia, revisiones y certificaciones en unidades, seguros y medidas para prevenir caídas.
 <!-- generado:fin -->

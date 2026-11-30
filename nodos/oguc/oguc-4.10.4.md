@@ -18,3 +18,11 @@ relaciones:
 ## Texto literal
 
 **Artículo 4.10.4.** En los locales comerciales, cuando el recorrido desde cualquier punto de su interior hasta la salida del local sea superior a 25 m o cuando su área de atención de público tenga una carga de ocupación superior a 100 personas, deberán contemplarse dos salidas independientes. En cualquier caso, la distancia máxima hasta una salida del local no debe exceder de 60 m.
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Mencionado en
+- [[oguc-titulo-4-cap-10]] — Centros comerciales abiertos y cerrados y supermercados (arts. 4.10.1 a 4.10.14).
+- [[tema-carga-ocupacion]] — Entrada para la carga de ocupación: tabla de m² por persona (art. 4.2.4 OGUC) y umbrales que gatillan exigencias de evacuación, incendio, plazos de la DOM, escalas de equipamiento y Bomberos. GENERADO.
+<!-- generado:fin -->

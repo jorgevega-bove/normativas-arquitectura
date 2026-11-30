@@ -60,3 +60,15 @@ PDF oficial: <https://www.minvu.gob.cl/wp-content/uploads/2019/07/1.1.2.1.3-DJ-d
 ## Fundamento
 
 [[oguc-5.1.4]], [[oguc-6.1.11]], [[lguc-166]], [[oguc-1.6.2]], [[oguc-1.6.3]], [[oguc-1.6.4]], [[oguc-1.6.5]], [[oguc-1.6.6]], [[oguc-1.6.7]], [[lguc-119-bis]], [[lguc-130]], [[oguc-1.2.2]], [[ddu-543]].
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Formulario usado por
+- [[tramite-declaracion-jurada-inicio-obras]] — Procedimiento obligatorio, en vez del permiso, para las obras que la OGUC enumera (alteraciones, reparaciones, reconstrucciones y demoliciones fuera de áreas patrimoniales, ampliaciones de vivienda social, ciertas obras nuevas y obras menores, piscinas a ≤1,5 m del deslinde, edificaciones complementarias al área verde, edificación, ampliación, reconstrucción y reposición de viviendas en zonas de catástrofe): formulario, antecedentes, 0,75 % de derechos, archivo sin revisión previa y vigencia de 3 años. GENERADO, no es texto oficial.
+- [[tramite-permiso-obra-menor]] — Cómo ampliar una edificación con recepción definitiva hasta 100 m², modificarla sin tocar la estructura o ampliar una vivienda social con el permiso simplificado del art. 5.1.4 OGUC: antecedentes, plazo de 15 días, derechos, casos que deben ir por declaración jurada y obras del art. 5.1.2 que no necesitan permiso. GENERADO, no es texto oficial.
+
+### Mencionado en
+- [[form-1.1.2.2.3]] — Formulario para modificar, antes de la DJ de término, una ampliación de vivienda social, progresiva, de hasta 520 UF o infraestructura sanitaria habilitada con la DJ de inicio 1.1.2.1.3; antecedentes del art. 5.1.17 y derechos 0,75 % con rebaja del 50 % del art. 166 LGUC. GENERADO, no es texto oficial.
+- [[form-1.1.2.3.3]] — Formulario con que propietario y arquitecto declaran terminada una ampliación de vivienda social, progresiva, de hasta 520 UF o infraestructura sanitaria habilitada con la DJ de inicio 1.1.2.1.3; equivale a la recepción definitiva y no paga derechos. Es de término aunque el sitio MINVU lo rotule como modificación. GENERADO, no es texto oficial.
+<!-- generado:fin -->

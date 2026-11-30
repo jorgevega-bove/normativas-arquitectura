@@ -21,3 +21,10 @@ relaciones:
 **Artículo 5.8.1.** El propietario que se considere amenazado por la instalación en un sitio vecino de maquinarias, grúas o andamios en obras de construcción, reparación, modificación, alteración, reconstrucción o demolición, que amenacen caída o daño, podrá solicitar que dicho sitio sea inspeccionado por la Dirección de Obras Municipales correspondiente. Esta atenderá el reclamo en los términos previstos en el artículo 5.1.22.
 
 En los casos que se hubieren causado daños o perjuicios, se estará a lo dispuesto en los artículos 18 y 19 de la Ley General de Urbanismo y Construcciones.
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Mencionado en
+- [[oguc-titulo-5-cap-8]] — Capítulo sobre faenas constructivas: cierros provisionales, andamios, excavaciones para subterráneos y demoliciones (arts. 5.8.1 a 5.8.12).
+<!-- generado:fin -->

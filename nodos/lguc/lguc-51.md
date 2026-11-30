@@ -29,4 +29,11 @@ relaciones:
 (c) las cesiones de terrenos que se urbanicen, de acuerdo con las disposiciones de esta ley y su ordenanza general.
 
 <!-- generado:inicio -->
+## Referenciado por
+
+### Citado por
+- [[lguc-19]] — Las causas por fallas del art. 18 van por juicio sumario o árbitro (5 años de ejercicio); si el inmueble comparte permiso de edificación se aplica la acción colectiva de la Ley del Consumidor, con mínimo 6 propietarios.
+
+### Mencionado en
+- [[lguc-titulo-2-cap-2-parrafo-4]] — Planificación urbana comunal: artículos 41 a 51, incluidos 43 bis y 43 ter.
 <!-- generado:fin -->

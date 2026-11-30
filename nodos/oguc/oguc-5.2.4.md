@@ -19,3 +19,13 @@ relaciones:
 ## Texto literal
 
 **Artículo 5.2.4.** Los inspectores municipales deberán poner en conocimiento inmediato del Director de Obras Municipales los defectos graves que comprometan la seguridad o salubridad del edificio o que constituyan peligro inminente para el vecindario, que adviertan en el ejercicio de sus funciones.
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Citado por
+- [[oguc-7.3.1]] — Las normas de los arts. 5.2.1 a 5.2.4 sobre construcción se aplican a obras ejecutadas conforme a los arts. 7.2.2 y 7.2.3 y a las del Capítulo 6 del Título 1.
+
+### Mencionado en
+- [[oguc-titulo-5-cap-2]] — Capítulo sobre fiscalización de obras y recepciones (arts. 5.2.1 a 5.2.10): inspección de la DOM, recepción definitiva total o parcial, documentos exigidos, ocupación antes de recibir y plano para Bomberos.
+<!-- generado:fin -->

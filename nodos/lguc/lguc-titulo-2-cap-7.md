@@ -32,4 +32,14 @@ De las expropiaciones
 - [[lguc-86]] Artículo 86
 
 <!-- generado:inicio -->
+## Referenciado por
+
+### Contiene
+- [[lguc-83]] — Las expropiaciones municipales por declaratoria de utilidad pública se rigen por el DL 2.186 (Ley Orgánica de Procedimiento de Expropiaciones).
+- [[lguc-84]] — En expropiaciones parciales se descuenta de la indemnización el mayor valor que adquiera la parte no expropiada por las inversiones del Estado o por el plan que declaró la utilidad pública.
+- [[lguc-85]] — La municipalidad puede vender en subasta los terrenos sobrantes de expropiaciones o dar opción de compra a propietarios colindantes, con precio fijado por la DOM sobre el valor expropiado reajustado al valor comercial.
+- [[lguc-86]] — Mientras no se expropie, la parte de un inmueble declarada de utilidad pública está exenta de contribuciones; se acredita ante el SII con certificado de informaciones previas.
+
+### Mencionado en
+- [[lguc-titulo-2]] — Planificación urbana en la LGUC: definiciones, planificación en particular, límites urbanos, uso del suelo, subdivisión y urbanización, renovación urbana, expropiaciones, regeneración de barrios y habilitación normativa de terrenos.
 <!-- generado:fin -->

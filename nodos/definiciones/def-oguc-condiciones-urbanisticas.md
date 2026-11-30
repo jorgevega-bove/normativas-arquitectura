@@ -21,3 +21,10 @@ relaciones:
 ## Texto literal
 
 “Condiciones Urbanísticas”: todas aquellas exigencias de carácter técnico aplicables a un predio o a una edificación relativas a las normas urbanísticas y a las condiciones de emplazamiento para los distintos tipos de usos y para el desarrollo de actividades contempladas en los Instrumentos de Planificación Territorial.
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Mencionado en
+- [[tema-permisos-recepcion]] — Qué requiere permiso, tipos de permiso, CIP, anteproyecto, acta de observaciones, derechos, modificación de proyecto (5.1.17, 5.1.18, D.S. 68), caducidad y recepción definitiva. GENERADO, no es texto oficial.
+<!-- generado:fin -->

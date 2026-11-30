@@ -34,3 +34,10 @@ Corte de un borde costero. A la izquierda está el "mar" con la costa escalonada
 Las dos rasantes ("X°") nacen solo en el eje de la vía y se abren hacia ambos edificios. Hacia el mar no se dibuja rasante.
 
 Qué ilustra: numeral 4, segunda parte. Si no existe línea oficial en el lado opuesto, como en un frente al mar, no se aplican rasantes en ese frente.
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Mencionado en
+- [[ddu-109]] — Instruye aplicar rasantes (art. 2.6.3 OGUC) desde el suelo natural en deslindes y al medio del espacio público; con edificación continua sobre el máximo, desde su altura; no aplican si el ancho supera 100 m.
+<!-- generado:fin -->

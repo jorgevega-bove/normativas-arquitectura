@@ -31,4 +31,8 @@ e) Otros que permitan la adecuada caracterización de las emisiones del establec
 Los grandes establecimientos que no hayan sido incluidos en el listado, por falta o deficiencia de la información entregada, serán considerados como grandes establecimientos nuevos, para efectos de la presente regulación. Todo gran establecimiento nuevo, deberá compensar sus emisiones conforme a los requisitos establecidos en el sistema de compensación vigente para la zona sujeta al Plan.
 
 <!-- generado:inicio -->
+## Referenciado por
+
+### Mencionado en
+- [[ppda-concepcion-cap-4-sec-6-1]] — Grandes establecimientos industriales (artículos 47 a 52): definición, caracterización, meta de reducción de MP, plan de reducción, equivalencias y seguimiento anual.
 <!-- generado:fin -->

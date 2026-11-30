@@ -33,3 +33,15 @@ Las autoridades civiles, militares y de carabineros deben cooperar con sus resol
 ## Fundamento
 
 [[ley-17288-1]], [[ley-17288-2]], [[ley-17288-6]], [[ley-17288-8]], [[ley-17288-11]], [[ley-17288-12]], [[ley-17288-26]], [[ley-17288-26-bis]], [[ley-17288-30]], [[ds-223-2016-20]], [[ds-223-2016-27]], [[ds-223-2016-28]], [[oguc-5.1.4]].
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Emite
+- [[doc-autorizacion-consejo-monumentos-nacionales]] — Autorización previa del CMN para obras en monumentos históricos y zonas típicas (o de la SEREMI de Vivienda para inmuebles y zonas de conservación histórica), que se presenta a la DOM con la solicitud de permiso; vigencia de 3 años en zonas típicas. GENERADO, no es texto oficial.
+
+### Mencionado en
+- [[form-5.8]] — Solicitud al DOM de autorización de obras preliminares (faenas, grúa, excavaciones) y/o demolición, con antecedentes y derechos; formulario previo al D.S. 10. GENERADO, no es texto oficial.
+- [[tramite-intervencion-monumento-nacional]] — Cómo obtener la autorización previa del CMN para obras en un monumento histórico (arts. 11-12 Ley 17.288) o en una zona típica (art. 30 y D.S. 223/2016): expediente técnico con carta, memoria, CIP, planimetría con demoliciones en amarillo y obra nueva en rojo, fotomontaje y especificaciones; vigencia de 3 años; luego el permiso de la DOM, que exige la autorización. Aclara que el art. 26 bis (intervenciones menores sin autorización) se refiere al patrimonio arqueológico y paleontológico. GENERADO, no es texto oficial.
+- [[tramite-permiso-alteracion-reparacion-reconstruccion]] — Permiso del art. 5.1.4 N° 3 OGUC para alterar (incluye restauración, rehabilitación y remodelación), reparar o reconstruir un edificio existente: antecedentes de las partes que cambian, derechos del 1 %, y regla clave desde el 25-04-2026: fuera de inmuebles o áreas de protección patrimonial estas obras deben ir por declaración jurada, no por permiso. GENERADO, no es texto oficial.
+<!-- generado:fin -->

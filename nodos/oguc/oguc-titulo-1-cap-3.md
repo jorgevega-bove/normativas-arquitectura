@@ -22,3 +22,14 @@ DE LAS SANCIONES
 
 - [[oguc-1.3.1]]
 - [[oguc-1.3.2]]
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Contiene
+- [[oguc-1.3.1]] — Las infracciones a la Ordenanza se sujetan a las disposiciones y multas del Capítulo IV del Título I de la LGUC.
+- [[oguc-1.3.2]] — Infracciones sancionables con multa, entre otras: obra sin permiso o disconforme con él, adulterar planos, faltar profesionales, revisor, ITO o Libro de Obras, cambiar destino sin autorización, negar acceso. Las aplica el Juzgado de Policía Local.
+
+### Mencionado en
+- [[oguc-titulo-1]] — Disposiciones generales de la OGUC: competencia, definiciones y plazos; responsabilidades; Direcciones de Obras y otros organismos; procedimientos y técnicas habilitantes (capítulos 1 a 6).
+<!-- generado:fin -->

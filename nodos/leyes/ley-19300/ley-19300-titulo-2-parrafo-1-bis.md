@@ -26,4 +26,13 @@ De la Evaluación Ambiental Estratégica
 - [[ley-19300-7-quater]] Artículo 7 QUATER
 
 <!-- generado:inicio -->
+## Referenciado por
+
+### Contiene
+- [[ley-19300-7-bis]] — Someten a evaluación ambiental estratégica los planes reguladores comunales e intercomunales, seccionales, planes regionales y zonificaciones del borde costero; fija etapas de diseño y aprobación con informe ambiental y consulta pública.
+- [[ley-19300-7-quater]] — Fija el contenido de la resolución del ministerio sectorial que cierra la aprobación de una política o plan evaluado estratégicamente: proceso, consulta pública, informe ambiental y criterios de seguimiento y rediseño.
+- [[ley-19300-7-ter]] — Un reglamento fija el procedimiento y plazos de la evaluación ambiental estratégica: etapa de diseño, contenido del informe ambiental, participación del público y publicidad de la política o plan.
+
+### Mencionado en
+- [[ley-19300-titulo-2]] — Título II, instrumentos de gestión ambiental: educación, evaluación ambiental estratégica, SEIA, participación, acceso a información, normas de calidad y emisión, planes de manejo y descontaminación, certificación y reclamos.
 <!-- generado:fin -->

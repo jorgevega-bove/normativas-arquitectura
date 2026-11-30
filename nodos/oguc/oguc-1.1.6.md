@@ -26,3 +26,10 @@ relaciones:
 2. Los planos, ordenanzas y memorias explicativas de los planes reguladores intercomunales, comunales y seccionales de la respectiva región, incluyendo sus modificaciones y enmiendas.
 
 3. Las circulares emitidas por la División de Desarrollo Urbano del Ministerio de Vivienda y Urbanismo.
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Mencionado en
+- [[oguc-titulo-1-cap-1]] — Normas de competencia, definiciones y plazos de la OGUC (arts. 1.1.1 a 1.1.7).
+<!-- generado:fin -->

@@ -31,4 +31,8 @@ Cualquier procedimiento especial y/o simplificado de modificación de un plan re
 La subsanación de los errores de copia, de referencia, de cálculos numéricos y, en general, los puramente materiales o de hechos que aparezcan de manifiesto en el plan regulador, se regirá por lo dispuesto en la ley N° 19.880.
 
 <!-- generado:inicio -->
+## Referenciado por
+
+### Mencionado en
+- [[lguc-titulo-2-cap-2-parrafo-3]] — Planificación urbana intercomunal: artículos 34 a 40 (incluido el 37 bis).
 <!-- generado:fin -->

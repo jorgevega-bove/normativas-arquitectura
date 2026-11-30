@@ -21,4 +21,13 @@ relaciones:
 **Artículo 15.-** Si la División de Desarrollo Urbano del Ministerio de Vivienda y Urbanismo, o las Secretarías Regionales Ministeriales de Vivienda y Urbanismo, en el desempeño de sus labores o por denuncia fundada de cualquier persona, tuvieren conocimiento de que algún funcionario, en el ejercicio de sus funciones, ha contravenido las disposiciones de esta ley, de su ordenanza general o de aquellas contenidas en los instrumentos de planificación territorial vigentes en la comuna, deberán solicitar la instrucción del correspondiente sumario administrativo a la Contraloría General de la República, debiendo informar de ello al Alcalde respectivo, para los efectos legales a que haya lugar y al Concejo Municipal, para su conocimiento.
 
 <!-- generado:inicio -->
+## Referenciado por
+
+### Citado por
+- [[lguc-116-bis-f]] — Torres de antenas de más de 12 m exigen permiso de instalación de la DOM, con requisitos de diseño, notificación a vecinos y distanciamientos; municipios fijan zonas preferentes en espacio público.
+- [[lguc-118-bis]] — Regula el reclamo ante la SEREMI contra resoluciones de la DOM: plazo de 30 días, contenido del escrito, admisibilidad y plazo de 40 días hábiles para resolver; permite también reposición ante la DOM.
+- [[oguc-1.4.12]] — Si en una reclamación la SEREMI estima ilegal o arbitrario el acto u omisión del DOM, debe solicitar sumario a la Contraloría General de la República.
+
+### Mencionado en
+- [[lguc-titulo-1-cap-2]] — Funcionarios: artículos 8 a 15 de la LGUC.
 <!-- generado:fin -->

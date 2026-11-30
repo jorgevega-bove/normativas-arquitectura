@@ -21,3 +21,10 @@ relaciones:
 ## Texto literal
 
 "Zona norte": regiones de Arica y Parinacota, de Tarapacá, de Antofagasta, de Atacama y de Coquimbo.
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Mencionado en
+- [[tema-habitabilidad]] — Entrada para habitabilidad (Cap. 4.1 OGUC): locales habitables, altura mínima 2,30 m, ventanas, ductos, acústica, distancias entre edificios de un proyecto, mansarda y exigencias por destino. GENERADO.
+<!-- generado:fin -->

@@ -20,4 +20,8 @@ relaciones:
 **Artículo 132º.-** Los derechos, aportes, garantías u otros pagos, que dicen relación con uniones, empalmes, extensiones, refuerzos o dación de servicios sanitarios y de pavimentación, serán establecidos por resolución del respectivo servicio, previa aprobación del Ministerio de la Vivienda y Urbanismo.
 
 <!-- generado:inicio -->
+## Referenciado por
+
+### Mencionado en
+- [[lguc-titulo-3-cap-2-parrafo-3]] — Derechos municipales y garantías: artículos 126 a 133.
 <!-- generado:fin -->

@@ -39,3 +39,15 @@ Este estanque deberá alimentarse con bomba elevadora cuando la altura del edifi
 6. La instalación interna de alcantarillado de aguas servidas debe tener capacidad suficiente para evacuar el gasto máximo probable originado por la descarga de los artefactos sanitarios y deberá ser recibida por la Empresa Concesionarias de Servicios Sanitarios regional que corresponda.
 
 7. Se deberá consultar sistema automático de elevación de las aguas residuales para los pisos que, por su nivel, no alcancen a evacuar por simple gravedad al colector público. La cañería deberá estar provista de una válvula de retención que impida la circulación en sentido contrario al normal.
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Citado por
+- [[oguc-7.2.2]] — Regularización simplificada de construcciones sin permiso ni recepción en zona de catástrofe, dañadas y parte de un plan de reconstrucción: solo normas urbanísticas básicas, habitabilidad, estructura e instalaciones; la DOM resuelve en 30 días.
+- [[oguc-7.2.3]] — Permisos simplificados en zonas de catástrofe para reconstruir viviendas o edificaciones dañadas, edificar nuevas dentro de un plan y reponer (aumento máx. 20%); solo normas urbanísticas básicas; declaración jurada de inicio si no hay restricciones.
+
+### Mencionado en
+- [[oguc-titulo-5-cap-9]] — Capítulo sobre instalaciones domiciliarias y pavimentación de calzadas interiores: agua potable, alcantarillado, electricidad, gas, calefacción, ascensores y telecomunicaciones (arts. 5.9.1 a 5.9.7).
+- [[tema-instalaciones-servicios-higienicos]] — Entrada para instalaciones domiciliarias y su acreditación en la recepción (5.9.x OGUC), aguas grises, ascensores, telecomunicaciones y dotación de servicios higiénicos por destino. GENERADO.
+<!-- generado:fin -->

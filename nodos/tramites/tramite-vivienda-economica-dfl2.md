@@ -93,3 +93,13 @@ OGUC: [[oguc-5.1.11]], [[oguc-6.1.1]] a [[oguc-6.1.11]], [[oguc-6.2.1]], [[oguc-
 - El impuesto del art. 13 (N° 8 del art. 1° de la Ley 16.272) no está en el grafo; no se verificó si sigue existiendo.
 - Los beneficios tributarios se aplican por el SII; las normas tributarias complementarias y las leyes que modificaron el art. 1° (límite de dos viviendas) no están cargadas fuera del texto consolidado del D.F.L.
 - No hay DDU transcrita sobre vivienda económica; las del índice son de 2007-2010.
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Mencionado en
+- [[form-15-1.c]] — Anexo de una página del informe favorable del revisor independiente (formato 15-1) para conjuntos de viviendas económicas del art. 6.1.8 OGUC; chequea patio de 24 m² por vivienda y alturas máximas, y compara constructibilidad, ocupación y densidad (hasta +25 %) del IPT con el proyecto. GENERADO, no es texto oficial.
+- [[tema-vivienda-economica-dfl2]] — Entrada para viviendas económicas hasta 140 m² (DFL 2 y Título 6 OGUC): beneficios, conjuntos del art. 6.1.8, loteos DFL 2, vivienda social y progresiva, densificación e integradas. GENERADO.
+- [[tramite-loteo]] — Cómo aprobar ante la DOM la división de un terreno con apertura de calles: anteproyecto opcional (art. 3.1.4), permiso de loteo y urbanización (art. 3.1.5), cesiones obligatorias del art. 70 LGUC y 2.2.5 OGUC más cesiones voluntarias con autorización municipal (D.S. 5/2025), verificación de la DOM con acta de observaciones y 60 días para subsanar, derechos del 2 % del avalúo fiscal, prohibición de vender lotes antes de recibir o garantizar la urbanización; variantes con construcción simultánea y loteo D.F.L. 2. GENERADO, no es texto oficial.
+- [[tramite-subdivision-predial]] — Cómo dividir un predio urbano en lotes sin abrir calles: permiso de subdivisión de la DOM (art. 3.1.2 OGUC), lotes con acceso a espacio público y superficie predial mínima, derechos del 2 % del avalúo fiscal, acta de observaciones con 60 días para subsanar; si el predio está afecto a utilidad pública es 'división afecta' (permiso con el legajo del art. 3.1.5) y obliga a urbanizar y ceder la franja afecta hasta 30 %, más cesiones voluntarias con autorización municipal; casos rurales, lotes de 2 ha y vivienda económica. GENERADO, no es texto oficial.
+<!-- generado:fin -->

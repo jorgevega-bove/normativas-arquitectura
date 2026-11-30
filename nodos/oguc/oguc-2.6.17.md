@@ -35,3 +35,16 @@ Las obras de pavimentación señaladas no requerirán permisos especiales o la a
 Con todo, en los condominios Tipo A y Tipo B, se deberá contemplar al menos una ruta accesible que conecte su acceso desde el espacio público con el acceso a las unidades o edificios que el proyecto contemple, los estacionamientos para personas con discapacidad y los locales o recintos de uso común que sean bienes comunes del condominio. Lo anterior, sin perjuicio de cumplir con las disposiciones contenidas en el artículo 4.1.7. de esta Ordenanza que les sean aplicables. La ruta accesible proyectada en el terreno de dominio común deberá tener un ancho mínimo de 1,20 m por 2,10 m de alto y dar cumplimiento al artículo 2.2.8. de esta Ordenanza, en lo que corresponda. Los pavimentos de la ruta accesible y de las circulaciones peatonales contempladas serán conforme a lo dispuesto en el inciso segundo precedente. Asimismo, los estacionamientos de visita que el proyecto contemple deberán cumplir con lo dispuesto en el artículo 2.4.2. de esta Ordenanza.
 
 Sin perjuicio de lo anterior, los condominios de densificación predial que contemplen hasta un máximo de cuatro unidades, referidos en el artículo 6.2.9. de esta Ordenanza, se regirán, en cuanto a las exigencias de accesibilidad universal, por las disposiciones contenidas en dicho artículo.
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Citado por
+- [[oguc-6.2.9]] — Condominios de densificación predial (ley 21.442): hasta 3 viviendas nuevas más la existente, o 4 en predio vacío (hasta 12 con programa Minvu), en predios de 100 m2 o más, con normas propias de altura, adosamiento, distanciamientos y patio.
+
+### Mencionado en
+- [[oguc-titulo-2-cap-6]] — Agrupamiento de los edificios y su relación con el suelo: sistemas de agrupamiento, rasantes, distanciamientos, alturas, coeficientes, subdivisión, conjuntos armónicos y densidad (arts. 2.6.1 a 2.6.19).
+- [[tema-accesibilidad-universal]] — Entrada para accesibilidad universal: art. 4.1.7 OGUC (ruta accesible, rampas, puertas, ascensores, baño accesible), espacio público (2.2.8), Ley 20.422 y plazos para edificios existentes. GENERADO.
+- [[tema-copropiedad]] — Entrada para acoger un edificio o conjunto a copropiedad (Ley 21.442, D.S. 7/2025): certificado DOM, planos, exigencias urbanas, estacionamientos, cambio de destino y densificación predial. GENERADO.
+- [[tema-estacionamientos]] — Entrada para estacionamientos: dotación del plan regulador, rebajas, otro predio, medidas 2,5 x 5 m, cuota para discapacidad, bicicletas, accesos y rampas, edificios de estacionamiento. GENERADO.
+<!-- generado:fin -->

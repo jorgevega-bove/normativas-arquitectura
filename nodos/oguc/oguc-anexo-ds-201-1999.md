@@ -28,3 +28,11 @@ Cuando para cumplir con los requisitos señalados en el inciso primero se requie
 El incumplimiento de lo dispuesto en el inciso anterior y la no ejecución de las obras antes del 31 de diciembre de 2003, constituirán infracciones que el Director de Obras Municipales deberá denunciar al Juzgado de Policía Local, acompañando la certificación a que se refiere el inciso siguiente y serán sancionadas con multa equivalente a diez y veinte Unidades Tributarias Mensuales, respectivamente.
 
 Las infracciones a que se refiere el inciso anterior se entenderán configuradas por el solo hecho de que al 31 de diciembre de 2002 no se contare con el correspondiente permiso de edificación o al 31 de diciembre de 2003 no se contare con el correspondiente permiso de edificación y recepción definitiva total, lo que será certificado por el Director de Obras Municipales.
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Mencionado en
+- [[oguc-anexo]] — Anexo de la OGUC con los artículos transitorios y las disposiciones de Contraloría de cada decreto modificatorio, desde el D.S. 89 de 1998 hasta el D.S. 29 de 2026.
+- [[tema-accesibilidad-universal]] — Entrada para accesibilidad universal: art. 4.1.7 OGUC (ruta accesible, rampas, puertas, ascensores, baño accesible), espacio público (2.2.8), Ley 20.422 y plazos para edificios existentes. GENERADO.
+<!-- generado:fin -->

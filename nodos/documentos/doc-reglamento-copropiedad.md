@@ -27,3 +27,13 @@ Lo dicta la persona natural o jurídica propietaria del condominio; debe constar
 ## Fundamento
 
 [[ley-21442-8]], [[ley-21442-9]], [[ley-21442-48]], [[ds-7-2025-41]].
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Requerido por
+- [[tramite-copropiedad-inmobiliaria]] — Cómo obtener de la DOM el certificado que acoge un edificio o conjunto al régimen de copropiedad (condominio tipo A de unidades en terreno común, o tipo B de sitios urbanizados): primer reglamento por escritura pública inscrito en el Conservador, planos de copropiedad, cumplimiento de exigencias urbanas de la Ley 21.442; plazo de 30 días corridos; archivo de planos y certificado en el Conservador. GENERADO, no es texto oficial.
+
+### Mencionado en
+- [[form-5.6]] — Formulario para pedir a la DOM el certificado que acoge un condominio (tipo A o B) al régimen de copropiedad inmobiliaria y la aprobación de sus planos; trae datos del reglamento de copropiedad, lista de antecedentes y planos. Es un formato antiguo que aún cita la Ley 19.537, derogada por la Ley 21.442. GENERADO, no es texto oficial.
+<!-- generado:fin -->

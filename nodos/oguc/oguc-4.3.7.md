@@ -59,3 +59,19 @@ d) Su puerta de entrada deberá tener las mismas características señaladas en 
 e) En él podrán disponerse instalaciones de agua potable del edificio, siempre que no afecten las medidas libres requeridas.
 
 8. Los ductos de toma de aire de los equipos de presurización de las escaleras deberán contemplar una resistencia mínima al fuego de F-60 en toda su extensión.
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Citado por
+- [[oguc-anexo-ds-183-2005]] — Transitorio del D.S. 183/2005: la modificación a la letra b) del numeral 4 del art. 4.3.7 rige un año después de publicado el decreto.
+
+### Interpretado por
+- [[ddu-007]] — Aclara que la zona vertical de seguridad (art. 4.3.7 OGUC) no puede contener instalaciones, como nichos o gabinetes de medidores de gas, salvo las de emergencia (presurización, ventilación, iluminación).
+
+### Mencionado en
+- [[oguc-titulo-4-cap-3]] — Seguridad contra incendio: resistencia al fuego, clasificación de edificios, compartimentación, extintores, redes, detección y alarma (arts. 4.3.1 a 4.3.29).
+- [[tema-escaleras-rampas-evacuacion]] — Entrada para vías de evacuación (Cap. 4.2 OGUC): número y ancho de escaleras, huella y contrahuella, distancias máximas, pasillos, rampas, puertas de escape, barandas y reglas por destino. GENERADO.
+- [[tema-seguridad-incendio]] — Entrada para seguridad contra incendio (Cap. 4.3 OGUC): tipos a–d y resistencia F, muros cortafuego, zona vertical de seguridad, detección, alumbrado, redes, compartimentación y Bomberos. GENERADO.
+- [[tema-subterraneos]] — Entrada para subterráneos: definición, adosamiento a deslindes y bajo antejardín, ocupación del 70%, constructibilidad, excavaciones y socalzados, evacuación y seguridad. GENERADO.
+<!-- generado:fin -->

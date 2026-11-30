@@ -19,4 +19,8 @@ relaciones:
 **Artículo 21:** En un plazo de seis meses, contado desde la entrada en vigencia del presente decreto, la SEREMI de Energía, diseñará una campaña comunicacional asociada a la promoción del buen uso de la biomasa en calefactores que utilicen ese tipo de combustible. Dicha campaña se ejecutará anualmente durante la vigencia de este decreto.
 
 <!-- generado:inicio -->
+## Referenciado por
+
+### Mencionado en
+- [[ppda-concepcion-cap-3-sec-2]] — Regula el uso y la calidad de los artefactos de calefacción (artículos 12 a 21).
 <!-- generado:fin -->

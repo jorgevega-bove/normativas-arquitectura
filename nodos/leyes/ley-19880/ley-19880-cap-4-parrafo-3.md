@@ -24,4 +24,11 @@ Del recurso extraordinario de revisión
 - [[ley-19880-60]] Artículo 60
 
 <!-- generado:inicio -->
+## Referenciado por
+
+### Contiene
+- [[ley-19880-60]] — Recurso de revisión contra actos firmes por falta de emplazamiento, error de hecho manifiesto o documentos nuevos, o sentencia por prevaricación o falsedad. Plazo de un año.
+
+### Mencionado en
+- [[ley-19880-cap-4]] — Revisión de los actos administrativos: principios generales (invalidación, suspensión), recursos de reposición y jerárquico, recurso extraordinario de revisión y revisión de oficio (revocación, aclaración).
 <!-- generado:fin -->

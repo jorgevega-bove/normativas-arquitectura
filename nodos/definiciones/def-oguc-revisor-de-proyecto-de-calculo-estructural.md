@@ -21,3 +21,10 @@ relaciones:
 ## Texto literal
 
 “Revisor de Proyecto de Cálculo Estructural”: ingeniero civil o arquitecto, con inscripción vigente en el correspondiente Registro del Ministerio de Vivienda y Urbanismo, que efectúa la revisión del proyecto de cálculo estructural. Se entenderá también como tal, la persona jurídica en cuyo objetivo social esté comprendido dicho servicio y que para estos efectos actúe a través de uno de dichos profesionales.
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Mencionado en
+- [[tema-revisores]] — Cuándo es obligatorio el revisor independiente o el de cálculo, qué revisan, efecto en plazos y derechos (-30%), responsabilidad e inspector técnico de obra. GENERADO, no es texto oficial.
+<!-- generado:fin -->

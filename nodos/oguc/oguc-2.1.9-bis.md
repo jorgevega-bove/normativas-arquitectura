@@ -56,3 +56,11 @@ Las enmiendas que trata este artículo, deberán contemplar una consulta a las M
 4. Vencido dicho plazo deberá elaborarse un Informe que sintetice las observaciones recibidas, el que se adjuntará a la propuesta de enmienda, para la aprobación del Consejo Regional.
 
 Las enmiendas estarán exentas de cumplir con lo dispuesto en el artículo 28 octies de la ley General de Urbanismo y Construcciones, referidas a la imagen objetivo, debiendo en todo caso, dar cumplimiento a lo dispuesto en el artículo 28 septies de dicha Ley General, referido al acceso a la información de los Instrumentos de Planificación Territorial.
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Mencionado en
+- [[oguc-titulo-2-cap-1]] — Planificación urbana y sus instrumentos: planes intercomunales, comunales y seccionales, límite urbano, imagen objetivo, participación, clases de equipamiento, usos de suelo y normas urbanísticas (arts. 2.1.1 a 2.1.43).
+- [[tema-areas-riesgo]] — Entrada para predios en áreas de riesgo (inundación, remoción, falla geológica, volcán) o zonas no edificables: art. 60 LGUC, 2.1.17 OGUC, estudio fundado de riesgo, protección costera. GENERADO.
+<!-- generado:fin -->

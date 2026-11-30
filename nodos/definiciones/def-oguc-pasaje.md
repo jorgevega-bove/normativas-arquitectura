@@ -20,3 +20,10 @@ relaciones:
 ## Texto literal
 
 "Pasaje": vía destinada al tránsito peatonal con circulación eventual de vehículos, con salida a otras vías o espacios de uso público, y edificada a uno o ambos costados.
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Mencionado en
+- [[tema-subdivision-loteo-urbanizacion]] — Entrada para dividir predios y urbanizar: subdivisión, loteo con urbanización, divisiones afectas, copropiedad en predio afecto, urbanizaciones voluntarias (D.S. 5/2025), cesiones obligatorias y voluntarias del art. 70 LGUC, urbanizador, garantías, recepción de urbanización y subdivisión rural. GENERADO.
+<!-- generado:fin -->

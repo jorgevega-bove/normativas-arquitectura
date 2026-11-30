@@ -24,4 +24,11 @@ relaciones: {}
 - [[ppda-concepcion-31]] Artículo 31
 
 <!-- generado:inicio -->
+## Referenciado por
+
+### Contiene
+- [[ppda-concepcion-31]] — Límites de emisión de NOx para calderas y hornos de vidrio, cemento y cal, con plazos de 36 y 60 meses para existentes; exime calderas de cogeneración con eficiencia sobre 80%, uso bajo 30% anual y termoeléctricas.
+
+### Mencionado en
+- [[ppda-concepcion-cap-4]] — Control de emisiones de fuentes estacionarias: material particulado, SO2, NOx, centrales termoeléctricas, disposiciones generales, grandes establecimientos con compensación de emisiones y grupos electrógenos.
 <!-- generado:fin -->

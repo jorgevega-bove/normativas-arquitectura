@@ -52,3 +52,16 @@ Los estacionamientos subterráneos serán considerados, para efectos de uso de s
 Las instalaciones necesarias para la generación de energía eléctrica distribuida para el autoconsumo mediante tecnología solar fotovoltaica, de manera individual o colectiva, que inyecten los excedentes de energía que de esta forma generen a la red de distribución, se entenderán siempre admitidas, como parte de las instalaciones eléctricas interiores en los predios en que se soliciten los permisos para los proyectos respectivos de cualquier destino, siempre que se declare así en la solicitud y se ajusten a la capacidad máxima instalada y demás requisitos establecidos en el artículo 149 bis del Decreto con Fuerza de Ley Nº4, del Ministerio de Economía, Fomento y Reconstrucción, de 2006, y Decreto Supremo Nº57, del Ministerio de Energía, de 2019 que Aprueba Reglamento de Generación Distribuida para
 
 Autoconsumo, o aquel que lo reemplace. Sin perjuicio de lo dispuesto en el artículo 2.6.3. de esta Ordenanza respecto de paneles solares, las instalaciones reguladas <!-- pág. 129 --> en este inciso deberán cumplir con la norma de altura máxima de edificación aplicable al proyecto de acuerdo al Instrumento de Planificación Territorial respectivo, y cuando se localicen en terrenos con uso de suelo espacio público o área verde, regulados respectivamente en los artículos 2.1.30. y 2.1.31. de esta Ordenanza, la superficie que ocupen las mencionadas instalaciones deberán estar incluidas en los porcentajes máximos permitidos en tales artículos. La naturaleza de las instalaciones a que se refiere este inciso, así como su correcta instalación, deberán acreditarse ante la Dirección de Obras Municipales acompañando a la solicitud de recepción definitiva de los proyectos que las contemplen, copia de la respuesta a la Solicitud de Conexión emitida por la Empresa Distribuidora y copia de Comunicación de Energización, con constancia de acuso de recibo en la Superintendencia de Electricidad y Combustibles.
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Citado por
+- [[oguc-4.5.3]] — La DOM solo tramita permisos de locales escolares si el plan regulador permite equipamiento educacional (jardines infantiles siempre admitidos). Hogares estudiantiles como vivienda. No se usan sin recepción definitiva.
+
+### Mencionado en
+- [[oguc-titulo-2-cap-1]] — Planificación urbana y sus instrumentos: planes intercomunales, comunales y seccionales, límite urbano, imagen objetivo, participación, clases de equipamiento, usos de suelo y normas urbanísticas (arts. 2.1.1 a 2.1.43).
+- [[tema-altura-edificacion]] — Entrada para la altura máxima: cómo se expresa y mide (metros, 3,50 m por piso), mansardas, elementos sobre la azotea, aumentos por conjunto armónico, límites por material y altura sin plan regulador. GENERADO.
+- [[tema-cambio-destino-usos-suelo]] — Tipos de uso de suelo, clases y escalas de equipamiento, actividades en una vivienda, usos congelados, patentes y autorización de cambio de destino. GENERADO, no es texto oficial.
+- [[tema-subterraneos]] — Entrada para subterráneos: definición, adosamiento a deslindes y bajo antejardín, ocupación del 70%, constructibilidad, excavaciones y socalzados, evacuación y seguridad. GENERADO.
+<!-- generado:fin -->

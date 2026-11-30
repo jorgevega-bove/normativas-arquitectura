@@ -26,4 +26,8 @@ La Secretaría Regional Ministerial de Vivienda y Urbanismo o la municipalidad r
 El establecimiento de las nuevas normas deberá hacerse dentro del plazo de tres meses contado desde la revocación de las declaratorias. Si así no se hiciere, podrá recurrirse a la Secretaría Regional Ministerial de Vivienda y Urbanismo para que, en subsidio del municipio, fije dichas normas dentro del mismo plazo y siguiendo los criterios del inciso precedente.
 
 <!-- generado:inicio -->
+## Referenciado por
+
+### Mencionado en
+- [[lguc-transitorios]] — Artículos transitorios de la LGUC: 49 disposiciones del DFL 458 original y de leyes y decretos posteriores sobre regularizaciones, antenas, zonas de catástrofe, utilidad pública y aportes al espacio público.
 <!-- generado:fin -->

@@ -29,4 +29,8 @@ d) El registro consistirá en la anotación del proyecto o actividad, en el que 
 e) Realizado el registro una copia de la Declaración, que contendrá las observaciones de la ciudadanía, cuando correspondiere, será visada por el Servicio de Evaluación Ambiental y hará las veces de Resolución de Calificación Ambiental para todos los efectos legales.
 
 <!-- generado:inicio -->
+## Referenciado por
+
+### Mencionado en
+- [[ley-19300-titulo-2-parrafo-2]] — Párrafo sobre el SEIA: proyectos sometidos (art. 10 y 11), contenido de EIA y DIA, plazos de evaluación, RCA, recursos de reclamación, caducidad, silencio positivo y régimen especial.
 <!-- generado:fin -->

@@ -29,4 +29,16 @@ Principios generales
 - [[ley-19880-58]] Artículo 58
 
 <!-- generado:inicio -->
+## Referenciado por
+
+### Contiene
+- [[ley-19880-53]] — La autoridad puede invalidar, de oficio o a petición, actos contrarios a derecho, previa audiencia del interesado, dentro de un año desde su notificación o publicación. Puede ser total o parcial y es impugnable en tribunales.
+- [[ley-19880-54]] — Presentada una reclamación administrativa no se puede deducir igual pretensión ante tribunales hasta que se resuelva o se entienda desestimada; la reclamación interrumpe el plazo de la acción judicial.
+- [[ley-19880-55]] — Interpuesto un recurso, se notifica a los interesados que participaron en el procedimiento para que aleguen en 5 días.
+- [[ley-19880-56]] — La autoridad ordenará corregir, por la Administración o el interesado, los vicios que advierta en el procedimiento, fijando plazos.
+- [[ley-19880-57]] — La interposición de recursos administrativos no suspende la ejecución del acto; la autoridad puede suspenderla a petición fundada si hay daño irreparable o se haría imposible cumplir lo resuelto.
+- [[ley-19880-58]] — Las resoluciones que acojan recursos contra actos publicados en el Diario Oficial se publican en extracto el día 1 o 15 del mes o el siguiente hábil.
+
+### Mencionado en
+- [[ley-19880-cap-4]] — Revisión de los actos administrativos: principios generales (invalidación, suspensión), recursos de reposición y jerárquico, recurso extraordinario de revisión y revisión de oficio (revocación, aclaración).
 <!-- generado:fin -->

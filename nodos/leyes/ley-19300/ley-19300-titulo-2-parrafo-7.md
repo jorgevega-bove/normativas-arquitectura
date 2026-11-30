@@ -25,4 +25,12 @@ Del procedimiento de reclamo
 - [[ley-19300-50]] Artículo 50
 
 <!-- generado:inicio -->
+## Referenciado por
+
+### Contiene
+- [[ley-19300-49]] — Los decretos que fijan normas de calidad y emisión, declaran zonas latentes o saturadas o establecen planes de prevención o descontaminación se publican en el Diario Oficial.
+- [[ley-19300-50]] — Estos decretos son reclamables ante el Tribunal Ambiental por quien se considere perjudicado, en 30 días desde su publicación en el Diario Oficial; el reclamo no suspende sus efectos.
+
+### Mencionado en
+- [[ley-19300-titulo-2]] — Título II, instrumentos de gestión ambiental: educación, evaluación ambiental estratégica, SEIA, participación, acceso a información, normas de calidad y emisión, planes de manejo y descontaminación, certificación y reclamos.
 <!-- generado:fin -->

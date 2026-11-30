@@ -23,3 +23,17 @@ relaciones:
 Asimismo, dichos proyectos podrán redistribuir la capacidad máxima de edificación de cada predio en el total del proyecto, siempre que el volumen total del proyecto no supere la suma de las capacidades máximas de edificación de los predios individuales y la altura máxima que resulte de la aplicación del artículo 2.6.9.
 
 Las modificaciones de los proyectos a que se refiere el inciso primero de este artículo, relativas al emplazamiento, la volumetría o las fachadas de la edificación, requerirán que se acompañe a la solicitud de modificación la aceptación expresa de los propietarios de los demás predios, aun cuando tales modificaciones afecten sólo a la parte del proyecto emplazada en un solo predio.
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Citado por
+- [[ddu-esp-95-07]] — Circular DDU-Específica N° 95/2007
+- [[oguc-2.6.4]] — Conjunto Armónico: terreno de 2.500 m2 o más, manzana o fusión predial, o junto a Monumentos o inmuebles de conservación histórica; exige frente de 20 m a vía de 20 m (calzada 14 m desde 5.000 m2) y mejorar el espacio público.
+
+### Mencionado en
+- [[oguc-titulo-2-cap-6]] — Agrupamiento de los edificios y su relación con el suelo: sistemas de agrupamiento, rasantes, distanciamientos, alturas, coeficientes, subdivisión, conjuntos armónicos y densidad (arts. 2.6.1 a 2.6.19).
+- [[tema-conjunto-armonico-fusion]] — Entrada para el conjunto armónico (condiciones de dimensión y localización, aumentos de constructibilidad y altura, proyectos en varios predios) y el +30% de constructibilidad por fusión (art. 63 LGUC). GENERADO.
+- [[tema-distanciamientos-adosamiento]] — Entrada para distanciamientos a deslindes (tabla del art. 2.6.3), adosamiento (40%, 3,5 m, 45°, muro F-60; art. 2.6.2), vanos hacia el vecino y distancias entre edificios de un mismo proyecto. GENERADO.
+- [[tema-rasantes]] — Entrada para rasantes (80°, 70°, 60° por región), su punto y nivel de aplicación, el volumen teórico y la opción de superarlas por sombra proyectada (arts. 2.6.11 a 2.6.14 OGUC). GENERADO, no es texto oficial.
+<!-- generado:fin -->

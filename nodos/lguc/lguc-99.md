@@ -27,4 +27,8 @@ La recepción definitiva de los proyectos deberá realizarse conforme al permiso
 La recepción definitiva de los proyectos extinguirá los efectos del decreto alcaldicio que aprueba el establecimiento de normas urbanísticas especiales.
 
 <!-- generado:inicio -->
+## Referenciado por
+
+### Mencionado en
+- [[lguc-titulo-2-cap-9]] — Habilitación normativa de terrenos para proyectos de vivienda de interés público u obras que promuevan el acceso equitativo a bienes públicos urbanos relevantes: artículos 92 a 99.
 <!-- generado:fin -->

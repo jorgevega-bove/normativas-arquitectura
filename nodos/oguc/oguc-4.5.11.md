@@ -18,3 +18,10 @@ relaciones:
 ## Texto literal
 
 **Artículo 4.5.11.** Las salas cunas ubicadas en pisos superiores al del terreno natural, deberán contar con un sistema de evacuación para casos de emergencia, que garantice la salida de los alumnos a una zona de seguridad del local.
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Mencionado en
+- [[oguc-titulo-4-cap-5]] — Locales escolares y hogares estudiantiles (arts. 4.5.1 a 4.5.14).
+<!-- generado:fin -->

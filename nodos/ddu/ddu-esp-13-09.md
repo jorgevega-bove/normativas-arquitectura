@@ -117,3 +117,17 @@ OFJ / MEBP / JAV
 
 - (No oficial) Los cinco casos son esquemas en planta. Las franjas de color asignan a cada lote la superficie exterior que se suma para la densidad bruta, hasta el eje del espacio público. El original no tiene leyenda de colores.
 - (No oficial) En el rótulo del Caso 3 el original corta la palabra "rema-ta" en dos líneas; se transcribe unida ("remata").
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Ilustrado por
+- [[ddu-esp-13-09-fig-1]] — Circular DDU-Específica N° 13/2009, CASO 1
+- [[ddu-esp-13-09-fig-2]] — Circular DDU-Específica N° 13/2009, CASO 2
+- [[ddu-esp-13-09-fig-3]] — Circular DDU-Específica N° 13/2009, CASO 3
+- [[ddu-esp-13-09-fig-4]] — Circular DDU-Específica N° 13/2009, CASO 4
+- [[ddu-esp-13-09-fig-5]] — Circular DDU-Específica N° 13/2009, CASO 5
+
+### Mencionado en
+- [[tema-constructibilidad-ocupacion-densidad]] — Entrada para coeficientes de constructibilidad y ocupación de suelo, densidad (hab/ha, 2,8 y 1,4 hab/vivienda), cómo se calcula la superficie edificada (100%/50%, subterráneos) y predios en dos zonas. GENERADO.
+<!-- generado:fin -->

@@ -19,4 +19,8 @@ modificaciones: []
 Artículo 1°.- El sistema de evaluación de impacto ambiental que regula el Párrafo 2° del Título II de esta ley, entrará en vigencia una vez publicado en el Diario Oficial el reglamento a que se refiere el artículo 13.
 
 <!-- generado:inicio -->
+## Referenciado por
+
+### Mencionado en
+- [[ley-19300-transitorios]] — Artículos transitorios 1 a 7 de la ley 19.300, sobre su aplicación inicial, plazos y sucesión de la Comisión Nacional del Medio Ambiente.
 <!-- generado:fin -->

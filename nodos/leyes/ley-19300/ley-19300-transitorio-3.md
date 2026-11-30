@@ -19,4 +19,8 @@ modificaciones: []
 Artículo 3°.- Para los efectos previstos en el artículo 48, la Comisión Nacional del Medio Ambiente, dentro del plazo de un año contado desde la promulgación de la presente ley, presentará al Presidente de la República el estudio técnico para la formulación del proyecto de ley que regule los permisos de emisión transables.
 
 <!-- generado:inicio -->
+## Referenciado por
+
+### Mencionado en
+- [[ley-19300-transitorios]] — Artículos transitorios 1 a 7 de la ley 19.300, sobre su aplicación inicial, plazos y sucesión de la Comisión Nacional del Medio Ambiente.
 <!-- generado:fin -->

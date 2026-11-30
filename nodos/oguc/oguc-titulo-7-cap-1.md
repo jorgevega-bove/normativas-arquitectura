@@ -38,3 +38,18 @@ NORMAS ESPECIALES PARA LA APROBACIÓN O MODIFICACIÓN DE PLANES REGULADORES COMU
 
 - [[oguc-7.1.5]]
 - [[oguc-7.1.6]]
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Contiene
+- [[oguc-7.1.1]] — En zonas de catástrofe pueden aprobarse planes reguladores o sus modificaciones por decreto supremo MINVU con procedimiento simplificado; solicitud dentro de 2 años (prorrogable por igual período) y sin otros pronunciamientos.
+- [[oguc-7.1.2]] — Antecedentes mínimos de la propuesta de plan regulador comunal o seccional en catástrofe: memoria explicativa con estudio de riesgo, ordenanza local y planos con las firmas indicadas.
+- [[oguc-7.1.3]] — Tramitación municipal del plan en catástrofe: exposición pública de 30 días, aprobación del concejo en 15 días (aprobada si no se pronuncia), envío al MINVU en 30 días y decreto supremo dentro de los plazos indicados.
+- [[oguc-7.1.4]] — Antecedentes mínimos de la modificación de un plan regulador intercomunal o metropolitano en catástrofe: memoria explicativa con estudio de riesgos, ordenanza y planos firmados por las autoridades indicadas.
+- [[oguc-7.1.5]] — Tramitación de la modificación de un plan intercomunal o metropolitano en catástrofe: exposición pública de 30 días, aprobación del Consejo Regional en 15 días, remisión al MINVU y decreto supremo en plazos de 30 días.
+- [[oguc-7.1.6]] — El decreto supremo que aprueba planes o modificaciones por catástrofe se publica en el Diario Oficial con la ordenanza y los documentos se archivan en varios organismos; si cambia el límite urbano se informa al SII en 5 días.
+
+### Mencionado en
+- [[oguc-titulo-7]] — Normas aplicables en zonas decretadas afectadas por catástrofe: planes reguladores, permisos simplificados, recepciones, permisos otorgados por la SEREMI y proyectos de interés público.
+<!-- generado:fin -->

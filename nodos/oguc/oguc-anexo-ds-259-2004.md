@@ -28,3 +28,11 @@ Artículo Tercero Transitorio. - Durante el plazo de un año, contado desde la f
 Las Municipalidades que de acuerdo a lo dispuesto en el artículo transitorio del decreto supremo N°177 de 2002 del Ministerio de Vivienda y Urbanismo, publicado en el Diario Oficial el 25 de enero de 2003, hayan iniciado el proceso de enmienda para actualizar las clases de equipamiento en sus respectivos Planes Reguladores Comunales, podrán durante el mismo plazo establecido en el inciso anterior, finalizar dicho procedimiento.
 
 Vencido el plazo señalado en los incisos precedentes, las Municipalidades deberán aplicar las normas sobre clases de equipamiento contenidas en el artículo 2.1.33. de la Ordenanza General de Urbanismo y Construcciones, acorde a lo dispuesto en el inciso segundo del artículo 2.1.1. de la misma Ordenanza General.
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Mencionado en
+- [[oguc-anexo]] — Anexo de la OGUC con los artículos transitorios y las disposiciones de Contraloría de cada decreto modificatorio, desde el D.S. 89 de 1998 hasta el D.S. 29 de 2026.
+- [[tema-antejardin]] — Entrada para lo que se puede construir en el antejardín (caseta, pérgola, estacionamientos de visita), subterráneos y adosamientos bajo o en él, ochavos y cuerpos salientes (balcones, volados). GENERADO.
+<!-- generado:fin -->

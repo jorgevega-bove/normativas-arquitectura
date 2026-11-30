@@ -55,3 +55,10 @@ a) Disminuir a la mitad la distancia entre viguetas.
 b) Duplicar la base de las viguetas manteniendo su altura.
 
 c) Aumentar la altura de las viguetas en un 40%, manteniendo sus bases.
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Mencionado en
+- [[oguc-titulo-5-cap-6]] — Capítulo sobre condiciones mínimas de elementos sin cálculo de estabilidad: albañilería, pilares, cadenas, dinteles, tabiques, entramados de piso y madera (arts. 5.6.1 a 5.6.13).
+<!-- generado:fin -->

@@ -21,4 +21,8 @@ Artículo 5.o A contar desde la vigencia de este decreto con fuerza de ley y has
 El personal de la ex Corporación Nacional de Inversiones será pagado con cargo al aporte señalado en el artículo 6.o del decreto con fuerza de ley 200, modificado por el artículo 5.o de la ley 11,594. Para este efecto, las instituciones que contribuyan a dicho funcionamiento pondrán a disposición de la Corporación de la Vivienda los recursos necesarios, previo informe de la Superintendencia de Seguridad Social.
 
 <!-- generado:inicio -->
+## Referenciado por
+
+### Mencionado en
+- [[dfl-2-1959-transitorios]] — Agrupa los 18 artículos transitorios del DFL 2/1959: recepción de obras anteriores, rebajas de deudas, régimen de la Ordenanza de Construcciones Económicas, traspaso de personal y contratos de las cajas de previsión.
 <!-- generado:fin -->

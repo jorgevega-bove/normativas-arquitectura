@@ -25,3 +25,11 @@ En los muros cortafuego no podrán traspasarse elementos ni empotrarse materiale
 En este tipo de muros sólo estará permitido abrir vanos para dar continuidad a circulaciones horizontales, siempre que en ellos se instale un sistema de cierre que asegure como mínimo una resistencia al fuego correspondiente a la clase F-60. El sistema de cierre deberá ser tal, que se cierre automáticamente en caso de incendio y que permita su fácil apertura en forma manual, debiendo volverse a cerrar en forma automática.
 
 Cuando un ducto tuviere que atravesar un muro cortafuego, deberá contar con un sistema de cierre que impida la propagación del incendio a través de él, con accionamiento automático en caso de un siniestro.
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Mencionado en
+- [[oguc-titulo-4-cap-3]] — Seguridad contra incendio: resistencia al fuego, clasificación de edificios, compartimentación, extintores, redes, detección y alarma (arts. 4.3.1 a 4.3.29).
+- [[tema-seguridad-incendio]] — Entrada para seguridad contra incendio (Cap. 4.3 OGUC): tipos a–d y resistencia F, muros cortafuego, zona vertical de seguridad, detección, alumbrado, redes, compartimentación y Bomberos. GENERADO.
+<!-- generado:fin -->

@@ -36,4 +36,12 @@ Las certificaciones a que se refiere el inciso precedente deberán ser colocadas
 En caso de incumplimiento de las obligaciones derivadas del presente artículo se aplicará lo previsto en los artículos 20 y 21 de la presente ley. Para estos efectos, la multa será de hasta 150 unidades de fomento en contra del propietario.
 
 <!-- generado:inicio -->
+## Referenciado por
+
+### Citado por
+- [[oguc-5.2.9]] — Después de la recepción definitiva la DOM puede fiscalizar en cualquier momento seguridad, conservación, accesibilidad universal y la mantención y certificación de ascensores y escaleras mecánicas.
+
+### Mencionado en
+- [[lguc-titulo-3-cap-2-parrafo-8]] — Seguridad, conservación y reparación de edificios: artículos 158 a 161 bis (incluidos 159 bis y 161 bis).
+- [[tema-instalaciones-servicios-higienicos]] — Entrada para instalaciones domiciliarias y su acreditación en la recepción (5.9.x OGUC), aguas grises, ascensores, telecomunicaciones y dotación de servicios higiénicos por destino. GENERADO.
 <!-- generado:fin -->

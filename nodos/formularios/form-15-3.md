@@ -42,3 +42,15 @@ PDF oficial: <https://www.minvu.gob.cl/wp-content/uploads/2019/07/15-3-Solicitud
 ## Fundamento
 
 [[lguc-116-bis]] [[ddu-514]] [[ddu-545]] [[oguc-5.2.8]].
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Formulario usado por
+- [[tramite-declaracion-jurada-termino-obras]] — Trámite final de las obras ejecutadas con declaración jurada de inicio: el propietario y el arquitecto declaran que se ejecutaron conforme a ella; con el comprobante de archivo la obra puede habitarse y equivale a recepción definitiva para efectos de responsabilidades. No paga derechos. GENERADO, no es texto oficial.
+- [[tramite-recepcion-definitiva]] — Trámite final ante la DOM para que una obra con permiso pueda habitarse o usarse: cuándo pedirla (obra totalmente terminada o parte habilitable), informes del arquitecto, revisor independiente e ITO, legajo de certificados del art. 5.2.6 OGUC, plan de emergencia, plazos del art. 118 LGUC, 1 cuota CORVI, recepciones parciales, variaciones menores y régimen simplificado de obras menores. GENERADO, no es texto oficial.
+
+### Mencionado en
+- [[doc-informe-revisor-independiente]] — Informe en formato tipo MINVU (grupo 15) en que el revisor independiente certifica que el proyecto u obra cumple la normativa; reduce plazos y derechos. Obligatorio en edificios de uso público. GENERADO, no es texto oficial.
+- [[form-15-2]] — Formato obligatorio del informe favorable del revisor independiente cuando se modifica un proyecto con permiso o declaración jurada de inicio. GENERADO, no es texto oficial.
+<!-- generado:fin -->

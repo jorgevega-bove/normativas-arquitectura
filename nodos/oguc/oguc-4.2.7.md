@@ -35,3 +35,15 @@ Las barandas transparentes y abiertas tendrán sus elementos estructurales y orn
 En las escaleras las aberturas triangulares formadas por la huella, la contrahuella y la barra inferior de la baranda podrán admitir el paso de una esfera de 0,185 m de diámetro.
 
 Se exceptúan de lo dispuesto en este artículo los andenes de transporte de personas o de carga y descarga de productos, los escenarios y otras superficies cuya función se impediría con la instalación de barandas o antepechos.
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Citado por
+- [[oguc-4.2.1]] — Ámbito del Capítulo de condiciones de seguridad y evacuación: áreas comunes de edificios colectivos y áreas de público de edificios de uso público. Prevalecen normas especiales por destino. El 4.2.7 aplica a casi toda edificación.
+
+### Mencionado en
+- [[oguc-titulo-4-cap-2]] — Condiciones generales de seguridad: carga de ocupación, alturas mínimas, barandas, vías de evacuación, escaleras, pasillos, rampas, puertas de escape y señalización (arts. 4.2.1 a 4.2.29).
+- [[tema-accesibilidad-universal]] — Entrada para accesibilidad universal: art. 4.1.7 OGUC (ruta accesible, rampas, puertas, ascensores, baño accesible), espacio público (2.2.8), Ley 20.422 y plazos para edificios existentes. GENERADO.
+- [[tema-escaleras-rampas-evacuacion]] — Entrada para vías de evacuación (Cap. 4.2 OGUC): número y ancho de escaleras, huella y contrahuella, distancias máximas, pasillos, rampas, puertas de escape, barandas y reglas por destino. GENERADO.
+<!-- generado:fin -->

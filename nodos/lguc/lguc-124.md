@@ -22,4 +22,15 @@ relaciones:
 Si, vencido el plazo correspondiente, el beneficiario no retirare las referidas construcciones, el Alcalde podrá ordenar el desalojo y la demolición de las construcciones, con cargo al propietario, con el auxilio de la fuerza pública si fuere necesario, sin perjuicio de imponer las multas que correspondan.
 
 <!-- generado:inicio -->
+## Referenciado por
+
+### Citado por
+- [[lguc-116-bis-f]] — Torres de antenas de más de 12 m exigen permiso de instalación de la DOM, con requisitos de diseño, notificación a vecinos y distanciamientos; municipios fijan zonas preferentes en espacio público.
+- [[lguc-122]] — En los antejardines fijados por planes reguladores solo se permiten las construcciones que la OGUC o el plan admitan expresamente; pueden autorizarse construcciones provisorias (art. 124).
+
+### Mencionado en
+- [[lguc-titulo-3-cap-2-parrafo-2]] — Autorizaciones especiales para edificación: artículos 121 a 125.
+- [[tema-antejardin]] — Entrada para lo que se puede construir en el antejardín (caseta, pérgola, estacionamientos de visita), subterráneos y adosamientos bajo o en él, ochavos y cuerpos salientes (balcones, volados). GENERADO.
+- [[tema-catastrofe-reconstruccion]] — Entrada para construir, reparar o regularizar en zonas de catástrofe: art. 116 bis D LGUC y Título 7 OGUC (permisos, recepciones y declaraciones juradas simplificadas, rol de la SEREMI). GENERADO.
+- [[tema-obras-menores-sin-permiso]] — Obras sin permiso (art. 5.1.2), permiso de obra menor (hasta 100 m² acumulados), ampliación de vivienda social y casos de declaración jurada de inicio. GENERADO, no es texto oficial.
 <!-- generado:fin -->

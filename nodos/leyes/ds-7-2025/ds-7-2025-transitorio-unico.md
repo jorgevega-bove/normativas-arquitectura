@@ -19,4 +19,8 @@ modificaciones: []
 Artículo Transitorio: De los ajustes a los reglamentos de copropiedad: Corresponderá al comité de administración de cada comunidad, revisar el reglamento de copropiedad vigente y proponer a la asamblea de copropietarios los ajustes que resulten necesarios para dar cumplimiento a lo señalado en el artículo 100 de la ley.
 
 <!-- generado:inicio -->
+## Referenciado por
+
+### Mencionado en
+- [[ds-7-2025-transitorios]] — Contiene el artículo transitorio sobre ajustes a los reglamentos de copropiedad vigentes.
 <!-- generado:fin -->

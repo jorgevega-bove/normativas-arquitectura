@@ -96,3 +96,19 @@ DDU 521 (lectura directa del PDF) [[ddu-521]].
 
 - El grafo no contiene el procedimiento de la SEREMI de Salud para el certificado de actividad inofensiva (plazos, requisitos), ni la Ley 19.925.
 - La tabla de estabilidad del art. 5° dice "estructura de madera" y la DDU 521 la reproduce como "manera" (errata de la circular, p. 19).
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Alternativa a
+- [[tramite-regularizacion-edificacion-anterior-1959]] — Cómo regularizar ante la DOM un edificio de cualquier uso construido antes del 31-07-1959: permiso de obra menor simplificado que solo exige uso de suelo, riesgo, protección y utilidad pública del plan regulador, más normas técnicas de habitabilidad, seguridad, estabilidad e instalaciones; prueba de antigüedad; plazo de obra menor; derechos con rebaja del 50 % según la LGUC. Incluye otras vías de regularización vigentes. GENERADO, no es texto oficial.
+- [[tramite-regularizacion-vivienda-ley-20898]] — Cómo regularizar con la Ley del Mono una vivienda existente al 04-02-2016 sin recepción definitiva: modalidad 1 (hasta 90 m² y avalúo 1.000 UF, con rebajas o exención de derechos) y modalidad 2 (hasta 140 m² y 2.000 UF); un solo certificado de la DOM vale como permiso y recepción; solicitudes hasta el 31-12-2027. GENERADO, no es texto oficial.
+
+### Mencionado en
+- [[doc-acuerdo-asamblea-copropietarios]] — Acta o acuerdo de la asamblea de copropietarios de un condominio (Ley 21.442), exigido para regularizar por Ley 20.898 una edificación en copropiedad y para modificar o dejar sin efecto la declaración de copropiedad. GENERADO, no es texto oficial.
+- [[doc-certificado-actividad-inofensiva]] — Certificado de la autoridad sanitaria (SEREMI de Salud) que califica como inofensiva una microempresa, requisito para regularizarla por el Título II de la Ley 20.898. GENERADO, no es texto oficial.
+- [[doc-informe-profesional-regularizacion]] — Informe en que el arquitecto o profesional competente certifica que la edificación a regularizar cumple las normas de habitabilidad, seguridad, estabilidad e instalaciones exigidas y su emplazamiento, acompañando las pruebas de su antigüedad. GENERADO, no es texto oficial.
+- [[form-12.6]] — Solicitud única de permiso y recepción simultánea para regularizar edificaciones de microempresas inofensivas (hasta 250 m²) o de equipamiento social (hasta 400 m²) por el Título II de la Ley 20.898; trae casillas de emplazamiento, normas de habitabilidad, incendio, seguridad y estabilidad, y lista de antecedentes. GENERADO, no es texto oficial.
+- [[tema-cambio-destino-usos-suelo]] — Tipos de uso de suelo, clases y escalas de equipamiento, actividades en una vivienda, usos congelados, patentes y autorización de cambio de destino. GENERADO, no es texto oficial.
+- [[tema-ley-del-mono-regularizaciones]] — Entrada para regularizar construcciones: Ley 20.898 (viviendas, microempresas y equipamiento social, plazo 31-12-2027), obras anteriores a 1959, recargo del art. 133 LGUC y leyes vencidas. GENERADO.
+<!-- generado:fin -->

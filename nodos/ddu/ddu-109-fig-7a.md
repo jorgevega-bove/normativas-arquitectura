@@ -31,3 +31,10 @@ Vista axonométrica de un predio con frente a la "Vía Pública"; a la izquierda
 Las rasantes (trazo y punto) nacen a la altura máxima de la continua: una en el eje del espacio público, con un "X°" visible, y otras sobre la cubierta de la continua, con marcas de ángulo pequeñas del mismo símbolo.
 
 Qué ilustra: numeral 7, primera parte. Si la continua puede ocupar el 100 % de la profundidad del predio, la rasante de la edificación aislada sobre la continua se aplica desde la altura máxima permitida para la continua.
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Mencionado en
+- [[ddu-109]] — Instruye aplicar rasantes (art. 2.6.3 OGUC) desde el suelo natural en deslindes y al medio del espacio público; con edificación continua sobre el máximo, desde su altura; no aplican si el ancho supera 100 m.
+<!-- generado:fin -->

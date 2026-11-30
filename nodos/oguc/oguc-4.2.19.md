@@ -19,3 +19,11 @@ relaciones:
 ## Texto literal
 
 **Artículo 4.2.19.** Los pasillos o galerías que formen parte de una vía de evacuación carecerán de obstáculos en el ancho requerido, salvo que se trate de elementos de seguridad ubicados en las paredes que no reduzcan en más de 0,15 m el ancho requerido.
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Mencionado en
+- [[oguc-titulo-4-cap-2]] — Condiciones generales de seguridad: carga de ocupación, alturas mínimas, barandas, vías de evacuación, escaleras, pasillos, rampas, puertas de escape y señalización (arts. 4.2.1 a 4.2.29).
+- [[tema-escaleras-rampas-evacuacion]] — Entrada para vías de evacuación (Cap. 4.2 OGUC): número y ancho de escaleras, huella y contrahuella, distancias máximas, pasillos, rampas, puertas de escape, barandas y reglas por destino. GENERADO.
+<!-- generado:fin -->

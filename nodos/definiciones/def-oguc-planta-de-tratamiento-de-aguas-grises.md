@@ -21,3 +21,10 @@ relaciones:
 ## Texto literal
 
 “Planta de tratamiento de aguas grises”: instalaciones y equipamiento destinados al proceso de depuración de estas, con el objeto de alcanzar los estándares exigidos para su reutilización.
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Mencionado en
+- [[tema-instalaciones-servicios-higienicos]] — Entrada para instalaciones domiciliarias y su acreditación en la recepción (5.9.x OGUC), aguas grises, ascensores, telecomunicaciones y dotación de servicios higiénicos por destino. GENERADO.
+<!-- generado:fin -->

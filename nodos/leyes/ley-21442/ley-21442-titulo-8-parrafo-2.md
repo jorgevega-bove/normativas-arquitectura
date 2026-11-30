@@ -24,4 +24,11 @@ Del arbitraje
 - [[ley-21442-46]] Artículo 46
 
 <!-- generado:inicio -->
+## Referenciado por
+
+### Contiene
+- [[ley-21442-46]] — Los conflictos del art. 44 pueden someterse a juez árbitro (de derecho, arbitrador o mixto), designado de común acuerdo o, a falta de acuerdo, árbitro arbitrador nombrado por el juez de letras; cabe apelación y casación en la forma.
+
+### Mencionado en
+- [[ley-21442-titulo-8]] — Fórmulas de resolución de conflictos en la copropiedad: judicial, arbitraje y extrajudicial.
 <!-- generado:fin -->

@@ -37,3 +37,10 @@ Planta esquemática, sin escala, del mismo predio rectangular ("DESLINDE" en tre
 Con el norte alineado, las sombras se proyectan perpendiculares a las fachadas: "PROYECCIÓN SOMBRA PONIENTE" como un rectángulo a la izquierda, "PROYECCIÓN SOMBRA ORIENTE" como un rectángulo a la derecha, ambas a la altura del edificio, y "PROYECCIÓN SOMBRA SUR" como un rectángulo hacia abajo, del ancho del edificio, más allá de la calle.
 
 Qué ilustra: numeral 3, letras b) y c). Excepción del numeral 3 del art. 2.6.13 OGUC, solo para edificios de planta ortogonal: se puede tomar la orientación predominante de cada fachada, alineando el norte con la planta, y las sombras se proyectan perpendiculares a las fachadas, con el ángulo de la tabla del numeral 4 según la región.
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Mencionado en
+- [[ddu-497]] — Circular DDU 497
+<!-- generado:fin -->

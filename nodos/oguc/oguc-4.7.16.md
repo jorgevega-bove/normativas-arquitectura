@@ -18,3 +18,10 @@ relaciones:
 ## Texto literal
 
 **Artículo 4.7.16.** Las puertas laterales y de escape, y las de pasillos y vestíbulos que conduzcan a las escaleras, tendrán letreros luminosos sobre su dintel con la indicación de "Salida".
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Mencionado en
+- [[oguc-titulo-4-cap-7]] — Teatros y otros locales de reuniones (arts. 4.7.1 a 4.7.25).
+<!-- generado:fin -->

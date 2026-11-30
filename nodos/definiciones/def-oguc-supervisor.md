@@ -21,3 +21,15 @@ relaciones:
 ## Texto literal
 
 “Supervisor”: autor del proyecto de arquitectura de una obra o el profesional competente que lo reemplace, cuya misión es velar porque el proyecto de arquitectura se materialice en la forma concebida y de acuerdo con el correspondiente permiso de edificación.
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Es fundamento de
+- [[doc-informe-arquitecto-recepcion]] — Informe del arquitecto (y en obras menores, del arquitecto proyectista o supervisor) que certifica que la obra se ejecutó conforme al permiso y sus modificaciones; requisito legal de toda solicitud de recepción definitiva. GENERADO, no es texto oficial.
+- [[tramite-recepcion-definitiva]] — Trámite final ante la DOM para que una obra con permiso pueda habitarse o usarse: cuándo pedirla (obra totalmente terminada o parte habilitable), informes del arquitecto, revisor independiente e ITO, legajo de certificados del art. 5.2.6 OGUC, plan de emergencia, plazos del art. 118 LGUC, 1 cuota CORVI, recepciones parciales, variaciones menores y régimen simplificado de obras menores. GENERADO, no es texto oficial.
+
+### Mencionado en
+- [[tema-permisos-recepcion]] — Qué requiere permiso, tipos de permiso, CIP, anteproyecto, acta de observaciones, derechos, modificación de proyecto (5.1.17, 5.1.18, D.S. 68), caducidad y recepción definitiva. GENERADO, no es texto oficial.
+- [[tema-revisores]] — Cuándo es obligatorio el revisor independiente o el de cálculo, qué revisan, efecto en plazos y derechos (-30%), responsabilidad e inspector técnico de obra. GENERADO, no es texto oficial.
+<!-- generado:fin -->

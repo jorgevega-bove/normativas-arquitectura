@@ -37,3 +37,11 @@ b) Que se trate de inmuebles urbanísticamente relevantes cuya eventual demolici
 c) Que se trate de una obra arquitectónica que constituya un hito de significación urbana, que establece una relación armónica con el resto y mantiene predominantemente su forma y materialidad original.
 
 Los inmuebles o zonas de conservación histórica que se declaren como tales conforme al presente artículo podrán regularse conforme a las normas urbanísticas señaladas en la letra c), del numeral 3 del artículo 2.1.10., y por las disposiciones que se establezcan en la forma contemplada en el artículo 2.7.8., ambos de la presente ordenanza.
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Mencionado en
+- [[oguc-titulo-2-cap-1]] — Planificación urbana y sus instrumentos: planes intercomunales, comunales y seccionales, límite urbano, imagen objetivo, participación, clases de equipamiento, usos de suelo y normas urbanísticas (arts. 2.1.1 a 2.1.43).
+- [[tema-monumentos-zonas-tipicas]] — Entrada para obras en monumentos históricos y zonas típicas (Ley 17.288, D.S. 223/2016, Consejo de Monumentos) e inmuebles o zonas de conservación histórica (art. 60 bis LGUC). GENERADO.
+<!-- generado:fin -->

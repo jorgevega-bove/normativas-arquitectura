@@ -30,4 +30,17 @@ DE LA ADMINISTRACIÓN DE LAS COPROPIEDADES
 - [[ley-21442-titulo-4-parrafo-7]] Párrafo 7° De las subadministraciones
 
 <!-- generado:inicio -->
+## Referenciado por
+
+### Contiene
+- [[ley-21442-titulo-4-parrafo-1]] — Órganos de administración de la copropiedad (artículo 12).
+- [[ley-21442-titulo-4-parrafo-2]] — Asamblea de copropietarios (artículos 13 y 14).
+- [[ley-21442-titulo-4-parrafo-3]] — Quórum de constitución de las sesiones y de adopción de acuerdos de la asamblea de copropietarios (artículo 15).
+- [[ley-21442-titulo-4-parrafo-4]] — Citaciones y lugar de realización de las asambleas (artículo 16).
+- [[ley-21442-titulo-4-parrafo-5]] — Comité de administración (artículo 17).
+- [[ley-21442-titulo-4-parrafo-6]] — Administrador del condominio (artículos 18 a 22).
+- [[ley-21442-titulo-4-parrafo-7]] — Subadministraciones (artículos 23 y 24).
+
+### Mencionado en
+- [[ley-21442-articulo-primero]] — Aprueba la ley sobre copropiedad inmobiliaria, en catorce títulos (régimen, derechos, reglamento, administración, bienes, gastos, seguridad, conflictos, constitución, exigencias urbanas y otros), título final y transitorias.
 <!-- generado:fin -->

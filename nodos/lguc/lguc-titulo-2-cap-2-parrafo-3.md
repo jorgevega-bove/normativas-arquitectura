@@ -39,4 +39,18 @@ PARRAFO 3º.- De la Planificación Urbana Intercomunal
 - [[lguc-40]] Artículo 40
 
 <!-- generado:inicio -->
+## Referenciado por
+
+### Contiene
+- [[lguc-34]] — La planificación intercomunal regula unidades urbanas de varias comunas mediante el Plan Regulador Intercomunal; sobre 500.000 hab. es área metropolitana. Pueden fijar incentivos condicionados a vivienda de interés público y densidades mínimas.
+- [[lguc-35]] — El Plan Regulador Intercomunal se compone de memoria explicativa (con indicadores de seguimiento), ordenanza y planos (zonificación, vialidad, riesgo, límite de extensión urbana, densidades), como un solo cuerpo normativo.
+- [[lguc-36]] — La Seremi Minvu elabora el anteproyecto de plan intercomunal o metropolitano con imagen objetivo, informe ambiental y consulta pública; las municipalidades opinan en 30 días (silencio es aprobación) y luego pasa al gobierno regional.
+- [[lguc-37]] — Un grupo de municipalidades con relaciones intercomunales puede elaborar un anteproyecto de plan intercomunal con autorización de la SEREMI, que lo verifica en 60 días y, si es favorable, lo remite al gobierno regional.
+- [[lguc-37-bis]] — Los planes intercomunales admiten enmiendas por procedimiento simplificado si la modificación no es sustantiva. Cambios a vías intercomunales exigen informe favorable; su eliminación solo por imposibilidad técnica.
+- [[lguc-38]] — Las disposiciones del plan intercomunal que alteren planes comunales se incorporan automáticamente como modificaciones; en comunas sin plan comunal, el intercomunal hace sus veces.
+- [[lguc-39]] — Las SEREMI de Vivienda califican qué áreas quedan sujetas a planificación intercomunal y qué comunas deben esperar la aprobación previa del plan intercomunal para hacer su plan comunal.
+- [[lguc-40]] — Las SEREMI pueden designar comisiones asesoras para estudios de planificación intercomunal y coordinar su ejecución con planes de obras; en áreas metropolitanas pueden asesorar a Juntas de Alcaldes.
+
+### Mencionado en
+- [[lguc-titulo-2-cap-2]] — Planificación urbana en particular: ámbitos de competencia y transparencia, y planificación nacional, intercomunal y comunal.
 <!-- generado:fin -->

@@ -34,3 +34,12 @@ relaciones:
 4. El punto de inicio más próximo a la esquina del rebaje de solera o salida vehicular, no podrá distar menos de 6 m de la línea de detención de los vehículos, ni menos de 10 m de la intersección virtual entre las líneas de solera de dicha esquina.
 
 Las disposiciones de este artículo son sin perjuicio de los requisitos especiales establecidos en el Título 4 de esta Ordenanza según el destino de las edificaciones.
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Mencionado en
+- [[oguc-titulo-2-cap-4]] — Estacionamientos, accesos y salidas vehiculares (arts. 2.4.1 a 2.4.6), incluidos los de bicicletas.
+- [[tema-accesibilidad-universal]] — Entrada para accesibilidad universal: art. 4.1.7 OGUC (ruta accesible, rampas, puertas, ascensores, baño accesible), espacio público (2.2.8), Ley 20.422 y plazos para edificios existentes. GENERADO.
+- [[tema-estacionamientos]] — Entrada para estacionamientos: dotación del plan regulador, rebajas, otro predio, medidas 2,5 x 5 m, cuota para discapacidad, bicicletas, accesos y rampas, edificios de estacionamiento. GENERADO.
+<!-- generado:fin -->

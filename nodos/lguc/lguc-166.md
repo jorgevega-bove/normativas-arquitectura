@@ -34,4 +34,34 @@ Los permisos de edificación y la recepción definitiva de las obras a que se re
 Los derechos municipales serán los que se establecen en el artículo 130, rebajados en el 50%.
 
 <!-- generado:inicio -->
+## Referenciado por
+
+### Citado por
+- [[ley-20898-11]] — El procedimiento para viviendas del terremoto no regulariza ampliaciones posteriores al certificado del SERVIU; para ellas se usa el Título I, el art. 166 LGUC u otras leyes.
+- [[lguc-133]] — Las construcciones sin permiso pagan, al regularizarse, recargo de 50% del derecho municipal; si no regularizan, el juez cobra derechos recargados en 100% más multa. Pagado, se emite certificado y queda regularizada si cumple el Plan Regulador.
+
+### Es fundamento de
+- [[doc-declaracion-arquitecto-obra-menor]] — Declaración simple del arquitecto (o del profesional competente) de que la obra menor cumple la LGUC y la OGUC; en la ampliación de vivienda social, informe que certifica cómo cumple las normas reducidas del art. 166 LGUC. GENERADO, no es texto oficial.
+- [[doc-informe-profesional-regularizacion]] — Informe en que el arquitecto o profesional competente certifica que la edificación a regularizar cumple las normas de habitabilidad, seguridad, estabilidad e instalaciones exigidas y su emplazamiento, acompañando las pruebas de su antigüedad. GENERADO, no es texto oficial.
+- [[form-1-1.3]] — Formulario del permiso simplificado para ampliar vivienda social, vivienda progresiva, infraestructura sanitaria o vivienda de hasta 520 UF (art. 166 LGUC y 5.1.4 N° 2 letra A OGUC): solo se revisan uso de suelo, riesgo, protección y utilidad pública; derechos rebajados 50 %. GENERADO, no es texto oficial.
+- [[form-1-1.4]] — Formulario para pedir a la DOM el certificado de regularización de una edificación (o ampliación) de cualquier destino construida antes del 31-07-1959 (art. 5.1.4 N° 2 letra B): prueba de data, informe de habitabilidad, seguridad, estabilidad e instalaciones, y derechos de 1,5 %. GENERADO, no es texto oficial.
+- [[form-1-3.2]] — Formulario con que propietario y profesional competente piden modificar un permiso de obra menor de ampliación de vivienda social, progresiva, de hasta 520 UF o infraestructura sanitaria (art. 5.1.4 N° 2 A OGUC, art. 166 LGUC); solo verifica uso de suelo, riesgo, protección y utilidad pública. GENERADO, no es texto oficial.
+- [[form-1-5.3]] — Formulario con que propietario y profesional competente piden la recepción definitiva de una ampliación de vivienda social, progresiva, de hasta 520 UF o infraestructura sanitaria con permiso (art. 5.1.4 N° 2 A OGUC, art. 166 LGUC). GENERADO, no es texto oficial.
+- [[form-1-6.4]] — Formato del certificado que emite la DOM al regularizar una edificación construida antes del 31-07-1959 (art. 5.1.4 N° 2 B OGUC); vale como permiso y recepción definitiva. Lo llena y firma la DOM. GENERADO, no es texto oficial.
+- [[form-1.1.2.1.3]] — Formulario obligatorio para habilitar por declaración jurada (sin permiso) la ampliación de vivienda social, vivienda progresiva, vivienda de hasta 520 UF o infraestructura sanitaria (art. 5.1.4 N° 2 A OGUC y art. 166 LGUC), fuera de áreas de riesgo, protección, restricción o utilidad pública; derechos 0,75 % rebajados 50 %. GENERADO, no es texto oficial.
+- [[form-1.1.2.2.3]] — Formulario para modificar, antes de la DJ de término, una ampliación de vivienda social, progresiva, de hasta 520 UF o infraestructura sanitaria habilitada con la DJ de inicio 1.1.2.1.3; antecedentes del art. 5.1.17 y derechos 0,75 % con rebaja del 50 % del art. 166 LGUC. GENERADO, no es texto oficial.
+- [[form-1.1.2.3.3]] — Formulario con que propietario y arquitecto declaran terminada una ampliación de vivienda social, progresiva, de hasta 520 UF o infraestructura sanitaria habilitada con la DJ de inicio 1.1.2.1.3; equivale a la recepción definitiva y no paga derechos. Es de término aunque el sitio MINVU lo rotule como modificación. GENERADO, no es texto oficial.
+- [[tramite-permiso-obra-menor]] — Cómo ampliar una edificación con recepción definitiva hasta 100 m², modificarla sin tocar la estructura o ampliar una vivienda social con el permiso simplificado del art. 5.1.4 OGUC: antecedentes, plazo de 15 días, derechos, casos que deben ir por declaración jurada y obras del art. 5.1.2 que no necesitan permiso. GENERADO, no es texto oficial.
+- [[tramite-regularizacion-edificacion-anterior-1959]] — Cómo regularizar ante la DOM un edificio de cualquier uso construido antes del 31-07-1959: permiso de obra menor simplificado que solo exige uso de suelo, riesgo, protección y utilidad pública del plan regulador, más normas técnicas de habitabilidad, seguridad, estabilidad e instalaciones; prueba de antigüedad; plazo de obra menor; derechos con rebaja del 50 % según la LGUC. Incluye otras vías de regularización vigentes. GENERADO, no es texto oficial.
+- [[tramite-regularizacion-vivienda-ley-20898]] — Cómo regularizar con la Ley del Mono una vivienda existente al 04-02-2016 sin recepción definitiva: modalidad 1 (hasta 90 m² y avalúo 1.000 UF, con rebajas o exención de derechos) y modalidad 2 (hasta 140 m² y 2.000 UF); un solo certificado de la DOM vale como permiso y recepción; solicitudes hasta el 31-12-2027. GENERADO, no es texto oficial.
+
+### En discrepancia con
+- [[tramite-regularizacion-edificacion-anterior-1959]] — Cómo regularizar ante la DOM un edificio de cualquier uso construido antes del 31-07-1959: permiso de obra menor simplificado que solo exige uso de suelo, riesgo, protección y utilidad pública del plan regulador, más normas técnicas de habitabilidad, seguridad, estabilidad e instalaciones; prueba de antigüedad; plazo de obra menor; derechos con rebaja del 50 % según la LGUC. Incluye otras vías de regularización vigentes. GENERADO, no es texto oficial.
+
+### Mencionado en
+- [[lguc-titulo-4]] — Viviendas económicas: artículos 162 a 167 de la LGUC.
+- [[tema-areas-riesgo]] — Entrada para predios en áreas de riesgo (inundación, remoción, falla geológica, volcán) o zonas no edificables: art. 60 LGUC, 2.1.17 OGUC, estudio fundado de riesgo, protección costera. GENERADO.
+- [[tema-ley-del-mono-regularizaciones]] — Entrada para regularizar construcciones: Ley 20.898 (viviendas, microempresas y equipamiento social, plazo 31-12-2027), obras anteriores a 1959, recargo del art. 133 LGUC y leyes vencidas. GENERADO.
+- [[tema-obras-menores-sin-permiso]] — Obras sin permiso (art. 5.1.2), permiso de obra menor (hasta 100 m² acumulados), ampliación de vivienda social y casos de declaración jurada de inicio. GENERADO, no es texto oficial.
+- [[tema-vivienda-economica-dfl2]] — Entrada para viviendas económicas hasta 140 m² (DFL 2 y Título 6 OGUC): beneficios, conjuntos del art. 6.1.8, loteos DFL 2, vivienda social y progresiva, densificación e integradas. GENERADO.
 <!-- generado:fin -->

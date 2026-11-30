@@ -19,3 +19,10 @@ relaciones:
 ## Texto literal
 
 **Artículo 2.3.9.** Los proyectos de pavimentación de las vías públicas deberán ceñirse a lo dispuesto en los artículos 2.3.7. y 2.3.8., y contar con el patrocinio de un profesional competente.
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Mencionado en
+- [[oguc-titulo-2-cap-3]] — Trazados viales urbanos: clasificación y características de las vías (arts. 2.3.1 a 2.3.10).
+<!-- generado:fin -->

@@ -22,4 +22,8 @@ relaciones:
 La SEREMI del Medio Ambiente deberá reportar durante el mes de marzo de cada año a la Superintendencia del Medio Ambiente, el listado de los comerciantes registrados.
 
 <!-- generado:inicio -->
+## Referenciado por
+
+### Mencionado en
+- [[ppda-concepcion-cap-3-sec-1]] — Regula el uso y la calidad de la leña (artículos 4 a 11): leña seca, registro de comerciantes, información al comprador, fiscalización y fomento.
 <!-- generado:fin -->

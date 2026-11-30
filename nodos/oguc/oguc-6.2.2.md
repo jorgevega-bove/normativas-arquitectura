@@ -21,3 +21,11 @@ relaciones:
 **Artículo 6.2.2.** En los conjuntos de viviendas sociales, viviendas progresivas e infraestructuras sanitarias, se deberá construir en los terrenos cedidos según el artículo 2.2.5. de la presente Ordenanza, el equipamiento comunitario mínimo señalado en los estándares aprobados por el Ministerio de Vivienda y Urbanismo.
 
 Se exceptuarán de esta obligación los predios existentes con una vivienda y que se densifiquen con una más y las viviendas que se emplacen en “Zonas de Remodelación” o en “Zonas de Construcción Obligatoria”, cuando así lo establezca el decreto supremo que apruebe dichas zonas.”
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Mencionado en
+- [[oguc-titulo-6-cap-2]] — Normas de urbanización aplicables a las viviendas económicas (arts. 6.2.1 a 6.2.9).
+- [[tema-vivienda-economica-dfl2]] — Entrada para viviendas económicas hasta 140 m² (DFL 2 y Título 6 OGUC): beneficios, conjuntos del art. 6.1.8, loteos DFL 2, vivienda social y progresiva, densificación e integradas. GENERADO.
+<!-- generado:fin -->

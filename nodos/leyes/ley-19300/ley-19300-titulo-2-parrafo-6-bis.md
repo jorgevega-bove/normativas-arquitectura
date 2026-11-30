@@ -24,4 +24,11 @@ De la certificación, rotulación y etiquetado
 - [[ley-19300-48-ter]] Artículo 48 TER
 
 <!-- generado:inicio -->
+## Referenciado por
+
+### Contiene
+- [[ley-19300-48-ter]] — El Ministerio del Medio Ambiente otorga certificados, rótulos o etiquetas ambientales a tecnologías, productos o servicios que cumplan criterios de sustentabilidad; la SMA fiscaliza y sanciona, y su falsificación se castiga penalmente.
+
+### Mencionado en
+- [[ley-19300-titulo-2]] — Título II, instrumentos de gestión ambiental: educación, evaluación ambiental estratégica, SEIA, participación, acceso a información, normas de calidad y emisión, planes de manejo y descontaminación, certificación y reclamos.
 <!-- generado:fin -->

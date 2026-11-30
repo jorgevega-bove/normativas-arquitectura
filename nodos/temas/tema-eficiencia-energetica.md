@@ -59,3 +59,11 @@ No transcritas (materia según índice):
 - **Planes de descontaminación:** en zonas con PPDA vigente, la vivienda nueva se rige por el plan ([[oguc-4.1.10]], inciso segundo). En el grafo solo está cargado el PPDA de Concepción Metropolitano; los de otras ciudades (Temuco, Santiago, etc.) no están y deben consultarse aparte.
 - **Normas técnicas:** zonificación térmica (NCh 1079), ensayos y listado oficial de soluciones constructivas están fuera del grafo.
 - **No hay circulares DDU vigentes** en el índice que interpreten específicamente el texto actual del 4.1.10.
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Mencionado en
+- [[tema-habitabilidad]] — Entrada para habitabilidad (Cap. 4.1 OGUC): locales habitables, altura mínima 2,30 m, ventanas, ductos, acústica, distancias entre edificios de un proyecto, mansarda y exigencias por destino. GENERADO.
+- [[tema-instalaciones-servicios-higienicos]] — Entrada para instalaciones domiciliarias y su acreditación en la recepción (5.9.x OGUC), aguas grises, ascensores, telecomunicaciones y dotación de servicios higiénicos por destino. GENERADO.
+<!-- generado:fin -->

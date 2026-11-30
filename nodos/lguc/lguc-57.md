@@ -20,4 +20,9 @@ relaciones:
 **Artículo 57º.-** El uso del suelo urbano en las áreas urbanas se regirá por lo dispuesto en los Planes Reguladores, y las construcciones que se levanten en los terrenos serán concordantes con dicho propósito.
 
 <!-- generado:inicio -->
+## Referenciado por
+
+### Mencionado en
+- [[lguc-titulo-2-cap-4]] — Uso del suelo urbano: artículos 57 a 64 (incluidos 59 bis y 60 bis).
+- [[tema-cambio-destino-usos-suelo]] — Tipos de uso de suelo, clases y escalas de equipamiento, actividades en una vivienda, usos congelados, patentes y autorización de cambio de destino. GENERADO, no es texto oficial.
 <!-- generado:fin -->

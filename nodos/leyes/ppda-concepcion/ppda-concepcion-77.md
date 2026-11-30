@@ -29,4 +29,11 @@ c) En el caso que se presenten niveles que definen situaciones de pre emergencia
 d) Ante la posibilidad de un cambio en las condiciones meteorológicas en forma posterior a la hora de comunicación del pronóstico, que asegure una mejoría tal en el estado de calidad del aire que invalide los resultados entregados por el sistema de pronóstico, respecto a la superación de alguno de los niveles que definen situaciones de emergencia, el Intendente, o quien lo reemplace en estas facultades, podrá dejar sin efecto la declaración de episodio crítico o adoptar las medidas correspondientes a los niveles menos estrictos, cumpliendo con las mismas formalidades a que está sujeta la declaración de estas situaciones.
 
 <!-- generado:inicio -->
+## Referenciado por
+
+### Citado por
+- [[ppda-concepcion-75]] — En 12 meses la SEREMI implementa un pronóstico de MP2,5 y MP10 con al menos 24 horas de anticipación; sin pronóstico, el episodio se constata con el promedio móvil de 24 horas entre el 1 de abril y el 30 de septiembre.
+
+### Mencionado en
+- [[ppda-concepcion-cap-7]] — Plan operacional de gestión de episodios críticos (artículos 73 a 84): monitoreo, pronóstico, comunicación, declaración, polígonos, medidas por nivel, exenciones, colegios, deporte y fiscalización.
 <!-- generado:fin -->

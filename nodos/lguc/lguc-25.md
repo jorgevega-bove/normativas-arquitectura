@@ -24,4 +24,8 @@ relaciones:
 En estos mismos casos, los Servicios de Vivienda y Urbanización, directamente o a través de terceros, podrán hacerse parte en las causas a que dieren lugar las acciones a que se refiere el inciso final del artículo 18.
 
 <!-- generado:inicio -->
+## Referenciado por
+
+### Mencionado en
+- [[lguc-titulo-1-cap-4]] — Sanciones: artículos 20 a 26 de la LGUC.
 <!-- generado:fin -->

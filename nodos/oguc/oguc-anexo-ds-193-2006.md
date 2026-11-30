@@ -20,3 +20,10 @@ relaciones:
 Disposición transitoria del D.S. 193 – D.O. 13.01.06.
 
 Artículo Transitorio. - Las disposiciones de los instrumentos de planificación territorial vigentes que se refieran a niveles, escalas o denominaciones similares del equipamiento, sea que dichos niveles se denominen vecinal, comunal, intercomunal, metropolitano, regional o similares, cualquiera sea su tipo, se entenderán automáticamente derogadas.
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Mencionado en
+- [[oguc-anexo]] — Anexo de la OGUC con los artículos transitorios y las disposiciones de Contraloría de cada decreto modificatorio, desde el D.S. 89 de 1998 hasta el D.S. 29 de 2026.
+<!-- generado:fin -->

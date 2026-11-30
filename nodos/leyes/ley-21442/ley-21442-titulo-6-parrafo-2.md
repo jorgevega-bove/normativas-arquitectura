@@ -24,4 +24,11 @@ Fondo común de reserva
 - [[ley-21442-39]] Artículo 39
 
 <!-- generado:inicio -->
+## Referenciado por
+
+### Contiene
+- [[ley-21442-39]] — Todo condominio forma un fondo común de reserva para gastos extraordinarios, urgentes o imprevistos, con recargo mínimo de 5% del gasto común mensual, multas, intereses y aportes de uso exclusivo; incluye reserva para finiquitos.
+
+### Mencionado en
+- [[ley-21442-titulo-6]] — Obligaciones económicas de los copropietarios: cobro de gastos comunes y fondo común de reserva.
 <!-- generado:fin -->

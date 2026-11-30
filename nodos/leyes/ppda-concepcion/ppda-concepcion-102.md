@@ -20,4 +20,8 @@ relaciones:
 **Artículo 102:** Si el presente decreto entrara en vigencia en una fecha posterior al inicio del período de gestión de episodios críticos, indicado en el artículo 73, las medidas asociadas a este: período quedarán suspendidas hasta el período de gestión de episodios críticos del año siguiente, aplicándose por tanto las medidas normativas disponibles a esa fecha, tales como alertas sanitarias, entre otras.
 
 <!-- generado:inicio -->
+## Referenciado por
+
+### Mencionado en
+- [[ppda-concepcion-cap-11]] — Capítulo de vigencia y otras disposiciones del Plan (artículos 101 a 103).
 <!-- generado:fin -->

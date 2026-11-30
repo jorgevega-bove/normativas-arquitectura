@@ -21,3 +21,11 @@ relaciones:
 **Artículo 1.2.17.** Los Revisores de Proyecto de Cálculo Estructural responderán de su labor en la forma que establecen las normas generales sobre prestación de servicios profesionales.
 
 Los Revisores de Proyecto de Cálculo Estructural no podrán actuar en tal calidad respecto del mismo proyecto en que les corresponda intervenir profesionalmente en cualquier otra calidad.
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Mencionado en
+- [[oguc-titulo-1-cap-2]] — Responsabilidades de los distintos actores de la construcción (arts. 1.2.1 a 1.2.17): propietario, arquitecto, constructor, revisores, DOM y otros profesionales.
+- [[tema-revisores]] — Cuándo es obligatorio el revisor independiente o el de cálculo, qué revisan, efecto en plazos y derechos (-30%), responsabilidad e inspector técnico de obra. GENERADO, no es texto oficial.
+<!-- generado:fin -->

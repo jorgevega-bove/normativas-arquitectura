@@ -45,3 +45,15 @@ PDF oficial: <https://www.minvu.gob.cl/wp-content/uploads/2019/07/1.1.2.3.3-DJ-d
 ## Fundamento
 
 [[oguc-1.6.11]], [[oguc-1.6.12]], [[oguc-1.6.13]], [[oguc-1.6.14]], [[oguc-1.6.7]], [[oguc-1.6.8]], [[lguc-144-bis]], [[lguc-144]], [[lguc-166]], [[oguc-5.1.4]], [[oguc-5.2.6]], [[ddu-543]].
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Formulario usado por
+- [[tramite-declaracion-jurada-termino-obras]] — Trámite final de las obras ejecutadas con declaración jurada de inicio: el propietario y el arquitecto declaran que se ejecutaron conforme a ella; con el comprobante de archivo la obra puede habitarse y equivale a recepción definitiva para efectos de responsabilidades. No paga derechos. GENERADO, no es texto oficial.
+
+### Mencionado en
+- [[form-1-5.3]] — Formulario con que propietario y profesional competente piden la recepción definitiva de una ampliación de vivienda social, progresiva, de hasta 520 UF o infraestructura sanitaria con permiso (art. 5.1.4 N° 2 A OGUC, art. 166 LGUC). GENERADO, no es texto oficial.
+- [[form-1.1.2.1.3]] — Formulario obligatorio para habilitar por declaración jurada (sin permiso) la ampliación de vivienda social, vivienda progresiva, vivienda de hasta 520 UF o infraestructura sanitaria (art. 5.1.4 N° 2 A OGUC y art. 166 LGUC), fuera de áreas de riesgo, protección, restricción o utilidad pública; derechos 0,75 % rebajados 50 %. GENERADO, no es texto oficial.
+- [[form-1.1.2.2.3]] — Formulario para modificar, antes de la DJ de término, una ampliación de vivienda social, progresiva, de hasta 520 UF o infraestructura sanitaria habilitada con la DJ de inicio 1.1.2.1.3; antecedentes del art. 5.1.17 y derechos 0,75 % con rebaja del 50 % del art. 166 LGUC. GENERADO, no es texto oficial.
+<!-- generado:fin -->

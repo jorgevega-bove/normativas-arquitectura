@@ -18,3 +18,10 @@ relaciones:
 ## Texto literal
 
 **Artículo 2.1.42.** Los decretos supremos correspondientes a "Zonas de Remodelación" y a "Zonas de Construcción Obligatoria" podrán establecer superficies menores de cesión a las indicadas en los artículos 2.2.5. y 6.2.1. de la presente Ordenanza.
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Mencionado en
+- [[oguc-titulo-2-cap-1]] — Planificación urbana y sus instrumentos: planes intercomunales, comunales y seccionales, límite urbano, imagen objetivo, participación, clases de equipamiento, usos de suelo y normas urbanísticas (arts. 2.1.1 a 2.1.43).
+<!-- generado:fin -->

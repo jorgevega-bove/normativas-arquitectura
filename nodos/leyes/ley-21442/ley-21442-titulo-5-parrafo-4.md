@@ -26,4 +26,13 @@ Uso y goce exclusivo de bienes comunes
 - [[ley-21442-30]] Artículo 30
 
 <!-- generado:inicio -->
+## Referenciado por
+
+### Contiene
+- [[ley-21442-28]] — Solo pueden asignarse en uso y goce exclusivo los bienes comunes que perdieron sus características originales, según reglamento o asamblea. Puede cobrarse aporte en dinero al fondo de reserva y la mantención corre por el titular.
+- [[ley-21442-29]] — El uso y goce exclusivo no autoriza construir, alterar ni cambiar el destino del bien común, salvo asamblea extraordinaria (n.º 3 del cuadro del art. 15) y permiso de la dirección de obras municipales.
+- [[ley-21442-30]] — La asignación de uso y goce exclusivo puede ser pura y simple o con modalidades y debe singularizar la unidad; si no consta en el reglamento, se inscribe en el registro de hipotecas y gravámenes del conservador.
+
+### Mencionado en
+- [[ley-21442-titulo-5]] — Bienes de la copropiedad: bienes de derecho exclusivo, bienes comunes, su uso y el uso y goce exclusivo de bienes comunes.
 <!-- generado:fin -->

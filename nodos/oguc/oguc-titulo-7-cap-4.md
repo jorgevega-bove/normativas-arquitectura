@@ -22,3 +22,14 @@ OTORGAMIENTO DE PERMISOS Y RECEPCIONES DE OBRAS POR LAS SECRETARÍAS REGIONALES 
 
 - [[oguc-7.4.1]]
 - [[oguc-7.4.2]]
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Contiene
+- [[oguc-7.4.1]] — La Seremi Minvu puede otorgar permisos y recepciones de zona de catástrofe si la DOM no responde en plazo, hace observaciones improcedentes o la obra está a más de 30 km de la DOM; pide informe a la DOM, que responde en 5 días hábiles.
+- [[oguc-7.4.2]] — La SEREMI que otorgue un permiso o recepción en zona de catástrofe debe enviar planos y antecedentes a la DOM en un plazo máximo de 30 días, con los derechos municipales.
+
+### Mencionado en
+- [[oguc-titulo-7]] — Normas aplicables en zonas decretadas afectadas por catástrofe: planes reguladores, permisos simplificados, recepciones, permisos otorgados por la SEREMI y proyectos de interés público.
+<!-- generado:fin -->

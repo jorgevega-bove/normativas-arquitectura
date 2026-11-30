@@ -52,3 +52,16 @@ PDF oficial: <https://www.minvu.gob.cl/wp-content/uploads/2019/07/1.1.2.3.1-DJ-d
 ## Fundamento
 
 [[oguc-1.6.11]], [[oguc-1.6.12]], [[oguc-1.6.13]], [[oguc-1.6.14]], [[oguc-1.6.7]], [[oguc-1.6.8]], [[lguc-144-bis]], [[lguc-144]], [[lguc-143]], [[oguc-5.2.6]], [[ddu-543]].
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Formulario usado por
+- [[tramite-declaracion-jurada-termino-obras]] — Trámite final de las obras ejecutadas con declaración jurada de inicio: el propietario y el arquitecto declaran que se ejecutaron conforme a ella; con el comprobante de archivo la obra puede habitarse y equivale a recepción definitiva para efectos de responsabilidades. No paga derechos. GENERADO, no es texto oficial.
+
+### Mencionado en
+- [[form-1-5.1]] — Formulario con que propietario y arquitecto piden a la DOM la recepción definitiva parcial o total de una obra menor de ampliación hasta 100 m² (art. 5.1.4 N° 1 A OGUC); lista informes, certificados de instalaciones y modificaciones menores. GENERADO, no es texto oficial.
+- [[form-1.1.2.1.1]] — Formulario obligatorio para habilitar por declaración jurada (sin permiso) las obras menores del párrafo final de la letra B del numeral 1 del art. 5.1.4 OGUC: obras del subsidio rural DS 10/2015 y ampliaciones de equipamiento (no salud ni educación) de hasta 100 personas con revisor independiente. No sirve para ampliar una vivienda común. GENERADO, no es texto oficial.
+- [[form-1.1.2.2.1]] — Formulario para modificar, antes de la DJ de término, una obra menor habilitada con la declaración jurada de inicio 1.1.2.1.1 (obras del subsidio rural DS 10 o ampliaciones de equipamiento hasta 100 personas con revisor independiente); repite las certificaciones de la DJ de inicio y pide los antecedentes del art. 5.1.17. GENERADO, no es texto oficial.
+- [[form-1.1.2.3.3]] — Formulario con que propietario y arquitecto declaran terminada una ampliación de vivienda social, progresiva, de hasta 520 UF o infraestructura sanitaria habilitada con la DJ de inicio 1.1.2.1.3; equivale a la recepción definitiva y no paga derechos. Es de término aunque el sitio MINVU lo rotule como modificación. GENERADO, no es texto oficial.
+<!-- generado:fin -->

@@ -25,4 +25,12 @@ De los Santuarios de la Naturaleza e Investigaciones Científicas
 - [[ley-17288-32]] Artículo 32
 
 <!-- generado:inicio -->
+## Referenciado por
+
+### Contiene
+- [[ley-17288-31]] — Santuarios de la naturaleza son sitios terrestres o marinos de interés científico o estatal, bajo custodia del Ministerio del Medio Ambiente, con informe previo del CMN. Construir, excavar o alterarlos requiere autorización; multa 50 a 500 UTM.
+- [[ley-17288-32]] — El Museo Nacional de Historia Natural reúne las colecciones de tipos de ciencias naturales; quienes recolecten material zoológico o botánico deben entregarle los holotipos.
+
+### Mencionado en
+- [[ley-17288]] — Ley de Monumentos Nacionales. Cubre monumentos históricos, públicos, arqueológicos y paleontológicos, conservación de caracteres ambientales (zonas típicas), santuarios de la naturaleza, registro y recursos; deroga el DL 651 de 1925.
 <!-- generado:fin -->

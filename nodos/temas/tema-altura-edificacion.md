@@ -73,3 +73,14 @@ No transcritas (materia según índice):
 - **Dependencia del plan regulador:** la altura máxima y si hay "sin límite de altura" dependen del PRC; confirmar en el CIP.
 - **D.S. 68:** modificó los arts. 2.6.4 a 2.6.9 y 2.6.19 (conjunto armónico); verificar el texto vigente de [[oguc-2.6.9]] antes de aplicar los incrementos.
 - **Cómputo distinto de pisos:** el piso de 3,50 m del [[oguc-2.1.23]] sirve para traducir pisos a metros en el IPT; el cómputo del [[oguc-4.3.5]] es solo para exigencias contra incendio.
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Mencionado en
+- [[tema-cierros-obras-exteriores]] — Cierros, piscinas, pérgolas, quinchos, elementos en azotea, cuerpos salientes, ochavos, antenas y publicidad: si requieren permiso y qué normas cumplen. GENERADO, no es texto oficial.
+- [[tema-conjunto-armonico-fusion]] — Entrada para el conjunto armónico (condiciones de dimensión y localización, aumentos de constructibilidad y altura, proyectos en varios predios) y el +30% de constructibilidad por fusión (art. 63 LGUC). GENERADO.
+- [[tema-constructibilidad-ocupacion-densidad]] — Entrada para coeficientes de constructibilidad y ocupación de suelo, densidad (hab/ha, 2,8 y 1,4 hab/vivienda), cómo se calcula la superficie edificada (100%/50%, subterráneos) y predios en dos zonas. GENERADO.
+- [[tema-habitabilidad]] — Entrada para habitabilidad (Cap. 4.1 OGUC): locales habitables, altura mínima 2,30 m, ventanas, ductos, acústica, distancias entre edificios de un proyecto, mansarda y exigencias por destino. GENERADO.
+- [[tema-rasantes]] — Entrada para rasantes (80°, 70°, 60° por región), su punto y nivel de aplicación, el volumen teórico y la opción de superarlas por sombra proyectada (arts. 2.6.11 a 2.6.14 OGUC). GENERADO, no es texto oficial.
+<!-- generado:fin -->

@@ -42,3 +42,10 @@ Planta esquemática de un pasaje vertical en fondo de saco que remata en un reto
   - los Lotes 8 y 9, frente al retorno circular, toman franjas que convergen en el centro del círculo, rotulado "Intersección de Eje calle o pasaje con Eje Vertical".
 
 Qué ilustra: numerales 4 y 5. La franja exterior de cada predio se traza con rectas desde la intersección de la línea oficial y el deslinde hasta el eje del espacio público, o hasta la intersección de ejes. En el fondo de saco circular, el "eje" es la recta vertical en el centro del retorno.
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Mencionado en
+- [[ddu-esp-13-09]] — Circular DDU-Específica N° 13/2009
+<!-- generado:fin -->

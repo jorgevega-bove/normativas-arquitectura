@@ -19,3 +19,12 @@ relaciones:
 ## Texto literal
 
 **Artículo 2.6.8.** Tratándose de fusión de terrenos, en los porcentajes de incremento de los coeficientes de constructibilidad señalados en los artículos 2.6.5., 2.6.6. y 2.6.7. se entiende incluido el 30% de aumento de dicho coeficiente que otorga el artículo 63 del D.F.L. Nº 458, de Vivienda y Urbanismo, de 1975.
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Mencionado en
+- [[oguc-titulo-2-cap-6]] — Agrupamiento de los edificios y su relación con el suelo: sistemas de agrupamiento, rasantes, distanciamientos, alturas, coeficientes, subdivisión, conjuntos armónicos y densidad (arts. 2.6.1 a 2.6.19).
+- [[tema-conjunto-armonico-fusion]] — Entrada para el conjunto armónico (condiciones de dimensión y localización, aumentos de constructibilidad y altura, proyectos en varios predios) y el +30% de constructibilidad por fusión (art. 63 LGUC). GENERADO.
+- [[tema-constructibilidad-ocupacion-densidad]] — Entrada para coeficientes de constructibilidad y ocupación de suelo, densidad (hab/ha, 2,8 y 1,4 hab/vivienda), cómo se calcula la superficie edificada (100%/50%, subterráneos) y predios en dos zonas. GENERADO.
+<!-- generado:fin -->

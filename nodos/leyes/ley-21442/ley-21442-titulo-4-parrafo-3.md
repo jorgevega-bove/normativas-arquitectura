@@ -24,4 +24,11 @@ De los quórum de constitución de las sesiones y de adopción de acuerdos por l
 - [[ley-21442-15]] Artículo 15
 
 <!-- generado:inicio -->
+## Referenciado por
+
+### Contiene
+- [[ley-21442-15]] — Cuadro de quórums de constitución y acuerdo de la asamblea (en imágenes), consulta por escrito, asamblea virtual, actas y libro de actas, voto proporcional de copropietarios hábiles y asistencia de notario en ciertas materias.
+
+### Mencionado en
+- [[ley-21442-titulo-4]] — Administración de las copropiedades: órganos, asamblea, quórum, citaciones, comité de administración, administrador y subadministraciones.
 <!-- generado:fin -->

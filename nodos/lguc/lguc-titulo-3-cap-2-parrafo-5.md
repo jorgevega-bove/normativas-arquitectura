@@ -35,4 +35,16 @@ PARRAFO 5º.- De las Inspecciones y Recepciones de Obras
 - [[lguc-145-bis]] Artículo 145 bis
 
 <!-- generado:inicio -->
+## Referenciado por
+
+### Contiene
+- [[lguc-142]] — La DOM fiscaliza las obras de edificación y urbanización y el destino de los edificios, con libre acceso de funcionarios y revisores independientes; Bomberos inspeccionan seguridad contra incendio en obra y tras la recepción e informan al DOM.
+- [[lguc-143]] — El constructor debe aplicar medidas de gestión y control de calidad (documento en obra y declaración jurada final); en edificios de uso público es obligatorio un ITO independiente inscrito. Exige Libro de Obras permanente en faena.
+- [[lguc-144]] — Terminada la obra, propietario y arquitecto piden la recepción definitiva (parcial o total) a la DOM, con informes del arquitecto, revisor e ITO y plan de emergencia desde 100 personas; plazos del art. 118.
+- [[lguc-144-bis]] — Terminadas las obras hechas con declaración jurada de inicio, se presenta declaración jurada de término firmada por el arquitecto; su archivo, sin derechos municipales, equivale a recepción definitiva.
+- [[lguc-145]] — Prohíbe habitar u ocupar una obra antes de su recepción definitiva o archivo de la declaración jurada de término; el cambio de destino de viviendas requiere autorización; la infracción puede acarrear desalojo.
+- [[lguc-145-bis]] — Para obras del Estado exentas de permiso (art. 116), antes de su recepción el servicio debe informar a la DOM cómo cumplió el art. 70 y las mitigaciones directas.
+
+### Mencionado en
+- [[lguc-titulo-3-cap-2]] — Ejecución de obras de urbanización, edificación e instalaciones: permisos, autorizaciones especiales, derechos y garantías, urbanizador, recepciones, paralización, demoliciones y seguridad de edificios.
 <!-- generado:fin -->

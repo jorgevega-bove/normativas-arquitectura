@@ -27,4 +27,10 @@ Artículo 8.- La exigencia de estacionamientos para nuevos condominios de vivien
 En cualquiera de estos casos, los proyectos deberán contemplar la cantidad de estacionamientos para automóviles requerida conforme al plan regulador respectivo, la que podrá rebajarse hasta en 50% según lo defina el arquitecto autor del proyecto.
 
 <!-- generado:inicio -->
+## Referenciado por
+
+### Mencionado en
+- [[ley-21442-transitorios]] — Disposiciones transitorias (artículos 1° a 11): reglamento de condominios antiguos, administradores en ejercicio, programas de viviendas sociales, plan de emergencia, seguros, plazos de reglamentos, estacionamientos y registro.
+- [[tema-copropiedad]] — Entrada para acoger un edificio o conjunto a copropiedad (Ley 21.442, D.S. 7/2025): certificado DOM, planos, exigencias urbanas, estacionamientos, cambio de destino y densificación predial. GENERADO.
+- [[tema-estacionamientos]] — Entrada para estacionamientos: dotación del plan regulador, rebajas, otro predio, medidas 2,5 x 5 m, cuota para discapacidad, bicicletas, accesos y rampas, edificios de estacionamiento. GENERADO.
 <!-- generado:fin -->

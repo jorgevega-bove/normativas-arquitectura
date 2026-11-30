@@ -27,4 +27,8 @@ c) Programa de contaminación atmosférica dentro del Sistema Nacional de Certif
 d) Programa de difusión de las medidas estructurales y de gestión de episodios críticos contenidos en este Plan de Descontaminación.
 
 <!-- generado:inicio -->
+## Referenciado por
+
+### Mencionado en
+- [[ppda-concepcion-cap-8]] — Programa de difusión y educación (artículos 85 a 87): educación ambiental, calidad del aire, certificación ambiental escolar y educación no formal.
 <!-- generado:fin -->

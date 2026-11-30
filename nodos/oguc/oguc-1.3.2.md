@@ -59,3 +59,18 @@ relaciones:
 13. El incumplimiento por parte del propietario de presentar a la Dirección de Obras Municipales el expediente a que se refiere el número 1 del artículo 5.1.2. de esta Ordenanza, a excepción de las obras con destino vivienda.
 
 Las multas se aplicarán a quienes resulten responsables de la infracción, de acuerdo a la sentencia dictada al efecto por el Juez de Policía Local correspondiente.
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Citado por
+- [[oguc-5.1.26]] — El informe favorable del revisor de cálculo debe entregarse con la solicitud de permiso, o hasta su otorgamiento si ya se acreditó la contratación; su falta se sanciona con paralización de la obra.
+
+### Es fundamento de
+- [[tramite-declaracion-jurada-inicio-obras]] — Procedimiento obligatorio, en vez del permiso, para las obras que la OGUC enumera (alteraciones, reparaciones, reconstrucciones y demoliciones fuera de áreas patrimoniales, ampliaciones de vivienda social, ciertas obras nuevas y obras menores, piscinas a ≤1,5 m del deslinde, edificaciones complementarias al área verde, edificación, ampliación, reconstrucción y reposición de viviendas en zonas de catástrofe): formulario, antecedentes, 0,75 % de derechos, archivo sin revisión previa y vigencia de 3 años. GENERADO, no es texto oficial.
+
+### Mencionado en
+- [[oguc-titulo-1-cap-3]] — Sanciones por infracción a la OGUC (arts. 1.3.1 y 1.3.2).
+- [[tema-ley-del-mono-regularizaciones]] — Entrada para regularizar construcciones: Ley 20.898 (viviendas, microempresas y equipamiento social, plazo 31-12-2027), obras anteriores a 1959, recargo del art. 133 LGUC y leyes vencidas. GENERADO.
+- [[tema-revisores]] — Cuándo es obligatorio el revisor independiente o el de cálculo, qué revisan, efecto en plazos y derechos (-30%), responsabilidad e inspector técnico de obra. GENERADO, no es texto oficial.
+<!-- generado:fin -->

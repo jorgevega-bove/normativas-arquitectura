@@ -21,4 +21,8 @@ relaciones:
 **Artículo 37º.-** Previa autorización de la secretaría regional ministerial de vivienda y urbanismo correspondiente, un grupo de municipalidades afectas a relaciones intercomunales podrán elaborar directamente un anteproyecto de Plan Regulador Intercomunal, el que deberá ser diseñado de acuerdo al procedimiento establecido en el artículo precedente y enviado a dicha secretaría para que verifique, dentro del plazo de sesenta días, si el instrumento propuesto se ajusta a esta ley y su ordenanza. Si el informe es favorable, la secretaría deberá remitirlo al gobierno regional para iniciar su trámite de aprobación en conformidad a las disposiciones de su ley orgánica constitucional.
 
 <!-- generado:inicio -->
+## Referenciado por
+
+### Mencionado en
+- [[lguc-titulo-2-cap-2-parrafo-3]] — Planificación urbana intercomunal: artículos 34 a 40 (incluido el 37 bis).
 <!-- generado:fin -->

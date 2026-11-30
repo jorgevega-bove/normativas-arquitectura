@@ -98,3 +98,30 @@ DDU leídas del PDF: [[ddu-166]], [[ddu-112]]. Solo materia según índice: las 
 - **Anteproyectos de ampliación, alteración y reconstrucción:** existen formularios (2-1.2 a 2-1.4), pero el art. 5.1.5 está redactado para "obras de edificación" sin distinguir; los antecedentes extra de esos formularios no tienen base expresa.
 - **Normas que se congelan:** DDU 112 vs texto legal vigente (ver Casos especiales).
 - **Rebaja por revisor independiente:** según su lectura, los formularios 2-1.x no aplican la rebaja del 30 % en la consignación.
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Precedido por
+- [[tramite-certificado-informaciones-previas]] — Cómo pedir a la DOM el certificado con las normas urbanísticas que rigen un predio: quién puede pedirlo (cualquier interesado), formulario 5.1 con croquis, plazo de 7 días (15 sin catastro), contenido, vigencia mientras no cambien las normas, y reclamo ante la SEREMI si no se ajusta a derecho. Sirve también como certificado de número y de afectación a utilidad pública. GENERADO, no es texto oficial.
+
+### Mencionado en
+- [[doc-cuadro-superficies]] — Cuadro con superficies parciales del proyecto y la carga de ocupación según destinos; base para normas urbanísticas, derechos y plazos. GENERADO, no es texto oficial.
+- [[doc-planos-arquitectura]] — Planos numerados de ubicación, emplazamiento, plantas, cortes y elevaciones, cubiertas y cierro, a escala 1:50 (o 1:100 si la planta mide más de 50 m). GENERADO, no es texto oficial.
+- [[doc-resolucion-anteproyecto]] — Resolución de la DOM que aprueba un anteproyecto; su fotocopia se acompaña al permiso para que este se rija por las normas con que se aprobó. GENERADO, no es texto oficial.
+- [[form-2-1.1]] — Formulario con que el propietario (o promitente comprador) y el arquitecto piden a la DOM aprobar un anteproyecto de obra nueva. GENERADO, no es texto oficial.
+- [[form-2-1.2]] — Formulario con que el propietario (o promitente comprador) y el arquitecto piden a la DOM aprobar el anteproyecto de una ampliación mayor a 100 m²; compara superficies y normas del permiso anterior con la ampliación y estima la consignación de derechos. GENERADO, no es texto oficial.
+- [[form-2-1.3]] — Formulario con que el propietario (o promitente comprador) y el arquitecto piden a la DOM aprobar el anteproyecto de una alteración (supresión o adición en estructura o fachada, restauración, remodelación, rehabilitación). GENERADO, no es texto oficial.
+- [[form-2-1.4]] — Formulario con que el propietario (o promitente comprador) y el arquitecto piden a la DOM aprobar el anteproyecto de reconstrucción total o parcial de una edificación. GENERADO, no es texto oficial.
+- [[form-5.10]] — Ficha interna que la DOM agrega a cada expediente de permiso o aprobación para registrar las fechas de cada hito (ingreso, acta de observaciones, respuesta, pago de derechos, otorgamiento y entrega). La llena la DOM. GENERADO, no es texto oficial.
+- [[form-5.12]] — Formato del acta con que el Director de Obras comunica en un solo acto todas las observaciones a una solicitud de permiso o aprobación, indicando la norma no cumplida. La emite la DOM. GENERADO, no es texto oficial.
+- [[tema-altura-edificacion]] — Entrada para la altura máxima: cómo se expresa y mide (metros, 3,50 m por piso), mansardas, elementos sobre la azotea, aumentos por conjunto armónico, límites por material y altura sin plan regulador. GENERADO.
+- [[tema-conjunto-armonico-fusion]] — Entrada para el conjunto armónico (condiciones de dimensión y localización, aumentos de constructibilidad y altura, proyectos en varios predios) y el +30% de constructibilidad por fusión (art. 63 LGUC). GENERADO.
+- [[tema-constructibilidad-ocupacion-densidad]] — Entrada para coeficientes de constructibilidad y ocupación de suelo, densidad (hab/ha, 2,8 y 1,4 hab/vivienda), cómo se calcula la superficie edificada (100%/50%, subterráneos) y predios en dos zonas. GENERADO.
+- [[tema-permisos-recepcion]] — Qué requiere permiso, tipos de permiso, CIP, anteproyecto, acta de observaciones, derechos, modificación de proyecto (5.1.17, 5.1.18, D.S. 68), caducidad y recepción definitiva. GENERADO, no es texto oficial.
+- [[tema-plazos-silencio-administrativo]] — Plazos de la DOM (25 días hábiles, art. 118 LGUC), silencio negativo, acta de observaciones, vigencias, reclamo ante la SEREMI y cómputo de días. GENERADO, no es texto oficial.
+- [[tema-rasantes]] — Entrada para rasantes (80°, 70°, 60° por región), su punto y nivel de aplicación, el volumen teórico y la opción de superarlas por sombra proyectada (arts. 2.6.11 a 2.6.14 OGUC). GENERADO, no es texto oficial.
+- [[tramite-permiso-alteracion-reparacion-reconstruccion]] — Permiso del art. 5.1.4 N° 3 OGUC para alterar (incluye restauración, rehabilitación y remodelación), reparar o reconstruir un edificio existente: antecedentes de las partes que cambian, derechos del 1 %, y regla clave desde el 25-04-2026: fuera de inmuebles o áreas de protección patrimonial estas obras deben ir por declaración jurada, no por permiso. GENERADO, no es texto oficial.
+- [[tramite-permiso-ampliacion-mayor-100-m2]] — Ampliar una edificación con recepción definitiva en más de 100 m² requiere permiso de edificación con los mismos antecedentes, plazos y derechos (1,5 %) que una obra nueva (art. 5.1.6 OGUC), sobre la parte ampliada. GENERADO, no es texto oficial.
+- [[tramite-permiso-edificacion-obra-nueva]] — Cómo obtener de la DOM el permiso para construir un edificio nuevo: documentos (art. 5.1.6 OGUC), plazos (art. 118 LGUC), derechos (1,5 % del presupuesto), revisor independiente, anteproyecto opcional y casos en que se usa declaración jurada en vez de permiso. GENERADO, no es texto oficial.
+<!-- generado:fin -->

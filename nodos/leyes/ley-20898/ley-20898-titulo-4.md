@@ -29,4 +29,16 @@ Disposiciones Generales
 - [[ley-20898-17]] Artículo 17
 
 <!-- generado:inicio -->
+## Referenciado por
+
+### Contiene
+- [[ley-20898-12]] — Los directores de obras municipales responden según el art. 22 LGUC por verificar las condiciones de emplazamiento, la documentación exigida y los plazos de pronunciamiento.
+- [[ley-20898-13]] — Los profesionales que certifican habitabilidad, seguridad, estabilidad e instalaciones responden por la veracidad de sus informes conforme a las responsabilidades de la LGUC.
+- [[ley-20898-14]] — Si la edificación a regularizar pertenece a una copropiedad, debe adjuntarse el acuerdo de la asamblea de copropietarios conforme a la ley 21.442.
+- [[ley-20898-15]] — Faculta al Minvu para otorgar subsidios para gastos y obras de regularización de viviendas, a personas, organizaciones comunitarias sin fines de lucro y comunidades de copropietarios.
+- [[ley-20898-16]] — El Minvu, por la División de Desarrollo Urbano, capacita e instruye la aplicación de la ley mediante circulares públicas.
+- [[ley-20898-17]] — Los plazos de vigencia de la ley son para que los propietarios ingresen las solicitudes de regularización a la DOM; la tramitación puede terminar después.
+
+### Mencionado en
+- [[ley-20898]] — Ley del Mono: regularización simplificada de viviendas de autoconstrucción, edificaciones de microempresa inofensiva o equipamiento social y viviendas con subsidio del terremoto de 2010; incluye disposiciones generales.
 <!-- generado:fin -->

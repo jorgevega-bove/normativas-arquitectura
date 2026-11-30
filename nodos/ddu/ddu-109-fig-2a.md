@@ -33,3 +33,10 @@ Corte transversal de un espacio público (calle) y de las edificaciones de ambos
 Desde el punto del eje a nivel del terreno nacen dos rasantes discontinuas, una hacia cada frente, con ángulo "X°" respecto de la horizontal. A la izquierda hay un edificio alto con salientes; a la derecha, una edificación baja con cubierta inclinada sobre el "n.n.t".
 
 Qué ilustra: numeral 2. En el espacio público las rasantes se levantan en el punto medio entre líneas oficiales (X/2 desde cada una).
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Mencionado en
+- [[ddu-109]] — Instruye aplicar rasantes (art. 2.6.3 OGUC) desde el suelo natural en deslindes y al medio del espacio público; con edificación continua sobre el máximo, desde su altura; no aplican si el ancho supera 100 m.
+<!-- generado:fin -->

@@ -62,3 +62,16 @@ PDF oficial: <https://www.minvu.gob.cl/wp-content/uploads/2019/07/2.1.2.1.4-DJ-d
 ## Fundamento
 
 [[lguc-119-bis]], [[lguc-130]], [[oguc-1.2.2]], [[oguc-1.6.3]], [[oguc-1.6.4]], [[oguc-1.6.5]], [[oguc-1.6.6]], [[oguc-1.6.7]], [[oguc-5.1.4]], [[def-oguc-reconstruccion-de-una-edificacion]], [[ddu-543]].
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Formulario usado por
+- [[tramite-declaracion-jurada-inicio-obras]] — Procedimiento obligatorio, en vez del permiso, para las obras que la OGUC enumera (alteraciones, reparaciones, reconstrucciones y demoliciones fuera de áreas patrimoniales, ampliaciones de vivienda social, ciertas obras nuevas y obras menores, piscinas a ≤1,5 m del deslinde, edificaciones complementarias al área verde, edificación, ampliación, reconstrucción y reposición de viviendas en zonas de catástrofe): formulario, antecedentes, 0,75 % de derechos, archivo sin revisión previa y vigencia de 3 años. GENERADO, no es texto oficial.
+- [[tramite-permiso-alteracion-reparacion-reconstruccion]] — Permiso del art. 5.1.4 N° 3 OGUC para alterar (incluye restauración, rehabilitación y remodelación), reparar o reconstruir un edificio existente: antecedentes de las partes que cambian, derechos del 1 %, y regla clave desde el 25-04-2026: fuera de inmuebles o áreas de protección patrimonial estas obras deben ir por declaración jurada, no por permiso. GENERADO, no es texto oficial.
+
+### Mencionado en
+- [[form-2.1.2.1.3]] — Formulario obligatorio para habilitar por declaración jurada (sin permiso) la alteración de un edificio que no esté en área de protección patrimonial ni sea inmueble protegido (art. 5.1.4 n.º 3 OGUC, D.S. 10 de 2025); derechos 0,75 %. GENERADO, no es texto oficial.
+- [[form-2.1.2.2.4]] — Formulario para modificar, por nueva declaración jurada, una reconstrucción habilitada por DJ de inicio archivada y aún sin DJ de término (art. 1.6.8 OGUC); compara lo archivado con lo modificado y pide los antecedentes del art. 5.1.17. GENERADO, no es texto oficial.
+- [[form-2.1.2.3.4]] — Formulario con que el propietario y el arquitecto declaran terminada una reconstrucción habilitada por DJ de inicio; su archivo, sin derechos, equivale a la recepción definitiva. Pide los antecedentes del art. 5.2.6 y la nómina de profesionales. GENERADO, no es texto oficial.
+<!-- generado:fin -->

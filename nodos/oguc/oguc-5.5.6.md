@@ -19,3 +19,10 @@ relaciones:
 ## Texto literal
 
 **Artículo 5.5.6.** El hecho comprobado de emplearse materiales o elementos industriales de construcción que no cumplan con las estipulaciones de esta Ordenanza, quedará sujeto a multa, sin perjuicio que se ordene la paralización o la demolición de las obras en ejecución por el Juez competente.
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Mencionado en
+- [[oguc-titulo-5-cap-5]] — Capítulo sobre materiales de construcción (arts. 5.5.1 a 5.5.7).
+<!-- generado:fin -->

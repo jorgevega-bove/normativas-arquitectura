@@ -34,3 +34,17 @@ Se considerará un coeficiente de 1,4 habitantes por vivienda para aquellos proy
 En los planes reguladores comunales que establezcan la norma urbanística de densidad en vivienda por hectárea, corresponderá multiplicar el respectivo valor de densidad por 4 constituyendo el resultado de dicha operación, para todos los efectos a que hubiere lugar, la norma urbanística sobre la cual deben aplicarse los coeficientes de densidad señalados en los incisos precedentes, según corresponda.
 
 *[Modificado por D.S. 68 – D.O. 02.10.2026, cambia el coeficiente 4 por 2,8 en el inciso primero y agrega incisos tercero y cuarto.]*
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Citado por
+- [[oguc-2.4.1]] — Todo edificio debe tener la dotación de estacionamientos que fije el IPT; excepciones en zonas patrimoniales; se puede rebajar a la mitad en ciertos proyectos; ampliaciones solo por la superficie ampliada; regula instalaciones de residuos (REP).
+- [[oguc-2.6.5]] — Los Conjuntos Armónicos por dimensión pueden exceder la constructibilidad del plan regulador hasta 50% (terreno o manzana) o 30% (fusión predial); hasta 75% si son viviendas de hasta 90 m2 en los casos del art. 2.1.22.
+- [[oguc-2.6.7]] — Conjuntos Armónicos por localización y ampliación (monumentos o inmuebles de conservación histórica) pueden aumentar la constructibilidad hasta 50%, y hasta 75% si son viviendas de hasta 90 m2 en situaciones del art. 2.1.22.
+
+### Mencionado en
+- [[oguc-titulo-2-cap-1]] — Planificación urbana y sus instrumentos: planes intercomunales, comunales y seccionales, límite urbano, imagen objetivo, participación, clases de equipamiento, usos de suelo y normas urbanísticas (arts. 2.1.1 a 2.1.43).
+- [[tema-constructibilidad-ocupacion-densidad]] — Entrada para coeficientes de constructibilidad y ocupación de suelo, densidad (hab/ha, 2,8 y 1,4 hab/vivienda), cómo se calcula la superficie edificada (100%/50%, subterráneos) y predios en dos zonas. GENERADO.
+- [[tema-estacionamientos]] — Entrada para estacionamientos: dotación del plan regulador, rebajas, otro predio, medidas 2,5 x 5 m, cuota para discapacidad, bicicletas, accesos y rampas, edificios de estacionamiento. GENERADO.
+<!-- generado:fin -->

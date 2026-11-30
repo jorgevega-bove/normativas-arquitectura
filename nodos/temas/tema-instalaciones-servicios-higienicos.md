@@ -94,3 +94,13 @@ No transcritas (materia según índice):
 - **Reglamentos externos:** RIDAA (D.S. 50 MOP), normas SEC, reglamento de telecomunicaciones y NCh de ascensores no están en el grafo; los artículos solo remiten a ellos.
 - **Aguas grises:** la obligatoriedad del [[oguc-4.1.17]] depende de región, destino y carga de ocupación, y entró en vigencia según [[oguc-anexo-ds-10-2020]].
 - **Normas por destino** fijan la dotación de baños; para destinos no listados (oficinas, comercio general) la dotación la fija la normativa sanitaria, fuera del grafo.
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Mencionado en
+- [[tema-accesibilidad-universal]] — Entrada para accesibilidad universal: art. 4.1.7 OGUC (ruta accesible, rampas, puertas, ascensores, baño accesible), espacio público (2.2.8), Ley 20.422 y plazos para edificios existentes. GENERADO.
+- [[tema-eficiencia-energetica]] — Entrada para acondicionamiento térmico (art. 4.1.10 OGUC, texto D.S. 15 vigente desde 28.11.2025): transmitancia por zona, condensación, infiltración; permiso, recepción y PPDA. GENERADO.
+- [[tema-habitabilidad]] — Entrada para habitabilidad (Cap. 4.1 OGUC): locales habitables, altura mínima 2,30 m, ventanas, ductos, acústica, distancias entre edificios de un proyecto, mansarda y exigencias por destino. GENERADO.
+- [[tema-seguridad-incendio]] — Entrada para seguridad contra incendio (Cap. 4.3 OGUC): tipos a–d y resistencia F, muros cortafuego, zona vertical de seguridad, detección, alumbrado, redes, compartimentación y Bomberos. GENERADO.
+<!-- generado:fin -->

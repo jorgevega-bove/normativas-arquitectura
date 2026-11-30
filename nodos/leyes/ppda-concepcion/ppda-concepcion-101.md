@@ -19,4 +19,8 @@ relaciones:
 **Artículo 101:** El presente decreto entrará en vigencia el día de su publicación en el Diario Oficial.
 
 <!-- generado:inicio -->
+## Referenciado por
+
+### Mencionado en
+- [[ppda-concepcion-cap-11]] — Capítulo de vigencia y otras disposiciones del Plan (artículos 101 a 103).
 <!-- generado:fin -->

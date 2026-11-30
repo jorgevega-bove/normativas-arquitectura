@@ -69,3 +69,10 @@ relaciones:
 | MATERIA | kg/m3 |
 | --- | --- |
 | Nieve suelta ............................................................................................ | 125 |
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Mencionado en
+- [[oguc-titulo-5-cap-4]] — Capítulo sobre solicitaciones de las construcciones: cargas y acciones que deben resistir (arts. 5.4.1 a 5.4.7).
+<!-- generado:fin -->

@@ -35,3 +35,17 @@ Previa autorización de la Secretaría Regional Ministerial de Vivienda y Urbani
 4. Pavimentación: Deberán cumplir con las disposiciones establecidas en el artículo 3.2.5. de la presente Ordenanza.
 
 5. Electricidad: conexión a red pública, si la hubiere, o a generador, acorde con los requerimientos del proyecto. Todas las redes de electrificación, de alumbrado público y sus respectivas obras complementarias se ejecutarán en conformidad a las normas y especificaciones sobre diseño y construcción, de acuerdo a las normas técnicas vigentes.
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Citado por
+- [[oguc-2.1.19]] — Predios rústicos: subdivisión libre en lotes de 0,5 ha o más (DL 3.516, con certificado SAG); lotes menores y construcciones del art. 55 LGUC requieren informe Seremi Minvu y autorización Agricultura; vivienda hasta 1.000 UF (presupuesto +30%).
+- [[oguc-2.2.10]] — Grados mínimos de urbanización exigidos para subdividir o urbanizar en área rural (art. 55 LGUC): agua potable, alcantarillado, aguas lluvias, pavimentación y electricidad; casos especiales de viviendas hasta 1.000 UF.
+- [[oguc-3.1.7]] — Subdivisión y urbanización fuera del límite urbano: trámite ante la Seremi de Agricultura (45 días, informe SAG) y la Seremi Minvu (30 días), luego la DOM. Exige IMIV si genera crecimiento urbano y conexión con una vía pública (2.2.4 Bis A).
+- [[oguc-6.2.8]] — Conjuntos de viviendas económicas en área rural (art. 55 LGUC) requieren infraestructura y servicios mínimos informados por la SEREMI, y se tramitan como loteo con construcción simultánea.
+- [[oguc-7.2.3]] — Permisos simplificados en zonas de catástrofe para reconstruir viviendas o edificaciones dañadas, edificar nuevas dentro de un plan y reponer (aumento máx. 20%); solo normas urbanísticas básicas; declaración jurada de inicio si no hay restricciones.
+
+### Mencionado en
+- [[oguc-titulo-6-cap-3]] — Ejecución de las obras de urbanización de viviendas económicas (arts. 6.3.1 a 6.3.4).
+<!-- generado:fin -->

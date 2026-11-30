@@ -22,3 +22,14 @@ CLASIFICACIÓN DE LAS CONSTRUCCIONES
 
 - [[oguc-5.3.1]]
 - [[oguc-5.3.2]]
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Contiene
+- [[oguc-5.3.1]] — Define las nueve clases de construcción A a I según material y estructura soportante (acero, hormigón, albañilería, madera, adobe, prefabricados) y tipo de entrepiso.
+- [[oguc-5.3.2]] — Restricciones por clase: C hasta 4 pisos y 5 m; D, G, H, I hasta 2 pisos y 2,60 m; F un piso y 3,5 m; E y H madera cumplen art. 5.6.8; uniones entre clases con resguardos sísmicos y térmicos.
+
+### Mencionado en
+- [[oguc-titulo-5]] — Título 5 de la OGUC sobre construcción: permisos y trámites, inspecciones y recepciones, clasificación, solicitaciones, materiales, elementos no calculados, fundaciones, faenas e instalaciones domiciliarias.
+<!-- generado:fin -->

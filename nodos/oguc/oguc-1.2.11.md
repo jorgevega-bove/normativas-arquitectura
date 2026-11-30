@@ -18,3 +18,10 @@ relaciones:
 ## Texto literal
 
 **Artículo 1.2.11.** Las personas jurídicas constituidas como empresas proyectistas o como empresas constructoras, serán solidariamente responsables con el profesional competente que actúe por ellas como proyectista o constructor, respecto de los daños y perjuicios que ocasionaren.
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Mencionado en
+- [[oguc-titulo-1-cap-2]] — Responsabilidades de los distintos actores de la construcción (arts. 1.2.1 a 1.2.17): propietario, arquitecto, constructor, revisores, DOM y otros profesionales.
+<!-- generado:fin -->

@@ -34,4 +34,15 @@ De la Planificación Urbana en particular
 - [[lguc-titulo-2-cap-2-parrafo-4]] Párrafo 4º. De la Planificación Urbana Comunal
 
 <!-- generado:inicio -->
+## Referenciado por
+
+### Contiene
+- [[lguc-titulo-2-cap-2-parrafo-1]] — Planificación urbana nacional (artículo 29).
+- [[lguc-titulo-2-cap-2-parrafo-2]] — Párrafo sin título propio, artículos 30 a 33 de la LGUC, dentro de la planificación urbana en particular.
+- [[lguc-titulo-2-cap-2-parrafo-3]] — Planificación urbana intercomunal: artículos 34 a 40 (incluido el 37 bis).
+- [[lguc-titulo-2-cap-2-parrafo-4]] — Planificación urbana comunal: artículos 41 a 51, incluidos 43 bis y 43 ter.
+- [[lguc-titulo-2-cap-2-parrafo-preliminar]] — Ámbitos de competencia y medidas de transparencia en la planificación urbana: artículos 28 a 28 undecies.
+
+### Mencionado en
+- [[lguc-titulo-2]] — Planificación urbana en la LGUC: definiciones, planificación en particular, límites urbanos, uso del suelo, subdivisión y urbanización, renovación urbana, expropiaciones, regeneración de barrios y habilitación normativa de terrenos.
 <!-- generado:fin -->

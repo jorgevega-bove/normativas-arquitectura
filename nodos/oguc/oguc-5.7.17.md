@@ -19,3 +19,10 @@ relaciones:
 ## Texto literal
 
 **Artículo 5.7.17.** El relleno de las excavaciones practicadas fuera de la línea de edificación después de terminados los cimientos se efectuará con material adecuado para tal efecto, indicado por el profesional competente en el respectivo Libro de Obras.
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Mencionado en
+- [[oguc-titulo-5-cap-7]] — Capítulo sobre fundaciones (arts. 5.7.1 a 5.7.22).
+<!-- generado:fin -->

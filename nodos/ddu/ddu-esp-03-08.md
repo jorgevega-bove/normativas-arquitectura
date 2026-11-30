@@ -182,3 +182,11 @@ En mérito de las consideraciones expuestas procede aclarar el dictamen N° 1834
 - (No oficial) Las páginas 3 a 6 son los dictámenes de Contraloría adjuntos ("Incl."): pág. 3–4, fotocopia de un libro de dictámenes (págs. 531–532) con el Dictamen N° 1.834 de 1996 y el comienzo del N° 10.460 de 1996, que no se relaciona con la materia; pág. 5–6, impresión web del Dictamen N° 4.587 de 2007. Las relaciones `cita` con LGUC 54, 66, 107 y OGUC 2.6.4, 2.6.6 y 2.6.7 provienen de esos dictámenes, no del cuerpo de la circular.
 - (No oficial) Al margen del Dictamen N° 1.834 (pág. 3) hay una anotación manuscrita con llave, casi ilegible.
 - (No oficial) El timbre junto a la firma de la pág. 2 está casi borrado; no se completó por inferencia.
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Mencionado en
+- [[tema-conjunto-armonico-fusion]] — Entrada para el conjunto armónico (condiciones de dimensión y localización, aumentos de constructibilidad y altura, proyectos en varios predios) y el +30% de constructibilidad por fusión (art. 63 LGUC). GENERADO.
+- [[tema-constructibilidad-ocupacion-densidad]] — Entrada para coeficientes de constructibilidad y ocupación de suelo, densidad (hab/ha, 2,8 y 1,4 hab/vivienda), cómo se calcula la superficie edificada (100%/50%, subterráneos) y predios en dos zonas. GENERADO.
+<!-- generado:fin -->

@@ -60,3 +60,15 @@ PDF oficial: <https://www.minvu.gob.cl/wp-content/uploads/2019/07/1.1.2.2.1-DJ-d
 ## Fundamento
 
 [[oguc-1.6.8]], [[oguc-1.6.9]], [[oguc-1.6.4]], [[oguc-1.6.10]], [[oguc-5.1.4]], [[oguc-5.1.6]], [[oguc-5.1.17]], [[oguc-5.1.18]], [[oguc-5.1.20]], [[lguc-119-bis]], [[lguc-130]], [[def-oguc-modificacion-de-proyecto]], [[ddu-543]].
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Formulario usado por
+- [[tramite-modificacion-proyecto]] — Cómo aprobar cambios a un proyecto con permiso vigente antes de la recepción definitiva (art. 5.1.17 OGUC), o a una obra con DJ de inicio archivada (art. 1.6.8): antecedentes, derechos de 0,75 % proporcional más 1,5 % por superficie nueva, regla del 5 % si cambió la norma (art. 5.1.18) y variaciones menores que se aprueban junto con la recepción (art. 5.2.8). GENERADO, no es texto oficial.
+
+### Mencionado en
+- [[form-1.1.2.1.1]] — Formulario obligatorio para habilitar por declaración jurada (sin permiso) las obras menores del párrafo final de la letra B del numeral 1 del art. 5.1.4 OGUC: obras del subsidio rural DS 10/2015 y ampliaciones de equipamiento (no salud ni educación) de hasta 100 personas con revisor independiente. No sirve para ampliar una vivienda común. GENERADO, no es texto oficial.
+- [[form-1.1.2.2.3]] — Formulario para modificar, antes de la DJ de término, una ampliación de vivienda social, progresiva, de hasta 520 UF o infraestructura sanitaria habilitada con la DJ de inicio 1.1.2.1.3; antecedentes del art. 5.1.17 y derechos 0,75 % con rebaja del 50 % del art. 166 LGUC. GENERADO, no es texto oficial.
+- [[form-1.1.2.3.1]] — Formulario con que propietario y arquitecto declaran terminada una obra menor de ampliación habilitada con la DJ de inicio 1.1.2.1.1; su archivo no paga derechos y equivale a la recepción definitiva. Es de término aunque el sitio MINVU lo rotule como modificación. GENERADO, no es texto oficial.
+<!-- generado:fin -->

@@ -30,3 +30,15 @@ Las instituciones bancarias o aseguradoras que hayan emitido el respectivo docum
 Si las mitigaciones directas que estuvieren caucionadas en la respectiva garantía no se ejecutasen dentro de los plazos antes indicados, la Municipalidad deberá dar inicio a la ejecución de las medidas en un plazo máximo de 1 año contado desde el pago de los valores caucionados, directamente o a través de otros órganos de la Administración del Estado, en este último caso, previa suscripción del respectivo convenio.
 
 Lo dispuesto en este artículo será, también, aplicable a los casos que se haya aprobado por la Municipalidad respectiva materializar los Aportes al Espacio Público a través de estudios, proyectos, obras y medidas, a que se refiere el artículo 179 de la Ley General de Urbanismo y Construcciones.
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Citado por
+- [[oguc-1.5.3]] — La DOM no cursa la recepción definitiva de proyectos con IMIV si no se acredita la ejecución de las medidas o su garantía; aplica por etapas y a aportes al espacio público. El certificado consigna las medidas garantizadas.
+- [[oguc-3.3.1]] — Garantía de obras de urbanización pendientes: la DOM fija plazo de ejecución y exige garantía por el monto total; se puede reemplazar o ampliar plazo por fuerza mayor. No procede urbanización garantizada para urbanizaciones voluntarias (2.2.4 Bis).
+
+### Mencionado en
+- [[oguc-titulo-1-cap-5]] — Mitigaciones directas y vigencia de los Informes de Mitigación de Impacto Vial exigidos a proyectos de urbanización y edificación (arts. 1.5.1 a 1.5.4).
+- [[tema-aportes-espacio-publico-imiv]] — Aporte al espacio público por densificación (densidad × 11 / 2.000, tope 44%, pago antes de la recepción), IMIV y planes de inversiones (Ley 20.958). GENERADO, no es texto oficial.
+<!-- generado:fin -->

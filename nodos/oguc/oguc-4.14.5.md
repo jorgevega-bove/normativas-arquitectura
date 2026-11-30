@@ -18,3 +18,10 @@ relaciones:
 ## Texto literal
 
 **Artículo 4.14.5.** Para la localización de estos establecimientos en el área rural, se estará a lo previsto en el artículo 55 de la Ley General de Urbanismo y Construcciones.
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Mencionado en
+- [[oguc-titulo-4-cap-14]] — Establecimientos industriales o de bodegaje (arts. 4.14.1 a 4.14.16).
+<!-- generado:fin -->

@@ -27,3 +27,14 @@ Un banco o aseguradora, a favor de la municipalidad; pagan con el solo certifica
 ## Fundamento
 
 [[lguc-129]], [[lguc-136]], [[lguc-140]], [[oguc-3.3.1]], [[oguc-2.2.4-bis]].
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Requerido por
+- [[tramite-garantia-obras-urbanizacion]] — Cómo garantizar ante la DOM las obras de urbanización pendientes de un loteo, división afecta o predio afecto en copropiedad (boleta bancaria, póliza o valores hipotecarios por el monto total) para vender lotes antes de terminarlas: la DOM fija plazo, emite certificado de urbanización garantizada y, en loteos con construcción simultánea, puede recibir las viviendas si pueden habilitarse independientemente; no procede en urbanizaciones voluntarias (D.S. 5/2025). GENERADO, no es texto oficial.
+- [[tramite-urbanizacion-voluntaria]] — Cómo ejecutar obras de urbanización por iniciativa propia sin dividir el suelo (D.S. 5/2025): en el espacio público existente (cualquier interesado, con garantía por el total de las obras) o al interior del propio predio (propietario, con cesión gratuita de lo urbanizado); casos permitidos del art. 2.2.4 Bis, autorización previa de la municipalidad, permiso de la DOM con los antecedentes del art. 3.1.6, recepción definitiva y sin certificado de urbanización garantizada. GENERADO, no es texto oficial.
+
+### Mencionado en
+- [[form-3.1.4.1]] — Formulario para pedir a la DOM que acepte garantizar (total o parcialmente) las obras de urbanización pendientes de un loteo y así autorizar la venta de lotes o la recepción de edificaciones; trae lotes a enajenar, presupuestos por partida y datos del instrumento de garantía y su reemplazo. Es el antiguo formulario 3.8, que se mantiene vigente. GENERADO, no es texto oficial.
+<!-- generado:fin -->

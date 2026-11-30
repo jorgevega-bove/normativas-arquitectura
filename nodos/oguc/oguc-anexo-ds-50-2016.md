@@ -26,3 +26,11 @@ Para dicho efecto, los edificios existentes de uso público o que presten un ser
 Si para cumplir con los requisitos mínimos fuese necesaria la ejecución de obras de ampliación y/o alteración, el correspondiente permiso deberá solicitarse a la Dirección de Obras Municipales, a lo menos, 180 días antes de que se cumpla el plazo máximo señalado en el inciso final del presente artículo, y una vez finalizado éste, esa entidad municipal levantará inmediatamente un acta dejando constancia de las solicitudes de permiso presentadas, debiendo remitir copia de la misma a la respectiva Secretaría Regional Ministerial de Vivienda y Urbanismo.
 
 Las adecuaciones de accesibilidad deberán efectuarse en un plazo máximo de 3 años, contado desde la publicación en el Diario Oficial del presente decreto.
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Mencionado en
+- [[oguc-anexo]] — Anexo de la OGUC con los artículos transitorios y las disposiciones de Contraloría de cada decreto modificatorio, desde el D.S. 89 de 1998 hasta el D.S. 29 de 2026.
+- [[tema-accesibilidad-universal]] — Entrada para accesibilidad universal: art. 4.1.7 OGUC (ruta accesible, rampas, puertas, ascensores, baño accesible), espacio público (2.2.8), Ley 20.422 y plazos para edificios existentes. GENERADO.
+<!-- generado:fin -->

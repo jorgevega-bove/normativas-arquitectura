@@ -49,3 +49,13 @@ PDF oficial: <https://www.minvu.gob.cl/wp-content/uploads/2019/07/4.1.1-Solicitu
 ## Fundamento
 
 [[oguc-3.1.2]], [[lguc-65]], [[lguc-126]], [[lguc-130]], [[oguc-1.2.2]], [[oguc-2.3.6]], [[lguc-55]], [[ddu-548]].
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Formulario usado por
+- [[tramite-subdivision-predial]] — Cómo dividir un predio urbano en lotes sin abrir calles: permiso de subdivisión de la DOM (art. 3.1.2 OGUC), lotes con acceso a espacio público y superficie predial mínima, derechos del 2 % del avalúo fiscal, acta de observaciones con 60 días para subsanar; si el predio está afecto a utilidad pública es 'división afecta' (permiso con el legajo del art. 3.1.5) y obliga a urbanizar y ceder la franja afecta hasta 30 %, más cesiones voluntarias con autorización municipal; casos rurales, lotes de 2 ha y vivienda económica. GENERADO, no es texto oficial.
+
+### Mencionado en
+- [[form-3.1.1.2]] — Formulario único nacional para subdividir un predio afecto a utilidad pública por el IPT, que obliga a urbanizar y ceder la franja afecta (máx. 30 %); trae cuadro de cesiones por circulación, plaza y parque, obras de urbanización, cálculo de derechos (2 % del avalúo fiscal) y lista de antecedentes. GENERADO, no es texto oficial.
+<!-- generado:fin -->

@@ -21,4 +21,9 @@ Artículo quinto .- Los ministerios de Transportes y Telecomunicaciones y de Viv
 El reglamento deberá dictarse dentro del plazo de seis meses, contado desde la publicación de esta ley.".
 
 <!-- generado:inicio -->
+## Referenciado por
+
+### Mencionado en
+- [[ley-20958-transitorios]] — Reúne los artículos transitorios 1 a 5: vigencia gradual de aportes y mitigaciones, uso de aportes sin plan, municipios sin plan regulador, consulta pública y plazo del reglamento.
+- [[tema-aportes-espacio-publico-imiv]] — Aporte al espacio público por densificación (densidad × 11 / 2.000, tope 44%, pago antes de la recepción), IMIV y planes de inversiones (Ley 20.958). GENERADO, no es texto oficial.
 <!-- generado:fin -->

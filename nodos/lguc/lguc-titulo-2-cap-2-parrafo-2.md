@@ -32,4 +32,14 @@ PARRAFO 2º.-
 - [[lguc-33]] Artículo 33
 
 <!-- generado:inicio -->
+## Referenciado por
+
+### Contiene
+- [[lguc-30]] — Derogado.
+- [[lguc-31]] — Derogado.
+- [[lguc-32]] — Derogado.
+- [[lguc-33]] — Derogado.
+
+### Mencionado en
+- [[lguc-titulo-2-cap-2]] — Planificación urbana en particular: ámbitos de competencia y transparencia, y planificación nacional, intercomunal y comunal.
 <!-- generado:fin -->

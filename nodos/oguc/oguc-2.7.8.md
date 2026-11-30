@@ -21,3 +21,14 @@ relaciones:
 **Artículo 2.7.8.** Las Municipalidades, a través de Planos Seccionales, podrán establecer características arquitectónicas determinadas para los proyectos que se realicen en sectores ligados a Monumentos Nacionales, o cuando se trate de inmuebles o zonas de conservación histórica, de manera que las nuevas construcciones, o la modificación de las existentes, constituyan un aporte urbanístico relevante. Tales características arquitectónicas deberán situarse dentro de las normas urbanísticas establecidas para la respectiva zona o subzona en el Plan Regulador Comunal o Seccional.
 
 En el caso de inmuebles o zonas de conservación histórica, el Plano Seccional a que se refiere este artículo podrá aprobarse de manera simultánea con la modificación del Plan Regulador Comunal destinado a la incorporación de tales inmuebles o zonas al Plan Regulador Comunal o Seccional.
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Citado por
+- [[oguc-2.1.43]] — Fija los requisitos para declarar zonas o inmuebles de conservación histórica (valor cultural, relevancia urbanística, hito arquitectónico, relación con monumentos nacionales); pueden regirse por normas especiales del art. 2.1.10.
+
+### Mencionado en
+- [[oguc-titulo-2-cap-7]] — Salientes y decoraciones de la edificación sobre la línea de edificación y espacios públicos (arts. 2.7.1 a 2.7.11).
+- [[tema-monumentos-zonas-tipicas]] — Entrada para obras en monumentos históricos y zonas típicas (Ley 17.288, D.S. 223/2016, Consejo de Monumentos) e inmuebles o zonas de conservación histórica (art. 60 bis LGUC). GENERADO.
+<!-- generado:fin -->

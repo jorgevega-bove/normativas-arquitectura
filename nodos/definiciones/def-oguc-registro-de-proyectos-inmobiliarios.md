@@ -21,3 +21,10 @@ relaciones:
 ## Texto literal
 
 "Registro de Proyectos Inmobiliarios": Registro público y electrónico, contemplado en el artículo 7° quáter de la ley N°18.168, implementado y mantenido por la Subsecretaría de Telecomunicaciones en su página web, para efectos de la inscripción de los proyectos inmobiliarios.
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Es fundamento de
+- [[doc-certificado-registro-proyectos-inmobiliarios]] — Certificado que acredita el registro del proyecto (y su modificación) en el Registro de Proyectos Inmobiliarios de la Ley 18.168, con el informe del proyectista de telecomunicaciones y las mediciones del instalador; se exige en la recepción cuando corresponde. GENERADO, no es texto oficial.
+<!-- generado:fin -->

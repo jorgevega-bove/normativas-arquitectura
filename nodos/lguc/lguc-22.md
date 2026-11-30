@@ -20,4 +20,11 @@ relaciones:
 **Artículo 22º.-** Los funcionarios fiscales y municipales serán civil, criminal y administrativamente responsables de los actos, resoluciones u omisiones ilegales que cometan en la aplicación de esta ley.
 
 <!-- generado:inicio -->
+## Referenciado por
+
+### Citado por
+- [[ley-20898-12]] — Los directores de obras municipales responden según el art. 22 LGUC por verificar las condiciones de emplazamiento, la documentación exigida y los plazos de pronunciamiento.
+
+### Mencionado en
+- [[lguc-titulo-1-cap-4]] — Sanciones: artículos 20 a 26 de la LGUC.
 <!-- generado:fin -->

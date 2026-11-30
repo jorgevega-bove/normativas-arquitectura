@@ -26,4 +26,8 @@ Disposición transitoria de la ley Nº18.738, D.O. 14.09.88
 **Artículo transitorio. -** Los Planes Reguladores Comunales elaborados por la respectiva Municipalidad que hubieren ingresado a las Secretarías Regionales del Ministerio de Vivienda y Urbanismo para su revisión y aprobación antes de la publicación de esta ley, se sujetarán a las normas en vigor a esa fecha, las que se entenderán vigentes para este solo efecto.
 
 <!-- generado:inicio -->
+## Referenciado por
+
+### Mencionado en
+- [[lguc-transitorios]] — Artículos transitorios de la LGUC: 49 disposiciones del DFL 458 original y de leyes y decretos posteriores sobre regularizaciones, antenas, zonas de catástrofe, utilidad pública y aportes al espacio público.
 <!-- generado:fin -->

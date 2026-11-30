@@ -20,4 +20,8 @@ relaciones:
 **Artículo 6º.-** A los Intendentes y Gobernadores corresponderá supervigilar que los bienes nacionales de uso público se conserven como tales, impedir su ocupación con otros fines y exigir su restitución, en su caso, conforme a sus facultades.
 
 <!-- generado:inicio -->
+## Referenciado por
+
+### Mencionado en
+- [[lguc-titulo-1-cap-1]] — Normas de competencia de la LGUC, en los artículos 1 a 7 (incluido el 2 bis).
 <!-- generado:fin -->

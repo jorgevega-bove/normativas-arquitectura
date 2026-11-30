@@ -48,4 +48,9 @@ En lo referido a la aplicación de este artículo, los funcionarios municipales 
 Los derechos municipales a que se refiere este artículo, serán los establecidos en el artículo 130 de la Ley General de Urbanismo y Construcciones, rebajados, a lo menos, en 50%, salvo que se trate de viviendas cuyo valor de tasación de la construcción no sea superior a 520 unidades de fomento, calculado conforme a la tabla de costos unitarios por metro cuadrado de construcción del Ministerio de Vivienda y Urbanismo, en cuyo caso estarán exentas del pago de esos derechos.
 
 <!-- generado:inicio -->
+## Referenciado por
+
+### Mencionado en
+- [[lguc-transitorios]] — Artículos transitorios de la LGUC: 49 disposiciones del DFL 458 original y de leyes y decretos posteriores sobre regularizaciones, antenas, zonas de catástrofe, utilidad pública y aportes al espacio público.
+- [[tema-catastrofe-reconstruccion]] — Entrada para construir, reparar o regularizar en zonas de catástrofe: art. 116 bis D LGUC y Título 7 OGUC (permisos, recepciones y declaraciones juradas simplificadas, rol de la SEREMI). GENERADO.
 <!-- generado:fin -->

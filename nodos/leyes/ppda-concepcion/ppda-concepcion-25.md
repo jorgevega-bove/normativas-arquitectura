@@ -202,4 +202,9 @@ b) Mediante la especificación de una solución constructiva específica para el
 Corresponderá al profesional competente informar la alternativa adoptada al solicitar el permiso de edificación.
 
 <!-- generado:inicio -->
+## Referenciado por
+
+### Mencionado en
+- [[ppda-concepcion-cap-3-sec-3-2]] — Eficiencia térmica de viviendas nuevas (artículos 25 y 26).
+- [[tema-eficiencia-energetica]] — Entrada para acondicionamiento térmico (art. 4.1.10 OGUC, texto D.S. 15 vigente desde 28.11.2025): transmitancia por zona, condensación, infiltración; permiso, recepción y PPDA. GENERADO.
 <!-- generado:fin -->

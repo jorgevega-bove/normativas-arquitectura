@@ -30,4 +30,9 @@ d) Ordenar demoler las construcciones que amenacen ruina, o aquéllas construida
 En el ejercicio de estas facultades, la Municipalidad podrá apercibir a los propietarios con la aplicación de una multa si no cumplieren con lo ordenado, la que se hará efectiva administrativamente a beneficio municipal.
 
 <!-- generado:inicio -->
+## Referenciado por
+
+### Mencionado en
+- [[lguc-titulo-2-cap-6-parrafo-3]] — Saneamiento de poblaciones: artículos 79 a 82.
+- [[tema-cierros-obras-exteriores]] — Cierros, piscinas, pérgolas, quinchos, elementos en azotea, cuerpos salientes, ochavos, antenas y publicidad: si requieren permiso y qué normas cumplen. GENERADO, no es texto oficial.
 <!-- generado:fin -->

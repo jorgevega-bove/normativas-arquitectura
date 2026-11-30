@@ -52,3 +52,13 @@ PDF oficial: <https://www.minvu.gob.cl/wp-content/uploads/2019/07/Formulario-12.
 ## Fundamento
 
 [[ley-20898-3]], [[ley-20898-2]], [[ley-20898-1]], [[ley-20898-14]], [[oguc-2.2.5-bis]], [[lguc-130]], [[ddu-521]].
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Formulario usado por
+- [[tramite-regularizacion-vivienda-ley-20898]] — Cómo regularizar con la Ley del Mono una vivienda existente al 04-02-2016 sin recepción definitiva: modalidad 1 (hasta 90 m² y avalúo 1.000 UF, con rebajas o exención de derechos) y modalidad 2 (hasta 140 m² y 2.000 UF); un solo certificado de la DOM vale como permiso y recepción; solicitudes hasta el 31-12-2027. GENERADO, no es texto oficial.
+
+### Mencionado en
+- [[form-12.1]] — Solicitud única de permiso y recepción definitiva simultánea para regularizar viviendas de hasta 90 m² y avalúo fiscal de hasta 1.000 UF por la Ley 20.898 (plazo hasta el 31-12-2027); trae declaración jurada, casillas de exención por edad o discapacidad, tabla de normas de habitabilidad, incendio y estabilidad, y lista de antecedentes. GENERADO, no es texto oficial.
+<!-- generado:fin -->

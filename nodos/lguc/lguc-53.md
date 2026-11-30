@@ -48,4 +48,11 @@ La fijación del límite urbano y sus modificaciones se someterá al procedimien
 La aprobación o modificación de planes reguladores comunales de aquellas comunas que tengan hasta 20.000 habitantes se sujetaran a las reglas de tramitación señaladas en este artículo.
 
 <!-- generado:inicio -->
+## Referenciado por
+
+### Citado por
+- [[lguc-28-octies]] — Exige imagen objetivo con consulta pública (observaciones 30 días, 2 audiencias; concejo responde en 30 días, silencio vale) antes del anteproyecto de planes intercomunales, comunales y modificaciones integrales, de límite urbano o del 50%.
+
+### Mencionado en
+- [[lguc-titulo-2-cap-3]] — Límites urbanos: artículos 52 a 56 (incluido el 53 bis).
 <!-- generado:fin -->

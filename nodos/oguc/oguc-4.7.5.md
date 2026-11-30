@@ -28,3 +28,10 @@ relaciones:
 4. Las escaleras que den acceso a los recintos del piso principal del teatro serán de tramos rectos separados por descansos y tendrán un ancho no inferior a 2 m. No habrá más de 16 gradas por tramo y la altura de éstas no será mayor de 0,16 m y el ancho no inferior a 0,30 m, debiendo mantenerse la condición: 2 h + a = 0,62 m si se adoptaren cifras distintas de esos límites.
 
 5. El ancho total de los pasillos o zaguanes de salida, así como el de las puertas de acceso a los recintos para el público, será equivalente a 1 m por cada 125 espectadores que puedan transitar por ellos.
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Mencionado en
+- [[oguc-titulo-4-cap-7]] — Teatros y otros locales de reuniones (arts. 4.7.1 a 4.7.25).
+<!-- generado:fin -->

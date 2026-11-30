@@ -31,4 +31,27 @@ Acompañados los antecedentes a que se refieren los incisos anteriores, la Direc
 Para efectos de las responsabilidades a las que alude el artículo 18, el archivo de la declaración jurada a que se refiere el presente artículo se considerará como recepción definitiva de la obra.
 
 <!-- generado:inicio -->
+## Referenciado por
+
+### Citado por
+- [[lguc-119-bis]] — Permite ejecutar ciertas obras con declaración jurada de inicio de obras firmada por arquitecto, archivada por la DOM con comprobante, sin permiso; la OGUC fija qué obras; cambios menores se informan al término.
+- [[lguc-145]] — Prohíbe habitar u ocupar una obra antes de su recepción definitiva o archivo de la declaración jurada de término; el cambio de destino de viviendas requiere autorización; la infracción puede acarrear desalojo.
+- [[lguc-179]] — Los aportes en dinero se pagan antes de la recepción municipal; alternativamente pueden materializarse en estudios, proyectos u obras del plan de inversiones, con presupuesto aprobado por el municipio, ejecutados antes de la recepción.
+
+### Es fundamento de
+- [[doc-acreditacion-mitigaciones-aportes]] — Documentación que acredita (o garantiza con boleta o póliza) la ejecución de las mitigaciones del IMIV, las condiciones del Estudio de Impacto Urbano y el pago o ejecución de los aportes al espacio público o cesiones de la Ley 20.958; requisito de la recepción definitiva y de la DJ de término. GENERADO, no es texto oficial.
+- [[doc-comprobante-archivo-declaracion-jurada]] — Comprobante timbrado y fechado que emite la DOM al archivar una declaración jurada de inicio de obras (tras el pago de derechos) o de término de ejecución; con el primero se puede construir y con el segundo habitar. GENERADO, no es texto oficial.
+- [[doc-nomina-profesionales]] — Nómina que individualiza al arquitecto del proyecto y a todos los profesionales a quienes pueda asistir responsabilidad según la LGUC; se presenta con la declaración jurada de término. GENERADO, no es texto oficial.
+- [[form-1.1.2.3.1]] — Formulario con que propietario y arquitecto declaran terminada una obra menor de ampliación habilitada con la DJ de inicio 1.1.2.1.1; su archivo no paga derechos y equivale a la recepción definitiva. Es de término aunque el sitio MINVU lo rotule como modificación. GENERADO, no es texto oficial.
+- [[form-1.1.2.3.3]] — Formulario con que propietario y arquitecto declaran terminada una ampliación de vivienda social, progresiva, de hasta 520 UF o infraestructura sanitaria habilitada con la DJ de inicio 1.1.2.1.3; equivale a la recepción definitiva y no paga derechos. Es de término aunque el sitio MINVU lo rotule como modificación. GENERADO, no es texto oficial.
+- [[form-2.1.2.3.1]] — Formulario con que el propietario y el arquitecto declaran terminada una obra nueva habilitada por declaración jurada de inicio; su archivo reemplaza la recepción definitiva. GENERADO, no es texto oficial.
+- [[form-2.1.2.3.3]] — Formulario con que el propietario y el arquitecto declaran terminada una alteración habilitada por DJ de inicio; su archivo, sin derechos, equivale a la recepción definitiva. Pide los antecedentes del art. 5.2.6 y la nómina de profesionales. GENERADO, no es texto oficial.
+- [[form-2.1.2.3.4]] — Formulario con que el propietario y el arquitecto declaran terminada una reconstrucción habilitada por DJ de inicio; su archivo, sin derechos, equivale a la recepción definitiva. Pide los antecedentes del art. 5.2.6 y la nómina de profesionales. GENERADO, no es texto oficial.
+- [[form-2.1.2.3.5]] — Formulario con que el propietario y el arquitecto declaran terminada una reparación habilitada por DJ de inicio; su archivo, sin derechos, equivale a la recepción definitiva. Pide los antecedentes del art. 5.2.6 y la nómina de profesionales. GENERADO, no es texto oficial.
+- [[tramite-declaracion-jurada-termino-obras]] — Trámite final de las obras ejecutadas con declaración jurada de inicio: el propietario y el arquitecto declaran que se ejecutaron conforme a ella; con el comprobante de archivo la obra puede habitarse y equivale a recepción definitiva para efectos de responsabilidades. No paga derechos. GENERADO, no es texto oficial.
+
+### Mencionado en
+- [[lguc-titulo-3-cap-2-parrafo-5]] — Inspecciones y recepciones de obras: artículos 142 a 145 bis (incluidos 144 bis y 145 bis).
+- [[tema-obras-menores-sin-permiso]] — Obras sin permiso (art. 5.1.2), permiso de obra menor (hasta 100 m² acumulados), ampliación de vivienda social y casos de declaración jurada de inicio. GENERADO, no es texto oficial.
+- [[tema-permisos-recepcion]] — Qué requiere permiso, tipos de permiso, CIP, anteproyecto, acta de observaciones, derechos, modificación de proyecto (5.1.17, 5.1.18, D.S. 68), caducidad y recepción definitiva. GENERADO, no es texto oficial.
 <!-- generado:fin -->

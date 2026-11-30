@@ -23,4 +23,8 @@ En caso de que un proveedor, de acuerdo con la definición proporcionada por la 
 Para los fines de ejercer el derecho previsto en este artículo, se entenderá por atención preferente y oportuna, la adopción y aplicación de acciones y medidas que aseguren el derecho de las personas a recibir un trato digno y respetuoso en todo momento y en cualquier circunstancia, disminuyendo sus tiempos de espera.
 
 <!-- generado:inicio -->
+## Referenciado por
+
+### Mencionado en
+- [[ley-20422-titulo-1-parrafo-1]] — Reúne los artículos 7, 8, 8 bis, 8 ter y 8 quater sobre igualdad de oportunidades, medidas contra la discriminación, intérpretes y atención preferente.
 <!-- generado:fin -->

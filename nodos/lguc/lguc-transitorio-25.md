@@ -30,4 +30,9 @@ Disposición transitoria de la ley N°20.582, D.O. 04.05.2012.
 Asimismo, el plazo de 2 años previsto en el nuevo artículo 116 bis D) de la Ley General de Urbanismo y Construcciones, que se reemplaza por el artículo 1° de esta ley, se contará desde la publicación de la misma en el Diario Oficial.
 
 <!-- generado:inicio -->
+## Referenciado por
+
+### Mencionado en
+- [[lguc-transitorios]] — Artículos transitorios de la LGUC: 49 disposiciones del DFL 458 original y de leyes y decretos posteriores sobre regularizaciones, antenas, zonas de catástrofe, utilidad pública y aportes al espacio público.
+- [[tema-catastrofe-reconstruccion]] — Entrada para construir, reparar o regularizar en zonas de catástrofe: art. 116 bis D LGUC y Título 7 OGUC (permisos, recepciones y declaraciones juradas simplificadas, rol de la SEREMI). GENERADO.
 <!-- generado:fin -->

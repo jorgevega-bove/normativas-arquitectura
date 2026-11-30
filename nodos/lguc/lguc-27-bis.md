@@ -21,4 +21,9 @@ relaciones:
 **Artículo 27 bis.-** La Política Nacional a la que se refiere el artículo anterior tendrá en consideración las necesidades de las personas, con especial énfasis en las circunstancias que puedan afectarles durante todo el curso de vida, particularmente en atención a su sexo, edad o situación de discapacidad, e impulsará la generación de espacios públicos seguros y accesibles para éstas mediante la planificación territorial y su diseño y gestión, y la incorporación de elementos de prevención situacional que procuren la visibilidad y la seguridad.
 
 <!-- generado:inicio -->
+## Referenciado por
+
+### Mencionado en
+- [[lguc-titulo-2-cap-1]] — Definiciones de planificación urbana en la LGUC: artículos 27, 27 bis y 27 ter.
+- [[tema-accesibilidad-universal]] — Entrada para accesibilidad universal: art. 4.1.7 OGUC (ruta accesible, rampas, puertas, ascensores, baño accesible), espacio público (2.2.8), Ley 20.422 y plazos para edificios existentes. GENERADO.
 <!-- generado:fin -->

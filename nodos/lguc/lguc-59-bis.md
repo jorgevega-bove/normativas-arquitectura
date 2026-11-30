@@ -38,4 +38,13 @@ c) Excepcionalmente, la Dirección de Obras Municipales podrá permitir otras co
 Lo dispuesto en este artículo será sin perjuicio de las limitaciones establecidas en otras disposiciones de esta ley o en otras leyes.
 
 <!-- generado:inicio -->
+## Referenciado por
+
+### Citado por
+- [[lguc-121]] — Permite a la DOM autorizar obras en terrenos afectos a expropiación (art. 59) si el propietario renuncia por escritura pública a indemnización; se fija el valor y plazo, y la renuncia se inscribe.
+- [[oguc-7.2.3]] — Permisos simplificados en zonas de catástrofe para reconstruir viviendas o edificaciones dañadas, edificar nuevas dentro de un plan y reponer (aumento máx. 20%); solo normas urbanísticas básicas; declaración jurada de inicio si no hay restricciones.
+
+### Mencionado en
+- [[lguc-titulo-2-cap-4]] — Uso del suelo urbano: artículos 57 a 64 (incluidos 59 bis y 60 bis).
+- [[tema-subdivision-loteo-urbanizacion]] — Entrada para dividir predios y urbanizar: subdivisión, loteo con urbanización, divisiones afectas, copropiedad en predio afecto, urbanizaciones voluntarias (D.S. 5/2025), cesiones obligatorias y voluntarias del art. 70 LGUC, urbanizador, garantías, recepción de urbanización y subdivisión rural. GENERADO.
 <!-- generado:fin -->

@@ -20,4 +20,8 @@ relaciones:
 **Artículo 79º.-** Corresponderá a las Municipalidades desarrollar las acciones necesarias para la rehabilitación y saneamiento de las poblaciones deterioradas o insalubres dentro de la comuna, en coordinación con los planes de esta misma naturaleza y planes habitacionales del Ministerio de la Vivienda y Urbanismo.
 
 <!-- generado:inicio -->
+## Referenciado por
+
+### Mencionado en
+- [[lguc-titulo-2-cap-6-parrafo-3]] — Saneamiento de poblaciones: artículos 79 a 82.
 <!-- generado:fin -->

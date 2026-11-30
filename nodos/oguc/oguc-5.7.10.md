@@ -41,3 +41,10 @@ Las presiones admisibles autorizadas en este artículo presuponen que el espesor
 Si esta hipótesis no se cumpliera, el proyectista propondrá la solución técnica que corresponda adoptar, en consideración a las circunstancias locales.
 
 Las presiones máximas admisibles podrán aumentarse hasta en un 20% en el caso de considerarse conjuntamente, y en su posición más desfavorable, las cargas verticales, la acción del viento y las fuerzas sísmicas, sin que puedan adoptarse dimensiones inferiores a las requeridas por las cargas estáticas actuando solas.
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Mencionado en
+- [[oguc-titulo-5-cap-7]] — Capítulo sobre fundaciones (arts. 5.7.1 a 5.7.22).
+<!-- generado:fin -->

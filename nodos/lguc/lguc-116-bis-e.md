@@ -43,4 +43,14 @@ Para los efectos de lo dispuesto en los artículos siguientes, la altura de la t
 Lo dispuesto en este artículo no será exigible para las torres soporte de antenas y sistemas radiantes de transmisión de telecomunicaciones de los servicios de aficionados a las telecomunicaciones ni al cuerpo de bomberos u organismos que presten servicios de utilidad pública respecto de estas mismas torres instaladas en virtud de una concesión de servicios limitados de telecomunicaciones. Las torres soporte de antenas y sistemas radiantes instaladas en aplicación de la presente norma no podrán compartir su infraestructura con otros concesionarios salvo que reúnan los mismos requisitos establecidos en ésta.
 
 <!-- generado:inicio -->
+## Referenciado por
+
+### Citado por
+- [[lguc-116-bis-f]] — Torres de antenas de más de 12 m exigen permiso de instalación de la DOM, con requisitos de diseño, notificación a vecinos y distanciamientos; municipios fijan zonas preferentes en espacio público.
+- [[lguc-116-bis-g]] — Torres de antenas de más de 3 y hasta 12 m requieren permiso del DOM, con aviso a vecinos 15 días antes y posible diseño alternativo; no se puede denegar por saturación.
+
+### Mencionado en
+- [[lguc-titulo-3-cap-2-parrafo-1]] — Permisos: artículos 116 a 120, incluidos los 116 bis A a I, 118 bis, ter y quáter, y 119 bis.
+- [[tema-areas-riesgo]] — Entrada para predios en áreas de riesgo (inundación, remoción, falla geológica, volcán) o zonas no edificables: art. 60 LGUC, 2.1.17 OGUC, estudio fundado de riesgo, protección costera. GENERADO.
+- [[tema-cierros-obras-exteriores]] — Cierros, piscinas, pérgolas, quinchos, elementos en azotea, cuerpos salientes, ochavos, antenas y publicidad: si requieren permiso y qué normas cumplen. GENERADO, no es texto oficial.
 <!-- generado:fin -->

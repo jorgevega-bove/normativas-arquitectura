@@ -22,4 +22,8 @@ relaciones:
 Ante la ausencia de un sistema de pronóstico de calidad del aire para MP2,5 o MP10, el procedimiento para realizar la Gestión de Episodios Críticos será por medio de la constatación del episodio. Cada día se verificará la constatación del episodio mediante el análisis del promedio móvil de la concentración MP2,5 o MP10 de las últimas 24 horas y de las condiciones meteorológicas, durante el periodo comprendido entre el 1 de abril y 30 de septiembre. Constatado el tipo de episodio, se procederá a la declaración de acuerdo a lo establecido en el artículo 77.
 
 <!-- generado:inicio -->
+## Referenciado por
+
+### Mencionado en
+- [[ppda-concepcion-cap-7]] — Plan operacional de gestión de episodios críticos (artículos 73 a 84): monitoreo, pronóstico, comunicación, declaración, polígonos, medidas por nivel, exenciones, colegios, deporte y fiscalización.
 <!-- generado:fin -->

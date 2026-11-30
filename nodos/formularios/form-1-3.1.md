@@ -53,3 +53,13 @@ PDF oficial: <https://www.minvu.gob.cl/wp-content/uploads/2019/07/1-3.1.-Solicit
 ## Fundamento
 
 [[oguc-5.1.17]], [[oguc-5.1.4]], [[oguc-5.1.18]], [[oguc-5.1.20]], [[oguc-1.2.1]], [[oguc-1.2.2]], [[oguc-5.1.7]], [[oguc-5.1.6]], [[lguc-130]], [[def-oguc-modificacion-de-proyecto]], [[ddu-458]].
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Formulario usado por
+- [[tramite-modificacion-proyecto]] — Cómo aprobar cambios a un proyecto con permiso vigente antes de la recepción definitiva (art. 5.1.17 OGUC), o a una obra con DJ de inicio archivada (art. 1.6.8): antecedentes, derechos de 0,75 % proporcional más 1,5 % por superficie nueva, regla del 5 % si cambió la norma (art. 5.1.18) y variaciones menores que se aprueban junto con la recepción (art. 5.2.8). GENERADO, no es texto oficial.
+
+### Mencionado en
+- [[form-1-3.3]] — Formulario para modificar un permiso de 'proyecto de radicación' del inciso 2° del antiguo art. 6.2.9 OGUC (hasta 3 viviendas económicas adicionales en predio con vivienda económica u Operación Sitio). El art. 6.2.9 fue reemplazado en 2025 (condominios de densificación predial): formulario desactualizado. GENERADO, no es texto oficial.
+<!-- generado:fin -->

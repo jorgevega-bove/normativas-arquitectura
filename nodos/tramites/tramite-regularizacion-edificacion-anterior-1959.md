@@ -105,3 +105,18 @@ DDU: [[ddu-esp-61-09]] (lectura directa del PDF, escaneado), [[ddu-542]] (p. 4),
 - Ni el art. 166 LGUC ni el 5.1.4 N° 2 B OGUC dicen expresamente si el certificado de regularización equivale a recepción definitiva; el art. 166 habla de "permisos de edificación y la recepción definitiva" tramitados por procedimiento simplificado [[lguc-166]] y el art. 5.2.6 regula la recepción simplificada solo para la letra A (ampliación de vivienda social) según el art. 5.1.4 [[oguc-5.1.4]]. No se leyó circular que lo aclare.
 - Los formularios [[form-1-1.4]] y [[form-1-6.4]] (grupo 1) no tienen nodo todavía. El índice de formularios advierte que el sitio MINVU enlaza el mismo archivo para 1-1.4 y 1-1.5.
 - La Ley 20.234, la Ley 21.741 y las leyes de regularización de Bomberos y establecimientos educacionales no están cargadas en el grafo.
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Alternativa a
+- [[tramite-regularizacion-microempresa-equipamiento-ley-20898]] — Cómo regularizar con la Ley 20.898 una edificación existente al 04-02-2016 destinada a microempresa inofensiva (hasta 250 m²) o equipamiento social (hasta 400 m²), aunque su uso no calce con el plan regulador: un solo certificado de la DOM vale como permiso y recepción; la DOM tiene 180 días hábiles; solicitudes hasta el 31-12-2027. GENERADO, no es texto oficial.
+- [[tramite-regularizacion-vivienda-ley-20898]] — Cómo regularizar con la Ley del Mono una vivienda existente al 04-02-2016 sin recepción definitiva: modalidad 1 (hasta 90 m² y avalúo 1.000 UF, con rebajas o exención de derechos) y modalidad 2 (hasta 140 m² y 2.000 UF); un solo certificado de la DOM vale como permiso y recepción; solicitudes hasta el 31-12-2027. GENERADO, no es texto oficial.
+
+### Mencionado en
+- [[doc-informe-profesional-regularizacion]] — Informe en que el arquitecto o profesional competente certifica que la edificación a regularizar cumple las normas de habitabilidad, seguridad, estabilidad e instalaciones exigidas y su emplazamiento, acompañando las pruebas de su antigüedad. GENERADO, no es texto oficial.
+- [[form-1-1.4]] — Formulario para pedir a la DOM el certificado de regularización de una edificación (o ampliación) de cualquier destino construida antes del 31-07-1959 (art. 5.1.4 N° 2 letra B): prueba de data, informe de habitabilidad, seguridad, estabilidad e instalaciones, y derechos de 1,5 %. GENERADO, no es texto oficial.
+- [[form-1-6.4]] — Formato del certificado que emite la DOM al regularizar una edificación construida antes del 31-07-1959 (art. 5.1.4 N° 2 B OGUC); vale como permiso y recepción definitiva. Lo llena y firma la DOM. GENERADO, no es texto oficial.
+- [[tema-ley-del-mono-regularizaciones]] — Entrada para regularizar construcciones: Ley 20.898 (viviendas, microempresas y equipamiento social, plazo 31-12-2027), obras anteriores a 1959, recargo del art. 133 LGUC y leyes vencidas. GENERADO.
+- [[tramite-permiso-obra-menor]] — Cómo ampliar una edificación con recepción definitiva hasta 100 m², modificarla sin tocar la estructura o ampliar una vivienda social con el permiso simplificado del art. 5.1.4 OGUC: antecedentes, plazo de 15 días, derechos, casos que deben ir por declaración jurada y obras del art. 5.1.2 que no necesitan permiso. GENERADO, no es texto oficial.
+<!-- generado:fin -->

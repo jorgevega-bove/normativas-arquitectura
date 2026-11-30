@@ -38,3 +38,10 @@ Pasaje vertical sin retorno circular que remata contra predios: termina en el de
 - El Lote 8, que queda frente al remate, toma una franja rectangular bajo el punto final del eje del pasaje, cerrada con una línea horizontal desde ese punto.
 
 Qué ilustra: numerales 4 y 5. Cuando el pasaje remata en predios, las franjas se cortan en el punto final del eje del pasaje, sin traslapos.
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Mencionado en
+- [[ddu-esp-13-09]] — Circular DDU-Específica N° 13/2009
+<!-- generado:fin -->

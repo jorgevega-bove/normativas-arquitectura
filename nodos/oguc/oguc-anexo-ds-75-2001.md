@@ -26,3 +26,11 @@ Fija plazo para cumplir requisitos que indica D.S. Nº75 – D.O. 25.06.01
 Cuando los Instrumentos de Planificación Territorial mencionados precedentemente no contengan normas sobre tipo de densidad, ésta se calculará conforme a la densidad neta.
 
 **Artículo 3** ° Transitorio. - Las modificaciones introducidas por el presente decreto a la Ordenanza General de Urbanismo y Construcciones comenzarán a regir una vez transcurridos 60 días desde la fecha de publicación de este decreto en el Diario Oficial.
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Mencionado en
+- [[oguc-anexo]] — Anexo de la OGUC con los artículos transitorios y las disposiciones de Contraloría de cada decreto modificatorio, desde el D.S. 89 de 1998 hasta el D.S. 29 de 2026.
+- [[tema-constructibilidad-ocupacion-densidad]] — Entrada para coeficientes de constructibilidad y ocupación de suelo, densidad (hab/ha, 2,8 y 1,4 hab/vivienda), cómo se calcula la superficie edificada (100%/50%, subterráneos) y predios en dos zonas. GENERADO.
+<!-- generado:fin -->

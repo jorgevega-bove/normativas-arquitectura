@@ -68,3 +68,17 @@ La grifería de lavamanos y lavaplatos deberá emplear un mecanismo de presión 
 10. Los interruptores y enchufes se ubicarán en los accesos a los recintos, a una altura mínima de 0,40 m y máxima de 1,20 m, no debiendo ubicarse detrás de las puertas.
 
 11. 11. Los mecanismos de cierre y apertura de puertas y ventanas deberán ser de presión o palanca y estar ubicados a una altura mínima de 0,90 m y una máxima de 1,20 m.
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Citado por
+- [[oguc-4.1.7]] — Edificios de uso público, de servicio a la comunidad y colectivos deben ser accesibles: ruta accesible (mín. 1,10 x 2,10 m), rampas (8% hasta 9 m), puertas de 0,90 m, mesones, baño preferencial, ascensores y baño en salas de más de 50 personas.
+- [[oguc-4.9.14]] — Hoteles de más de 25 habitaciones o 50 camas deben tener al menos una habitación con baño accesible para silla de ruedas, con botón de emergencia, ruta accesible y acceso a piscinas y camarines.
+- [[oguc-6.2.9]] — Condominios de densificación predial (ley 21.442): hasta 3 viviendas nuevas más la existente, o 4 en predio vacío (hasta 12 con programa Minvu), en predios de 100 m2 o más, con normas propias de altura, adosamiento, distanciamientos y patio.
+
+### Mencionado en
+- [[oguc-titulo-6-cap-4]] — Arquitectura de las viviendas económicas (arts. 6.4.1 y 6.4.2).
+- [[tema-accesibilidad-universal]] — Entrada para accesibilidad universal: art. 4.1.7 OGUC (ruta accesible, rampas, puertas, ascensores, baño accesible), espacio público (2.2.8), Ley 20.422 y plazos para edificios existentes. GENERADO.
+- [[tema-vivienda-economica-dfl2]] — Entrada para viviendas económicas hasta 140 m² (DFL 2 y Título 6 OGUC): beneficios, conjuntos del art. 6.1.8, loteos DFL 2, vivienda social y progresiva, densificación e integradas. GENERADO.
+<!-- generado:fin -->

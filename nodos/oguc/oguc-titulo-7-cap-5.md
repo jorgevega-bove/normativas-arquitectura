@@ -22,3 +22,14 @@ PROYECTOS DE INTERÉS PÚBLICO
 
 - [[oguc-7.5.1]]
 - [[oguc-7.5.2]]
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Contiene
+- [[oguc-7.5.1]] — El MINVU puede calificar por resolución fundada, publicada en el Diario Oficial, un proyecto como de interés público para acogerse a las normas y procedimientos simplificados del Título 7 aunque no esté en un plan de reconstrucción.
+- [[oguc-7.5.2]] — Proyecto de interés público es el que considera viviendas de interés público o bienes públicos urbanos relevantes, según el art. 27 de la LGUC.
+
+### Mencionado en
+- [[oguc-titulo-7]] — Normas aplicables en zonas decretadas afectadas por catástrofe: planes reguladores, permisos simplificados, recepciones, permisos otorgados por la SEREMI y proyectos de interés público.
+<!-- generado:fin -->

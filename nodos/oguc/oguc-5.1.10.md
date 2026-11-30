@@ -19,3 +19,14 @@ relaciones:
 ## Texto literal
 
 **Artículo 5.1.10.** Para la aplicación del coeficiente de ocupación de suelo, la superficie edificada del primer piso de la edificación se determinará conforme al procedimiento que establece el artículo 5.1.11.
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Interpretado por
+- [[ddu-esp-49-07]] — Circular DDU-Específica N° 49/2007
+
+### Mencionado en
+- [[oguc-titulo-5-cap-1]] — Capítulo sobre permisos de edificación y trámites (arts. 5.1.1 a 5.1.28): obras exentas, obra menor, anteproyecto, permiso de obra nueva, cálculo estructural, derechos, modificaciones, paralización y proyectos tipo.
+- [[tema-constructibilidad-ocupacion-densidad]] — Entrada para coeficientes de constructibilidad y ocupación de suelo, densidad (hab/ha, 2,8 y 1,4 hab/vivienda), cómo se calcula la superficie edificada (100%/50%, subterráneos) y predios en dos zonas. GENERADO.
+<!-- generado:fin -->

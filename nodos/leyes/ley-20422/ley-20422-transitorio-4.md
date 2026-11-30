@@ -19,4 +19,8 @@ modificaciones: []
 Artículo cuarto.- El Registro Nacional de la Discapacidad a que se refiere el artículo 55 de esta ley, sucederá al Registro Nacional de la Discapacidad establecido en la ley N° 19.284. Para efectos de la continuidad del servicio, el actual Registro Nacional de la Discapacidad permanecerá vigente mientras no se dicte el reglamento que regula el Registro Nacional de la Discapacidad establecido en la presente ley.
 
 <!-- generado:inicio -->
+## Referenciado por
+
+### Mencionado en
+- [[ley-20422-transitorios]] — Reúne los artículos transitorios 1 a 6: plazos de accesibilidad, reforma al Código del Trabajo, sucesión de Fonadis y del Registro, y plazos de reglamentos.
 <!-- generado:fin -->

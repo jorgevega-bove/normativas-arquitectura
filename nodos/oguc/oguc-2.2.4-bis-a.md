@@ -26,3 +26,19 @@ Estos proyectos deberán ejecutar las mitigaciones determinadas por el respectiv
 En los casos a que se refieren los numerales 1, 2 y 3 del artículo 2.2.4. y la letra a) del numeral 2 del artículo 2.2.4. Bis, cuando se trate de proyectos localizados en el área urbana que estén desvinculados de la vialidad existente, los estándares mínimos de obras de urbanización exigibles fuera del terreno propio, serán la ejecución de las obras de pavimentación frente al predio, referidas al pavimento de la acera y el pavimento de la calzada hasta el eje de la calzada con un máximo de 7 m, de acuerdo a las características de la pavimentación de la vía en la cuadra en que se emplaza. Asimismo, el resto de la vía deberá contar, a lo menos, con pavimento en tierra debidamente estabilizado y compactado, con una solución para la evacuación de aguas lluvia.
 
 *[Modificado por D.S. 5 – D.O. 22.05.2026, el artículo 2.2.4. Bis pasa a ser 2.2.4. Bis A; agrega en el inciso tercero, después de "del artículo 2.2.4.", la frase "y la letra a) del numeral 2 del artículo 2.2.4. Bis" (vigente desde el 22.06.2026).]*
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Citado por
+- [[oguc-2.2.4-bis]] — Regula las urbanizaciones voluntarias desvinculadas de la división del suelo, en espacio público o dentro de un predio: requieren aprobación municipal previa y permiso DOM, con requisitos de trazado, conexión, garantía, cesión y plano con memoria.
+- [[oguc-3.1.7]] — Subdivisión y urbanización fuera del límite urbano: trámite ante la Seremi de Agricultura (45 días, informe SAG) y la Seremi Minvu (30 días), luego la DOM. Exige IMIV si genera crecimiento urbano y conexión con una vía pública (2.2.4 Bis A).
+- [[oguc-7.2.3]] — Permisos simplificados en zonas de catástrofe para reconstruir viviendas o edificaciones dañadas, edificar nuevas dentro de un plan y reponer (aumento máx. 20%); solo normas urbanísticas básicas; declaración jurada de inicio si no hay restricciones.
+
+### Es fundamento de
+- [[tramite-urbanizacion-voluntaria]] — Cómo ejecutar obras de urbanización por iniciativa propia sin dividir el suelo (D.S. 5/2025): en el espacio público existente (cualquier interesado, con garantía por el total de las obras) o al interior del propio predio (propietario, con cesión gratuita de lo urbanizado); casos permitidos del art. 2.2.4 Bis, autorización previa de la municipalidad, permiso de la DOM con los antecedentes del art. 3.1.6, recepción definitiva y sin certificado de urbanización garantizada. GENERADO, no es texto oficial.
+
+### Mencionado en
+- [[oguc-titulo-2-cap-2]] — Normas de urbanización, estándares de obras fuera del terreno propio, cesiones y aportes al espacio público (incluido su cumplimiento alternativo y pago en dinero) (arts. 2.2.1 a 2.2.10).
+- [[tema-subdivision-loteo-urbanizacion]] — Entrada para dividir predios y urbanizar: subdivisión, loteo con urbanización, divisiones afectas, copropiedad en predio afecto, urbanizaciones voluntarias (D.S. 5/2025), cesiones obligatorias y voluntarias del art. 70 LGUC, urbanizador, garantías, recepción de urbanización y subdivisión rural. GENERADO.
+<!-- generado:fin -->

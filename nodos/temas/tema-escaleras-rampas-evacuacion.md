@@ -90,3 +90,13 @@ No transcritas (materia según índice):
 - **Normas por destino prevalecen** sobre las generales del Cap. 2 ([[oguc-4.2.1]]): en colegios, teatros, hoteles y centros comerciales leer primero su capítulo.
 - **Carga de ocupación:** toda cifra de ancho o cantidad depende de la carga calculada con [[oguc-4.2.4]]; sobre 1.000 personas se exige estudio de evacuación ([[oguc-4.2.10]]).
 - **Plan de emergencia y evacuación:** la Ley 21.442 modificó el art. 144 LGUC; las DDU 235 y esp. 17/2010 son anteriores y deben contrastarse con [[lguc-144]] y [[ley-21442-40]].
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Mencionado en
+- [[tema-accesibilidad-universal]] — Entrada para accesibilidad universal: art. 4.1.7 OGUC (ruta accesible, rampas, puertas, ascensores, baño accesible), espacio público (2.2.8), Ley 20.422 y plazos para edificios existentes. GENERADO.
+- [[tema-carga-ocupacion]] — Entrada para la carga de ocupación: tabla de m² por persona (art. 4.2.4 OGUC) y umbrales que gatillan exigencias de evacuación, incendio, plazos de la DOM, escalas de equipamiento y Bomberos. GENERADO.
+- [[tema-seguridad-incendio]] — Entrada para seguridad contra incendio (Cap. 4.3 OGUC): tipos a–d y resistencia F, muros cortafuego, zona vertical de seguridad, detección, alumbrado, redes, compartimentación y Bomberos. GENERADO.
+- [[tema-subterraneos]] — Entrada para subterráneos: definición, adosamiento a deslindes y bajo antejardín, ocupación del 70%, constructibilidad, excavaciones y socalzados, evacuación y seguridad. GENERADO.
+<!-- generado:fin -->

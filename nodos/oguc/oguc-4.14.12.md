@@ -23,3 +23,12 @@ relaciones:
 Se deberá considerar asimismo, espacios e instalaciones para personas con discapacidad en los accesos, rutas accesibles, estacionamientos, circulaciones, vías de evacuación y servicios higiénicos; incluidos el o los recintos de atención de público si el proyecto lo considerare.
 
 Los establecimientos que ocupen más de 50 personas tendrán una sala destinada a primeros auxilios y también, una sala cuna cuando ocupen personal femenino, en número superior a 20.
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Mencionado en
+- [[oguc-titulo-4-cap-14]] — Establecimientos industriales o de bodegaje (arts. 4.14.1 a 4.14.16).
+- [[tema-accesibilidad-universal]] — Entrada para accesibilidad universal: art. 4.1.7 OGUC (ruta accesible, rampas, puertas, ascensores, baño accesible), espacio público (2.2.8), Ley 20.422 y plazos para edificios existentes. GENERADO.
+- [[tema-instalaciones-servicios-higienicos]] — Entrada para instalaciones domiciliarias y su acreditación en la recepción (5.9.x OGUC), aguas grises, ascensores, telecomunicaciones y dotación de servicios higiénicos por destino. GENERADO.
+<!-- generado:fin -->

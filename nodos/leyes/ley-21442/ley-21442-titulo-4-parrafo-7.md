@@ -25,4 +25,12 @@ De las subadministraciones
 - [[ley-21442-24]] Artículo 24
 
 <!-- generado:inicio -->
+## Referenciado por
+
+### Contiene
+- [[ley-21442-23]] — El reglamento o la asamblea pueden crear subadministraciones por sectores, con plano complementario, con asamblea propia y, si se acuerda, subcomité y subadministrador. El comité general debe tener un representante por sector.
+- [[ley-21442-24]] — Los condominios de más de 200 unidades habitacionales deben constituir subadministraciones de máximo 200 unidades; si es una sola edificación, exige bienes comunes diferenciados (accesos, conserjerías, ascensores por pisos).
+
+### Mencionado en
+- [[ley-21442-titulo-4]] — Administración de las copropiedades: órganos, asamblea, quórum, citaciones, comité de administración, administrador y subadministraciones.
 <!-- generado:fin -->

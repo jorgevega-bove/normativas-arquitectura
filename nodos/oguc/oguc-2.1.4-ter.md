@@ -39,3 +39,10 @@ La autoridad requerida podrá recabar del solicitante antecedentes o aclaracione
 La autoridad que promueva un nuevo instrumento de planificación o la modificación de uno existente deberá mencionar expresamente las solicitudes planteadas por particulares que se realicen en el marco de lo dispuesto en el presente artículo y que se relacionen directamente con dicha propuesta, tanto en el resumen ejecutivo a que se refiere el artículo 28 octies de la Ley General de Urbanismo y Construcciones en caso de proceder, como en la Memoria Explicativa y en el acto administrativo que promulgue el respectivo instrumento de planificación territorial, o sus modificaciones, sean o no integrales, según corresponda.
 
 La infracción de los deberes señalados en los incisos anteriores será considerada una grave vulneración del principio de probidad administrativa.
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Mencionado en
+- [[oguc-titulo-2-cap-1]] — Planificación urbana y sus instrumentos: planes intercomunales, comunales y seccionales, límite urbano, imagen objetivo, participación, clases de equipamiento, usos de suelo y normas urbanísticas (arts. 2.1.1 a 2.1.43).
+<!-- generado:fin -->

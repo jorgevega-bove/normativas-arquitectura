@@ -24,4 +24,11 @@ relaciones: {}
 - [[ppda-concepcion-28]] Artículo 28
 
 <!-- generado:inicio -->
+## Referenciado por
+
+### Contiene
+- [[ppda-concepcion-28]] — En doce meses el SERVIU, con apoyo de la SEREMI de Vivienda, refuerza la fiscalización de obras de subsidios de mejoramiento térmico de viviendas del Minvu, según disponibilidad presupuestaria.
+
+### Mencionado en
+- [[ppda-concepcion-cap-3-sec-3]] — Mejoramiento térmico de las viviendas: subsidios de reacondicionamiento de viviendas existentes, eficiencia térmica de viviendas nuevas, proyectos inmobiliarios y fiscalización y capacitación.
 <!-- generado:fin -->

@@ -73,3 +73,10 @@ Corresponde a una estructura horizontal descubierta, ubicada al interior de la s
 Las cabinas y plataformas de proyección deberán contar sobre cada proyector con un extractor de aire exclusivo, que expulse directamente el aire hacia fuera de la sala y del edificio, o lo expulse indirectamente conectado a algún sistema de ventilación forzada para los mismos efectos. Asimismo, se deberá contar con un sistema de control de temperatura contactado al sistema de ventilación. Deberá existir un detector de humo conectado a un sistema central de detección y alarma contra incendios y a un equipo manual de extinción.
 
 El proyecto de cálculo estructural deberá dar cuenta de la forma de estructuración de la cabina o de la plataforma, señalando en este último caso las cargas máximas admisibles.
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Mencionado en
+- [[oguc-titulo-4-cap-7]] — Teatros y otros locales de reuniones (arts. 4.7.1 a 4.7.25).
+<!-- generado:fin -->

@@ -38,3 +38,15 @@ ESCALERAS
 Cuando la carga de ocupación de una edificación sea superior a 1.000 personas deberá adjuntarse al proyecto un Estudio de Evacuación que determine la cantidad, disposición y características de las escaleras necesarias sobre las requeridas según la tabla anterior.
 
 Cuando se requieran dos o más escaleras, éstas deberán disponerse de manera tal que en cada piso constituyan vías de evacuación alternativas, independientes y aisladas entre sí. Si no existiere en un mismo piso acceso a dos o más escaleras como vías de evacuación de uso alternativo, la única escalera de evacuación accesible en cada piso deberá terminar en una terraza de evacuación que cumpla con las exigencias señaladas para éstas en el artículo 4.2.15. Tratándose de escaleras contiguas, deberán estar separadas por muros con resistencia mínima al fuego según el artículo 4.3.3. y sus puertas de acceso, en cada piso, deberán disponerse separadas por al menos 3 m.
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Citado por
+- [[oguc-4.2.5]] — El ancho mínimo de cada tramo de vía de evacuación se determina por la carga de ocupación servida; reglas para piso de salida, convergencia de pisos y varias salidas. Las escaleras se rigen por el 4.2.10.
+
+### Mencionado en
+- [[oguc-titulo-4-cap-2]] — Condiciones generales de seguridad: carga de ocupación, alturas mínimas, barandas, vías de evacuación, escaleras, pasillos, rampas, puertas de escape y señalización (arts. 4.2.1 a 4.2.29).
+- [[tema-carga-ocupacion]] — Entrada para la carga de ocupación: tabla de m² por persona (art. 4.2.4 OGUC) y umbrales que gatillan exigencias de evacuación, incendio, plazos de la DOM, escalas de equipamiento y Bomberos. GENERADO.
+- [[tema-escaleras-rampas-evacuacion]] — Entrada para vías de evacuación (Cap. 4.2 OGUC): número y ancho de escaleras, huella y contrahuella, distancias máximas, pasillos, rampas, puertas de escape, barandas y reglas por destino. GENERADO.
+<!-- generado:fin -->

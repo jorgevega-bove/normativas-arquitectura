@@ -23,4 +23,8 @@ relaciones:
 **Artículo 145 bis.-** Tratándose de las obras a que se refieren los incisos cuarto y quinto del artículo 116, previo a la recepción de las obras por parte del Servicio respectivo, éste deberá informar a la Dirección de Obras Municipales sobre la forma en que se ha dado cumplimiento a las obligaciones del artículo 70 y, en los casos que corresponda, a las mitigaciones directas reguladas en el capítulo II del título V.
 
 <!-- generado:inicio -->
+## Referenciado por
+
+### Mencionado en
+- [[lguc-titulo-3-cap-2-parrafo-5]] — Inspecciones y recepciones de obras: artículos 142 a 145 bis (incluidos 144 bis y 145 bis).
 <!-- generado:fin -->

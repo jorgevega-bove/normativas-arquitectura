@@ -22,3 +22,10 @@ relaciones:
 Los documentos a que se refiere el inciso anterior serán especialmente aquellos relacionados, directa o indirectamente, con la aplicación de la Ley General de Urbanismo y Construcciones, de esta Ordenanza o de los Instrumentos de Planificación Territorial, incluyendo los oficios, actas, resoluciones o pronunciamientos, de cualquier naturaleza, que se relacionen con exigencias u obligaciones efectuadas a particulares con motivo de la tramitación de solicitudes o expedientes o bien en respuesta a consultas sobre la aplicación de las materias señaladas.
 
 Las copias solicitadas serán de cargo del requirente, sin perjuicio de los derechos municipales que correspondan.
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Mencionado en
+- [[oguc-titulo-1-cap-1]] — Normas de competencia, definiciones y plazos de la OGUC (arts. 1.1.1 a 1.1.7).
+<!-- generado:fin -->

@@ -19,4 +19,8 @@ modificaciones: []
 Artículo segundo.- Agrégase en el número 7 del artículo 154 del Código del Trabajo, a continuación de la expresión "sexo de los trabajadores" la siguiente frase ", y a los ajustes necesarios y servicios de apoyo que permitan al trabajador con discapacidad un desempeño laboral adecuado".
 
 <!-- generado:inicio -->
+## Referenciado por
+
+### Mencionado en
+- [[ley-20422-transitorios]] — Reúne los artículos transitorios 1 a 6: plazos de accesibilidad, reforma al Código del Trabajo, sucesión de Fonadis y del Registro, y plazos de reglamentos.
 <!-- generado:fin -->

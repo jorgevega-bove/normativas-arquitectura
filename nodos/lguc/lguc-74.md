@@ -27,4 +27,15 @@ Cuando la zona de remodelación y el plan seccional respectivo sean aprobados po
 Asimismo, podrá consultarse en el decreto la fijación de áreas adyacentes beneficiadas cuyas propiedades queden sujetas a reavalúo, sea durante o una vez terminado el proceso de remodelación.
 
 <!-- generado:inicio -->
+## Referenciado por
+
+### Citado por
+- [[lguc-76]] — Las municipalidades con plan regulador pueden declarar zonas de construcción obligatoria: los dueños de sitios eriazos o inmuebles ruinosos o insalubres deben edificar en el plazo fijado, con impuesto progresivo adicional si no.
+- [[lguc-88]] — El Plan Maestro de Regeneración (Seremi Minvu o municipio, con la comunidad) puede desafectar espacios públicos si se compraron todos los inmuebles y modificar normas sin imagen objetivo; requiere concejo, decreto alcaldicio y Diario Oficial.
+- [[oguc-2.1.39]] — Procedimiento para que un municipio con PRC fije una Zona de Remodelación: Plan Seccional, consulta a Intendente e instituciones fiscales (60 días), decreto supremo del Minvu y publicación en el Diario Oficial.
+- [[oguc-2.1.40]] — Procedimiento para que la Seremi Minvu fije una Zona de Remodelación: Plan Seccional, consulta a Intendente, municipios e instituciones fiscales (60 días), decreto supremo con plazos, estímulos e impuestos y publicación en el Diario Oficial.
+- [[oguc-2.1.41]] — Procedimiento para que un municipio con PRC declare Zonas de Construcción Obligatoria: plano catastral 1:1.000 y memoria, propuesta al Minvu con consulta (60 días), decreto supremo y publicación en el Diario Oficial.
+
+### Mencionado en
+- [[lguc-titulo-2-cap-6-parrafo-1]] — Zonas de remodelación: artículos 72 a 75.
 <!-- generado:fin -->

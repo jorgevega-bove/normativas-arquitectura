@@ -32,3 +32,10 @@ relaciones:
 5. Las aposentadurías superiores o inferiores al primer piso, con cabida superior a 500 personas, deberán estar provistas de dos escaleras, ubicadas en lados opuestos.
 
 6. Las escaleras y cajas de escaleras que sirvan los locales destinados al público no podrán tener comunicación alguna con los subterráneos o pisos en el subsuelo del edificio.
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Mencionado en
+- [[oguc-titulo-4-cap-7]] — Teatros y otros locales de reuniones (arts. 4.7.1 a 4.7.25).
+<!-- generado:fin -->

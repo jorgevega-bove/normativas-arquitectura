@@ -22,4 +22,8 @@ relaciones:
 Los funcionarios que contravengan la prohibición anterior serán sancionados por el Alcalde, hasta con su destitución, previa instrucción del sumario correspondiente.
 
 <!-- generado:inicio -->
+## Referenciado por
+
+### Mencionado en
+- [[lguc-titulo-1-cap-2]] — Funcionarios: artículos 8 a 15 de la LGUC.
 <!-- generado:fin -->

@@ -236,4 +236,9 @@ Xilohigrómetro: Instrumento portátil que permite determinar el contenido de hu
 (13) Disponible en http://energiaabierta.cl/reportes/
 
 <!-- generado:inicio -->
+## Referenciado por
+
+### Mencionado en
+- [[ppda-concepcion-cap-2]] — Capítulo de definiciones del Plan; contiene el artículo 3.
+- [[tema-eficiencia-energetica]] — Entrada para acondicionamiento térmico (art. 4.1.10 OGUC, texto D.S. 15 vigente desde 28.11.2025): transmitancia por zona, condensación, infiltración; permiso, recepción y PPDA. GENERADO.
 <!-- generado:fin -->

@@ -19,3 +19,10 @@ relaciones:
 ## Texto literal
 
 **Artículo 4.2.25.** Las puertas de acceso a una escalera de evacuación no pueden obstruir, durante su apertura, más de un tercio del ancho libre requerido para la escalera.
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Mencionado en
+- [[oguc-titulo-4-cap-2]] — Condiciones generales de seguridad: carga de ocupación, alturas mínimas, barandas, vías de evacuación, escaleras, pasillos, rampas, puertas de escape y señalización (arts. 4.2.1 a 4.2.29).
+<!-- generado:fin -->

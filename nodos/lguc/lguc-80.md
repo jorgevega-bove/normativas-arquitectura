@@ -30,4 +30,8 @@ c) Ejecutar los jardines y plantaciones de las áreas verdes de uso público.
 El cobro de los reembolsos que procedan podrá efectuarse en cuotas junto con la contribución de bienes raíces de los respectivos beneficiarios.
 
 <!-- generado:inicio -->
+## Referenciado por
+
+### Mencionado en
+- [[lguc-titulo-2-cap-6-parrafo-3]] — Saneamiento de poblaciones: artículos 79 a 82.
 <!-- generado:fin -->

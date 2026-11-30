@@ -29,4 +29,13 @@ No estarán afectos al congelamiento a que se refiere el inciso anterior, los au
 Las industrias mal ubicadas, que causen molestias o daños al vecindario, deberán trasladarse dentro del plazo que les señale la Municipalidad, previo informe del Departamento de Higiene Ambiental del Servicio Nacional de Salud y de la Secretaría Regional correspondiente del Ministerio de la Vivienda y Urbanismo. Este plazo no será inferior a un año.
 
 <!-- generado:inicio -->
+## Referenciado por
+
+### Citado por
+- [[lguc-59-bis]] — Mientras no se expropie la parte afecta a utilidad pública, no puede aumentarse el volumen existente; se permite reconstruir tras fuerza mayor y una vivienda de hasta dos pisos en lotes sin construcciones; excepciones por el art. 121.
+- [[oguc-2.1.14]] — Los Planos Seccionales precisan trazados, zonificación o usos de un PRC: exposición mínima de 30 días, observaciones 15 días, acuerdo del Concejo y Diario Oficial. Trámite simplificado para predios de hasta 5 ha en zonas industriales exclusivas.
+
+### Mencionado en
+- [[lguc-titulo-2-cap-4]] — Uso del suelo urbano: artículos 57 a 64 (incluidos 59 bis y 60 bis).
+- [[tema-cambio-destino-usos-suelo]] — Tipos de uso de suelo, clases y escalas de equipamiento, actividades en una vivienda, usos congelados, patentes y autorización de cambio de destino. GENERADO, no es texto oficial.
 <!-- generado:fin -->

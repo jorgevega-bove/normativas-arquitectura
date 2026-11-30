@@ -67,4 +67,8 @@ En el caso de programas de compensación de emisiones que consideren la particip
 La compensación de emisiones se formalizará mediante acto administrativo cumpliendo con los requisitos que disponga el Ministerio del Medio Ambiente para tales efectos.
 
 <!-- generado:inicio -->
+## Referenciado por
+
+### Mencionado en
+- [[ppda-concepcion-cap-4-sec-6-2]] — Compensación de emisiones (artículos 53 a 58): obligación para proyectos del SEIA, programa de compensación, caso inmobiliario, publicación y fiscalización.
 <!-- generado:fin -->

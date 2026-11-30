@@ -25,4 +25,12 @@ DEL RÉGIMEN DE COPROPIEDAD INMOBILIARIA
 - [[ley-21442-titulo-1-parrafo-2]] Párrafo 2° De las definiciones
 
 <!-- generado:inicio -->
+## Referenciado por
+
+### Contiene
+- [[ley-21442-titulo-1-parrafo-1]] — Naturaleza jurídica y clasificación de los condominios (artículo 1°).
+- [[ley-21442-titulo-1-parrafo-2]] — Definiciones de la ley de copropiedad (artículo 2°).
+
+### Mencionado en
+- [[ley-21442-articulo-primero]] — Aprueba la ley sobre copropiedad inmobiliaria, en catorce títulos (régimen, derechos, reglamento, administración, bienes, gastos, seguridad, conflictos, constitución, exigencias urbanas y otros), título final y transitorias.
 <!-- generado:fin -->

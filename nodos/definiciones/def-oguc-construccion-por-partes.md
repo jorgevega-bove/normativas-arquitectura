@@ -21,3 +21,10 @@ relaciones:
 ## Texto literal
 
 “Construcción por partes”: ejecución de las obras de edificación o urbanización de un proyecto por partes que pueden recepcionarse independientemente.
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Mencionado en
+- [[tema-permisos-recepcion]] — Qué requiere permiso, tipos de permiso, CIP, anteproyecto, acta de observaciones, derechos, modificación de proyecto (5.1.17, 5.1.18, D.S. 68), caducidad y recepción definitiva. GENERADO, no es texto oficial.
+<!-- generado:fin -->

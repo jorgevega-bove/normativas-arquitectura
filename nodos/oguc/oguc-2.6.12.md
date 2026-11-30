@@ -25,3 +25,25 @@ En ningún caso el proyecto podrá superar las superficies de sombra parciales q
 <!-- pág. 197 -->
 
 Adicionalmente, sin perjuicio de los distanciamientos mínimos establecidos en el artículo 2.6.3. o en el respectivo Instrumento de Planificación Territorial, las edificaciones aisladas que se acojan al artículo 2.6.11., además deberán cumplir a partir de los 10,5 m de altura, con un distanciamiento hacia los predios vecinos no inferior a 1/6, 1/5 o 1/4 de la altura total de la edificación, según se trate de edificaciones ubicadas en cada una de las agrupaciones de regiones indicadas en la tabla de rasantes inserta en el inciso sexto del artículo 2.6.3. de esta Ordenanza, respectivamente. En los casos de edificaciones aisladas que consulten retranqueos sobre los 10,5 m de altura, el distanciamiento antes mencionado se medirá en relación a la altura de cada uno de ellos, altura que corresponderá a la distancia vertical expresada en metros, entre el suelo natural y la altura de cada uno de dichos retranqueos. En el caso de la edificación aislada por sobre la edificación continua, la altura total de la edificación para aplicar dicho distanciamiento, se medirá a partir de la altura máxima permitida para la edificación continua.
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Citado por
+- [[ddu-456]] — Circular DDU 456
+
+### Interpretado por
+- [[ddu-168]] — Instruye aplicar los arts. 2.6.11 a 2.6.14 OGUC: la edificación aislada puede sobrepasar rasantes si su sombra y altura no superan las del volumen teórico, con distanciamientos desde 10,50 m. Modificada por DDU 456.
+- [[ddu-270]] — Instruye sobre el distanciamiento a predios vecinos (1/6, 1/5 o 1/4 de la altura, desde 10,50 m) que el art. 2.6.12 OGUC exige a edificaciones aisladas acogidas al art. 2.6.11, incluso sobre edificación continua.
+- [[ddu-497]] — Circular DDU 497
+- [[ddu-esp-16-08]] — Circular DDU-Específica N° 16/2008
+
+### Ilustrado por
+- [[ddu-497-fig-1]] — Circular DDU 497, Esquema 1 (sin escala)
+
+### Mencionado en
+- [[oguc-titulo-2-cap-6]] — Agrupamiento de los edificios y su relación con el suelo: sistemas de agrupamiento, rasantes, distanciamientos, alturas, coeficientes, subdivisión, conjuntos armónicos y densidad (arts. 2.6.1 a 2.6.19).
+- [[tema-distanciamientos-adosamiento]] — Entrada para distanciamientos a deslindes (tabla del art. 2.6.3), adosamiento (40%, 3,5 m, 45°, muro F-60; art. 2.6.2), vanos hacia el vecino y distancias entre edificios de un mismo proyecto. GENERADO.
+- [[tema-rasantes]] — Entrada para rasantes (80°, 70°, 60° por región), su punto y nivel de aplicación, el volumen teórico y la opción de superarlas por sombra proyectada (arts. 2.6.11 a 2.6.14 OGUC). GENERADO, no es texto oficial.
+- [[tema-sistemas-agrupamiento]] — Entrada para los tipos de agrupamiento (aislada, pareada, continua), el pareo simultáneo, la edificación continua y sus excepciones, aislada sobre continua y ampliaciones de casas pareadas. GENERADO.
+<!-- generado:fin -->

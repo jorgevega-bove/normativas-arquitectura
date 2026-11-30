@@ -23,4 +23,8 @@ relaciones:
 La regeneración de barrios o conjuntos habitacionales altamente deteriorados o irrecuperables requiere la aprobación de una estrategia de intervención, denominada Plan Maestro de Regeneración, compuesto por acciones y obras tendientes a dar respuesta a las problemáticas diagnosticadas, mediante la rehabilitación, construcción o reconstrucción de viviendas; la dotación de equipamiento comunitario y áreas verdes; el mejoramiento del estándar de urbanización; la gestión de la movilidad habitacional y la organización comunitaria, entre otras.
 
 <!-- generado:inicio -->
+## Referenciado por
+
+### Mencionado en
+- [[lguc-titulo-2-cap-8]] — Regeneración de barrios o conjuntos habitacionales de vivienda de interés público altamente segregados o deteriorados: artículos 87 a 91.
 <!-- generado:fin -->

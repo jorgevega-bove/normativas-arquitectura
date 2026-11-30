@@ -28,3 +28,11 @@ Cursa con alcance el decreto N° 10, de 2025, del Ministerio de Vivienda y Urban
 Esta Contraloría General ha dado curso al instrumento del epígrafe, que modifica el decreto N° 47, de 1992, del Ministerio de Vivienda y Urbanismo, Ordenanza General de Urbanismo y Construcciones (OGUC), en materia de técnicas habilitantes alternativas al permiso o autorización para la ejecución de obras, en los términos que indica.
 
 No obstante, considerando que las disposiciones que habilitan la ejecución de obras mediante la presentación y archivo de declaraciones juradas regirán a partir de la publicación del decreto en estudio respecto de las zonas que hubieren sido decretadas <!-- pág. 572 --> como afectadas por catástrofe, esta Sede de Control entiende que ese Ministerio publicará en la misma oportunidad, en su sitio electrónico, los formularios de declaraciones juradas elaborados por su División de Desarrollo Urbano.
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Mencionado en
+- [[oguc-anexo]] — Anexo de la OGUC con los artículos transitorios y las disposiciones de Contraloría de cada decreto modificatorio, desde el D.S. 89 de 1998 hasta el D.S. 29 de 2026.
+- [[tema-catastrofe-reconstruccion]] — Entrada para construir, reparar o regularizar en zonas de catástrofe: art. 116 bis D LGUC y Título 7 OGUC (permisos, recepciones y declaraciones juradas simplificadas, rol de la SEREMI). GENERADO.
+<!-- generado:fin -->

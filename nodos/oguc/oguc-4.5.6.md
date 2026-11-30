@@ -30,3 +30,11 @@ relaciones:
 Con el mismo objeto indicado en el inciso anterior, la superficie y volumen mínimos del recinto destinado a estar-comedor-estudio en hogares estudiantiles será de 1,80 m2 por alumno y de 3,00 m3 por alumno, respectivamente. La superficie y volumen mínimos de los dormitorios de estos hogares será de 5,00 m2 por cama o litera a nivel de piso y de 6,00 m3 por alumno, respectivamente.
 
 Los recintos nombrados en los incisos primero y segundo del presente artículo deberán tener, además, una altura mínima de 2,20 m de piso a cielo.
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Mencionado en
+- [[oguc-titulo-4-cap-5]] — Locales escolares y hogares estudiantiles (arts. 4.5.1 a 4.5.14).
+- [[tema-habitabilidad]] — Entrada para habitabilidad (Cap. 4.1 OGUC): locales habitables, altura mínima 2,30 m, ventanas, ductos, acústica, distancias entre edificios de un proyecto, mansarda y exigencias por destino. GENERADO.
+<!-- generado:fin -->

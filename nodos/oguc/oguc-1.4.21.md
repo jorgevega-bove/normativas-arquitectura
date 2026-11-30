@@ -37,3 +37,11 @@ f) Número y fecha del Certificado de Informaciones Previas que sirvió de base 
 g) Normas especiales a las cuales se acoge.
 
 Sin perjuicio de lo anterior, la Dirección de Obras, en el mismo plazo de sesenta días, deberá informar de tales actuaciones al Concejo Municipal y a las Juntas de Vecinos de la unidad vecinal correspondiente; asimismo, se deberá mantener a disposición de cualquier persona que lo requiera, los antecedentes completos relacionados con dichas aprobaciones o permisos.
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Mencionado en
+- [[oguc-titulo-1-cap-4]] — Disposiciones comunes a los permisos de urbanización y edificación (arts. 1.4.1 a 1.4.22): solicitudes, antecedentes, certificados, plazos, vigencia y sistema de información.
+- [[tema-permisos-recepcion]] — Qué requiere permiso, tipos de permiso, CIP, anteproyecto, acta de observaciones, derechos, modificación de proyecto (5.1.17, 5.1.18, D.S. 68), caducidad y recepción definitiva. GENERADO, no es texto oficial.
+<!-- generado:fin -->

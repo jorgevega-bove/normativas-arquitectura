@@ -19,4 +19,9 @@ relaciones:
 **Artículo 28:** En un plazo de doce meses, contado desde la entrada en vigencia del presente decreto, el SERVIU, con apoyo de la SEREMI de Vivienda y Urbanismo, deberá reforzar la fiscalización de las obras financiadas a través de programas de subsidios del mejoramiento térmico de viviendas del MINVU, de conformidad a la disponibilidad presupuestaria para dicha función.
 
 <!-- generado:inicio -->
+## Referenciado por
+
+### Mencionado en
+- [[ppda-concepcion-cap-3-sec-3-4]] — Fiscalización y capacitación de los programas de mejoramiento térmico (artículo 28).
+- [[tema-eficiencia-energetica]] — Entrada para acondicionamiento térmico (art. 4.1.10 OGUC, texto D.S. 15 vigente desde 28.11.2025): transmitancia por zona, condensación, infiltración; permiso, recepción y PPDA. GENERADO.
 <!-- generado:fin -->

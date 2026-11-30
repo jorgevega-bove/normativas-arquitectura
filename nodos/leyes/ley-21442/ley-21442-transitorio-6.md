@@ -19,4 +19,8 @@ modificaciones: []
 Artículo 6°.- El reglamento de la ley y el del Registro Nacional de Administradores de Condominios deberán dictarse dentro del plazo de doce meses, contado desde la publicación de la presente ley y deberán ser sometidos a consulta pública, por un plazo no inferior a treinta días.
 
 <!-- generado:inicio -->
+## Referenciado por
+
+### Mencionado en
+- [[ley-21442-transitorios]] — Disposiciones transitorias (artículos 1° a 11): reglamento de condominios antiguos, administradores en ejercicio, programas de viviendas sociales, plan de emergencia, seguros, plazos de reglamentos, estacionamientos y registro.
 <!-- generado:fin -->

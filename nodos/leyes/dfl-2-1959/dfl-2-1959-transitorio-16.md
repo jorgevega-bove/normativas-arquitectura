@@ -21,4 +21,8 @@ Artículo 16. Las Municipalidades deberán pronunciarse antes del 31 de Enero de
 Se aplicará también la norma del artículo 7.o de este decreto con fuerza de ley a todas las poblaciones, edificios o conjuntos habitacionales que construyan directamente las instituciones de previsión por aplicación del artículo 6.o transitorio.
 
 <!-- generado:inicio -->
+## Referenciado por
+
+### Mencionado en
+- [[dfl-2-1959-transitorios]] — Agrupa los 18 artículos transitorios del DFL 2/1959: recepción de obras anteriores, rebajas de deudas, régimen de la Ordenanza de Construcciones Económicas, traspaso de personal y contratos de las cajas de previsión.
 <!-- generado:fin -->

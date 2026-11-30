@@ -29,3 +29,15 @@ En caso que se contemplen servidumbres de paso entre los distintos predios ésta
 Las normas urbanísticas se aplicarán a los proyectos de que trata este artículo como si se tratara de un solo predio, y en el caso que el predio o los predios queden afectos a dos o más zonas o subzonas del instrumento de planificación territorial, se aplicará lo preceptuado en el artículo 2.1.21. de esta Ordenanza.
 
 En caso de aprobarse un proyecto acogido a Conjunto Armónico emplazado en dos o más predios, el Director de Obras Municipales dictará la resolución del permiso de edificación acogiendo dicho proyecto a Conjunto Armónico. En estos casos, para efectos del control de las normas urbanísticas utilizadas por el total del proyecto, la Dirección de Obras Municipales deberá llevar un registro separado de los proyectos que se aprueben en conformidad al presente artículo.
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Citado por
+- [[ddu-esp-95-07]] — Circular DDU-Específica N° 95/2007
+- [[oguc-2.6.4]] — Conjunto Armónico: terreno de 2.500 m2 o más, manzana o fusión predial, o junto a Monumentos o inmuebles de conservación histórica; exige frente de 20 m a vía de 20 m (calzada 14 m desde 5.000 m2) y mejorar el espacio público.
+
+### Mencionado en
+- [[oguc-titulo-2-cap-6]] — Agrupamiento de los edificios y su relación con el suelo: sistemas de agrupamiento, rasantes, distanciamientos, alturas, coeficientes, subdivisión, conjuntos armónicos y densidad (arts. 2.6.1 a 2.6.19).
+- [[tema-conjunto-armonico-fusion]] — Entrada para el conjunto armónico (condiciones de dimensión y localización, aumentos de constructibilidad y altura, proyectos en varios predios) y el +30% de constructibilidad por fusión (art. 63 LGUC). GENERADO.
+<!-- generado:fin -->

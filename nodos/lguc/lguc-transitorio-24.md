@@ -28,4 +28,8 @@ Disposición transitoria de la ley N°20.331, D.O. 12.02.2009.
 Las declaratorias de utilidad pública que renueven su vigencia conforme a las disposiciones del inciso primero de este artículo podrán prorrogarse, conforme a las disposiciones establecidas en el inciso cuarto del artículo 59 del decreto con fuerza de ley N°458, de 1975, Ley General de Urbanismo y Construcciones.
 
 <!-- generado:inicio -->
+## Referenciado por
+
+### Mencionado en
+- [[lguc-transitorios]] — Artículos transitorios de la LGUC: 49 disposiciones del DFL 458 original y de leyes y decretos posteriores sobre regularizaciones, antenas, zonas de catástrofe, utilidad pública y aportes al espacio público.
 <!-- generado:fin -->

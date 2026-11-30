@@ -174,3 +174,10 @@ ORDENANZA GENERAL DE URBANISMO Y CONSTRUCCIONES
 | 2 | D.O. 16.03.26 | * | Modifica Disposición Transitoria incorporada a la Ordenanza General de<br>Urbanismo y Construcciones por D.S. 33 (D.O. 30.09.24) para prorrogar<br>permisos y se aumenta a 30 meses. |
 | 5 | D.O. 22.05.26 | 22.06.26 | Modifica en materia de urbanizaciones voluntarias (Ley N° 21.558) y adecúa el art. 3.1.8. a la Ley N° 21.718. Arts. 1.1.2, 1.4.4, 1.4.22, 2.2.1, 2.2.4, 2.2.4 Bis (nuevo; el anterior pasa a ser 2.2.4 Bis A), 2.2.5, 2.2.9, 2.6.4, 3.1.1, 3.1.4, 3.1.5, 3.1.6, 3.1.7, 3.1.8, 3.2.5, 3.2.11, 3.3.1, 3.4.1, 3.4.3, 5.1.5, 7.2.1, 7.2.2, 7.2.3 y 7.3.3, y disposición transitoria. *(Fila agregada el 2026-11-30; el decreto no estaba en la versión MINVU de marzo de 2026.)* |
 | 68 | D.O. 02.10.26 | * | Modifica en diversas materias, con el objetivo de su modernización y actualización, y acelerar los proyectos de reconstrucción en zonas de catástrofe. Arts. 1.5.1, 2.1.17, 2.1.22, 2.4.1, 2.6.4, 2.6.5, 2.6.6, 2.6.7, 2.6.9, 2.6.19, 5.1.1, 7.2.1 y 7.2.3, y disposición transitoria. |
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Mencionado en
+- [[oguc]] — Raíz de la OGUC: resumen de modificaciones, artículos primero a tercero, Títulos 1 a 7 (disposiciones, planificación, urbanización, arquitectura, construcción, normas especiales y catástrofes), transitorios y anexo.
+<!-- generado:fin -->

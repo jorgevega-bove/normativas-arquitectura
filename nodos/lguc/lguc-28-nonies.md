@@ -30,4 +30,11 @@ La infracción de los deberes señalados en los incisos anteriores será conside
 Serán aplicables las mismas reglas para las propuestas de modificación de instrumentos de planificación territorial que se tramiten vía enmienda, plan seccional de remodelación, plan maestro de regeneración o cualquier otro mecanismo simplificado.
 
 <!-- generado:inicio -->
+## Referenciado por
+
+### Citado por
+- [[oguc-2.1.4-ter]] — Los particulares pueden proponer por escrito a municipios o Seremi nuevos IPT o modificaciones, con contenido mínimo (identificación, instrumento, descripción y fundamentos); la autoridad responde fundadamente y la menciona en la memoria.
+
+### Mencionado en
+- [[lguc-titulo-2-cap-2-parrafo-preliminar]] — Ámbitos de competencia y medidas de transparencia en la planificación urbana: artículos 28 a 28 undecies.
 <!-- generado:fin -->

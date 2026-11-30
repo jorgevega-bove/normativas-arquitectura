@@ -30,3 +30,19 @@ Los Planes Reguladores Comunales podrán establecer las características que deb
 En las zonas típicas, sectores aledaños a Monumentos Nacionales y en las zonas de conservación histórica, los Planos Seccionales podrán establecer condiciones urbanísticas especiales en cuanto al agrupamiento de los edificios y su relación con el suelo.
 
 En los casos que el Plan Regulador Comunal o Seccional no consulte disposiciones sobre los sistemas de agrupamiento de las construcciones, éstas serán de libre determinación.
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Citado por
+- [[oguc-2.6.2]] — Adosamiento al deslinde: hasta 40% del deslinde común, altura máx. 3,5 m, envolvente de 45°, muro de 2 m mín. con F-60; no en antejardín. Se excede con autorización notarial del vecino; estacionamientos cubiertos hasta 2,5 m.
+
+### Interpretado por
+- [[ddu-esp-03-14]] — Circular DDU-Específica N° 03/2014
+
+### Mencionado en
+- [[oguc-titulo-2-cap-6]] — Agrupamiento de los edificios y su relación con el suelo: sistemas de agrupamiento, rasantes, distanciamientos, alturas, coeficientes, subdivisión, conjuntos armónicos y densidad (arts. 2.6.1 a 2.6.19).
+- [[tema-antejardin]] — Entrada para lo que se puede construir en el antejardín (caseta, pérgola, estacionamientos de visita), subterráneos y adosamientos bajo o en él, ochavos y cuerpos salientes (balcones, volados). GENERADO.
+- [[tema-distanciamientos-adosamiento]] — Entrada para distanciamientos a deslindes (tabla del art. 2.6.3), adosamiento (40%, 3,5 m, 45°, muro F-60; art. 2.6.2), vanos hacia el vecino y distancias entre edificios de un mismo proyecto. GENERADO.
+- [[tema-sistemas-agrupamiento]] — Entrada para los tipos de agrupamiento (aislada, pareada, continua), el pareo simultáneo, la edificación continua y sus excepciones, aislada sobre continua y ampliaciones de casas pareadas. GENERADO.
+<!-- generado:fin -->

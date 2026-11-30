@@ -32,4 +32,19 @@ Del Daño Ambiental
 - [[ley-19300-59]] Artículo 59 (derogado)
 
 <!-- generado:inicio -->
+## Referenciado por
+
+### Contiene
+- [[ley-19300-51]] — Quien cause daño ambiental por culpa o dolo responde conforme a esta ley; prevalecen las leyes especiales y, en lo no previsto, rige el título del Código Civil sobre delitos y cuasidelitos.
+- [[ley-19300-52]] — Se presume la responsabilidad del autor del daño ambiental si infringe normas de calidad, emisión, planes de prevención o descontaminación, regulaciones de emergencia o normas de protección ambiental; la indemnización exige relación causal.
+- [[ley-19300-53]] — El daño ambiental da acción para reparar el medio ambiente, sin perjuicio de la acción indemnizatoria del directamente afectado; no procede si el autor cumplió un plan de reparación aprobado por la SMA.
+- [[ley-19300-54]] — Pueden ejercer la acción ambiental de reparación los afectados, las municipalidades y el Estado por el Consejo de Defensa del Estado; cualquier persona puede pedir al municipio que demande en 45 días.
+- [[ley-19300-55]] — Si los responsables de fuentes sujetas a planes de prevención, descontaminación o emergencia cumplen íntegramente, solo cabe la acción indemnizatoria del personalmente afectado, salvo daño por causas no contempladas en el plan.
+- [[ley-19300-56]] — Derogado.
+- [[ley-19300-57]] — Derogado.
+- [[ley-19300-58]] — Derogado.
+- [[ley-19300-59]] — Derogado.
+
+### Mencionado en
+- [[ley-19300-titulo-3]] — Título III, responsabilidad por daño ambiental: régimen de responsabilidad, presunciones, acción de reparación y su titularidad, tribunal competente y prescripción.
 <!-- generado:fin -->

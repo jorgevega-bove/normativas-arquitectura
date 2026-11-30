@@ -47,3 +47,13 @@ PDF oficial: <https://www.minvu.gob.cl/wp-content/uploads/2019/07/5.1.2.1.3-DJ-d
 ## Fundamento
 
 [[oguc-1.6.3]] [[oguc-1.6.4]] [[oguc-1.2.2]] [[lguc-130]] [[oguc-1.6.6]] [[oguc-5.1.7]] [[lguc-143]] [[lguc-116-bis]].
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Formulario usado por
+- [[tramite-declaracion-jurada-inicio-obras]] — Procedimiento obligatorio, en vez del permiso, para las obras que la OGUC enumera (alteraciones, reparaciones, reconstrucciones y demoliciones fuera de áreas patrimoniales, ampliaciones de vivienda social, ciertas obras nuevas y obras menores, piscinas a ≤1,5 m del deslinde, edificaciones complementarias al área verde, edificación, ampliación, reconstrucción y reposición de viviendas en zonas de catástrofe): formulario, antecedentes, 0,75 % de derechos, archivo sin revisión previa y vigencia de 3 años. GENERADO, no es texto oficial.
+
+### Mencionado en
+- [[form-5.1.2.3.3]] — Declaración jurada de término de ejecución de piscinas privadas a 1,5 m o menos del deslinde, con nómina de profesionales, modificaciones menores y antecedentes. GENERADO, no es texto oficial.
+<!-- generado:fin -->

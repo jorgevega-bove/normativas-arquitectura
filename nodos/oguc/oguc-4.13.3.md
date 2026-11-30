@@ -19,3 +19,10 @@ relaciones:
 ## Texto literal
 
 **Artículo 4.13.3.** Los accesos a los terminales de servicios de locomoción colectiva urbana, así como los espacios interiores, deberán diseñarse y construirse de acuerdo con los criterios técnicos contenidos en el Manual de Vialidad Urbana "Recomendaciones para el Diseño de Elementos de Infraestructura Vial Urbana" (REDEVU), aprobado por D.S. N°827, de 2008, del Ministerio de Vivienda y Urbanismo, o en el instrumento que lo reemplace, en tanto tales indicaciones no se contrapongan con esta Ordenanza.
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Mencionado en
+- [[oguc-titulo-4-cap-13]] — Terminales de locomoción colectiva urbana: terminales de vehículos y depósitos, terminales externos y estaciones de intercambio modal (arts. 4.13.1 a 4.13.12).
+<!-- generado:fin -->

@@ -22,4 +22,13 @@ relaciones:
 **Artículo 21.-** Las infracciones a las disposiciones de esta ley, de su ordenanza general y de los instrumentos de planificación territorial serán de conocimiento del Juez de Policía Local respectivo. Tratándose de la responsabilidad de las personas jurídicas se estará a lo dispuesto en el artículo 28 de la Ley Nº 18.287. En caso de disolución, mientras esté pendiente el plazo de prescripción, las acciones se seguirán en contra de los que eran sus representantes legales a la fecha de la infracción.
 
 <!-- generado:inicio -->
+## Referenciado por
+
+### Citado por
+- [[lguc-147]] — El incumplimiento de lo resuelto por el DOM se sanciona según arts. 20 y 21; el juez fija un último plazo para regularizar y luego ordena la clausura de la obra, alzable solo para subsanar las observaciones.
+- [[lguc-159-bis]] — Ascensores, montacargas y escaleras o rampas mecánicas deben instalarse y mantenerse por inscritos en registro Minvu, con certificación periódica visible e ingresada a la DOM. Multa de hasta 150 UF al propietario.
+- [[oguc-5.9.5]] — Instalación, mantención mensual y certificación (cada 1 o 2 años según destino) de ascensores, montacargas y escaleras mecánicas: normas NCh, registro Ley 20.296, plano general con número único, documentos de recepción y carpeta de ascensores.
+
+### Mencionado en
+- [[lguc-titulo-1-cap-4]] — Sanciones: artículos 20 a 26 de la LGUC.
 <!-- generado:fin -->

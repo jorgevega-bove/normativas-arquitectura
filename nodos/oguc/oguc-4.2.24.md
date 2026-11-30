@@ -24,3 +24,10 @@ relaciones:
 El ancho libre de salida, en ningún caso, podrá ser menor a 0,80 m, y el espesor horizontal del umbral de la puerta o vano de escape no podrá ser mayor a 0,60 m.
 
 En el piso de salida del edificio, la puerta de salida de la escalera de evacuación tendrá un ancho nominal de hoja no menor a 0,90 m.
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Mencionado en
+- [[oguc-titulo-4-cap-2]] — Condiciones generales de seguridad: carga de ocupación, alturas mínimas, barandas, vías de evacuación, escaleras, pasillos, rampas, puertas de escape y señalización (arts. 4.2.1 a 4.2.29).
+<!-- generado:fin -->

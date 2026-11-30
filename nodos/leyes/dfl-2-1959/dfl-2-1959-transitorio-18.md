@@ -19,4 +19,8 @@ modificaciones: []
 Artículo 18. Las Municipalidades deberán pronunciarse antes del 30 de Abril de 1960 sobre las solicitudes de recepción de poblaciones, edificios o conjuntos habitacionales presentadas por las instituciones de previsión con anterioridad al 30 de Noviembre de 1959, y si no se pronunciaren dentro de ese plazo, o si el pronunciamiento fuera adverso, se aplicará la norma del artículo 7.o.
 
 <!-- generado:inicio -->
+## Referenciado por
+
+### Mencionado en
+- [[dfl-2-1959-transitorios]] — Agrupa los 18 artículos transitorios del DFL 2/1959: recepción de obras anteriores, rebajas de deudas, régimen de la Ordenanza de Construcciones Económicas, traspaso de personal y contratos de las cajas de previsión.
 <!-- generado:fin -->

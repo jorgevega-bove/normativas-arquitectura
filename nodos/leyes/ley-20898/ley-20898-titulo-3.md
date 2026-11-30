@@ -26,4 +26,13 @@ Regularización de viviendas financiadas con subsidios para atender la catástro
 - [[ley-20898-11]] Artículo 11
 
 <!-- generado:inicio -->
+## Referenciado por
+
+### Contiene
+- [[ley-20898-9]] — Los SERVIU pueden obtener en dos años permiso y recepción simultáneos para viviendas con subsidio del terremoto de 2010 sin permiso o recepción, si cumplen requisitos de proyecto aprobado, zona de catástrofe y damnificado inscrito.
+- [[ley-20898-10]] — Solicitud de los SERVIU a la DOM para viviendas del terremoto: certificado de requisitos, propietario y planos aprobados; la DOM resuelve en 30 días hábiles y no se pagan derechos municipales.
+- [[ley-20898-11]] — El procedimiento para viviendas del terremoto no regulariza ampliaciones posteriores al certificado del SERVIU; para ellas se usa el Título I, el art. 166 LGUC u otras leyes.
+
+### Mencionado en
+- [[ley-20898]] — Ley del Mono: regularización simplificada de viviendas de autoconstrucción, edificaciones de microempresa inofensiva o equipamiento social y viviendas con subsidio del terremoto de 2010; incluye disposiciones generales.
 <!-- generado:fin -->

@@ -18,3 +18,10 @@ relaciones:
 ## Texto literal
 
 **Artículo 5.5.4.** El Presidente de la República podrá prohibir el comercio de los materiales y elementos de construcción a que se refiere el artículo anterior y, previo informe de la División Técnica de Estudios y Fomento Habitacional del Ministerio de Vivienda y Urbanismo, ordenar el decomiso consiguiente sin perjuicio de las demás sanciones que sean procedentes.
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Mencionado en
+- [[oguc-titulo-5-cap-5]] — Capítulo sobre materiales de construcción (arts. 5.5.1 a 5.5.7).
+<!-- generado:fin -->

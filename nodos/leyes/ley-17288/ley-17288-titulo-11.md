@@ -24,4 +24,11 @@ De los Recursos.
 - [[ley-17288-45]] Artículo 45
 
 <!-- generado:inicio -->
+## Referenciado por
+
+### Contiene
+- [[ley-17288-45]] — La Ley de Presupuesto consulta anualmente los fondos del Consejo de Monumentos Nacionales; los juzgados ingresan mensualmente a una cuenta especial a su orden el producto de las multas por infracciones a la ley.
+
+### Mencionado en
+- [[ley-17288]] — Ley de Monumentos Nacionales. Cubre monumentos históricos, públicos, arqueológicos y paleontológicos, conservación de caracteres ambientales (zonas típicas), santuarios de la naturaleza, registro y recursos; deroga el DL 651 de 1925.
 <!-- generado:fin -->

@@ -92,4 +92,11 @@ Los fabricantes de grupos electrógenos de desplazamiento volumétrico por cilin
 Los titulares de grupos electrógenos de desplazamiento volumétrico por cilindro del motor mayor o igual a 30 litros, deberán acreditar que el tipo o familia del grupo electrógeno nuevo cumple con lo exigido en la Tabla Nº30 y Tabla Nº33, según corresponda, de acuerdo al método de medición en terreno descrito en el volumen 40 del Código de Regulaciones Federales (CFR) de la Agencia Ambiental de los Estados Unidos (US-EPA). El protocolo para el desarrollo de esta medición será definido por la Superintendencia del Medio Ambiente, antes de tres meses de entrar en vigencia la exigencia del límite de emisión respectivo. Los resultados de las mediciones deberán ser informados a la Superintendencia del Medio Ambiente antes de iniciar la operación del equipo.
 
 <!-- generado:inicio -->
+## Referenciado por
+
+### Citado por
+- [[ppda-concepcion-61]] — Los grupos electrógenos cumplen los límites en los plazos del decreto, salvo que antes del plazo del artículo 59 se publique una norma de emisión nacional, que entonces prevalece.
+
+### Mencionado en
+- [[ppda-concepcion-cap-4-sec-7]] — Control de emisiones de grupos electrógenos (artículos 59 a 61): límites de emisión, mantenciones y relación con una eventual norma nacional.
 <!-- generado:fin -->

@@ -21,4 +21,11 @@ Artículo 11. No obstante lo dispuesto en el presente decreto con fuerza de ley,
 Las normas señaladas en el artículo 33.o del decreto con fuerza de ley número 39, de 21 de Noviembre de 1959, serán aplicables a las ventas que hagan los organismos señalados en el inciso anterior, respecto de los inmuebles que adquieran en virtud de la autorización que les confiere dicho inciso.
 
 <!-- generado:inicio -->
+## Referenciado por
+
+### Citado por
+- [[dfl-2-1959-transitorio-14]] — Los préstamos hipotecarios de cajas de previsión para vender viviendas de los transitorios 6 y 11 se reajustan según el art. 68 más interés; se excluyen las ya asignadas o con más de 50% invertido al 30.7.1959.
+
+### Mencionado en
+- [[dfl-2-1959-transitorios]] — Agrupa los 18 artículos transitorios del DFL 2/1959: recepción de obras anteriores, rebajas de deudas, régimen de la Ordenanza de Construcciones Económicas, traspaso de personal y contratos de las cajas de previsión.
 <!-- generado:fin -->

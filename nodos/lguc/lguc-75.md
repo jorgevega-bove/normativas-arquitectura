@@ -21,4 +21,11 @@ relaciones:
 **Artículo 75º.-** Las características técnicas mínimas que deberán tener los "Planes Seccionales de Zonas de Remodelación" y el procedimiento para su aprobación y aplicación serán regulados en la Ordenanza General.
 
 <!-- generado:inicio -->
+## Referenciado por
+
+### Citado por
+- [[ley-20958-1]] — Modifica la LGUC: planos de detalle (art. 28 ter) y Título V (arts. 168-186) con mitigaciones viales (informe IMIV, plazo de 60 días), aportes al espacio público en dinero u obras, planes de inversión y aportes reembolsables.
+
+### Mencionado en
+- [[lguc-titulo-2-cap-6-parrafo-1]] — Zonas de remodelación: artículos 72 a 75.
 <!-- generado:fin -->

@@ -23,4 +23,8 @@ Las normas anteriores no se aplicarán a los casos de viviendas que el 30 de Jul
 Tampoco se aplicarán las normas dispuestas en el inciso 1° de este artículo a aquellas viviendas que al 30 de julio de 1959 estaban en construcción por cuenta de las instituciones de Previsión indicadas en el artículo 48° de este decreto con fuerza de ley 108 y en las cuales a dicha fecha, se habia invertido más del 50% de su costo final.
 
 <!-- generado:inicio -->
+## Referenciado por
+
+### Mencionado en
+- [[dfl-2-1959-transitorios]] — Agrupa los 18 artículos transitorios del DFL 2/1959: recepción de obras anteriores, rebajas de deudas, régimen de la Ordenanza de Construcciones Económicas, traspaso de personal y contratos de las cajas de previsión.
 <!-- generado:fin -->

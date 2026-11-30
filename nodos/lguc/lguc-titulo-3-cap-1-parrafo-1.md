@@ -27,4 +27,12 @@ PARRAFO 1º.- Del diseño de obras de urbanización y edificación
 - [[lguc-106]] Artículo 106
 
 <!-- generado:inicio -->
+## Referenciado por
+
+### Contiene
+- [[lguc-105]] — El diseño de obras de urbanización y edificación debe cumplir los estándares de la Ordenanza General: vialidad, áreas verdes, rasantes, alturas, dimensiones mínimas, seguridad, habitabilidad, sanitarios, áreas de riesgo y prevención del delito.
+- [[lguc-106]] — Los materiales y sistemas de construcción deben cumplir las Normas Técnicas del Minvu o del INN; las empresas sanitarias y energéticas deben entregar la información requerida para el proyecto en 10 días.
+
+### Mencionado en
+- [[lguc-titulo-3-cap-1]] — Normas de diseño: diseño de obras de urbanización y edificación, conjuntos armónicos, y edificios acogidos a la Ley de Propiedad Horizontal.
 <!-- generado:fin -->

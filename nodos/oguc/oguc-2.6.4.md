@@ -79,3 +79,23 @@ Solo se podrán hacer las exigencias a que alude la letra b) del inciso anterior
 Las obras que se deban realizar en conformidad a los dos incisos anteriores del presente artículo deberán tramitarse en conformidad al artículo 3.1.6. de esta Ordenanza y deberán ejecutarse y contar con recepción final previa o conjuntamente con las obras de edificación.
 
 *[Modificado por D.S. 5 – D.O. 22.05.2026, reemplaza los incisos tercero y cuarto (vigente desde el 22.06.2026).]*
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Citado por
+- [[ddu-168]] — Instruye aplicar los arts. 2.6.11 a 2.6.14 OGUC: la edificación aislada puede sobrepasar rasantes si su sombra y altura no superan las del volumen teórico, con distanciamientos desde 10,50 m. Modificada por DDU 456.
+- [[ddu-esp-03-08]] — El beneficio de fusión predial del art. 63 LGUC (+30% de coeficiente de constructibilidad) no permite aumentar la densidad máxima fijada por el plan regulador; esta solo se aumenta por las vías que la circular indica.
+- [[oguc-2.6.5]] — Los Conjuntos Armónicos por dimensión pueden exceder la constructibilidad del plan regulador hasta 50% (terreno o manzana) o 30% (fusión predial); hasta 75% si son viviendas de hasta 90 m2 en los casos del art. 2.1.22.
+- [[oguc-2.6.7]] — Conjuntos Armónicos por localización y ampliación (monumentos o inmuebles de conservación histórica) pueden aumentar la constructibilidad hasta 50%, y hasta 75% si son viviendas de hasta 90 m2 en situaciones del art. 2.1.22.
+- [[oguc-2.6.15]] — Un conjunto armónico puede dividirse en partes (predios de al menos 2.500 m2) o emplazarse en 2 o más predios colindantes con solicitud firmada por todos los dueños, plano de emplazamiento, servidumbres y registro especial de la DOM.
+
+### Es fundamento de
+- [[tramite-fusion-predial]] — Cómo unir dos o más predios en uno ante la DOM: solicitud con declaración de dominio y plano firmado por propietario y arquitecto; la DOM aprueba sin más trámite (15 días hábiles según art. 118 LGUC); da 30 % más de constructibilidad y, desde 2.500 m², acceso a conjunto armónico (cuyas obras de vía y espacio público se tramitan con permiso de urbanización del art. 3.1.6); incluye la subdivisión y fusión simultánea. GENERADO, no es texto oficial.
+- [[tramite-urbanizacion-voluntaria]] — Cómo ejecutar obras de urbanización por iniciativa propia sin dividir el suelo (D.S. 5/2025): en el espacio público existente (cualquier interesado, con garantía por el total de las obras) o al interior del propio predio (propietario, con cesión gratuita de lo urbanizado); casos permitidos del art. 2.2.4 Bis, autorización previa de la municipalidad, permiso de la DOM con los antecedentes del art. 3.1.6, recepción definitiva y sin certificado de urbanización garantizada. GENERADO, no es texto oficial.
+
+### Mencionado en
+- [[oguc-titulo-2-cap-6]] — Agrupamiento de los edificios y su relación con el suelo: sistemas de agrupamiento, rasantes, distanciamientos, alturas, coeficientes, subdivisión, conjuntos armónicos y densidad (arts. 2.6.1 a 2.6.19).
+- [[tema-conjunto-armonico-fusion]] — Entrada para el conjunto armónico (condiciones de dimensión y localización, aumentos de constructibilidad y altura, proyectos en varios predios) y el +30% de constructibilidad por fusión (art. 63 LGUC). GENERADO.
+- [[tema-distanciamientos-adosamiento]] — Entrada para distanciamientos a deslindes (tabla del art. 2.6.3), adosamiento (40%, 3,5 m, 45°, muro F-60; art. 2.6.2), vanos hacia el vecino y distancias entre edificios de un mismo proyecto. GENERADO.
+<!-- generado:fin -->

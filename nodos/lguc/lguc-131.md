@@ -26,4 +26,15 @@ Nº de Unidades Disminución derechos
 3 a 5 ............................................................................ 10 % 6 a 10 ........................................................................... 20% 11 a 20 .......................................................................... 30 % 21 a 40 .......................................................................... 40 % 41 o más ........................................................................ 50 %
 
 <!-- generado:inicio -->
+## Referenciado por
+
+### Citado por
+- [[oguc-5.1.14]] — Procedimiento para calcular los derechos municipales del art. 130 LGUC: tabla de costos MINVU, descuentos de 10% a 50% por unidades repetidas, facilidades de pago y rebaja de 30% con revisor independiente.
+
+### Es fundamento de
+- [[tramite-permiso-edificacion-obra-nueva]] — Cómo obtener de la DOM el permiso para construir un edificio nuevo: documentos (art. 5.1.6 OGUC), plazos (art. 118 LGUC), derechos (1,5 % del presupuesto), revisor independiente, anteproyecto opcional y casos en que se usa declaración jurada en vez de permiso. GENERADO, no es texto oficial.
+
+### Mencionado en
+- [[lguc-titulo-3-cap-2-parrafo-3]] — Derechos municipales y garantías: artículos 126 a 133.
+- [[tema-permisos-recepcion]] — Qué requiere permiso, tipos de permiso, CIP, anteproyecto, acta de observaciones, derechos, modificación de proyecto (5.1.17, 5.1.18, D.S. 68), caducidad y recepción definitiva. GENERADO, no es texto oficial.
 <!-- generado:fin -->

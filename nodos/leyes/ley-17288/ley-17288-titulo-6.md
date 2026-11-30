@@ -25,4 +25,12 @@ De la Conservación de los Caracteres Ambientales.
 - [[ley-17288-30]] Artículo 30
 
 <!-- generado:inicio -->
+## Referenciado por
+
+### Contiene
+- [[ley-17288-29]] — Para preservar el carácter ambiental de poblaciones o lugares con ruinas arqueológicas o monumentos históricos, el Consejo puede pedir que se declare de interés público la protección de su aspecto típico y pintoresco.
+- [[ley-17288-30]] — En zona típica o pintoresca, construir, reconstruir o conservar exige autorización del CMN, solo si guarda relación con el estilo arquitectónico de la zona. Avisos, estacionamientos, cableado y quioscos se sujetan al reglamento. Multa 5 a 200 UTM.
+
+### Mencionado en
+- [[ley-17288]] — Ley de Monumentos Nacionales. Cubre monumentos históricos, públicos, arqueológicos y paleontológicos, conservación de caracteres ambientales (zonas típicas), santuarios de la naturaleza, registro y recursos; deroga el DL 651 de 1925.
 <!-- generado:fin -->

@@ -28,4 +28,8 @@ Si las características del o los terrenos lo requieren, en el esquema general t
 Lo señalado en los dos incisos precedentes es sin perjuicio que la revisión del diseño específico del o los proyectos a desarrollar en dichos terrenos y su aprobación definitiva corresponderán a la etapa de obtención del correspondiente permiso de edificación. En consecuencia, los proyectos definitivos podrán contemplar diferencias con lo presentado en el esquema general, siempre y cuando se ajusten a las normas urbanísticas especiales incluidas en los cuadros normativos referidos.
 
 <!-- generado:inicio -->
+## Referenciado por
+
+### Mencionado en
+- [[lguc-titulo-2-cap-9]] — Habilitación normativa de terrenos para proyectos de vivienda de interés público u obras que promuevan el acceso equitativo a bienes públicos urbanos relevantes: artículos 92 a 99.
 <!-- generado:fin -->

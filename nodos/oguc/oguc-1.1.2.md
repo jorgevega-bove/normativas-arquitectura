@@ -708,3 +708,252 @@ Tabique no soportante": elemento vertical de separación no estructural.
 “Zona vertical de seguridad”: vía vertical de evacuación protegida de los efectos del fuego que, desde cualquier nivel hasta el de salida, permite a los usuarios evacuar el edificio sin ser afectados por el fuego, humo o gases.
 
 Las definiciones de los vocablos contenidos en este artículo prevalecerán sobre toda otra que contengan los Instrumentos de Planificación Territorial relativas a la misma materia.
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Contiene
+- [[def-oguc-accesibilidad-universal]] — Condición que deben cumplir entornos, bienes, productos y servicios para ser comprensibles, utilizables y practicables por todas las personas, de forma segura, cómoda, autónoma y natural.
+- [[def-oguc-acera]] — Parte de una vía destinada principalmente a la circulación de peatones, separada de la circulación de vehículos.
+- [[def-oguc-actualizacion-de-un-instrumento-de-planificacion-territorial]] — Modificación, integral o no, de un IPT que resulta directamente de aplicar el artículo 28 sexies de la LGUC, según el procedimiento del artículo 2.1.4 bis de la OGUC.
+- [[def-oguc-alteracion]] — Obras que suprimen o agregan algo que afecta la estructura o las fachadas de una edificación existente, y las de restauración, rehabilitación o remodelación de ella.
+- [[def-oguc-altura-de-edificacion]] — Distancia vertical, en metros, entre el suelo natural y un plano paralelo superior a él.
+- [[def-oguc-ampliacion]] — Aumentos de superficie edificada construidos después de la recepción definitiva de las obras.
+- [[def-oguc-antejardin]] — Área entre la línea oficial y la línea de edificación, regulada por el instrumento de planificación territorial.
+- [[def-oguc-antena]] — Conjunto de elementos para emitir o recibir señales de radio, televisión, telefonía celular o personal u otra señal débil.
+- [[def-oguc-anteproyecto]] — Presentación previa de un loteo, edificación o urbanización con los aspectos esenciales de las normas urbanísticas; una vez aprobado congela las condiciones urbanísticas durante el plazo de la OGUC.
+- [[def-oguc-aportes-al-espacio-publico]] — Monto equivalente al avalúo fiscal del terreno a ceder, pagado en dinero o en estudios, proyectos y obras, que reemplaza las cesiones del artículo 70 LGUC (artículo 179).
+- [[def-oguc-arcada-arqueria]] — Conjunto o serie de arcos de una construcción.
+- [[def-oguc-area-de-extension-urbana]] — Superficie dentro del límite urbano destinada al crecimiento urbano proyectado por el plan regulador intercomunal.
+- [[def-oguc-area-libre]] — Superficie del predio que resta una vez aplicado el coeficiente de ocupación de suelo.
+- [[def-oguc-area-rural]] — Territorio ubicado fuera del límite urbano.
+- [[def-oguc-area-urbana]] — Superficie del territorio dentro del límite urbano, destinada al desarrollo de los centros poblados y sus actividades existentes y proyectadas por el instrumento de planificación territorial.
+- [[def-oguc-area-verde]] — Superficie de terreno destinada preferentemente a esparcimiento o circulación peatonal, formada generalmente por vegetación y elementos complementarios.
+- [[def-oguc-area-verde-publica]] — Bien nacional de uso público que reúne las características de área verde.
+- [[def-oguc-areas-de-desarrollo-prioritario-para-viviendas-de-interes-publico]] — Norma de resguardo con que los planes reguladores intercomunales o metropolitanos identifican áreas urbanas para integración social en torno a infraestructura pública y promover vivienda de interés público (art. 27 LGUC).
+- [[def-oguc-ascensor]] — Aparato elevador vertical, inclinado o funicular, instalado de forma permanente en edificios, con al menos una cabina para trasladar personas entre pisos o niveles.
+- [[def-oguc-ascensor-especial]] — Ascensor vertical para personas con discapacidad o movilidad reducida, con cabina apta para silla de ruedas, carga nominal hasta 400 kg y velocidad entre 0,15 y 0,4 m/s.
+- [[def-oguc-ascensor-inclinado-o-funicular]] — Ascensor sobre rieles inclinados: el inclinado tiene una cabina con tracción por adherencia o arrastre; el funicular, dos cabinas unidas por cables con contrapeso.
+- [[def-oguc-ascensor-vertical]] — Ascensor que se desplaza a lo largo de rieles guía verticales.
+- [[def-oguc-asentamiento-humano]] — Lugar donde habita permanentemente un grupo de personas, generalmente con viviendas y construcciones complementarias.
+- [[def-oguc-bandejon]] — Superficie libre entre calzadas que forma parte de la vía a la que pertenece.
+- [[def-oguc-barrio]] — Área habitacional, industrial, comercial o mixta de una ciudad, compuesta generalmente por manzanas de características similares.
+- [[def-oguc-calle]] — Vía vehicular de cualquier tipo que comunica con otras vías e incluye calzadas y aceras entre dos propiedades privadas, dos espacios públicos, o uno de cada tipo.
+- [[def-oguc-calle-ciega]] — La calle que tiene acceso solamente a una vía.
+- [[def-oguc-calzada]] — Parte de una vía destinada a la circulación de vehículos motorizados y no motorizados.
+- [[def-oguc-cambio-de-destino]] — Cambiar el destino de una vivienda existente a otro destino o actividad permitido por el uso de suelo del plan regulador o, excepcionalmente, por otra norma legal.
+- [[def-oguc-capacidad-maxima-de-edificacion]] — Margen volumétrico máximo construible en un predio al aplicar línea de edificación, rasantes, distanciamientos, alturas, ocupación, constructibilidad, densidad y demás normas, con sus beneficios especiales.
+- [[def-oguc-carga-de-ocupacion]] — Relación del número máximo de personas por metro cuadrado, usada entre otros para calcular los sistemas de evacuación según el destino del edificio o de sus sectores.
+- [[def-oguc-centro-comercial]] — Edificación de uno o más niveles que sirve de mercado para compraventa de mercaderías o prestación de servicios, con locales en copropiedad o no; incluye mercados de abasto, ferias persas, terminales agropecuarios y supermercados.
+- [[def-oguc-centro-comercial-abierto]] — Conjunto de locales comerciales conectado a un área de uso común, cubierta o descubierta, abierta lateralmente al exterior.
+- [[def-oguc-centro-comercial-cerrado]] — Edificación cerrada (mall) con un conjunto de locales comerciales conectados a un área de uso común interior.
+- [[def-oguc-centro-de-servicio-automotor]] — Recinto destinado a prestar servicios a vehículos que no signifiquen labores de taller mecánico.
+- [[def-oguc-ciclovia]] — No define el término: remite al DFL 1 de 2007 (Ley de Tránsito) o la norma que lo modifique o reemplace.
+- [[def-oguc-coeficiente-de-constructibilidad]] — Número que multiplicado por la superficie del predio, descontadas las áreas de utilidad pública, fija el máximo de metros cuadrados construibles.
+- [[def-oguc-coeficiente-de-ocupacion-de-los-pisos-superiores]] — Número que multiplicado por la superficie del predio, descontadas las áreas de utilidad pública, fija el máximo de superficie edificable en cada piso sobre el primero.
+- [[def-oguc-coeficiente-de-ocupacion-del-suelo]] — Número que multiplicado por la superficie del predio, descontadas las áreas de utilidad pública, fija el máximo de metros cuadrados construibles en el primer piso.
+- [[def-oguc-columnata]] — Conjunto de columnas que sostienen o adornan un edificio.
+- [[def-oguc-condiciones-urbanisticas]] — Exigencias técnicas aplicables a un predio o edificación sobre normas urbanísticas y condiciones de emplazamiento para usos y actividades de los IPT.
+- [[def-oguc-construccion]] — Obras de edificación o de urbanización.
+- [[def-oguc-construccion-por-partes]] — Ejecución de las obras de edificación o urbanización de un proyecto por partes que pueden recepcionarse independientemente.
+- [[def-oguc-construccion-simultanea]] — Obras de edificación ejecutadas junto con la subdivisión y urbanización, con permisos y recepciones conjuntos; incluye loteos con urbanización garantizada si las edificaciones se habilitan independientemente.
+- [[def-oguc-constructor]] — Profesional competente a cargo de ejecutar una obra sujeta a la LGUC; también la persona jurídica con ese objeto social que actúa mediante un profesional competente.
+- [[def-oguc-crecimiento-urbano-por-densificacion]] — Proceso que aumenta la intensidad de ocupación del suelo por más habitantes, ocupantes o edificación, dentro o fuera de límites urbanos, en los casos autorizados por la LGUC.
+- [[def-oguc-crecimiento-urbano-por-extension]] — Proceso que incorpora nuevo suelo urbanizado a consecuencia de un loteo, dentro o fuera de los límites urbanos, en los casos autorizados por la LGUC.
+- [[def-oguc-cuadra]] — Costado de una manzana medido entre líneas oficiales de vías vehiculares continuas.
+- [[def-oguc-densidad]] — Número de unidades (personas, familias, viviendas, locales, m2 construidos, etc.) por unidad de superficie (predio, lote, manzana, hectárea, etc.).
+- [[def-oguc-densidad-bruta]] — Unidades por unidad de superficie, considerando el predio más la superficie exterior hasta el eje del espacio público adyacente, existente o previsto, en una franja de hasta 30 m.
+- [[def-oguc-densidad-neta]] — Número de unidades por unidad de superficie del predio del proyecto, descontada la parte afecta a declaración de utilidad pública del instrumento de planificación territorial.
+- [[def-oguc-deposito-de-vehiculos]] — Inmueble destinado a guardar los vehículos de locomoción colectiva urbana una vez concluidos sus servicios.
+- [[def-oguc-desmonte]] — Rebaje de terrenos no rocosos en la ladera de un cerro, que no requiere refuerzo estructural.
+- [[def-oguc-diseno-universal]] — Actividad de concebir o proyectar desde el origen entornos, procesos, bienes, productos, servicios y herramientas para que puedan ser usados por todas las personas o en su mayor extensión posible.
+- [[def-oguc-distanciamiento]] — Distancia mínima horizontal entre el deslinde del predio y el punto más cercano de la edificación, sin contar techumbre en volado, aleros, vigas, jardineras o marquesinas.
+- [[def-oguc-ducto]] — Conducto técnico (shaft) generalmente destinado a contener las instalaciones de un edificio.
+- [[def-oguc-edificacion-aislada]] — Edificación separada de los deslindes, a las distancias que resulten de aplicar las rasantes y distanciamientos del instrumento de planificación territorial o, en su defecto, de la OGUC.
+- [[def-oguc-edificacion-colectiva]] — La constituida por unidades funcionales independientes como departamentos, oficinas y locales comerciales, esté o no acogida a la ley de copropiedad inmobiliaria u otras leyes especiales.
+- [[def-oguc-edificacion-continua]] — La emplazada desde los deslindes laterales opuestos o concurrentes de un predio, ocupando todo su frente, en el mismo plano de fachada de la edificación colindante y con la altura del IPT.
+- [[def-oguc-edificacion-existente]] — Edificio que cuenta con permiso y recepción definitiva, o que fue construido antes de la entrada en vigencia de la ley Nº 4.563.
+- [[def-oguc-edificacion-pareada]] — Dos edificaciones emplazadas desde un deslinde común con igual línea de fachada, altura y longitud de pareo; las fachadas no pareadas cumplen las normas de edificación aislada.
+- [[def-oguc-edificaciones-con-destinos-complementarios-al-area-verde]] — Construcciones complementarias a la recreación en áreas verdes (sombreaderos, pérgolas, miradores, juegos, servicios higiénicos, pañoles, paisajismo) y transitorias como quioscos.
+- [[def-oguc-edificio]] — Toda edificación compuesta por uno o más recintos, cualquiera sea su destino.
+- [[def-oguc-edificio-comercial]] — Edificio destinado principalmente al comercio de mercaderías.
+- [[def-oguc-edificio-con-proteccion-activa]] — Edificio con sistema automático de extinción de incendio diseñado y recepcionado por un profesional competente.
+- [[def-oguc-edificio-de-estacionamiento]] — Edificio destinado a guardar vehículos motorizados y/o no motorizados.
+- [[def-oguc-edificio-de-oficinas]] — Edificio con recintos destinados a servicios profesionales, administrativos, financieros, de seguros, intermediación de intangibles y otros análogos.
+- [[def-oguc-edificio-de-uso-publico]] — Edificio con destino de equipamiento cuya carga de ocupación total supera las 100 personas.
+- [[def-oguc-edificio-industrial]] — Edificio en que se fabrican o elaboran productos industriales.
+- [[def-oguc-elemento-constructivo]] — Conjunto de materiales dimensionados que cumplen una función definida, como muros, tabiques, ventanas, puertas o techumbres.
+- [[def-oguc-elemento-de-estructura]] — Todo elemento resistente de una construcción, como cimientos, muros soportantes, suelos, pilares, techumbres, torres y análogos.
+- [[def-oguc-elementos-de-construccion-no-combustibles]] — Elementos que no se encienden ni alimentan la combustión, o con base incombustible y revestimiento menor a 3 mm cuya llama avanza a menos de 5 m/min.
+- [[def-oguc-elementos-industriales-para-la-construccion]] — Piezas prefabricadas para obras, como bloques de hormigón, de cal y arena, de yeso u otros materiales, puertas y ventanas.
+- [[def-oguc-equipamiento]] — Construcciones destinadas a complementar las funciones básicas de habitar, producir y circular, de cualquier clase o escala.
+- [[def-oguc-escalera-mecanica]] — Escalera motorizada inclinada para subir o bajar personas, cuya superficie de transporte permanece horizontal.
+- [[def-oguc-espacio-publico]] — Bien nacional de uso público destinado, entre otros, a circulación y esparcimiento.
+- [[def-oguc-espesor-de-un-muro]] — Dimensión de la sección de un muro, medida transversalmente a su plano.
+- [[def-oguc-establecimiento-de-bodegaje]] — Lugar destinado al acopio de insumos o productos.
+- [[def-oguc-estacion-de-intercambio-modal]] — Inmueble destinado al intercambio de pasajeros entre distintos modos de transporte, tipos de servicio o vehículos de transporte público.
+- [[def-oguc-estacion-de-servicio-automotor]] — Lugar de lavado y lubricación de automóviles, con o sin venta minorista de combustibles líquidos.
+- [[def-oguc-estudio-de-ascensores]] — Documento suscrito por un profesional especialista que evalúa cargas y flujos, mediante simulación de tráfico, para determinar cantidad, diseño y características de los ascensores de un proyecto.
+- [[def-oguc-estudio-de-carga-combustible]] — Evaluación y clasificación de materiales, instalaciones y contenidos de un edificio según NCh 1916 y NCh 1993, suscrita por un profesional especialista.
+- [[def-oguc-estudio-de-evacuacion]] — Evaluación, suscrita por un profesional especialista, de los sistemas de evacuación de una edificación en emergencia según la carga de ocupación del proyecto.
+- [[def-oguc-estudio-de-riesgos]] — Documento técnico de uno o más especialistas que define peligros reales o potenciales para el emplazamiento de asentamientos humanos.
+- [[def-oguc-estudio-de-seguridad]] — Evaluación de las condiciones de seguridad que una construcción o proyecto ofrece a sus ocupantes, suscrita por un profesional competente.
+- [[def-oguc-fachada]] — Cualquiera de los paramentos exteriores de un edificio.
+- [[def-oguc-fachada-con-vano]] — Paramento exterior desde el suelo natural a su punto más alto, con entrantes y salientes; no cuentan los vanos a más de 1,8 m sobre el nivel interior del piso que sirven.
+- [[def-oguc-galeria]] — Espacio generalmente cubierto, horizontal o en rampa, para circulación de público con locales comerciales a uno o ambos lados.
+- [[def-oguc-huella-podotactil]] — Recorrido de pavimentos con textura y contraste cromático diferenciados que guía o alerta en cambios de dirección o nivel, peligro u otras situaciones de la ruta accesible.
+- [[def-oguc-imagen-objetivo]] — Propuesta de desarrollo urbano del territorio a planificar para cumplir los objetivos de planificación; su contenido y procedimiento están en el artículo 2.1.5 de la Ordenanza.
+- [[def-oguc-inmueble-de-conservacion-historica]] — Inmueble señalado como tal en un IPT por su valor arquitectónico, histórico o cultural, sin declaratoria de Monumento Nacional.
+- [[def-oguc-inspector-tecnico]] — Profesional competente, independiente del constructor, que fiscaliza que la obra se ejecute conforme a las normas y al permiso; puede ser persona jurídica o el inspector fiscal en obras del Estado.
+- [[def-oguc-instalacion-de-publicidad]] — Todo elemento publicitario ubicado en la vía pública o visible u audible desde ella.
+- [[def-oguc-instrumento-de-planificacion-territorial]] — Término genérico para el Plan Regulador Intercomunal o Metropolitano, el Plan Regulador Comunal, el Plan Seccional (si no hay los anteriores) o el Límite Urbano.
+- [[def-oguc-libro-de-obras]] — Documento de páginas numeradas, parte del expediente de la obra y mantenido en ella, donde se anotan instrucciones y observaciones de profesionales, instaladores, ITO, revisor independiente e inspectores DOM.
+- [[def-oguc-limite-de-extension-urbana]] — Línea imaginaria que fija la superficie máxima destinada al crecimiento urbano proyectado por el plan regulador intercomunal.
+- [[def-oguc-limite-urbano]] — Línea imaginaria que delimita las áreas urbanas y de extensión urbana de los instrumentos de planificación, separándolas del resto del área comunal.
+- [[def-oguc-linea-de-edificacion]] — Línea señalada en el IPT desde la cual se puede levantar la edificación en un predio.
+- [[def-oguc-linea-de-la-playa]] — Deslinde superior de la playa hasta donde llegan las olas en las más altas mareas, que sobrepasa tierra adentro la línea de pleamar máxima.
+- [[def-oguc-linea-oficial]] — Línea indicada en el plano del IPT como deslinde entre propiedades particulares y bienes de uso público, o entre bienes de uso público.
+- [[def-oguc-local]] — Recinto cubierto, parcial o totalmente cerrado.
+- [[def-oguc-lote]] — Superficie continua de terreno resultante de división y urbanización del suelo o de modificaciones, anexiones o sustracciones de ella.
+- [[def-oguc-loteo-de-terrenos]] — Proceso de división del suelo, sea cual sea el número de predios, cuyo proyecto contempla abrir nuevas vías públicas y su urbanización.
+- [[def-oguc-maestranza]] — Local industrial destinado a mantener, transformar, rehacer o construir maquinaria móvil, semifija o estacionaria, para transporte u otro fin.
+- [[def-oguc-mansarda]] — Espacio habitable bajo los planos inclinados de la techumbre de una edificación.
+- [[def-oguc-manzana]] — Predio o conjunto de predios rodeados de bienes nacionales de uso público.
+- [[def-oguc-mediana]] — Isla continua, realzada con soleras, que separa flujos vehiculares.
+- [[def-oguc-mitigaciones-directas]] — Medidas u obras que, según el artículo 170 de la LGUC, deben ejecutar proyectos con crecimiento urbano por extensión o densificación que impacten la movilidad local, definidas en el IMIV.
+- [[def-oguc-modificacion-de-proyecto]] — Variantes o cambios al proyecto u obra entre el permiso y la recepción definitiva (o entre declaraciones juradas de inicio y término), con o sin aumento de superficie o cambio de destino.
+- [[def-oguc-modificacion-de-un-instrumento-de-planificacion-territorial]] — Cambios a un IPT que dejan subsistentes disposiciones del instrumento modificado, por lo que no lo derogan.
+- [[def-oguc-modificacion-del-destino-o-actividad]] — Variar el destino o actividad fijado en el permiso de edificación a otro permitido por el uso de suelo, mediante permiso de obra menor, reconstrucción, reparación, alteración o ampliación.
+- [[def-oguc-modificacion-integral-de-un-instrumento-de-planificacion-territorial]] — Reemplazo del IPT que deroga el anteriormente vigente.
+- [[def-oguc-montacarga]] — Aparato elevador con guías de rieles, exclusivo para transporte de carga, con cabina o plataforma y botonera de control fuera de ella.
+- [[def-oguc-monumento-nacional]] — Edificio, conjunto o área declarada como tal según la Ley N° 17.288 mediante decreto del Ministerio de Educación.
+- [[def-oguc-movilidad]] — Conjunto de desplazamientos de personas y bienes, en modos motorizados o no motorizados, para acceder a actividades y lugares.
+- [[def-oguc-muro-cortafuego]] — Muro que cumple la resistencia al fuego exigida según el artículo 4.3.3 de la Ordenanza.
+- [[def-oguc-muro-de-separacion]] — Muro que divide un predio o un edificio de un mismo dueño.
+- [[def-oguc-muro-divisorio]] — El muro que separa dos propiedades distintas.
+- [[def-oguc-muro-exterior]] — Muro que limita exteriormente un edificio.
+- [[def-oguc-muro-medianero]] — Muro que pertenece en común a los dueños de dos predios colindantes.
+- [[def-oguc-muro-soportante]] — Muro que forma parte de la estructura del edificio y resiste una carga además de su peso propio.
+- [[def-oguc-norma-tecnica]] — Norma elaborada por el Instituto Nacional de Normalización (INN).
+- [[def-oguc-norma-tecnica-oficial]] — Norma elaborada por el INN y aprobada por decreto supremo.
+- [[def-oguc-normas-de-resguardo]] — Exigencias de los IPT para asegurar viviendas de interés público y reducir el déficit habitacional, como cuotas obligatorias de viviendas de interés público o áreas de desarrollo prioritario.
+- [[def-oguc-normas-urbanisticas]] — Disposiciones técnicas de la LGUC, la OGUC y el plan regulador sobre subdivisión, loteo, urbanización o edificación: usos de suelo, constructibilidad, ocupación, alturas, adosamientos, rasantes, antejardines, ochavos.
+- [[def-oguc-nuevos-planes-reguladores-intercomunales-o-comunales]] — Planes reguladores elaborados por primera vez, que rigen territorios sin plan regulador comunal, intercomunal o metropolitano.
+- [[def-oguc-obra-gruesa]] — Parte de la edificación desde los cimientos hasta la techumbre, con toda su estructura y muros divisorios, sin instalaciones, terminaciones ni cierres de vanos.
+- [[def-oguc-obra-gruesa-habitable]] — Construcción techada y cerrada lateralmente, con piso o radier afinado y al menos un baño habilitado con puerta; en viviendas, además cocina habilitada.
+- [[def-oguc-obra-menor]] — Obras interiores o de fachada en edificación existente que no alteran la estructura, incluidos cambios de carga de ocupación o destino y ampliaciones sucesivas hasta 100 m².
+- [[def-oguc-obra-nueva]] — Obra construida sin usar partes o elementos de una construcción preexistente en el predio.
+- [[def-oguc-obras-de-mantencion]] — Obras para conservar terminaciones e instalaciones de edificios existentes, como cambio de puertas y ventanas, estucos, pavimentos, cielos, cubiertas, canales, pintura y cañerías.
+- [[def-oguc-ochavo]] — Chaflán de un edificio o cierro en la esquina de vías, que en predios esquineros rectangulares constituye servidumbre de vista.
+- [[def-oguc-parque]] — Espacio libre de uso público arborizado, eventualmente con instalaciones para esparcimiento, recreación, deporte, cultura u otros.
+- [[def-oguc-pasaje]] — Vía de tránsito peatonal con circulación eventual de vehículos, con salida a otras vías o espacios públicos, edificada a uno o ambos costados.
+- [[def-oguc-patio]] — Superficie sin construcción dentro de una propiedad, destinada al uso de sus ocupantes.
+- [[def-oguc-patio-de-comidas]] — Área de comedores dentro de un centro comercial cerrado, conectada a dos o más locales de venta de alimentos. El nodo incluye además la definición de Patrón nacional de representación de IPT.
+- [[def-oguc-patron-nacional-para-la-representacion-de-instrumentos-de-planificacion-territorial]] — Conjunto de parámetros para representar la información de los planos de los IPT, en versión impresa y digital.
+- [[def-oguc-pendiente-promedio-de-un-terreno]] — Porcentaje de inclinación del terreno respecto al plano horizontal, calculado con un método geográfico o geométrico generalmente aceptado.
+- [[def-oguc-persona-con-discapacidad]] — Persona con deficiencias físicas, mentales, intelectuales o sensoriales, temporales o permanentes, que al interactuar con barreras del entorno ve restringida su participación plena en igualdad de condiciones.
+- [[def-oguc-piso-mecanico]] — Piso destinado exclusivamente a las instalaciones del edificio: ventilaciones, aire acondicionado, extractores, estanques y maquinaria de ascensores.
+- [[def-oguc-piso-subterraneo]] — Nivel cuyos paramentos exteriores están bajo el terreno circundante; también el que emerge menos del 50% de la superficie total de sus paramentos exteriores.
+- [[def-oguc-plan-de-inversiones-en-infraestructura-de-movilidad-y-espacio-publico]] — Instrumento comunal o intercomunal con cartera priorizada de proyectos y obras de movilidad y espacio público (áreas verdes, aceras, ciclovías, luminarias, paraderos, mobiliario, etc.) asociado a los IPT.
+- [[def-oguc-planta-de-tratamiento-de-aguas-grises]] — Instalaciones y equipamiento para depurar aguas grises hasta los estándares exigidos para su reutilización.
+- [[def-oguc-platabanda]] — Espacio de la acera reservado a áreas verdes y arbolado, y a equipamiento, redes, iluminación, señales, mobiliario, estacionamiento de ciclos y quioscos, complementario al tránsito peatonal.
+- [[def-oguc-playa-de-mar]] — Extensión de tierra bañada y desocupada alternativamente por las olas hasta donde llegan en las más altas mareas.
+- [[def-oguc-plaza]] — Espacio libre de uso público destinado, entre otros, al esparcimiento y la circulación peatonal.
+- [[def-oguc-portal]] — Espacio abierto y cubierto que antecede a los recintos interiores de una construcción.
+- [[def-oguc-portico]] — Circulación cubierta o galería con arcadas o columnas a lo largo de un muro de fachada.
+- [[def-oguc-predio]] — Término genérico para sitios, lotes, macrolotes, terrenos, parcelas y fundos, públicos o privados, excluidos los bienes nacionales de uso público.
+- [[def-oguc-predio-remanente]] — Predio cuya superficie es inferior a la mínima establecida en el IPT.
+- [[def-oguc-primer-piso]] — Nivel inmediatamente sobre el suelo natural (o resultante si es más bajo), o bajo él si está enterrado menos del 50% de sus paramentos y no es subterráneo.
+- [[def-oguc-profesional-competente]] — Arquitecto, ingeniero civil, ingeniero constructor o constructor civil, según su ámbito de competencia, para tareas u obras de la LGUC y la Ordenanza.
+- [[def-oguc-profesional-especialista]] — Profesional competente u otro (ingeniero de tránsito, mecánico, agrónomo, químico, forestal, geógrafo, geólogo, etc.) cuya especialidad se relaciona con el estudio que suscribe.
+- [[def-oguc-propiedad-abandonada]] — Inmueble no habitado permanentemente desatendido, por falta de cierros, protecciones, aseo o mantención, u otras circunstancias de abandono o deterioro que afecten su entorno inmediato.
+- [[def-oguc-propietario]] — Persona natural o jurídica que declara ante la DOM o el servicio público competente ser titular del dominio del predio de la actuación requerida.
+- [[def-oguc-propietario-primer-vendedor]] — Titular del dominio del inmueble donde se ejecutó una obra que, tras la recepción definitiva, hace la primera enajenación del total o de cada unidad vendible.
+- [[def-oguc-proyectista]] — Profesional competente a cargo de elaborar el proyecto de una obra sujeta a la LGUC.
+- [[def-oguc-proyecto]] — Conjunto de antecedentes de una obra: planos, memorias, especificaciones técnicas y, si corresponde, presupuestos.
+- [[def-oguc-publicidad]] — Acción realizada por medios de difusión para promover la venta de inmuebles.
+- [[def-oguc-puerta-de-escape]] — Puerta de salida que forma parte de un sistema de evacuación.
+- [[def-oguc-rampa-mecanica]] — Instalación motorizada para transportar personas con superficie ininterrumpida paralela a la dirección del movimiento.
+- [[def-oguc-rasante]] — Recta imaginaria con un ángulo de inclinación que define la envolvente teórica dentro de la cual puede desarrollarse un proyecto de edificación.
+- [[def-oguc-recinto]] — Espacio abierto o cerrado destinado a una o varias actividades.
+- [[def-oguc-reconstruccion-de-una-edificacion]] — Obras para volver a construir o reproducir total o parcialmente una edificación con permiso y recepción definitiva (o anterior a la ley 4.563), retomando formalmente sus características originales.
+- [[def-oguc-red-vial-basica]] — Conjunto de vías existentes que por su importancia para el transporte urbano pueden ser reconocidas como tales en los IPT.
+- [[def-oguc-red-vial-estructurante]] — Conjunto de vías existentes o proyectadas importantes para el desarrollo del centro urbano, que debe definir el IPT.
+- [[def-oguc-registro-de-la-ley-n-20-296]] — Registro Nacional de Instaladores, Mantenedores y Certificadores de Ascensores, montacargas y escaleras o rampas mecánicas creado por la Ley 20.296.
+- [[def-oguc-registro-de-proyectos-inmobiliarios]] — Registro público y electrónico del artículo 7° quáter de la ley 18.168, mantenido por la Subsecretaría de Telecomunicaciones, para inscribir proyectos inmobiliarios.
+- [[def-oguc-rehabilitacion-de-un-inmueble]] — Recuperación o puesta en valor de una construcción mediante obras que, sin desvirtuar sus condiciones originales, mejoran su funcionalidad, estética, estructura, habitabilidad o confort.
+- [[def-oguc-remodelacion-de-un-inmueble]] — Modificación interior o exterior de una construcción para adecuarla a nuevos usos, con transformación, sustracción o adición de elementos, conservando aspectos sustanciales o fachadas.
+- [[def-oguc-reparacion]] — Obras en edificación existente que renuevan parte de un elemento estructural para dejarla igual o mejor, como sustituir cimientos, muro soportante, pilar o techumbre.
+- [[def-oguc-restauracion-de-un-inmueble]] — Trabajo para devolver una edificación, generalmente patrimonial, a su estado original o a la conformación de una época determinada.
+- [[def-oguc-retranqueo]] — Escalonamiento vertical de la fachada de un edificio hacia el interior del predio.
+- [[def-oguc-revisor-de-proyecto-de-calculo-estructural]] — Ingeniero civil o arquitecto inscrito en el registro del MINVU que revisa el proyecto de cálculo estructural; también la persona jurídica que actúa mediante uno de ellos.
+- [[def-oguc-revisor-independiente]] — Profesional competente inscrito en el Registro del Minvu que verifica e informa a la DOM que anteproyectos, proyectos y obras cumplen la normativa; puede ser persona jurídica.
+- [[def-oguc-ruta-accesible]] — Espacio libre y continuo, con dimensiones mínimas de la Ordenanza, para circular en vereda, espacio público o dentro de edificios, sin obstáculos ni gradas, de superficie estable y antideslizante.
+- [[def-oguc-saldo-predial]] — Sitio cuya superficie, por expropiación o cesión obligatoria, queda menor a la subdivisión predial mínima del IPT.
+- [[def-oguc-simbolo-internacional-de-accesibilidad-sia]] — Símbolo gráfico según NCh 3180: silueta de persona en silla de ruedas, blanca sobre fondo azul Pantone 294C, que identifica zonas adaptadas o reservadas a personas con discapacidad.
+- [[def-oguc-sistema-automatico-de-extincion-de-incendio]] — Conjunto de dispositivos y equipos que detectan y descargan automáticamente un agente extintor en un área de incendio.
+- [[def-oguc-sistema-de-evacuacion-de-personas]] — Conjunto de elementos arquitectónicos y dispositivos de apoyo de una edificación para evacuar personas desde su interior.
+- [[def-oguc-sistema-de-informacion-geografica]] — Herramienta informática para manejar información planimétrica georreferenciada en interacción con bases de datos asociadas (SIG).
+- [[def-oguc-sistema-de-informacion-territorial]] — Plataforma para almacenar y difundir información territorializable (SIT).
+- [[def-oguc-sistema-de-seguridad]] — Conjunto de elementos para prevenir, inhibir o mitigar riesgos o siniestros en edificios: seguridad contra incendio pasiva y activa, evacuación, control de accesos, señalización e instalaciones de emergencia.
+- [[def-oguc-sistemas-de-reutilizacion-de-aguas-grises]] — Instalaciones para recolectar, tratar, almacenar y conducir aguas grises para su reutilización, incluyendo las de uso del efluente tratado, que debe cumplir la calidad reglamentaria.
+- [[def-oguc-subdivision-de-terrenos]] — División del suelo que no requiere obras de urbanización por bastar las existentes, sea cual sea el número de sitios resultantes.
+- [[def-oguc-suelo-natural]] — Estado natural del terreno anterior a cualquier modificación artificial.
+- [[def-oguc-superficie-comun]] — Superficie edificada de uso común, calculada hasta el eje de los muros o la línea que la separa de la superficie útil.
+- [[def-oguc-superficie-edificada]] — Superficie de una construcción medida horizontalmente por pisos hasta la cara exterior de los muros perimetrales, sin incluir vacíos, ductos verticales ni escaleras de evacuación.
+- [[def-oguc-superficie-servida]] — Superficie útil que se sirve de los sistemas de evacuación.
+- [[def-oguc-superficie-util]] — Suma de la superficie edificada de las unidades de un edificio, calculada hasta el eje de muros o líneas divisorias entre ellas, y la superficie común.
+- [[def-oguc-supermercado]] — Edificación cerrada para la venta al público de productos diversos por autoservicio, generalmente en una sola sala de venta.
+- [[def-oguc-supervisor]] — Autor del proyecto de arquitectura, o el profesional competente que lo reemplace, que vela porque el proyecto se materialice como fue concebido y conforme al permiso.
+- [[def-oguc-tabique-no-soportante]] — Elemento vertical de separación no estructural.
+- [[def-oguc-tabique-soportante]] — Tabique que debe resistir cualquier carga además de su propio peso.
+- [[def-oguc-taller]] — Edificio o parte de él para trabajos manufacturados o artesanales, que puede incluir artefactos o máquinas de apoyo.
+- [[def-oguc-taller-mecanico]] — Recinto destinado a la reparación y mantención de vehículos.
+- [[def-oguc-teatro]] — Local destinado a espectáculos públicos.
+- [[def-oguc-techumbre]] — Parte de la edificación desde el cielo del recinto más elevado hasta la cubierta.
+- [[def-oguc-terminal-de-servicios-de-locomocion-colectiva-urbana]] — Inmueble para la llegada y salida controlada de vehículos de locomoción colectiva urbana, de distinto tipo según sus funciones y las normas del Ministerio de Transportes.
+- [[def-oguc-terminal-de-vehiculos]] — Inmueble para el estacionamiento temporal de vehículos de locomoción colectiva urbana al concluir un recorrido y antes de salir de nuevo.
+- [[def-oguc-terminal-externo]] — Área en el recorrido de servicios de locomoción colectiva para detención temporal de vehículos, para controlar frecuencias y cambio de personal.
+- [[def-oguc-terreno-de-playa]] — Faja de terreno fiscal de hasta 80 metros de ancho medida desde la línea de la playa del litoral o desde la ribera de ríos y lagos.
+- [[def-oguc-unidad-funcional-independiente]] — Parte de una edificación colectiva que puede usarse en forma independiente (departamentos, oficinas, locales), aunque se acceda por espacios comunes.
+- [[def-oguc-urbanizacion-voluntaria]] — Obras de urbanización ejecutadas en el espacio público existente por un interesado, o dentro de un predio por su propietario, desvinculadas de la división del suelo y siempre sujetas a aprobación previa de la municipalidad.
+- [[def-oguc-urbanizar]] — Ejecutar las obras del artículo 134 de la LGUC, con las exigencias y efectos que fijan esa ley y la Ordenanza, tanto en el espacio público como al interior de un predio.
+- [[def-oguc-uso-de-suelo]] — Conjunto genérico de actividades que el IPT admite o restringe en un área predial para autorizar los destinos de construcciones o instalaciones.
+- [[def-oguc-vereda]] — Espacio continuo de la acera, pavimentado y libre de obstáculos, exclusivo para peatones, con ancho y características mínimas fijadas en la Ordenanza.
+- [[def-oguc-via]] — Espacio destinado a la circulación de vehículos motorizados y no motorizados y/o peatones.
+- [[def-oguc-via-de-evacuacion]] — Circulación horizontal y vertical que permite la salida fluida de personas en emergencia, desde el acceso de cada unidad hasta un espacio exterior libre de riesgo comunicado a la vía pública.
+- [[def-oguc-vivienda]] — Edificación o unidad de uso habitacional, como casa, vivienda unifamiliar, económica o de interés público.
+- [[def-oguc-vivienda-unifamiliar]] — Vivienda destinada a residencia de una familia, con salida independiente a una vía de uso público.
+- [[def-oguc-volumen-de-la-edificacion]] — Volumen resultante de unir los planos exteriores de una edificación, para representar la sombra que proyecta sobre los predios vecinos.
+- [[def-oguc-volumen-teorico]] — Envolvente máxima en m3 resultante de aplicar rasantes, distanciamientos, antejardines y alturas máximas a un terreno.
+- [[def-oguc-zona]] — Porción de territorio regulado por un IPT con iguales condiciones de uso de suelo o de edificación.
+- [[def-oguc-zona-central]] — Regiones de Valparaíso, Metropolitana de Santiago, del Libertador General Bernardo O'Higgins y del Maule.
+- [[def-oguc-zona-de-conservacion-historica]] — Área o sector identificado en un IPT, formado por uno o más conjuntos de inmuebles de valor urbanístico o cultural cuya asociación genera condiciones que se quiere preservar.
+- [[def-oguc-zona-de-proteccion-costera]] — Área de tierra firme de ancho variable, mínimo 80 m desde la línea de la playa, con condiciones especiales de uso del suelo para proteger el ecosistema costero.
+- [[def-oguc-zona-norte]] — Regiones de Arica y Parinacota, Tarapacá, Antofagasta, Atacama y Coquimbo.
+- [[def-oguc-zona-sur]] — Regiones de Ñuble, Biobío, La Araucanía, Los Ríos, Los Lagos, Aysén y Magallanes y la Antártica Chilena.
+- [[def-oguc-zona-vertical-de-seguridad]] — Vía vertical de evacuación protegida del fuego que permite desde cualquier nivel hasta la salida evacuar sin ser afectado por fuego, humo o gases.
+
+### Citado por
+- [[ddu-168]] — Instruye aplicar los arts. 2.6.11 a 2.6.14 OGUC: la edificación aislada puede sobrepasar rasantes si su sombra y altura no superan las del volumen teórico, con distanciamientos desde 10,50 m. Modificada por DDU 456.
+- [[ddu-270]] — Instruye sobre el distanciamiento a predios vecinos (1/6, 1/5 o 1/4 de la altura, desde 10,50 m) que el art. 2.6.12 OGUC exige a edificaciones aisladas acogidas al art. 2.6.11, incluso sobre edificación continua.
+- [[ddu-354]] — Circular DDU 354
+- [[ddu-456]] — Circular DDU 456
+- [[ddu-497]] — Circular DDU 497
+- [[ddu-esp-03-08]] — El beneficio de fusión predial del art. 63 LGUC (+30% de coeficiente de constructibilidad) no permite aumentar la densidad máxima fijada por el plan regulador; esta solo se aumenta por las vías que la circular indica.
+- [[ddu-esp-03-14]] — Circular DDU-Específica N° 03/2014
+- [[ddu-esp-13-09]] — Circular DDU-Específica N° 13/2009
+- [[ddu-esp-49-07]] — Circular DDU-Específica N° 49/2007
+- [[ddu-esp-71-07]] — Circular DDU-Específica N° 71/2007
+- [[ddu-esp-85-07]] — Para aplicar rasantes en terrenos intervenidos, el suelo natural se determina con la topografía anterior o, si no existe, con la topografía circundante en un plano de profesional competente (art. 5.1.13 OGUC).
+- [[oguc-2.1.13-bis]] — Enmiendas del PRC (art. 45 LGUC): cuota de vivienda de interés público como condición de la capacidad máxima, o incentivos en sectores definidos por cercanía a transporte (700 m), dos equipamientos (500 m) y área verde de 5.000 m2 (500 m).
+- [[oguc-2.2.5]] — Cesiones gratuitas en loteos: áreas verdes, equipamiento y circulaciones (hasta 30%) según tabla por densidad bruta (4 hab. por vivienda); 20% del área verde a deporte; ancho mínimo 3 m; equipamiento bajo 200 m2 puede ir como área verde.
+- [[oguc-6.2.8]] — Conjuntos de viviendas económicas en área rural (art. 55 LGUC) requieren infraestructura y servicios mínimos informados por la SEREMI, y se tramitan como loteo con construcción simultánea.
+- [[oguc-anexo-ds-75-2001]] — Transitorio del D.S. 75/2001: equipamiento admitido según art. 2.1.36 en predios con equipamiento del plan regulador; densidad bruta o neta según art. 1.1.2 (neta si no se indica); rige a los 60 días.
+
+### Interpretado por
+- [[ddu-esp-95-07]] — Circular DDU-Específica N° 95/2007
+
+### Mencionado en
+- [[oguc-titulo-1-cap-1]] — Normas de competencia, definiciones y plazos de la OGUC (arts. 1.1.1 a 1.1.7).
+<!-- generado:fin -->

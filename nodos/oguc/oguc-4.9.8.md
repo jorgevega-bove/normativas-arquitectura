@@ -19,3 +19,10 @@ relaciones:
 ## Texto literal
 
 **Artículo 4.9.8.** Las salas de baño y demás recintos de servicios higiénicos tendrán pavimento y zócalo impermeable hasta una altura de 1,20 m, a lo menos y las paredes serán pintadas al óleo o recubiertas con algún material lavable.
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Mencionado en
+- [[oguc-titulo-4-cap-9]] — Hoteles, residenciales, hogares y hospederías (arts. 4.9.1 a 4.9.14).
+<!-- generado:fin -->

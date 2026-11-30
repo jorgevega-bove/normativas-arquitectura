@@ -31,3 +31,15 @@ Los proyectos de vivienda y/o equipamiento clase servicio que se encuentren en a
 Los proyectos de ampliación deberán cumplir con la dotación de estacionamientos que corresponda a la superficie que se amplía. Los proyectos de alteración o de reconstrucción solo deberán cumplir cuota de estacionamientos cuando contemplen un destino distinto.
 
 Tratándose de instalaciones para la recepción y almacenamiento de residuos de productos prioritarios sujetos a la ley Nº 20.920, que contemplen edificaciones, aquellas que reciban residuos de productos prioritarios directamente de la población, deberán contar, como mínimo, con un estacionamiento ubicado en un radio no superior a 25 metros, medido desde la boca o tapa del contenedor de recepción más cercano. En caso de dotar a las instalaciones con más de un estacionamiento, éstos se colocarán contiguos al estacionamiento obligatorio. Respecto de las instalaciones de recepción y almacenamiento ubicadas en un predio que ya disponga de dotación de estacionamientos, no se requerirá de estacionamientos adicionales, siempre que cumplan la distancia antes señalada y no sean utilizados para estos fines, los estacionamientos para personas con discapacidad. Estarán exentas de contar con estacionamientos las instalaciones cuya superficie edificada sea inferior a 50 m2, que se emplacen en zonas que admitan el uso de suelo residencial y la superficie total del predio en que se emplaza esa instalación sea inferior a 100 m2.
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Citado por
+- [[oguc-5.1.4]] — Antecedentes y trámite para obra menor (15 días), ampliación de vivienda social, regularización anterior a 1959, alteración, reparación, reconstrucción, cambio de destino, demolición e instalaciones de residuos; algunas con declaración jurada.
+
+### Mencionado en
+- [[oguc-titulo-2-cap-4]] — Estacionamientos, accesos y salidas vehiculares (arts. 2.4.1 a 2.4.6), incluidos los de bicicletas.
+- [[tema-estacionamientos]] — Entrada para estacionamientos: dotación del plan regulador, rebajas, otro predio, medidas 2,5 x 5 m, cuota para discapacidad, bicicletas, accesos y rampas, edificios de estacionamiento. GENERADO.
+- [[tema-monumentos-zonas-tipicas]] — Entrada para obras en monumentos históricos y zonas típicas (Ley 17.288, D.S. 223/2016, Consejo de Monumentos) e inmuebles o zonas de conservación histórica (art. 60 bis LGUC). GENERADO.
+<!-- generado:fin -->

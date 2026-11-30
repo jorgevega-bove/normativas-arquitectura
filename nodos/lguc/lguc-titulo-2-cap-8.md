@@ -36,4 +36,15 @@ Altamente segregados o deteriorados
 - [[lguc-91]] Artículo 91
 
 <!-- generado:inicio -->
+## Referenciado por
+
+### Contiene
+- [[lguc-87]] — Regula la regeneración de barrios y conjuntos de vivienda de interés público con alto déficit habitacional o deterioro, mediante un Plan Maestro de Regeneración de obras y gestión social.
+- [[lguc-88]] — El Plan Maestro de Regeneración (Seremi Minvu o municipio, con la comunidad) puede desafectar espacios públicos si se compraron todos los inmuebles y modificar normas sin imagen objetivo; requiere concejo, decreto alcaldicio y Diario Oficial.
+- [[lguc-89]] — En zonas típicas y zonas de conservación histórica no pueden implementarse planes maestros de regeneración, para resguardar los valores protegidos.
+- [[lguc-90]] — En un plan maestro de regeneración la DOM puede evaluar en un solo expediente permisos como desafectación de copropiedad, fusión, subdivisión y permisos de edificación y urbanización, sin exigir inscripciones previas para los permisos.
+- [[lguc-91]] — Si fallece un beneficiario durante las obras de un plan maestro de regeneración, el SERVIU puede autorizar que continúen hasta la recepción definitiva aunque esté pendiente la posesión efectiva.
+
+### Mencionado en
+- [[lguc-titulo-2]] — Planificación urbana en la LGUC: definiciones, planificación en particular, límites urbanos, uso del suelo, subdivisión y urbanización, renovación urbana, expropiaciones, regeneración de barrios y habilitación normativa de terrenos.
 <!-- generado:fin -->

@@ -21,4 +21,11 @@ relaciones:
 Será requisito obligatorio para ser beneficiario del programa de recambio, tener el sistema de calefacción previamente inscrito en el sistema de registro antes señalado.
 
 <!-- generado:inicio -->
+## Referenciado por
+
+### Citado por
+- [[ppda-concepcion-preambulo]] — Vistos, considerandos y decreto del PPDA de Concepción Metropolitano (DS 6, 25 enero 2018): antecedentes de zona latente por MP10 y saturada por MP2,5 en diez comunas del Gran Concepción.
+
+### Mencionado en
+- [[ppda-concepcion-cap-3-sec-2]] — Regula el uso y la calidad de los artefactos de calefacción (artículos 12 a 21).
 <!-- generado:fin -->

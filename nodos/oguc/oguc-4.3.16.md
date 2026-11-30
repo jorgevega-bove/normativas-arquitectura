@@ -18,3 +18,10 @@ relaciones:
 ## Texto literal
 
 **Artículo 4.3.16.** Los hogares de panaderías, fundiciones, entre otros, no podrán colocarse a una distancia menor de 1 m de los muros medianeros. El caño de sus chimeneas deberá quedar separado 0,15 m de los muros en que se apoyan o se afirman, y rellenarse el espacio de separación con materiales refractarios.
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Mencionado en
+- [[oguc-titulo-4-cap-3]] — Seguridad contra incendio: resistencia al fuego, clasificación de edificios, compartimentación, extintores, redes, detección y alarma (arts. 4.3.1 a 4.3.29).
+<!-- generado:fin -->

@@ -47,3 +47,13 @@ Calles: Soleras con zarpa y pavimentos articulados de 0,08 m de espesor.
 Veredas: Pavimento de pastelones prefabricados de hormigón de 0,05 m de espesor y 1 m de ancho.
 
 Pasajes: Pavimentos articulados de 0,06 m de espesor.
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Citado por
+- [[oguc-6.3.1]] — Urbanización mínima de viviendas sociales en área urbana y de expansión: agua potable, alcantarillado, aguas lluvia, pavimentación y electricidad, con soluciones simplificadas (arranques y uniones comunes para 2 viviendas, postes de madera).
+
+### Mencionado en
+- [[oguc-titulo-3-cap-2]] — Ejecución de obras de urbanización: agua potable, alcantarillado y aguas lluvias, electricidad, alumbrado y gas, telecomunicaciones, pavimentación, regadío y plantaciones (arts. 3.2.1 a 3.2.11).
+<!-- generado:fin -->

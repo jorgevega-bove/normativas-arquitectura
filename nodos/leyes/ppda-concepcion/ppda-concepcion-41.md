@@ -23,4 +23,8 @@ El objetivo principal de esta instrumentación será servir de indicadores del n
 Los titulares de las fuentes dispondrán de un plazo de 24 meses para dar cumplimiento a esta exigencia, a contar de la publicación de los protocolos de la Superintendencia del Medio Ambiente.
 
 <!-- generado:inicio -->
+## Referenciado por
+
+### Mencionado en
+- [[ppda-concepcion-cap-4-sec-5]] — Disposiciones generales para fuentes estacionarias (artículos 33 a 46): acreditación y medición de emisiones, monitoreo continuo, registros, reportes, cambio de combustible y evaluación del cumplimiento.
 <!-- generado:fin -->

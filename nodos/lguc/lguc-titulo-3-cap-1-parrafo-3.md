@@ -37,4 +37,16 @@ Ley de Propiedad Horizontal
 - [[lguc-115]] Artículo 115
 
 <!-- generado:inicio -->
+## Referenciado por
+
+### Contiene
+- [[lguc-110]] — Derogado.
+- [[lguc-111]] — Derogado.
+- [[lguc-112]] — Derogado.
+- [[lguc-113]] — Derogado.
+- [[lguc-114]] — Derogado.
+- [[lguc-115]] — Derogado.
+
+### Mencionado en
+- [[lguc-titulo-3-cap-1]] — Normas de diseño: diseño de obras de urbanización y edificación, conjuntos armónicos, y edificios acogidos a la Ley de Propiedad Horizontal.
 <!-- generado:fin -->

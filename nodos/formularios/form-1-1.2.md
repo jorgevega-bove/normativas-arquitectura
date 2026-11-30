@@ -52,3 +52,10 @@ PDF oficial: <https://www.minvu.gob.cl/wp-content/uploads/2019/07/1-1.2.-Solicit
 ## Fundamento
 
 [[oguc-5.1.4]], [[def-oguc-obra-menor]], [[oguc-1.2.1]], [[oguc-1.2.2]], [[oguc-1.4.2]], [[oguc-1.4.3]], [[lguc-116-bis]], [[lguc-126]], [[lguc-130]], [[lguc-143]], [[lguc-70]], [[oguc-2.2.5-bis]], [[oguc-2.2.5-bis-c]], [[oguc-1.6.3]], [[ddu-458]].
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Formulario usado por
+- [[tramite-permiso-obra-menor]] — Cómo ampliar una edificación con recepción definitiva hasta 100 m², modificarla sin tocar la estructura o ampliar una vivienda social con el permiso simplificado del art. 5.1.4 OGUC: antecedentes, plazo de 15 días, derechos, casos que deben ir por declaración jurada y obras del art. 5.1.2 que no necesitan permiso. GENERADO, no es texto oficial.
+<!-- generado:fin -->

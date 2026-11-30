@@ -22,4 +22,11 @@ relaciones:
 **Artículo 4º.-** Las disposiciones técnicas contenidas en la Ley General de Construcciones y Urbanización, cuyo texto se reemplaza por la presente ley, y que esta última remite a la nueva Ordenanza General, seguirán vigentes hasta la aprobación de esta Ordenanza.
 
 <!-- generado:inicio -->
+## Referenciado por
+
+### Citado por
+- [[oguc-articulo-tercero]] — La OGUC rige 120 días después de su publicación; los incisos tercero y cuarto del art. 4.3.2 rigen desde el 17-06-1993.
+
+### Mencionado en
+- [[lguc-transitorios]] — Artículos transitorios de la LGUC: 49 disposiciones del DFL 458 original y de leyes y decretos posteriores sobre regularizaciones, antenas, zonas de catástrofe, utilidad pública y aportes al espacio público.
 <!-- generado:fin -->

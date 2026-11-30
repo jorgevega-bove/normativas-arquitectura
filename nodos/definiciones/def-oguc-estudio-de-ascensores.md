@@ -21,3 +21,10 @@ relaciones:
 ## Texto literal
 
 “Estudio de ascensores”: documento escrito que contiene la evaluación de cargas, flujos y demás aspectos técnicos que determinan la cantidad de ascensores, tanto verticales como inclinados o funiculares, su diseño y características requeridas para satisfacer las necesidades de un proyecto de edificación, realizado en base a una simulación de tráfico de estos y suscrito por un profesional especialista.
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Mencionado en
+- [[tema-instalaciones-servicios-higienicos]] — Entrada para instalaciones domiciliarias y su acreditación en la recepción (5.9.x OGUC), aguas grises, ascensores, telecomunicaciones y dotación de servicios higiénicos por destino. GENERADO.
+<!-- generado:fin -->

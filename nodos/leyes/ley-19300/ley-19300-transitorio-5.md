@@ -19,4 +19,8 @@ modificaciones: []
 Artículo 5°.- Durante el año 1994, no regirá para la Comisión Nacional del Medio Ambiente la limitación contemplada en el inciso segundo del artículo 9° de la Ley N° 18.834, y su dotación máxima se fija en 90 cargos.-
 
 <!-- generado:inicio -->
+## Referenciado por
+
+### Mencionado en
+- [[ley-19300-transitorios]] — Artículos transitorios 1 a 7 de la ley 19.300, sobre su aplicación inicial, plazos y sucesión de la Comisión Nacional del Medio Ambiente.
 <!-- generado:fin -->

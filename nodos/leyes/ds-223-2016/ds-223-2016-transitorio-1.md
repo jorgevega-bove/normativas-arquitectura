@@ -21,4 +21,8 @@ Artículo único transitorio.- Las solicitudes de declaratoria de zonas típicas
 Las zonas típicas ya declaradas con anterioridad a la publicación del presente decreto, deberán tener aprobados sus lineamientos de intervención dentro del plazo de dos años, contado desde la publicación del presente decreto.
 
 <!-- generado:inicio -->
+## Referenciado por
+
+### Mencionado en
+- [[ds-223-2016-titulo-disposicion-transitoria]] — Contiene el artículo transitorio único sobre solicitudes en trámite y plazo para aprobar lineamientos de zonas ya declaradas.
 <!-- generado:fin -->

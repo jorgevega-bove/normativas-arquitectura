@@ -21,4 +21,8 @@ Artículo 4°.- El mayor gasto fiscal que represente la aplicación de esta ley 
 El Presidente de la República, por decreto supremo expedido por intermedio del Ministerio de Hacienda, con las asignaciones presupuestarias señaladas precedentemente, creará el capítulo respectivo de ingresos y gastos del presupuesto de la Comisión Nacional del Medio Ambiente.
 
 <!-- generado:inicio -->
+## Referenciado por
+
+### Mencionado en
+- [[ley-19300-transitorios]] — Artículos transitorios 1 a 7 de la ley 19.300, sobre su aplicación inicial, plazos y sucesión de la Comisión Nacional del Medio Ambiente.
 <!-- generado:fin -->

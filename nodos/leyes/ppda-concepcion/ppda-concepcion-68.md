@@ -19,4 +19,8 @@ relaciones:
 **Artículo 68:** A partir de la entrada en vigencia del presente decreto, el Ministerio de Transportes y Telecomunicaciones, aumentará en un 10% la cobertura de los controles de opacidad del parque operativo de buses urbanos de la zona sujeta al Plan.
 
 <!-- generado:inicio -->
+## Referenciado por
+
+### Mencionado en
+- [[ppda-concepcion-cap-6]] — Control de emisiones del transporte (artículos 66 a 72): recambio de buses, reducción de emisiones del transporte público, opacidad, revisión técnica, gestión del transporte urbano y transporte de carga.
 <!-- generado:fin -->

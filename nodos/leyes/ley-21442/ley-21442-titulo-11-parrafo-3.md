@@ -24,4 +24,11 @@ De la demolición
 - [[ley-21442-63]] Artículo 63
 
 <!-- generado:inicio -->
+## Referenciado por
+
+### Contiene
+- [[ley-21442-63]] — Si la municipalidad decreta la demolición de un condominio, la asamblea extraordinaria acuerda cómo proceder.
+
+### Mencionado en
+- [[ley-21442-titulo-11]] — Modificación, ampliación, subdivisión, fusión y demolición de la copropiedad: solicitudes ante la DOM, cambio de destino, demolición y subdivisión.
 <!-- generado:fin -->

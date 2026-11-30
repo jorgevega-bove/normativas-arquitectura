@@ -21,3 +21,11 @@ relaciones:
 **Artículo 4.2.29.** Todas las vías de evacuación y sus accesos deben identificarse mediante señales de gráfica adecuada.
 
 En cada caso deben contemplarse las señales necesarias para facilitar la evacuación de los ocupantes hasta el exterior, minimizando cualquier posibilidad de confusión durante el recorrido de escape en situaciones de emergencia.
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Mencionado en
+- [[oguc-titulo-4-cap-2]] — Condiciones generales de seguridad: carga de ocupación, alturas mínimas, barandas, vías de evacuación, escaleras, pasillos, rampas, puertas de escape y señalización (arts. 4.2.1 a 4.2.29).
+- [[tema-escaleras-rampas-evacuacion]] — Entrada para vías de evacuación (Cap. 4.2 OGUC): número y ancho de escaleras, huella y contrahuella, distancias máximas, pasillos, rampas, puertas de escape, barandas y reglas por destino. GENERADO.
+<!-- generado:fin -->

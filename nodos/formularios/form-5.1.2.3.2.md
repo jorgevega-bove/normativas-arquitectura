@@ -46,3 +46,13 @@ PDF oficial: <https://www.minvu.gob.cl/wp-content/uploads/2019/07/5.1.2.3.2-DJ-d
 ## Fundamento
 
 [[oguc-1.6.11]] [[oguc-1.6.12]] [[oguc-1.6.13]] [[oguc-1.6.8]] [[oguc-2.1.30]] [[oguc-2.1.31]].
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Formulario usado por
+- [[tramite-declaracion-jurada-termino-obras]] — Trámite final de las obras ejecutadas con declaración jurada de inicio: el propietario y el arquitecto declaran que se ejecutaron conforme a ella; con el comprobante de archivo la obra puede habitarse y equivale a recepción definitiva para efectos de responsabilidades. No paga derechos. GENERADO, no es texto oficial.
+
+### Mencionado en
+- [[form-5.1.2.1.2]] — Declaración jurada de inicio para edificaciones complementarias al área verde (sombreaderos, pérgolas, servicios higiénicos, pañoles), con cumplimiento de normas urbanísticas y cálculo de derechos. GENERADO, no es texto oficial.
+<!-- generado:fin -->

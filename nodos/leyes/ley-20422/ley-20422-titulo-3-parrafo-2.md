@@ -25,4 +25,12 @@ Rehabilitación
 - [[ley-20422-22]] Artículo 22
 
 <!-- generado:inicio -->
+## Referenciado por
+
+### Contiene
+- [[ley-20422-21]] — Define rehabilitación integral y sus objetivos (restablecer o compensar funciones, inclusión laboral y educacional, interacción con el entorno); es un derecho durante todo el ciclo vital.
+- [[ley-20422-22]] — La rehabilitación debe integrar a la familia o cuidadores, fomentarse con base comunitaria y con centros de prevención y rehabilitación, e incluir asistencia en salud mental.
+
+### Mencionado en
+- [[ley-20422-titulo-3]] — Agrupa el artículo 18 y dos párrafos: prevención y rehabilitación de la discapacidad.
 <!-- generado:fin -->

@@ -29,4 +29,13 @@ PARRAFO 2º.- De las Zonas de Construcción Obligatoria
 - [[lguc-78]] Artículo 78
 
 <!-- generado:inicio -->
+## Referenciado por
+
+### Contiene
+- [[lguc-76]] — Las municipalidades con plan regulador pueden declarar zonas de construcción obligatoria: los dueños de sitios eriazos o inmuebles ruinosos o insalubres deben edificar en el plazo fijado, con impuesto progresivo adicional si no.
+- [[lguc-77]] — Las zonas de construcción obligatoria se aprueban por decreto supremo del MINVU a propuesta de la municipalidad, y el decreto puede incluir los incentivos del art. 74.
+- [[lguc-78]] — La municipalidad puede obligar a adoptar la línea de edificación del plan regulador si el 60% de la superficie lineal de las construcciones de la acera ya está en línea; plazo mínimo 3 años, ampliable por 2.
+
+### Mencionado en
+- [[lguc-titulo-2-cap-6]] — Renovación urbana: zonas de remodelación, zonas de construcción obligatoria y saneamiento de poblaciones.
 <!-- generado:fin -->

@@ -27,4 +27,8 @@ Artículo segundo.- Modifícase el decreto con fuerza de ley N° 458, de 1975, d
 4) Sustitúyense, en el inciso tercero del artículo 144, las expresiones "plan de evacuación" y "señalética" por "plan de emergencia" y "señalización", respectivamente.".
 
 <!-- generado:inicio -->
+## Referenciado por
+
+### Mencionado en
+- [[ley-21442]] — Nueva Ley de Copropiedad Inmobiliaria, promulgada el 1 de abril de 2022: su artículo primero aprueba la ley de copropiedad y el segundo modifica la LGUC; incluye disposiciones transitorias.
 <!-- generado:fin -->

@@ -26,3 +26,10 @@ b) Ordenanza. La Ordenanza contendrá las normas pertinentes a este nivel de pla
 c) Planos. Los Planos expresarán gráficamente las disposiciones de la Ordenanza a una escala adecuada para su comprensión.
 
 Estos planos deberán llevar la firma del Secretario Regional Ministerial de Vivienda y Urbanismo correspondiente y del Jefe del Departamento de Desarrollo Urbano e Infraestructura de dicha Secretaría. Asimismo, deberán llevar la firma del Ministro de Vivienda y Urbanismo, del Jefe de la División de Desarrollo Urbano y del Ministro de fe de dicha Secretaría de Estado.
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Mencionado en
+- [[oguc-titulo-7-cap-1]] — Normas especiales y procedimiento para aprobar o modificar planes reguladores comunales, planes seccionales y planes intercomunales o metropolitanos en zonas de catástrofe (arts. 7.1.1 a 7.1.6).
+<!-- generado:fin -->

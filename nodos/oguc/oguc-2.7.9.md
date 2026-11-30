@@ -21,3 +21,15 @@ relaciones:
 **Artículo 2.7.9.** Los Municipios, a través de Planos Seccionales, podrán establecer como obligatorio para todos o algunos de los inmuebles integrantes de un sector, plaza, calle o avenida, según lo hubiere determinado el Plan Regulador Comunal, la adopción de una determinada morfología o un particular estilo arquitectónico de fachadas, incluyendo disposiciones sobre la altura total de éstas y sobre la correlación de los pisos entre sí, con el fin de obtener un efecto armónico mediante el conjunto de las edificaciones.
 
 Esta misma medida podrá imponerse cuando se trate de terrenos con menos de 15 m de frente ubicados entre edificios construidos a cuya arquitectura se quiere armonizar la del nuevo edificio.
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Citado por
+- [[ddu-esp-71-07]] — Circular DDU-Específica N° 71/2007
+
+### Mencionado en
+- [[oguc-titulo-2-cap-7]] — Salientes y decoraciones de la edificación sobre la línea de edificación y espacios públicos (arts. 2.7.1 a 2.7.11).
+- [[tema-altura-edificacion]] — Entrada para la altura máxima: cómo se expresa y mide (metros, 3,50 m por piso), mansardas, elementos sobre la azotea, aumentos por conjunto armónico, límites por material y altura sin plan regulador. GENERADO.
+- [[tema-monumentos-zonas-tipicas]] — Entrada para obras en monumentos históricos y zonas típicas (Ley 17.288, D.S. 223/2016, Consejo de Monumentos) e inmuebles o zonas de conservación histórica (art. 60 bis LGUC). GENERADO.
+<!-- generado:fin -->

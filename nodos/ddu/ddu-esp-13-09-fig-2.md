@@ -41,3 +41,10 @@ Variante del Caso 1 con ocho lotes: el pasaje vertical en fondo de saco circular
 El centro del retorno está rotulado "Intersección de Eje calle o pasaje con Eje Vertical".
 
 Qué ilustra: numerales 4 y 5. Otra forma de repartir las franjas exteriores sin traslapos ni intersticios cuando los deslindes llegan al retorno circular.
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Mencionado en
+- [[ddu-esp-13-09]] — Circular DDU-Específica N° 13/2009
+<!-- generado:fin -->

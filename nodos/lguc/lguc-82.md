@@ -31,4 +31,8 @@ c) Proposición anual de planes de obras de la Unidad Vecinal, ante el Alcalde d
 d) Instalación de casetas para teléfono público y refugios en paraderos de locomoción colectiva.
 
 <!-- generado:inicio -->
+## Referenciado por
+
+### Mencionado en
+- [[lguc-titulo-2-cap-6-parrafo-3]] — Saneamiento de poblaciones: artículos 79 a 82.
 <!-- generado:fin -->

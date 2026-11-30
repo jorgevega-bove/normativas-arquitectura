@@ -47,3 +47,13 @@ d) Cumplido el trámite anterior, el Alcalde someterá el proyecto de Plano Secc
 El procedimiento descrito en el inciso anterior se aplicará también para detallar usos de suelo a predios que reunan las características y condiciones definidas en el inciso tercero del presente artículo cuando el uso de suelo industrial o de bodegaje exclusivo fijado a las zonas en que se emplazan se hubiere originado en disposiciones de Planes Reguladores Intercomunales o Metropolitanos por constituir alteraciones a las disposiciones de los Planes Reguladores Comunales.
 
 El original de los Planos Seccionales se archivará, con todos sus antecedentes, en el Municipio correspondiente, una copia oficial en el Conservador de Bienes Raíces respectivo, otra en la División de Desarrollo Urbano del Ministerio de Vivienda y Urbanismo y otra en la Secretaría Regional de ese mismo Ministerio.
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Citado por
+- [[oguc-anexo-ds-103-2007]] — Transitorio del D.S. 103/2007: la facultad del art. 2.6.19 puede ejercerse hasta por dos años desde su publicación, con el procedimiento del art. 2.1.14 inciso segundo.
+
+### Mencionado en
+- [[oguc-titulo-2-cap-1]] — Planificación urbana y sus instrumentos: planes intercomunales, comunales y seccionales, límite urbano, imagen objetivo, participación, clases de equipamiento, usos de suelo y normas urbanísticas (arts. 2.1.1 a 2.1.43).
+<!-- generado:fin -->

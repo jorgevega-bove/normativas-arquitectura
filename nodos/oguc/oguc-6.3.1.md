@@ -48,3 +48,12 @@ En el alumbrado público se permitirá el uso de lámparas incandescentes.
 Empalmes eléctricos: Se podrá consultar empalmes cada 2 viviendas, manteniendo los medidores individuales.
 
 Podrá aceptarse la instalación de generadores en zonas que no tengan servicio público de electricidad o en las que su construcción signifique un costo demasiado elevado.
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Mencionado en
+- [[oguc-titulo-6-cap-3]] — Ejecución de las obras de urbanización de viviendas económicas (arts. 6.3.1 a 6.3.4).
+- [[tema-subdivision-loteo-urbanizacion]] — Entrada para dividir predios y urbanizar: subdivisión, loteo con urbanización, divisiones afectas, copropiedad en predio afecto, urbanizaciones voluntarias (D.S. 5/2025), cesiones obligatorias y voluntarias del art. 70 LGUC, urbanizador, garantías, recepción de urbanización y subdivisión rural. GENERADO.
+- [[tema-vivienda-economica-dfl2]] — Entrada para viviendas económicas hasta 140 m² (DFL 2 y Título 6 OGUC): beneficios, conjuntos del art. 6.1.8, loteos DFL 2, vivienda social y progresiva, densificación e integradas. GENERADO.
+<!-- generado:fin -->

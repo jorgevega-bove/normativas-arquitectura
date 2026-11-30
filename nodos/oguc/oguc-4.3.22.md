@@ -21,3 +21,12 @@ relaciones:
 **Artículo 4.3.22.** Será obligatorio el uso de sistemas de protección activa en las edificaciones de 3 o más pisos destinadas a la permanencia de personas, en los casos que no pueda garantizarse la evacuación de los ocupantes por sus propios medios o en los que por razones de seguridad se contemplen cierres no controlables por sus ocupantes, tales como sectores de enfermos no ambulatorios en hospitales, locales para el cuidado de personas con serias patologías mentales, lugares de detención o reclusión de personas, y similares.
 
 Se exceptúan de lo señalado en el inciso anterior las edificaciones cuya carga de ocupación sea inferior a 50 personas.
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Mencionado en
+- [[oguc-titulo-4-cap-3]] — Seguridad contra incendio: resistencia al fuego, clasificación de edificios, compartimentación, extintores, redes, detección y alarma (arts. 4.3.1 a 4.3.29).
+- [[tema-carga-ocupacion]] — Entrada para la carga de ocupación: tabla de m² por persona (art. 4.2.4 OGUC) y umbrales que gatillan exigencias de evacuación, incendio, plazos de la DOM, escalas de equipamiento y Bomberos. GENERADO.
+- [[tema-seguridad-incendio]] — Entrada para seguridad contra incendio (Cap. 4.3 OGUC): tipos a–d y resistencia F, muros cortafuego, zona vertical de seguridad, detección, alumbrado, redes, compartimentación y Bomberos. GENERADO.
+<!-- generado:fin -->

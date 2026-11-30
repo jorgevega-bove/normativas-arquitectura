@@ -18,3 +18,10 @@ relaciones:
 ## Texto literal
 
 **Artículo 4.14.13.** Las fábricas de productos alimenticios, tales como panaderías o dulcerías, tendrán sus muros hasta una altura no menor de 1,80 m y el pavimento de sus suelos construidos con material impermeable unido, sin grietas y de fácil lavado, y el resto de las paredes de fácil aseo.
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Mencionado en
+- [[oguc-titulo-4-cap-14]] — Establecimientos industriales o de bodegaje (arts. 4.14.1 a 4.14.16).
+<!-- generado:fin -->

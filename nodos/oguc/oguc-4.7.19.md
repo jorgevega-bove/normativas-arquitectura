@@ -34,3 +34,10 @@ Sin perjuicio de lo anterior, cuando el sistema de proyección corresponda a pan
 <!-- pág. 345 -->
 
 6. Regirán, además, todas las disposiciones del presente Capítulo que no se contrapongan a las aquí enunciadas.
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Mencionado en
+- [[oguc-titulo-4-cap-7]] — Teatros y otros locales de reuniones (arts. 4.7.1 a 4.7.25).
+<!-- generado:fin -->

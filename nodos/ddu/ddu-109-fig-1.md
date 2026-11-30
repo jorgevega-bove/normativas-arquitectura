@@ -28,3 +28,11 @@ Corte transversal esquemático de dos predios vecinos separados por un deslinde,
 Desde el punto donde el eje del deslinde toca el n.n.t nacen dos rasantes (líneas discontinuas) que se abren hacia arriba, una sobre cada predio. Cada una forma con la horizontal un ángulo rotulado "X°", el ángulo de rasante que corresponda según el art. 2.6.3; la figura no da un valor.
 
 Qué ilustra: numeral 2 de la circular (inciso segundo del art. 2.6.3 OGUC). Las rasantes se levantan en todos los puntos de los deslindes con otros predios, desde el nivel de suelo natural.
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Mencionado en
+- [[ddu-109]] — Instruye aplicar rasantes (art. 2.6.3 OGUC) desde el suelo natural en deslindes y al medio del espacio público; con edificación continua sobre el máximo, desde su altura; no aplican si el ancho supera 100 m.
+- [[tema-rasantes]] — Entrada para rasantes (80°, 70°, 60° por región), su punto y nivel de aplicación, el volumen teórico y la opción de superarlas por sombra proyectada (arts. 2.6.11 a 2.6.14 OGUC). GENERADO, no es texto oficial.
+<!-- generado:fin -->

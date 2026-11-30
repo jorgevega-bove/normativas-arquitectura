@@ -45,3 +45,13 @@ PDF oficial: <https://www.minvu.gob.cl/wp-content/uploads/2019/07/5.1.2.0.1-Decl
 ## Fundamento
 
 [[oguc-5.1.3]] [[oguc-1.6.4]] [[oguc-1.2.2]] [[lguc-130]] [[oguc-1.6.6]].
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Formulario usado por
+- [[tramite-declaracion-jurada-inicio-obras]] — Procedimiento obligatorio, en vez del permiso, para las obras que la OGUC enumera (alteraciones, reparaciones, reconstrucciones y demoliciones fuera de áreas patrimoniales, ampliaciones de vivienda social, ciertas obras nuevas y obras menores, piscinas a ≤1,5 m del deslinde, edificaciones complementarias al área verde, edificación, ampliación, reconstrucción y reposición de viviendas en zonas de catástrofe): formulario, antecedentes, 0,75 % de derechos, archivo sin revisión previa y vigencia de 3 años. GENERADO, no es texto oficial.
+
+### Mencionado en
+- [[form-5.8]] — Solicitud al DOM de autorización de obras preliminares (faenas, grúa, excavaciones) y/o demolición, con antecedentes y derechos; formulario previo al D.S. 10. GENERADO, no es texto oficial.
+<!-- generado:fin -->

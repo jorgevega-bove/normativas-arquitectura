@@ -37,3 +37,11 @@ Para lograr los objetivos señalados en el inciso anterior, los edificios, en lo
 1. Protección pasiva: La que se basa en elementos de construcción que por sus condiciones físicas aíslan la estructura de un edificio de los efectos del fuego durante un determinado lapso de tiempo, retardando su acción y permitiendo en esa forma la evacuación de sus ocupantes antes del eventual colapso de la estructura y dando, además, tiempo para la llegada y acción de bomberos. Los elementos de construcción o sus revestimientos pueden ser de materiales no combustibles, con capacidad propia de aislación o por efecto intumescente o sublimante frente a la acción del fuego.
 
 2. Protección activa: La compuesta por sistemas que, conectados a sensores o dispositivos de detección, entran automáticamente en funcionamiento frente a determinados rangos de partículas y temperatura del aire, descargando agentes extintores de fuego tales como agua, gases, espumas o polvos químicos.
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Mencionado en
+- [[oguc-titulo-4-cap-3]] — Seguridad contra incendio: resistencia al fuego, clasificación de edificios, compartimentación, extintores, redes, detección y alarma (arts. 4.3.1 a 4.3.29).
+- [[tema-seguridad-incendio]] — Entrada para seguridad contra incendio (Cap. 4.3 OGUC): tipos a–d y resistencia F, muros cortafuego, zona vertical de seguridad, detección, alumbrado, redes, compartimentación y Bomberos. GENERADO.
+<!-- generado:fin -->

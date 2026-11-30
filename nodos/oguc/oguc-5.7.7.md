@@ -18,3 +18,10 @@ relaciones:
 ## Texto literal
 
 **Artículo 5.7.7.** Los salientes o zarpas de cimientos de hormigón sin armar o de mampostería se proyectarán con un ancho no mayor que la mitad de su altura.
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Mencionado en
+- [[oguc-titulo-5-cap-7]] — Capítulo sobre fundaciones (arts. 5.7.1 a 5.7.22).
+<!-- generado:fin -->

@@ -29,3 +29,15 @@ relaciones:
 4. Los accesos a la escalera estarán debidamente señalizados, podrán situarse al interior de los departamentos, oficinas o locales y su tramo inferior podrá ser retráctil o desplegable.
 
 Estas escaleras auxiliares podrán ser de estructura metálica, sin protecciones contra incendio.
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Citado por
+- [[oguc-4.2.11]] — Escaleras de evacuación: pasamanos en un costado (0,85 a 1,05 m en tramos), huella mínima 0,28 m, contrahuella entre 0,13 y 0,18 m, y en zonas verticales de seguridad tramos rectos y antideslizantes.
+
+### Mencionado en
+- [[oguc-titulo-4-cap-2]] — Condiciones generales de seguridad: carga de ocupación, alturas mínimas, barandas, vías de evacuación, escaleras, pasillos, rampas, puertas de escape y señalización (arts. 4.2.1 a 4.2.29).
+- [[tema-escaleras-rampas-evacuacion]] — Entrada para vías de evacuación (Cap. 4.2 OGUC): número y ancho de escaleras, huella y contrahuella, distancias máximas, pasillos, rampas, puertas de escape, barandas y reglas por destino. GENERADO.
+- [[tema-monumentos-zonas-tipicas]] — Entrada para obras en monumentos históricos y zonas típicas (Ley 17.288, D.S. 223/2016, Consejo de Monumentos) e inmuebles o zonas de conservación histórica (art. 60 bis LGUC). GENERADO.
+<!-- generado:fin -->

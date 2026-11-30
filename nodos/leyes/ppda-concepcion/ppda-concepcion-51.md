@@ -34,4 +34,8 @@ La tabla precedente será aplicable sólo para aquellas fuentes cuyas emisiones 
 Estas equivalencias podrán utilizarse desde la entrada en vigencia del presente decreto para efectos de acreditar el cumplimiento de planes de reducción de emisiones de los grandes establecimientos para acreditar compensación de emisiones exigidas en el artículo 53.
 
 <!-- generado:inicio -->
+## Referenciado por
+
+### Mencionado en
+- [[ppda-concepcion-cap-4-sec-6-1]] — Grandes establecimientos industriales (artículos 47 a 52): definición, caracterización, meta de reducción de MP, plan de reducción, equivalencias y seguimiento anual.
 <!-- generado:fin -->

@@ -54,3 +54,11 @@ Cuando las solicitudes de permiso de edificación a que se refiere este artícul
 Cursa con alcance el D.S. N°2, de 2011, del Ministerio de Vivienda y Urbanismo. Por N°16.610 de 17.03.11 de la Contraloría General de la República.
 
 Esta Contraloría General ha dado curso al documento de la suma, mediante el cual se modifica el decreto N°47, de 1992, de esa Secretaría de Estado, Ordenanza General de Urbanismo y Construcciones, en materia de normas especiales y procedimientos simplificados para construcciones en zonas declaradas afectadas por catástrofe, pero cumple con hacer presente, en relación con el artículo transitorio que se agrega al referido texto reglamentario por el N°3 del documento examinado, que entiende que la vigencia de dicha disposición transitoria se cuenta desde la fecha de publicación del decreto del epígrafe.
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Mencionado en
+- [[oguc-anexo]] — Anexo de la OGUC con los artículos transitorios y las disposiciones de Contraloría de cada decreto modificatorio, desde el D.S. 89 de 1998 hasta el D.S. 29 de 2026.
+- [[tema-catastrofe-reconstruccion]] — Entrada para construir, reparar o regularizar en zonas de catástrofe: art. 116 bis D LGUC y Título 7 OGUC (permisos, recepciones y declaraciones juradas simplificadas, rol de la SEREMI). GENERADO.
+<!-- generado:fin -->

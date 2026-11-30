@@ -27,4 +27,10 @@ El Director ordenará la paralización inmediata de las obras cuando compruebe q
 Lo mismo podrá ordenarse tratándose de obras de infraestructura de transporte, sanitaria y energética que ejecute el Estado sin el informe favorable que exige el inciso final del artículo 55, sin perjuicio de las responsabilidades administrativas de los infractores de esta norma.
 
 <!-- generado:inicio -->
+## Referenciado por
+
+### Mencionado en
+- [[lguc-titulo-3-cap-2-parrafo-6]] — Paralización de obras: artículos 146 y 147.
+- [[tema-ley-del-mono-regularizaciones]] — Entrada para regularizar construcciones: Ley 20.898 (viviendas, microempresas y equipamiento social, plazo 31-12-2027), obras anteriores a 1959, recargo del art. 133 LGUC y leyes vencidas. GENERADO.
+- [[tema-permisos-recepcion]] — Qué requiere permiso, tipos de permiso, CIP, anteproyecto, acta de observaciones, derechos, modificación de proyecto (5.1.17, 5.1.18, D.S. 68), caducidad y recepción definitiva. GENERADO, no es texto oficial.
 <!-- generado:fin -->

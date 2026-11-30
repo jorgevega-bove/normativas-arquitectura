@@ -27,4 +27,12 @@ PARRAFO 6º.- De la Paralización de Obras
 - [[lguc-147]] Artículo 147
 
 <!-- generado:inicio -->
+## Referenciado por
+
+### Contiene
+- [[lguc-146]] — El Director de Obras puede ordenar la paralización de obras, de inmediato si no hay permiso o declaración, hay disconformidad con el proyecto, falta supervisión técnica o hay riesgo, fijando plazo para subsanar.
+- [[lguc-147]] — El incumplimiento de lo resuelto por el DOM se sanciona según arts. 20 y 21; el juez fija un último plazo para regularizar y luego ordena la clausura de la obra, alzable solo para subsanar las observaciones.
+
+### Mencionado en
+- [[lguc-titulo-3-cap-2]] — Ejecución de obras de urbanización, edificación e instalaciones: permisos, autorizaciones especiales, derechos y garantías, urbanizador, recepciones, paralización, demoliciones y seguridad de edificios.
 <!-- generado:fin -->

@@ -25,3 +25,17 @@ Corresponderá a la Secretaría Regional Ministerial de Vivienda y Urbanismo res
 Sin perjucio de lo anterior, los conjuntos de que trata este artículo deberán cumplir con las disposiciones de restricción, reserva y protección establecidas por los organismos públicos competentes de acuerdo a sus facultades legales y las establecidas en los Instrumentos de Planificación Territorial.
 
 Para solicitar las autorizaciones de los conjuntos de viviendas de que trata este artículo se estará al procedimiento contemplado en los artículos 3.1.7. y 5.1.6. de esta Ordenanza y se tramitará como loteo con construcción simultánea, en conformidad a lo dispuesto para tales efectos en el artículo 1.1.2. de la presente Ordenanza.
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Citado por
+- [[oguc-2.2.10]] — Grados mínimos de urbanización exigidos para subdividir o urbanizar en área rural (art. 55 LGUC): agua potable, alcantarillado, aguas lluvias, pavimentación y electricidad; casos especiales de viviendas hasta 1.000 UF.
+
+### Es fundamento de
+- [[tramite-loteo]] — Cómo aprobar ante la DOM la división de un terreno con apertura de calles: anteproyecto opcional (art. 3.1.4), permiso de loteo y urbanización (art. 3.1.5), cesiones obligatorias del art. 70 LGUC y 2.2.5 OGUC más cesiones voluntarias con autorización municipal (D.S. 5/2025), verificación de la DOM con acta de observaciones y 60 días para subsanar, derechos del 2 % del avalúo fiscal, prohibición de vender lotes antes de recibir o garantizar la urbanización; variantes con construcción simultánea y loteo D.F.L. 2. GENERADO, no es texto oficial.
+
+### Mencionado en
+- [[oguc-titulo-6-cap-2]] — Normas de urbanización aplicables a las viviendas económicas (arts. 6.2.1 a 6.2.9).
+- [[tema-vivienda-economica-dfl2]] — Entrada para viviendas económicas hasta 140 m² (DFL 2 y Título 6 OGUC): beneficios, conjuntos del art. 6.1.8, loteos DFL 2, vivienda social y progresiva, densificación e integradas. GENERADO.
+<!-- generado:fin -->

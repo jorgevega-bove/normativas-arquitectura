@@ -257,4 +257,8 @@ En la siguiente tabla se muestra la reducción de emisiones y concentraciones po
 Fuente: Actualización de costos y beneficios del Plan de Prevención y Descontaminación para las Comunas de Lota, Coronel, San Pedro de la Paz, Hualqui, Chiguayante, Concepción, Penco, Tomé, Hualpén y Talcahuano, MMA 2017.
 
 <!-- generado:inicio -->
+## Referenciado por
+
+### Mencionado en
+- [[ppda-concepcion-cap-1]] — Capítulo de introducción y antecedentes generales del Plan; contiene los artículos 1 y 2.
 <!-- generado:fin -->

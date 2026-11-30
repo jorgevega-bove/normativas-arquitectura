@@ -24,4 +24,11 @@ De las Normas de Emisión
 - [[ley-19300-40]] Artículo 40
 
 <!-- generado:inicio -->
+## Referenciado por
+
+### Contiene
+- [[ley-19300-40]] — Las normas de emisión se dictan por decreto supremo del Ministerio del Medio Ambiente y el ministro sectorial, con ámbito territorial; cualquier persona puede solicitarlas para fuentes no reguladas y recibe respuesta en 30 días.
+
+### Mencionado en
+- [[ley-19300-titulo-2]] — Título II, instrumentos de gestión ambiental: educación, evaluación ambiental estratégica, SEIA, participación, acceso a información, normas de calidad y emisión, planes de manejo y descontaminación, certificación y reclamos.
 <!-- generado:fin -->

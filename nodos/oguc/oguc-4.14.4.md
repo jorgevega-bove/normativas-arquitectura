@@ -22,3 +22,10 @@ relaciones:
 Este estudio deberá contar con la conformidad de la Secretaría Ministerial de Vivienda y Urbanismo y demás organismos competentes según el rubro del establecimiento, entre otros, Transporte, Defensa, Superintendencia de Electricidad y Combustibles (SEC).
 
 Si el mencionado estudio indicara que se produce impacto en el entorno, el respectivo establecimiento se deberá ubicar en las zonas de actividades molestas, insalubres o peligrosas, de acuerdo a la magnitud y característica del impacto.
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Mencionado en
+- [[oguc-titulo-4-cap-14]] — Establecimientos industriales o de bodegaje (arts. 4.14.1 a 4.14.16).
+<!-- generado:fin -->

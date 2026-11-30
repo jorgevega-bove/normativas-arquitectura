@@ -44,4 +44,20 @@ relaciones: {}
 - [[ppda-concepcion-promulgacion]] Promulgación y toma de razón
 
 <!-- generado:inicio -->
+## Referenciado por
+
+### Contiene
+- [[ppda-concepcion-cap-1]] — Capítulo de introducción y antecedentes generales del Plan; contiene los artículos 1 y 2.
+- [[ppda-concepcion-cap-2]] — Capítulo de definiciones del Plan; contiene el artículo 3.
+- [[ppda-concepcion-cap-3]] — Regulación de emisiones por calefacción domiciliaria: calidad de la leña, calidad de los artefactos y mejoramiento térmico de viviendas (subsidios, viviendas nuevas, proyectos inmobiliarios, fiscalización).
+- [[ppda-concepcion-cap-4]] — Control de emisiones de fuentes estacionarias: material particulado, SO2, NOx, centrales termoeléctricas, disposiciones generales, grandes establecimientos con compensación de emisiones y grupos electrógenos.
+- [[ppda-concepcion-cap-5]] — Control de emisiones por quemas agrícolas, forestales y domiciliarias (artículos 62 a 65): prohibiciones de quema, excepciones y difusión.
+- [[ppda-concepcion-cap-6]] — Control de emisiones del transporte (artículos 66 a 72): recambio de buses, reducción de emisiones del transporte público, opacidad, revisión técnica, gestión del transporte urbano y transporte de carga.
+- [[ppda-concepcion-cap-7]] — Plan operacional de gestión de episodios críticos (artículos 73 a 84): monitoreo, pronóstico, comunicación, declaración, polígonos, medidas por nivel, exenciones, colegios, deporte y fiscalización.
+- [[ppda-concepcion-cap-8]] — Programa de difusión y educación (artículos 85 a 87): educación ambiental, calidad del aire, certificación ambiental escolar y educación no formal.
+- [[ppda-concepcion-cap-9]] — Generación de áreas verdes y ciclovías (artículos 88 a 92): arborización urbana, índice de áreas verdes por habitante, exigencias a proyectos inmobiliarios, estudios y 50 km de ciclovías.
+- [[ppda-concepcion-cap-10]] — Fiscalización, verificación del cumplimiento y actualización del Plan: seguimiento de medidas, indicadores, monitoreo de calidad del aire y revisión a los cinco años.
+- [[ppda-concepcion-cap-11]] — Capítulo de vigencia y otras disposiciones del Plan (artículos 101 a 103).
+- [[ppda-concepcion-preambulo]] — Vistos, considerandos y decreto del PPDA de Concepción Metropolitano (DS 6, 25 enero 2018): antecedentes de zona latente por MP10 y saturada por MP2,5 en diez comunas del Gran Concepción.
+- [[ppda-concepcion-promulgacion]] — Fórmula de promulgación y toma de razón del decreto, firmada por la Presidenta y los ministros, con transcripción de la Subsecretaria (S) del Medio Ambiente.
 <!-- generado:fin -->

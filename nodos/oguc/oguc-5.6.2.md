@@ -44,3 +44,10 @@ Para mayores proporciones de vanos, se aumentará el espesor de los muros en el 
 En los edificios Clase D, sólo se considerarán resistente a los esfuerzos verticales y horizontales aquellos machones de albañilería cuya longitud sea igual o superior a media altura de piso.
 
 Si la distancia entre vanos es inferior a 1/3 de la altura del piso, los machones intermedios de albañilería de ladrillo tendrán un espesor superior a 1/5 de su altura libre o se reforzarán con pilares de hormigón armado.
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Mencionado en
+- [[oguc-titulo-5-cap-6]] — Capítulo sobre condiciones mínimas de elementos sin cálculo de estabilidad: albañilería, pilares, cadenas, dinteles, tabiques, entramados de piso y madera (arts. 5.6.1 a 5.6.13).
+<!-- generado:fin -->

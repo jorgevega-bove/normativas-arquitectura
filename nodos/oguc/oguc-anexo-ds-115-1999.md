@@ -20,3 +20,11 @@ relaciones:
 Disposición transitoria del D.S. Nº115 - D.O. 02.09.99
 
 Artículo transitorio. - Lo dispuesto en el artículo 4.1.10. incorporado a la Ordenanza General de Urbanismo y Construcciones por el artículo único del presente decreto, comenzará a regir una vez transcurridos 180 días corridos desde la fecha de publicación de este decreto en el Diario Oficial.
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Mencionado en
+- [[oguc-anexo]] — Anexo de la OGUC con los artículos transitorios y las disposiciones de Contraloría de cada decreto modificatorio, desde el D.S. 89 de 1998 hasta el D.S. 29 de 2026.
+- [[tema-eficiencia-energetica]] — Entrada para acondicionamiento térmico (art. 4.1.10 OGUC, texto D.S. 15 vigente desde 28.11.2025): transmitancia por zona, condensación, infiltración; permiso, recepción y PPDA. GENERADO.
+<!-- generado:fin -->

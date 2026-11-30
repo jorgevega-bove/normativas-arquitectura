@@ -22,3 +22,10 @@ relaciones:
 Se prohibe, asimismo, la colocación de generadores de gas, electricidad, vapor o agua caliente en los locales mismos destinados al público.
 
 Los generadores deben instalarse en locales especiales, construidos sin comunicación alguna con la sala de espectáculos, escenario, vestíbulos, corredores y escaleras para el uso del público.
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Mencionado en
+- [[oguc-titulo-4-cap-7]] — Teatros y otros locales de reuniones (arts. 4.7.1 a 4.7.25).
+<!-- generado:fin -->

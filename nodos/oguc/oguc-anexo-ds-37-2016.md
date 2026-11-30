@@ -152,3 +152,11 @@ Cabe agregar que con la misma finalidad se dictaron los decretos N°45, de 2009 
 En consecuencia, en lo sucesivo esa cartera ministerial deberá adoptar las medidas que sean necesarias para que sus actos administrativos se emitan con la debida oportunidad.
 
 Con el alcance que antecede, se ha dado curso al singularizado instrumento.
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Mencionado en
+- [[oguc-anexo]] — Anexo de la OGUC con los artículos transitorios y las disposiciones de Contraloría de cada decreto modificatorio, desde el D.S. 89 de 1998 hasta el D.S. 29 de 2026.
+- [[tema-instalaciones-servicios-higienicos]] — Entrada para instalaciones domiciliarias y su acreditación en la recepción (5.9.x OGUC), aguas grises, ascensores, telecomunicaciones y dotación de servicios higiénicos por destino. GENERADO.
+<!-- generado:fin -->

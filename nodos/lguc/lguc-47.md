@@ -35,4 +35,11 @@ c) aquellos centros poblados de una comuna que sean afectados por una destrucci�
 d) aquellos centros poblados de una comuna que la Secretaría Regional Ministerial de Vivienda y Urbanismo respectiva disponga mediante resolución. La referida Secretaría Regional Ministerial podrá encargarse de la confección del Plan, debiendo, en todo caso, enviarlo a la municipalidad correspondiente para su tramitación de acuerdo al procedimiento señalado en el artículo 43, en el artículo 43 bis o en el artículo 43 ter, según corresponda.
 
 <!-- generado:inicio -->
+## Referenciado por
+
+### Citado por
+- [[lguc-38]] — Las disposiciones del plan intercomunal que alteren planes comunales se incorporan automáticamente como modificaciones; en comunas sin plan comunal, el intercomunal hace sus veces.
+
+### Mencionado en
+- [[lguc-titulo-2-cap-2-parrafo-4]] — Planificación urbana comunal: artículos 41 a 51, incluidos 43 bis y 43 ter.
 <!-- generado:fin -->
