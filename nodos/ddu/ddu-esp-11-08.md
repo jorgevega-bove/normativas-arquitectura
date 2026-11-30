@@ -15,7 +15,7 @@ transcripcion: {metodo: 'imagen, una pasada Opus + cotejo automático de cifras 
 resumen: ''
 palabras_clave: []
 relaciones:
-  interpreta: [oguc-2.1.33, def-oguc-1.1.2]
+  interpreta: [oguc-2.1.33, oguc-1.1.2]
   cita: [lguc-4]
   cita_externa: ['Ord. D.O.M. Nº 344/08 de 18.04.2008, I.M. Lo Barnechea']
 ---
