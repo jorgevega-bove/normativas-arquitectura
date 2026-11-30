@@ -6,7 +6,7 @@ titulo: "Declaración de dominio del propietario"
 resumen: "Declaración jurada (o simple, según el artículo) en que el propietario afirma ser dueño del predio, con rol y datos de inscripción en el Conservador. GENERADO, no es texto oficial."
 palabras_clave: [declaración de dominio, declaración jurada del propietario, acreditar propiedad, título de dominio, inscripción conservador, fojas, rol de avalúo]
 relaciones:
-  fundamento: [oguc-1.2.2, oguc-5.1.4, oguc-5.1.6]
+  fundamento: [oguc-1.2.2, oguc-5.1.4, oguc-5.1.6, oguc-1.6.5, oguc-5.1.3]
 ---
 
 ## Qué es
@@ -24,7 +24,9 @@ El propietario o su representante legal [[oguc-1.2.2]]. En anteproyectos puede f
 - Ni la DOM ni los revisores estudian los títulos de dominio [[oguc-1.2.2]].
 
 Nota: el art. 1.2.2 habla de "declaración jurada" y el art. 5.1.6 de "declaración simple" [[oguc-1.2.2]] [[oguc-5.1.6]]; el formulario la titula "declaración jurada del propietario (según art. 1.2.2)".
+- Obras menores, alteraciones, reparaciones, reconstrucciones, cambios de destino y demoliciones (encabezado y numerales del art. 5.1.4) [[oguc-5.1.4]] → [[tramite-permiso-obra-menor]], [[tramite-permiso-alteracion-reparacion-reconstruccion]], [[tramite-permiso-demolicion]].
+- Declaraciones juradas: va con los antecedentes del permiso respectivo [[oguc-1.6.5]]; en piscinas a 1,5 m o menos del deslinde y en la DJ de obras auxiliares se pide expresamente [[oguc-1.6.5]] [[oguc-5.1.3]] → [[tramite-declaracion-jurada-inicio-obras]].
 
 ## Fundamento
 
-[[oguc-1.2.2]], [[oguc-5.1.4]], [[oguc-5.1.6]].
+[[oguc-1.2.2]], [[oguc-5.1.4]], [[oguc-5.1.6]], [[oguc-1.6.5]], [[oguc-5.1.3]].

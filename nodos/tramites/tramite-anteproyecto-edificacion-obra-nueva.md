@@ -2,70 +2,99 @@
 id: tramite-anteproyecto-edificacion-obra-nueva
 tipo: tramite
 fuente: práctica
-titulo: "Aprobación de anteproyecto de edificación (obra nueva)"
-version: "LGUC act. 21-10-2026; OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)"
-resumen: "Trámite opcional previo al permiso de obra nueva: la DOM aprueba los aspectos urbanísticos esenciales y congela las normas por 180 días o 1 año. Nodo mínimo del piloto. GENERADO, no es texto oficial."
-palabras_clave: [anteproyecto, aprobación de anteproyecto, congelar normas, vigencia anteproyecto, formulario 2-1.1, antes del permiso]
+titulo: "Aprobación de anteproyecto de edificación (obra nueva, ampliación, alteración o reconstrucción)"
+version: "LGUC act. 21-10-2026 (incl. Ley 21.826); OGUC marzo 2026 + D.S. 68 (D.O. 02.10.2026)"
+resumen: "Trámite opcional previo al permiso: la DOM aprueba los aspectos urbanísticos esenciales de un proyecto y congela las normas con que se aprobó por 180 días (1 año si supera 10.000 m² o requiere pronunciamiento de otro servicio), contados desde la aprobación. Antecedentes del art. 5.1.5 OGUC, plazo de 15 días, consignación de hasta 10 % de los derechos, y regla de ajuste del permiso al anteproyecto (destinos y volumetría, +20 % de constructibilidad). GENERADO, no es texto oficial."
+palabras_clave: [anteproyecto, aprobación de anteproyecto, congelar normas, congelar el plan regulador, vigencia anteproyecto, 180 días, un año, antes del permiso, cambio de plan regulador, postergación de permisos, volumetría, constructibilidad 20%, formulario 2-1.1, formulario 2-1.2, formulario 2-1.3, formulario 2-1.4, consignación]
 ante: actor-dom
-plazos:
-  - "Pronunciamiento de la DOM: 15 días [[oguc-1.4.10]]"
-  - "Vigencia del anteproyecto aprobado: 180 días; 1 año en los casos del art. 1.4.11 [[oguc-1.4.11]]"
-formularios: [form-2-1.1]
-documentos: [doc-certificado-informaciones-previas, doc-declaracion-dominio, doc-informe-revisor-independiente, doc-informe-calidad-subsuelo]
 relaciones:
-  fundamento: [lguc-116, oguc-1.4.7, oguc-1.4.10, oguc-1.4.11, oguc-1.2.2, oguc-5.1.5, def-oguc-anteproyecto, lguc-126, oguc-1.4.9, oguc-5.1.6, ddu-166, ddu-112, lguc-130, oguc-5.1.14, ddu-esp-27-07, lguc-12, lguc-118-bis, ddu-366]
-  requiere: [doc-certificado-informaciones-previas, doc-declaracion-dominio, doc-informe-revisor-independiente]
-  usa_formulario: [form-2-1.1]
-  siguiente: [tramite-permiso-edificacion-obra-nueva]
+  fundamento: [lguc-116, lguc-117, lguc-126, lguc-12, lguc-118, lguc-118-bis, lguc-130, lguc-55, oguc-1.1.1, oguc-1.1.3, oguc-1.2.2, oguc-1.4.2, oguc-1.4.4, oguc-1.4.7, oguc-1.4.9, oguc-1.4.10, oguc-1.4.11, oguc-1.4.18, oguc-5.1.5, oguc-5.1.6, oguc-5.1.14, oguc-5.1.15, def-oguc-anteproyecto, ddu-166, ddu-112, ddu-169, ddu-366, ddu-149, ddu-407, ddu-297, ddu-331, ddu-484, ddu-esp-01-07, ddu-esp-27-07, ddu-esp-53-07, ddu-esp-70-07, ddu-esp-73-07, ddu-esp-88-07, ddu-esp-21-10, ddu-esp-04-08, ddu-esp-08-15]
+  requiere: [doc-certificado-informaciones-previas, doc-declaracion-dominio, doc-planos-arquitectura, doc-plano-comparativo-sombras, doc-cuadro-superficies, doc-especificaciones-tecnicas, doc-informe-revisor-independiente, doc-patente-profesional, doc-resolucion-anteproyecto]
+  usa_formulario: [form-2-1.1, form-2-1.2, form-2-1.3, form-2-1.4, form-5.1, form-5.12]
+  siguiente: [tramite-permiso-edificacion-obra-nueva, tramite-permiso-ampliacion-mayor-100-m2, tramite-permiso-alteracion-reparacion-reconstruccion]
 ---
 
-> Nodo práctico mínimo (piloto). GENERADO, no es texto oficial.
+> Nodo práctico. Explicación en lenguaje claro, GENERADA, no es texto oficial. Cada afirmación termina con el nodo literal que la respalda. (El id conserva "obra-nueva" por estabilidad; el nodo cubre también los anteproyectos de ampliación, alteración y reconstrucción.)
 
 ## Qué es
 
-Es la aprobación previa, por la DOM, de un anteproyecto de edificación, es decir, una presentación con los aspectos esenciales relacionados con las normas urbanísticas [[lguc-116]] [[def-oguc-anteproyecto]]. Aprobado, mantiene vigentes, para obtener el permiso, las condiciones urbanísticas del plan regulador y de la OGUC con que se aprobó [[lguc-116]] [[oguc-1.4.11]].
+Es la aprobación previa, por la DOM, de un anteproyecto: presentación previa de un proyecto de edificación con los aspectos esenciales relacionados con las normas urbanísticas [[def-oguc-anteproyecto]] [[lguc-116]]. Aprobado, **mantiene vigentes, para obtener el permiso, todas las condiciones urbanísticas del instrumento de planificación territorial y las normas de la OGUC consideradas en él y con las que se aprobó**, durante el plazo que fija la OGUC [[lguc-116]] [[oguc-1.4.11]].
 
 ## Cuándo aplica
 
-Es optativo ("podrán someterse") [[lguc-116]]. Sirve para asegurar las normas antes de desarrollar el proyecto completo [[oguc-1.4.11]].
+- Es **optativo** ("podrán someterse") [[lguc-116]] [[oguc-1.4.11]].
+- Sirve para asegurar las normas cuando se prevé un cambio del plan regulador o cuando el desarrollo del proyecto completo tomará tiempo: las postergaciones de permisos del art. 117 no afectan a los anteproyectos aprobados vigentes [[oguc-1.4.11]] [[lguc-117]] [[oguc-1.4.18]].
+- Existe para obra nueva y, según los formularios MINVU, para ampliación mayor a 100 m², alteración y reconstrucción [[form-2-1.1]] [[form-2-1.2]] [[form-2-1.3]] [[form-2-1.4]]. El de loteo es otro trámite (art. 3.1.4) [[oguc-1.4.11]] → [[tramite-loteo]].
 
 ## Quién lo presenta y ante quién
 
-Propietario y arquitecto proyectista, ante la DOM [[oguc-5.1.5]]. Puede firmar como propietario el promitente comprador si se acompaña escritura pública de promesa de compraventa [[oguc-1.2.2]]. En esta etapa el revisor independiente siempre es voluntario, incluso en edificios de uso público [[oguc-5.1.5]].
+- Propietario y arquitecto proyectista, ante la DOM [[oguc-5.1.5]] [[actor-propietario]] [[actor-arquitecto-proyectista]] [[actor-dom]].
+- Puede firmar como propietario el **promitente comprador**, acompañando escritura pública de promesa de compraventa [[oguc-1.2.2]].
+- El **revisor independiente es siempre voluntario** en esta etapa, incluso en edificios de uso público [[oguc-5.1.5]].
+- Niveles y superficies declarados son de responsabilidad del profesional que firma [[oguc-5.1.5]].
 
 ## Documentos
 
-Solicitud (formulario [[form-2-1.1]]); fotocopia del CIP salvo que se indique su número y fecha; plano de ubicación; plano de emplazamiento con rasantes y distancias; plantas esquemáticas; siluetas de elevaciones; plano comparativo de sombras si se acoge al art. 2.6.11; cuadro general de superficies; clasificación de las construcciones para calcular derechos; informe del revisor independiente si se contrató [[oguc-5.1.5]].
+Art. 5.1.5 OGUC [[oguc-5.1.5]]:
+1. **Solicitud** firmada por propietario y arquitecto, indicando disposiciones especiales, si hay edificio de uso público, si hay informe de revisor independiente y si hay viviendas de interés público (cantidad, m² y emplazamiento) → formularios 2-1.x.
+2. **Fotocopia del CIP**, salvo que se indique su número y fecha → [[doc-certificado-informaciones-previas]].
+3. **Plano de ubicación** (puede ir en el plano de conjunto) → [[doc-planos-arquitectura]].
+4. **Plano de emplazamiento** con siluetas acotadas, distancias a deslindes o entre edificios, puntos de aplicación de rasantes y cotas respecto del suelo natural, viviendas de interés público, accesos vehiculares y peatonales.
+5. **Plantas esquemáticas** (subterráneos, primer piso, plantas tipo, pisos superiores), con áreas comunes.
+6. **Siluetas de elevaciones** con pisos, suelo natural y rectificado, rasantes críticas con cotas y distanciamientos.
+7. **Plano comparativo de sombras**, si se acoge al art. 2.6.11 → [[doc-plano-comparativo-sombras]].
+8. **Cuadro general de superficies** edificadas → [[doc-cuadro-superficies]].
+9. **Clasificación de las construcciones** para el cálculo de derechos, con especificaciones técnicas resumidas → [[doc-especificaciones-tecnicas]].
+10. **Informe del revisor independiente**, si se contrató → [[doc-informe-revisor-independiente]].
+- Fuera del límite urbano: autorizaciones o informes del art. 55 LGUC [[oguc-5.1.5]] [[lguc-55]].
+
+Según su lectura, los formularios 2-1.x piden además patente del arquitecto e informe de calidad del suelo, y el 2-1.3 (alteración) presupuesto y autorización del CMN o la SEREMI, que el art. 5.1.5 no exige [[form-2-1.3]]. Los requisitos de la LGUC y la OGUC son las únicas exigencias, salvo otras leyes [[oguc-1.4.2]].
 
 ## Formularios
 
-[[form-2-1.1]] Solicitud de aprobación de anteproyecto, obra nueva (versión 2026).
+- Solicitudes: obra nueva [[form-2-1.1]]; ampliación mayor a 100 m² [[form-2-1.2]]; alteración [[form-2-1.3]]; reconstrucción [[form-2-1.4]] (versión publicada en 2026 según el índice MINVU).
+- La resolución de aprobación la emite la DOM (formularios 2-2.x del índice MINVU, sin nodo) → [[doc-resolucion-anteproyecto]].
+- Paso previo: [[form-5.1]] (CIP). Acta de observaciones de la DOM: [[form-5.12]].
 
 ## Pasos
 
-1. Ingreso con los antecedentes del art. 5.1.5 [[oguc-1.4.11]] [[oguc-5.1.5]]. La DOM puede pedir consignar hasta el 10 % del derecho estimado [[lguc-126]].
-2. La DOM se pronuncia sobre las normas urbanísticas; si hay observaciones, aplica el art. 1.4.9 (acta única, 60 días para subsanar) [[oguc-5.1.5]] [[oguc-1.4.9]].
-3. Aprobado, se desarrolla el proyecto y se pide el permiso acompañando la resolución → [[tramite-permiso-edificacion-obra-nueva]] [[oguc-5.1.6]].
+1. **CIP** → [[tramite-certificado-informaciones-previas]].
+2. **Ingreso** con los antecedentes del art. 5.1.5 [[oguc-1.4.11]]. La DOM puede exigir **consignar hasta el 10 %** del derecho municipal estimado del permiso [[lguc-126]].
+3. **Pronunciamiento** sobre las **normas urbanísticas** aplicables al predio; si hay observaciones, acta única con la norma no cumplida y 60 días para subsanar [[oguc-5.1.5]] [[oguc-1.4.9]].
+4. **Aprobación por resolución**. La aprobación no puede concederse antes del pago del monto que haya fijado el municipio (no superior al 10 % del derecho del permiso), que se descuenta al pagar el permiso (lectura directa de PDF: DDU 166, p. 1-2) [[ddu-166]] [[oguc-5.1.14]] → [[doc-resolucion-anteproyecto]].
+5. **Desarrollar el proyecto** y pedir el permiso dentro de la vigencia, acompañando fotocopia de la resolución [[oguc-5.1.6]] → [[tramite-permiso-edificacion-obra-nueva]], [[tramite-permiso-ampliacion-mayor-100-m2]], [[tramite-permiso-alteracion-reparacion-reconstruccion]].
 
 ## Plazos
 
-- DOM: 15 días [[oguc-1.4.10]].
-- Vigencia: 180 días; 1 año si es edificación de más de 10.000 m² o si para el permiso se requiere pronunciamiento de otra repartición pública [[oguc-1.4.11]]. Desde cuándo se cuenta la vigencia: ver circulares (materia según índice) [[ddu-166]] [[ddu-112]].
-- Las postergaciones del art. 117 no afectan a los anteproyectos aprobados vigentes [[oguc-1.4.11]].
+- **Pronunciamiento de la DOM: 15 días** [[oguc-1.4.10]]; días corridos, porque la norma no dice "hábiles" [[oguc-1.1.1]]. El art. 118 LGUC regula solo los plazos de los permisos y no menciona anteproyectos [[lguc-118]].
+- **Vigencia: 180 días**; **1 año** si es edificación de más de **10.000 m²** o si para obtener el permiso se requiere el **pronunciamiento de otra repartición pública** [[oguc-1.4.11]].
+- **Desde cuándo:** la vigencia se cuenta desde la fecha en que la DOM otorgó la aprobación (lectura directa de PDF: DDU 166, p. 2) [[ddu-166]]; dentro de ese plazo basta **ingresar** la solicitud de permiso (lectura directa de PDF: DDU 112, p. 1) [[ddu-112]].
 
 ## Costos o derechos
 
-La tabla del art. 130 de la LGUC no tiene una línea específica para anteproyectos [[lguc-130]]. La DOM puede pedir consignar al ingreso hasta el 10 % del derecho estimado [[lguc-126]], monto que se descuenta del derecho del permiso [[oguc-5.1.14]]. Aplicación de los arts. 126 y 130 al anteproyecto: ver circular (materia según índice) [[ddu-esp-27-07]].
+- El art. 130 LGUC no tiene una línea para anteproyectos [[lguc-130]]. La DOM puede pedir consignar al ingreso hasta el 10 % del derecho estimado [[lguc-126]], que se descuenta del derecho del permiso [[oguc-5.1.14]]. Aplicación de los arts. 126 y 130 al anteproyecto y monto de consignación: ver circulares (materia según índice) [[ddu-esp-27-07]] [[ddu-169]] [[ddu-esp-04-08]] [[ddu-esp-08-15]].
 
 ## Recursos si se rechaza
 
-Mismas vías que el permiso: reclamo ante la SEREMI [[lguc-12]] [[lguc-118-bis]].
+Reclamo ante la SEREMI contra la resolución de la DOM, en 30 días [[lguc-12]] [[lguc-118-bis]].
 
 ## Casos especiales
 
-- El permiso se entiende ajustado al anteproyecto si mantiene destinos y volumetría general; la constructibilidad puede subir hasta 20 % si el plan vigente lo permite [[oguc-1.4.7]]. Aplicación del art. 1.4.7: ver circular (materia según índice) [[ddu-366]].
-- Anteproyecto fuera del límite urbano: cumplir art. 55 LGUC [[oguc-5.1.5]].
+- **Ajuste del permiso al anteproyecto:** el proyecto se ajusta íntegramente al anteproyecto vigente si mantiene sus **elementos sustantivos** (destinos y volumetría general), con variaciones formales propias de su desarrollo; la **constructibilidad** puede aumentar hasta **20 %** si lo permite el plan vigente al ingresar el permiso [[oguc-1.4.7]]. Aplicación del art. 1.4.7: ver circulares (materia según índice) [[ddu-366]] [[ddu-esp-01-07]] [[ddu-esp-53-07]].
+- **Qué normas congela:** la ley y la OGUC dicen que las del plan **y las de la OGUC** consideradas en el anteproyecto [[lguc-116]] [[oguc-1.4.11]]. La DDU 112 (2002) dice que solo se mantienen las normas urbanísticas del plan y que el proyecto debe cumplir las normas de la OGUC vigentes al ingreso del permiso (lectura directa de PDF: DDU 112, p. 2) [[ddu-112]]; esa lectura es anterior a la redacción vigente del art. 116 y no calza con ella. Prima la ley (práctica, sin norma); ver también materia de [[ddu-esp-70-07]] y [[ddu-esp-21-10]].
+- **Plazos de permisos y vigencia de anteproyectos:** ver circular (materia según índice) [[ddu-esp-73-07]].
+- **Predios a fusionar o en dos comunas, concesiones mineras, demolición con anteproyecto (art. 60 inc. 2°), ingreso electrónico:** ver circulares (materia según índice) [[ddu-407]] [[ddu-esp-88-07]] [[ddu-297]] [[ddu-331]] [[ddu-149]] [[ddu-484]].
+- **Fuera del límite urbano:** art. 55 LGUC [[oguc-5.1.5]].
 
 ## Fundamento
 
-[[lguc-116]], [[oguc-1.2.2]], [[oguc-1.4.7]], [[oguc-1.4.9]], [[oguc-1.4.10]], [[oguc-1.4.11]], [[oguc-5.1.5]], [[def-oguc-anteproyecto]].
+LGUC: [[lguc-12]], [[lguc-55]], [[lguc-116]], [[lguc-117]], [[lguc-118]], [[lguc-118-bis]], [[lguc-126]], [[lguc-130]].
+OGUC: [[oguc-1.1.1]], [[oguc-1.2.2]], [[oguc-1.4.2]], [[oguc-1.4.7]], [[oguc-1.4.9]], [[oguc-1.4.10]], [[oguc-1.4.11]], [[oguc-1.4.18]], [[oguc-5.1.5]], [[oguc-5.1.6]], [[oguc-5.1.14]]; [[def-oguc-anteproyecto]].
+DDU leídas del PDF: [[ddu-166]], [[ddu-112]]. Solo materia según índice: las demás citadas.
+
+## Vacíos conocidos
+
+- **Silencio:** el art. 118 LGUC (silencio negativo) se refiere a permisos; no hay regla legal expresa para el silencio de la DOM ante un anteproyecto.
+- **Anteproyectos de ampliación, alteración y reconstrucción:** existen formularios (2-1.2 a 2-1.4), pero el art. 5.1.5 está redactado para "obras de edificación" sin distinguir; los antecedentes extra de esos formularios no tienen base expresa.
+- **Normas que se congelan:** DDU 112 vs texto legal vigente (ver Casos especiales).
+- **Rebaja por revisor independiente:** según su lectura, los formularios 2-1.x no aplican la rebaja del 30 % en la consignación.

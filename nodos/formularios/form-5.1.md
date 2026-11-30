@@ -22,7 +22,7 @@ Solicitud del Certificado de Informaciones Previas [[oguc-1.4.4]] → [[doc-cert
 
 ## Cuándo se usa
 
-Antes del anteproyecto o del permiso [[oguc-1.4.4]].
+Antes del anteproyecto o del permiso [[oguc-1.4.4]] → [[tramite-certificado-informaciones-previas]].
 
 ## Quién lo firma
 

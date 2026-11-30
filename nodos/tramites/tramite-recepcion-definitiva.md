@@ -2,72 +2,124 @@
 id: tramite-recepcion-definitiva
 tipo: tramite
 fuente: práctica
-titulo: "Recepción definitiva de obras de edificación"
-version: "LGUC act. 21-10-2026 (incl. Ley 21.826); OGUC marzo 2026 + D.S. 68"
-resumen: "Trámite final ante la DOM para que la obra terminada pueda habitarse o usarse: informe del arquitecto (y del revisor independiente o ITO si los hubo) y certificados de instalaciones. Nodo mínimo del piloto. GENERADO, no es texto oficial."
-palabras_clave: [recepción definitiva, recepción final, certificado de recepción, recepción municipal, obra terminada, habitar, formulario 2-7.1, declaración jurada de término]
+titulo: "Recepción definitiva de obras de edificación (total o parcial)"
+version: "LGUC act. 21-10-2026 (incl. Ley 21.718 y Ley 21.826, D.O. 24.06.2026); OGUC marzo 2026 + D.S. 10 de 2025 + D.S. 68 (D.O. 02.10.2026)"
+resumen: "Trámite final ante la DOM para que una obra con permiso pueda habitarse o usarse: cuándo pedirla (obra totalmente terminada o parte habilitable), informes del arquitecto, revisor independiente e ITO, legajo de certificados del art. 5.2.6 OGUC, plan de emergencia, plazos del art. 118 LGUC, 1 cuota CORVI, recepciones parciales, variaciones menores y régimen simplificado de obras menores. GENERADO, no es texto oficial."
+palabras_clave: [recepción definitiva, recepción final, recepción municipal, certificado de recepción, recepción parcial, obra terminada, habitar, ocupar el edificio, escriturar, legajo de recepción, certificados de instalaciones, TE1, TC6, certificado agua potable alcantarillado, plan de emergencia, libro de obras, ITO, variaciones menores, formulario 2-7.1, formulario 1-5.1, formulario 15-3]
 ante: actor-dom
-plazos:
-  - "Mismos plazos del art. 118: 25 días hábiles; 15 con revisor independiente [[lguc-144]] [[lguc-118]]"
-  - "Subsanar observaciones: 60 días desde la notificación [[lguc-144]]"
-formularios: [form-2-7.1, form-2.1.2.3.1]
-documentos: [doc-informe-revisor-independiente]
 relaciones:
-  fundamento: [lguc-144, lguc-144-bis, lguc-145, lguc-118, lguc-128, oguc-5.1.8, oguc-5.2.5, oguc-5.2.6, oguc-1.6.11, oguc-1.6.13, oguc-1.6.14, lguc-130, ddu-319]
-  requiere: [doc-informe-revisor-independiente]
-  usa_formulario: [form-2-7.1, form-2.1.2.3.1]
+  fundamento: [lguc-144, lguc-145, lguc-118, lguc-118-bis, lguc-12, lguc-116-bis, lguc-116-bis-a, lguc-128, lguc-130, lguc-143, lguc-179, lguc-18, oguc-1.2.5, oguc-1.2.7, oguc-1.2.9, oguc-1.4.7, oguc-5.1.8, oguc-5.1.14, oguc-5.1.23, oguc-5.1.4, oguc-5.2.1, oguc-5.2.2, oguc-5.2.5, oguc-5.2.6, oguc-5.2.7, oguc-5.2.8, oguc-5.2.9, oguc-5.2.10, oguc-3.4.1, oguc-4.1.10, oguc-5.9.2, oguc-5.9.3, oguc-5.9.5, def-oguc-supervisor, def-oguc-inspector-tecnico, ddu-147, ddu-317, ddu-319, ddu-282, ddu-326, ddu-384, ddu-488, ddu-501, ddu-504, ddu-508, ddu-551, ddu-esp-72-07, ddu-542]
+  requiere: [doc-informe-arquitecto-recepcion, doc-informe-revisor-independiente, doc-informe-ito, doc-plan-emergencia, doc-libro-obras, doc-informe-gestion-control-calidad, doc-certificados-instalaciones, doc-ensayes-hormigon-acondicionamiento-termico, doc-certificado-registro-proyectos-inmobiliarios, doc-acreditacion-mitigaciones-aportes, doc-declaracion-cambios-proyecto, doc-proyecto-calculo-estructural, doc-permiso-edificacion, doc-certificado-recepcion-definitiva]
+  usa_formulario: [form-2-7.1, form-2-7.2, form-2-7.3, form-2-7.4, form-2-7.5, form-1-5.1, form-1-5.2, form-1-5.3, form-1-5.4, form-15-3, form-5.11, form-5.12, form-18]
+  alternativa: [tramite-declaracion-jurada-termino-obras]
+  discrepa_con: [oguc-5.2.5, oguc-5.2.7]
 ---
 
-> Nodo práctico mínimo (piloto); se desarrollará en un trámite propio. GENERADO, no es texto oficial.
+> Nodo práctico. Explicación en lenguaje claro, GENERADA, no es texto oficial. Cada afirmación termina con el nodo literal que la respalda.
 
 ## Qué es
 
-Es el acto por el que la DOM recibe una obra terminada (o una parte que pueda habilitarse sola), verificando que se ejecutó conforme al permiso [[lguc-144]] [[oguc-5.2.5]]. Ninguna obra puede habitarse o usarse antes de su recepción definitiva, parcial o total, o del archivo de la declaración jurada de término [[lguc-145]].
+Es el acto por el que la DOM recibe una obra terminada (o una parte que pueda habilitarse independientemente), verificando que se ejecutó conforme al permiso y sus modificaciones [[lguc-144]] [[oguc-5.2.5]]. **Ninguna obra puede habitarse o destinarse a uso alguno antes de su recepción definitiva, parcial o total** (o del archivo de la DJ de término, en obras habilitadas por DJ) [[lguc-145]]. Aunque haya recepciones parciales, siempre habrá una recepción definitiva del total [[lguc-144]].
 
 ## Cuándo aplica
 
-Cuando la obra esté totalmente terminada, es decir, con todas las partidas del expediente del permiso ejecutadas, o una sección habilitable en forma independiente (recepción parcial) [[oguc-5.2.6]]. Siempre debe haber una recepción definitiva del total [[lguc-144]].
+- Cuando la obra está **totalmente terminada**: todas las partidas del expediente del permiso ejecutadas, aunque queden terminaciones o instalaciones que excedan lo aprobado [[oguc-5.2.6]].
+- O para una **sección habilitable independientemente** (recepción parcial; ver Casos especiales) [[oguc-5.2.6]] [[oguc-5.1.23]].
+- **No** puede pedirse ni otorgarse en sectores urbanos si **no está recibida la urbanización** del barrio o población [[oguc-5.2.6]]. En loteos con construcción simultánea se reciben a la vez edificación y urbanización, salvo recepción anticipada de esta [[oguc-5.2.6]] (recepción con urbanización garantizada: ver circular, materia según índice) [[ddu-504]].
+- Obras **por DJ de inicio** no piden recepción: cierran con DJ de término → [[tramite-declaracion-jurada-termino-obras]] (lectura directa de PDF: DDU 542, p. 13) [[ddu-542]].
+- Aplica a permisos de obra nueva, ampliación, alteración, reparación, reconstrucción y obras menores → [[tramite-permiso-edificacion-obra-nueva]], [[tramite-permiso-ampliacion-mayor-100-m2]], [[tramite-permiso-alteracion-reparacion-reconstruccion]], [[tramite-permiso-obra-menor]].
 
 ## Quién lo presenta y ante quién
 
-El propietario y el arquitecto, ante la DOM [[lguc-144]] (la OGUC dice "el propietario o el supervisor, en su caso" [[oguc-5.2.5]]).
+- La ley: **el propietario y el arquitecto** [[lguc-144]]. La OGUC: "el propietario o el supervisor, en su caso" [[oguc-5.2.5]] [[def-oguc-supervisor]] (discrepancia: [[oguc-5.2.5]] vs [[lguc-144]]); por jerarquía, la solicitud debe ir firmada por propietario y arquitecto (práctica, sin norma). Los formularios 2-7.x así lo piden (lectura del PDF: [[form-2-7.1]]).
+- Ante la DOM [[actor-dom]] [[actor-propietario]] [[actor-arquitecto-proyectista]].
+- Intervienen con informes: revisor independiente (obligatorio en **edificios de uso público**) [[oguc-5.2.5]] [[actor-revisor-independiente]]; ITO si lo hubo (obligatorio en edificios de uso público) [[lguc-143]] [[lguc-144]] [[actor-inspector-tecnico-obra]]; constructor [[lguc-143]] [[actor-constructor]].
 
 ## Documentos
 
-- Informe del arquitecto y del revisor independiente, si lo hubo, que certifique que la obra se ejecutó conforme al permiso y sus modificaciones [[lguc-144]] → [[doc-informe-revisor-independiente]]. En edificios de uso público el informe del revisor independiente es obligatorio [[oguc-5.2.5]]. Tratándose de una vivienda, el informe favorable puede emitirlo el arquitecto proyectista [[oguc-5.2.5]].
-- Informe del inspector técnico de obra (ITO), si lo hubo [[lguc-144]].
-- Copia del plan de emergencia ingresado a Bomberos, si la carga de ocupación es de 100 o más personas en edificaciones colectivas, equipamientos o actividades productivas [[lguc-144]].
-- Libro de Obras y medidas de gestión y control de calidad [[oguc-5.1.8]].
-- Legajo del art. 5.2.6: informe de gestión y control de calidad, certificados de agua potable y alcantarillado, de instalaciones eléctricas y de gas, ascensores, calefacción, ensayes de hormigón y acondicionamiento térmico, telecomunicaciones si corresponde, mitigaciones IMIV y aportes, y declaración de si hubo o no cambios al proyecto [[oguc-5.2.6]].
-- Derechos del permiso íntegramente pagados [[lguc-128]].
+**Informes (art. 144 LGUC)** [[lguc-144]]:
+1. **Informe del arquitecto** que certifique que las obras se ejecutaron conforme al permiso, incluidas sus modificaciones → [[doc-informe-arquitecto-recepcion]].
+2. **Informe del revisor independiente**, cuando lo hubo (obligatorio en edificios de uso público [[oguc-5.2.5]]); en vivienda, el informe favorable puede emitirlo el arquitecto proyectista [[oguc-5.2.5]] → [[doc-informe-revisor-independiente]] ([[form-15-3]]).
+3. **Informe del ITO**, si la obra lo tuvo: obra construida conforme a las normas técnicas y al permiso con sus modificaciones → [[doc-informe-ito]].
+4. **Plan de emergencia** ingresado al Cuerpo de Bomberos, si la carga de ocupación es **≥ 100 personas** en edificaciones colectivas, equipamientos o actividades productivas → [[doc-plan-emergencia]].
+
+**Legajo del art. 5.2.6 OGUC** (expediente completo del proyecto construido, con todas las modificaciones y certificados de instalaciones) [[oguc-5.2.6]]:
+1. Informe del constructor (o empresa o profesional distinto) sobre las **medidas de gestión y control de calidad** y certificación de su cumplimiento → [[doc-informe-gestion-control-calidad]]. La ley pide además declaración jurada del constructor de que se aplicaron [[lguc-143]].
+2. **Certificado de instalaciones domiciliarias de agua potable y alcantarillado** (concesionaria o autoridad sanitaria) y, si hay aguas grises, resolución sanitaria → [[doc-certificados-instalaciones]].
+3. Documentos de **instalaciones eléctricas interiores y de gas** (arts. 5.9.2 y 5.9.3) [[oguc-5.9.2]] [[oguc-5.9.3]] → [[doc-certificados-instalaciones]].
+4. **Registro de Proyectos Inmobiliarios** (certificado y su modificación) con informe del proyectista de telecomunicaciones y mediciones, cuando corresponda → [[doc-certificado-registro-proyectos-inmobiliarios]].
+5. Documentación de **ascensores**, montacargas y escaleras o rampas mecánicas (art. 5.9.5 N° 2) [[oguc-5.9.5]] → [[doc-certificados-instalaciones]].
+6. Declaración de instalaciones de **calefacción, agua caliente y aire acondicionado** → [[doc-certificados-instalaciones]].
+7. **Ensayes de hormigones** y acreditación del **acondicionamiento térmico** (art. 4.1.10) [[oguc-4.1.10]] → [[doc-ensayes-hormigon-acondicionamiento-termico]].
+8. Acreditación de las **mitigaciones del IMIV** (o garantía) → [[doc-acreditacion-mitigaciones-aportes]].
+9. Lo mismo para los **aportes al espacio público** materializados en obras (art. 179) [[lguc-179]] → [[doc-acreditacion-mitigaciones-aportes]].
+- **Declaración de si hubo o no cambios** al proyecto, con los documentos actualizados; si cambian el cálculo estructural, documentos del art. 5.1.7 modificados (visados por el revisor de cálculo si corresponde) → [[doc-declaracion-cambios-proyecto]], [[doc-proyecto-calculo-estructural]].
+- Certificados de ejecución de las **obras de urbanización** incluidas en el proyecto, emitidos por los servicios [[oguc-5.2.6]].
+- En proyectos con **crecimiento urbano por densificación**: cesiones o comprobante de pago del aporte (o ejecución o garantía de las obras) [[oguc-5.2.6]]; con **EIU**, acreditación de sus condiciones [[oguc-5.2.6]] [[oguc-5.2.5]].
+- **Viviendas de interés público**: indicarlas con cantidad, emplazamiento y m² [[oguc-5.2.6]].
+- **Libro de Obras** y medidas de gestión y control de calidad [[oguc-5.1.8]] [[oguc-1.2.7]] [[oguc-1.2.9]] → [[doc-libro-obras]].
+- **Derechos del permiso totalmente pagados**, si hubo facilidades de pago [[lguc-128]] [[oguc-5.1.14]].
+
+**Obra menor:** solo los certificados de recepción de las instalaciones contempladas (cuando corresponda) y un informe del arquitecto proyectista o supervisor de que se construyó conforme al permiso y a la LGUC y OGUC [[oguc-5.2.6]] (lectura directa de PDF: DDU 147, p. 3) [[ddu-147]]. En ampliaciones de vivienda social no pueden formularse otras exigencias [[oguc-5.1.4]] → [[tramite-permiso-obra-menor]].
 
 ## Formularios
 
-[[form-2-7.1]] Solicitud de recepción definitiva, obra nueva. Si hay revisor independiente, su informe usa el formato tipo 15-3 del grupo 15 (no descargado en este piloto; ver [[form-15-1]] para el grupo).
+- Obras de edificación (grupo 2): obra nueva [[form-2-7.1]], ampliación > 100 m² [[form-2-7.2]], alteración [[form-2-7.3]], reconstrucción [[form-2-7.4]], reparación [[form-2-7.5]].
+- Obras menores (grupo 1): ampliación hasta 100 m² [[form-1-5.1]], modificación sin alterar estructura [[form-1-5.2]], vivienda social y otras [[form-1-5.3]], radicación [[form-1-5.4]].
+- Revisor independiente: [[form-15-3]] (grupo 15, a cargo de otro agente).
+- Uso interno de la DOM: ficha de control [[form-5.11]], acta de observaciones [[form-5.12]]. El certificado que emite la DOM usa los formularios 2-8.x o 1-6.x del índice MINVU (sin nodo) → [[doc-certificado-recepcion-definitiva]].
+- Silencio negativo: [[form-18]].
+Según su lectura, los formularios 2-7.x y 1-5.x piden "plan de evacuación" sin condición, mientras la ley exige el plan de emergencia solo con carga ≥ 100 personas [[lguc-144]], y omiten algunos ítems del art. 5.2.6 vigente (aguas grises, modificación del RPI, acondicionamiento térmico) [[form-2-7.2]].
 
 ## Pasos
 
-1. Solicitud con el legajo [[oguc-5.2.6]].
-2. La DOM revisa solo el cumplimiento de las normas urbanísticas conforme al permiso, y recibe o emite observaciones en un solo acto [[lguc-144]]. Con informe favorable de revisor independiente revisa solo los aspectos urbanísticos [[oguc-5.2.5]].
-3. Si no se subsanan en 60 días, rechaza y devuelve los antecedentes [[lguc-144]].
+1. **Durante la obra:** mantener Libro de Obras y medidas de gestión y control de calidad [[oguc-5.1.8]]; tramitar las modificaciones de proyecto antes de la recepción [[oguc-5.2.2]] → [[tramite-modificacion-proyecto]].
+2. **Reunir certificados** de servicios e instalaciones (agua, alcantarillado, electricidad, gas, ascensores) [[oguc-5.2.6]].
+3. **Ingresar la solicitud** con informes y legajo [[lguc-144]] [[oguc-5.2.6]]. Se aplica el examen de admisibilidad del art. 118 [[lguc-144]] [[lguc-118]].
+4. **Revisión de la DOM:** según la ley, revisa **únicamente el cumplimiento de las normas urbanísticas** aplicables, conforme al permiso [[lguc-144]]. Según la OGUC, verifica que las obras sean concordantes con el permiso y sus modificaciones, salvo que haya informe favorable de revisor independiente, en cuyo caso revisa solo los aspectos urbanísticos [[oguc-5.2.5]] (discrepancia: [[oguc-5.2.5]] vs [[lguc-144]]); prima la ley (práctica, sin norma). En todo caso verifica que se acompañen los certificados del art. 5.2.6 [[oguc-5.2.5]], la reposición de pavimentos y ornato del espacio público frente al predio [[oguc-5.2.6]] y, si hay RPI, la correspondencia de sus datos con el permiso (si no calza, rechaza con comprobante) [[oguc-5.2.6]].
+5. **Observaciones** en un solo acto, indicando la norma no cumplida; si no se subsanan en **60 días** desde la notificación, la DOM rechaza y devuelve los antecedentes timbrados [[lguc-144]].
+6. **Pago** del derecho y emisión del **certificado de recepción definitiva**, que consigna las mitigaciones y condiciones garantizadas y las viviendas de interés público [[oguc-5.2.5]] [[lguc-130]] → [[doc-certificado-recepcion-definitiva]].
+7. **Después:** con carga de ocupación ≥ 100 personas, entregar a Bomberos el plano del edificio con grifos, accesos, vías de evacuación y artefactos a gas [[oguc-5.2.10]]. La DOM puede fiscalizar en cualquier momento seguridad, conservación, accesibilidad y mantención de ascensores [[oguc-5.2.9]].
 
 ## Plazos
 
-Los del art. 118 (25 días hábiles; 15 con revisor independiente) [[lguc-144]] [[lguc-118]].
+- Se aplican los plazos de los incisos 1° y 2° del art. 118: **25 días hábiles**, **15** con informe favorable de revisor independiente; **50/30** si la carga de ocupación es ≥ 1.000 personas; **15 días hábiles** en obras menores [[lguc-144]] [[lguc-118]].
+- Subsanar observaciones: **60 días** desde la notificación del acta [[lguc-144]].
+- Con informe favorable de revisor independiente o del arquitecto (art. 116 bis A), la DOM recepciona con el mérito del informe, verificando los certificados y las cesiones [[oguc-5.2.5]] [[lguc-116-bis-a]]; la responsabilidad por lo que omite verificar recae en el revisor o el arquitecto [[oguc-1.4.7]].
 
 ## Costos o derechos
 
-El certificado de recepción paga 1 cuota de ahorro CORVI [[lguc-130]].
+- Certificado de recepción: **1 cuota de ahorro CORVI** (n° 9 del art. 130) [[lguc-130]].
+- La rebaja de 30 % por revisor independiente en el permiso cubre también su participación en la recepción (ver [[tramite-permiso-edificacion-obra-nueva]]) [[lguc-116-bis]].
+- Los derechos del permiso pagados en cuotas deben estar íntegramente pagados antes de la recepción (por partes, antes de recibir cada parte) [[lguc-128]] [[oguc-5.1.14]].
 
 ## Recursos si se rechaza
 
-Reclamo ante la SEREMI (arts. 12 y 118 bis) [[lguc-144]].
+- **Silencio administrativo negativo:** el art. 144 hace aplicable el art. 118 a las recepciones [[lguc-144]] [[lguc-118]] → [[form-18]].
+- **Reclamo ante la SEREMI** (arts. 12 y 118 bis) contra la resolución que resuelve la recepción parcial o total [[lguc-144]] [[lguc-12]] [[lguc-118-bis]].
 
 ## Casos especiales
 
-- Obras ejecutadas con declaración jurada de inicio: en vez de recepción se presenta la **declaración jurada de término de ejecución** ([[form-2.1.2.3.1]]), firmada por el propietario y el arquitecto que firmó la de inicio; no paga derechos y su archivo equivale a recepción definitiva para efectos de responsabilidades [[lguc-144-bis]] [[oguc-1.6.11]] [[oguc-1.6.13]] [[oguc-1.6.14]].
-- Variaciones menores simultáneas a la recepción: ver circular (materia según índice) [[ddu-319]].
+- **Recepción definitiva parcial** (art. 5.1.23) [[oguc-5.1.23]]:
+  1. el arquitecto proyectista presenta una carta a la DOM, durante la obra o al pedir la recepción parcial;
+  2. se adjuntan planos que grafiquen las partes terminadas, cuadro de superficies de cada una y acreditación de la cuota proporcional de estacionamientos, cesiones de áreas verdes y equipamiento y demás exigencias;
+  3. se adjuntan los certificados de servicios, que las empresas emiten en forma parcial.
+  En la recepción total posterior se deja constancia de que lo es [[oguc-5.2.5]]. Si una parte puede habilitarse independientemente lo pondera fundadamente la DOM; por ejemplo, un condominio puede recibirse dejando pendiente una piscina de uso restringido si las unidades son independientes de ella y se resguarda que no se use (lectura directa de PDF: DDU 317, p. 1-2) [[ddu-317]] [[ddu-282]].
+- **Habitar antes de la recepción:** la OGUC permite que la DOM autorice habitar parte de un edificio o conjunto habitacional antes de la recepción definitiva, si no hay inconvenientes higiénicos ni contravenciones conocidas [[oguc-5.2.7]]; la ley prohíbe habitar antes de la recepción parcial o total [[lguc-145]] (discrepancia: [[oguc-5.2.7]] vs [[lguc-145]]). Por jerarquía prima la ley; la vía legal es la recepción parcial (práctica, sin norma).
+- **Variaciones menores** (detalles constructivos, instalaciones, terminaciones): se aprueban junto con la recepción, con resolución simultánea al certificado [[oguc-5.2.8]]; en viviendas DFL 2 esa resolución no se reduce a escritura pública (lectura directa de PDF: DDU 319, p. 2) [[ddu-319]] → [[tramite-modificacion-proyecto]].
+- **Proyectos con evaluación ambiental** (art. 25 bis Ley 19.300) y aplicación del art. 5.2.6 con la Ley 21.450 o la Ley 20.958: ver circulares (materia según índice) [[ddu-488]] [[ddu-501]] [[ddu-508]] [[ddu-551]]; inciso quinto del art. 5.2.6 (materia según índice) [[ddu-326]] [[ddu-384]]; ensayes de hormigón (materia según índice) [[ddu-esp-72-07]].
+- **Proyecto de urbanización con construcción simultánea:** además los documentos del art. 3.4.1 [[oguc-5.2.5]] [[oguc-3.4.1]] → [[tramite-recepcion-obras-urbanizacion]].
+- **Responsabilidad:** los plazos de prescripción de las acciones de responsabilidad del art. 18 LGUC se cuentan desde la recepción definitiva (salvo el del n° 3, desde la inscripción a nombre del comprador) [[lguc-18]].
 
 ## Fundamento
 
-[[lguc-118]], [[lguc-128]], [[lguc-130]], [[lguc-144]], [[lguc-144-bis]], [[lguc-145]], [[oguc-5.1.8]], [[oguc-5.2.5]], [[oguc-5.2.6]], [[oguc-1.6.11]], [[oguc-1.6.13]], [[oguc-1.6.14]].
+LGUC: [[lguc-12]], [[lguc-18]], [[lguc-116-bis]], [[lguc-116-bis-a]], [[lguc-118]], [[lguc-118-bis]], [[lguc-128]], [[lguc-130]], [[lguc-143]], [[lguc-144]], [[lguc-145]], [[lguc-179]].
+OGUC: [[oguc-1.2.7]], [[oguc-1.2.9]], [[oguc-1.4.7]], [[oguc-3.4.1]], [[oguc-4.1.10]], [[oguc-5.1.4]], [[oguc-5.1.8]], [[oguc-5.1.14]], [[oguc-5.1.23]], [[oguc-5.2.2]], [[oguc-5.2.5]] a [[oguc-5.2.10]], [[oguc-5.9.2]], [[oguc-5.9.3]], [[oguc-5.9.5]].
+DDU leídas del PDF: [[ddu-542]], [[ddu-147]], [[ddu-317]], [[ddu-319]]. Solo materia según índice: [[ddu-282]], [[ddu-326]], [[ddu-384]], [[ddu-488]], [[ddu-501]], [[ddu-504]], [[ddu-508]], [[ddu-551]], [[ddu-esp-72-07]].
+
+## Vacíos conocidos
+
+- **Firmantes y alcance de la revisión:** la OGUC (arts. 5.2.5 y 5.2.7) no está adecuada a la LGUC (arts. 144 y 145) en quién firma, qué revisa la DOM y la posibilidad de habitar antes de la recepción.
+- **Formularios desactualizados:** los 2-7.x (2020-2021) no recogen cambios del art. 5.2.6 posteriores ni el art. 144 vigente; el certificado que emite la DOM (2-8.x) no tiene nodo.
+- **Plan de emergencia:** la ley no dice quién lo elabora ni su formato; solo su contenido mínimo [[lguc-144]].
+- **Responsabilidad del art. 18:** el nodo no detalla los plazos de prescripción; abrir [[lguc-18]].

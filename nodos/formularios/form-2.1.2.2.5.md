@@ -1,0 +1,56 @@
+---
+id: form-2.1.2.2.5
+tipo: formulario
+fuente: MINVU
+titulo: "Formulario 2.1.2.2.5 — Declaración jurada de modificación de proyecto, reparación"
+codigo: "2.1.2.2.5"
+grupo: "Grupo 2 – Obras de edificación (declaraciones juradas)"
+url_fuente: "https://www.minvu.gob.cl/wp-content/uploads/2019/07/2.1.2.2.5-DJ-de-MP-Reparacion_FORMULARIO.pdf"
+pdf: "formularios/pdf/form-2.1.2.2.5.pdf"
+fecha_descarga: 2026-11-30
+resumen: "Formulario para modificar, por nueva declaración jurada, una reparación habilitada por DJ de inicio archivada y aún sin DJ de término (art. 1.6.8 OGUC); compara lo archivado con lo modificado y pide los antecedentes del art. 5.1.17. GENERADO, no es texto oficial."
+palabras_clave: [formulario 2.1.2.2.5, declaración jurada de modificación de proyecto, DJ modificación, modificación de proyecto, DJ MP, reparación, art. 1.6.8, técnica habilitante]
+relaciones:
+  fundamento: [lguc-119-bis, lguc-130, oguc-1.6.4, oguc-1.6.6, oguc-1.6.8, oguc-1.6.9, oguc-1.6.10, oguc-5.1.4, oguc-5.1.17, oguc-5.1.18, oguc-5.1.20, oguc-5.1.6, def-oguc-modificacion-de-proyecto, def-oguc-reparacion, ddu-543]
+---
+
+> Contenido descrito a partir de la lectura directa del PDF oficial descargado el 30-11-2026 (6 páginas). GENERADO, no es texto oficial.
+
+## Qué es
+
+El formulario MINVU para introducir modificaciones en una reparación cuya ejecución se habilitó por declaración jurada de inicio ([[form-2.1.2.1.5]]), antes de presentar la declaración jurada de término: se sigue el mismo procedimiento de la DJ de inicio acompañando los antecedentes del art. 5.1.17 en lo pertinente [[oguc-1.6.8]] [[lguc-119-bis]] [[def-oguc-modificacion-de-proyecto]]. Su encabezado cita el art. 1.6.8 (lectura del PDF). Lo distribuye la DDU 543 (materia según índice) [[ddu-543]]. El PDF no imprime fecha ni versión; sus metadatos indican creación el 23 y modificación el 24 de abril de 2026 (lectura del PDF).
+
+## Cuándo se usa
+
+Cuando, entre el archivo de la DJ de inicio y el de la DJ de término, se modifica el proyecto o la obra de reparación [[oguc-1.6.8]] → [[tramite-modificacion-proyecto]]. Las variaciones menores (detalles constructivos, instalaciones o terminaciones) no requieren este formulario: se informan con la DJ de término [[oguc-1.6.8]] [[lguc-119-bis]]. Si con la modificación la obra deja de ser de las habilitables por DJ (por ejemplo, si pasa a incluir una ampliación, que el formulario excluye, o si el edificio pasa a estar protegido), no puede continuarse sin permiso [[oguc-1.6.9]] [[oguc-5.1.4]]. Si cambiaron las normas desde el archivo, el propietario puede acogerse a las nuevas (art. 5.1.18; casilla en el formulario) [[oguc-1.6.8]] [[oguc-5.1.18]].
+
+El arquitecto y el revisor independiente vuelven a certificar los mismos requisitos copulativos que en la DJ de inicio: (a) obra de reparación según el inciso final del n.º 3 del art. 5.1.4 y (b) que no se intervienen edificios en áreas de protección de recursos de valor patrimonial cultural ni inmuebles protegidos (lectura del PDF) [[oguc-5.1.4]] [[oguc-1.6.4]].
+
+## Quién lo firma
+
+Propietario, arquitecto y demás profesionales, como en la DJ de inicio [[oguc-1.6.4]] [[oguc-1.6.8]]. El formulario pregunta si se mantiene el propietario (si cambió, fecha en que el nuevo concurrió a firmar la DJ archivada) y si se mantienen los profesionales (si no, documento de la DOM que consta la comunicación del cambio; mientras no se nomine al nuevo profesional no se puede proseguir) [[oguc-1.6.10]] [[oguc-5.1.20]].
+
+## Qué pide (lectura del PDF)
+
+- Identificación de la DJ de inicio a modificar (n.º, fecha de archivo, superficie), de las modificaciones archivadas anteriores y tipo de modificación (total o parcial).
+- 1. Predio y CIP vigente a la fecha de esta declaración y, solo si hubo cambios normativos, el CIP con que se archivó la DJ de inicio.
+- 2. Propietario (con declaración de dominio art. 1.2.2 y declaración del art. 1.6.4), 3. profesionales y 4. revisores, con las mismas certificaciones de la DJ de inicio.
+- 5. Predio (superficie, zonas, afectaciones; sin tabla de líneas oficiales).
+- 6. Proyecto: permiso/DJ y recepción/DJ de término de la obra que se repara; unidades y superficies a reparar en columnas "DJ archivada" y "Modificación" ("la reparación no debe contemplar ampliaciones").
+- 7. Casilla "Se acoge a nuevas normas (art. 5.1.18)"; normas urbanísticas en columnas permitido / permiso original / reparación (DJ archivada y modificación); sin sección de cesiones.
+- 8. Clase y categoría (si se mantienen las de la DJ archivada) y cálculo de derechos: presupuesto de las nuevas obras de reparación que no eran parte de la DJ archivada y de la estructura modificada, cada uno × 0,75 % (art. 130 LGUC), menos 30 % con revisor independiente; giro dentro del tercer día hábil [[oguc-1.6.8]] [[oguc-1.6.6]] [[lguc-130]].
+- 9. Notas.
+- 10. Antecedentes: formulario de DJ firmado; listado de documentos que se agregan, reemplazan o eliminan (n.º 2 art. 5.1.17); lista de modificaciones por plano (n.º 4); planos con las modificaciones (n.º 5); especificaciones técnicas de las modificaciones (n.º 7); cuadro de superficies (n.º 6); presupuesto de obras complementarias (n.º 8); "fotocopia del permiso y resoluciones anteriores" (n.º 9); informe del revisor independiente (n.º 10); telecomunicaciones; modificación del proyecto de cálculo e informe del revisor de cálculo (n.º 11); ascensores; plano y memoria de accesibilidad; patentes; certificados de inscripción de revisores e ITO; informes SAG y SEREMI MINVU (art. 55 LGUC); levantamiento topográfico si se presentó; certificado de ingreso del IMIV o de que no se requiere; avalúo fiscal si hay densificación [[oguc-5.1.17]].
+
+Observaciones:
+- Erratas de numeración y de copia: hay dos subsecciones "8.1", y los títulos de las tablas por piso dicen "existente y a alterar" en un formulario de reparación (lectura del PDF).
+- Pide "fotocopia del permiso y resoluciones anteriores" (n.º 9 art. 5.1.17), aunque la obra no tiene permiso sino DJ de inicio archivada; y lista como primer antecedente el "formulario de declaración jurada de inicio de obras" (lectura del PDF). Parecen arrastres del formulario de permiso.
+- Cita "Plano y memoria de Accesibilidad (según art. 5.9.5 n.º 14 OGUC)": el plano de accesibilidad es el n.º 14 del art. 5.1.6, no del 5.9.5 (que trata de ascensores) [[oguc-5.1.6]].
+
+## Enlace
+
+PDF oficial: <https://www.minvu.gob.cl/wp-content/uploads/2019/07/2.1.2.2.5-DJ-de-MP-Reparacion_FORMULARIO.pdf> · copia local: `formularios/pdf/form-2.1.2.2.5.pdf`.
+
+## Fundamento
+
+[[lguc-119-bis]], [[lguc-130]], [[oguc-1.6.4]], [[oguc-1.6.6]], [[oguc-1.6.8]], [[oguc-1.6.9]], [[oguc-1.6.10]], [[oguc-5.1.4]], [[oguc-5.1.6]], [[oguc-5.1.17]], [[oguc-5.1.18]], [[oguc-5.1.20]], [[def-oguc-reparacion]], [[def-oguc-modificacion-de-proyecto]], [[ddu-543]].

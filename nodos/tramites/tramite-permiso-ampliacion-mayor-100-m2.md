@@ -1,0 +1,79 @@
+---
+id: tramite-permiso-ampliacion-mayor-100-m2
+tipo: tramite
+fuente: práctica
+titulo: "Permiso de edificación de ampliación mayor a 100 m²"
+version: "LGUC act. 21-10-2026 (incl. Ley 21.826, D.O. 24.06.2026); OGUC marzo 2026 + D.S. 10 de 2025 + D.S. 68 (D.O. 02.10.2026)"
+resumen: "Ampliar una edificación con recepción definitiva en más de 100 m² requiere permiso de edificación con los mismos antecedentes, plazos y derechos (1,5 %) que una obra nueva (art. 5.1.6 OGUC), sobre la parte ampliada. GENERADO, no es texto oficial."
+palabras_clave: [ampliación mayor a 100 m2, ampliar más de 100 m2, ampliación de edificio, agregar pisos, segundo piso, permiso de ampliación, formulario 2-3.2, anteproyecto de ampliación, formulario 2-1.2]
+ante: actor-dom
+relaciones:
+  fundamento: [lguc-116, lguc-116-bis, lguc-118, lguc-119, lguc-130, lguc-144, oguc-1.4.1, oguc-1.4.10, oguc-1.4.11, oguc-1.6.3, oguc-5.1.4, oguc-5.1.6, oguc-5.1.7, oguc-5.1.14, oguc-5.2.6, def-oguc-ampliacion, def-oguc-obra-menor, ddu-147, ddu-446, ddu-451, ddu-148, ddu-158, ddu-esp-25-07, ddu-esp-50-09]
+  requiere: [doc-declaracion-dominio, doc-certificado-informaciones-previas, doc-informe-revisor-independiente, doc-informe-arquitecto-proyectista, doc-informe-revisor-calculo-estructural, doc-certificado-factibilidad-sanitaria, doc-planos-arquitectura, doc-cuadro-superficies, doc-plano-comparativo-sombras, doc-proyecto-calculo-estructural, doc-especificaciones-tecnicas, doc-levantamiento-topografico, doc-carpeta-ascensores, doc-plano-memoria-accesibilidad, doc-proyecto-telecomunicaciones, doc-comprobante-imiv, doc-estudio-impacto-urbano, doc-informe-calidad-subsuelo, doc-patente-profesional]
+  usa_formulario: [form-2-3.2, form-2-1.2, form-7-ine, form-15-1, form-18]
+  alternativa: [tramite-permiso-obra-menor, tramite-declaracion-jurada-inicio-obras]
+  siguiente: [tramite-modificacion-proyecto, tramite-recepcion-definitiva]
+  discrepa_con: [oguc-1.4.10]
+---
+
+> Nodo práctico. Explicación en lenguaje claro, GENERADA, no es texto oficial. Cada afirmación termina con el nodo literal que la respalda. Este trámite sigue casi en todo al permiso de obra nueva: ver [[tramite-permiso-edificacion-obra-nueva]].
+
+## Qué es
+
+Permiso de la DOM para construir una **ampliación** —aumento de superficie edificada que se construye con posterioridad a la recepción definitiva— cuando supera 100 m² [[lguc-116]] [[def-oguc-ampliacion]] [[def-oguc-obra-menor]]. Para ampliar en más de 100 m² se pide el permiso de edificación del art. 5.1.6 y, al terminar, la recepción definitiva del art. 5.2.6 (lectura directa de PDF: DDU 147, p. 1) [[ddu-147]] [[oguc-5.1.6]].
+
+## Cuándo aplica
+
+- La edificación existente **tiene recepción definitiva** y la superficie ampliada (sumando ampliaciones sucesivas) supera 100 m² [[def-oguc-ampliacion]] [[def-oguc-obra-menor]]. Hasta 100 m² → [[tramite-permiso-obra-menor]].
+- Si la obra solo tiene permiso, sin recepción, el aumento de superficie se tramita como modificación de proyecto (lectura directa de PDF: DDU 147, p. 1) [[ddu-147]] → [[tramite-modificacion-proyecto]].
+- **Declaración jurada obligatoria** solo si la ampliación cumple el inciso final del art. 5.1.6 (obras rurales de apoyo a actividades productivas o infraestructura hasta 100 m² en total, o vivienda con subsidio D.S. 10/2015), fuera de áreas de riesgo, protección, restricción o utilidad pública y sin cesión directa [[oguc-5.1.6]] [[oguc-1.6.3]]. Como el inciso exige ampliaciones "que no sean calificadas como obra menor" y un total de hasta 100 m², en la práctica casi ninguna ampliación mayor a 100 m² cabe ahí (práctica, sin norma). No hay formulario de DJ para ampliación mayor a 100 m² en el índice MINVU (ver Vacíos).
+- Si junto con la ampliación se altera, demuele o cambia de destino lo existente, todo puede pedirse en la misma solicitud [[oguc-5.1.4]].
+
+## Quién lo presenta y ante quién
+
+Igual que la obra nueva: el propietario con el arquitecto proyectista, ante la DOM [[oguc-5.1.6]] [[actor-propietario]] [[actor-arquitecto-proyectista]] [[actor-dom]]. Revisor independiente obligatorio en edificios de uso público [[lguc-116-bis]].
+
+## Documentos
+
+Los del art. 5.1.6, que rige "la obtención del permiso de edificación de obra nueva" y fija los derechos "por permisos de obra nueva o ampliación" [[oguc-5.1.6]]; ver la lista numerada en [[tramite-permiso-edificacion-obra-nueva]] (Documentos). En resumen: solicitud ([[form-2-3.2]]) con lista de documentos y declaración de dominio [[doc-declaracion-dominio]]; CIP [[doc-certificado-informaciones-previas]]; formulario INE [[form-7-ine]]; informe de revisor independiente o del arquitecto [[doc-informe-revisor-independiente]] [[doc-informe-arquitecto-proyectista]]; informe del revisor de cálculo cuando corresponda [[doc-informe-revisor-calculo-estructural]]; factibilidad sanitaria [[doc-certificado-factibilidad-sanitaria]]; planos [[doc-planos-arquitectura]]; cuadro de superficies [[doc-cuadro-superficies]]; sombras si aplica [[doc-plano-comparativo-sombras]]; cálculo estructural [[doc-proyecto-calculo-estructural]] [[oguc-5.1.7]]; especificaciones técnicas [[doc-especificaciones-tecnicas]]; topografía [[doc-levantamiento-topografico]]; ascensores [[doc-carpeta-ascensores]]; accesibilidad [[doc-plano-memoria-accesibilidad]]; telecomunicaciones [[doc-proyecto-telecomunicaciones]]; IMIV [[doc-comprobante-imiv]]; EIU si aplica [[doc-estudio-impacto-urbano]]; subsuelo si lo pidió el CIP [[doc-informe-calidad-subsuelo]]; patentes [[doc-patente-profesional]].
+
+## Formularios
+
+- [[form-2-3.2]] Solicitud de permiso de edificación, ampliación mayor a 100 m² (grupo 2; materia según índice) [[ddu-446]] [[ddu-451]]. Según su lectura, no lista las especificaciones técnicas (n° 11 del art. 5.1.6), que igual se exigen [[oguc-5.1.6]].
+- [[form-2-1.2]] Anteproyecto de ampliación (opcional) → [[tramite-anteproyecto-edificacion-obra-nueva]].
+- [[form-7-ine]], [[form-15-1]], [[form-18]].
+
+## Pasos
+
+Los mismos del permiso de obra nueva: CIP, (anteproyecto), ingreso, admisibilidad, revisión, acta de observaciones, giro y pago, entrega [[oguc-5.1.6]] [[lguc-118]] → [[tramite-permiso-edificacion-obra-nueva]]. Al terminar: recepción definitiva [[lguc-144]] [[oguc-5.2.6]] → [[tramite-recepcion-definitiva]].
+
+## Plazos
+
+- 25 días hábiles; 15 con revisor independiente; 50/30 si la carga de ocupación es ≥ 1.000 personas [[lguc-118]]. La OGUC aún dice 30/15 días (discrepancia: [[oguc-1.4.10]] vs [[lguc-118]]); prima la ley (práctica, sin norma).
+
+## Costos o derechos
+
+- **1,5 % del presupuesto** de la ampliación (n° 2 del art. 130: "obra nueva y ampliación") [[lguc-130]] [[oguc-5.1.6]], calculado con la tabla de costos unitarios [[oguc-5.1.14]].
+- Rebajas por revisor independiente (30 %) y unidades repetidas; consignación de hasta 10 % [[oguc-5.1.14]].
+
+## Recursos si se rechaza
+
+Iguales a la obra nueva [[lguc-118]] → [[tramite-permiso-edificacion-obra-nueva]].
+
+## Casos especiales
+
+- **Normas urbanísticas:** la ampliación se revisa con las normas vigentes a la fecha de la solicitud sobre el conjunto del predio [[lguc-116]] (aplicación a edificaciones pareadas, condominios tipo B, DFL 2 en condominios y establecimientos industriales: ver circulares, materia según índice) [[ddu-148]] [[ddu-158]] [[ddu-esp-25-07]] [[ddu-esp-50-09]].
+- **Establecimientos de salud, educacionales y deportivos:** pueden ejecutarse a la vez dos o más permisos de ampliación en un mismo predio, patrocinados por distintos profesionales, con un registro separado en la DOM [[lguc-119]].
+- **Anteproyecto de ampliación:** disponible [[oguc-1.4.11]] → [[tramite-anteproyecto-edificacion-obra-nueva]].
+
+## Fundamento
+
+LGUC: [[lguc-116]], [[lguc-116-bis]], [[lguc-118]], [[lguc-119]], [[lguc-130]], [[lguc-144]].
+OGUC: [[oguc-1.4.10]], [[oguc-1.4.11]], [[oguc-1.6.3]], [[oguc-5.1.4]], [[oguc-5.1.6]], [[oguc-5.1.7]], [[oguc-5.1.14]], [[oguc-5.2.6]]; [[def-oguc-ampliacion]], [[def-oguc-obra-menor]].
+DDU leída del PDF: [[ddu-147]]. Solo materia según índice: [[ddu-446]], [[ddu-451]], [[ddu-148]], [[ddu-158]], [[ddu-esp-25-07]], [[ddu-esp-50-09]].
+
+## Vacíos conocidos
+
+- El art. 5.1.6 está redactado para "obra nueva"; su aplicación a la ampliación mayor a 100 m² se deduce de su inciso sobre derechos ("obra nueva o ampliación"), del formulario 2-3.2 y de la DDU 147, no de una regla expresa.
+- No está claro si los antecedentes (cálculo, accesibilidad, ascensores) se exigen solo para la parte ampliada o para todo el edificio; sin circular leída.
+- El índice MINVU no publica DJ de inicio para ampliación mayor a 100 m² (códigos .2 ausentes).

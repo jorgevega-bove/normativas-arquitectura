@@ -40,7 +40,8 @@ relaciones:
   fundamento: [oguc-1.4.13, lguc-116, lguc-116-bis, lguc-116-bis-a, lguc-116-bis-c, lguc-118, lguc-118-bis, lguc-12, lguc-119-bis, lguc-120, lguc-126, lguc-128, lguc-130, oguc-1.2.1, oguc-1.2.2, oguc-1.2.5, oguc-1.4.2, oguc-1.4.3, oguc-1.4.7, oguc-1.4.9, oguc-1.4.10, oguc-1.4.11, oguc-1.4.17, oguc-1.4.20, oguc-1.6.3, oguc-5.1.4, oguc-5.1.5, oguc-5.1.6, oguc-5.1.7, oguc-5.1.14, oguc-5.1.15, oguc-5.1.16, oguc-5.1.19, oguc-5.1.25, oguc-5.1.26, ddu-542, oguc-1.4.1, def-oguc-obra-nueva, oguc-5.1.1, lguc-55, def-oguc-edificio-de-uso-publico, oguc-1.4.4, oguc-1.6.4, ddu-446, oguc-1.2.4, oguc-5.1.8, ddu-350, lguc-127, ddu-367, lguc-131, ddu-esp-04-08, ddu-esp-08-15, lguc-118-quater, ddu-284, oguc-1.6.5, oguc-1.6.6, oguc-1.6.7, oguc-1.6.11, ddu-543, oguc-5.1.3, oguc-5.1.20, lguc-119, oguc-5.1.17, oguc-5.1.18, lguc-117, oguc-1.4.18, ddu-511, ddu-513, ddu-525]
   requiere: [doc-declaracion-dominio, doc-certificado-informaciones-previas, doc-resolucion-anteproyecto, doc-informe-revisor-independiente, doc-informe-arquitecto-proyectista, doc-informe-revisor-calculo-estructural, doc-certificado-factibilidad-sanitaria, doc-planos-arquitectura, doc-cuadro-superficies, doc-plano-comparativo-sombras, doc-proyecto-calculo-estructural, doc-especificaciones-tecnicas, doc-levantamiento-topografico, doc-carpeta-ascensores, doc-plano-memoria-accesibilidad, doc-proyecto-telecomunicaciones, doc-comprobante-imiv, doc-estudio-impacto-urbano, doc-informe-calidad-subsuelo, doc-patente-profesional]
   usa_formulario: [form-2-3.1, form-7-ine, form-15-1, form-5.1, form-18, form-2.1.2.1.1]
-  siguiente: [tramite-recepcion-definitiva]
+  siguiente: [tramite-modificacion-proyecto, tramite-recepcion-definitiva]
+  alternativa: [tramite-declaracion-jurada-inicio-obras]
 ---
 
 > Nodo práctico. Explicación en lenguaje claro, GENERADA, no es texto oficial. Cada afirmación termina con el nodo literal que la respalda.
@@ -176,7 +177,7 @@ La DOM debe entregar el formulario único nacional de cada actuación, que conti
 - **Demolición conjunta:** puede pedirse junto con el permiso de obra nueva [[oguc-5.1.4]].
 - **Obras auxiliares** (faenas, grúas, excavaciones) durante la tramitación: pueden habilitarse con declaración jurada de obras auxiliares [[oguc-5.1.3]].
 - **Cambio de profesional:** el propietario avisa de inmediato a la DOM y tiene 15 días para nombrar reemplazante; mientras tanto se suspende el trámite o la obra [[oguc-5.1.20]].
-- **Modificaciones después del permiso:** se tramitan como modificación de proyecto [[lguc-119]] [[oguc-5.1.17]]; si cambian las normas entre permiso y recepción, el propietario puede acogerse a las nuevas o modificar con las antiguas hasta +5 % de superficie [[oguc-5.1.18]].
+- **Modificaciones después del permiso:** se tramitan como modificación de proyecto [[lguc-119]] [[oguc-5.1.17]]; si cambian las normas entre permiso y recepción, el propietario puede acogerse a las nuevas o modificar con las antiguas hasta +5 % de superficie [[oguc-5.1.18]] → [[tramite-modificacion-proyecto]].
 - **Postergación de permisos** por estudios de modificación del plan regulador: hasta 3 meses, prorrogable hasta 12; no afecta solicitudes ya ingresadas ni anteproyectos vigentes [[lguc-117]] [[oguc-1.4.11]] [[oguc-1.4.18]].
 - **Ley 21.718 (agilización de permisos):** circulares que informan su publicación, vigencia e instrucciones (materia según índice) [[ddu-511]] [[ddu-513]] [[ddu-525]].
 
