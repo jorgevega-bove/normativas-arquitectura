@@ -15,5 +15,8 @@ Para cada circular asignada (imágenes en `~/import/ddu-png/<ID>/p-<n>.png`, 200
      interpreta: [oguc-x.x.x, lguc-n]   # artículos que la circular aplica o interpreta
      cita: [...]                         # otros artículos/DDU citados (ddu-nnn)
      modifica: [...]                     # DDU que modifica, si las hay
+     cita_externa:                       # solo si hay: leyes, decretos, dictámenes, oficios (texto libre)
+       - "Ley 19.537, art. 4"
    ```
+   En `interpreta`/`cita`/`modifica` van SOLO códigos `oguc-`, `lguc-`, `ddu-` (y `def-oguc-`). NUNCA inventes otros códigos (`ley-19537`, `ds-143-...`): todo lo demás va en `cita_externa` como texto legible ("D.S. 143 de 2003 (MINVU)", "Dictamen CGR Nº 10347 de 2001").
 6. Un repaso final rápido de cifras, fechas y números de artículos contra la imagen. Informe: una línea por circular.
