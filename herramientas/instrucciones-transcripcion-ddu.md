@@ -15,16 +15,21 @@ Transcribe **solo las páginas que te asigna la lista de tareas** (`ddu_lote.py 
 - Encabezado del oficio (ORD. N°, ANT., MAT., lugar y fecha, DE:, A:) tal como aparece, cada elemento en su línea.
 - **Énfasis**: marca negrita (`**…**`) y subrayado (`<u>…</u>`); no marques cursiva. Un `*` literal al inicio de línea se escapa: `\*`.
 - `º` y `°` no se distinguen en la imagen: escribe siempre `°`, aunque en alguna página se distingan (el cotejo los trata como iguales).
-- **Pies y encabezados institucionales repetidos** (dirección, teléfono, "GOBIERNO DE CHILE", "Página N de M", encabezados de libros de dictámenes): como comentario, `<!-- pie: texto -->` o `<!-- encabezado: texto -->`, no como texto. La numeración propia del documento ("-2-") sí se transcribe como texto.
+- **Pies y encabezados institucionales repetidos** (dirección, teléfono, "GOBIERNO DE CHILE", "Página N de M", encabezados de libros de dictámenes): como comentario, `<!-- pie: texto -->` o `<!-- encabezado: texto -->`, no como texto.
+- **Números de página: no se transcriben.** Ni el número suelto arriba o abajo ("2", "85"), ni la numeración tipo "-2-" o "2/5", ni como texto ni como comentario. La página ya la da `<!-- pág. N -->`. (Sí se transcribe "Página N de M" dentro de un `<!-- pie: … -->` cuando forma parte del pie institucional.)
 - **Tablas** en Markdown. Encabezados de varios niveles: combínalos por columna (`Superficie / Edificada`). Celdas combinadas: repite el valor en cada fila; una celda de encabezado que abarca varias columnas se repite en cada una de ellas (no dejes celdas vacías). Si el original no tiene fila de encabezado, deja una vacía (`| | |`). Listas por columnas dentro de un cuadro: un ítem por fila en cada columna, sin `<br>`. Una celda tapada (por un timbre) que se lee al ampliar se transcribe sin duda.
 - **Tachado**: `~~…~~` una vez por párrafo, no por línea. Si un recuadro tapa parte de lo tachado: `~~fragmento [ilegible] fragmento~~`.
 - **Notas al margen y recuadros agregados** (p. ej. de una DDU posterior, normalmente recuadros o texto en rojo, también el texto nuevo que reemplaza un numeral): `> [Nota al margen: texto exacto]` donde apunta la flecha (si tacha un párrafo, inmediatamente antes de lo tachado); sin flecha, en el orden vertical en que aparece en la página. Se conservan negrita y subrayado del recuadro. Si tiene varios párrafos, cada línea empieza con `>`. Las erratas de la nota también se marcan.
 - **Firmas**: `[firma]` solo si hay trazo manuscrito, sin repetir el nombre impreso que va debajo (ese se transcribe como texto). `[firma: nombre]` solo si el nombre se lee únicamente en la rúbrica. Sin trazo manuscrito, no hay `[firma]`.
-- **Timbres y sellos**: `[timbre: …]` con **solo lo legible**, partes separadas por ` · ` y `[ilegible]` en lo demás. **Nunca completes con el texto habitual del timbre** ("División de Desarrollo Urbano", "Ministerio de…") ni agregues tildes que no se ven. Membretes y logotipos: `[logo: texto]`.
+- **Timbres y sellos**: `[timbre: …]` con **solo lo que se lee en la imagen**, partes separadas por ` · ` en este orden: **arco superior · centro · arco inferior** (en timbres rectangulares, de arriba abajo). Lo que no se lee es `[ilegible]`, también dentro de una palabra (`URBAN[ilegible]`).
+  - **Nunca completes un timbre.** Aunque sepas cómo sigue ("MINISTERIO DE VIVIENDA Y URBANISMO", "DIV. DESARROLLO URBANO", "JEFE"), si en la imagen no se ve, no lo escribas: pon `[ilegible]`. No agregues tildes que no se ven. Es el error más frecuente de la calibración.
+  - Ejemplo: timbre redondo desvaído en que solo se leen "...DE VIVIENDA Y URBAN..." arriba, "JEFE" al centro y "DIV. DESARROLLO..." abajo → `[timbre: [ilegible] DE VIVIENDA Y URBAN[ilegible] · JEFE · DIV. DESARROLLO [ilegible]]`. **Mal**: `[timbre: MINISTERIO DE VIVIENDA Y URBANISMO · JEFE · DIV. DESARROLLO URBANO]`.
+  - Si no se lee nada: `[timbre: [ilegible]]`.
+- Membretes y logotipos: `[logo: texto]`.
 - **Dudas**: `[ilegible]` si no se lee; `[¿lectura1 | lectura2?]` solo si, ampliado, sigue sin poder decidirse. Un artefacto del escaneo (una "e" que parece "o") no es duda: amplía y decide.
 - Lista de distribución: transcríbela. Fórmulas: LaTeX.
 - Página girada: `<!-- página girada 90° -->` al inicio de la página. Anexo fotocopiado (dictamen, oficio adjunto): `<!-- anexo: qué es -->` al inicio.
-- Ignora marcas de escáner, manchas y números de página sueltos del borde.
+- Ignora marcas de escáner y manchas.
 
 ## Figuras
 Dibujos, esquemas, gráficos, planos, fotos (no tablas de texto). El título o leyenda impreso encima o debajo del dibujo ("Figura 1)", "Esquema N°2", "CASO 3") se escribe dos veces, esté o no dentro de la imagen: como texto en su propia línea antes del bloque (con su negrita) y en `Título o leyenda:`. `ddu_nodo.py` no lo repite en el nodo. En el punto donde aparece la figura:
@@ -38,4 +43,4 @@ Rótulos literales: rótulo 1 · rótulo 2 · cota "3,5 m" · …
 - Transcribe **todo** texto del dibujo, tal cual (sin agregar tildes) y **tantas veces como aparece** (si "X°" está 5 veces, escríbelo 5 veces), incluidas las marcas pequeñas. Lee con el raster nativo o ampliado; no deduzcas rótulos por el contexto.
 
 ## Revisión final
-Al terminar cada circular, revisa una vez cada página completa contra tu texto: números, fechas, artículos citados, celdas de tablas, tildes, rótulos de figuras, firmas y timbres.
+Al terminar cada circular, revisa una vez cada página completa contra tu texto: números, fechas, artículos citados, celdas de tablas, tildes, rótulos de figuras, firmas y timbres. En cada timbre, comprueba palabra por palabra que lo escrito se ve en la imagen ampliada; lo que no, a `[ilegible]`. Y que no quedó ningún número de página suelto.

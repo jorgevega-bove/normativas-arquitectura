@@ -4,8 +4,11 @@
 Subcomandos:
   censo                      analiza cada página de ~/import/ddu-pdf/*.pdf -> _trabajo/ddu/censo-paginas.tsv
                              (palabras de la capa de texto, cobertura de la imagen mayor, etc.)
+                             y diagnóstico de la capa (columna capa: ok, ocr, sobre-escaneo, parcial…)
   clasificar                 censo + _trabajo/ddu/parciales.tsv -> _trabajo/ddu/lote.tsv
                              (tipo por página, alcance, páginas a transcribir, lote)
+             [--solo-tipos]  solo actualiza tipo/n_escaneadas, sin reasignar lotes; los lotes de
+                             --congelar (defecto L00) no se tocan
   renderizar [--lote L07]    PNG 200 dpi de las páginas a transcribir -> ~/import/ddu-png/<ID>/p-<n>.png
              [--ids …] [-j 4] (normaliza nombres p-01 -> p-1)
   tareas L07 --agente A|B|R  lista de trabajo de un agente para un lote (circulares, páginas, rutas)
@@ -83,6 +86,27 @@ def ruta_png(cid: str, pag: int) -> Path:
 # censo
 # ---------------------------------------------------------------------------
 STOP = {"de", "la", "el", "que", "en", "los", "las", "del", "y", "a", "se", "por", "con", "para"}
+# Fuentes que delatan una capa de texto OCR (invisible) sobre un escaneo.
+RE_FUENTE_OCR = re.compile(r"GlyphLess|Hidden(?:Horz|Vert)OCR|OCR", re.I)
+RE_PALABRA = re.compile(r"[A-Za-zÁÉÍÓÚÑÜáéíóúñü]{3,}")
+# Umbrales de la clasificación de páginas (ver tipo_pagina)
+COB_ESCANEO = 0.8        # una imagen cubre la página: escaneo
+COB_CAPA_SOBRE = 0.6     # una imagen cubre casi toda la página y hay texto encima: OCR o capa parcial
+COB_PARCIAL = 0.45       # imagen grande con poco texto (formularios, tablas raster): capa parcial
+PAL_PARCIAL = 60
+DESCONOCIDAS_MAX = 0.3   # fracción de palabras fuera del vocabulario: capa con errores
+
+
+def fuentes_ocr_por_pagina(pdf: Path, n: int) -> dict:
+    """{página: 1 si usa una fuente de OCR}. Solo consulta página a página si el PDF tiene alguna."""
+    out = {i: 0 for i in range(1, n + 1)}
+    def ocr(salida):
+        return any(RE_FUENTE_OCR.search(l.split()[0]) for l in salida.splitlines()[2:] if l.split())
+    if not ocr(run("pdffonts", str(pdf))):
+        return out
+    for i in range(1, n + 1):
+        out[i] = int(ocr(run("pdffonts", "-f", str(i), "-l", str(i), str(pdf))))
+    return out
 
 
 def censo_pdf(pdf: Path) -> list:
@@ -94,6 +118,7 @@ def censo_pdf(pdf: Path) -> list:
            for m in re.finditer(r"Page\s+(\d+) size:\s+([\d.]+) x ([\d.]+)", info)}
     rot = {int(m.group(1)): int(m.group(2)) for m in re.finditer(r"Page\s+(\d+) rot:\s+(\d+)", info)}
     cob = {i: 0.0 for i in range(1, n + 1)}
+    cob_total = {i: 0.0 for i in range(1, n + 1)}
     nimg = {i: 0 for i in range(1, n + 1)}
     for l in run("pdfimages", "-list", str(pdf)).splitlines()[2:]:
         p = l.split()
@@ -107,38 +132,82 @@ def censo_pdf(pdf: Path) -> list:
             continue
         pw, ph = tam.get(pg, (612, 792))
         nimg[pg] += 1
-        cob[pg] = max(cob[pg], (w / xp * 72) * (h / yp * 72) / (pw * ph))
+        area = (w / xp * 72) * (h / yp * 72) / (pw * ph)
+        cob[pg] = max(cob[pg], area)
+        cob_total[pg] += area
     txt = run("pdftotext", "-layout", str(pdf), "-").split("\f")
+    focr = fuentes_ocr_por_pagina(pdf, n)
     out = []
     for i in range(1, n + 1):
-        toks = re.findall(r"\S+", txt[i - 1] if i - 1 < len(txt) else "")
+        t = txt[i - 1] if i - 1 < len(txt) else ""
+        toks = re.findall(r"\S+", t)
         pal = [w for w in toks if re.fullmatch(r"[A-Za-zÁÉÍÓÚÑÜáéíóúñü]{2,}[.,;:]?", w)]
         stop = sum(1 for w in toks if w.lower() in STOP)
         out.append({"id": pdf.stem, "pag": i, "palabras": len(toks),
                     "calidad": round(len(pal) / len(toks), 2) if toks else 0,
                     "stop": round(stop / len(toks), 2) if toks else 0,
                     "cobertura": round(min(cob[i], 9.99), 2), "nimg": nimg[i], "rot": rot.get(i, 0),
-                    "productor": prod.strip()[:40]})
+                    "productor": prod.strip()[:40],
+                    "cobertura_total": round(min(cob_total[i], 9.99), 2), "fuente_ocr": focr[i],
+                    "_voc": [w.lower() for w in RE_PALABRA.findall(t)]})
     return out
 
 
-def tipo_pagina(r: dict) -> str:
-    """nativo = capa de texto confiable y sin imagen de página completa."""
+def capa_pagina(r: dict) -> str:
+    """Diagnóstico de la capa de texto de una página:
+    sin-texto | escaneo (imagen de página completa) | ocr (fuente de OCR) |
+    sobre-escaneo (imagen que cubre casi toda la página + texto: OCR sin fuente delatora, como
+    DDU-ESP-16-08 p. 1, o solo los recuadros agregados, como DDU-ESP-95-07) |
+    parcial (imagen grande con poco texto: formulario o tabla raster) |
+    errores (muchas palabras fuera del vocabulario: capa rota) | ilegible (calidad baja) | ok."""
     pal, cal, stop, cob = int(r["palabras"]), float(r["calidad"]), float(r["stop"]), float(r["cobertura"])
-    if cob >= 0.8 or pal < 15 or cal < 0.5 or (pal >= 40 and stop < 0.04):
-        return "escaneado"
-    return "nativo"
+    desc = float(r.get("desconocidas") or 0)
+    if pal < 15:
+        return "sin-texto"
+    if cob >= COB_ESCANEO:
+        return "escaneo"
+    if int(r.get("fuente_ocr") or 0):
+        return "ocr"
+    if cob >= COB_CAPA_SOBRE:
+        return "sobre-escaneo"
+    if cob >= COB_PARCIAL and pal < PAL_PARCIAL:
+        return "parcial"
+    if pal >= 30 and desc >= DESCONOCIDAS_MAX:
+        return "errores"
+    if cal < 0.5 or (pal >= 40 and stop < 0.04):
+        return "ilegible"
+    return "ok"
+
+
+def tipo_pagina(r: dict) -> str:
+    """nativo = capa de texto confiable (ver capa_pagina); lo demás va a la pasada B."""
+    return "nativo" if capa_pagina(r) == "ok" else "escaneado"
+
+
+def vocabulario(res: list) -> set:
+    """Palabras (≥3 letras, en minúsculas) que aparecen ≥2 veces en páginas sin imágenes: capa nativa segura."""
+    from collections import Counter
+    c = Counter()
+    for r in res:
+        if float(r["cobertura_total"]) == 0:
+            c.update(r["_voc"])
+    return {w for w, k in c.items() if k >= 2}
 
 
 def cmd_censo(a):
     pdfs = sorted(DIR_PDF.glob("*.pdf"))
     with ProcessPoolExecutor(a.j) as ex:
         res = [r for lst in ex.map(censo_pdf, pdfs) for r in lst]
-    cols = list(res[0].keys()) + ["tipo"]
+    voc = vocabulario(res)
+    for r in res:
+        ws = r.pop("_voc")
+        r["desconocidas"] = round(sum(1 for w in ws if w not in voc) / len(ws), 3) if ws else 0
+    cols = list(res[0].keys()) + ["capa", "tipo"]
     with CENSO.open("w", encoding="utf-8", newline="") as f:
         w = csv.DictWriter(f, cols, delimiter="\t", lineterminator="\n")
         w.writeheader()
         for r in res:
+            r["capa"] = capa_pagina(r)
             r["tipo"] = tipo_pagina(r)
             w.writerow(r)
     print(f"{len(pdfs)} PDF, {len(res)} páginas -> {CENSO}")
@@ -166,11 +235,60 @@ def orden_id(cid: str):
     return (0, int(cid.split("-")[1]), 0)
 
 
+def reclasificar_tipos(por_id: dict, congelar: set, lote: Path = LOTE) -> tuple:
+    """Actualiza solo `tipo` y `n_escaneadas` de lote.tsv con el censo actual, sin tocar la asignación
+    de lotes, partes ni alcance; las filas de los lotes `congelar` (ya hechos) quedan intactas.
+    Devuelve (filas, [(id, parte, lote, páginas que pasan a escaneadas, páginas que pasan a nativas)])."""
+    filas = leer_lote(lote)
+    cambios = []
+    for f in filas:
+        if f["lote"] in congelar or f["id"] not in por_id:
+            continue
+        antes = tipos_paginas_fila(f)
+        trans = rango_paginas(f["paginas_a_transcribir"])
+        tt = {p: t for p, t in tipos_paginas_censo(por_id[f["id"]]).items() if p in trans}
+        a_esc = [p for p in trans if antes.get(p) == "nativo" and tt.get(p) == "escaneado"]
+        a_nat = [p for p in trans if antes.get(p) == "escaneado" and tt.get(p) == "nativo"]
+        f["tipo"] = describir_tipo(tt)
+        f["n_escaneadas"] = str(sum(1 for t in tt.values() if t == "escaneado"))
+        if a_esc or a_nat:
+            cambios.append((f["id"], f.get("parte", ""), f["lote"], a_esc, a_nat))
+    return filas, cambios
+
+
+def tipos_paginas_fila(f: dict) -> dict:
+    """{página: tipo} de una fila de lote.tsv (como tipos_paginas, pero por fila/parte)."""
+    pags = rango_paginas(f["paginas_a_transcribir"])
+    tipo = f["tipo"].strip()
+    if tipo in ("nativo", "escaneado"):
+        return {p: tipo for p in pags}
+    out = {}
+    for m in re.finditer(r"(nativo|escaneado)\s+([\d,\- ]+)", tipo):
+        out.update({p: m.group(1) for p in rango_paginas(m.group(2)) if p in pags})
+    return out
+
+
 def cmd_clasificar(a):
     censo = list(csv.DictReader(CENSO.open(encoding="utf-8"), delimiter="\t"))
     por_id = {}
     for r in censo:
         por_id.setdefault(r["id"], []).append(r)
+    if a.solo_tipos:
+        congelar = {x.strip() for x in a.congelar.split(",") if x.strip()}
+        filas, cambios = reclasificar_tipos(por_id, congelar)
+        with LOTE.open("w", encoding="utf-8", newline="") as fh:
+            w = csv.DictWriter(fh, LOTE_COLS, delimiter="\t", lineterminator="\n")
+            w.writeheader()
+            w.writerows(filas)
+        n_esc = sum(len(c[3]) for c in cambios)
+        n_nat = sum(len(c[4]) for c in cambios)
+        print(f"tipos actualizados en {LOTE} (lotes congelados: {', '.join(sorted(congelar)) or 'ninguno'})")
+        print(f"  {n_esc} págs. pasan de nativas a escaneadas, {n_nat} de escaneadas a nativas")
+        for cid, parte, lote, esc, nat in cambios:
+            print(f"  {lote} {cid}{' parte ' + parte if parte else ''}: "
+                  f"{'-> escaneadas ' + comprimir(esc) if esc else ''}{' ' if esc and nat else ''}"
+                  f"{'-> nativas ' + comprimir(nat) if nat else ''}")
+        return
     parciales = {f["id"]: f for f in csv.DictReader(PARCIALES.open(encoding="utf-8"), delimiter="\t")} \
         if PARCIALES.exists() else {}
     calibracion = [x.strip() for x in a.calibracion.split(",")] if a.calibracion else []
@@ -461,6 +579,9 @@ def main(argv=None):
     s.add_argument("--objetivo", type=int, default=40, help="páginas por lote (defecto 40)")
     s.add_argument("--max", type=int, default=45, help="máximo de páginas por lote (defecto 45)")
     s.add_argument("--calibracion", help="IDs del lote L00, separados por coma")
+    s.add_argument("--solo-tipos", action="store_true",
+                   help="solo actualiza tipo y n_escaneadas de lote.tsv con el censo (no reasigna lotes)")
+    s.add_argument("--congelar", default="L00", help="con --solo-tipos: lotes que no se tocan (defecto L00)")
     s = sub.add_parser("renderizar")
     s.add_argument("--lote", nargs="*")
     s.add_argument("--ids", nargs="*")

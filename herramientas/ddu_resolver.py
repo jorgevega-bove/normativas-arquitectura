@@ -12,7 +12,10 @@
   python3 herramientas/ddu_resolver.py estado --lote L07
   python3 herramientas/ddu_resolver.py ver DDU-109 [--todas]
 
-En `extra`, la clase es `ambos-errados` por defecto; ⏎ o \\n representan saltos de línea.
+En `extra`, la clase es `ambos-errados` por defecto; ⏎ o \\n representan saltos de línea. La página es
+la del original (la que se ve en la imagen), aunque en A el párrafo haya quedado bajo la marca de
+la página vecina: si el texto no está en esa página, ddu_aplicar.py lo busca en el párrafo que
+cruza de página y conserva la marca `<!-- pág. N -->` que quede dentro del tramo.
 En filas con vs=capa, `B` = lo que dice la capa de texto del PDF.
 Las filas autorresueltas por ddu_comparar.py (nota "auto: …") se pueden corregir con `poner`.
 """
@@ -23,8 +26,9 @@ import sys
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from ddu_comparar import (CLASES, RAIZ, TSV_COLUMNAS, TSV_COLUMNAS_V1, escribir_tsv, ids_lote,  # noqa: E402
-                          imprimir_fila, leer_tsv)
+from ddu_aplicar import _tramo_pagina, ubicar_extra  # noqa: E402
+from ddu_comparar import (CLASES, DIR_A, RAIZ, TSV_COLUMNAS, TSV_COLUMNAS_V1, escribir_tsv,  # noqa: E402
+                          ids_lote, imprimir_fila, leer_tsv)
 
 DIR_FINAL = RAIZ / "_trabajo/ddu/final"
 
@@ -106,6 +110,22 @@ def main(argv=None):
         if hechos != len(objetivo):
             ap.error(f"filas inexistentes: {objetivo - {f['n'] for f in filas}}")
     else:
+        # comprobación temprana contra A (el texto definitivo se arma con ddu_aplicar.py)
+        ra = DIR_A / f"{a.id}.md"
+        if ra.exists():
+            a_txt = ra.read_text(encoding="utf-8")
+            viejo = a.errado.replace("\\n", "\n").replace("⏎", "\n")
+            try:
+                i0, _, cortes = ubicar_extra(a_txt, int(a.pagina), viejo)
+                tramo = _tramo_pagina(a_txt, int(a.pagina))
+                if cortes:
+                    print(f"nota: en A el texto cruza la marca de pág. {', '.join(str(p) for _, p in cortes)}; "
+                          "ddu_aplicar.py la conserva")
+                elif not tramo[0] <= i0 < tramo[1]:
+                    print(f"nota: en A el texto está en el párrafo que cruza a la pág. {a.pagina}; se aplicará ahí")
+            except ValueError as e:
+                print(f"aviso: en A {e}; si el texto viene de B o de la capa, se comprobará al aplicar",
+                      file=sys.stderr)
         n = 1 + sum(1 for f in filas if f["n"].startswith("R"))
         filas.append({"id": a.id, "n": f"R{n}", "vs": "", "detalle": "", "pagina": a.pagina, "linea_a": "", "linea_b": "",
                       "pista": "revisión-extra", "a": a.errado, "b": a.errado, "contexto": "", "ocr": "",

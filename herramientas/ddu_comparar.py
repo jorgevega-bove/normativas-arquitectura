@@ -18,10 +18,19 @@ Algoritmo v2 (por defecto):
     sus diferencias se funden en UNA fila que abarca la tabla entera; si el contenido de las
     celdas coincide leído por filas o por columnas, se autorresuelve; si no, la columna
     `detalle` dice qué celdas difieren;
+  - números de página sueltos (solos en su línea, primeros o últimos de la página, iguales al
+    número de la página; también "-N-"): si quitándolos el contenido coincide, se autorresuelve;
+  - timbres: si A y B tienen las mismas partes en otro orden, se autorresuelve; si no, todas las
+    diferencias del timbre van en UNA fila cuyo `detalle` compara las partes sin importar el orden;
   - frente a la capa de texto se compara solo el contenido (sin marcas ni anotaciones [firma],
     [timbre], FIGURA…; los `<!-- pie: … -->` sí cuentan) y se autorresuelven: diferencias de
     espaciado, números de página sueltos y tramos de A confirmados literalmente por la capa
-    leída sin -layout (orden de lectura de columnas/tablas).
+    leída sin -layout (orden de lectura de columnas/tablas);
+  - frente a la capa, las diferencias de una misma tabla, de la zona de figuras de una página
+    (con su título y los rótulos de los bloques FIGURA) o de una nota al margen y su párrafo
+    vecino se funden en UNA fila y se comparan como bolsa de palabras: mismas palabras = orden de
+    lectura (autorresuelta); si no, `detalle` lista lo que sobra en A y en la capa.
+  Nunca se autorresuelve una diferencia de números, tildes o palabras.
 El algoritmo v1 (el del piloto) queda con --v1 para los TSV ya resueltos con él.
 
 Uso:
@@ -507,7 +516,11 @@ def _tok_en(doc: Doc, pos: int, desde_fin=False) -> int:
     return k
 
 
-def diferencias2(a: Doc, b: Doc, modo: str = "ab", unir: int = 2, capa_alt: Doc | None = None) -> list:
+def diferencias2(a: Doc, b: Doc, modo: str = "ab", unir: int = 2, capa_alt: Doc | None = None,
+                 ajustes_l00: bool = True) -> list:
+    """`ajustes_l00=False` reproduce el algoritmo con que se resolvieron los TSV del lote L00 (sin
+    números de página, timbres ni bloques frente a la capa); ddu_aplicar.py lo usa si el TSV no
+    coincide con el algoritmo actual."""
     sa = [t.t for t in a.toks]
     sb = [t.t for t in b.toks]
     sm = difflib.SequenceMatcher(None, sa, sb, autojunk=False)
@@ -598,9 +611,16 @@ def diferencias2(a: Doc, b: Doc, modo: str = "ab", unir: int = 2, capa_alt: Doc 
             d.auto = "solo formato" if modo == "ab" else "solo espaciado"
         elif modo != "ab" and "".join(contenido(sa[i1:i2])) == "".join(contenido(sb[j1:j2])):
             d.auto = "solo espaciado"
-        elif modo != "ab":
-            d.auto = auto_capa(a, b, i1, i2, j1, j2, capa_alt)
+        else:
+            d.auto = auto_num_pagina(a, b, i1, i2, j1, j2, modo) if ajustes_l00 else ""
+            if not d.auto and modo != "ab":
+                d.auto = auto_capa(a, b, i1, i2, j1, j2, capa_alt)
         difs.append(d)
+
+    if ajustes_l00 and modo == "ab":
+        difs = auto_timbres(a, b, difs)
+    elif ajustes_l00:
+        difs = agrupar_bloques_capa(a, b, difs)
 
     # fundir diferencias autorresueltas contiguas dentro de un mismo párrafo
     out = []
@@ -610,12 +630,300 @@ def diferencias2(a: Doc, b: Doc, modo: str = "ab", unir: int = 2, capa_alt: Doc 
             gap_a, gap_b = sa[p.a1:d.a0], sb[p.b1:d.b0]
             if not any(t == "¶" or t.startswith("<pág") for t in gap_a + gap_b):
                 p.a1, p.b1 = d.a1, d.b1
-                p.auto = p.auto if p.auto == d.auto else "solo formato"
+                p.auto = p.auto if d.auto in p.auto.split("; ") else f"{p.auto}; {d.auto}"
                 p.pista = p.pista if p.pista == d.pista else "formato"
                 continue
         out.append(d)
     for n, d in enumerate(out, 1):
         d.n = n
+    return out
+
+
+# --- números de página sueltos ---------------------------------------------------
+NO_NUM_PAG_DESPUES = {".", ")", "°", "º", ",", ":", "%"}
+
+
+def es_num_pagina(doc: Doc, k: int, modo: str = "ab") -> bool:
+    """El token k es un número de página suelto: igual al número de su página (o "-N-"), solo en su
+    línea (en modo "ab"; la capa no tiene saltos) y primero o último de la página (sin contar
+    marcas, comentarios ni saltos)."""
+    t = doc.toks[k]
+    if not re.fullmatch(r"\d{1,3}", t.t) or int(t.t) != t.pag:
+        return False
+    salto = {"¶", "↵"}
+
+    def vecino(paso):
+        """(llega a una marca de página o al borde del documento, primer token de contenido)."""
+        j, cruzo_salto = k + paso, False
+        while 0 <= j < len(doc.toks):
+            x = doc.toks[j].t
+            if x.startswith("<pág"):
+                return True, None, True
+            if x in salto:
+                cruzo_salto = True
+            elif not es_marca2(x):
+                return False, x, cruzo_salto
+            j += paso
+        return True, None, True
+
+    borde_ant, cont_ant, salto_ant = vecino(-1)
+    borde_sig, cont_sig, salto_sig = vecino(1)
+    if cont_sig in NO_NUM_PAG_DESPUES:
+        return False
+    if modo == "ab" and not (salto_ant and salto_sig):
+        return False  # no está solo en su línea
+    return borde_ant or borde_sig
+
+
+def auto_num_pagina(a: Doc, b: Doc, i1, i2, j1, j2, modo: str) -> str:
+    """Autorresuelve si, quitando los números de página sueltos de ambos lados, el contenido coincide.
+    Ninguna otra diferencia de números se autorresuelve."""
+    qa = [k for k in range(i1, i2) if es_num_pagina(a, k, modo)]
+    qb = [k for k in range(j1, j2) if es_num_pagina(b, k, modo)]
+    if not qa and not qb:
+        return ""
+    ca = contenido(a.toks[k].t for k in range(i1, i2) if k not in qa)
+    cb = contenido(b.toks[k].t for k in range(j1, j2) if k not in qb)
+    if ca == cb:
+        return "número de página suelto"
+    if modo != "ab" and "".join(ca) == "".join(cb):
+        return "número de página suelto y espaciado"
+    return ""
+
+
+# --- timbres: mismo contenido, partes en otro orden ----------------------------
+RE_TIMBRE = re.compile(r"\[timbre:(?:[^\[\]\n]|\[[^\[\]\n]*\])*\]", re.I)
+
+
+def _toca(doc: Doc, i0: int, i1: int, spans: list) -> tuple:
+    """(índices de los spans que toca el tramo de tokens i0..i1, ¿queda entero dentro de uno solo?).
+    Los saltos de línea/párrafo no cuentan; un tramo vacío (o solo saltos) es un punto de inserción."""
+    toks = [t for t in doc.toks[i0:i1] if t.t not in ("¶", "↵")]
+    if toks:
+        tocados = {k for k, (si, sf) in enumerate(spans) if any(si <= t.ini < sf for t in toks)}
+        dentro = len(tocados) == 1 and all(spans[next(iter(tocados))][0] <= t.ini < spans[next(iter(tocados))][1]
+                                           for t in toks)
+        return tocados, dentro
+    pos = doc.toks[i0].ini if i0 < len(doc.toks) else len(doc.texto)
+    tocados = {k for k, (si, sf) in enumerate(spans) if si < pos < sf}
+    return tocados, len(tocados) == 1
+
+
+def partes_timbre(txt: str) -> list:
+    """Partes de un `[timbre: a · b · c]`, ordenadas: lista de (clave de contenido, texto)."""
+    interior = txt[txt.index(":") + 1:-1]
+    out = []
+    for p in interior.split("·"):
+        ks = tuple(x.lstrip("~") for x in contenido(t.t for t in tokenizar2(p).toks))
+        if ks:
+            out.append((ks, p.strip()))
+    return sorted(out)
+
+
+def auto_timbres(a: Doc, b: Doc, difs: list) -> list:
+    """Diferencias dentro de un mismo timbre (en A y en B): si las partes son las mismas en otro
+    orden, se autorresuelven; si no, se funden en una sola fila cuyo `detalle` compara las partes
+    sin importar el orden."""
+    ta = [(m.start(), m.end()) for m in RE_TIMBRE.finditer(a.texto)]
+    tb = [(m.start(), m.end()) for m in RE_TIMBRE.finditer(b.texto)]
+    if not ta or not tb:
+        return difs
+    por_timbre = {}
+    for n, d in enumerate(difs):
+        ka, dentro_a = _toca(a, d.a0, d.a1, ta)
+        kb, dentro_b = _toca(b, d.b0, d.b1, tb)
+        for k in ka:
+            por_timbre.setdefault(k, []).append((n, dentro_a and dentro_b and len(kb) == 1, kb))
+    fundir = {}
+    for k, lista in por_timbre.items():
+        kbs = {x for _, _, kb in lista for x in kb}
+        if not all(ok for _, ok, _ in lista) or len(kbs) != 1:
+            continue
+        kb = kbs.pop()
+        pa = partes_timbre(a.texto[ta[k][0]:ta[k][1]])
+        pb = partes_timbre(b.texto[tb[kb][0]:tb[kb][1]])
+        idx = [n for n, _, _ in lista]
+        if [x for x, _ in pa] == [x for x, _ in pb]:
+            for n in idx:
+                if not difs[n].auto:
+                    difs[n].auto = "orden de las partes del timbre (mismo contenido)"
+        elif len(idx) > 1 and idx == list(range(idx[0], idx[-1] + 1)):
+            def txt(ps):
+                return " · ".join(t for _, t in ps)
+            ka_, kb_ = [x for x, _ in pa], [x for x, _ in pb]
+            solo_a = [p for p in pa if p[0] not in kb_]
+            solo_b = [p for p in pb if p[0] not in ka_]
+            fundir[idx[0]] = (idx[-1], f"timbre (partes sin importar el orden): solo en A: {txt(solo_a) or '∅'} ‖ "
+                                       f"solo en B: {txt(solo_b) or '∅'}")
+    if not fundir:
+        return difs
+    out, n = [], 0
+    while n < len(difs):
+        if n in fundir:
+            fin, det = fundir[n]
+            g = difs[n:fin + 1]
+            d = Dif(0, g[0].pag, min(x.a0 for x in g), max(x.a1 for x in g), min(x.b0 for x in g),
+                    max(x.b1 for x in g), "firma/timbre")
+            d.auto, d.detalle = "", det
+            out.append(d)
+            n = fin + 1
+        else:
+            out.append(difs[n])
+            n += 1
+    return out
+
+
+# --- capa: tablas y figuras como bolsa de palabras -----------------------------
+RE_FIGURA = re.compile(r"\[FIGURA\b.*?\[/FIGURA\]", re.S)
+RE_ROTULOS = re.compile(r"^R[óo]tulos literales:(.*)$", re.M)
+
+
+def _hueco(doc: Doc, i0: int, i1: int) -> tuple:
+    """Tramo de caracteres de los tokens i0..i1 o, si está vacío, el hueco entre los tokens vecinos."""
+    if i1 > i0:
+        return doc.toks[i0].ini, doc.toks[i1 - 1].fin
+    ini = doc.toks[i0 - 1].fin if 0 < i0 <= len(doc.toks) else 0
+    fin = doc.toks[i0].ini if i0 < len(doc.toks) else len(doc.texto)
+    return ini, fin
+
+
+def _pag_de(doc: Doc, pos: int) -> int:
+    pag = doc.tramos[0][0] if doc.tramos else 1
+    for p, i, _ in doc.tramos:
+        if i <= pos:
+            pag = p
+    return pag
+
+
+RE_NOTA_MARGEN = re.compile(r"^>[ \t]*\[Nota al margen:.*(?:\n>.*)*", re.M)
+
+
+def _con_titulo(texto: str, ini: int) -> int:
+    """Si la línea anterior a un bloque FIGURA (separada por líneas en blanco) es un título corto
+    (no termina en punto ni dos puntos), el bloque empieza en ella."""
+    antes = texto[:ini].rstrip()
+    i = antes.rfind("\n") + 1
+    linea = antes[i:].strip()
+    if 0 < len(linea) <= 120 and not linea.endswith((".", ":", ";", ",")) and not linea.startswith(("<!--", "|", ">")):
+        return i
+    return ini
+
+
+def bloques_capa(a: Doc) -> list:
+    """Regiones de A que la capa lee en otro orden: cada tabla Markdown; por página, el tramo que va
+    del primer al último bloque FIGURA (con el título que los precede); y cada nota al margen con
+    el párrafo que la sigue. Lista de (ini, fin, tipo, palabras de los rótulos)."""
+    out = [(i, f, "tabla", []) for i, f in tablas(a)]
+    figs = {}
+    for m in RE_FIGURA.finditer(a.texto):
+        figs.setdefault(_pag_de(a, m.start()), []).append(m)
+    for ms in figs.values():
+        rot = []
+        for m in ms:
+            for r in RE_ROTULOS.finditer(m.group()):
+                rot += contenido(t.t for t in tokenizar2(r.group(1), modo="capa").toks)
+        out.append((_con_titulo(a.texto, ms[0].start()), ms[-1].end(), "figura", rot))
+    for m in RE_NOTA_MARGEN.finditer(a.texto):
+        sig = re.search(r"\S.*?(?=\n[ \t]*\n|\n<!--|\Z)", a.texto[m.end():], re.S)
+        fin = m.end() + sig.end() if sig else m.end()
+        out.append((m.start(), fin, "nota-margen", []))
+    return sorted(out)
+
+
+def agrupar_bloques_capa(a: Doc, b: Doc, difs: list) -> list:
+    """Frente a la capa, funde en UNA fila las diferencias que caen en una misma tabla o en la zona
+    de figuras de una página, y compara bolsas de palabras: si A (texto + rótulos de las figuras)
+    y la capa tienen las mismas palabras, solo cambió el orden de lectura y se autorresuelve; si no,
+    `detalle` dice qué palabras sobran o faltan. Nunca se autorresuelve una palabra distinta."""
+    from collections import Counter
+    regiones = bloques_capa(a)
+    if not regiones or not difs:
+        return difs
+    toca = []
+    for d in difs:
+        h0, h1 = _hueco(a, d.a0, d.a1)
+        toca.append({k for k, (ri, rf, _, _) in enumerate(regiones) if h0 <= rf and h1 >= ri})
+    # grupos: rango contiguo de diferencias entre la primera y la última que tocan una región
+    rangos = []
+    for k in range(len(regiones)):
+        idx = [n for n, t in enumerate(toca) if k in t]
+        if idx:
+            rangos.append([idx[0], idx[-1], {k}])
+    rangos.sort()
+    fundidos = []
+    for r in rangos:
+        if fundidos and r[0] <= fundidos[-1][1]:
+            fundidos[-1][1] = max(fundidos[-1][1], r[1])
+            fundidos[-1][2] |= r[2]
+        else:
+            fundidos.append(r)
+    def balance(grupo, ks):
+        a0, a1 = min(g.a0 for g in grupo), max(g.a1 for g in grupo)
+        b0, b1 = min(g.b0 for g in grupo), max(g.b1 for g in grupo)
+        ca = Counter(contenido(t.t for t in a.toks[a0:a1]))
+        cb = Counter(contenido(t.t for t in b.toks[b0:b1]))
+        rot = Counter(x for k in ks for x in regiones[k][3])
+        return (a0, a1, b0, b1), ca - cb, cb - ca - rot  # texto de A que la capa no tiene, y viceversa
+
+    # elementos: diferencias sueltas (ks=None) o grupos [diferencias, regiones]
+    elems, n = [], 0
+    for ini, fin, ks in fundidos:
+        elems += [[[d], None] for d in difs[n:ini]]
+        grupo = difs[ini:fin + 1]
+        n = fin + 1
+        if any(g.pag != grupo[0].pag for g in grupo):
+            elems += [[[d], None] for d in grupo]  # no se funden diferencias de páginas distintas
+        else:
+            elems.append([grupo, ks])
+    elems += [[[d], None] for d in difs[n:]]
+
+    # un grupo que no cuadra absorbe hasta 3 diferencias pendientes vecinas de la misma página si con
+    # ellas las bolsas cuadran (la capa intercala el texto del bloque en el párrafo de al lado)
+    k = 0
+    while k < len(elems):
+        grupo, ks = elems[k]
+        if ks is not None and (balance(grupo, ks)[1] or balance(grupo, ks)[2]):
+            for paso in (1, -1):
+                ext, j = list(grupo), k
+                for _ in range(3):
+                    j += paso
+                    if not (0 <= j < len(elems)) or elems[j][1] is not None:
+                        break
+                    d = elems[j][0][0]
+                    if d.auto or d.pag != grupo[0].pag:
+                        break
+                    ext = ext + [d] if paso == 1 else [d] + ext
+                    _, sa_, sc_ = balance(ext, ks)
+                    if not sa_ and not sc_:
+                        lo, hi = sorted((k, j))
+                        elems[lo:hi + 1] = [[ext, ks]]
+                        k = lo
+                        grupo = ext
+                        break
+                if grupo is ext:
+                    break
+        k += 1
+
+    out = []
+    for grupo, ks in elems:
+        if ks is None:
+            out += grupo
+            continue
+        (a0, a1, b0, b1), solo_a, solo_capa = balance(grupo, ks)
+        tipos = {regiones[k][2] for k in ks}
+        d = Dif(0, grupo[0].pag, a0, a1, b0, b1, next(t for t in ("tabla", "figura", "nota-margen") if t in tipos))
+        d.auto, d.detalle = "", ""
+        if not solo_a and not solo_capa:
+            if len(grupo) == 1 and grupo[0].auto:
+                d.auto, d.pista = grupo[0].auto, grupo[0].pista
+            else:
+                d.auto = ("mismas palabras que la capa en otro orden de lectura ("
+                          + " y ".join(sorted(tipos)) + ")")
+        else:
+            def lista(c):
+                return " ".join(sorted(c.elements()))[:200] or "∅"
+            d.detalle = f"{', '.join(sorted(tipos))}: solo en A: {lista(solo_a)} ‖ solo en la capa: {lista(solo_capa)}"
+        out.append(d)
     return out
 
 
@@ -741,7 +1049,8 @@ class Comparacion:
 
 
 def comparar2(cid: str, a_txt: str, b_txt: str | None, pags_capa: list, capa_txt: str | None = None,
-              capa_alt_txt: str | None = None, unir: int = 2, ruta_a=None, ruta_b=None) -> Comparacion:
+              capa_alt_txt: str | None = None, unir: int = 2, ruta_a=None, ruta_b=None,
+              ajustes_l00: bool = True) -> Comparacion:
     """pags_capa: páginas que se cotejan contra la capa de texto; el resto, contra B."""
     todas = paginas_doc(a_txt) or [1]
     pc = set(pags_capa) & set(todas) if pags_capa else set()
@@ -752,14 +1061,14 @@ def comparar2(cid: str, a_txt: str, b_txt: str | None, pags_capa: list, capa_txt
             raise SystemExit(f"{cid}: falta la pasada B (páginas escaneadas {sorted(pb)})")
         c.a = tokenizar2(a_txt, ruta_a, "ab", pb)
         c.b = tokenizar2(b_txt, ruta_b, "ab", pb)
-        c.difs_b = diferencias2(c.a, c.b, "ab", unir)
+        c.difs_b = diferencias2(c.a, c.b, "ab", unir, ajustes_l00=ajustes_l00)
     if pc:
         if capa_txt is None:
             raise SystemExit(f"{cid}: falta la capa de texto (páginas {sorted(pc)})")
         c.ac = tokenizar2(a_txt, ruta_a, "capa-a", pc)
         c.capa = tokenizar2(capa_txt, Path("capa"), "capa", pc)
         alt = tokenizar2(capa_alt_txt, Path("capa-alt"), "capa", pc) if capa_alt_txt else None
-        c.difs_capa = diferencias2(c.ac, c.capa, "capa", unir, alt)
+        c.difs_capa = diferencias2(c.ac, c.capa, "capa", unir, alt, ajustes_l00)
         for d in c.difs_capa:
             d.n += len(c.difs_b)
     return c
