@@ -1,0 +1,6 @@
+# Los PDF originales no se versionan (están en las URL de cada nodo); solo los formularios.
+*.pdf
+!formularios/pdf/*.pdf
+.DS_Store
+__pycache__/
+_trabajo/
