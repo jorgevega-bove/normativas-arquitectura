@@ -13,8 +13,9 @@ print(r.stdout[-2000:], r.stderr[-2000:])
 for i in ids:
     p = R / 'nodos/ddu' / (i.lower() + '.md')
     t = p.read_text(encoding='utf-8')
-    t = re.sub(r"^transcripcion: \{metodo: '[^']*', fecha: '([0-9-]+)'.*\}$",
-               r"transcripcion: {metodo: 'imagen, una pasada Opus + cotejo automático de cifras con OCR', fecha: '\1', revisada: false}",
-               t, count=1, flags=re.M)
+    m = re.search(r"^transcripcion: \{metodo: '[^']*', fecha: '([0-9-]+)'.*?(, alcance: parcial, paginas_transcritas: [^}]*)?\}$", t, flags=re.M)
+    if m:
+        extra = m.group(2) or ""
+        t = t[:m.start()] + f"transcripcion: {{metodo: 'imagen, una pasada Opus + cotejo automático de cifras con OCR', fecha: '{m.group(1)}', revisada: false{extra}}}" + t[m.end():]
     p.write_text(t, encoding='utf-8')
 print(subprocess.run([py, 'herramientas/validar.py'], cwd=R, capture_output=True, text=True).stdout.strip().splitlines()[-1])
