@@ -17,7 +17,8 @@ palabras_clave: []
 relaciones:
   interpreta: [oguc-2.3.3]
   cita: [lguc-4, ddu-107]
-  modifica: [ddu-esp-24-09, ddu-esp-06-10, ddu-esp-07-10]
+  modifica: [ddu-esp-06-10, ddu-esp-07-10]
+  deroga: [ddu-esp-24-09]
 ---
 
 ## Texto literal

@@ -165,15 +165,15 @@ Total de nodos: 2933
 | Relación | Cantidad |
 |---|---:|
 | alternativa | 39 |
-| cita | 3652 |
+| cita | 3653 |
 | cita_externa | 2075 |
-| deroga | 77 |
+| deroga | 120 |
 | discrepa_con | 48 |
 | emitido_por | 15 |
 | fundamento | 1988 |
 | ilustra | 54 |
 | interpreta | 1318 |
-| modifica | 141 |
+| modifica | 92 |
 | requiere | 200 |
 | siguiente | 37 |
 | usa_formulario | 123 |

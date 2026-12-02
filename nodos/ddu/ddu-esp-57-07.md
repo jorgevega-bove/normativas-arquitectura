@@ -17,8 +17,8 @@ palabras_clave: []
 relaciones:
   interpreta: [oguc-6.2.4]
   cita: [lguc-4, oguc-6.2.5]
-  modifica: [ddu-esp-48-07]
   cita_externa: [D.F.L. Nº 2 de 1959]
+  deroga: [ddu-esp-48-07]
 ---
 
 ## Texto literal

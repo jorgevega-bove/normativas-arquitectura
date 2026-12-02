@@ -96,7 +96,7 @@ DISTRIBUCIÓN.
 <!-- generado:inicio -->
 ## Referenciado por
 
-### Modificado por
+### Citado por
 - [[ddu-esp-08-15]] — Circular DDU-Específica N° 08/2015
 
 ### Es fundamento de

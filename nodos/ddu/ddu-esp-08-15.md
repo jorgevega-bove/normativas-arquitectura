@@ -16,8 +16,8 @@ resumen: ''
 palabras_clave: []
 relaciones:
   interpreta: [lguc-126, lguc-131, lguc-130, oguc-5.1.14]
-  cita: [lguc-4, lguc-127, oguc-5.1.16, oguc-5.1.5]
-  modifica: [ddu-esp-04-08, ddu-esp-07-15]
+  cita: [lguc-4, lguc-127, oguc-5.1.16, oguc-5.1.5, ddu-esp-04-08]
+  modifica: [ddu-esp-07-15]
   cita_externa: [Dictamen CGR Nº 3.566 de 2010, Dictamen CGR Nº 35.276 de 1990, 'Ley 20.285, art. 7 letra g']
 ---
 
