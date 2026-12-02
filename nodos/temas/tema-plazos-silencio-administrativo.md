@@ -80,6 +80,11 @@ No abarca qué antecedentes se presentan ni los tipos de permiso (→ [[tema-per
 - [[ddu-esp-19-09]] — Aplicación supletoria de la Ley 19.880 al plazo para pagar los derechos del permiso.
 - [[ddu-299]] — Plazo para entregar permisos de subdivisión, loteo y divisiones afectas tras el pago de derechos.
 - [[ddu-280]] — Silencio positivo en permisos de torres de antenas (Ley 20.599).
+- [[ddu-278]] — Ley 20.703: la DOM observa en un solo acto (art. 1.4.9) y aplica lo mismo en la recepción.
+- [[ddu-429]] — COVID-19: permite prorrogar plazos de las DOM por resolución fundada y suspende plazos de particulares (arts. 1.4.9, 1.4.11, 1.4.17); modificada por la DDU 462.
+- [[ddu-462]] — Modifica las instrucciones COVID de las DDU 429, 436 y 445 sobre prórroga y suspensión de plazos ante las DOM; prevalece esta circular.
+- [[ddu-437]] — COVID-19: el alcalde determina la suspensión o extensión de los plazos de postergación de permisos del art. 117 LGUC (dictamen CGR 3.610/2020).
+- [[ddu-441]] — Complementa la DDU 437: en la emergencia sanitaria la postergación de permisos puede exceder los 3 y 12 meses, con informe favorable de la SEREMI.
 
 ## Trámites relacionados
 

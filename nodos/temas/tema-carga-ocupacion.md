@@ -61,6 +61,7 @@ No abarca el diseño de las vías de evacuación en sí (→ [[tema-escaleras-ra
 
 ## Circulares DDU
 - [[ddu-esp-13-08]] — Carga de ocupación en locales con destino educacional.
+- [[ddu-esp-63-07]] — Capacidad de alumnos de un local escolar: la fijan las superficies mínimas del art. 4.5.6 OGUC; si hay más superficie por alumno se declara la cantidad real.
 
 ## Trámites relacionados
 

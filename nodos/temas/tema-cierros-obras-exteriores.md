@@ -68,6 +68,8 @@ No abarca qué se puede construir en el antejardín (→ [[tema-antejardin]]), e
 - [[ddu-171]] y [[ddu-esp-28-07]] — Art. 2.7.10: instalaciones de publicidad.
 - [[ddu-318]], [[ddu-310]], [[ddu-280]], [[ddu-266]], [[ddu-256]], [[ddu-255]], [[ddu-252]], [[ddu-254]] y [[ddu-274]] — Ley 20.599 de torres soporte de antenas: colocalización, formularios, silencio positivo, catálogo de diseños y régimen transitorio.
 - [[ddu-esp-76-07]] — Art. 2.1.24: antenas y plan regulador.
+- [[ddu-esp-59-07]] — Obras de paisajismo exterior en predio privado no requieren permiso ni recepción, salvo que excedan el art. 5.1.2 OGUC.
+- [[ddu-205]] — Seguridad ciudadana en planes reguladores comunales: normas sobre cierros (altura y transparencia sobre 60%) y otros elementos (arts. 2.1.10, 2.5.1 OGUC).
 
 ## Trámites relacionados
 

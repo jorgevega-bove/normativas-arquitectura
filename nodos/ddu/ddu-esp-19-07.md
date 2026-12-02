@@ -99,3 +99,11 @@ Art. 146 LGUC y 2.2.4 OGUC de las obras de urbanización.
 - (No oficial) Se conservan del original: "Sra. Ministro" (ítem 1 de la distribución), "utilidad Pública", "si se da algunas de las causales" y "recepcionado" (concordancia original).
 - Número de DDU-Específica "19" manuscrito y de circular "0374" y fecha timbrados en el original.
 - El nombre del firmante está parcialmente cubierto por la firma y el timbre; se transcribe como LUIS EDUARDO BRESCIANI LECANNELIER.
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Mencionado en
+- [[tema-permisos-recepcion]] — Qué requiere permiso, tipos de permiso, CIP, anteproyecto, acta de observaciones, derechos, modificación de proyecto (5.1.17, 5.1.18, D.S. 68), caducidad y recepción definitiva. GENERADO, no es texto oficial.
+- [[tramite-recepcion-definitiva]] — Trámite final ante la DOM para que una obra con permiso pueda habitarse o usarse: cuándo pedirla (obra totalmente terminada o parte habilitable), informes del arquitecto, revisor independiente e ITO, legajo de certificados del art. 5.2.6 OGUC, plan de emergencia, plazos del art. 118 LGUC, 1 cuota CORVI, recepciones parciales, variaciones menores y régimen simplificado de obras menores. GENERADO, no es texto oficial.
+<!-- generado:fin -->

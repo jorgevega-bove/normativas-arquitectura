@@ -147,6 +147,14 @@ DDU leídas del PDF: [[ddu-542]], [[ddu-147]]. Antes solo por su materia en el �
 - **Índice MINVU engañoso:** su guía rápida ofrece para "ampliar una casa hasta 100 m²" el permiso 1-1.1 o la DJ 1.1.2.1.1; la DJ solo procede en los casos del subsidio D.S. 10/2015 o de equipamiento con revisor independiente [[oguc-5.1.4]] [[form-1.1.2.1.1]]. Una vivienda común sigue con permiso.
 - La DDU 147 (2005) describe antecedentes de la letra B que no calzan exactamente con el texto vigente del art. 5.1.4; se usó solo para la regla de "ampliación requiere recepción".
 
+## Circulares DDU relacionadas
+
+- [[ddu-165]] — Distribuye los formularios únicos nacionales para trámites ante las DOM (art. 1.4.3 OGUC), que fijan los únicos antecedentes exigibles.
+- [[ddu-esp-59-07]] — Obras de paisajismo exterior en predio privado no requieren permiso ni recepción de la DOM, salvo que excedan el art. 5.1.2 OGUC o sean urbanización.
+- [[ddu-382]] — Las excepciones del art. 5.1.7 OGUC al proyecto de cálculo estructural (menos de 100 m2, obras menores, clases C a F) son alternativas.
+- [[ddu-301]] — El formulario único de estadísticas de edificación puede presentarse en papel o con el certificado de ingreso en línea del INE firmado por el arquitecto.
+- [[ddu-429]] — Criterios COVID-19: prórroga de plazos de la DOM por resolución fundada y suspensión de plazos de particulares (arts. 1.4.9, 1.4.11 y 1.4.17 OGUC).
+
 <!-- generado:inicio -->
 ## Referenciado por
 

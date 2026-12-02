@@ -79,6 +79,13 @@ DDU: [[ddu-368]], [[ddu-esp-08-10]], [[ddu-320]], [[ddu-esp-03-09]], [[ddu-124]]
 - El valor de la "cuota de ahorro CORVI" no está en el grafo (unidad histórica del D.F.L. 2; su equivalencia actual se fija fuera de la LGUC).
 - Ninguna DDU sobre fusión está transcrita; la forma de aplicar el +30 % de constructibilidad (art. 63) depende de circulares no leídas.
 
+## Circulares DDU relacionadas
+
+- [[ddu-465]] — Deja sin efecto la DDU-Esp. 08/2007 sobre anteproyecto en predios por fusionar (art. 3.1.3 OGUC), pues la OGUC incorporó ese criterio.
+- [[ddu-271]] — Art. 67 LGUC (Ley 20.703): las DOM pueden autorizar modificación y rectificación de deslindes si se ajustan al plan regulador y no afectan a terceros.
+- [[ddu-esp-04-15]] — La autorización de la DOM de modificar o rectificar deslindes (art. 67 LGUC) no certifica los deslindes; los municipios no tienen esa facultad.
+- [[ddu-355]] — El plano de levantamiento topográfico (art. 1.4.8 OGUC) no sirve para modificar o rectificar deslindes ni confiere beneficios de conjunto.
+
 <!-- generado:inicio -->
 ## Referenciado por
 

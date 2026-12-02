@@ -94,3 +94,12 @@ DISTRIBUCIÓN.
 22. Mapoteca D.D.U.
 23. Oficina de Partes D.D.U.
 24. Oficina de Partes MINVU
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Mencionado en
+- [[tema-cierros-obras-exteriores]] — Cierros, piscinas, pérgolas, quinchos, elementos en azotea, cuerpos salientes, ochavos, antenas y publicidad: si requieren permiso y qué normas cumplen. GENERADO, no es texto oficial.
+- [[tema-obras-menores-sin-permiso]] — Obras sin permiso (art. 5.1.2), permiso de obra menor (hasta 100 m² acumulados), ampliación de vivienda social y casos de declaración jurada de inicio. GENERADO, no es texto oficial.
+- [[tramite-permiso-obra-menor]] — Cómo ampliar una edificación con recepción definitiva hasta 100 m², modificarla sin tocar la estructura o ampliar una vivienda social con el permiso simplificado del art. 5.1.4 OGUC: antecedentes, plazo de 15 días, derechos, casos que deben ir por declaración jurada y obras del art. 5.1.2 que no necesitan permiso. GENERADO, no es texto oficial.
+<!-- generado:fin -->

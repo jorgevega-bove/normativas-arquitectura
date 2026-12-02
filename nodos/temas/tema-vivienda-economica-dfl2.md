@@ -85,6 +85,7 @@ Transcritas:
 - [[ddu-esp-07-08]] — Inciso 1° del art. 165 LGUC.
 - [[ddu-esp-61-07]] — Beneficios tributarios a terrenos de viviendas económicas.
 - [[ddu-esp-12-09]] y [[ddu-esp-22-10]] — Art. 166 LGUC: ampliaciones de vivienda social, progresiva e infraestructura sanitaria.
+- [[ddu-133]] — Art. 6.3.3 OGUC: conjuntos de viviendas en área rural aplican el art. 3.2.5 y las facultades de SERVIU y SEREMI sobre urbanización y alcantarillado.
 
 ## Trámites relacionados
 

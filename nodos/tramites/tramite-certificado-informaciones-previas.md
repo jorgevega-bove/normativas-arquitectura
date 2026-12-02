@@ -89,6 +89,13 @@ DDU leída del PDF: [[ddu-112]]. Antes solo por su materia en el índice (hoy tr
 - **Derechos:** el art. 130 no nombra el CIP; su cobro por el n° 9 ("etc.") es una práctica recogida en el formulario.
 - La DDU 112 (2002) dice que el anteproyecto congela solo las normas del plan y no las técnicas de la OGUC; la ley vigente dice que mantiene "todas las condiciones urbanísticas del instrumento ... y de las normas de la Ordenanza General ... consideradas en aquél" [[lguc-116]]. Ver [[tramite-anteproyecto-edificacion-obra-nueva]].
 
+## Circulares DDU relacionadas
+
+- [[ddu-277]] — Ley 20.791: el CIP debe dejar constancia de las declaratorias de utilidad pública de circulaciones, plazas y parques que rigen sin caducidad (art. 59 LGUC).
+- [[ddu-481]] — D.S. 57/2018 y leyes 21.078 y 21.074: cambios a la OGUC sobre imagen objetivo, actualización de IPT y contenido del certificado de informaciones previas.
+- [[ddu-424]] — La línea oficial (art. 1.1.2 OGUC) puede ser el deslinde existente o la línea proyectada en ensanches y nuevas vías; relevante para rasantes y antejardín.
+- [[ddu-527]] — Terrenos declarados de utilidad pública, incluidos parques, se rigen por los arts. 59, 59 bis y 121 LGUC y no por el uso de suelo área verde.
+
 <!-- generado:inicio -->
 ## Referenciado por
 

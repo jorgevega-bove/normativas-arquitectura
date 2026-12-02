@@ -56,6 +56,7 @@ No abarca los cierros del frente (→ [[tema-cierros-obras-exteriores]]). La pro
 - [[ddu-esp-97-07]] — Emplazamiento de contenedores en antejardín; arts. 2.5.8 y 5.1.2.
 - [[ddu-esp-51-07]] — Aplicación del art. 2.7.1; cuerpos salientes y plan regulador.
 - [[ddu-447]] — Tramitación de permisos con la Ley 20.958; entre sus descriptores figuran antejardines.
+- [[ddu-424]] — Línea oficial (art. 1.1.2 OGUC): puede ser el deslinde existente o el proyectado en ensanches; relevante para antejardín y franjas afectas.
 
 ## Trámites relacionados
 

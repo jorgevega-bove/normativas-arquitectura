@@ -103,6 +103,14 @@ DDU leídas del PDF: [[ddu-542]], [[ddu-431]]. Antes solo por su materia en el �
 - El formulario 5.8 ("obras preliminares y/o demolición") es anterior al D.S. 10 de 2025; su vigencia no está confirmada por una circular leída.
 - Los nodos de los formularios 5.8, 5.9 y 5.1.2.1.1 (grupo 5) corresponden a otro agente y pueden no existir aún.
 
+## Circulares DDU relacionadas
+
+- [[ddu-165]] — Distribuye los formularios únicos nacionales para trámites ante las DOM (art. 1.4.3 OGUC), que fijan los únicos antecedentes exigibles.
+- [[ddu-222]] — Acceso al expediente de un permiso en trámite por parte de los interesados, y solicitudes de información a la DOM según la Ley 20.285.
+- [[ddu-278]] — Ley 20.703: la DOM revisa solo normas urbanísticas, observa en un solo acto (art. 1.4.9 OGUC) y aplica lo mismo en la recepción.
+- [[ddu-429]] — Criterios COVID-19: prórroga de plazos de la DOM por resolución fundada y suspensión de plazos de particulares (arts. 1.4.9, 1.4.11 y 1.4.17 OGUC).
+- [[ddu-462]] — Modifica las instrucciones COVID sobre prórroga y suspensión de plazos y tramitación electrónica ante las DOM; prevalece sobre la DDU 429.
+
 <!-- generado:inicio -->
 ## Referenciado por
 

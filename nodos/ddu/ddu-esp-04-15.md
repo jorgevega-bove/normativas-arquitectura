@@ -87,3 +87,12 @@ DISTRIBUCIÓN:
 - Número de DDU-Específica "04", de circular "0303" y fecha "26 JUN. 2015" manuscritos/timbrados en el original.
 - El pie de página dice "Página 1 de 3" / "Página 2 de 3", pero solo se dispuso de 2 imágenes; el texto termina con la distribución en la pág. 2.
 - Se conservan literales: "Dres. Directoras de Obras Municipales" (distribución 10) y "XV Y Región Metropolitana".
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Mencionado en
+- [[tema-subdivision-loteo-urbanizacion]] — Entrada para dividir predios y urbanizar: subdivisión, loteo con urbanización, divisiones afectas, copropiedad en predio afecto, urbanizaciones voluntarias (D.S. 5/2025), cesiones obligatorias y voluntarias del art. 70 LGUC, urbanizador, garantías, recepción de urbanización y subdivisión rural. GENERADO.
+- [[tramite-fusion-predial]] — Cómo unir dos o más predios en uno ante la DOM: solicitud con declaración de dominio y plano firmado por propietario y arquitecto; la DOM aprueba sin más trámite (15 días hábiles según art. 118 LGUC); da 30 % más de constructibilidad y, desde 2.500 m², acceso a conjunto armónico (cuyas obras de vía y espacio público se tramitan con permiso de urbanización del art. 3.1.6); incluye la subdivisión y fusión simultánea. GENERADO, no es texto oficial.
+- [[tramite-subdivision-predial]] — Cómo dividir un predio urbano en lotes sin abrir calles: permiso de subdivisión de la DOM (art. 3.1.2 OGUC), lotes con acceso a espacio público y superficie predial mínima, derechos del 2 % del avalúo fiscal, acta de observaciones con 60 días para subsanar; si el predio está afecto a utilidad pública es 'división afecta' (permiso con el legajo del art. 3.1.5) y obliga a urbanizar y ceder la franja afecta hasta 30 %, más cesiones voluntarias con autorización municipal; casos rurales, lotes de 2 ha y vivienda económica. GENERADO, no es texto oficial.
+<!-- generado:fin -->

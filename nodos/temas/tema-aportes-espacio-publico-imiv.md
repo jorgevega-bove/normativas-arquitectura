@@ -73,6 +73,8 @@ No abarca las cesiones gratuitas de los loteos (crecimiento por extensión, art.
 - [[ddu-461]] — D.S. 12 de 2020: EISTU y transición al SEIM.
 - [[ddu-435]] — Accesibilidad en autorizaciones del art. 55 LGUC y art. 2.2.4 bis, hoy 2.2.4 Bis A (Ley 20.958).
 - [[ddu-540]] — Arts. 183 y 184 LGUC: condiciones e incentivos en las normas urbanísticas.
+- [[ddu-413]] — Art. quinto Ley 21.078: válidos los incentivos y condiciones de PRI y PRC anteriores a la Ley 20.958 si se ajustan a los arts. 183 y 184 LGUC.
+- [[ddu-475]] — Modifica la DDU 413: el art. quinto Ley 21.078 solo excluye el inciso tercero del art. 184 LGUC; rige el resto de los arts. 183 y 184.
 
 ## Trámites relacionados
 

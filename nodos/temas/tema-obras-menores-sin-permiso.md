@@ -67,6 +67,8 @@ No abarca los cierros, piscinas, antenas y otros elementos exteriores en detalle
 - [[ddu-342]] — Arts. 124 LGUC y 5.1.2: establecimientos circenses.
 - [[ddu-506]] — Art. 124 LGUC: construcciones provisorias.
 - [[ddu-181]] — Socalzados, entibaciones o tensores: arts. 5.1.3, 5.8.3 y 5.8.11.
+- [[ddu-382]] — Aclara que las tres excepciones del art. 5.1.7 al proyecto de cálculo estructural (menos de 100 m², obras menores, clases C a F bajo 20 personas) son alternativas.
+- [[ddu-esp-59-07]] — Obras de paisajismo exterior en predio privado (plazas, vías internas, luminarias): sin permiso ni recepción salvo que excedan el art. 5.1.2 o sean urbanización.
 
 ## Trámites relacionados
 

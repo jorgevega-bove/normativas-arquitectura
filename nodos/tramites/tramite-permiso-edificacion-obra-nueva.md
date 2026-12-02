@@ -187,6 +187,17 @@ LGUC: [[lguc-116]], [[lguc-116-bis]], [[lguc-116-bis-a]], [[lguc-116-bis-c]], [[
 OGUC: [[oguc-1.2.1]], [[oguc-1.2.2]], [[oguc-1.2.4]], [[oguc-1.2.5]], [[oguc-1.4.1]], [[oguc-1.4.2]], [[oguc-1.4.3]], [[oguc-1.4.4]], [[oguc-1.4.7]], [[oguc-1.4.9]], [[oguc-1.4.10]], [[oguc-1.4.11]], [[oguc-1.4.17]], [[oguc-1.4.20]], [[oguc-1.6.3]] a [[oguc-1.6.7]], [[oguc-5.1.3]], [[oguc-5.1.4]], [[oguc-5.1.6]], [[oguc-5.1.7]], [[oguc-5.1.14]] a [[oguc-5.1.20]], [[oguc-5.1.25]], [[oguc-5.1.26]].
 DDU (solo según el índice, salvo la 542, leída del PDF): [[ddu-446]], [[ddu-542]], [[ddu-543]], [[ddu-511]], [[ddu-513]], [[ddu-525]], [[ddu-284]], [[ddu-350]], [[ddu-367]], [[ddu-esp-04-08]], [[ddu-esp-08-15]].
 
+## Circulares DDU relacionadas
+
+- [[ddu-165]] — Distribuye los formularios únicos nacionales para trámites ante las DOM (art. 1.4.3 OGUC), que fijan los únicos antecedentes exigibles.
+- [[ddu-156]] — Las DOM pueden otorgar permiso de edificación de proyectos sujetos al SEIA sin calificación ambiental previa, pero solo recibir las obras si fue favorable.
+- [[ddu-278]] — Ley 20.703: la DOM revisa solo normas urbanísticas, observa en un solo acto (art. 1.4.9 OGUC); denuncia al revisor independiente que incumpla.
+- [[ddu-esp-56-09]] — El Director de Obras debe verificar el cálculo de superficies, coeficientes y porcentajes antes de otorgar permiso o anteproyecto (art. 116 inc. 5 LGUC).
+- [[ddu-382]] — Las tres excepciones del art. 5.1.7 OGUC al proyecto de cálculo estructural son alternativas y exigen que la obra pueda ejecutarse según el Capítulo respectivo.
+- [[ddu-236]] — Solicitudes de anteproyecto y permiso ingresadas antes de la publicación de la postergación de permisos (art. 117 LGUC) no resultan afectadas.
+- [[ddu-301]] — El formulario único de estadísticas de edificación puede presentarse en papel o con el certificado de ingreso en línea del INE firmado por el arquitecto.
+- [[ddu-429]] — Criterios COVID-19: prórroga de plazos de la DOM por resolución fundada y suspensión de plazos de particulares (arts. 1.4.9, 1.4.11 y 1.4.17 OGUC).
+
 <!-- generado:inicio -->
 ## Referenciado por
 

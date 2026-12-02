@@ -115,6 +115,18 @@ No abarca la superficie predial mínima de cada zona (la fija el plan regulador 
 - [[ddu-esp-08-10]] — Concepto de "propietario" en subdivisión y fusión simultánea (art. 3.1.3).
 - [[ddu-esp-88-07]] — Anteproyecto en predio que requiere fusionarse y subdividirse.
 - [[ddu-esp-02-07]] y [[ddu-esp-62-09]] — Art. 55 LGUC y 2.1.19: construcción en área rural; viviendas hasta 1.000 UF fuera del límite urbano.
+- [[ddu-271]] — Art. 67 LGUC (Ley 20.703): las DOM autorizan modificación y rectificación de deslindes si se ajustan al plan y no afectan a terceros; deja sin efecto la DDU 18.
+- [[ddu-esp-04-15]] — Complementa la DDU 271: la autorización de rectificación de deslindes del DOM (art. 67) no certifica los deslindes.
+- [[ddu-355]] — El plano de levantamiento topográfico (art. 1.4.8) no sirve para modificar o rectificar deslindes ni confiere beneficios de conjunto.
+- [[ddu-esp-09-10]] — La prohibición del art. 136 LGUC de enajenar terrenos no urbanizados rige para la venta de lotes, no para vender todo el predio como un solo paño.
+- [[ddu-107]] — Art. 2.3.2 N°5 letra k): en vías locales sin salida la distancia máxima a la vía continua es 100 m, hasta 200 m con tramo inicial de 15 m.
+- [[ddu-esp-11-10]] — Una vía local (art. 2.3.2 N°5) puede tener más de 11 m entre líneas oficiales, con calzada mínima de 7 m; los ejemplos de la DDU 107 no son precedente.
+- [[ddu-esp-05-11]] — Diseño de pasajes (art. 2.3.3 N°1): ancho 8 a 11 m, largo máximo 100 m con salida y 50 m sin salida, fondo de saco con giro de radio 6 m.
+- [[ddu-279]] — Declaratorias de utilidad pública del art. 59 LGUC y transitorio de la Ley 20.791: alcance de "circulaciones", competencias de cada plan y desafectación.
+- [[ddu-433]] — Corrige el numeral 4.2 de la DDU 279: el transitorio de la Ley 20.791 restablece declaratorias vigentes al 13.02.2004 y 12.02.2009.
+- [[ddu-427]] — Modifica la DDU 279 y la DDU-Esp. 02/2015 según fallos de la Corte Suprema y del TC sobre la excepción del transitorio de la Ley 20.791.
+- [[ddu-esp-05-15]] — Revocadas las declaratorias de utilidad pública (Ley 20.791), la municipalidad fija en 3 meses las normas urbanísticas de los terrenos desafectados.
+- [[ddu-527]] — Terrenos declarados de utilidad pública, incluidos parques (arts. 59, 59 bis y 121 LGUC): rigen por la LGUC y no por el uso área verde del art. 2.1.31.
 
 ## Trámites relacionados
 

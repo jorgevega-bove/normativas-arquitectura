@@ -54,6 +54,7 @@ Transcritas:
 - [[ddu-esp-03-14]] — Profundidad de la edificación continua y porcentajes de adosamiento.
 - [[ddu-esp-07-07]] — Arts. 2.6.2, 4.1.10 y 4.3.2: agrupamiento y acondicionamiento térmico.
 - [[ddu-esp-50-07]] — Art. 2.6.2 para obras exteriores (piscinas, terrazas, pérgolas).
+- [[ddu-424]] — La línea oficial (art. 1.1.2) puede ser el deslinde existente o la proyectada en ensanches y nuevas vías; incide en la línea de edificación continua.
 
 ## Trámites relacionados
 

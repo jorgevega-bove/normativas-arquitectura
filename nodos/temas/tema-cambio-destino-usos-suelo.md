@@ -90,6 +90,18 @@ Transcritas:
 - [[ddu-esp-50-09]] — Ampliación de establecimientos industriales y de bodegaje (arts. 57 LGUC, 2.1.28 y 4.14.2).
 - [[ddu-218]], [[ddu-323]], [[ddu-459]], [[ddu-470]], [[ddu-477]] y [[ddu-522]] — Uso de suelo infraestructura (art. 2.1.29): energía, hidrógeno, telecomunicaciones, baterías.
 - [[ddu-383]], [[ddu-419]], [[ddu-423]] y [[ddu-512]] — Arts. 2.1.30 y 2.1.31: construcciones en espacio público y áreas verdes.
+- [[ddu-327]] — Estación de servicio en faja fiscal del MOP en área urbana: es equipamiento comercio (no infraestructura) y requiere permiso de edificación.
+- [[ddu-335]] — Ley 20.943: equipamientos de salud, educación, seguridad y culto con carga bajo 1.000 personas se admiten siempre en área rural, con informe SEREMI Minvu.
+- [[ddu-363]] — Complejo deportivo con actividades educativas del deporte es equipamiento Deporte (art. 2.1.33), no Educación; no es de los siempre admitidos en área rural.
+- [[ddu-364]] — Plantas de revisión técnica: uso Actividades Productivas (art. 2.1.28 OGUC); deja sin efecto pronunciamientos contrarios (dictamen CGR 16.565/2016).
+- [[ddu-376]] — Supermercado con panadería anexa no requiere calificación industrial del art. 4.14.2 OGUC: es equipamiento comercio.
+- [[ddu-491]] — Infraestructura sin procesos de transformación puede ser calificada por SEREMI de Salud (art. 4.14.2) para asimilarse a actividad productiva (art. 2.1.28).
+- [[ddu-527]] — Terrenos declarados de utilidad pública, incluidos parques (arts. 59, 59 bis y 121 LGUC): no se rigen por el uso área verde del art. 2.1.31 OGUC.
+- [[ddu-529]] — Plantas desalinizadoras de agua de mar: uso infraestructura sanitaria (art. 2.1.29 OGUC), con calificación de SEREMI por su proceso de transformación.
+- [[ddu-esp-28-10]] — Electrodos de puesta a tierra de una subestación eléctrica son redes o trazados de infraestructura energética (art. 2.1.29 OGUC).
+- [[ddu-esp-31-09]] — Terminales de locomoción colectiva (art. 4.13.7 OGUC): zonas de infraestructura o actividades productivas; categorías A1 a B3 también en comercio y servicios.
+- [[ddu-esp-52-09]] — Un autódromo se asimila al uso equipamiento clase deporte (art. 2.1.33 OGUC).
+- [[ddu-esp-55-07]] — Solo centros de privación de libertad de adolescentes con guardia armada externa de Gendarmería se clasifican como equipamiento de seguridad (art. 2.1.33).
 
 ## Trámites relacionados
 

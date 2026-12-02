@@ -124,6 +124,16 @@ DDU leídas del PDF: [[ddu-542]], [[ddu-147]], [[ddu-317]], [[ddu-319]]. Antes s
 - **Plan de emergencia:** la ley no dice quién lo elabora ni su formato; solo su contenido mínimo [[lguc-144]].
 - **Responsabilidad del art. 18:** el nodo no detalla los plazos de prescripción; abrir [[lguc-18]].
 
+## Circulares DDU relacionadas
+
+- [[ddu-156]] — Las DOM solo pueden recibir las obras de proyectos sujetos al SEIA si el proyecto fue calificado favorablemente.
+- [[ddu-184]] — Las DOM deben verificar la clasificación de costos antes de la recepción definitiva y no pueden modificar la tabla de costos unitarios del MINVU.
+- [[ddu-278]] — Ley 20.703: la DOM revisa solo normas urbanísticas, observa en un solo acto y aplica el mismo criterio en la recepción (art. 144 LGUC).
+- [[ddu-esp-19-07]] — El DOM puede paralizar una obra en disconformidad con el permiso, sin perjuicio de recibir parcialmente la parte conforme que pueda habilitarse.
+- [[ddu-esp-63-07]] — La capacidad de alumnos de un local escolar la fijan los mínimos del art. 4.5.6 OGUC; si se declara otra, queda consignada en la recepción definitiva.
+- [[ddu-301]] — El formulario único de estadísticas de edificación puede presentarse en papel o con el certificado de ingreso en línea del INE firmado por el arquitecto.
+- [[ddu-429]] — Criterios COVID-19: prórroga de plazos de la DOM por resolución fundada y suspensión de plazos de particulares (arts. 1.4.9, 1.4.11 y 1.4.17 OGUC).
+
 <!-- generado:inicio -->
 ## Referenciado por
 

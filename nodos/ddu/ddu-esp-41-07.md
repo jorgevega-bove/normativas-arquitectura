@@ -105,4 +105,8 @@ DISTRIBUCIÓN.
 
 ### Citado por
 - [[ddu-esp-79-07]] — Confirma que es procedente emplazar las cesiones de áreas verdes del art. 2.2.5 OGUC en franjas de servidumbre de redes de infraestructura, porque su destino es área verde, vialidad o el uso propio de la red (arts. 2.1.29 y 5.1.9 OGUC); remite a DDU-Esp. 41/2007.
+
+### Mencionado en
+- [[tema-areas-riesgo]] — Entrada para predios en áreas de riesgo (inundación, remoción, falla geológica, volcán) o zonas no edificables: art. 60 LGUC, 2.1.17 OGUC, estudio fundado de riesgo, protección costera. GENERADO.
+- [[tramite-loteo]] — Cómo aprobar ante la DOM la división de un terreno con apertura de calles: anteproyecto opcional (art. 3.1.4), permiso de loteo y urbanización (art. 3.1.5), cesiones obligatorias del art. 70 LGUC y 2.2.5 OGUC más cesiones voluntarias con autorización municipal (D.S. 5/2025), verificación de la DOM con acta de observaciones y 60 días para subsanar, derechos del 2 % del avalúo fiscal, prohibición de vender lotes antes de recibir o garantizar la urbanización; variantes con construcción simultánea y loteo D.F.L. 2. GENERADO, no es texto oficial.
 <!-- generado:fin -->

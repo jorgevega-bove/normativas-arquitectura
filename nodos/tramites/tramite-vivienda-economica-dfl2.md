@@ -94,6 +94,10 @@ OGUC: [[oguc-5.1.11]], [[oguc-6.1.1]] a [[oguc-6.1.11]], [[oguc-6.2.1]], [[oguc-
 - Los beneficios tributarios se aplican por el SII; las normas tributarias complementarias y las leyes que modificaron el art. 1° (límite de dos viviendas) no están cargadas fuera del texto consolidado del D.F.L.
 - No hay DDU transcrita sobre vivienda económica; las del índice son de 2007-2010.
 
+## Circulares DDU relacionadas
+
+- [[ddu-184]] — Las DOM verifican la clasificación y la tabla de costos unitarios del MINVU antes de la recepción definitiva, sin modificarla (arts. 126 y 127 LGUC).
+
 <!-- generado:inicio -->
 ## Referenciado por
 

@@ -68,6 +68,8 @@ Transcritas:
 - [[ddu-esp-47-07]] — Distanciamiento entre balcones y terrazas de edificio colectivo.
 - [[ddu-esp-96-07]] — Interconexión de edificaciones contiguas.
 - [[ddu-esp-25-07]] — Ampliaciones de unidades DFL 2 en condominios (arts. 6.1.5, 6.1.8 y 4.1.15).
+- [[ddu-163]] — Interconexión física de edificaciones colindantes de distintos dueños: sin prohibición, con consentimiento, permiso DOM y resguardos (arts. 2.6.3 y 2.7.2).
+- [[ddu-465]] — Deja sin efecto la DDU-Esp. 05/2009 (distanciamiento con retranqueos, art. 2.6.12) por haberse incorporado el criterio a la OGUC.
 
 ## Trámites relacionados
 

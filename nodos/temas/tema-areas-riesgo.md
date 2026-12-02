@@ -54,6 +54,8 @@ No abarca los riesgos de cada predio, que los define el plan regulador (fuera de
 - [[ddu-523]] — Ley 21.741 (fenómenos urbanos consolidados): regularización y áreas de riesgo.
 - [[ddu-452]] y [[ddu-230]] — Áreas de protección de recursos de valor natural (art. 2.1.18).
 - [[ddu-esp-12-10]] — Densidad bruta en loteos con construcción simultánea en predios afectados por áreas de riesgo (arts. 2.1.17 y 2.2.5).
+- [[ddu-212]] — Deja sin efecto la DDU 106: las fajas de protección de tendidos eléctricos de alta tensión (art. 2.1.17 N°4) se rigen por la norma del organismo competente.
+- [[ddu-esp-41-07]] — Procede ubicar cesiones de áreas verdes y vialidad en franjas de protección de líneas de alta tensión si el plan regulador las declara de utilidad pública.
 
 ## Trámites relacionados
 

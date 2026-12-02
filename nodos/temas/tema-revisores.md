@@ -67,6 +67,7 @@ No abarca los plazos generales de la DOM (→ [[tema-plazos-silencio-administrat
 - [[ddu-esp-05-07]] — Art. 5.1.20: revisores independientes y cambio de profesionales.
 - [[ddu-esp-22-09]] — Art. 1.2.1: acreditación de la calidad de revisor independiente y de revisor de cálculo.
 - [[ddu-457]] — Las solicitudes no pueden ser suscritas por dos o más profesionales en cada ámbito.
+- [[ddu-278]] — Ley 20.703: el DOM revisa solo normas urbanísticas; denuncia a la SEREMI al revisor independiente que incumpla.
 
 ## Trámites relacionados
 

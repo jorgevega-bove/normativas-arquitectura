@@ -111,6 +111,15 @@ DDU: [[ddu-547]] (lectura directa del PDF); antes solo por su materia en el índ
 - El nodo [[form-3.1.1.2]] describe la división afecta con la regla anterior (antecedentes del art. 3.1.6 y perfil del área afecta en el CIP), que el D.S. 5/2025 eliminó [[oguc-2.2.4]] [[oguc-3.1.6]].
 - El grafo no tiene el D.L. 3.516 ni el procedimiento del SAG.
 
+## Circulares DDU relacionadas
+
+- [[ddu-271]] — Art. 67 LGUC (Ley 20.703): las DOM pueden autorizar modificación y rectificación de deslindes si se ajustan al plan regulador y no afectan a terceros.
+- [[ddu-esp-04-15]] — La autorización de modificación o rectificación de deslindes del DOM (art. 67 LGUC) no certifica los deslindes.
+- [[ddu-355]] — El plano de levantamiento topográfico (art. 1.4.8 OGUC) no sirve para modificar o rectificar deslindes ni confiere beneficios de conjunto.
+- [[ddu-esp-09-10]] — La prohibición del art. 136 LGUC de enajenar terrenos no urbanizados rige para la venta de lotes, no para vender todo el predio como un solo paño.
+- [[ddu-424]] — La línea oficial (art. 1.1.2 OGUC) puede ser el deslinde existente o la proyectada en ensanches y nuevas vías mientras no se materialicen.
+- [[ddu-165]] — Distribuye los formularios únicos nacionales para trámites ante las DOM (art. 1.4.3 OGUC), que fijan los únicos antecedentes exigibles.
+
 <!-- generado:inicio -->
 ## Referenciado por
 

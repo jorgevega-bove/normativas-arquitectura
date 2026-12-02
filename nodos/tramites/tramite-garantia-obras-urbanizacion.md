@@ -84,6 +84,10 @@ DDU: [[ddu-504]] y [[ddu-547]] (lectura directa del PDF); antes solo por su mate
 - La LGUC y la OGUC no definen cuándo una edificación "puede habilitarse independientemente"; la DDU 504 deja la ponderación a la DOM con criterios mínimos (p. 4).
 - No hay plazo legal específico para que la DOM se pronuncie sobre la solicitud de garantía.
 
+## Circulares DDU relacionadas
+
+- [[ddu-esp-09-10]] — La prohibición del art. 136 LGUC de enajenar terrenos no urbanizados rige para la venta de lotes, no para vender todo el predio como un solo paño.
+
 <!-- generado:inicio -->
 ## Referenciado por
 

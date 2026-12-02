@@ -72,6 +72,8 @@ Transcritas:
 - [[ddu-esp-12-10]] — Densidad bruta en loteos con construcción simultánea afectos a áreas de riesgo.
 - [[ddu-158]] — Coeficientes de constructibilidad y ocupación en ampliaciones de condominios tipo B (Ley 19.537).
 - [[ddu-361]] — Ley 21.014: superficie edificada y superficie útil en copropiedad.
+- [[ddu-355]] — El plano de levantamiento topográfico (art. 1.4.8) solo sirve para aplicar normas urbanísticas de superficie, deslindes y pendientes; no rectifica deslindes.
+- [[ddu-esp-56-09]] — El DOM debe verificar el cálculo de superficies, coeficientes y porcentajes antes del permiso o anteproyecto (art. 116 inc. 5 LGUC sobre art. 1.2.4 OGUC).
 
 ## Trámites relacionados
 

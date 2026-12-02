@@ -110,6 +110,12 @@ DDU leídas del PDF: [[ddu-531]], [[ddu-319]], [[ddu-147]]. Antes solo por su ma
 - Las DJ de modificación 2.1.2.2.x piden "fotocopia del permiso" aunque la obra no tiene permiso, sino DJ.
 - La resolución que emite la DOM (formularios 2-6.x y 1-4.x) no tiene nodo en el grafo.
 
+## Circulares DDU relacionadas
+
+- [[ddu-278]] — Ley 20.703: la DOM revisa solo normas urbanísticas (art. 116 LGUC), observa en un solo acto (art. 1.4.9 OGUC) y aplica lo mismo en la recepción.
+- [[ddu-076]] — Tras la Ley 19.602 los conjuntos armónicos no requieren al Asesor Urbanista; basta la autorización de la Dirección de Obras Municipales.
+- [[ddu-esp-56-09]] — La DOM debe verificar el cálculo de superficies, coeficientes y porcentajes antes de otorgar el permiso (art. 116 inc. 5 LGUC).
+
 <!-- generado:inicio -->
 ## Referenciado por
 

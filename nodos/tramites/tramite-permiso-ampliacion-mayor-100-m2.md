@@ -78,6 +78,12 @@ DDU leída del PDF: [[ddu-147]]. Antes solo por su materia en el índice (hoy tr
 - No está claro si los antecedentes (cálculo, accesibilidad, ascensores) se exigen solo para la parte ampliada o para todo el edificio; sin circular leída.
 - El índice MINVU no publica DJ de inicio para ampliación mayor a 100 m² (códigos .2 ausentes).
 
+## Circulares DDU relacionadas
+
+- [[ddu-278]] — Ley 20.703: la DOM revisa solo normas urbanísticas (art. 116 LGUC) y observa en un solo acto (art. 1.4.9 OGUC); igual criterio en la recepción.
+- [[ddu-382]] — Las excepciones del art. 5.1.7 inc. final OGUC al proyecto de cálculo estructural (menos de 100 m2, obras menores, clases C a F) son alternativas.
+- [[ddu-163]] — Se pueden interconectar edificaciones colindantes de distintos dueños con consentimiento de propietarios, permiso de la DOM y resguardos estructurales.
+
 <!-- generado:inicio -->
 ## Referenciado por
 

@@ -61,6 +61,7 @@ Transcritas:
 - [[ddu-esp-71-07]] — Retranqueos en el cálculo del volumen teórico.
 - [[ddu-esp-80-07]] — Aplicación conjunta de los arts. 2.6.11 y 2.6.3.
 - [[ddu-esp-16-08]] — Sombra proyectada en predio irregular en zona sin límite de altura; su punto 4 fue modificado por la DDU 498.
+- [[ddu-424]] — La línea oficial (art. 1.1.2) puede ser el deslinde existente o la línea proyectada en ensanches y nuevas vías; relevante para rasantes y antejardín.
 
 ## Trámites relacionados
 

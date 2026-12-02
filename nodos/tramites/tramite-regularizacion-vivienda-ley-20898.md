@@ -142,6 +142,11 @@ DDU (no transcritas): [[ddu-521]] (lectura directa del PDF, 22 p.), [[ddu-542]] 
 - La DDU 521 no está transcrita; tampoco la DDU 447 (Ley 20.958) que define el cálculo del aporte para la modalidad 2.
 - El grafo no contiene la Ley 21.725 como norma propia; sus cambios solo se ven incorporados en el texto consolidado de la Ley 20.898.
 
+## Circulares DDU relacionadas
+
+- [[ddu-182]] — Construcciones sin permiso: se regularizan con las normas vigentes a la solicitud y el art. 20 LGUC, sin omitir documentos (art. 116 LGUC).
+- [[ddu-301]] — El formulario único de estadísticas de edificación puede presentarse en papel o con el certificado de ingreso en línea del INE firmado por el arquitecto.
+
 <!-- generado:inicio -->
 ## Referenciado por
 

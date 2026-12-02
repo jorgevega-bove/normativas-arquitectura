@@ -109,6 +109,11 @@ DDU leídas del PDF: [[ddu-542]], [[ddu-431]]. Antes solo por su materia en el �
 - El texto no define "intervención aisladamente considerada" ni cómo se tratan las partes existentes que no cumplen la norma vigente.
 - Los formularios 2-3.3 a 2-3.5 son de 2019/2020; no reflejan la obligación de DJ del D.S. 10 de 2025 (verificar en los nodos de formulario).
 
+## Circulares DDU relacionadas
+
+- [[ddu-278]] — Ley 20.703: la DOM revisa solo normas urbanísticas (art. 116 LGUC) y observa en un solo acto (art. 1.4.9 OGUC); igual criterio en la recepción.
+- [[ddu-382]] — Las excepciones del art. 5.1.7 inc. final OGUC al proyecto de cálculo estructural (menos de 100 m2, obras menores, clases C a F) son alternativas.
+
 <!-- generado:inicio -->
 ## Referenciado por
 

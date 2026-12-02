@@ -97,6 +97,11 @@ DDU 521 (lectura directa del PDF) [[ddu-521]].
 - El grafo no contiene el procedimiento de la SEREMI de Salud para el certificado de actividad inofensiva (plazos, requisitos), ni la Ley 19.925.
 - La tabla de estabilidad del art. 5° dice "estructura de madera" y la DDU 521 la reproduce como "manera" (errata de la circular, p. 19).
 
+## Circulares DDU relacionadas
+
+- [[ddu-182]] — Construcciones sin permiso: se regularizan con las normas vigentes a la solicitud y el art. 20 LGUC, sin omitir documentos (art. 116 LGUC).
+- [[ddu-301]] — El formulario único de estadísticas de edificación puede presentarse en papel o con el certificado de ingreso en línea del INE firmado por el arquitecto.
+
 <!-- generado:inicio -->
 ## Referenciado por
 

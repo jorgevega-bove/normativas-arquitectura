@@ -64,6 +64,7 @@ No abarca las ampliaciones de vivienda social como obra menor (→ [[tema-obras-
 - [[ddu-esp-12-09]] — Art. 166 LGUC y 5.1.4 N° 2 letras A y B: habitabilidad en ampliaciones y regularizaciones anteriores a 1959.
 - [[ddu-esp-61-09]] — Art. 166 LGUC y 5.1.4 N° 2 letra B: regularización de construcciones anteriores al 31-07-1959.
 - [[ddu-509]] — Saneamiento y regularización de loteos (Ley 20.234 y modificaciones).
+- [[ddu-182]] — Construcciones sin permiso (art. 116 LGUC, vigencia del art. 133): se regularizan con normas vigentes a la solicitud; el punto 3 quedó sin efecto por DDU 295.
 
 ## Trámites relacionados
 

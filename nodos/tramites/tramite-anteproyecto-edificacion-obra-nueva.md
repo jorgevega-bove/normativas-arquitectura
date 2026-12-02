@@ -99,6 +99,16 @@ DDU leídas del PDF: [[ddu-166]], [[ddu-112]]. Antes solo por su materia en el �
 - **Normas que se congelan:** DDU 112 vs texto legal vigente (ver Casos especiales).
 - **Rebaja por revisor independiente:** según su lectura, los formularios 2-1.x no aplican la rebaja del 30 % en la consignación.
 
+## Circulares DDU relacionadas
+
+- [[ddu-236]] — Solicitudes de anteproyecto y permiso ingresadas antes de publicarse la postergación de permisos (art. 117 LGUC) no resultan afectadas y deben tramitarse.
+- [[ddu-465]] — Deja sin efecto la DDU-Esp. 08/2007 sobre anteproyecto en predios por fusionar (art. 3.1.3 OGUC), criterio ya incorporado a la OGUC.
+- [[ddu-278]] — Ley 20.703: la DOM revisa solo normas urbanísticas (art. 116 LGUC) y formula sus observaciones en un solo acto (art. 1.4.9 OGUC).
+- [[ddu-esp-56-09]] — La DOM debe verificar el cálculo de superficies, coeficientes y porcentajes antes de otorgar permiso o anteproyecto (art. 116 inc. 5 LGUC).
+- [[ddu-156]] — Las DOM pueden otorgar permisos de proyectos sujetos al SEIA sin calificación ambiental previa, pero solo recibir las obras si fue favorable.
+- [[ddu-239]] — Proyectos con concesión minera en terreno rural deben cumplir igualmente el art. 55 LGUC, incluido el informe favorable de la SEREMI Minvu.
+- [[ddu-355]] — El plano de levantamiento topográfico (art. 1.4.8 OGUC) solo sirve para aplicar normas urbanísticas al predio; no modifica ni rectifica deslindes.
+
 <!-- generado:inicio -->
 ## Referenciado por
 

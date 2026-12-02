@@ -122,6 +122,17 @@ DDU: [[ddu-547]] y [[ddu-504]] (lectura directa del PDF); antes solo por su mate
 - No está cargada la Ley 20.234 (saneamiento de loteos irregulares).
 - El grafo no tiene las normas técnicas de los servicios (SISS, SEC, SERVIU) que aprueban los proyectos de especialidad.
 
+## Circulares DDU relacionadas
+
+- [[ddu-107]] — Art. 2.3.2 N°5 letra k) OGUC: en vías locales sin salida la distancia máxima a la vía continua es 100 m, hasta 200 m con tramo inicial de 15 m.
+- [[ddu-esp-05-11]] — Esquemas del diseño de pasajes (art. 2.3.3 N°1 OGUC): ancho 8 a 11 m, largo máximo 100 m con salida y 50 m sin salida, fondo de saco con giro.
+- [[ddu-esp-11-10]] — Una vía local (art. 2.3.2 N°5 OGUC) puede tener más de 11 m entre líneas oficiales, con calzada de al menos 7 m.
+- [[ddu-esp-09-10]] — El art. 136 LGUC prohíbe enajenar lotes no urbanizados, no vender todo el predio como un paño; la venta a una comunidad se presume con fin de subdividir.
+- [[ddu-esp-41-07]] — Pueden ubicarse cesiones de áreas verdes y vialidad en franjas de protección de líneas de alta tensión si el plan las declara de utilidad pública.
+- [[ddu-212]] — Las fajas de protección de torres y tendidos de alta tensión (arts. 2.1.17 N°4 y 5.1.9 OGUC) se rigen por la norma del organismo competente.
+- [[ddu-424]] — La línea oficial (art. 1.1.2 OGUC) puede ser el deslinde existente o la línea proyectada en ensanches y nuevas vías aún no materializadas.
+- [[ddu-076]] — Tras la Ley 19.602 los conjuntos armónicos no requieren al Asesor Urbanista; basta la autorización de la Dirección de Obras Municipales.
+
 <!-- generado:inicio -->
 ## Referenciado por
 

@@ -127,6 +127,14 @@ DDU: [[ddu-547]] (lectura directa del PDF, solo para los formularios); antes sol
 - El art. 3.1.8 letra c) remite al "numeral 2 del inciso tercero del artículo 2.2.4. Bis" [[oguc-3.1.8]]; el inciso tercero del 2.2.4 Bis es el que enumera los casos, así que se entiende referido a las urbanizaciones al interior de un predio (práctica, sin norma).
 - Los formularios 3.1.1.4, 3.1.1.5 y los de recepción de urbanizaciones voluntarias no tienen nodo.
 
+## Circulares DDU relacionadas
+
+- [[ddu-esp-05-11]] — Esquemas de diseño de pasajes (art. 2.3.3 N°1 OGUC): ancho 8 a 11 m, largo máximo 100 m con salida y 50 m sin salida, y fondo de saco con giro.
+- [[ddu-107]] — Art. 2.3.2 N°5 k) OGUC: en vías locales sin salida la distancia máxima a la vía continua es 100 m, hasta 200 m con tramo inicial de 15 m.
+- [[ddu-esp-11-10]] — Una vía local (art. 2.3.2 N°5 OGUC) puede superar 11 m entre líneas oficiales, siendo 11 m el mínimo, con calzada de al menos 7 m.
+- [[ddu-156]] — Las DOM pueden otorgar permisos de urbanización de proyectos sujetos al SEIA sin calificación previa, pero solo recibir las obras si fue favorable.
+- [[ddu-165]] — Distribuye los formularios únicos nacionales para trámites ante las DOM (art. 1.4.3 OGUC), que fijan los únicos antecedentes exigibles.
+
 <!-- generado:inicio -->
 ## Referenciado por
 

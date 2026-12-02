@@ -71,6 +71,8 @@ Transcritas:
 - [[ddu-esp-03-09]] — Aplicación del art. 63 LGUC.
 - [[ddu-esp-88-07]] y [[ddu-esp-08-10]] — Anteproyecto en predio que requiere fusión y subdivisión; concepto de propietario.
 - [[ddu-esp-07-09]] — Requisitos de la "condición de uso" del art. 2.6.4.
+- [[ddu-076]] — Dictamen CGR: tras la Ley 19.602 el art. 10 LGUC quedó tácitamente derogado; el Asesor Urbanista no autoriza conjuntos armónicos, basta la DOM.
+- [[ddu-465]] — Deja sin efecto DDU-esp. 08/2007 (anteproyecto en predios por fusionar, art. 3.1.3 OGUC) y 05/2009, por modificaciones posteriores de la OGUC.
 
 ## Trámites relacionados
 

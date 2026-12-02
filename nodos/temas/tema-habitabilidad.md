@@ -59,6 +59,8 @@ No abarca accesibilidad (→ [[tema-accesibilidad-universal]]), acondicionamient
 - [[ddu-esp-12-09]] — Art. 166 LGUC y 5.1.4 N° 2: habitabilidad en ampliaciones y regularizaciones anteriores a 1959.
 - [[ddu-esp-31-08]] — Art. 116 LGUC y arts. 4.1.8 y 4.1.9 en relación con la Resolución 7328/1976 de Salud.
 - [[ddu-esp-13-08]] — Carga de ocupación en locales educacionales.
+- [[ddu-334]] — Locales escolares: la OGUC no regula el efecto de aleros o pasillos abiertos en la iluminación (art. 4.5.5); superficie de patio en terraza (art. 4.5.7).
+- [[ddu-esp-63-07]] — Capacidad de alumnos de un local escolar según superficies y volúmenes mínimos del art. 4.5.6; si hay más superficie, se declara la cantidad real.
 
 ## Trámites relacionados
 

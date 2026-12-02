@@ -117,6 +117,18 @@ No abarca los plazos de la DOM, el silencio ni los reclamos (→ [[tema-plazos-s
 - [[ddu-esp-72-07]] — Art. 5.2.6 N° 7: ensayes de hormigón.
 - [[ddu-444]] y [[ddu-471]] — Postergación de permisos del art. 117 LGUC.
 - [[ddu-057]] — Dos o más permisos de edificación en un mismo predio.
+- [[ddu-165]] — Formularios únicos nacionales para trámites ante las DOM (art. 1.4.3), en cinco grupos; fijan los únicos antecedentes exigibles.
+- [[ddu-184]] — Las DOM no pueden modificar la tabla de costos unitarios ni exigir el cuestionario de atributos; verifican la clasificación antes de la recepción definitiva.
+- [[ddu-278]] — Ley 20.703: la DOM revisa solo normas urbanísticas, observa en un solo acto (art. 1.4.9) y aplica lo mismo en la recepción; denuncia al revisor que incumpla.
+- [[ddu-esp-56-09]] — El DOM debe verificar el cálculo de superficies, coeficientes y porcentajes antes de otorgar permiso o anteproyecto (art. 116 inc. 5 LGUC).
+- [[ddu-156]] — Las DOM pueden otorgar permisos de proyectos sujetos al SEIA sin calificación ambiental previa, pero solo reciben la obra si fue calificada favorablemente; deroga la DDU 42.
+- [[ddu-226]] — Centros cerrados de privación de libertad (Ley 20.084): obras penitenciarias del art. 116 inc. 4 LGUC, sin permiso ni recepción de la DOM.
+- [[ddu-524]] — Caletas pesqueras artesanales: infraestructura de transporte ejecutada por el Estado, sin permiso de edificación (art. 116 inc. 4 LGUC).
+- [[ddu-esp-09-08]] — Obras de infraestructura del Estado en franjas fiscales de vialidad, incluso por concesión, no requieren permiso ni recepción del DOM.
+- [[ddu-327]] — Estación de servicio automotor en faja fiscal del MOP en área urbana: requiere permiso de edificación (equipamiento comercio, no obra del Estado).
+- [[ddu-esp-19-07]] — El DOM puede paralizar total o parcialmente una obra en disconformidad con el permiso (art. 146 LGUC, 5.1.21), sin perjuicio de recepción parcial.
+- [[ddu-222]] — Dictamen CGR: los interesados en un permiso en trámite pueden acceder a su expediente; solicitudes de información conforme a la Ley 20.285.
+- [[ddu-507]] — Art. 1.4.22 OGUC: las municipalidades deben cargar la información de permisos al Portal de Seguimiento de Trámites del MINVU; la omisión es infracción.
 
 ## Trámites relacionados
 

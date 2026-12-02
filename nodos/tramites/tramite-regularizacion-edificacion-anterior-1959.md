@@ -106,6 +106,12 @@ DDU: [[ddu-esp-61-09]] (lectura directa del PDF, escaneado), [[ddu-542]] (p. 4),
 - Los formularios [[form-1-1.4]] y [[form-1-6.4]] (grupo 1) no tienen nodo todavía. El índice de formularios advierte que el sitio MINVU enlaza el mismo archivo para 1-1.4 y 1-1.5.
 - La Ley 20.234, la Ley 21.741 y las leyes de regularización de Bomberos y establecimientos educacionales no están cargadas en el grafo.
 
+## Circulares DDU relacionadas
+
+- [[ddu-182]] — Construcciones sin permiso: se regularizan con las normas vigentes a la solicitud y el art. 20 LGUC, sin omitir documentos (art. 116 LGUC).
+- [[ddu-184]] — Las DOM no pueden modificar la tabla de costos unitarios del MINVU ni exigir el cuestionario de atributos; verifican la clasificación antes de la recepción.
+- [[ddu-301]] — El formulario único de estadísticas de edificación puede presentarse en papel o con el certificado de ingreso en línea del INE firmado por el arquitecto.
+
 <!-- generado:inicio -->
 ## Referenciado por
 

@@ -91,6 +91,12 @@ DDU: [[ddu-547]] (lectura directa: recepción tras D.S. 5/2025, p. 17-18); antes
 - No hay en el grafo norma que fije derecho municipal específico para la recepción de urbanización.
 - El nodo [[form-3.1.3.1]] es el formulario de loteo; los de división afecta, copropiedad afecta y urbanización voluntaria no tienen nodo.
 
+## Circulares DDU relacionadas
+
+- [[ddu-156]] — Las DOM solo pueden recibir las obras de urbanización de proyectos sujetos al SEIA si el proyecto fue calificado favorablemente.
+- [[ddu-278]] — Ley 20.703: la DOM observa en un solo acto y aplica el mismo criterio en la recepción (art. 144 LGUC); denuncia al revisor independiente que incumpla.
+- [[ddu-429]] — Criterios COVID-19: prórroga de plazos de la DOM por resolución fundada y suspensión de plazos de particulares (arts. 1.4.9, 1.4.11 y 1.4.17 OGUC).
+
 <!-- generado:inicio -->
 ## Referenciado por
 
