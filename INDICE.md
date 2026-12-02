@@ -180,4 +180,4 @@ Total de nodos: 2933
 
 ### Enlaces rotos
 
-272 referencias a 177 ids inexistentes (el grafo aún se está construyendo; detalle con `python3 herramientas/validar.py`).
+269 referencias a 174 ids inexistentes (el grafo aún se está construyendo; detalle con `python3 herramientas/validar.py`).
