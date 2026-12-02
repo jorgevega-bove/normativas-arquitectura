@@ -18,7 +18,7 @@ relaciones:
 
 ## Qué es
 
-La solicitud del permiso de obra menor de ampliación de vivienda social del art. 5.1.4 N° 2 letra A [[oguc-5.1.4]], que es el procedimiento simplificado del art. 166 LGUC [[lguc-166]] y del art. 6.1.11 OGUC [[oguc-6.1.11]]. Contiene en un solo documento la solicitud firmada y la declaración simple de dominio, como exige el N° 1 de esa letra A [[oguc-5.1.4]]. Formularios del grupo 1 fueron distribuidos por la DDU 458 y reemplazados en parte por la DDU 520 (materia según índice) [[ddu-458]] [[ddu-520]]; los metadatos de este PDF son de marzo de 2025.
+La solicitud del permiso de obra menor de ampliación de vivienda social del art. 5.1.4 N° 2 letra A [[oguc-5.1.4]], que es el procedimiento simplificado del art. 166 LGUC [[lguc-166]] y del art. 6.1.11 OGUC [[oguc-6.1.11]]. Contiene en un solo documento la solicitud firmada y la declaración simple de dominio, como exige el N° 1 de esa letra A [[oguc-5.1.4]]. Formularios del grupo 1 fueron distribuidos por la DDU 458 y reemplazados en parte por la DDU 520 [[ddu-458]] [[ddu-520]]; los metadatos de este PDF son de marzo de 2025.
 
 ## Cuándo se usa
 

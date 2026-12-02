@@ -18,7 +18,7 @@ relaciones:
 
 ## Qué es
 
-Solicitud oficial del permiso de edificación para ampliar más de 100 m² una edificación con recepción definitiva [[def-oguc-ampliacion]]; las ampliaciones de hasta 100 m² son obra menor [[def-oguc-obra-menor]]. Corresponde al antecedente n.º 1 del art. 5.1.6 [[oguc-5.1.6]] y es un formulario único nacional [[oguc-1.4.3]]; grupo 2 reemplazado por la DDU 446 (materia según índice) [[ddu-446]]. El PDF no trae fecha impresa; metadatos: creado 01-09-2020, modificado 15-05-2021 (lectura del PDF).
+Solicitud oficial del permiso de edificación para ampliar más de 100 m² una edificación con recepción definitiva [[def-oguc-ampliacion]]; las ampliaciones de hasta 100 m² son obra menor [[def-oguc-obra-menor]]. Corresponde al antecedente n.º 1 del art. 5.1.6 [[oguc-5.1.6]] y es un formulario único nacional [[oguc-1.4.3]]; grupo 2 reemplazado por la DDU 446 [[ddu-446]]. El PDF no trae fecha impresa; metadatos: creado 01-09-2020, modificado 15-05-2021 (lectura del PDF).
 
 ## Cuándo se usa
 

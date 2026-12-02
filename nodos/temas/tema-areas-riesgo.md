@@ -47,15 +47,13 @@ No abarca los riesgos de cada predio, que los define el plan regulador (fuera de
 [[def-oguc-estudio-de-riesgos]] · [[def-oguc-zona-de-proteccion-costera]] · [[def-oguc-linea-de-la-playa]] · [[def-oguc-playa-de-mar]] · [[def-oguc-terreno-de-playa]] · [[def-oguc-profesional-especialista]] · [[def-oguc-normas-urbanisticas]]
 
 ## Circulares DDU
-
-No transcritas (materia según índice):
-- [[ddu-552]] — Profesiones idóneas de los especialistas que firman el estudio fundado de riesgo para proyectos en áreas de riesgo por falla geológica (materia según índice).
-- [[ddu-482]] — Art. 60 LGUC y 2.1.17 OGUC: zonas no edificables y áreas de protección; habilitación normativa de terrenos (materia según índice).
-- [[ddu-537]] y [[ddu-510]] — Estudios de riesgo de los IPT (Ley 21.364, Decreto 86/2023; guía metodológica) (materia según índice).
-- [[ddu-269]] — Áreas de riesgo por amenaza de incendio en los IPT (materia según índice).
-- [[ddu-523]] — Ley 21.741 (fenómenos urbanos consolidados): regularización y áreas de riesgo (materia según índice).
-- [[ddu-452]] y [[ddu-230]] — Áreas de protección de recursos de valor natural (art. 2.1.18) (materia según índice).
-- [[ddu-esp-12-10]] — Densidad bruta en loteos con construcción simultánea en predios afectados por áreas de riesgo (arts. 2.1.17 y 2.2.5) (materia según índice).
+- [[ddu-552]] — Profesiones idóneas de los especialistas que firman el estudio fundado de riesgo para proyectos en áreas de riesgo por falla geológica.
+- [[ddu-482]] — Art. 60 LGUC y 2.1.17 OGUC: zonas no edificables y áreas de protección; habilitación normativa de terrenos.
+- [[ddu-537]] y [[ddu-510]] — Estudios de riesgo de los IPT (Ley 21.364, Decreto 86/2023; guía metodológica).
+- [[ddu-269]] — Áreas de riesgo por amenaza de incendio en los IPT.
+- [[ddu-523]] — Ley 21.741 (fenómenos urbanos consolidados): regularización y áreas de riesgo.
+- [[ddu-452]] y [[ddu-230]] — Áreas de protección de recursos de valor natural (art. 2.1.18).
+- [[ddu-esp-12-10]] — Densidad bruta en loteos con construcción simultánea en predios afectados por áreas de riesgo (arts. 2.1.17 y 2.2.5).
 
 ## Trámites relacionados
 

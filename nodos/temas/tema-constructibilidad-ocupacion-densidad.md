@@ -56,24 +56,22 @@ No abarca el detalle del conjunto armónico ni de la fusión (→ [[tema-conjunt
 Transcritas:
 - [[ddu-esp-03-08]] — El +30% de constructibilidad por fusión (art. 63 LGUC) no aumenta la densidad máxima del plan.
 - [[ddu-091]] — En viviendas económicas, la superficie edificada para el límite no habitacional (art. 165 LGUC) se calcula sobre terreno, sin subterráneos del art. 6.1.7.
-
-No transcritas (materia según índice):
-- [[ddu-348]] — Arts. 1.4.8, 2.1.21 y 2.1.22 para la densidad máxima (materia según índice).
-- [[ddu-320]] — Aumento de constructibilidad por fusión (art. 63 LGUC) (materia según índice).
-- [[ddu-286]] — Inciso 2° del art. 5.1.12: "destino residencial" para superficie útil en subterráneos, incluye hospedaje (materia según índice).
-- [[ddu-110]] — Arts. 5.1.11 y 6.1.5: cálculo de superficie edificada (materia según índice).
-- [[ddu-esp-01-14]] — Art. 5.1.11: superficie edificada en terrazas o balcones; complementa DDU 110 (materia según índice).
-- [[ddu-esp-30-09]] — Art. 5.1.11: superficies abiertas con cubierta en volado por dos o más lados (materia según índice).
-- [[ddu-esp-75-07]] — Art. 5.1.11: cálculo de superficie de escaleras (materia según índice).
-- [[ddu-375]] — Cierre de balcones y terrazas en edificios en copropiedad; art. 5.1.11 (materia según índice).
-- [[ddu-esp-49-07]] — Coeficiente de ocupación de suelo en edificaciones en pendiente (materia según índice).
-- [[ddu-esp-03-11]], [[ddu-esp-04-11]] y [[ddu-esp-03-15]] — Art. 2.1.21: predios en dos o más zonas, densidades máximas (materia según índice).
-- [[ddu-esp-23-08]] — Art. 2.1.21: usos admitidos en terrenos con dos o más zonas (materia según índice).
-- [[ddu-esp-39-09]] — Art. 2.1.22 modificado por D.S. 10/2009: densidad en IPT que no la fijaron así (materia según índice).
-- [[ddu-esp-13-09]] — Densidad bruta en calles o pasajes en fondo de saco (materia según índice).
-- [[ddu-esp-12-10]] — Densidad bruta en loteos con construcción simultánea afectos a áreas de riesgo (materia según índice).
-- [[ddu-158]] — Coeficientes de constructibilidad y ocupación en ampliaciones de condominios tipo B (Ley 19.537) (materia según índice).
-- [[ddu-361]] — Ley 21.014: superficie edificada y superficie útil en copropiedad (materia según índice).
+- [[ddu-348]] — Arts. 1.4.8, 2.1.21 y 2.1.22 para la densidad máxima.
+- [[ddu-320]] — Aumento de constructibilidad por fusión (art. 63 LGUC).
+- [[ddu-286]] — Inciso 2° del art. 5.1.12: "destino residencial" para superficie útil en subterráneos, incluye hospedaje.
+- [[ddu-110]] — Arts. 5.1.11 y 6.1.5: cálculo de superficie edificada.
+- [[ddu-esp-01-14]] — Art. 5.1.11: superficie edificada en terrazas o balcones; complementa DDU 110.
+- [[ddu-esp-30-09]] — Art. 5.1.11: superficies abiertas con cubierta en volado por dos o más lados.
+- [[ddu-esp-75-07]] — Art. 5.1.11: cálculo de superficie de escaleras.
+- [[ddu-375]] — Cierre de balcones y terrazas en edificios en copropiedad; art. 5.1.11.
+- [[ddu-esp-49-07]] — Coeficiente de ocupación de suelo en edificaciones en pendiente.
+- [[ddu-esp-03-11]], [[ddu-esp-04-11]] y [[ddu-esp-03-15]] — Art. 2.1.21: predios en dos o más zonas, densidades máximas.
+- [[ddu-esp-23-08]] — Art. 2.1.21: usos admitidos en terrenos con dos o más zonas.
+- [[ddu-esp-39-09]] — Art. 2.1.22 modificado por D.S. 10/2009: densidad en IPT que no la fijaron así.
+- [[ddu-esp-13-09]] — Densidad bruta en calles o pasajes en fondo de saco.
+- [[ddu-esp-12-10]] — Densidad bruta en loteos con construcción simultánea afectos a áreas de riesgo.
+- [[ddu-158]] — Coeficientes de constructibilidad y ocupación en ampliaciones de condominios tipo B (Ley 19.537).
+- [[ddu-361]] — Ley 21.014: superficie edificada y superficie útil en copropiedad.
 
 ## Trámites relacionados
 

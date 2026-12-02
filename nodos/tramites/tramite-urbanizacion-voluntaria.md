@@ -73,7 +73,7 @@ Además, en el caso del espacio público, la **garantía** del monto total de la
 
 ## Formularios
 
-- Según la DDU 547, la solicitud de permiso usa los formularios 3.1.1.4 y 3.1.1.5 (sin nodo) (lectura directa de PDF: DDU 547, p. 10-13) [[ddu-547]]; los formularios del grupo 3 actualizados por el D.S. 5/2025 se distribuyeron con la DDU 548 (materia según índice) [[ddu-548]].
+- Según la DDU 547, la solicitud de permiso usa los formularios 3.1.1.4 y 3.1.1.5 (sin nodo) (lectura directa de PDF: DDU 547, p. 10-13) [[ddu-547]]; los formularios del grupo 3 actualizados por el D.S. 5/2025 se distribuyeron con la DDU 548 [[ddu-548]].
 - [[form-15-1]] Informe del revisor independiente, si lo hay.
 - La recepción usa un formulario del grupo 3.1.3 (sin nodo) → [[tramite-recepcion-obras-urbanizacion]].
 
@@ -112,13 +112,13 @@ Reclamo ante la SEREMI de Vivienda y Urbanismo contra la resolución de la DOM [
 - **Sin urbanización garantizada:** no procede el certificado de urbanización garantizada del art. 136 LGUC para estas obras [[oguc-3.3.1]] [[lguc-136]]; la garantía del espacio público es solo de buena ejecución, no habilita ventas ni recepciones anticipadas.
 - **Conjunto armónico:** las obras de ensanche de calzada en el terreno propio y de mejoramiento del espacio público exigidas por el art. 2.6.4 se tramitan conforme al art. 3.1.6 y deben ejecutarse y recibirse antes o junto con la edificación [[oguc-2.6.4]] → [[tema-conjunto-armonico-fusion]].
 - **Predio afecto que se fragmenta:** deja de ser urbanización voluntaria y se tramita como división afecta [[oguc-2.2.4-bis]] [[oguc-2.2.4]].
-- **Tratamiento del espacio público** en loteos, divisiones afectas y urbanizaciones voluntarias: circular (materia según índice) [[ddu-528]].
+- **Tratamiento del espacio público** en loteos, divisiones afectas y urbanizaciones voluntarias: circular [[ddu-528]].
 
 ## Fundamento
 
 LGUC: [[lguc-12]], [[lguc-65]], [[lguc-68]], [[lguc-69]], [[lguc-70]], [[lguc-116]], [[lguc-118]], [[lguc-130]], [[lguc-134]], [[lguc-136]].
 OGUC: [[def-oguc-urbanizacion-voluntaria]], [[def-oguc-urbanizar]], [[oguc-1.2.2]], [[oguc-2.2.1]], [[oguc-2.2.4]], [[oguc-2.2.4-bis]], [[oguc-2.2.4-bis-a]], [[oguc-2.2.5-bis]], [[oguc-2.2.9]], [[oguc-2.3.2]], [[oguc-2.6.4]], [[oguc-3.1.1]], [[oguc-3.1.6]], [[oguc-3.1.8]], [[oguc-3.2.5]], [[oguc-3.2.11]], [[oguc-3.3.1]], [[oguc-3.4.1]], [[oguc-3.4.3]], [[oguc-anexo-ds-5-2026]].
-DDU: [[ddu-547]] (lectura directa del PDF, solo para los formularios); materia según índice: [[ddu-548]], [[ddu-528]].
+DDU: [[ddu-547]] (lectura directa del PDF, solo para los formularios); antes solo por su materia en el índice (hoy transcritas): [[ddu-548]], [[ddu-528]].
 
 ## Vacíos conocidos
 

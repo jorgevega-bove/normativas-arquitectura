@@ -68,16 +68,16 @@ Reclamo ante la SEREMI de Vivienda y Urbanismo [[lguc-12]].
 
 - **Efectos del certificado de urbanización garantizada** (lectura directa de PDF: DDU 504, p. 3) [[ddu-504]]: permite emitir CIP de los lotes resultantes, autorizar ventas y adjudicaciones y obtener permisos de edificación en los lotes. Los CIP de lotes con urbanización garantizada mantienen su vigencia mientras no cambien el plano ni las normas [[lguc-116]].
 - **Recepción de edificaciones:** por regla general no se puede recibir una obra si no está recibida la urbanización [[oguc-5.2.6]]. El depósito de las garantías permite a la DOM recibir los edificios [[lguc-136]]; la DDU 504 lo limita a los loteos con construcción simultánea (incluidos D.F.L. 2) y exige: (i) garantizada la totalidad de las obras de urbanización del permiso; (ii) edificaciones terminadas con todos los requisitos de su recepción (art. 5.2.6); (iii) que puedan habilitarse independientemente, acreditando siempre agua potable, alcantarillado y electricidad (lectura directa de PDF: DDU 504, p. 3-5) [[ddu-504]] → [[tramite-recepcion-definitiva]].
-- **SERVIU:** basta una carta de resguardo en vez de garantía [[lguc-129]]; circular (materia según índice) [[ddu-502]].
-- **Lotes de 2 ha del art. 140:** cada adquirente rinde garantía por su lote [[lguc-140]]; circular (materia según índice) [[ddu-377]].
-- Inciso tercero del art. 136 (materia según índice) [[ddu-esp-42-07]] [[ddu-464]].
+- **SERVIU:** basta una carta de resguardo en vez de garantía [[lguc-129]]; circular [[ddu-502]].
+- **Lotes de 2 ha del art. 140:** cada adquirente rinde garantía por su lote [[lguc-140]]; circular [[ddu-377]].
+- Inciso tercero del art. 136 [[ddu-esp-42-07]] [[ddu-464]].
 - Las garantías de mitigaciones viales (IMIV) se rigen por el art. 1.5.4, no por este trámite [[oguc-3.3.1]].
 
 ## Fundamento
 
 LGUC: [[lguc-12]], [[lguc-116]], [[lguc-129]], [[lguc-130]], [[lguc-136]], [[lguc-140]], [[lguc-144]].
 OGUC: [[def-oguc-construccion-simultanea]], [[oguc-2.2.4]], [[oguc-2.2.4-bis]], [[oguc-3.3.1]], [[oguc-3.4.3]], [[oguc-3.4.6]], [[oguc-5.2.6]].
-DDU: [[ddu-504]] y [[ddu-547]] (lectura directa del PDF); materia según índice: [[ddu-502]], [[ddu-esp-42-07]], [[ddu-464]], [[ddu-377]].
+DDU: [[ddu-504]] y [[ddu-547]] (lectura directa del PDF); antes solo por su materia en el índice (hoy transcritas): [[ddu-502]], [[ddu-esp-42-07]], [[ddu-464]], [[ddu-377]].
 
 ## Vacíos conocidos
 

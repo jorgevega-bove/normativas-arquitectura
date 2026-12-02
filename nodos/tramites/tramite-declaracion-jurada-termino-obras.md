@@ -43,7 +43,7 @@ Con el formulario de DJ de término [[oguc-1.6.11]]:
 
 ## Formularios
 
-Distribuidos por circular (materia según índice) [[ddu-543]]: obra nueva [[form-2.1.2.3.1]], alteración [[form-2.1.2.3.3]], reconstrucción [[form-2.1.2.3.4]], reparación [[form-2.1.2.3.5]]; obra menor: ampliación hasta 100 m² [[form-1.1.2.3.1]], ampliación de vivienda social y otras [[form-1.1.2.3.3]]; edificaciones complementarias al área verde [[form-5.1.2.3.2]] y piscinas [[form-5.1.2.3.3]] (grupo 5, a cargo de otro agente). Informe del revisor independiente, si lo hay: [[form-15-3]].
+Distribuidos por circular [[ddu-543]]: obra nueva [[form-2.1.2.3.1]], alteración [[form-2.1.2.3.3]], reconstrucción [[form-2.1.2.3.4]], reparación [[form-2.1.2.3.5]]; obra menor: ampliación hasta 100 m² [[form-1.1.2.3.1]], ampliación de vivienda social y otras [[form-1.1.2.3.3]]; edificaciones complementarias al área verde [[form-5.1.2.3.2]] y piscinas [[form-5.1.2.3.3]] (grupo 5, a cargo de otro agente). Informe del revisor independiente, si lo hay: [[form-15-3]].
 
 ## Pasos
 
@@ -73,7 +73,7 @@ La norma no contempla rechazo; la revisión es posterior al archivo (lectura dir
 
 LGUC: [[lguc-18]], [[lguc-144-bis]], [[lguc-145]], [[lguc-179]].
 OGUC: [[oguc-1.6.7]], [[oguc-1.6.8]], [[oguc-1.6.10]] a [[oguc-1.6.14]], [[oguc-5.2.6]], [[oguc-7.3.3]].
-DDU leída del PDF: [[ddu-542]]. Solo materia según índice: [[ddu-543]].
+DDU leída del PDF: [[ddu-542]]. Antes solo por su materia en el índice (hoy transcritas): [[ddu-543]].
 
 ## Vacíos conocidos
 

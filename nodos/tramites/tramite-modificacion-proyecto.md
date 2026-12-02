@@ -76,7 +76,7 @@ Según su lectura, los formularios 2-5.1 a 2-5.4 piden el CIP vigente en todos l
 
 ## Costos o derechos
 
-- **0,75 % del presupuesto** (n° 6 del art. 130, "modificaciones de proyecto") [[lguc-130]], calculado **proporcionalmente a la superficie edificada que modificó su estructura**; las **superficies aumentadas pagan 1,5 %** (n° 2) [[oguc-5.1.14]]. Procedimiento y cobro: ver circulares (materia según índice) [[ddu-esp-06-07]] [[ddu-esp-24-07]].
+- **0,75 % del presupuesto** (n° 6 del art. 130, "modificaciones de proyecto") [[lguc-130]], calculado **proporcionalmente a la superficie edificada que modificó su estructura**; las **superficies aumentadas pagan 1,5 %** (n° 2) [[oguc-5.1.14]]. Procedimiento y cobro: ver circulares [[ddu-esp-06-07]] [[ddu-esp-24-07]].
 - Con revisor independiente, rebaja de 30 % [[oguc-5.1.14]].
 - DJ de modificación: 0,75 % (n° 12) sobre el presupuesto adjunto a la DJ de inicio; si aumenta superficie, presupuesto con tabla de costos unitarios [[oguc-1.6.8]].
 
@@ -94,13 +94,13 @@ Silencio negativo y reclamo ante la SEREMI, como en el permiso [[lguc-118]] [[lg
 - **Variaciones menores con la recepción (art. 5.2.8):** detalles constructivos, instalaciones o terminaciones se aprueban junto con la recepción, y la resolución puede emitirse simultáneamente con el certificado [[oguc-5.2.8]]; en viviendas DFL 2 esa resolución no necesita reducirse a escritura pública (lectura directa de PDF: DDU 319, p. 2) [[ddu-319]].
 - **Recepción con cambios:** en la solicitud de recepción se declara si hubo o no cambios y se adjuntan los documentos actualizados [[oguc-5.2.6]]; el informe del arquitecto certifica la ejecución conforme al permiso "incluidas sus modificaciones" [[lguc-144]].
 - **Modificación con DJ que obliga a pedir permiso** [[oguc-1.6.9]].
-- **Conjunto armónico, obra gruesa habitable, obras menores y cambio de profesional, alcance de normas en anteproyecto y modificación:** ver circulares (materia según índice) [[ddu-291]] [[ddu-esp-95-07]] [[ddu-esp-35-09]] [[ddu-esp-91-07]] [[ddu-esp-21-10]] [[ddu-esp-17-07]] [[ddu-esp-21-07]].
+- **Conjunto armónico, obra gruesa habitable, obras menores y cambio de profesional, alcance de normas en anteproyecto y modificación:** ver circulares [[ddu-291]] [[ddu-esp-95-07]] [[ddu-esp-35-09]] [[ddu-esp-91-07]] [[ddu-esp-21-10]] [[ddu-esp-17-07]] [[ddu-esp-21-07]].
 
 ## Fundamento
 
 LGUC: [[lguc-12]], [[lguc-116]], [[lguc-116-bis]], [[lguc-118]], [[lguc-118-bis]], [[lguc-119]], [[lguc-119-bis]], [[lguc-130]], [[lguc-144]].
 OGUC: [[oguc-1.1.3]], [[oguc-1.4.9]], [[oguc-1.4.10]], [[oguc-1.4.15]], [[oguc-1.4.16]], [[oguc-1.6.6]], [[oguc-1.6.8]], [[oguc-1.6.9]], [[oguc-5.1.14]], [[oguc-5.1.17]], [[oguc-5.1.18]], [[oguc-5.1.20]], [[oguc-5.1.25]], [[oguc-5.2.2]], [[oguc-5.2.6]], [[oguc-5.2.8]]; [[def-oguc-modificacion-de-proyecto]].
-DDU leídas del PDF: [[ddu-531]], [[ddu-319]], [[ddu-147]]. Solo materia según índice: [[ddu-328]], [[ddu-291]], [[ddu-esp-06-07]], [[ddu-esp-17-07]], [[ddu-esp-21-07]], [[ddu-esp-24-07]], [[ddu-esp-91-07]], [[ddu-esp-95-07]], [[ddu-esp-35-09]], [[ddu-esp-21-10]].
+DDU leídas del PDF: [[ddu-531]], [[ddu-319]], [[ddu-147]]. Antes solo por su materia en el índice (hoy transcritas): [[ddu-328]], [[ddu-291]], [[ddu-esp-06-07]], [[ddu-esp-17-07]], [[ddu-esp-21-07]], [[ddu-esp-24-07]], [[ddu-esp-91-07]], [[ddu-esp-95-07]], [[ddu-esp-35-09]], [[ddu-esp-21-10]].
 
 ## Vacíos conocidos
 

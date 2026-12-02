@@ -18,7 +18,7 @@ relaciones:
 
 ## Qué es
 
-El formulario MINVU de declaración jurada de término de ejecución para obras menores de ampliación [[oguc-1.6.11]] [[lguc-144-bis]]. El PDF se titula "Declaración jurada de término de ejecución: obra menor, ampliación hasta 100 m²" y su encabezado dice "ART. 1.6.11 de la OGUC", lo que confirma que es de término aunque el sitio del MINVU lo rotule "Modificación" (lectura del PDF). Distribuido por la DDU 543 (materia según índice) [[ddu-543]].
+El formulario MINVU de declaración jurada de término de ejecución para obras menores de ampliación [[oguc-1.6.11]] [[lguc-144-bis]]. El PDF se titula "Declaración jurada de término de ejecución: obra menor, ampliación hasta 100 m²" y su encabezado dice "ART. 1.6.11 de la OGUC", lo que confirma que es de término aunque el sitio del MINVU lo rotule "Modificación" (lectura del PDF). Distribuido por la DDU 543 [[ddu-543]].
 
 ## Cuándo se usa
 

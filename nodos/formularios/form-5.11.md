@@ -18,7 +18,7 @@ relaciones:
 
 ## Qué es
 
-La ficha de control del trámite de recepción definitiva. Cada expediente debe llevar una ficha de control en que se registren las fechas del trámite [[oguc-1.4.2]]; esta es la versión para la recepción de obras [[lguc-144]] [[oguc-5.2.5]]. **Es un documento que llena y firma la DOM**; el solicitante no lo presenta. Forma parte de los formularios únicos distribuidos por la DDU 165 (materia según índice) [[ddu-165]].
+La ficha de control del trámite de recepción definitiva. Cada expediente debe llevar una ficha de control en que se registren las fechas del trámite [[oguc-1.4.2]]; esta es la versión para la recepción de obras [[lguc-144]] [[oguc-5.2.5]]. **Es un documento que llena y firma la DOM**; el solicitante no lo presenta. Forma parte de los formularios únicos distribuidos por la DDU 165 [[ddu-165]].
 
 ## Cuándo se usa
 

@@ -18,7 +18,7 @@ relaciones:
 
 ## Qué es
 
-La solicitud para que la DOM certifique si un predio está afecto a declaratoria de utilidad pública [[lguc-59]] o qué número municipal tiene. El título del PDF tiene dos casillas: "Afectación a utilidad pública" y "Número", así que **el mismo formulario sirve para pedir ambos certificados** (lectura del PDF). Las respuestas de la DOM son los formularios 5.4 [[form-5.4]] y 5.5 [[form-5.5]]. Forma parte de los formularios únicos distribuidos por la DDU 165 (materia según índice) [[ddu-165]].
+La solicitud para que la DOM certifique si un predio está afecto a declaratoria de utilidad pública [[lguc-59]] o qué número municipal tiene. El título del PDF tiene dos casillas: "Afectación a utilidad pública" y "Número", así que **el mismo formulario sirve para pedir ambos certificados** (lectura del PDF). Las respuestas de la DOM son los formularios 5.4 [[form-5.4]] y 5.5 [[form-5.5]]. Forma parte de los formularios únicos distribuidos por la DDU 165 [[ddu-165]].
 
 ## Cuándo se usa
 

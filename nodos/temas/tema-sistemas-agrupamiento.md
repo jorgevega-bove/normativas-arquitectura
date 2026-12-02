@@ -48,14 +48,12 @@ No abarca el adosamiento ni los distanciamientos en detalle (→ [[tema-distanci
 Transcritas:
 - [[ddu-109]] — Aplicación de rasantes, incluida la edificación aislada sobre la continua.
 - [[ddu-270]] — Distanciamiento del 2.6.12 para aisladas sobre la edificación continua.
-
-No transcritas (materia según índice):
-- [[ddu-391]] — Arts. 1.1.2 y 2.6.1: características de la edificación continua; deja sin efecto la DDU 360 (materia según índice).
-- [[ddu-313]] — Arts. 1.1.2 y 2.6.1 cuando no se establecen normas para la edificación continua (materia según índice).
-- [[ddu-148]] — Art. 2.6.2: ampliaciones en edificaciones pareadas (materia según índice).
-- [[ddu-esp-03-14]] — Profundidad de la edificación continua y porcentajes de adosamiento (materia según índice).
-- [[ddu-esp-07-07]] — Arts. 2.6.2, 4.1.10 y 4.3.2: agrupamiento y acondicionamiento térmico (materia según índice).
-- [[ddu-esp-50-07]] — Art. 2.6.2 para obras exteriores (piscinas, terrazas, pérgolas) (materia según índice).
+- [[ddu-391]] — Arts. 1.1.2 y 2.6.1: características de la edificación continua; deja sin efecto la DDU 360.
+- [[ddu-313]] — Arts. 1.1.2 y 2.6.1 cuando no se establecen normas para la edificación continua.
+- [[ddu-148]] — Art. 2.6.2: ampliaciones en edificaciones pareadas.
+- [[ddu-esp-03-14]] — Profundidad de la edificación continua y porcentajes de adosamiento.
+- [[ddu-esp-07-07]] — Arts. 2.6.2, 4.1.10 y 4.3.2: agrupamiento y acondicionamiento térmico.
+- [[ddu-esp-50-07]] — Art. 2.6.2 para obras exteriores (piscinas, terrazas, pérgolas).
 
 ## Trámites relacionados
 
@@ -70,7 +68,7 @@ No transcritas (materia según índice):
 
 - **Dependencia del plan regulador:** el agrupamiento, la altura y la profundidad de la continua los fija el PRC; si no los fija, el agrupamiento es de libre determinación ([[oguc-2.6.1]]).
 - **Pareo simultáneo:** la pareada solo se acepta si ambas edificaciones se ejecutan a la vez; una sola casa junto al deslinde se rige por el adosamiento ([[oguc-2.6.1]], [[oguc-2.6.2]]).
-- **DDU 360:** quedó sin efecto por la DDU 391 (materia según índice); no citarla.
+- **DDU 360:** quedó sin efecto por la DDU 391; no citarla.
 
 <!-- generado:inicio -->
 ## Referenciado por

@@ -52,15 +52,13 @@ No abarca accesibilidad (→ [[tema-accesibilidad-universal]]), acondicionamient
 [[def-oguc-local]] · [[def-oguc-recinto]] · [[def-oguc-mansarda]] · [[def-oguc-obra-gruesa-habitable]] · [[def-oguc-fachada-con-vano]] · [[def-oguc-fachada]] · [[def-oguc-ducto]] · [[def-oguc-edificacion-colectiva]] · [[def-oguc-vivienda]] · [[def-oguc-zona-norte]] · [[def-oguc-zona-central]] · [[def-oguc-zona-sur]]
 
 ## Circulares DDU
-
-No transcritas (materia según índice):
-- [[ddu-378]] — Arts. 4.1.1, 4.1.2 y 4.1.4: iluminación natural de locales habitables (materia según índice).
-- [[ddu-503]] — Alteración y ampliación en edificaciones colectivas de viviendas económicas destinadas a vivienda social: condiciones de habitabilidad (materia según índice).
-- [[ddu-esp-45-09]] — Inciso tercero del art. 4.1.5: localización de locales ruidosos (materia según índice).
-- [[ddu-esp-25-07]] — Ampliaciones de unidades DFL 2 en condominios: arts. 6.1.5, 6.1.8 y 4.1.15 (materia según índice).
-- [[ddu-esp-12-09]] — Art. 166 LGUC y 5.1.4 N° 2: habitabilidad en ampliaciones y regularizaciones anteriores a 1959 (materia según índice).
-- [[ddu-esp-31-08]] — Art. 116 LGUC y arts. 4.1.8 y 4.1.9 en relación con la Resolución 7328/1976 de Salud (materia según índice).
-- [[ddu-esp-13-08]] — Carga de ocupación en locales educacionales (materia según índice).
+- [[ddu-378]] — Arts. 4.1.1, 4.1.2 y 4.1.4: iluminación natural de locales habitables.
+- [[ddu-503]] — Alteración y ampliación en edificaciones colectivas de viviendas económicas destinadas a vivienda social: condiciones de habitabilidad.
+- [[ddu-esp-45-09]] — Inciso tercero del art. 4.1.5: localización de locales ruidosos.
+- [[ddu-esp-25-07]] — Ampliaciones de unidades DFL 2 en condominios: arts. 6.1.5, 6.1.8 y 4.1.15.
+- [[ddu-esp-12-09]] — Art. 166 LGUC y 5.1.4 N° 2: habitabilidad en ampliaciones y regularizaciones anteriores a 1959.
+- [[ddu-esp-31-08]] — Art. 116 LGUC y arts. 4.1.8 y 4.1.9 en relación con la Resolución 7328/1976 de Salud.
+- [[ddu-esp-13-08]] — Carga de ocupación en locales educacionales.
 
 ## Trámites relacionados
 

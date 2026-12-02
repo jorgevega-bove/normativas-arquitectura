@@ -18,7 +18,7 @@ relaciones:
 
 ## Qué es
 
-Solicitud oficial de aprobación de anteproyecto de obras de edificación para una ampliación mayor a 100 m² [[oguc-5.1.5]] [[oguc-1.4.11]]. "Ampliación" son los aumentos de superficie edificada construidos después de la recepción definitiva [[def-oguc-ampliacion]]; hasta 100 m² se trata como obra menor [[def-oguc-obra-menor]]. Es uno de los formularios únicos nacionales que la DOM debe entregar [[oguc-1.4.3]]. Los formularios del grupo 2 fueron reemplazados por la DDU 446 (materia según índice) [[ddu-446]].
+Solicitud oficial de aprobación de anteproyecto de obras de edificación para una ampliación mayor a 100 m² [[oguc-5.1.5]] [[oguc-1.4.11]]. "Ampliación" son los aumentos de superficie edificada construidos después de la recepción definitiva [[def-oguc-ampliacion]]; hasta 100 m² se trata como obra menor [[def-oguc-obra-menor]]. Es uno de los formularios únicos nacionales que la DOM debe entregar [[oguc-1.4.3]]. Los formularios del grupo 2 fueron reemplazados por la DDU 446 [[ddu-446]].
 
 El PDF no trae fecha ni versión impresa; el índice lo da como "versión 2026" (URL subida en 2026/03), pero los metadatos del archivo indican última modificación el 08-04-2025 (lectura del PDF).
 

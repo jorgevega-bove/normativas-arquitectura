@@ -55,11 +55,9 @@ No abarca el decreto que declara la zona ni su vigencia (son decretos del Minist
 
 Transcritas:
 - [[ddu-553]] — Condominios de densificación predial de hasta 4 viviendas en zonas de catástrofe se ejecutan con declaración jurada de inicio de obras, no con permiso; modifica la DDU 534.
-
-No transcritas (materia según índice):
-- [[ddu-534]] — Reglamentación aplicable en zonas de catástrofe a permisos, recepciones y declaraciones juradas: art. 116 bis D, Ley 20.582, D.S. 28 y D.S. 10 (materia según índice).
-- [[ddu-532]] — Reemplaza los formularios del Grupo 8 (construcciones en zonas de catástrofe) y elimina el Grupo 9 (viviendas unifamiliares del D.S. 2/2011) (materia según índice).
-- [[ddu-431]] — Permiso de reconstrucción, numerales 3 y 6.1 del art. 5.1.4 (materia según índice).
+- [[ddu-534]] — Reglamentación aplicable en zonas de catástrofe a permisos, recepciones y declaraciones juradas: art. 116 bis D, Ley 20.582, D.S. 28 y D.S. 10.
+- [[ddu-532]] — Reemplaza los formularios del Grupo 8 (construcciones en zonas de catástrofe) y elimina el Grupo 9 (viviendas unifamiliares del D.S. 2/2011).
+- [[ddu-431]] — Permiso de reconstrucción, numerales 3 y 6.1 del art. 5.1.4.
 
 ## Trámites relacionados
 

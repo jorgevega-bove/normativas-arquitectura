@@ -59,16 +59,14 @@ No abarca los plazos generales de la DOM (→ [[tema-plazos-silencio-administrat
 [[def-oguc-revisor-independiente]] · [[def-oguc-revisor-de-proyecto-de-calculo-estructural]] · [[def-oguc-inspector-tecnico]] · [[def-oguc-edificio-de-uso-publico]] · [[def-oguc-profesional-competente]] · [[def-oguc-proyectista]] · [[def-oguc-supervisor]]
 
 ## Circulares DDU
-
-No transcritas (materia según índice):
-- [[ddu-514]] — Formato tipo del informe del revisor independiente para obras de edificación (Ley 21.718) (materia según índice).
-- [[ddu-545]] — Reemplaza formularios del Grupo 15, formato tipo de informe del revisor independiente (materia según índice).
-- [[ddu-273]] — Ley 20.703: registros de ITO y de revisores de cálculo estructural (materia según índice).
-- [[ddu-406]] — Competencia de los revisores independientes en loteos con construcción simultánea (materia según índice).
-- [[ddu-366]] — Aplicación del art. 1.4.7 (materia según índice).
-- [[ddu-esp-05-07]] — Art. 5.1.20: revisores independientes y cambio de profesionales (materia según índice).
-- [[ddu-esp-22-09]] — Art. 1.2.1: acreditación de la calidad de revisor independiente y de revisor de cálculo (materia según índice).
-- [[ddu-457]] — Las solicitudes no pueden ser suscritas por dos o más profesionales en cada ámbito (materia según índice).
+- [[ddu-514]] — Formato tipo del informe del revisor independiente para obras de edificación (Ley 21.718).
+- [[ddu-545]] — Reemplaza formularios del Grupo 15, formato tipo de informe del revisor independiente.
+- [[ddu-273]] — Ley 20.703: registros de ITO y de revisores de cálculo estructural.
+- [[ddu-406]] — Competencia de los revisores independientes en loteos con construcción simultánea.
+- [[ddu-366]] — Aplicación del art. 1.4.7.
+- [[ddu-esp-05-07]] — Art. 5.1.20: revisores independientes y cambio de profesionales.
+- [[ddu-esp-22-09]] — Art. 1.2.1: acreditación de la calidad de revisor independiente y de revisor de cálculo.
+- [[ddu-457]] — Las solicitudes no pueden ser suscritas por dos o más profesionales en cada ámbito.
 
 ## Trámites relacionados
 

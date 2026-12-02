@@ -18,7 +18,7 @@ relaciones:
 
 ## Qué es
 
-La solicitud de regularización de edificaciones destinadas a cualquier uso construidas con anterioridad al 31 de julio de 1959, del art. 5.1.4 N° 2 letra B [[oguc-5.1.4]]. Reúne la solicitud firmada y la declaración simple de dominio en el "Formulario Único Nacional respectivo" que exige el N° 1 de esa letra [[oguc-5.1.4]]. El resultado no es un permiso sino un **certificado de regularización** que otorga la DOM [[oguc-5.1.4]] (formulario DOM 1-6.4). Formularios del grupo 1 fueron distribuidos por la DDU 458 y reemplazados en parte por la DDU 520 (materia según índice) [[ddu-458]] [[ddu-520]]; los metadatos de este PDF son de marzo de 2025.
+La solicitud de regularización de edificaciones destinadas a cualquier uso construidas con anterioridad al 31 de julio de 1959, del art. 5.1.4 N° 2 letra B [[oguc-5.1.4]]. Reúne la solicitud firmada y la declaración simple de dominio en el "Formulario Único Nacional respectivo" que exige el N° 1 de esa letra [[oguc-5.1.4]]. El resultado no es un permiso sino un **certificado de regularización** que otorga la DOM [[oguc-5.1.4]] (formulario DOM 1-6.4). Formularios del grupo 1 fueron distribuidos por la DDU 458 y reemplazados en parte por la DDU 520 [[ddu-458]] [[ddu-520]]; los metadatos de este PDF son de marzo de 2025.
 
 ## Cuándo se usa
 

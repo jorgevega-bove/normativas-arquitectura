@@ -22,7 +22,7 @@ La municipalidad que otorga la patente (práctica, sin norma); los registros del
 
 ## Cuándo se exige
 
-Al solicitar el permiso; el constructor, si no está designado, debe acreditarse antes de iniciar las obras [[oguc-1.2.1]]. Acreditación de revisores: ver circular específica (materia según índice) [[ddu-esp-22-09]].
+Al solicitar el permiso; el constructor, si no está designado, debe acreditarse antes de iniciar las obras [[oguc-1.2.1]]. Acreditación de revisores: ver circular específica [[ddu-esp-22-09]].
 
 ## Fundamento
 

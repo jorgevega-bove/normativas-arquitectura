@@ -21,7 +21,7 @@ Laboratorios de ensaye y los profesionales que acreditan el cumplimiento térmic
 
 ## Cuándo se exige
 
-- **Recepción definitiva** [[oguc-5.2.6]] → [[tramite-recepcion-definitiva]] (exigencia de ensayos de hormigón: ver circular, materia según índice [[ddu-esp-72-07]]).
+- **Recepción definitiva** [[oguc-5.2.6]] → [[tramite-recepcion-definitiva]] (exigencia de ensayos de hormigón: ver circular, según el índice [[ddu-esp-72-07]]).
 - **DJ de término**, por remisión al art. 5.2.6 [[oguc-1.6.13]] → [[tramite-declaracion-jurada-termino-obras]].
 - En el permiso, el cumplimiento térmico se declara en las especificaciones técnicas → [[doc-especificaciones-tecnicas]].
 

@@ -18,7 +18,7 @@ relaciones:
 
 ## Qué es
 
-La solicitud oficial del permiso de edificación de obra nueva; corresponde al antecedente n.º 1 del art. 5.1.6 [[oguc-5.1.6]]. Es uno de los formularios únicos nacionales que la DOM debe entregar [[oguc-1.4.3]]. Los formularios del grupo 2 fueron reemplazados por la DDU 446 (materia según índice) [[ddu-446]].
+La solicitud oficial del permiso de edificación de obra nueva; corresponde al antecedente n.º 1 del art. 5.1.6 [[oguc-5.1.6]]. Es uno de los formularios únicos nacionales que la DOM debe entregar [[oguc-1.4.3]]. Los formularios del grupo 2 fueron reemplazados por la DDU 446 [[ddu-446]].
 
 ## Cuándo se usa
 

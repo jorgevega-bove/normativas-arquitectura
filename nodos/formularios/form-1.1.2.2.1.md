@@ -18,7 +18,7 @@ relaciones:
 
 ## Qué es
 
-El formulario MINVU para introducir modificaciones a una obra menor de ampliación habilitada por declaración jurada de inicio, después de archivada esta y antes de la declaración jurada de término; se sigue el mismo procedimiento de la DJ de inicio con los antecedentes del art. 5.1.17 [[oguc-1.6.8]] [[lguc-119-bis]] [[def-oguc-modificacion-de-proyecto]]. Encabezado: "ART. 1.6.8. de la OGUC" (lectura del PDF). Distribuido por la DDU 543 (materia según índice) [[ddu-543]].
+El formulario MINVU para introducir modificaciones a una obra menor de ampliación habilitada por declaración jurada de inicio, después de archivada esta y antes de la declaración jurada de término; se sigue el mismo procedimiento de la DJ de inicio con los antecedentes del art. 5.1.17 [[oguc-1.6.8]] [[lguc-119-bis]] [[def-oguc-modificacion-de-proyecto]]. Encabezado: "ART. 1.6.8. de la OGUC" (lectura del PDF). Distribuido por la DDU 543 [[ddu-543]].
 
 ## Cuándo se usa
 

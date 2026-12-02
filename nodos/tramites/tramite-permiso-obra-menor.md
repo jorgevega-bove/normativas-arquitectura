@@ -73,7 +73,7 @@ En las obras menores no se exige proyecto de cálculo estructural si el propieta
 - [[form-1-5.1]], [[form-1-5.2]], [[form-1-5.3]], [[form-1-5.4]] Solicitudes de recepción definitiva de obra menor.
 - [[form-5.1]] Solicitud del CIP (paso previo) → [[tramite-certificado-informaciones-previas]].
 - [[form-18]] Silencio administrativo negativo [[lguc-118]].
-La DOM debe entregar el formulario único nacional de cada actuación [[oguc-1.4.3]]. Los del grupo 1 fueron reemplazados por circulares (materia según índice) [[ddu-458]] [[ddu-520]].
+La DOM debe entregar el formulario único nacional de cada actuación [[oguc-1.4.3]]. Los del grupo 1 fueron reemplazados por circulares [[ddu-458]] [[ddu-520]].
 
 ## Pasos
 
@@ -114,7 +114,7 @@ Silencio administrativo negativo ([[form-18]]) vencido el plazo [[lguc-118]]; re
   Los requisitos de emplazamiento se refieren al lugar de la obra, no a todo el predio; pero si la obra genera obligación de ceder un área afecta a utilidad pública no puede ir por DJ (lectura directa de PDF: DDU 542, p. 6) [[ddu-542]]. Se usan [[form-1.1.2.1.1]] o [[form-1.1.2.1.3]] con los mismos antecedentes del permiso [[oguc-1.6.5]] → [[tramite-declaracion-jurada-inicio-obras]].
 - **Obras que no requieren permiso (art. 5.1.2)** [[oguc-5.1.2]]:
   1. Obras no estructurales al interior o en la fachada (instalaciones, tabiques no soportantes) sin ampliar superficie ni cambiar carga de ocupación, destino o actividad. Al terminar, salvo en vivienda, se presenta a la DOM un expediente firmado por propietario y arquitecto con planos, especificaciones técnicas, planos de instalaciones con sus certificados, informe del arquitecto (normativa aplicable, que no altera la estructura y que se ejecutó conforme al proyecto) y patente del arquitecto; la DOM lo archiva si está completo o lo rechaza con comprobante, sin acta de observaciones. Este expediente sigue vigente con el régimen de declaraciones juradas (lectura directa de PDF: DDU 542, p. 3) [[ddu-542]].
-  2. Elementos exteriores sobrepuestos sin cimientos (sobre pérgolas: ver circular, materia según índice) [[ddu-546]].
+  2. Elementos exteriores sobrepuestos sin cimientos (sobre pérgolas: ver circular) [[ddu-546]].
   3. Cierros interiores, muros divisorios entre propiedades y cierros exteriores, respetando altura y transparencia del plan regulador.
   4. Obras de mantención [[def-oguc-obras-de-mantencion]].
   5. Instalaciones adicionales (computación, aire acondicionado, alarmas…) y paneles solares para el servicio de una vivienda.
@@ -126,8 +126,8 @@ Silencio administrativo negativo ([[form-18]]) vencido el plazo [[lguc-118]]; re
   11. Miradores, juegos infantiles u obras de paisajismo complementarios al área verde.
   Aunque no requieran permiso, deben cumplir toda la normativa y contar con los profesionales competentes [[oguc-5.1.2]].
 - **Cambio de destino** (art. 5.1.4 N° 4): se pide autorización con CIP, indicación de si es toda o parte de la edificación, destino requerido y declaración de dominio; si exige alterar o ampliar, se suman los antecedentes de esas obras [[oguc-5.1.4]]. Una vivienda no puede destinarse a otro fin sin autorización [[lguc-145]] [[def-oguc-cambio-de-destino]]. No puede incluirse en una declaración jurada (lectura directa de PDF: DDU 542, p. 6) [[ddu-542]].
-- **Dos o más obras menores simultáneas** en galerías y centros comerciales abiertos: ver circular (materia según índice) [[ddu-306]].
-- **Ampliaciones de vivienda social**: circulares sobre normas urbanísticas, habitabilidad y condominios (materia según índice) [[ddu-esp-01-09]] [[ddu-esp-12-09]] [[ddu-esp-22-10]]; alteración y ampliación en edificaciones colectivas de vivienda social (materia según índice) [[ddu-503]].
+- **Dos o más obras menores simultáneas** en galerías y centros comerciales abiertos: ver circular [[ddu-306]].
+- **Ampliaciones de vivienda social**: circulares sobre normas urbanísticas, habitabilidad y condominios [[ddu-esp-01-09]] [[ddu-esp-12-09]] [[ddu-esp-22-10]]; alteración y ampliación en edificaciones colectivas de vivienda social [[ddu-503]].
 - **Proyectos de radicación** (formularios [[form-1-1.5]]): el índice MINVU los asocia al inciso 2° del art. 6.2.9, pero ese inciso hoy regula condominios de densificación predial [[oguc-6.2.9]]; la DDU 147 (2005) aplicaba el procedimiento de obra menor a la segunda o tercera vivienda social del inciso final del art. 6.2.9 de la época (lectura directa de PDF: DDU 147, p. 3) [[ddu-147]]. Vigencia dudosa (ver Vacíos).
 - **Instalaciones de residuos de productos prioritarios** (art. 5.1.4 N° 6): permiso simplificado propio, con 15 días para pronunciarse [[oguc-5.1.4]].
 
@@ -135,7 +135,7 @@ Silencio administrativo negativo ([[form-18]]) vencido el plazo [[lguc-118]]; re
 
 LGUC: [[lguc-116]], [[lguc-118]], [[lguc-118-bis]], [[lguc-119]], [[lguc-119-bis]], [[lguc-12]], [[lguc-130]], [[lguc-144]], [[lguc-145]], [[lguc-166]].
 OGUC: [[oguc-1.1.1]], [[oguc-1.2.1]], [[oguc-1.4.1]], [[oguc-1.4.2]], [[oguc-1.4.3]], [[oguc-1.4.9]], [[oguc-1.6.3]], [[oguc-1.6.5]], [[oguc-5.1.1]], [[oguc-5.1.2]], [[oguc-5.1.4]], [[oguc-5.1.7]], [[oguc-5.1.14]], [[oguc-5.1.19]], [[oguc-5.2.6]], [[oguc-6.1.11]], [[oguc-6.2.9]]; definiciones [[def-oguc-obra-menor]], [[def-oguc-ampliacion]], [[def-oguc-vivienda-social]].
-DDU leídas del PDF: [[ddu-542]], [[ddu-147]]. Solo materia según índice: [[ddu-458]], [[ddu-520]], [[ddu-306]], [[ddu-546]], [[ddu-esp-01-09]], [[ddu-esp-12-09]], [[ddu-esp-22-10]], [[ddu-503]].
+DDU leídas del PDF: [[ddu-542]], [[ddu-147]]. Antes solo por su materia en el índice (hoy transcritas): [[ddu-458]], [[ddu-520]], [[ddu-306]], [[ddu-546]], [[ddu-esp-01-09]], [[ddu-esp-12-09]], [[ddu-esp-22-10]], [[ddu-503]].
 
 ## Vacíos conocidos
 

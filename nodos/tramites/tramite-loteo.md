@@ -36,7 +36,7 @@ Variantes:
 
 ## Quién lo presenta y ante quién
 
-El propietario y el arquitecto proyectista ante la DOM; los proyectos de urbanización los firman los profesionales competentes de cada especialidad [[oguc-3.1.4]] [[oguc-3.1.5]] [[actor-propietario]] [[actor-arquitecto-proyectista]] [[actor-dom]]. Puede intervenir un revisor independiente, que reduce el plazo y los derechos [[oguc-3.1.8]] [[actor-revisor-independiente]]; su competencia en loteos con construcción simultánea: circular (materia según índice) [[ddu-406]].
+El propietario y el arquitecto proyectista ante la DOM; los proyectos de urbanización los firman los profesionales competentes de cada especialidad [[oguc-3.1.4]] [[oguc-3.1.5]] [[actor-propietario]] [[actor-arquitecto-proyectista]] [[actor-dom]]. Puede intervenir un revisor independiente, que reduce el plazo y los derechos [[oguc-3.1.8]] [[actor-revisor-independiente]]; su competencia en loteos con construcción simultánea: circular [[ddu-406]].
 
 ## Documentos
 
@@ -67,7 +67,7 @@ En **loteos con construcción simultánea** se agregan los antecedentes del perm
 - [[form-3.1.0.1]] Solicitud de anteproyecto de loteo (incluye construcción simultánea y D.F.L. 2).
 - [[form-3.1.1.1]] Solicitud de permiso de loteo (incluye construcción simultánea y D.F.L. 2).
 - [[form-15-1]] Informe del revisor independiente, si lo hay.
-- Los formularios del grupo 3 fueron actualizados por el D.S. 5/2025 y distribuidos por circular (materia según índice) [[ddu-548]]. La modificación de loteo usa el formulario 3.1.2.1 (sin nodo).
+- Los formularios del grupo 3 fueron actualizados por el D.S. 5/2025 y distribuidos por circular [[ddu-548]]. La modificación de loteo usa el formulario 3.1.2.1 (sin nodo).
 
 ## Pasos
 
@@ -84,7 +84,7 @@ En **loteos con construcción simultánea** se agregan los antecedentes del perm
 
 - **(discrepancia: [[oguc-3.1.8]] vs [[lguc-118]])** El art. 3.1.8 vigente da **30 días** (15 con revisor independiente) para resolver los permisos del Capítulo 1 del Título 3 [[oguc-3.1.8]]; el art. 118 LGUC, 25 días hábiles (15 con revisor) para los permisos de construcción [[lguc-118]]. El D.S. 5/2025 reescribió los incisos primero y tercero del art. 3.1.8 (criterios de verificación y acta de observaciones) pero dejó intacto el plazo de 30 días [[oguc-3.1.8]]. Si se entiende que el art. 118 comprende los loteos, prevalece la ley (práctica, sin norma).
 - 60 días para subsanar las observaciones del acta [[oguc-3.1.8]].
-- Caducidad: 3 años sin iniciar obras o paralizadas [[oguc-1.4.17]]; aplicación a permisos de urbanización (materia según índice) [[ddu-195]].
+- Caducidad: 3 años sin iniciar obras o paralizadas [[oguc-1.4.17]]; aplicación a permisos de urbanización [[ddu-195]].
 - Postergación de permisos por modificación del plan regulador: hasta 3 meses prorrogables, sin afectar solicitudes ingresadas ni anteproyectos vigentes [[lguc-117]] [[oguc-1.4.11]].
 
 ## Costos o derechos
@@ -92,7 +92,7 @@ En **loteos con construcción simultánea** se agregan los antecedentes del perm
 - **2 % del avalúo fiscal del terreno** [[lguc-130]] (lectura directa de PDF: DDU 547, p. 6) [[ddu-547]]. En loteos con construcción simultánea se suman los derechos de edificación (1,5 % del presupuesto) [[lguc-130]].
 - Rebaja de 30 % con informe de revisor independiente [[oguc-3.1.8]].
 - Modificación: derecho sobre el área de terreno que se modifica [[lguc-130]].
-- **Cesiones obligatorias** (art. 2.2.5): según densidad, hasta 10 % áreas verdes, hasta 4 % equipamiento y hasta 30 % circulaciones; tope legal 44 % del terreno original [[oguc-2.2.5]] [[lguc-70]] [[oguc-2.2.4]]. Se calculan sobre la superficie descontadas las áreas de utilidad pública, y se ubican preferentemente en ellas [[oguc-2.2.5]]. En vivienda con construcción simultánea la densidad se calcula con 4 habitantes por vivienda [[oguc-2.2.5]]. Cesiones en loteos con construcción simultánea y D.F.L. 2 (materia según índice) [[ddu-esp-43-09]] [[ddu-esp-48-09]].
+- **Cesiones obligatorias** (art. 2.2.5): según densidad, hasta 10 % áreas verdes, hasta 4 % equipamiento y hasta 30 % circulaciones; tope legal 44 % del terreno original [[oguc-2.2.5]] [[lguc-70]] [[oguc-2.2.4]]. Se calculan sobre la superficie descontadas las áreas de utilidad pública, y se ubican preferentemente en ellas [[oguc-2.2.5]]. En vivienda con construcción simultánea la densidad se calcula con 4 habitantes por vivienda [[oguc-2.2.5]]. Cesiones en loteos con construcción simultánea y D.F.L. 2 [[ddu-esp-43-09]] [[ddu-esp-48-09]].
 - **Cesiones voluntarias:** el propietario puede urbanizar y ceder más que lo obligatorio, con aprobación previa de la municipalidad; las obligatorias y las voluntarias quedan sujetas a las mismas exigencias, procedimientos y efectos, y sus obras se autorizan en un solo permiso [[oguc-2.2.4]] [[lguc-70]] [[oguc-3.1.4]]. Todas se perfeccionan con la recepción definitiva de la urbanización; si hay recepciones parciales, se entregan en proporción a cada parte [[oguc-2.2.4]].
 
 ## Recursos si se rechaza
@@ -101,10 +101,10 @@ Reclamo ante la SEREMI de Vivienda y Urbanismo [[lguc-12]]; silencio negativo [[
 
 ## Casos especiales
 
-- **Prohibición de vender:** mientras no estén ejecutadas todas las obras de urbanización, el loteador no puede enajenar, prometer, reservar sitios ni hacer actos que apunten a transferir lotes, salvo garantía del art. 129 [[lguc-136]]; infringirlo es delito [[lguc-138]]. Notarios y conservadores no tramitan transferencias si el plano de loteo no tiene la autorización expresa de la DOM [[oguc-3.4.6]]. Instrucciones contra los "loteos brujos" (materia según índice) [[ddu-536]].
+- **Prohibición de vender:** mientras no estén ejecutadas todas las obras de urbanización, el loteador no puede enajenar, prometer, reservar sitios ni hacer actos que apunten a transferir lotes, salvo garantía del art. 129 [[lguc-136]]; infringirlo es delito [[lguc-138]]. Notarios y conservadores no tramitan transferencias si el plano de loteo no tiene la autorización expresa de la DOM [[oguc-3.4.6]]. Instrucciones contra los "loteos brujos" [[ddu-536]].
 - **Recepción de viviendas en loteo con construcción simultánea:** requiere urbanización recibida o garantizada, o recepción conjunta [[oguc-2.2.4]]; con garantía, solo si las edificaciones pueden habilitarse independientemente (lectura directa de PDF: DDU 504, p. 4) [[ddu-504]] → [[tramite-garantia-obras-urbanizacion]].
-- **Conjunto armónico:** no procede en loteos con construcción simultánea (materia según índice) [[ddu-esp-20-08]].
-- **Loteos D.F.L. 2:** normas aplicables (materia según índice) [[ddu-esp-14-10]]; en altura y su relación con copropiedad [[ddu-esp-20-10]]; lotes sin edificación para equipamiento [[ddu-esp-31-10]].
+- **Conjunto armónico:** no procede en loteos con construcción simultánea [[ddu-esp-20-08]].
+- **Loteos D.F.L. 2:** normas aplicables [[ddu-esp-14-10]]; en altura y su relación con copropiedad [[ddu-esp-20-10]]; lotes sin edificación para equipamiento [[ddu-esp-31-10]].
 - **División afecta:** se tramita con el mismo legajo del art. 3.1.5 (plano de división afecta y memoria de la división; sin factibilidad sanitaria ni IMIV, que el artículo exige solo a los loteos) [[oguc-3.1.5]] → [[tramite-subdivision-predial]].
 - **Urbanizaciones voluntarias** desvinculadas de la división del suelo (art. 65 letra d LGUC, art. 2.2.4 Bis OGUC): son un permiso distinto, con autorización municipal previa y sin certificado de urbanización garantizada [[lguc-65]] [[oguc-3.1.1]] → [[tramite-urbanizacion-voluntaria]].
 - El plano aprobado pasa a formar parte del plan regulador [[lguc-69]] [[oguc-2.2.9]].
@@ -113,7 +113,7 @@ Reclamo ante la SEREMI de Vivienda y Urbanismo [[lguc-12]]; silencio negativo [[
 
 LGUC: [[lguc-12]], [[lguc-65]], [[lguc-66]], [[lguc-68]], [[lguc-69]], [[lguc-70]], [[lguc-116]], [[lguc-117]], [[lguc-118]], [[lguc-130]], [[lguc-134]], [[lguc-136]], [[lguc-138]].
 OGUC: [[def-oguc-loteo-de-terrenos]], [[def-oguc-construccion-simultanea]], [[def-oguc-urbanizar]], [[oguc-1.2.2]], [[oguc-1.4.9]], [[oguc-1.4.11]], [[oguc-1.4.17]], [[oguc-2.2.1]], [[oguc-2.2.4]], [[oguc-2.2.5]], [[oguc-2.2.9]], [[oguc-2.3.6]], [[oguc-3.1.1]], [[oguc-3.1.4]], [[oguc-3.1.5]], [[oguc-3.1.7]] a [[oguc-3.1.9]], [[oguc-3.2.1]] a [[oguc-3.2.5]], [[oguc-3.2.11]], [[oguc-3.4.6]], [[oguc-5.1.5]], [[oguc-6.2.5]], [[oguc-6.2.8]], [[oguc-anexo-ds-5-2026]].
-DDU: [[ddu-547]] y [[ddu-504]] (lectura directa del PDF); materia según índice: [[ddu-406]], [[ddu-esp-43-09]], [[ddu-esp-48-09]], [[ddu-esp-20-08]], [[ddu-536]], [[ddu-195]], [[ddu-esp-14-10]], [[ddu-esp-20-10]], [[ddu-esp-31-10]], [[ddu-548]].
+DDU: [[ddu-547]] y [[ddu-504]] (lectura directa del PDF); antes solo por su materia en el índice (hoy transcritas): [[ddu-406]], [[ddu-esp-43-09]], [[ddu-esp-48-09]], [[ddu-esp-20-08]], [[ddu-536]], [[ddu-195]], [[ddu-esp-14-10]], [[ddu-esp-20-10]], [[ddu-esp-31-10]], [[ddu-548]].
 
 ## Vacíos conocidos
 

@@ -18,13 +18,13 @@ relaciones:
 
 ## Qué es
 
-Solicitud oficial del permiso de reconstrucción [[oguc-5.1.4]]: volver a construir o reproducir total o parcialmente una edificación que contó con permiso y recepción definitiva (o anterior a la Ley 4.563), retomando las características de la versión original [[def-oguc-reconstruccion-de-una-edificacion]]. Formulario único nacional [[oguc-1.4.3]]; grupo 2 reemplazado por la DDU 446 (materia según índice) [[ddu-446]]. Sin fecha impresa; metadatos: creado 01-09-2020, modificado 15-05-2021 (lectura del PDF).
+Solicitud oficial del permiso de reconstrucción [[oguc-5.1.4]]: volver a construir o reproducir total o parcialmente una edificación que contó con permiso y recepción definitiva (o anterior a la Ley 4.563), retomando las características de la versión original [[def-oguc-reconstruccion-de-una-edificacion]]. Formulario único nacional [[oguc-1.4.3]]; grupo 2 reemplazado por la DDU 446 [[ddu-446]]. Sin fecha impresa; metadatos: creado 01-09-2020, modificado 15-05-2021 (lectura del PDF).
 
 ## Cuándo se usa
 
 Para pedir el permiso → [[tramite-permiso-alteracion-reparacion-reconstruccion]], con o sin anteproyecto ([[form-2-1.4]]).
 
-Desde el D.S. 10 (D.O. 23.02.26, vigente desde 25.04.2026), la reconstrucción que no intervenga edificios en áreas de protección de recursos de valor patrimonial cultural ni inmuebles declarados en una categoría de protección patrimonial se ejecuta previa declaración jurada de inicio de obras, con los mismos antecedentes del permiso [[oguc-5.1.4]] [[oguc-1.6.3]] → [[tramite-declaracion-jurada-inicio-obras]]; DDU 543 sobre declaraciones juradas (materia según índice) [[ddu-543]]. El índice de formularios lista una DJ de inicio específica para reconstrucción (código 2.1.2.1.4).
+Desde el D.S. 10 (D.O. 23.02.26, vigente desde 25.04.2026), la reconstrucción que no intervenga edificios en áreas de protección de recursos de valor patrimonial cultural ni inmuebles declarados en una categoría de protección patrimonial se ejecuta previa declaración jurada de inicio de obras, con los mismos antecedentes del permiso [[oguc-5.1.4]] [[oguc-1.6.3]] → [[tramite-declaracion-jurada-inicio-obras]]; DDU 543 sobre declaraciones juradas [[ddu-543]]. El índice de formularios lista una DJ de inicio específica para reconstrucción (código 2.1.2.1.4).
 
 ## Quién lo firma
 

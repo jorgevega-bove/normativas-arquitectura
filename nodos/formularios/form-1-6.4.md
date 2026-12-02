@@ -18,7 +18,7 @@ relaciones:
 
 ## Qué es
 
-Formato oficial del **certificado de regularización** que otorga la DOM, con el solo mérito de la totalidad de los antecedentes, a las edificaciones de cualquier destino construidas antes del 31 de julio de 1959 [[oguc-5.1.4]] [[oguc-5.1.1]]. El formulario lo rotula "Permiso y Recepción Definitiva" (lectura del PDF). Grupo 1, distribuido por circulares (materia según índice) [[ddu-458]] [[ddu-520]].
+Formato oficial del **certificado de regularización** que otorga la DOM, con el solo mérito de la totalidad de los antecedentes, a las edificaciones de cualquier destino construidas antes del 31 de julio de 1959 [[oguc-5.1.4]] [[oguc-5.1.1]]. El formulario lo rotula "Permiso y Recepción Definitiva" (lectura del PDF). Grupo 1, distribuido por circulares [[ddu-458]] [[ddu-520]].
 
 ## Cuándo se usa
 

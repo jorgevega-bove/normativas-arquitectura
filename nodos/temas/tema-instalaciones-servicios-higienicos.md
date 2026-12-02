@@ -69,15 +69,13 @@ No abarca el diseño técnico de cada instalación: lo fijan reglamentos sectori
 
 Transcritas:
 - [[ddu-007]] — La zona vertical de seguridad no puede contener instalaciones (nichos de medidores de gas), salvo las de emergencia.
-
-No transcritas (materia según índice):
-- [[ddu-344]] — Ley 20.296 y D.S. 37 de 2015: instalación, mantención y certificación de ascensores (materia según índice).
-- [[ddu-208]] — Declaraciones de instalaciones eléctricas de edificios en la recepción; deja sin efecto el numeral 4 de la DDU 117 (materia según índice).
-- [[ddu-esp-27-10]] — Instalaciones de agua potable y desagüe en oficinas y locales de plantas libres; complementa DDU 208 (materia según índice).
-- [[ddu-329]] — Arts. 4.3.7 y 4.3.9 en relación con el RIDAA (materia según índice).
-- [[ddu-477]] — Autorizaciones exigibles a redes de fibra óptica y nodos de telecomunicaciones (materia según índice).
-- [[ddu-075]] — Art. 69 del Código Sanitario en relación con la LGUC (materia según índice).
-- [[ddu-esp-31-08]] — Arts. 4.1.8 y 4.1.9 y Resolución 7328/1976 de Salud (materia según índice).
+- [[ddu-344]] — Ley 20.296 y D.S. 37 de 2015: instalación, mantención y certificación de ascensores.
+- [[ddu-208]] — Declaraciones de instalaciones eléctricas de edificios en la recepción; deja sin efecto el numeral 4 de la DDU 117.
+- [[ddu-esp-27-10]] — Instalaciones de agua potable y desagüe en oficinas y locales de plantas libres; complementa DDU 208.
+- [[ddu-329]] — Arts. 4.3.7 y 4.3.9 en relación con el RIDAA.
+- [[ddu-477]] — Autorizaciones exigibles a redes de fibra óptica y nodos de telecomunicaciones.
+- [[ddu-075]] — Art. 69 del Código Sanitario en relación con la LGUC.
+- [[ddu-esp-31-08]] — Arts. 4.1.8 y 4.1.9 y Resolución 7328/1976 de Salud.
 
 ## Trámites relacionados
 

@@ -45,16 +45,14 @@ No abarca las normas de estacionamientos en sí (→ [[tema-estacionamientos]]) 
 [[def-oguc-piso-subterraneo]] · [[def-oguc-primer-piso]] · [[def-oguc-suelo-natural]] · [[def-oguc-antejardin]] · [[def-oguc-superficie-util]]
 
 ## Circulares DDU
-
-No transcritas (materia según índice):
-- [[ddu-esp-01-11]] — Art. 2.6.3 inciso 13: distanciamientos y adosamientos de construcciones subterráneas; reemplaza la DDU-esp. 05/2010 por dictamen de Contraloría (materia según índice).
-- [[ddu-189]] — Modificaciones del D.S. 103/2007 al art. 2.6.3 sobre distanciamientos en subterráneo (materia según índice).
-- [[ddu-esp-12-08]] — Numeral 1 del inciso 13° del art. 2.6.3 (materia según índice).
-- [[ddu-esp-60-07]] — Aplicación del art. 2.6.3 en subterráneos (materia según índice).
-- [[ddu-esp-49-09]] — Normas aplicables a construcciones en subterráneos; usos de suelo y PRC (materia según índice).
-- [[ddu-esp-20-07]] — Analiza la definición de piso subterráneo (materia según índice).
-- [[ddu-286]] — "Destino residencial" para contar superficie útil en subterráneos (art. 5.1.12) (materia según índice).
-- [[ddu-181]] y [[ddu-188]] — Socalzados, entibaciones o tensores bajo propiedades vecinas (arts. 5.1.3, 5.8.3 y 5.8.11) (materia según índice).
+- [[ddu-esp-01-11]] — Art. 2.6.3 inciso 13: distanciamientos y adosamientos de construcciones subterráneas; reemplaza la DDU-esp. 05/2010 por dictamen de Contraloría.
+- [[ddu-189]] — Modificaciones del D.S. 103/2007 al art. 2.6.3 sobre distanciamientos en subterráneo.
+- [[ddu-esp-12-08]] — Numeral 1 del inciso 13° del art. 2.6.3.
+- [[ddu-esp-60-07]] — Aplicación del art. 2.6.3 en subterráneos.
+- [[ddu-esp-49-09]] — Normas aplicables a construcciones en subterráneos; usos de suelo y PRC.
+- [[ddu-esp-20-07]] — Analiza la definición de piso subterráneo.
+- [[ddu-286]] — "Destino residencial" para contar superficie útil en subterráneos (art. 5.1.12).
+- [[ddu-181]] y [[ddu-188]] — Socalzados, entibaciones o tensores bajo propiedades vecinas (arts. 5.1.3, 5.8.3 y 5.8.11).
 
 ## Trámites relacionados
 

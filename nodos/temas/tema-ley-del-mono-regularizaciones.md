@@ -56,16 +56,14 @@ No abarca las ampliaciones de vivienda social como obra menor (→ [[tema-obras-
 [[def-oguc-vivienda-social]] · [[def-oguc-vivienda-progresiva]] · [[def-oguc-ampliacion]] · [[def-oguc-edificacion-existente]] · [[def-oguc-equipamiento]]
 
 ## Circulares DDU
-
-No transcritas (materia según índice):
-- [[ddu-521]] — Publicación de la Ley 21.725, que amplía los plazos de la Ley 20.898; deja sin efecto la DDU 467 y reemplaza formularios (materia según índice).
-- [[ddu-523]] — Entrada en vigencia de la Ley 21.741 (fenómenos urbanos consolidados); leyes de regularización y áreas de riesgo (materia según índice).
-- [[ddu-370]] — Vigencia de circulares y formularios de las Leyes 20.563, 20.671, 20.772 y 20.898 (materia según índice).
-- [[ddu-304]] — Aplicación del art. 133 LGUC (dictamen CGR 4056/2015): pago de derechos en regularizaciones (materia según índice).
-- [[ddu-esp-23-07]] y [[ddu-esp-38-07]] — Vigencia del art. 133 LGUC, procedimiento de regularización de construcciones (materia según índice).
-- [[ddu-esp-12-09]] — Art. 166 LGUC y 5.1.4 N° 2 letras A y B: habitabilidad en ampliaciones y regularizaciones anteriores a 1959 (materia según índice).
-- [[ddu-esp-61-09]] — Art. 166 LGUC y 5.1.4 N° 2 letra B: regularización de construcciones anteriores al 31-07-1959 (materia según índice).
-- [[ddu-509]] — Saneamiento y regularización de loteos (Ley 20.234 y modificaciones) (materia según índice).
+- [[ddu-521]] — Publicación de la Ley 21.725, que amplía los plazos de la Ley 20.898; deja sin efecto la DDU 467 y reemplaza formularios.
+- [[ddu-523]] — Entrada en vigencia de la Ley 21.741 (fenómenos urbanos consolidados); leyes de regularización y áreas de riesgo.
+- [[ddu-370]] — Vigencia de circulares y formularios de las Leyes 20.563, 20.671, 20.772 y 20.898.
+- [[ddu-304]] — Aplicación del art. 133 LGUC (dictamen CGR 4056/2015): pago de derechos en regularizaciones.
+- [[ddu-esp-23-07]] y [[ddu-esp-38-07]] — Vigencia del art. 133 LGUC, procedimiento de regularización de construcciones.
+- [[ddu-esp-12-09]] — Art. 166 LGUC y 5.1.4 N° 2 letras A y B: habitabilidad en ampliaciones y regularizaciones anteriores a 1959.
+- [[ddu-esp-61-09]] — Art. 166 LGUC y 5.1.4 N° 2 letra B: regularización de construcciones anteriores al 31-07-1959.
+- [[ddu-509]] — Saneamiento y regularización de loteos (Ley 20.234 y modificaciones).
 
 ## Trámites relacionados
 

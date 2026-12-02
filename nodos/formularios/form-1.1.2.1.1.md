@@ -18,7 +18,7 @@ relaciones:
 
 ## Qué es
 
-El formulario MINVU de declaración jurada de inicio de obras para obras menores de ampliación; es el único medio para presentar esa declaración [[oguc-1.6.4]] [[lguc-119-bis]]. Encabezado: "ART. 1.6.3. y 5.1.4. N°1A de la OGUC" (lectura del PDF). Los formularios de declaraciones juradas fueron distribuidos por la DDU 543, conforme al D.S. 10 de 2025 (materia según índice) [[ddu-543]].
+El formulario MINVU de declaración jurada de inicio de obras para obras menores de ampliación; es el único medio para presentar esa declaración [[oguc-1.6.4]] [[lguc-119-bis]]. Encabezado: "ART. 1.6.3. y 5.1.4. N°1A de la OGUC" (lectura del PDF). Los formularios de declaraciones juradas fueron distribuidos por la DDU 543, conforme al D.S. 10 de 2025 [[ddu-543]].
 
 ## Cuándo se usa
 

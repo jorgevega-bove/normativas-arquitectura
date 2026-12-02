@@ -18,7 +18,7 @@ relaciones:
 
 ## Qué es
 
-El formato del Certificado de Informaciones Previas (CIP) que emite la Dirección de Obras Municipales [[oguc-1.4.4]] [[lguc-116]] → [[doc-certificado-informaciones-previas]]. **Es un documento que llena y firma la DOM**, no el solicitante; quien pide el certificado usa el formulario 5.1 [[form-5.1]]. Forma parte de los formularios únicos distribuidos por la DDU 165 (materia según índice) [[ddu-165]].
+El formato del Certificado de Informaciones Previas (CIP) que emite la Dirección de Obras Municipales [[oguc-1.4.4]] [[lguc-116]] → [[doc-certificado-informaciones-previas]]. **Es un documento que llena y firma la DOM**, no el solicitante; quien pide el certificado usa el formulario 5.1 [[form-5.1]]. Forma parte de los formularios únicos distribuidos por la DDU 165 [[ddu-165]].
 
 ## Cuándo se usa
 

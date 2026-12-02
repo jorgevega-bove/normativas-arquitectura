@@ -78,13 +78,13 @@ Reclamo ante la SEREMI de Vivienda y Urbanismo, aplicable a las resoluciones sob
 - **Urbanización garantizada:** la DOM posterga el certificado de recepción y emite un certificado de urbanización garantizada (no en urbanizaciones voluntarias) → [[tramite-garantia-obras-urbanizacion]] [[oguc-3.4.3]] [[oguc-3.3.1]].
 - **Edificaciones en el loteo:** no puede recibirse ninguna obra en sector urbano si no está recibida la urbanización del barrio o población [[oguc-5.2.6]], salvo la excepción de los loteos con construcción simultánea garantizados → [[tramite-garantia-obras-urbanizacion]]; recepción de las edificaciones → [[tramite-recepcion-definitiva]].
 - **Copropiedad con predio afecto a utilidad pública:** si la urbanización se pidió junto con el permiso de edificación, su recepción debe pedirse antes o junto con la recepción de la edificación [[oguc-3.4.1]].
-- Proyectos sometidos al SEIA: art. 25 bis de la Ley 19.300 en la recepción (materia según índice) [[ddu-488]] [[ddu-501]].
+- Proyectos sometidos al SEIA: art. 25 bis de la Ley 19.300 en la recepción [[ddu-488]] [[ddu-501]].
 
 ## Fundamento
 
 LGUC: [[lguc-12]], [[lguc-69]], [[lguc-118]], [[lguc-130]], [[lguc-134]], [[lguc-135]], [[lguc-136]], [[lguc-144]].
 OGUC: [[oguc-2.2.4]], [[oguc-2.2.4-bis]], [[oguc-2.2.9]], [[oguc-3.3.1]], [[oguc-3.4.1]], [[oguc-3.4.1-bis]], [[oguc-3.4.2]] a [[oguc-3.4.6]], [[oguc-5.2.6]].
-DDU: [[ddu-547]] (lectura directa: recepción tras D.S. 5/2025, p. 17-18); materia según índice: [[ddu-488]], [[ddu-501]].
+DDU: [[ddu-547]] (lectura directa: recepción tras D.S. 5/2025, p. 17-18); antes solo por su materia en el índice (hoy transcritas): [[ddu-488]], [[ddu-501]].
 
 ## Vacíos conocidos
 

@@ -18,7 +18,7 @@ relaciones:
 
 ## Qué es
 
-Solicitud oficial de aprobación de anteproyecto de reconstrucción [[oguc-5.1.5]] [[oguc-1.4.11]]. Reconstrucción es volver a construir o reproducir total o parcialmente una edificación que contó con permiso y recepción definitiva (o anterior a la Ley 4.563), retomando formalmente las características de la versión original [[def-oguc-reconstruccion-de-una-edificacion]]. Formulario único nacional [[oguc-1.4.3]]; grupo 2 reemplazado por la DDU 446 (materia según índice) [[ddu-446]].
+Solicitud oficial de aprobación de anteproyecto de reconstrucción [[oguc-5.1.5]] [[oguc-1.4.11]]. Reconstrucción es volver a construir o reproducir total o parcialmente una edificación que contó con permiso y recepción definitiva (o anterior a la Ley 4.563), retomando formalmente las características de la versión original [[def-oguc-reconstruccion-de-una-edificacion]]. Formulario único nacional [[oguc-1.4.3]]; grupo 2 reemplazado por la DDU 446 [[ddu-446]].
 
 El PDF no trae fecha ni versión impresa; el índice lo da como "versión 2026", pero los metadatos indican última modificación el 08-04-2025 (lectura del PDF).
 

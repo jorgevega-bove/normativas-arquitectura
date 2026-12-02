@@ -49,20 +49,18 @@ Transcritas:
 - [[ddu-168]] — Aplicación de los arts. 2.6.11 a 2.6.14 (sombras, volumen teórico). Modificada por la DDU 456.
 - [[ddu-270]] — Distanciamiento adicional del 2.6.12 (1/6, 1/5, 1/4 de la altura desde 10,5 m), también sobre edificación continua.
 - [[ddu-esp-85-07]] — Suelo natural en terrenos intervenidos (art. 5.1.13).
-
-No transcritas (materia según índice):
-- [[ddu-498]] — Altura del volumen teórico en predio de forma irregular en zona sin límite de altura; modifica la DDU-esp. 16/2008 (materia según índice).
-- [[ddu-497]] — Art. 2.6.12 (retranqueos, distanciamientos y alturas) y 2.6.13 (orientación predominante en plantas ortogonales) (materia según índice).
-- [[ddu-456]] — Art. 2.6.3 incisos 20 a 23: terrazas y elementos exteriores en la parte superior de los edificios, pisos mecánicos (materia según índice).
-- [[ddu-369]] — Art. 2.6.12; complementa DDU 168 y 270 (materia según índice).
-- [[ddu-354]] — Art. 2.6.11 cuando el proyecto tiene adosamiento y elementos exteriores del 2.6.3 (materia según índice).
-- [[ddu-352]] — Incisos 6° del 2.6.2 y 19° del 2.6.3: adosamientos, rasantes y distanciamientos (materia según índice).
-- [[ddu-322]] — Elementos exteriores en la parte superior de edificios acogidos al art. 6.1.8 (materia según índice).
-- [[ddu-311]] — Plano horizontal para calcular la sombra proyectada (art. 2.6.13 N° 1) (materia según índice).
-- [[ddu-450]] — Aerogeneradores y parques eólicos: distanciamientos y rasantes (materia según índice).
-- [[ddu-esp-71-07]] — Retranqueos en el cálculo del volumen teórico (materia según índice).
-- [[ddu-esp-80-07]] — Aplicación conjunta de los arts. 2.6.11 y 2.6.3 (materia según índice).
-- [[ddu-esp-16-08]] — Sombra proyectada en predio irregular en zona sin límite de altura; su punto 4 fue modificado por la DDU 498 (materia según índice).
+- [[ddu-498]] — Altura del volumen teórico en predio de forma irregular en zona sin límite de altura; modifica la DDU-esp. 16/2008.
+- [[ddu-497]] — Art. 2.6.12 (retranqueos, distanciamientos y alturas) y 2.6.13 (orientación predominante en plantas ortogonales).
+- [[ddu-456]] — Art. 2.6.3 incisos 20 a 23: terrazas y elementos exteriores en la parte superior de los edificios, pisos mecánicos.
+- [[ddu-369]] — Art. 2.6.12; complementa DDU 168 y 270.
+- [[ddu-354]] — Art. 2.6.11 cuando el proyecto tiene adosamiento y elementos exteriores del 2.6.3.
+- [[ddu-352]] — Incisos 6° del 2.6.2 y 19° del 2.6.3: adosamientos, rasantes y distanciamientos.
+- [[ddu-322]] — Elementos exteriores en la parte superior de edificios acogidos al art. 6.1.8.
+- [[ddu-311]] — Plano horizontal para calcular la sombra proyectada (art. 2.6.13 N° 1).
+- [[ddu-450]] — Aerogeneradores y parques eólicos: distanciamientos y rasantes.
+- [[ddu-esp-71-07]] — Retranqueos en el cálculo del volumen teórico.
+- [[ddu-esp-80-07]] — Aplicación conjunta de los arts. 2.6.11 y 2.6.3.
+- [[ddu-esp-16-08]] — Sombra proyectada en predio irregular en zona sin límite de altura; su punto 4 fue modificado por la DDU 498.
 
 ## Trámites relacionados
 
@@ -78,7 +76,7 @@ No transcritas (materia según índice):
 
 - **Dependencia del plan regulador:** el PRC puede fijar normas propias o modificar las rasantes por enmienda ([[oguc-2.1.13]]); confirmar siempre en el CIP. Un PRC que permite aislada sobre continua cambia el nivel de aplicación ([[oguc-2.6.3]]).
 - **DDU 168 modificada:** según la nota de [[ddu-168]], fue modificada por la DDU 456; leer ambas antes de aplicar.
-- **DDU-esp. 16/2008:** su punto 4 fue modificado por la DDU 498 y la DDU-esp. 58/2007 quedó sin efecto (materia según índice).
+- **DDU-esp. 16/2008:** su punto 4 fue modificado por la DDU 498 y la DDU-esp. 58/2007 quedó sin efecto.
 - **Responsabilidad:** la DOM y el revisor independiente no verifican los cálculos de sombras; responde el arquitecto autor ([[oguc-2.6.11]], [[oguc-1.2.4]]).
 
 <!-- generado:inicio -->

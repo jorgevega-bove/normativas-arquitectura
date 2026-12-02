@@ -88,14 +88,14 @@ El CMN debe fundar técnicamente un pronunciamiento negativo e informar al inter
 - **Obras sin autorización en zona típica:** se denuncian como obra nueva ante el juez civil, además de las multas de la ley [[ds-223-2016-29]]; multa de 5 a 200 UTM y paralización con fuerza pública [[ley-17288-30]] [[ley-17288-12]].
 - **Hallazgos arqueológicos durante la obra:** aviso inmediato a la Secretaría Técnica del CMN, resguardo y, si es indispensable, paralizar el área [[ley-17288-26]].
 - **Ley 20.898:** las viviendas en zonas típicas o monumentos nacionales no pueden regularizarse por la Ley del Mono (lectura directa de PDF: DDU 521, p. 6) [[ddu-521]] → [[tramite-regularizacion-vivienda-ley-20898]].
-- Reconocimiento de monumentos y zonas típicas en los planes reguladores (materia según índice) [[ddu-400]] [[ddu-404]]; monumentos arqueológicos en los IPT [[ddu-292]].
+- Reconocimiento de monumentos y zonas típicas en los planes reguladores [[ddu-400]] [[ddu-404]]; monumentos arqueológicos en los IPT [[ddu-292]].
 
 ## Fundamento
 
 Ley 17.288: [[ley-17288-1]], [[ley-17288-9]], [[ley-17288-11]], [[ley-17288-12]], [[ley-17288-26]], [[ley-17288-26-bis]], [[ley-17288-29]], [[ley-17288-30]].
 D.S. 223/2016: [[ds-223-2016-3]], [[ds-223-2016-11]], [[ds-223-2016-16]] a [[ds-223-2016-18]], [[ds-223-2016-20]] a [[ds-223-2016-29]].
 LGUC: [[lguc-60-bis]]. OGUC: [[oguc-1.4.2]], [[oguc-1.4.4]], [[oguc-1.6.3]], [[oguc-2.1.18]], [[oguc-5.1.4]], [[def-oguc-monumento-nacional]], [[def-oguc-inmueble-de-conservacion-historica]], [[def-oguc-zona-de-conservacion-historica]]. LGUC: [[lguc-116]].
-DDU: [[ddu-542]] (p. 4) y [[ddu-521]] (p. 6) leídas del PDF; materia según índice: [[ddu-400]], [[ddu-404]], [[ddu-292]].
+DDU: [[ddu-542]] (p. 4) y [[ddu-521]] (p. 6) leídas del PDF; antes solo por su materia en el índice (hoy transcritas): [[ddu-400]], [[ddu-404]], [[ddu-292]].
 
 ## Vacíos conocidos
 

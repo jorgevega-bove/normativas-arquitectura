@@ -85,40 +85,38 @@ No abarca los plazos de la DOM, el silencio ni los reclamos (→ [[tema-plazos-s
 [[def-oguc-obra-nueva]] · [[def-oguc-ampliacion]] · [[def-oguc-alteracion]] · [[def-oguc-reparacion]] · [[def-oguc-reconstruccion-de-una-edificacion]] · [[def-oguc-obra-menor]] · [[def-oguc-anteproyecto]] · [[def-oguc-proyecto]] · [[def-oguc-modificacion-de-proyecto]] · [[def-oguc-construccion-por-partes]] · [[def-oguc-construccion-simultanea]] · [[def-oguc-obra-gruesa-habitable]] · [[def-oguc-edificacion-existente]] · [[def-oguc-normas-urbanisticas]] · [[def-oguc-condiciones-urbanisticas]] · [[def-oguc-libro-de-obras]] · [[def-oguc-propietario]] · [[def-oguc-proyectista]] · [[def-oguc-supervisor]] · [[def-oguc-constructor]]
 
 ## Circulares DDU
-
-No transcritas (materia según índice):
-- [[ddu-531]] — Arts. 5.1.17 y 5.1.18: modificación de proyecto; complementa la DDU 328 (materia según índice).
-- [[ddu-328]] — Inciso segundo del art. 5.1.18: condiciones y cálculo del aumento de superficie edificada (materia según índice).
-- [[ddu-esp-21-07]] — Aplicación de los arts. 5.1.17 y 5.1.18 (materia según índice).
-- [[ddu-esp-17-07]] — Aplicación del art. 5.1.18 (materia según índice).
-- [[ddu-esp-21-10]] — Normas aplicables a un permiso en relación con un anteproyecto y con la modificación de proyecto (materia según índice).
-- [[ddu-esp-70-07]] — Vigencia de materias en anteproyecto (materia según índice).
-- [[ddu-533]] — Prórroga extraordinaria de permisos sin inicio de obras (D.S. 33 de 2024) (materia según índice).
-- [[ddu-350]] — Caducidad, invalidación o desistimiento de permisos de edificación (materia según índice).
-- [[ddu-542]] — D.S. 10 de 2025: técnicas habilitantes alternativas al permiso; declaraciones juradas (materia según índice).
-- [[ddu-543]] — Formularios únicos nacionales de declaraciones juradas (D.S. 10 de 2025) (materia según índice).
-- [[ddu-484]] — Fecha de ingreso de un expediente electrónico (arts. 1.1.3 y 1.4.2) (materia según índice).
-- [[ddu-463]] — Ingreso de solicitudes en papel o digital (Ley 21.180) (materia según índice).
-- [[ddu-457]] — Las solicitudes no pueden ser suscritas por dos o más profesionales en cada ámbito (materia según índice).
-- [[ddu-312]] — Ley 20.917 que modifica el art. 116 LGUC: CIP (materia según índice).
-- [[ddu-esp-87-07]] — Normativa aplicable a los Certificados de Informaciones Previas (materia según índice).
-- [[ddu-385]] — Modificación de deslindes como condición para emitir el CIP (materia según índice).
-- [[ddu-367]] — Trimestre a considerar para calcular los derechos del permiso (materia según índice).
-- [[ddu-esp-06-08]] — Art. 131 LGUC y 5.1.14 N° 2: rebaja de derechos por unidades repetidas (materia según índice).
-- [[ddu-esp-04-08]] y [[ddu-esp-08-15]] — Consignación de hasta 10% del derecho al ingreso (art. 126 LGUC) (materia según índice).
-- [[ddu-esp-06-07]] y [[ddu-esp-24-07]] — Derechos municipales en la modificación de proyecto (materia según índice).
-- [[ddu-319]] — Art. 5.2.8: variaciones menores aprobadas junto con la recepción definitiva (materia según índice).
-- [[ddu-317]] — Aplicación del art. 5.1.23 (construcción por partes) (materia según índice).
-- [[ddu-326]] y [[ddu-384]] — Inciso quinto del art. 5.2.6 (materia según índice).
-- [[ddu-508]] — Recepción de obras (art. 5.2.6) en el marco de la Ley 21.450 (materia según índice).
-- [[ddu-504]] — Recepción de edificaciones en loteos con construcción simultánea y urbanización garantizada (materia según índice).
-- [[ddu-488]] y [[ddu-501]] — Recepción definitiva y art. 25 bis de la Ley 19.300 (SEIA) (materia según índice).
-- [[ddu-443]] — Informe de pertinencia del SEA y RCA como requisito previo del permiso (materia según índice).
-- [[ddu-esp-35-09]] — Modificación de proyecto en obra aprobada como "obra gruesa habitable" (arts. 5.1.17, 5.2.2, 5.2.8) (materia según índice).
-- [[ddu-esp-17-10]] y [[ddu-235]] — Plan de evacuación exigido en la recepción (art. 144 LGUC) (materia según índice).
-- [[ddu-esp-72-07]] — Art. 5.2.6 N° 7: ensayes de hormigón (materia según índice).
-- [[ddu-444]] y [[ddu-471]] — Postergación de permisos del art. 117 LGUC (materia según índice).
-- [[ddu-057]] — Dos o más permisos de edificación en un mismo predio (materia según índice).
+- [[ddu-531]] — Arts. 5.1.17 y 5.1.18: modificación de proyecto; complementa la DDU 328.
+- [[ddu-328]] — Inciso segundo del art. 5.1.18: condiciones y cálculo del aumento de superficie edificada.
+- [[ddu-esp-21-07]] — Aplicación de los arts. 5.1.17 y 5.1.18.
+- [[ddu-esp-17-07]] — Aplicación del art. 5.1.18.
+- [[ddu-esp-21-10]] — Normas aplicables a un permiso en relación con un anteproyecto y con la modificación de proyecto.
+- [[ddu-esp-70-07]] — Vigencia de materias en anteproyecto.
+- [[ddu-533]] — Prórroga extraordinaria de permisos sin inicio de obras (D.S. 33 de 2024).
+- [[ddu-350]] — Caducidad, invalidación o desistimiento de permisos de edificación.
+- [[ddu-542]] — D.S. 10 de 2025: técnicas habilitantes alternativas al permiso; declaraciones juradas.
+- [[ddu-543]] — Formularios únicos nacionales de declaraciones juradas (D.S. 10 de 2025).
+- [[ddu-484]] — Fecha de ingreso de un expediente electrónico (arts. 1.1.3 y 1.4.2).
+- [[ddu-463]] — Ingreso de solicitudes en papel o digital (Ley 21.180).
+- [[ddu-457]] — Las solicitudes no pueden ser suscritas por dos o más profesionales en cada ámbito.
+- [[ddu-312]] — Ley 20.917 que modifica el art. 116 LGUC: CIP.
+- [[ddu-esp-87-07]] — Normativa aplicable a los Certificados de Informaciones Previas.
+- [[ddu-385]] — Modificación de deslindes como condición para emitir el CIP.
+- [[ddu-367]] — Trimestre a considerar para calcular los derechos del permiso.
+- [[ddu-esp-06-08]] — Art. 131 LGUC y 5.1.14 N° 2: rebaja de derechos por unidades repetidas.
+- [[ddu-esp-04-08]] y [[ddu-esp-08-15]] — Consignación de hasta 10% del derecho al ingreso (art. 126 LGUC).
+- [[ddu-esp-06-07]] y [[ddu-esp-24-07]] — Derechos municipales en la modificación de proyecto.
+- [[ddu-319]] — Art. 5.2.8: variaciones menores aprobadas junto con la recepción definitiva.
+- [[ddu-317]] — Aplicación del art. 5.1.23 (construcción por partes).
+- [[ddu-326]] y [[ddu-384]] — Inciso quinto del art. 5.2.6.
+- [[ddu-508]] — Recepción de obras (art. 5.2.6) en el marco de la Ley 21.450.
+- [[ddu-504]] — Recepción de edificaciones en loteos con construcción simultánea y urbanización garantizada.
+- [[ddu-488]] y [[ddu-501]] — Recepción definitiva y art. 25 bis de la Ley 19.300 (SEIA).
+- [[ddu-443]] — Informe de pertinencia del SEA y RCA como requisito previo del permiso.
+- [[ddu-esp-35-09]] — Modificación de proyecto en obra aprobada como "obra gruesa habitable" (arts. 5.1.17, 5.2.2, 5.2.8).
+- [[ddu-esp-17-10]] y [[ddu-235]] — Plan de evacuación exigido en la recepción (art. 144 LGUC).
+- [[ddu-esp-72-07]] — Art. 5.2.6 N° 7: ensayes de hormigón.
+- [[ddu-444]] y [[ddu-471]] — Postergación de permisos del art. 117 LGUC.
+- [[ddu-057]] — Dos o más permisos de edificación en un mismo predio.
 
 ## Trámites relacionados
 

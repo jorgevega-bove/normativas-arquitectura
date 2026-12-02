@@ -64,16 +64,14 @@ No abarca la cuota de estacionamientos para personas con discapacidad en detalle
 [[def-oguc-accesibilidad-universal]] · [[def-oguc-diseno-universal]] · [[def-oguc-ruta-accesible]] · [[def-oguc-persona-con-discapacidad]] · [[def-oguc-edificio-de-uso-publico]] · [[def-oguc-edificacion-colectiva]] · [[def-oguc-huella-podotactil]] · [[def-oguc-simbolo-internacional-de-accesibilidad-sia]] · [[def-oguc-ascensor-especial]] · [[def-oguc-vereda]]
 
 ## Circulares DDU
-
-No transcritas (materia según índice):
-- [[ddu-351]] — D.S. 50 de 2015 (D.O. 04.03.2016), que modifica la OGUC en materia de accesibilidad universal (materia según índice).
-- [[ddu-395]] — Art. 4.1.7 numeral 1: extensión de la ruta accesible; complementa DDU 351 (materia según índice).
-- [[ddu-402]] — Art. 4.1.7: rampas de acceso en edificios; complementa DDU 351 (materia según índice).
-- [[ddu-373]] — Arts. 6.1.8 y 4.1.7: viviendas económicas, superficie de patio (materia según índice).
-- [[ddu-435]] — Condiciones de accesibilidad en autorizaciones del art. 55 LGUC y art. 2.2.4 bis, hoy 2.2.4 Bis A (materia según índice).
-- [[ddu-137]] — Diseño, accesibilidad y habilitación de edificios de uso público y colectivos existentes (D.S. 201/98 y D.S. 32/02) (materia según índice).
-- [[ddu-115]] — Normas para personas con discapacidad en edificios con afluencia de público según D.S. 32 (materia según índice).
-- [[ddu-esp-36-07]] — Aplicación del art. 2.4.2 en materia de discapacidad (materia según índice).
+- [[ddu-351]] — D.S. 50 de 2015 (D.O. 04.03.2016), que modifica la OGUC en materia de accesibilidad universal.
+- [[ddu-395]] — Art. 4.1.7 numeral 1: extensión de la ruta accesible; complementa DDU 351.
+- [[ddu-402]] — Art. 4.1.7: rampas de acceso en edificios; complementa DDU 351.
+- [[ddu-373]] — Arts. 6.1.8 y 4.1.7: viviendas económicas, superficie de patio.
+- [[ddu-435]] — Condiciones de accesibilidad en autorizaciones del art. 55 LGUC y art. 2.2.4 bis, hoy 2.2.4 Bis A.
+- [[ddu-137]] — Diseño, accesibilidad y habilitación de edificios de uso público y colectivos existentes (D.S. 201/98 y D.S. 32/02).
+- [[ddu-115]] — Normas para personas con discapacidad en edificios con afluencia de público según D.S. 32.
+- [[ddu-esp-36-07]] — Aplicación del art. 2.4.2 en materia de discapacidad.
 
 ## Trámites relacionados
 

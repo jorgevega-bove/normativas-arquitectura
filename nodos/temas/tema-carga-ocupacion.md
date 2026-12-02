@@ -60,9 +60,7 @@ No abarca el diseño de las vías de evacuación en sí (→ [[tema-escaleras-ra
 [[def-oguc-carga-de-ocupacion]] · [[def-oguc-edificio-de-uso-publico]] · [[def-oguc-superficie-util]] · [[def-oguc-superficie-edificada]] · [[def-oguc-estudio-de-evacuacion]] · [[def-oguc-equipamiento]] · [[def-oguc-obra-menor]]
 
 ## Circulares DDU
-
-No transcritas (materia según índice):
-- [[ddu-esp-13-08]] — Carga de ocupación en locales con destino educacional (materia según índice).
+- [[ddu-esp-13-08]] — Carga de ocupación en locales con destino educacional.
 
 ## Trámites relacionados
 

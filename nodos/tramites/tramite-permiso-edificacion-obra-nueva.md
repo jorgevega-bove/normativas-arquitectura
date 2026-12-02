@@ -113,7 +113,7 @@ Si se piden en el mismo expediente demolición, instalación de faenas, grúas y
 - [[form-18]] Presentación para hacer valer el silencio administrativo negativo [[lguc-118]].
 - [[form-2.1.2.1.1]] Declaración jurada de inicio de obras, obra nueva (solo en los casos especiales que se indican abajo) [[oguc-1.6.4]].
 
-La DOM debe entregar el formulario único nacional de cada actuación, que contiene la lista de antecedentes [[oguc-1.4.3]]. Los formularios del grupo 2 (permisos de edificación) fueron distribuidos por circular (materia según índice) [[ddu-446]].
+La DOM debe entregar el formulario único nacional de cada actuación, que contiene la lista de antecedentes [[oguc-1.4.3]]. Los formularios del grupo 2 (permisos de edificación) fueron distribuidos por circular [[ddu-446]].
 
 ## Pasos
 
@@ -137,15 +137,15 @@ La DOM debe entregar el formulario único nacional de cada actuación, que conti
 - Los plazos valen tanto para la revisión inicial como para la revisión posterior de las observaciones subsanadas [[oguc-1.4.10]].
 - Si el proyecto requiere dos o más aprobaciones o permisos, se aprueban en un solo expediente y en una misma oportunidad [[oguc-1.4.10]].
 - **Atención (discrepancia):** el art. 1.4.10 de la OGUC todavía dice 30 días (15 con revisor independiente **o arquitecto proyectista**, según corresponda) [[oguc-1.4.10]], mientras que el art. 118 de la LGUC, reemplazado por la Ley 21.826 (D.O. 24.06.2026), fija 25 días hábiles y solo menciona al revisor independiente [[lguc-118]]. Ante diferencia, prima la ley sobre el reglamento (práctica, sin norma). No hay en el índice una circular DDU sobre la Ley 21.826 (vacío detectado).
-- Vigencia: el permiso **caduca a los 3 años** si no se iniciaron las obras o si estuvieron paralizadas ese lapso; la obra se entiende iniciada con los trazados y el comienzo de las excavaciones [[oguc-1.4.17]] [[lguc-120]]. Caducidad, invalidación y desistimiento: ver circular (materia según índice) [[ddu-350]].
+- Vigencia: el permiso **caduca a los 3 años** si no se iniciaron las obras o si estuvieron paralizadas ese lapso; la obra se entiende iniciada con los trazados y el comienzo de las excavaciones [[oguc-1.4.17]] [[lguc-120]]. Caducidad, invalidación y desistimiento: ver circular [[ddu-350]].
 
 ## Costos o derechos
 
 - Derecho municipal de obra nueva: **1,5 % del presupuesto** [[lguc-130]] [[oguc-5.1.6]].
-- El presupuesto se calcula con la tabla de costos unitarios por m² del MINVU, según tipo y materiales [[lguc-126]] [[lguc-127]] [[oguc-5.1.14]]. Trimestre a considerar: ver circular (materia según índice) [[ddu-367]].
+- El presupuesto se calcula con la tabla de costos unitarios por m² del MINVU, según tipo y materiales [[lguc-126]] [[lguc-127]] [[oguc-5.1.14]]. Trimestre a considerar: ver circular [[ddu-367]].
 - **Rebaja de 30 %** si se acompaña informe favorable de revisor independiente; la rebaja incluye su participación en el permiso y en la recepción definitiva [[lguc-116-bis]] [[oguc-5.1.14]].
 - Rebaja por unidades repetidas (viviendas): 0 % las dos primeras, luego 10 % a 50 % por tramos [[lguc-131]] [[oguc-5.1.14]].
-- Consignación al ingreso: hasta 10 % del derecho, descontable [[lguc-126]] [[oguc-5.1.14]]. Ver circulares específicas sobre el monto de consignación (materia según índice) [[ddu-esp-04-08]] [[ddu-esp-08-15]].
+- Consignación al ingreso: hasta 10 % del derecho, descontable [[lguc-126]] [[oguc-5.1.14]]. Ver circulares específicas sobre el monto de consignación [[ddu-esp-04-08]] [[ddu-esp-08-15]].
 - Facilidades de pago en cuotas bimestrales o trimestrales, que deben estar pagadas antes de la recepción definitiva [[lguc-128]] [[oguc-5.1.14]].
 - Las edificaciones fiscales también pagan derechos [[lguc-130]].
 
@@ -157,7 +157,7 @@ La DOM debe entregar el formulario único nacional de cada actuación, que conti
 - La resolución que declara inadmisible la solicitud también es reclamable por la misma vía [[lguc-118]].
 - Interpuesto el reclamo, la DOM debe inhibirse de revisar esa misma resolución [[lguc-118-quater]].
 - Los terceros (vecinos u otros interesados) también pueden reclamar contra el permiso otorgado, en el mismo plazo de 30 días [[lguc-118-bis]], contado desde la publicación mensual del permiso [[lguc-116-bis-c]].
-- Plazos de las DOM y de las SEREMI en reclamos: ver circular (materia según índice) [[ddu-284]].
+- Plazos de las DOM y de las SEREMI en reclamos: ver circular [[ddu-284]].
 
 ## Casos especiales
 
@@ -169,7 +169,7 @@ La DOM debe entregar el formulario único nacional de cada actuación, que conti
   1. que sea (a) vivienda construida con subsidio del D.S. 10 de 2015 (Programa de Habitabilidad Rural), tipología construcción en sitio del residente, o (b) en área rural, uso actividades productivas o infraestructura, solo con porterías, oficinas, casa del cuidador, comedores, casinos, servicios higiénicos u otras similares, hasta 100 m² edificados en total;
   2. que no esté en áreas afectas a utilidad pública, de riesgo, de restricción o de protección, ni en inmuebles con protección patrimonial;
   3. que no contemple cesión directa de terreno (art. 2.2.5 bis).
-  La DDU 542 aclara que la declaración jurada es obligatoria para esas obras y que la DOM no puede otorgar permiso en esos casos (lectura directa del PDF de la DDU 542, p. 3) [[ddu-542]]. Se usa el formulario [[form-2.1.2.1.1]], firmado por propietario, arquitecto y demás profesionales [[oguc-1.6.4]]; se acompañan los mismos antecedentes del permiso [[oguc-5.1.6]] [[oguc-1.6.5]]; se paga 0,75 % del presupuesto [[lguc-130]] [[oguc-1.6.3]]; la DOM emite el giro dentro del tercer día hábil y, pagado, archiva y entrega comprobante, con el cual se puede construir [[oguc-1.6.6]] [[lguc-119-bis]]. Hay 3 años para ejecutar la obra [[oguc-1.6.7]]. Al terminar se presenta la declaración jurada de término [[form-2.1.2.3.1]] [[oguc-1.6.11]]. Instrucciones y formularios de declaraciones juradas: [[ddu-542]] [[ddu-543]] (materia según índice).
+  La DDU 542 aclara que la declaración jurada es obligatoria para esas obras y que la DOM no puede otorgar permiso en esos casos (lectura directa del PDF de la DDU 542, p. 3) [[ddu-542]]. Se usa el formulario [[form-2.1.2.1.1]], firmado por propietario, arquitecto y demás profesionales [[oguc-1.6.4]]; se acompañan los mismos antecedentes del permiso [[oguc-5.1.6]] [[oguc-1.6.5]]; se paga 0,75 % del presupuesto [[lguc-130]] [[oguc-1.6.3]]; la DOM emite el giro dentro del tercer día hábil y, pagado, archiva y entrega comprobante, con el cual se puede construir [[oguc-1.6.6]] [[lguc-119-bis]]. Hay 3 años para ejecutar la obra [[oguc-1.6.7]]. Al terminar se presenta la declaración jurada de término [[form-2.1.2.3.1]] [[oguc-1.6.11]]. Instrucciones y formularios de declaraciones juradas: [[ddu-542]] [[ddu-543]].
 - **Proyectos tipo** (art. 5.1.28): reemplazan varios antecedentes por el expediente del proyecto tipo, más un informe de ingeniero civil sobre el subsuelo [[oguc-5.1.6]].
 - **IMIV obligatorio:** para otorgar el permiso hay que presentar la resolución que aprueba el IMIV o la certificación del silencio positivo [[oguc-5.1.6]].
 - **Fuera del límite urbano:** cumplir el art. 55 de la LGUC [[oguc-5.1.6]] [[lguc-55]].
@@ -179,13 +179,13 @@ La DOM debe entregar el formulario único nacional de cada actuación, que conti
 - **Cambio de profesional:** el propietario avisa de inmediato a la DOM y tiene 15 días para nombrar reemplazante; mientras tanto se suspende el trámite o la obra [[oguc-5.1.20]].
 - **Modificaciones después del permiso:** se tramitan como modificación de proyecto [[lguc-119]] [[oguc-5.1.17]]; si cambian las normas entre permiso y recepción, el propietario puede acogerse a las nuevas o modificar con las antiguas hasta +5 % de superficie [[oguc-5.1.18]] → [[tramite-modificacion-proyecto]].
 - **Postergación de permisos** por estudios de modificación del plan regulador: hasta 3 meses, prorrogable hasta 12; no afecta solicitudes ya ingresadas ni anteproyectos vigentes [[lguc-117]] [[oguc-1.4.11]] [[oguc-1.4.18]].
-- **Ley 21.718 (agilización de permisos):** circulares que informan su publicación, vigencia e instrucciones (materia según índice) [[ddu-511]] [[ddu-513]] [[ddu-525]].
+- **Ley 21.718 (agilización de permisos):** circulares que informan su publicación, vigencia e instrucciones [[ddu-511]] [[ddu-513]] [[ddu-525]].
 
 ## Fundamento
 
 LGUC: [[lguc-116]], [[lguc-116-bis]], [[lguc-116-bis-a]], [[lguc-116-bis-c]], [[lguc-117]], [[lguc-118]], [[lguc-118-bis]], [[lguc-118-quater]], [[lguc-119]], [[lguc-119-bis]], [[lguc-120]], [[lguc-12]], [[lguc-126]], [[lguc-127]], [[lguc-128]], [[lguc-130]], [[lguc-131]].
 OGUC: [[oguc-1.2.1]], [[oguc-1.2.2]], [[oguc-1.2.4]], [[oguc-1.2.5]], [[oguc-1.4.1]], [[oguc-1.4.2]], [[oguc-1.4.3]], [[oguc-1.4.4]], [[oguc-1.4.7]], [[oguc-1.4.9]], [[oguc-1.4.10]], [[oguc-1.4.11]], [[oguc-1.4.17]], [[oguc-1.4.20]], [[oguc-1.6.3]] a [[oguc-1.6.7]], [[oguc-5.1.3]], [[oguc-5.1.4]], [[oguc-5.1.6]], [[oguc-5.1.7]], [[oguc-5.1.14]] a [[oguc-5.1.20]], [[oguc-5.1.25]], [[oguc-5.1.26]].
-DDU (solo materia según índice, salvo la 542, leída del PDF): [[ddu-446]], [[ddu-542]], [[ddu-543]], [[ddu-511]], [[ddu-513]], [[ddu-525]], [[ddu-284]], [[ddu-350]], [[ddu-367]], [[ddu-esp-04-08]], [[ddu-esp-08-15]].
+DDU (solo según el índice, salvo la 542, leída del PDF): [[ddu-446]], [[ddu-542]], [[ddu-543]], [[ddu-511]], [[ddu-513]], [[ddu-525]], [[ddu-284]], [[ddu-350]], [[ddu-367]], [[ddu-esp-04-08]], [[ddu-esp-08-15]].
 
 <!-- generado:inicio -->
 ## Referenciado por

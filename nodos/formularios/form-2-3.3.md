@@ -18,13 +18,13 @@ relaciones:
 
 ## Qué es
 
-Solicitud oficial del permiso de alteración de una edificación existente [[oguc-5.1.4]]: supresión o adición que afecte la estructura o fachadas, y obras de restauración, rehabilitación o remodelación [[def-oguc-alteracion]]. Formulario único nacional [[oguc-1.4.3]]; grupo 2 reemplazado por la DDU 446 (materia según índice) [[ddu-446]]. El PDF no trae fecha impresa; metadatos: creado 01-09-2020, modificado 27-11-2020 (lectura del PDF).
+Solicitud oficial del permiso de alteración de una edificación existente [[oguc-5.1.4]]: supresión o adición que afecte la estructura o fachadas, y obras de restauración, rehabilitación o remodelación [[def-oguc-alteracion]]. Formulario único nacional [[oguc-1.4.3]]; grupo 2 reemplazado por la DDU 446 [[ddu-446]]. El PDF no trae fecha impresa; metadatos: creado 01-09-2020, modificado 27-11-2020 (lectura del PDF).
 
 ## Cuándo se usa
 
 Para pedir el permiso → [[tramite-permiso-alteracion-reparacion-reconstruccion]], con o sin anteproyecto previo ([[form-2-1.3]]).
 
-Desde el D.S. 10 (D.O. 23.02.26, vigente desde 25.04.2026), las obras de alteración, reparación o reconstrucción que no intervengan edificios en áreas de protección de recursos de valor patrimonial cultural, ni inmuebles declarados en una categoría de protección patrimonial, deben ejecutarse previa presentación de una declaración jurada de inicio de obras con los mismos antecedentes del permiso [[oguc-5.1.4]] [[oguc-1.6.3]] → [[tramite-declaracion-jurada-inicio-obras]]. La DDU 543 trata las declaraciones juradas del D.S. 10 (materia según índice) [[ddu-543]]. En consecuencia, este formulario de permiso queda, en la práctica, para alteraciones en inmuebles o áreas con protección patrimonial; el índice de formularios lista una DJ de inicio específica para alteración (código 2.1.2.1.3).
+Desde el D.S. 10 (D.O. 23.02.26, vigente desde 25.04.2026), las obras de alteración, reparación o reconstrucción que no intervengan edificios en áreas de protección de recursos de valor patrimonial cultural, ni inmuebles declarados en una categoría de protección patrimonial, deben ejecutarse previa presentación de una declaración jurada de inicio de obras con los mismos antecedentes del permiso [[oguc-5.1.4]] [[oguc-1.6.3]] → [[tramite-declaracion-jurada-inicio-obras]]. La DDU 543 trata las declaraciones juradas del D.S. 10 [[ddu-543]]. En consecuencia, este formulario de permiso queda, en la práctica, para alteraciones en inmuebles o áreas con protección patrimonial; el índice de formularios lista una DJ de inicio específica para alteración (código 2.1.2.1.3).
 
 ## Quién lo firma
 

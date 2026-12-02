@@ -18,7 +18,7 @@ relaciones:
 
 ## Qué es
 
-El formulario MINVU para introducir modificaciones en una obra nueva cuya ejecución se habilitó con [[form-2.1.2.1.1]], antes de la declaración jurada de término: se observa el mismo procedimiento de la DJ de inicio y se acompañan los antecedentes del art. 5.1.17 en lo pertinente [[oguc-1.6.8]] [[lguc-119-bis]] [[def-oguc-modificacion-de-proyecto]]. Su encabezado cita el art. 1.6.8 (lectura del PDF). Lo distribuye la DDU 543 (materia según índice) [[ddu-543]]. El PDF no imprime fecha ni versión; sus metadatos indican creación el 23 y modificación el 24 de abril de 2026 (lectura del PDF).
+El formulario MINVU para introducir modificaciones en una obra nueva cuya ejecución se habilitó con [[form-2.1.2.1.1]], antes de la declaración jurada de término: se observa el mismo procedimiento de la DJ de inicio y se acompañan los antecedentes del art. 5.1.17 en lo pertinente [[oguc-1.6.8]] [[lguc-119-bis]] [[def-oguc-modificacion-de-proyecto]]. Su encabezado cita el art. 1.6.8 (lectura del PDF). Lo distribuye la DDU 543 [[ddu-543]]. El PDF no imprime fecha ni versión; sus metadatos indican creación el 23 y modificación el 24 de abril de 2026 (lectura del PDF).
 
 ## Cuándo se usa
 

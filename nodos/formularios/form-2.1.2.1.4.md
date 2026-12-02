@@ -18,7 +18,7 @@ relaciones:
 
 ## Qué es
 
-El formulario que proporciona el MINVU, único medio para presentar la declaración jurada de inicio de obras de una reconstrucción [[oguc-1.6.4]] [[lguc-119-bis]]. Su encabezado cita los arts. 1.6.3 y 5.1.4 de la OGUC (lectura del PDF). Lo distribuye la DDU 543 (materia según índice) [[ddu-543]]. El PDF no imprime fecha ni versión; sus metadatos indican creación el 23 y modificación el 24 de abril de 2026 (lectura del PDF).
+El formulario que proporciona el MINVU, único medio para presentar la declaración jurada de inicio de obras de una reconstrucción [[oguc-1.6.4]] [[lguc-119-bis]]. Su encabezado cita los arts. 1.6.3 y 5.1.4 de la OGUC (lectura del PDF). Lo distribuye la DDU 543 [[ddu-543]]. El PDF no imprime fecha ni versión; sus metadatos indican creación el 23 y modificación el 24 de abril de 2026 (lectura del PDF).
 
 ## Cuándo se usa
 

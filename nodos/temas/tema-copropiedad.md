@@ -70,29 +70,27 @@ No abarca la administración interna del condominio (asambleas, gastos comunes, 
 
 Transcritas:
 - [[ddu-553]] — Condominios de densificación predial de hasta 4 viviendas en zonas de catástrofe se ejecutan con declaración jurada de inicio de obras; modifica la DDU 534.
-
-No transcritas (materia según índice). No hay circulares sobre la Ley 21.442 ni el D.S. 7/2025; las siguientes se dictaron bajo la derogada Ley 19.537:
-- [[ddu-403]] — Art. 2° de la Ley 19.537: bienes comunes edificados (materia según índice).
-- [[ddu-401]] — Estacionamientos de bicicletas en condominios (materia según índice).
-- [[ddu-381]] — El inciso 2° del art. 2.4.2 no aplica a proyectos acogidos a copropiedad (estacionamientos en otros predios) (materia según índice).
-- [[ddu-375]] — Cierre de balcones y terrazas en edificios acogidos; cálculo de superficie del art. 5.1.11 (materia según índice).
-- [[ddu-361]] — Ley 21.014: superficie edificada y superficie útil en copropiedad (materia según índice).
-- [[ddu-358]] — Unidades funcionales independientes (materia según índice).
-- [[ddu-353]] — Condominios tipo A en sitios resultantes de un condominio tipo B (materia según índice).
-- [[ddu-282]] — Autorización sanitaria de piscina de uso público restringido como requisito de recepción de un edificio acogido (materia según índice).
-- [[ddu-204]] — Estacionamientos en condominios tipo A y B (materia según índice).
-- [[ddu-192]] — Ley 19.537: condominios tipo B (materia según índice).
-- [[ddu-178]] — Localización de la cuota mínima obligatoria de estacionamientos (materia según índice).
-- [[ddu-158]] — Constructibilidad y ocupación de suelo por ampliaciones en condominios tipo B (materia según índice).
-- [[ddu-130]] — Ley 19.537: condominios, bienes comunes, unidades, sectores, reglamento, certificado y planos (materia según índice).
-- [[ddu-032]] — Ley 19.537 y subdivisión de terreno (materia según índice).
-- [[ddu-396]] — Declaratorias de utilidad pública y copropiedad (materia según índice).
-- [[ddu-esp-25-07]] — Ampliaciones de unidades DFL 2 en condominios (arts. 6.1.5, 6.1.8 y 4.1.15) (materia según índice).
-- [[ddu-esp-33-07]] — Construcción en terrenos afectos a utilidad pública que se acogen a copropiedad (art. 121 LGUC, 2.2.4 N° 2) (materia según índice).
-- [[ddu-esp-65-07]] — Normativa de seguridad para unidades acogidas que cambian de destino (materia según índice).
-- [[ddu-esp-19-10]] — Art. 2.6.15 para cumplir la cuota de estacionamientos de un proyecto acogido (materia según índice).
-- [[ddu-esp-20-10]] — Loteos DFL 2 en altura y su acogimiento a copropiedad (materia según índice).
-- [[ddu-esp-22-10]] — Ampliaciones de viviendas sociales en condominios (art. 166 LGUC, 5.1.4 N° 2 A, 6.1.11) (materia según índice).
+- [[ddu-403]] — Art. 2° de la Ley 19.537: bienes comunes edificados.
+- [[ddu-401]] — Estacionamientos de bicicletas en condominios.
+- [[ddu-381]] — El inciso 2° del art. 2.4.2 no aplica a proyectos acogidos a copropiedad (estacionamientos en otros predios).
+- [[ddu-375]] — Cierre de balcones y terrazas en edificios acogidos; cálculo de superficie del art. 5.1.11.
+- [[ddu-361]] — Ley 21.014: superficie edificada y superficie útil en copropiedad.
+- [[ddu-358]] — Unidades funcionales independientes.
+- [[ddu-353]] — Condominios tipo A en sitios resultantes de un condominio tipo B.
+- [[ddu-282]] — Autorización sanitaria de piscina de uso público restringido como requisito de recepción de un edificio acogido.
+- [[ddu-204]] — Estacionamientos en condominios tipo A y B.
+- [[ddu-192]] — Ley 19.537: condominios tipo B.
+- [[ddu-178]] — Localización de la cuota mínima obligatoria de estacionamientos.
+- [[ddu-158]] — Constructibilidad y ocupación de suelo por ampliaciones en condominios tipo B.
+- [[ddu-130]] — Ley 19.537: condominios, bienes comunes, unidades, sectores, reglamento, certificado y planos.
+- [[ddu-032]] — Ley 19.537 y subdivisión de terreno.
+- [[ddu-396]] — Declaratorias de utilidad pública y copropiedad.
+- [[ddu-esp-25-07]] — Ampliaciones de unidades DFL 2 en condominios (arts. 6.1.5, 6.1.8 y 4.1.15).
+- [[ddu-esp-33-07]] — Construcción en terrenos afectos a utilidad pública que se acogen a copropiedad (art. 121 LGUC, 2.2.4 N° 2).
+- [[ddu-esp-65-07]] — Normativa de seguridad para unidades acogidas que cambian de destino.
+- [[ddu-esp-19-10]] — Art. 2.6.15 para cumplir la cuota de estacionamientos de un proyecto acogido.
+- [[ddu-esp-20-10]] — Loteos DFL 2 en altura y su acogimiento a copropiedad.
+- [[ddu-esp-22-10]] — Ampliaciones de viviendas sociales en condominios (art. 166 LGUC, 5.1.4 N° 2 A, 6.1.11).
 
 ## Trámites relacionados
 

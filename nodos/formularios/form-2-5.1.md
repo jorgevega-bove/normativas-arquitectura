@@ -18,7 +18,7 @@ relaciones:
 
 ## Qué es
 
-Solicitud oficial de modificación de un proyecto de obra nueva con permiso, antes de su recepción [[oguc-5.1.17]]; corresponde al antecedente n.º 1 de ese artículo (solicitud firmada por propietario y arquitecto, indicando si hay cambio de destino) [[oguc-5.1.17]]. Modificación de proyecto son las variantes o cambios entre el permiso y la recepción definitiva, aumenten o no la superficie o cambien la clasificación o el destino [[def-oguc-modificacion-de-proyecto]]. Formulario único nacional [[oguc-1.4.3]]; grupo 2 reemplazado por la DDU 446 (materia según índice) [[ddu-446]]. Sin fecha impresa; metadatos: creado 01-09-2020, modificado 15-05-2021 (lectura del PDF).
+Solicitud oficial de modificación de un proyecto de obra nueva con permiso, antes de su recepción [[oguc-5.1.17]]; corresponde al antecedente n.º 1 de ese artículo (solicitud firmada por propietario y arquitecto, indicando si hay cambio de destino) [[oguc-5.1.17]]. Modificación de proyecto son las variantes o cambios entre el permiso y la recepción definitiva, aumenten o no la superficie o cambien la clasificación o el destino [[def-oguc-modificacion-de-proyecto]]. Formulario único nacional [[oguc-1.4.3]]; grupo 2 reemplazado por la DDU 446 [[ddu-446]]. Sin fecha impresa; metadatos: creado 01-09-2020, modificado 15-05-2021 (lectura del PDF).
 
 ## Cuándo se usa
 

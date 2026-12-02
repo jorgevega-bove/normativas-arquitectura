@@ -67,26 +67,24 @@ No abarca la regularización (→ [[tema-ley-del-mono-regularizaciones]]), los c
 Transcritas:
 - [[ddu-091]] — Para el límite de uso no habitacional del art. 165 LGUC (20% o 30%), la superficie se calcula sobre el terreno natural, excluyendo los subterráneos del art. 6.1.7.
 - [[ddu-553]] — Condominios de densificación predial en zonas de catástrofe con declaración jurada de inicio de obras.
-
-No transcritas (materia según índice):
-- [[ddu-503]] — Alteración y ampliación en edificaciones colectivas de viviendas económicas destinadas a vivienda social (materia según índice).
-- [[ddu-425]] y [[ddu-374]] — Arts. 58 y 165 LGUC: locales admitidos en conjuntos de viviendas económicas y sus patentes (materia según índice).
-- [[ddu-373]] — Arts. 6.1.8 y 4.1.7: superficie de patio (materia según índice).
-- [[ddu-322]] — Elementos exteriores sobre edificios acogidos al art. 6.1.8 (materia según índice).
-- [[ddu-170]] — Inciso 9° del art. 162 LGUC: jardines infantiles en viviendas económicas (materia según índice).
-- [[ddu-110]] — Arts. 5.1.11 y 6.1.5: cálculo de superficie edificada (materia según índice).
-- [[ddu-296]] y [[ddu-305]] — Art. 50 LGUC y 6.1.12: modificación del PRC por proyectos SERVIU (materia según índice).
-- [[ddu-499]] — Viviendas de interés público destinadas a subsidio de arriendo (arts. 27 y 184 bis LGUC) (materia según índice).
-- [[ddu-esp-32-10]] y [[ddu-esp-14-10]] — Normas aplicables a conjuntos de viviendas económicas (art. 6.1.8) y loteos DFL 2 (art. 6.2.5) (materia según índice).
-- [[ddu-esp-47-09]] — Estacionamientos en conjuntos del art. 6.1.8 (materia según índice).
-- [[ddu-esp-57-07]] y [[ddu-esp-54-09]] — Aplicación del art. 6.2.4 (densificación y subdivisión) (materia según índice).
-- [[ddu-esp-25-07]] — Ampliaciones de unidades DFL 2 en condominios (arts. 6.1.5, 6.1.8 y 4.1.15) (materia según índice).
-- [[ddu-esp-31-10]] — Loteos DFL 2 con lotes sin edificación para equipamiento y reserva (materia según índice).
-- [[ddu-esp-20-10]] — Loteos DFL 2 en altura y copropiedad (materia según índice).
-- [[ddu-esp-43-09]] — Cesiones para equipamiento en loteos con construcción simultánea y loteos DFL 2 (materia según índice).
-- [[ddu-esp-07-08]] — Inciso 1° del art. 165 LGUC (materia según índice).
-- [[ddu-esp-61-07]] — Beneficios tributarios a terrenos de viviendas económicas (materia según índice).
-- [[ddu-esp-12-09]] y [[ddu-esp-22-10]] — Art. 166 LGUC: ampliaciones de vivienda social, progresiva e infraestructura sanitaria (materia según índice).
+- [[ddu-503]] — Alteración y ampliación en edificaciones colectivas de viviendas económicas destinadas a vivienda social.
+- [[ddu-425]] y [[ddu-374]] — Arts. 58 y 165 LGUC: locales admitidos en conjuntos de viviendas económicas y sus patentes.
+- [[ddu-373]] — Arts. 6.1.8 y 4.1.7: superficie de patio.
+- [[ddu-322]] — Elementos exteriores sobre edificios acogidos al art. 6.1.8.
+- [[ddu-170]] — Inciso 9° del art. 162 LGUC: jardines infantiles en viviendas económicas.
+- [[ddu-110]] — Arts. 5.1.11 y 6.1.5: cálculo de superficie edificada.
+- [[ddu-296]] y [[ddu-305]] — Art. 50 LGUC y 6.1.12: modificación del PRC por proyectos SERVIU.
+- [[ddu-499]] — Viviendas de interés público destinadas a subsidio de arriendo (arts. 27 y 184 bis LGUC).
+- [[ddu-esp-32-10]] y [[ddu-esp-14-10]] — Normas aplicables a conjuntos de viviendas económicas (art. 6.1.8) y loteos DFL 2 (art. 6.2.5).
+- [[ddu-esp-47-09]] — Estacionamientos en conjuntos del art. 6.1.8.
+- [[ddu-esp-57-07]] y [[ddu-esp-54-09]] — Aplicación del art. 6.2.4 (densificación y subdivisión).
+- [[ddu-esp-25-07]] — Ampliaciones de unidades DFL 2 en condominios (arts. 6.1.5, 6.1.8 y 4.1.15).
+- [[ddu-esp-31-10]] — Loteos DFL 2 con lotes sin edificación para equipamiento y reserva.
+- [[ddu-esp-20-10]] — Loteos DFL 2 en altura y copropiedad.
+- [[ddu-esp-43-09]] — Cesiones para equipamiento en loteos con construcción simultánea y loteos DFL 2.
+- [[ddu-esp-07-08]] — Inciso 1° del art. 165 LGUC.
+- [[ddu-esp-61-07]] — Beneficios tributarios a terrenos de viviendas económicas.
+- [[ddu-esp-12-09]] y [[ddu-esp-22-10]] — Art. 166 LGUC: ampliaciones de vivienda social, progresiva e infraestructura sanitaria.
 
 ## Trámites relacionados
 

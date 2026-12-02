@@ -18,7 +18,7 @@ relaciones:
 
 ## Qué es
 
-El formato tipo del informe del revisor independiente para la modificación de un proyecto, ya sea con solicitud de modificación del permiso o con declaración jurada de modificación; se rige por el art. 116 bis [[lguc-116-bis]]. Es la contraparte del 15-1 (permiso o inicio) y del 15-3 (recepción o término) [[form-15-1]] [[form-15-3]]. Circulares que distribuyen estos formatos (materia según índice): [[ddu-514]], [[ddu-545]].
+El formato tipo del informe del revisor independiente para la modificación de un proyecto, ya sea con solicitud de modificación del permiso o con declaración jurada de modificación; se rige por el art. 116 bis [[lguc-116-bis]]. Es la contraparte del 15-1 (permiso o inicio) y del 15-3 (recepción o término) [[form-15-1]] [[form-15-3]]. Circulares que distribuyen estos formatos: [[ddu-514]], [[ddu-545]].
 
 ## Cuándo se usa
 

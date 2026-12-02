@@ -57,7 +57,7 @@ Reconstrucción: no se exigen de nuevo los estudios del permiso original (por ej
 
 ## Formularios
 
-- Solicitudes de permiso: alteración [[form-2-3.3]], reconstrucción [[form-2-3.4]], reparación [[form-2-3.5]] (grupo 2; materia según índice) [[ddu-446]] [[ddu-451]].
+- Solicitudes de permiso: alteración [[form-2-3.3]], reconstrucción [[form-2-3.4]], reparación [[form-2-3.5]] (grupo 2) [[ddu-446]] [[ddu-451]].
 - Anteproyecto opcional: alteración [[form-2-1.3]], reconstrucción [[form-2-1.4]] → [[tramite-anteproyecto-edificacion-obra-nueva]].
 - Si debe ir por declaración jurada: [[form-2.1.2.1.3]] (alteración), [[form-2.1.2.1.4]] (reconstrucción), [[form-2.1.2.1.5]] (reparación).
 - Revisor independiente: [[form-15-1]]. Estadística INE: [[form-7-ine]]. Silencio negativo: [[form-18]].
@@ -93,14 +93,14 @@ Silencio negativo ([[form-18]]) [[lguc-118]]; reclamo ante la SEREMI en 30 días
 
 - **Edificios ligados a monumentos o conservación histórica:** solo restauración, rehabilitación o remodelación exigen autorización del CMN o SEREMI según el texto del art. 5.1.4 N° 3 [[oguc-5.1.4]]; la ley dispone que los edificios en inmuebles o zonas de conservación histórica no pueden demolerse ni refaccionarse sin autorización previa de la SEREMI [[lguc-60-bis]]. Autorización previa del CMN en monumentos y zonas típicas → [[tramite-intervencion-monumento-nacional]] [[actor-consejo-monumentos-nacionales]].
 - **Reconstrucción por catástrofe:** régimen especial del art. 116 bis D y art. 5.1.4 de la época (lectura directa de PDF: DDU 431, p. 2) [[ddu-431]]; la reconstrucción de viviendas dañadas en zonas de catástrofe vigentes, fuera de áreas afectas, de riesgo, de restricción y de protección, va por DJ según el párrafo final del N° 2 del art. 7.2.3 [[oguc-7.2.3]] (lectura directa de PDF: DDU 542, p. 5) [[ddu-542]] → [[tema-catastrofe-reconstruccion]].
-- **Edificaciones colectivas de vivienda social:** alteración y ampliación, ver circular (materia según índice) [[ddu-503]].
+- **Edificaciones colectivas de vivienda social:** alteración y ampliación, ver circular [[ddu-503]].
 - **Anteproyecto:** puede pedirse para alteración y reconstrucción [[oguc-1.4.11]] → [[tramite-anteproyecto-edificacion-obra-nueva]].
 
 ## Fundamento
 
 LGUC: [[lguc-12]], [[lguc-60-bis]], [[lguc-116]], [[lguc-116-bis]], [[lguc-118]], [[lguc-118-bis]], [[lguc-119]], [[lguc-119-bis]], [[lguc-120]], [[lguc-130]].
 OGUC: [[oguc-1.2.1]], [[oguc-1.4.2]], [[oguc-1.4.4]], [[oguc-1.4.9]], [[oguc-1.4.10]], [[oguc-1.4.11]], [[oguc-1.4.17]], [[oguc-1.6.3]], [[oguc-4.1.11]], [[oguc-5.1.1]], [[oguc-5.1.4]], [[oguc-5.1.6]], [[oguc-5.1.14]], [[oguc-5.1.16]], [[oguc-5.1.19]], [[oguc-5.1.25]], [[oguc-5.9.5]], [[oguc-7.2.3]]; definiciones citadas en "Qué es".
-DDU leídas del PDF: [[ddu-542]], [[ddu-431]]. Solo materia según índice: [[ddu-446]], [[ddu-451]], [[ddu-503]].
+DDU leídas del PDF: [[ddu-542]], [[ddu-431]]. Antes solo por su materia en el índice (hoy transcritas): [[ddu-446]], [[ddu-451]], [[ddu-503]].
 
 ## Vacíos conocidos
 

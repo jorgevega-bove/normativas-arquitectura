@@ -18,7 +18,7 @@ relaciones:
 
 ## Qué es
 
-Solicitud oficial de aprobación de anteproyecto de obras de edificación de alteración [[oguc-5.1.5]] [[oguc-1.4.11]]. "Alteración" son las obras que implican supresión o adición que afecte un elemento de la estructura o de las fachadas de una edificación existente, y las obras de restauración, rehabilitación o remodelación [[def-oguc-alteracion]]. Es uno de los formularios únicos nacionales [[oguc-1.4.3]]; los del grupo 2 fueron reemplazados por la DDU 446 (materia según índice) [[ddu-446]].
+Solicitud oficial de aprobación de anteproyecto de obras de edificación de alteración [[oguc-5.1.5]] [[oguc-1.4.11]]. "Alteración" son las obras que implican supresión o adición que afecte un elemento de la estructura o de las fachadas de una edificación existente, y las obras de restauración, rehabilitación o remodelación [[def-oguc-alteracion]]. Es uno de los formularios únicos nacionales [[oguc-1.4.3]]; los del grupo 2 fueron reemplazados por la DDU 446 [[ddu-446]].
 
 El PDF no trae fecha ni versión impresa; el índice lo da como "versión 2026", pero los metadatos indican última modificación el 08-04-2025 (lectura del PDF).
 

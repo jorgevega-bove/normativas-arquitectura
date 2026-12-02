@@ -49,30 +49,28 @@ No abarca el trámite de fusión en sí (→ [[tramite-fusion-predial]] y [[tema
 
 Transcritas:
 - [[ddu-esp-03-08]] — El +30% por fusión no permite aumentar la densidad máxima del plan.
-
-No transcritas (materia según índice):
-- [[ddu-496]] — Aplicación del art. 2.6.4 en casos que indica; deja sin efecto la DDU-esp. 35/2007 (materia según índice).
-- [[ddu-453]] — Arts. 2.6.4 y 2.6.18; conjunto armónico (materia según índice).
-- [[ddu-346]] — Inciso 1° del art. 2.6.15 (materia según índice).
-- [[ddu-365]] — Arts. 2.6.3, 2.6.15 y 2.6.16 para permisos en dos o más predios (materia según índice).
-- [[ddu-291]] — Art. 5.1.18 cuando el proyecto es conjunto armónico (materia según índice).
-- [[ddu-161]] — Improcedencia de acoger a conjunto armónico una obra con recepción definitiva (materia según índice).
-- [[ddu-320]] — Aumento de constructibilidad por fusión (art. 63 LGUC) (materia según índice).
-- [[ddu-124]] — Artículo 63 de la LGUC; fusión de terrenos, propietario (materia según índice).
-- [[ddu-407]] — Anteproyecto en predios por fusionar con edificaciones recibidas o permisos vigentes; efectos de la fusión (materia según índice).
-- [[ddu-368]] — Fusión y subdivisión simultánea (materia según índice).
-- [[ddu-esp-14-07]] — Art. 2.6.4: concepto de "manzana existente" (materia según índice).
-- [[ddu-esp-04-09]] — Condiciones para acogerse a conjunto armónico (materia según índice).
-- [[ddu-esp-11-09]] — Requisito de la vía que enfrenta el conjunto armónico (art. 2.6.4) (materia según índice).
-- [[ddu-esp-01-15]] — Condición de dimensión cuando el predio está en dos zonas con distinta superficie predial mínima (materia según índice).
-- [[ddu-esp-05-08]] — Art. 2.6.9: alturas (materia según índice).
-- [[ddu-esp-89-07]], [[ddu-esp-43-07]] y [[ddu-esp-01-08]] — Arts. 2.6.15 y 2.6.16: división en partes y proyectos en dos o más predios (materia según índice).
-- [[ddu-esp-20-08]] — Improcedencia de acoger loteos con construcción simultánea a conjunto armónico (materia según índice).
-- [[ddu-esp-19-10]] — Art. 2.6.15 para cumplir la cuota de estacionamientos en copropiedad (materia según índice).
-- [[ddu-esp-95-07]] — Modificación de proyecto de conjunto armónico sobre varios predios (materia según índice).
-- [[ddu-esp-03-09]] — Aplicación del art. 63 LGUC (materia según índice).
-- [[ddu-esp-88-07]] y [[ddu-esp-08-10]] — Anteproyecto en predio que requiere fusión y subdivisión; concepto de propietario (materia según índice).
-- [[ddu-esp-07-09]] — Requisitos de la "condición de uso" del art. 2.6.4 (materia según índice).
+- [[ddu-496]] — Aplicación del art. 2.6.4 en casos que indica; deja sin efecto la DDU-esp. 35/2007.
+- [[ddu-453]] — Arts. 2.6.4 y 2.6.18; conjunto armónico.
+- [[ddu-346]] — Inciso 1° del art. 2.6.15.
+- [[ddu-365]] — Arts. 2.6.3, 2.6.15 y 2.6.16 para permisos en dos o más predios.
+- [[ddu-291]] — Art. 5.1.18 cuando el proyecto es conjunto armónico.
+- [[ddu-161]] — Improcedencia de acoger a conjunto armónico una obra con recepción definitiva.
+- [[ddu-320]] — Aumento de constructibilidad por fusión (art. 63 LGUC).
+- [[ddu-124]] — Artículo 63 de la LGUC; fusión de terrenos, propietario.
+- [[ddu-407]] — Anteproyecto en predios por fusionar con edificaciones recibidas o permisos vigentes; efectos de la fusión.
+- [[ddu-368]] — Fusión y subdivisión simultánea.
+- [[ddu-esp-14-07]] — Art. 2.6.4: concepto de "manzana existente".
+- [[ddu-esp-04-09]] — Condiciones para acogerse a conjunto armónico.
+- [[ddu-esp-11-09]] — Requisito de la vía que enfrenta el conjunto armónico (art. 2.6.4).
+- [[ddu-esp-01-15]] — Condición de dimensión cuando el predio está en dos zonas con distinta superficie predial mínima.
+- [[ddu-esp-05-08]] — Art. 2.6.9: alturas.
+- [[ddu-esp-89-07]], [[ddu-esp-43-07]] y [[ddu-esp-01-08]] — Arts. 2.6.15 y 2.6.16: división en partes y proyectos en dos o más predios.
+- [[ddu-esp-20-08]] — Improcedencia de acoger loteos con construcción simultánea a conjunto armónico.
+- [[ddu-esp-19-10]] — Art. 2.6.15 para cumplir la cuota de estacionamientos en copropiedad.
+- [[ddu-esp-95-07]] — Modificación de proyecto de conjunto armónico sobre varios predios.
+- [[ddu-esp-03-09]] — Aplicación del art. 63 LGUC.
+- [[ddu-esp-88-07]] y [[ddu-esp-08-10]] — Anteproyecto en predio que requiere fusión y subdivisión; concepto de propietario.
+- [[ddu-esp-07-09]] — Requisitos de la "condición de uso" del art. 2.6.4.
 
 ## Trámites relacionados
 

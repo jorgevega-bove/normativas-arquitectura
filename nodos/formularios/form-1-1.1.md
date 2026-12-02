@@ -18,7 +18,7 @@ relaciones:
 
 ## Qué es
 
-La solicitud oficial del permiso de ampliación calificada como obra menor, es decir, ampliaciones que, en una o varias veces, no superan 100 m² de superficie ampliada [[def-oguc-obra-menor]] [[def-oguc-ampliacion]]. Es la "solicitud firmada por el propietario y el arquitecto autor del proyecto" que exige el art. 5.1.4 N° 1 letra A [[oguc-5.1.4]], y uno de los formularios únicos nacionales que entrega la DOM [[oguc-1.4.3]]. Los formularios del grupo 1 fueron reemplazados por la DDU 458 (materia según índice) [[ddu-458]].
+La solicitud oficial del permiso de ampliación calificada como obra menor, es decir, ampliaciones que, en una o varias veces, no superan 100 m² de superficie ampliada [[def-oguc-obra-menor]] [[def-oguc-ampliacion]]. Es la "solicitud firmada por el propietario y el arquitecto autor del proyecto" que exige el art. 5.1.4 N° 1 letra A [[oguc-5.1.4]], y uno de los formularios únicos nacionales que entrega la DOM [[oguc-1.4.3]]. Los formularios del grupo 1 fueron reemplazados por la DDU 458 [[ddu-458]].
 
 ## Cuándo se usa
 

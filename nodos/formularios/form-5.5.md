@@ -18,7 +18,7 @@ relaciones:
 
 ## Qué es
 
-El formato del certificado de número. **Es un documento que llena y firma la DOM**, no el solicitante; se pide con el formulario 5.3, marcando la casilla "Número" [[form-5.3]]. El número municipal asignado al predio es también uno de los antecedentes que trae el CIP, que sirve igualmente como certificado de número [[oguc-1.4.4]]. Forma parte de los formularios únicos distribuidos por la DDU 165 (materia según índice) [[ddu-165]].
+El formato del certificado de número. **Es un documento que llena y firma la DOM**, no el solicitante; se pide con el formulario 5.3, marcando la casilla "Número" [[form-5.3]]. El número municipal asignado al predio es también uno de los antecedentes que trae el CIP, que sirve igualmente como certificado de número [[oguc-1.4.4]]. Forma parte de los formularios únicos distribuidos por la DDU 165 [[ddu-165]].
 
 ## Cuándo se usa
 

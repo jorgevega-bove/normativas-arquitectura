@@ -23,7 +23,7 @@ Es el certificado que emite la DOM, a petición del interesado, con las condicio
 ## Cuándo aplica
 
 - Antes de diseñar o de pedir anteproyecto o permiso: el anteproyecto pide fotocopia (o número y fecha) del CIP [[oguc-5.1.5]]; el permiso de obra nueva, el CIP vigente o el que sirvió de base al anteproyecto vigente [[oguc-5.1.6]]; las obras menores, fotocopia del CIP [[oguc-5.1.4]]; la modificación de proyecto, solo si hay ampliación de superficie [[oguc-5.1.17]].
-- El predio debe estar **inscrito en el Conservador de Bienes Raíces** o en condiciones de enajenarse por tener recibidas o garantizadas sus obras de urbanización [[oguc-1.4.4]]. Sobre exigir modificación de deslindes como condición para emitirlo: ver circular (materia según índice) [[ddu-385]].
+- El predio debe estar **inscrito en el Conservador de Bienes Raíces** o en condiciones de enajenarse por tener recibidas o garantizadas sus obras de urbanización [[oguc-1.4.4]]. Sobre exigir modificación de deslindes como condición para emitirlo: ver circular [[ddu-385]].
 
 ## Quién lo presenta y ante quién
 
@@ -72,15 +72,15 @@ Si el interesado considera que el CIP **no se ajusta a derecho**, puede pedir un
 
 ## Casos especiales
 
-- **Predios en dos comunas o con varias zonas:** ver circular (materia según índice) [[ddu-297]].
-- **Ley 20.917** modificó el art. 116 en materia de CIP: ver circular (materia según índice) [[ddu-312]]. Interpretación de la normativa aplicable a los CIP: ver circular (materia según índice) [[ddu-esp-87-07]].
+- **Predios en dos comunas o con varias zonas:** ver circular [[ddu-297]].
+- **Ley 20.917** modificó el art. 116 en materia de CIP: ver circular [[ddu-312]]. Interpretación de la normativa aplicable a los CIP: ver circular [[ddu-esp-87-07]].
 - El CIP no congela normas: solo el anteproyecto aprobado lo hace (lectura directa de PDF: DDU 112, p. 1-2) [[ddu-112]] [[oguc-1.4.11]].
 
 ## Fundamento
 
 LGUC: [[lguc-12]], [[lguc-28-quinquies]], [[lguc-59]], [[lguc-65]], [[lguc-116]], [[lguc-117]], [[lguc-130]], [[lguc-183]], [[lguc-184]].
 OGUC: [[oguc-1.1.1]], [[oguc-1.4.3]], [[oguc-1.4.4]], [[oguc-1.4.11]], [[oguc-2.1.2]], [[oguc-2.3.2]], [[oguc-5.1.4]], [[oguc-5.1.5]], [[oguc-5.1.6]], [[oguc-5.1.15]], [[oguc-5.1.17]].
-DDU leída del PDF: [[ddu-112]]. Solo materia según índice: [[ddu-297]], [[ddu-312]], [[ddu-385]], [[ddu-esp-87-07]].
+DDU leída del PDF: [[ddu-112]]. Antes solo por su materia en el índice (hoy transcritas): [[ddu-297]], [[ddu-312]], [[ddu-385]], [[ddu-esp-87-07]].
 
 ## Vacíos conocidos
 

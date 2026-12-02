@@ -16,7 +16,7 @@ relaciones:
 
 > Contenido descrito a partir de la lectura directa del PDF oficial descargado el 30-11-2026 (7 páginas). GENERADO, no es texto oficial.
 
-> **Aviso sobre el archivo.** En la página oficial de formularios de obra menor, el enlace "1-1.5" apunta al mismo PDF que el 1-1.4 (regularización anterior a 1959) [[form-1-1.4]]. El PDF descrito aquí no está enlazado en esa página: se obtuvo en el mismo directorio del sitio MINVU, en la URL que sigue la nomenclatura de los demás formularios del grupo (1-1.1, 1-2.4, 1-3.3), y su encabezado dice "FORMULARIO 1-1.5 S.OM - Rad 6.2.9. 2°". Sus metadatos son de mayo-julio de 2021, la misma generación que el 1-1.1 y el 1-1.2 (DDU 458, materia según índice) [[ddu-458]]. Verificar con la DOM o el MINVU qué versión se acepta.
+> **Aviso sobre el archivo.** En la página oficial de formularios de obra menor, el enlace "1-1.5" apunta al mismo PDF que el 1-1.4 (regularización anterior a 1959) [[form-1-1.4]]. El PDF descrito aquí no está enlazado en esa página: se obtuvo en el mismo directorio del sitio MINVU, en la URL que sigue la nomenclatura de los demás formularios del grupo (1-1.1, 1-2.4, 1-3.3), y su encabezado dice "FORMULARIO 1-1.5 S.OM - Rad 6.2.9. 2°". Sus metadatos son de mayo-julio de 2021, la misma generación que el 1-1.1 y el 1-1.2 (DDU 458) [[ddu-458]]. Verificar con la DOM o el MINVU qué versión se acepta.
 
 ## Qué es
 

@@ -63,17 +63,15 @@ No abarca el cálculo de la carga de ocupación (→ [[tema-carga-ocupacion]]), 
 
 Transcritas:
 - [[ddu-007]] — La zona vertical de seguridad no puede contener instalaciones (p. ej. medidores de gas), salvo las de emergencia.
-
-No transcritas (materia según índice):
-- [[ddu-336]] — Arts. 4.2.12, 4.2.17, 4.3.7 y 4.3.27; complementa DDU-esp. 02/2011 y 51/2009 (materia según índice).
-- [[ddu-337]] — Art. 4.2.17 (materia según índice).
-- [[ddu-329]] — Arts. 4.3.7 y 4.2.12 (zona vertical de seguridad) y 4.3.9 en relación con el RIDAA (materia según índice).
-- [[ddu-esp-51-09]] — Arts. 4.2.17 y 4.3.27: pasillo en fondo de saco y pasillo protegido (materia según índice).
-- [[ddu-esp-60-09]] — Arts. 4.2.10 y 4.2.15 (materia según índice).
-- [[ddu-esp-33-10]] — Art. 4.2.10; complementa DDU-esp. 60/2009 (materia según índice).
-- [[ddu-esp-75-07]] — Art. 5.1.11: cálculo de la superficie de escaleras (materia según índice).
-- [[ddu-235]] — Arts. 142 y 144 LGUC modificados por la Ley 20.389: plan de evacuación (materia según índice).
-- [[ddu-esp-17-10]] — Exigencia del plan de evacuación del inciso tercero del art. 144 LGUC (materia según índice).
+- [[ddu-336]] — Arts. 4.2.12, 4.2.17, 4.3.7 y 4.3.27; complementa DDU-esp. 02/2011 y 51/2009.
+- [[ddu-337]] — Art. 4.2.17.
+- [[ddu-329]] — Arts. 4.3.7 y 4.2.12 (zona vertical de seguridad) y 4.3.9 en relación con el RIDAA.
+- [[ddu-esp-51-09]] — Arts. 4.2.17 y 4.3.27: pasillo en fondo de saco y pasillo protegido.
+- [[ddu-esp-60-09]] — Arts. 4.2.10 y 4.2.15.
+- [[ddu-esp-33-10]] — Art. 4.2.10; complementa DDU-esp. 60/2009.
+- [[ddu-esp-75-07]] — Art. 5.1.11: cálculo de la superficie de escaleras.
+- [[ddu-235]] — Arts. 142 y 144 LGUC modificados por la Ley 20.389: plan de evacuación.
+- [[ddu-esp-17-10]] — Exigencia del plan de evacuación del inciso tercero del art. 144 LGUC.
 
 ## Trámites relacionados
 

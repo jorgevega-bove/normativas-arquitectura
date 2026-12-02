@@ -18,7 +18,7 @@ relaciones:
 
 ## Qué es
 
-El formato tipo del informe del revisor independiente al término de la obra, para pedir la recepción definitiva o presentar la declaración jurada de término de ejecución; se rige por el art. 116 bis [[lguc-116-bis]]. Sigue al 15-1 y al 15-2 [[form-15-1]] [[form-15-2]]. Circulares que distribuyen estos formatos (materia según índice): [[ddu-514]], [[ddu-545]].
+El formato tipo del informe del revisor independiente al término de la obra, para pedir la recepción definitiva o presentar la declaración jurada de término de ejecución; se rige por el art. 116 bis [[lguc-116-bis]]. Sigue al 15-1 y al 15-2 [[form-15-1]] [[form-15-2]]. Circulares que distribuyen estos formatos: [[ddu-514]], [[ddu-545]].
 
 ## Cuándo se usa
 

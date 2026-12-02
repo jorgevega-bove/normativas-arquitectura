@@ -49,26 +49,24 @@ No abarca los cierros, piscinas, antenas y otros elementos exteriores en detalle
 [[def-oguc-obra-menor]] · [[def-oguc-ampliacion]] · [[def-oguc-obras-de-mantencion]] · [[def-oguc-alteracion]] · [[def-oguc-reparacion]] · [[def-oguc-tabique-no-soportante]] · [[def-oguc-superficie-edificada]] · [[def-oguc-edificacion-existente]] · [[def-oguc-vivienda-social]] · [[def-oguc-vivienda-progresiva]] · [[def-oguc-infraestructura-sanitaria]] · [[def-oguc-cambio-de-destino]] · [[def-oguc-modificacion-del-destino-o-actividad]] · [[def-oguc-edificaciones-con-destinos-complementarios-al-area-verde]]
 
 ## Circulares DDU
-
-No transcritas (materia según índice):
-- [[ddu-542]] — Instrucciones sobre el D.S. 10 de 2025: técnicas habilitantes alternativas y declaraciones juradas; deja sin efecto la DDU 515 (materia según índice).
-- [[ddu-543]] — Formularios de declaraciones juradas del D.S. 10 de 2025 (materia según índice).
-- [[ddu-546]] — Art. 5.1.2 N° 2: pérgolas; complementa la DDU 542 (materia según índice).
-- [[ddu-474]] — D.S. 13 de 2021: obras exceptuadas de permiso (materia según índice).
-- [[ddu-147]] — Arts. 5.1.4 y 5.2.6 para obra menor: ampliaciones hasta 100 m² y modificaciones sin alterar estructura (materia según índice).
-- [[ddu-458]] y [[ddu-520]] — Formularios del Grupo 1, permiso de obra menor (materia según índice).
-- [[ddu-306]] — Dos o más permisos de obra menor simultáneos en galerías y centros comerciales abiertos (materia según índice).
-- [[ddu-503]] — Alteración y ampliación en edificaciones colectivas de viviendas económicas destinadas a vivienda social (materia según índice).
-- [[ddu-esp-01-09]] — Art. 5.1.4 N° 2 A: normas urbanísticas en ampliaciones de vivienda social, progresiva e infraestructura sanitaria (materia según índice).
-- [[ddu-esp-12-09]] — Art. 166 LGUC y 5.1.4 N° 2 A y B: habitabilidad en ampliaciones (materia según índice).
-- [[ddu-esp-22-10]] — Art. 166 LGUC, 5.1.4 N° 2 A y 6.1.11: ampliaciones de vivienda social en condominios (materia según índice).
-- [[ddu-esp-82-07]] — Consulta sobre el art. 5.1.2 N° 2 (materia según índice).
-- [[ddu-esp-97-07]] — Contenedores en antejardín: arts. 2.5.8 y 5.1.2 (materia según índice).
-- [[ddu-esp-91-07]] — Modificación de proyecto y cambio de profesional en obras menores (arts. 5.1.17 y 5.1.20) (materia según índice).
-- [[ddu-388]] — Pertinencia de permiso para "lagunas cristalinas" (arts. 5.1.1 y 5.1.2) (materia según índice).
-- [[ddu-342]] — Arts. 124 LGUC y 5.1.2: establecimientos circenses (materia según índice).
-- [[ddu-506]] — Art. 124 LGUC: construcciones provisorias (materia según índice).
-- [[ddu-181]] — Socalzados, entibaciones o tensores: arts. 5.1.3, 5.8.3 y 5.8.11 (materia según índice).
+- [[ddu-542]] — Instrucciones sobre el D.S. 10 de 2025: técnicas habilitantes alternativas y declaraciones juradas; deja sin efecto la DDU 515.
+- [[ddu-543]] — Formularios de declaraciones juradas del D.S. 10 de 2025.
+- [[ddu-546]] — Art. 5.1.2 N° 2: pérgolas; complementa la DDU 542.
+- [[ddu-474]] — D.S. 13 de 2021: obras exceptuadas de permiso.
+- [[ddu-147]] — Arts. 5.1.4 y 5.2.6 para obra menor: ampliaciones hasta 100 m² y modificaciones sin alterar estructura.
+- [[ddu-458]] y [[ddu-520]] — Formularios del Grupo 1, permiso de obra menor.
+- [[ddu-306]] — Dos o más permisos de obra menor simultáneos en galerías y centros comerciales abiertos.
+- [[ddu-503]] — Alteración y ampliación en edificaciones colectivas de viviendas económicas destinadas a vivienda social.
+- [[ddu-esp-01-09]] — Art. 5.1.4 N° 2 A: normas urbanísticas en ampliaciones de vivienda social, progresiva e infraestructura sanitaria.
+- [[ddu-esp-12-09]] — Art. 166 LGUC y 5.1.4 N° 2 A y B: habitabilidad en ampliaciones.
+- [[ddu-esp-22-10]] — Art. 166 LGUC, 5.1.4 N° 2 A y 6.1.11: ampliaciones de vivienda social en condominios.
+- [[ddu-esp-82-07]] — Consulta sobre el art. 5.1.2 N° 2.
+- [[ddu-esp-97-07]] — Contenedores en antejardín: arts. 2.5.8 y 5.1.2.
+- [[ddu-esp-91-07]] — Modificación de proyecto y cambio de profesional en obras menores (arts. 5.1.17 y 5.1.20).
+- [[ddu-388]] — Pertinencia de permiso para "lagunas cristalinas" (arts. 5.1.1 y 5.1.2).
+- [[ddu-342]] — Arts. 124 LGUC y 5.1.2: establecimientos circenses.
+- [[ddu-506]] — Art. 124 LGUC: construcciones provisorias.
+- [[ddu-181]] — Socalzados, entibaciones o tensores: arts. 5.1.3, 5.8.3 y 5.8.11.
 
 ## Trámites relacionados
 

@@ -61,13 +61,11 @@ No abarca las reglas urbanísticas concretas de cada zona (están en el decreto 
 [[def-oguc-monumento-nacional]] · [[def-oguc-inmueble-de-conservacion-historica]] · [[def-oguc-zona-de-conservacion-historica]] · [[def-oguc-restauracion-de-un-inmueble]] · [[def-oguc-rehabilitacion-de-un-inmueble]] · [[def-oguc-remodelacion-de-un-inmueble]] · [[def-oguc-alteracion]] · [[def-oguc-reconstruccion-de-una-edificacion]]
 
 ## Circulares DDU
-
-No transcritas (materia según índice):
-- [[ddu-400]] — Declaración, reglamentación y reconocimiento en el PRC de zonas e inmuebles de conservación histórica y monumentos (materia según índice).
-- [[ddu-404]] — Relativa a la DDU 400 (áreas de protección de valor patrimonial cultural) (materia según índice).
-- [[ddu-292]] — Incorporación de los monumentos arqueológicos en los IPT (art. 2.1.18) (materia según índice).
-- [[ddu-149]] — Art. 60 inciso 2° LGUC en permisos con anteproyecto aprobado; permiso de demolición (materia según índice).
-- [[ddu-431]] — Permiso de reconstrucción: numerales 3 y 6.1 del art. 5.1.4 (materia según índice).
+- [[ddu-400]] — Declaración, reglamentación y reconocimiento en el PRC de zonas e inmuebles de conservación histórica y monumentos.
+- [[ddu-404]] — Relativa a la DDU 400 (áreas de protección de valor patrimonial cultural).
+- [[ddu-292]] — Incorporación de los monumentos arqueológicos en los IPT (art. 2.1.18).
+- [[ddu-149]] — Art. 60 inciso 2° LGUC en permisos con anteproyecto aprobado; permiso de demolición.
+- [[ddu-431]] — Permiso de reconstrucción: numerales 3 y 6.1 del art. 5.1.4.
 
 ## Trámites relacionados
 

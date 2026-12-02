@@ -18,7 +18,7 @@ relaciones:
 
 ## Qué es
 
-Formulario MINVU, único medio para presentar la declaración jurada de término de ejecución de una reconstrucción [[oguc-1.6.11]] [[lguc-144-bis]] [[def-oguc-reconstruccion-de-una-edificacion]]. Su encabezado cita el art. 1.6.11 (lectura del PDF). Lo distribuye la DDU 543 (materia según índice) [[ddu-543]]. El PDF no imprime fecha ni versión; sus metadatos indican creación el 23 y modificación el 24 de abril de 2026 (lectura del PDF).
+Formulario MINVU, único medio para presentar la declaración jurada de término de ejecución de una reconstrucción [[oguc-1.6.11]] [[lguc-144-bis]] [[def-oguc-reconstruccion-de-una-edificacion]]. Su encabezado cita el art. 1.6.11 (lectura del PDF). Lo distribuye la DDU 543 [[ddu-543]]. El PDF no imprime fecha ni versión; sus metadatos indican creación el 23 y modificación el 24 de abril de 2026 (lectura del PDF).
 
 ## Cuándo se usa
 

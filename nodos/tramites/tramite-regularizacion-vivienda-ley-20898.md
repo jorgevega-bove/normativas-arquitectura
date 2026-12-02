@@ -127,14 +127,14 @@ Además, según la DDU 521 (lectura directa de PDF: DDU 521, p. 14-15) [[ddu-521
 - **Vivienda que no cumple los requisitos:** queda la regularización ordinaria, tramitada como permiso con la edificación ya ejecutada [[lguc-133]] → [[tramite-permiso-edificacion-obra-nueva]]; la DDU 304 indica que se tramita como obra nueva y que el recargo del 50 % del art. 133 se entiende derogado por el art. 65 del D.L. 3.063 según dictamen de Contraloría (lectura directa de PDF: DDU 304, p. 1) [[ddu-304]].
 - **Construcción anterior al 31-07-1959:** vía propia → [[tramite-regularizacion-edificacion-anterior-1959]].
 - **Microempresa inofensiva o equipamiento social:** → [[tramite-regularizacion-microempresa-equipamiento-ley-20898]].
-- **Leyes de regularización anteriores** (20.563, 20.671, 20.772): sus formularios fueron dejados sin efecto (materia según índice) [[ddu-370]].
+- **Leyes de regularización anteriores** (20.563, 20.671, 20.772): sus formularios fueron dejados sin efecto [[ddu-370]].
 
 ## Fundamento
 
 Ley 20.898: [[ley-20898-1]], [[ley-20898-2]], [[ley-20898-3]], [[ley-20898-11]] a [[ley-20898-17]].
 LGUC: [[lguc-12]], [[lguc-17]], [[lguc-116-bis]], [[lguc-130]], [[lguc-133]], [[lguc-142]], [[lguc-166]].
 OGUC: [[oguc-5.1.7]], [[def-oguc-superficie-edificada]], [[def-oguc-obra-gruesa-habitable]].
-DDU (no transcritas): [[ddu-521]] (lectura directa del PDF, 22 p.), [[ddu-542]] (p. 7), [[ddu-304]] (p. 1), [[ddu-370]] (materia según índice).
+DDU (no transcritas): [[ddu-521]] (lectura directa del PDF, 22 p.), [[ddu-542]] (p. 7), [[ddu-304]] (p. 1), [[ddu-370]].
 
 ## Vacíos conocidos
 

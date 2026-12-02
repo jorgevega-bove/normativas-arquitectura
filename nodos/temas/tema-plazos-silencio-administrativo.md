@@ -64,24 +64,22 @@ No abarca qué antecedentes se presentan ni los tipos de permiso (→ [[tema-per
 [[def-oguc-anteproyecto]] · [[def-oguc-revisor-independiente]] · [[def-oguc-carga-de-ocupacion]] · [[def-oguc-obra-menor]]
 
 ## Circulares DDU
-
-No transcritas (materia según índice):
-- [[ddu-525]] — Normas del artículo segundo transitorio de la Ley 21.718 (agilización de permisos) vigentes desde el 30-05-2025 (materia según índice).
-- [[ddu-513]] — Entrada en vigencia de normas de la Ley 21.718 (materia según índice).
-- [[ddu-511]] — Publicación de la Ley 21.718; deja sin efecto la DDU 487 (materia según índice).
-- [[ddu-284]] — Plazos de pronunciamiento de la DOM, imposibilidad de retrasar la aprobación y plazos del reclamo ante la SEREMI (materia según índice).
-- [[ddu-325]] — Art. 190 LGUC: cómputo de días corridos y hábiles; deja sin efecto la DDU 33 (materia según índice).
-- [[ddu-533]] — Prórroga extraordinaria de permisos sin inicio de obras (D.S. 33 de 2024): criterios de cómputo (materia según índice).
-- [[ddu-166]] — Plazo para contar la vigencia de los anteproyectos (materia según índice).
-- [[ddu-169]] — Complementa la DDU 166: ingreso, consignación y plazo de vigencia (materia según índice).
-- [[ddu-112]] — Art. 1.4.11: vigencia de los anteproyectos aprobados (materia según índice).
-- [[ddu-esp-73-07]] — Arts. 1.4.9, 1.4.10 y 1.4.11: plazos de permisos y vigencia de anteproyectos (materia según índice).
-- [[ddu-esp-98-07]] — Arts. 1.4.2 y 1.4.9: acta de observaciones (materia según índice).
-- [[ddu-esp-28-08]] — Pronunciamiento en etapa de observaciones (art. 1.4.9) y facultades de la SEREMI (arts. 4, 12 y 118 LGUC) (materia según índice).
-- [[ddu-esp-02-09]] — Aplicación de los arts. 1.4.9 y 1.4.10 (materia según índice).
-- [[ddu-esp-19-09]] — Aplicación supletoria de la Ley 19.880 al plazo para pagar los derechos del permiso (materia según índice).
-- [[ddu-299]] — Plazo para entregar permisos de subdivisión, loteo y divisiones afectas tras el pago de derechos (materia según índice).
-- [[ddu-280]] — Silencio positivo en permisos de torres de antenas (Ley 20.599) (materia según índice).
+- [[ddu-525]] — Normas del artículo segundo transitorio de la Ley 21.718 (agilización de permisos) vigentes desde el 30-05-2025.
+- [[ddu-513]] — Entrada en vigencia de normas de la Ley 21.718.
+- [[ddu-511]] — Publicación de la Ley 21.718; deja sin efecto la DDU 487.
+- [[ddu-284]] — Plazos de pronunciamiento de la DOM, imposibilidad de retrasar la aprobación y plazos del reclamo ante la SEREMI.
+- [[ddu-325]] — Art. 190 LGUC: cómputo de días corridos y hábiles; deja sin efecto la DDU 33.
+- [[ddu-533]] — Prórroga extraordinaria de permisos sin inicio de obras (D.S. 33 de 2024): criterios de cómputo.
+- [[ddu-166]] — Plazo para contar la vigencia de los anteproyectos.
+- [[ddu-169]] — Complementa la DDU 166: ingreso, consignación y plazo de vigencia.
+- [[ddu-112]] — Art. 1.4.11: vigencia de los anteproyectos aprobados.
+- [[ddu-esp-73-07]] — Arts. 1.4.9, 1.4.10 y 1.4.11: plazos de permisos y vigencia de anteproyectos.
+- [[ddu-esp-98-07]] — Arts. 1.4.2 y 1.4.9: acta de observaciones.
+- [[ddu-esp-28-08]] — Pronunciamiento en etapa de observaciones (art. 1.4.9) y facultades de la SEREMI (arts. 4, 12 y 118 LGUC).
+- [[ddu-esp-02-09]] — Aplicación de los arts. 1.4.9 y 1.4.10.
+- [[ddu-esp-19-09]] — Aplicación supletoria de la Ley 19.880 al plazo para pagar los derechos del permiso.
+- [[ddu-299]] — Plazo para entregar permisos de subdivisión, loteo y divisiones afectas tras el pago de derechos.
+- [[ddu-280]] — Silencio positivo en permisos de torres de antenas (Ley 20.599).
 
 ## Trámites relacionados
 

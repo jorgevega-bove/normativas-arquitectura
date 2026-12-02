@@ -18,7 +18,7 @@ relaciones:
 
 ## Qué es
 
-La solicitud oficial de modificación de proyecto (art. 5.1.17) para un permiso de obra menor de ampliación hasta 100 m² otorgado según la letra A del numeral 1 del art. 5.1.4 [[oguc-5.1.17]] [[oguc-5.1.4]] [[def-oguc-modificacion-de-proyecto]]. Sigla "S.M.OM - Am 5.1.4. 1A" (lectura del PDF). Los formularios del grupo 1 fueron reemplazados por la DDU 458 (materia según índice) [[ddu-458]].
+La solicitud oficial de modificación de proyecto (art. 5.1.17) para un permiso de obra menor de ampliación hasta 100 m² otorgado según la letra A del numeral 1 del art. 5.1.4 [[oguc-5.1.17]] [[oguc-5.1.4]] [[def-oguc-modificacion-de-proyecto]]. Sigla "S.M.OM - Am 5.1.4. 1A" (lectura del PDF). Los formularios del grupo 1 fueron reemplazados por la DDU 458 [[ddu-458]].
 
 ## Cuándo se usa
 

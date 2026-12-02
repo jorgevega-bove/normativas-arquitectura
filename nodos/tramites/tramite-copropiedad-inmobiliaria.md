@@ -89,13 +89,13 @@ Reclamo ante la SEREMI de Vivienda y Urbanismo por la vía del art. 118 bis LGUC
 - **Regularización por Ley 20.898 de una unidad en copropiedad:** se adjuntan los acuerdos de la asamblea [[ley-20898-14]] → [[tramite-regularizacion-vivienda-ley-20898]].
 - **Condominios antiguos** acogidos a la Ley 19.537: el reglamento D.S. 7/2025 también se les aplica [[ds-7-2025-1]].
 - **Copropiedad con urbanización afecta:** la recepción de la urbanización se pide antes o junto con la recepción de la edificación [[oguc-3.4.1]] → [[tramite-recepcion-obras-urbanizacion]].
-- Circulares MINVU dictadas bajo la Ley 19.537 (materia según índice; vigencia a revisar frente a la Ley 21.442): condominios tipo B [[ddu-192]], certificado y planos [[ddu-130]], tipo A en sitios de tipo B [[ddu-353]], ampliaciones en tipo B [[ddu-158]], unidades funcionales independientes [[ddu-358]], cierre de balcones [[ddu-375]], estacionamientos [[ddu-381]] [[ddu-204]] [[ddu-178]], predio afecto a utilidad pública [[ddu-esp-33-07]] [[ddu-396]], cambio de destino de unidades [[ddu-esp-65-07]], piscinas [[ddu-282]], bienes comunes edificados [[ddu-403]].
+- Circulares MINVU dictadas bajo la Ley 19.537 (según el índice; vigencia a revisar frente a la Ley 21.442): condominios tipo B [[ddu-192]], certificado y planos [[ddu-130]], tipo A en sitios de tipo B [[ddu-353]], ampliaciones en tipo B [[ddu-158]], unidades funcionales independientes [[ddu-358]], cierre de balcones [[ddu-375]], estacionamientos [[ddu-381]] [[ddu-204]] [[ddu-178]], predio afecto a utilidad pública [[ddu-esp-33-07]] [[ddu-396]], cambio de destino de unidades [[ddu-esp-65-07]], piscinas [[ddu-282]], bienes comunes edificados [[ddu-403]].
 
 ## Fundamento
 
 Ley 21.442: [[ley-21442-1]], [[ley-21442-2]], [[ley-21442-9]], [[ley-21442-40]], [[ley-21442-48]] a [[ley-21442-60]]. D.S. 7/2025: [[ds-7-2025-1]], [[ds-7-2025-41]], [[ds-7-2025-42]].
 LGUC: [[lguc-55]], [[lguc-118-bis]], [[lguc-118-ter]], [[lguc-118-quater]], [[lguc-130]], [[lguc-136]]. OGUC: [[oguc-2.2.4]], [[oguc-3.1.1]], [[oguc-3.1.6]], [[oguc-3.4.1]], [[oguc-3.4.3]], [[oguc-anexo-ds-5-2026]].
-DDU: [[ddu-547]] (lectura directa del PDF); demás, materia según índice.
+DDU: [[ddu-547]] (lectura directa del PDF); demás, según el índice.
 
 ## Vacíos conocidos
 

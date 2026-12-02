@@ -18,7 +18,7 @@ relaciones:
 
 ## Qué es
 
-El formulario MINVU para modificar, entre el archivo de la DJ de inicio y la DJ de término, una ampliación de vivienda social y otras habilitada por declaración jurada; se sigue el mismo procedimiento de la DJ de inicio con los antecedentes del art. 5.1.17 [[oguc-1.6.8]] [[lguc-119-bis]] [[def-oguc-modificacion-de-proyecto]]. Encabezado: "ART. 1.6.8. de la OGUC" (lectura del PDF). Distribuido por la DDU 543 (materia según índice) [[ddu-543]].
+El formulario MINVU para modificar, entre el archivo de la DJ de inicio y la DJ de término, una ampliación de vivienda social y otras habilitada por declaración jurada; se sigue el mismo procedimiento de la DJ de inicio con los antecedentes del art. 5.1.17 [[oguc-1.6.8]] [[lguc-119-bis]] [[def-oguc-modificacion-de-proyecto]]. Encabezado: "ART. 1.6.8. de la OGUC" (lectura del PDF). Distribuido por la DDU 543 [[ddu-543]].
 
 ## Cuándo se usa
 

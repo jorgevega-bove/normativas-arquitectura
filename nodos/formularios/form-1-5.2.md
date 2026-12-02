@@ -18,7 +18,7 @@ relaciones:
 
 ## Qué es
 
-La solicitud oficial de recepción definitiva de una obra menor de la letra B del numeral 1 del art. 5.1.4: obras en edificaciones existentes que no alteran su estructura [[oguc-5.1.4]] [[def-oguc-obra-menor]] [[lguc-144]] [[oguc-5.2.5]]. Sigla "S.R.D.OM - Mod 5.1.4. 1B" (lectura del PDF). Grupo 1 reemplazado por la DDU 458 (materia según índice) [[ddu-458]].
+La solicitud oficial de recepción definitiva de una obra menor de la letra B del numeral 1 del art. 5.1.4: obras en edificaciones existentes que no alteran su estructura [[oguc-5.1.4]] [[def-oguc-obra-menor]] [[lguc-144]] [[oguc-5.2.5]]. Sigla "S.R.D.OM - Mod 5.1.4. 1B" (lectura del PDF). Grupo 1 reemplazado por la DDU 458 [[ddu-458]].
 
 ## Cuándo se usa
 

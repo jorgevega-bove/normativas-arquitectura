@@ -18,7 +18,7 @@ relaciones:
 
 ## Qué es
 
-El formulario MINVU de declaración jurada de inicio de obras para las ampliaciones de vivienda social y otras; es el único medio para presentarla [[oguc-1.6.4]] [[lguc-119-bis]]. Encabezado: "ART. 1.6.3. y 5.1.4. N°2A de la OGUC" (lectura del PDF). Distribuido por la DDU 543 (materia según índice) [[ddu-543]].
+El formulario MINVU de declaración jurada de inicio de obras para las ampliaciones de vivienda social y otras; es el único medio para presentarla [[oguc-1.6.4]] [[lguc-119-bis]]. Encabezado: "ART. 1.6.3. y 5.1.4. N°2A de la OGUC" (lectura del PDF). Distribuido por la DDU 543 [[ddu-543]].
 
 ## Cuándo se usa
 

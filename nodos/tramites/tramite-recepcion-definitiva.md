@@ -25,7 +25,7 @@ Es el acto por el que la DOM recibe una obra terminada (o una parte que pueda ha
 
 - Cuando la obra está **totalmente terminada**: todas las partidas del expediente del permiso ejecutadas, aunque queden terminaciones o instalaciones que excedan lo aprobado [[oguc-5.2.6]].
 - O para una **sección habilitable independientemente** (recepción parcial; ver Casos especiales) [[oguc-5.2.6]] [[oguc-5.1.23]].
-- **No** puede pedirse ni otorgarse en sectores urbanos si **no está recibida la urbanización** del barrio o población [[oguc-5.2.6]]. En loteos con construcción simultánea se reciben a la vez edificación y urbanización, salvo recepción anticipada de esta [[oguc-5.2.6]] (recepción con urbanización garantizada: ver circular, materia según índice) [[ddu-504]].
+- **No** puede pedirse ni otorgarse en sectores urbanos si **no está recibida la urbanización** del barrio o población [[oguc-5.2.6]]. En loteos con construcción simultánea se reciben a la vez edificación y urbanización, salvo recepción anticipada de esta [[oguc-5.2.6]] (recepción con urbanización garantizada: ver circular) [[ddu-504]].
 - Obras **por DJ de inicio** no piden recepción: cierran con DJ de término → [[tramite-declaracion-jurada-termino-obras]] (lectura directa de PDF: DDU 542, p. 13) [[ddu-542]].
 - Aplica a permisos de obra nueva, ampliación, alteración, reparación, reconstrucción y obras menores → [[tramite-permiso-edificacion-obra-nueva]], [[tramite-permiso-ampliacion-mayor-100-m2]], [[tramite-permiso-alteracion-reparacion-reconstruccion]], [[tramite-permiso-obra-menor]].
 
@@ -107,7 +107,7 @@ Según su lectura, los formularios 2-7.x y 1-5.x piden "plan de evacuación" sin
   En la recepción total posterior se deja constancia de que lo es [[oguc-5.2.5]]. Si una parte puede habilitarse independientemente lo pondera fundadamente la DOM; por ejemplo, un condominio puede recibirse dejando pendiente una piscina de uso restringido si las unidades son independientes de ella y se resguarda que no se use (lectura directa de PDF: DDU 317, p. 1-2) [[ddu-317]] [[ddu-282]].
 - **Habitar antes de la recepción:** la OGUC permite que la DOM autorice habitar parte de un edificio o conjunto habitacional antes de la recepción definitiva, si no hay inconvenientes higiénicos ni contravenciones conocidas [[oguc-5.2.7]]; la ley prohíbe habitar antes de la recepción parcial o total [[lguc-145]] (discrepancia: [[oguc-5.2.7]] vs [[lguc-145]]). Por jerarquía prima la ley; la vía legal es la recepción parcial (práctica, sin norma).
 - **Variaciones menores** (detalles constructivos, instalaciones, terminaciones): se aprueban junto con la recepción, con resolución simultánea al certificado [[oguc-5.2.8]]; en viviendas DFL 2 esa resolución no se reduce a escritura pública (lectura directa de PDF: DDU 319, p. 2) [[ddu-319]] → [[tramite-modificacion-proyecto]].
-- **Proyectos con evaluación ambiental** (art. 25 bis Ley 19.300) y aplicación del art. 5.2.6 con la Ley 21.450 o la Ley 20.958: ver circulares (materia según índice) [[ddu-488]] [[ddu-501]] [[ddu-508]] [[ddu-551]]; inciso quinto del art. 5.2.6 (materia según índice) [[ddu-326]] [[ddu-384]]; ensayes de hormigón (materia según índice) [[ddu-esp-72-07]].
+- **Proyectos con evaluación ambiental** (art. 25 bis Ley 19.300) y aplicación del art. 5.2.6 con la Ley 21.450 o la Ley 20.958: ver circulares [[ddu-488]] [[ddu-501]] [[ddu-508]] [[ddu-551]]; inciso quinto del art. 5.2.6 [[ddu-326]] [[ddu-384]]; ensayes de hormigón [[ddu-esp-72-07]].
 - **Proyecto de urbanización con construcción simultánea:** además los documentos del art. 3.4.1 [[oguc-5.2.5]] [[oguc-3.4.1]] → [[tramite-recepcion-obras-urbanizacion]].
 - **Responsabilidad:** los plazos de prescripción de las acciones de responsabilidad del art. 18 LGUC se cuentan desde la recepción definitiva (salvo el del n° 3, desde la inscripción a nombre del comprador) [[lguc-18]].
 
@@ -115,7 +115,7 @@ Según su lectura, los formularios 2-7.x y 1-5.x piden "plan de evacuación" sin
 
 LGUC: [[lguc-12]], [[lguc-18]], [[lguc-116-bis]], [[lguc-116-bis-a]], [[lguc-118]], [[lguc-118-bis]], [[lguc-128]], [[lguc-130]], [[lguc-143]], [[lguc-144]], [[lguc-145]], [[lguc-179]].
 OGUC: [[oguc-1.2.7]], [[oguc-1.2.9]], [[oguc-1.4.7]], [[oguc-3.4.1]], [[oguc-4.1.10]], [[oguc-5.1.4]], [[oguc-5.1.8]], [[oguc-5.1.14]], [[oguc-5.1.23]], [[oguc-5.2.2]], [[oguc-5.2.5]] a [[oguc-5.2.10]], [[oguc-5.9.2]], [[oguc-5.9.3]], [[oguc-5.9.5]].
-DDU leídas del PDF: [[ddu-542]], [[ddu-147]], [[ddu-317]], [[ddu-319]]. Solo materia según índice: [[ddu-282]], [[ddu-326]], [[ddu-384]], [[ddu-488]], [[ddu-501]], [[ddu-504]], [[ddu-508]], [[ddu-551]], [[ddu-esp-72-07]].
+DDU leídas del PDF: [[ddu-542]], [[ddu-147]], [[ddu-317]], [[ddu-319]]. Antes solo por su materia en el índice (hoy transcritas): [[ddu-282]], [[ddu-326]], [[ddu-384]], [[ddu-488]], [[ddu-501]], [[ddu-504]], [[ddu-508]], [[ddu-551]], [[ddu-esp-72-07]].
 
 ## Vacíos conocidos
 

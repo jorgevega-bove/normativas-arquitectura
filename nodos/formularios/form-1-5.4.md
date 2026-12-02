@@ -18,7 +18,7 @@ relaciones:
 
 ## Qué es
 
-La solicitud oficial de recepción definitiva de "proyectos de radicación (solo inciso 2° art. 6.2.9 OGUC)" tramitados como obra menor [[lguc-144]] [[oguc-5.2.5]]. Sigla "S.R.D.OM - Rad 6.2.9. 2°" (lectura del PDF). Grupo 1 reemplazado por la DDU 458 (materia según índice) [[ddu-458]].
+La solicitud oficial de recepción definitiva de "proyectos de radicación (solo inciso 2° art. 6.2.9 OGUC)" tramitados como obra menor [[lguc-144]] [[oguc-5.2.5]]. Sigla "S.R.D.OM - Rad 6.2.9. 2°" (lectura del PDF). Grupo 1 reemplazado por la DDU 458 [[ddu-458]].
 
 ## Cuándo se usa
 

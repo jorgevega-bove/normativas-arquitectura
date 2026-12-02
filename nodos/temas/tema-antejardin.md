@@ -52,12 +52,10 @@ No abarca los cierros del frente (→ [[tema-cierros-obras-exteriores]]). La pro
 [[def-oguc-antejardin]] · [[def-oguc-linea-de-edificacion]] · [[def-oguc-linea-oficial]] · [[def-oguc-ochavo]] · [[def-oguc-portal]] · [[def-oguc-piso-subterraneo]] · [[def-oguc-normas-urbanisticas]]
 
 ## Circulares DDU
-
-No transcritas (materia según índice):
-- [[ddu-479]] — Obras que pueden ejecutarse en antejardín frente a las exigencias del Decreto 548 de Educación (cubiertas de circulaciones en antejardín) (materia según índice).
-- [[ddu-esp-97-07]] — Emplazamiento de contenedores en antejardín; arts. 2.5.8 y 5.1.2 (materia según índice).
-- [[ddu-esp-51-07]] — Aplicación del art. 2.7.1; cuerpos salientes y plan regulador (materia según índice).
-- [[ddu-447]] — Tramitación de permisos con la Ley 20.958; entre sus descriptores figuran antejardines (materia según índice).
+- [[ddu-479]] — Obras que pueden ejecutarse en antejardín frente a las exigencias del Decreto 548 de Educación (cubiertas de circulaciones en antejardín).
+- [[ddu-esp-97-07]] — Emplazamiento de contenedores en antejardín; arts. 2.5.8 y 5.1.2.
+- [[ddu-esp-51-07]] — Aplicación del art. 2.7.1; cuerpos salientes y plan regulador.
+- [[ddu-447]] — Tramitación de permisos con la Ley 20.958; entre sus descriptores figuran antejardines.
 
 ## Trámites relacionados
 

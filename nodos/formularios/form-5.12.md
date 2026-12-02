@@ -18,7 +18,7 @@ relaciones:
 
 ## Qué es
 
-El formato del Acta de Observaciones que suscribe el Director de Obras para poner en conocimiento del interesado, por escrito y en un solo acto, todas las observaciones que deben aclararse o subsanarse antes de aprobar un anteproyecto o conceder un permiso [[oguc-1.4.9]] [[lguc-116]]. **Es un documento que emite y firma la DOM.** Forma parte de los formularios únicos distribuidos por la DDU 165 (materia según índice) [[ddu-165]].
+El formato del Acta de Observaciones que suscribe el Director de Obras para poner en conocimiento del interesado, por escrito y en un solo acto, todas las observaciones que deben aclararse o subsanarse antes de aprobar un anteproyecto o conceder un permiso [[oguc-1.4.9]] [[lguc-116]]. **Es un documento que emite y firma la DOM.** Forma parte de los formularios únicos distribuidos por la DDU 165 [[ddu-165]].
 
 ## Cuándo se usa
 

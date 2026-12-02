@@ -19,7 +19,7 @@ El revisor independiente inscrito en el Registro Nacional de Revisores Independi
 
 ## Formato
 
-Debe ajustarse al formato tipo elaborado por la DDU mediante circular; si no se ajusta, es causal de rechazo del ingreso [[lguc-116-bis]]. Formatos vigentes: [[form-15-1]] (permiso o DJ de inicio), 15-2 (modificación) y 15-3 (recepción o DJ de término), más anexos por destino. Circulares que distribuyen y reemplazan estos formatos (materia según índice): [[ddu-514]], [[ddu-545]].
+Debe ajustarse al formato tipo elaborado por la DDU mediante circular; si no se ajusta, es causal de rechazo del ingreso [[lguc-116-bis]]. Formatos vigentes: [[form-15-1]] (permiso o DJ de inicio), 15-2 (modificación) y 15-3 (recepción o DJ de término), más anexos por destino. Circulares que distribuyen y reemplazan estos formatos: [[ddu-514]], [[ddu-545]].
 
 ## Cuándo se exige
 

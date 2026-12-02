@@ -65,33 +65,31 @@ No abarca qué usos admite cada zona concreta: eso lo fija el plan regulador y s
 
 Transcritas:
 - [[ddu-126]] — Ley 19.749 de microempresas familiares en casas habitación: actividades inofensivas permitidas, quién las califica y requisitos municipales.
-
-No transcritas (materia según índice):
-- [[ddu-338]] — Pequeños comercios, industrias artesanales o actividad profesional en vivienda nueva o existente (materia según índice).
-- [[ddu-217]] — Art. 58 LGUC: patente para pequeños comercios, industrias artesanales o actividad profesional (materia según índice).
-- [[ddu-esp-84-07]] — Normativa aplicable a los cambios de destino de una vivienda (art. 145 LGUC) (materia según índice).
-- [[ddu-esp-65-07]] — Seguridad exigida a unidades en copropiedad que cambian de destino (materia según índice).
-- [[ddu-esp-37-09]] — Cambio de destino durante una postergación de permisos (art. 117) (materia según índice).
-- [[ddu-194]] — Art. 62 LGUC: terrenos congelados (materia según índice).
-- [[ddu-460]] — Aumento del volumen de construcción del art. 62 y su aplicación a viviendas (materia según índice).
-- [[ddu-221]] y [[ddu-223]] — Escalas de equipamiento (arts. 2.1.35 y 2.1.36) (materia según índice).
-- [[ddu-esp-54-07]] — Aplicación del art. 2.1.25 (materia según índice).
-- [[ddu-esp-33-09]] — Facultades del PRC para regular destinos del uso residencial (materia según índice).
-- [[ddu-esp-23-08]] — Usos admitidos en terrenos afectados por dos o más zonas (art. 2.1.21) (materia según índice).
-- [[ddu-333]] — Arts. 2.1.25 a 2.1.33 y 4.7.1 (materia según índice).
-- [[ddu-359]], [[ddu-432]] y [[ddu-434]] — Arts. 2.1.24, 2.1.27 y 2.1.33 (la DDU 434, gimnasios tipo fitness) (materia según índice).
-- [[ddu-421]] y [[ddu-495]] — Arts. 2.1.27, 2.1.32 y 2.1.33: actividades clase servicios; "preuniversitario" (materia según índice).
-- [[ddu-468]], [[ddu-505]] y [[ddu-485]] — Categorización de uso de suelo de destinos consultados; ferretería (materia según índice).
-- [[ddu-324]] — Clase de equipamiento de "agencias de turismo" (materia según índice).
-- [[ddu-357]] — Clase de equipamiento de "guardería infantil" o "after school" (materia según índice).
-- [[ddu-esp-30-10]] — Salas cuna y jardines infantiles en zonas residenciales o con cualquier equipamiento (materia según índice).
-- [[ddu-esp-24-10]] — Clasificación de la actividad de estacionamientos (materia según índice).
-- [[ddu-esp-11-08]] — Actividades de servicio automotor (art. 2.1.33) (materia según índice).
-- [[ddu-esp-29-07]] y [[ddu-380]] — Uso de suelo actividades productivas (art. 2.1.28) (materia según índice).
-- [[ddu-esp-34-09]] y [[ddu-esp-23-10]] — Calificación de establecimientos industriales y de bodegaje (art. 4.14.2) (materia según índice).
-- [[ddu-esp-50-09]] — Ampliación de establecimientos industriales y de bodegaje (arts. 57 LGUC, 2.1.28 y 4.14.2) (materia según índice).
-- [[ddu-218]], [[ddu-323]], [[ddu-459]], [[ddu-470]], [[ddu-477]] y [[ddu-522]] — Uso de suelo infraestructura (art. 2.1.29): energía, hidrógeno, telecomunicaciones, baterías (materia según índice).
-- [[ddu-383]], [[ddu-419]], [[ddu-423]] y [[ddu-512]] — Arts. 2.1.30 y 2.1.31: construcciones en espacio público y áreas verdes (materia según índice).
+- [[ddu-338]] — Pequeños comercios, industrias artesanales o actividad profesional en vivienda nueva o existente.
+- [[ddu-217]] — Art. 58 LGUC: patente para pequeños comercios, industrias artesanales o actividad profesional.
+- [[ddu-esp-84-07]] — Normativa aplicable a los cambios de destino de una vivienda (art. 145 LGUC).
+- [[ddu-esp-65-07]] — Seguridad exigida a unidades en copropiedad que cambian de destino.
+- [[ddu-esp-37-09]] — Cambio de destino durante una postergación de permisos (art. 117).
+- [[ddu-194]] — Art. 62 LGUC: terrenos congelados.
+- [[ddu-460]] — Aumento del volumen de construcción del art. 62 y su aplicación a viviendas.
+- [[ddu-221]] y [[ddu-223]] — Escalas de equipamiento (arts. 2.1.35 y 2.1.36).
+- [[ddu-esp-54-07]] — Aplicación del art. 2.1.25.
+- [[ddu-esp-33-09]] — Facultades del PRC para regular destinos del uso residencial.
+- [[ddu-esp-23-08]] — Usos admitidos en terrenos afectados por dos o más zonas (art. 2.1.21).
+- [[ddu-333]] — Arts. 2.1.25 a 2.1.33 y 4.7.1.
+- [[ddu-359]], [[ddu-432]] y [[ddu-434]] — Arts. 2.1.24, 2.1.27 y 2.1.33 (la DDU 434, gimnasios tipo fitness).
+- [[ddu-421]] y [[ddu-495]] — Arts. 2.1.27, 2.1.32 y 2.1.33: actividades clase servicios; "preuniversitario".
+- [[ddu-468]], [[ddu-505]] y [[ddu-485]] — Categorización de uso de suelo de destinos consultados; ferretería.
+- [[ddu-324]] — Clase de equipamiento de "agencias de turismo".
+- [[ddu-357]] — Clase de equipamiento de "guardería infantil" o "after school".
+- [[ddu-esp-30-10]] — Salas cuna y jardines infantiles en zonas residenciales o con cualquier equipamiento.
+- [[ddu-esp-24-10]] — Clasificación de la actividad de estacionamientos.
+- [[ddu-esp-11-08]] — Actividades de servicio automotor (art. 2.1.33).
+- [[ddu-esp-29-07]] y [[ddu-380]] — Uso de suelo actividades productivas (art. 2.1.28).
+- [[ddu-esp-34-09]] y [[ddu-esp-23-10]] — Calificación de establecimientos industriales y de bodegaje (art. 4.14.2).
+- [[ddu-esp-50-09]] — Ampliación de establecimientos industriales y de bodegaje (arts. 57 LGUC, 2.1.28 y 4.14.2).
+- [[ddu-218]], [[ddu-323]], [[ddu-459]], [[ddu-470]], [[ddu-477]] y [[ddu-522]] — Uso de suelo infraestructura (art. 2.1.29): energía, hidrógeno, telecomunicaciones, baterías.
+- [[ddu-383]], [[ddu-419]], [[ddu-423]] y [[ddu-512]] — Arts. 2.1.30 y 2.1.31: construcciones en espacio público y áreas verdes.
 
 ## Trámites relacionados
 

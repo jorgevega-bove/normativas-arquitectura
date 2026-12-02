@@ -18,7 +18,7 @@ relaciones:
 
 ## Qué es
 
-La solicitud oficial de recepción definitiva de una obra de reconstrucción ejecutada con permiso [[lguc-144]] [[oguc-5.2.5]] [[def-oguc-reconstruccion-de-una-edificacion]]. Su contenido es idéntico al de [[form-2-7.2]] salvo el título (lectura del PDF). El PDF no imprime fecha ni versión; sus metadatos indican creación en septiembre de 2020 y última modificación en mayo de 2021 (lectura del PDF), es decir, es anterior al D.S. 10 de 2025. Los formularios del grupo 2 fueron reemplazados por la DDU 446 y la DDU 451 (materia según índice) [[ddu-446]] [[ddu-451]].
+La solicitud oficial de recepción definitiva de una obra de reconstrucción ejecutada con permiso [[lguc-144]] [[oguc-5.2.5]] [[def-oguc-reconstruccion-de-una-edificacion]]. Su contenido es idéntico al de [[form-2-7.2]] salvo el título (lectura del PDF). El PDF no imprime fecha ni versión; sus metadatos indican creación en septiembre de 2020 y última modificación en mayo de 2021 (lectura del PDF), es decir, es anterior al D.S. 10 de 2025. Los formularios del grupo 2 fueron reemplazados por la DDU 446 y la DDU 451 [[ddu-446]] [[ddu-451]].
 
 ## Cuándo se usa
 

@@ -18,7 +18,7 @@ relaciones:
 
 ## Qué es
 
-Solicitud oficial de modificación de un permiso de ampliación mayor a 100 m², antes de la recepción [[oguc-5.1.17]] [[def-oguc-modificacion-de-proyecto]] [[def-oguc-ampliacion]]. Formulario único nacional [[oguc-1.4.3]]; grupo 2 reemplazado por la DDU 446 (materia según índice) [[ddu-446]]. Sin fecha impresa; metadatos: creado 02-10-2020, modificado 15-05-2021 (lectura del PDF).
+Solicitud oficial de modificación de un permiso de ampliación mayor a 100 m², antes de la recepción [[oguc-5.1.17]] [[def-oguc-modificacion-de-proyecto]] [[def-oguc-ampliacion]]. Formulario único nacional [[oguc-1.4.3]]; grupo 2 reemplazado por la DDU 446 [[ddu-446]]. Sin fecha impresa; metadatos: creado 02-10-2020, modificado 15-05-2021 (lectura del PDF).
 
 ## Cuándo se usa
 

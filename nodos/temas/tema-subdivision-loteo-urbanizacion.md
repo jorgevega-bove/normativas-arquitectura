@@ -84,39 +84,37 @@ No abarca la superficie predial mínima de cada zona (la fija el plan regulador 
 [[def-oguc-subdivision-de-terrenos]] · [[def-oguc-loteo-de-terrenos]] · [[def-oguc-urbanizar]] · [[def-oguc-urbanizacion-voluntaria]] · [[def-oguc-lote]] · [[def-oguc-predio]] · [[def-oguc-saldo-predial]] · [[def-oguc-predio-remanente]] · [[def-oguc-construccion-simultanea]] · [[def-oguc-crecimiento-urbano-por-extension]] · [[def-oguc-area-urbana]] · [[def-oguc-area-rural]] · [[def-oguc-limite-urbano]] · [[def-oguc-manzana]] · [[def-oguc-pasaje]] · [[def-oguc-densidad-bruta]] · [[def-oguc-area-verde-publica]] · [[def-oguc-equipamiento]]
 
 ## Circulares DDU
-
-No transcritas (materia según índice):
-- [[ddu-547]] — Instrucciones sobre el D.S. 5/2025 (urbanizaciones voluntarias): tipos de permisos de urbanización y casos en que es obligatorio urbanizar; deja sin efecto y modifica circulares (materia según índice).
-- [[ddu-548]] — Formularios de urbanización, subdivisión y fusión actualizados por el D.S. 5/2025 (materia según índice).
-- [[ddu-549]] — Modifica la DDU-esp. 22/2007, la DDU 504 y la DDU 547 (franjas afectas a utilidad pública, subdivisión) (materia según índice).
-- [[ddu-528]] — Tratamiento del espacio público: loteos, divisiones afectas y urbanizaciones voluntarias (materia según índice).
-- [[ddu-536]] — Obligaciones del urbanizador y art. 15 Ley 20.234: instrucciones contra los "loteos brujos" (materia según índice).
-- [[ddu-504]] — Recepción de edificaciones en loteos con construcción simultánea con urbanización garantizada (materia según índice).
-- [[ddu-502]] — Art. 129 LGUC: carta de resguardo en urbanizaciones del SERVIU (materia según índice).
-- [[ddu-509]] — Saneamiento y regularización de loteos (Ley 20.234) (materia según índice).
-- [[ddu-464]] y [[ddu-esp-42-07]] — Inciso 3° del art. 136 LGUC (materia según índice).
-- [[ddu-455]] — Recapitulación sobre el art. 55 LGUC y el D.L. 3.516 (predios rústicos y construcción rural) (materia según índice).
-- [[ddu-417]] — Aplicación del art. 55 LGUC (materia según índice).
-- [[ddu-435]] — Accesibilidad en autorizaciones del art. 55 y art. 2.2.4 bis, hoy 2.2.4 Bis A (materia según índice).
-- [[ddu-267]] — Dictamen CGR sobre subdivisión en área rural dentro de los planes metropolitanos (materia según índice).
-- [[ddu-389]] — Avalúo fiscal para derechos de subdivisión y loteo (materia según índice).
-- [[ddu-377]] — Aplicación del art. 140 LGUC (materia según índice).
-- [[ddu-368]] — Fusión y subdivisión simultánea (materia según índice).
-- [[ddu-343]] — Improcedencia de ceder (art. 70) en un predio distinto del loteado (materia según índice).
-- [[ddu-299]] — Plazo de entrega de permisos de subdivisión y loteo pagados los derechos (materia según índice).
-- [[ddu-444]] y [[ddu-471]] — Postergación de permisos (art. 117 LGUC) (materia según índice).
-- [[ddu-241]] — Art. 134 LGUC: obras de urbanización para ciclovías (materia según índice).
-- [[ddu-082]] y [[ddu-185]] — Subdivisión de terrenos de sucesiones y sociedad conyugal (materia según índice).
-- [[ddu-esp-22-07]] — Art. 2.2.4 N° 3: franjas afectas a utilidad pública y subdivisión; modificada por la DDU 549 (materia según índice).
-- [[ddu-esp-48-09]] — Art. 70 LGUC y 2.2.5: obligación de ceder en toda urbanización y loteo (materia según índice).
-- [[ddu-esp-55-09]] — Arts. 2.2.4 y 3.2.11: plantaciones y obras de ornato (materia según índice).
-- [[ddu-esp-59-09]] — Subdivisión de predios con edificaciones (materia según índice).
-- [[ddu-esp-17-09]] — Normas aplicables a terrenos cedidos para equipamiento en zona residencial exclusiva (materia según índice).
-- [[ddu-esp-43-09]] — Cesiones para equipamiento en loteos con construcción simultánea y loteos DFL 2 (materia según índice).
-- [[ddu-esp-79-07]] — Áreas verdes de cesión en franjas de servidumbre de redes (materia según índice).
-- [[ddu-esp-08-10]] — Concepto de "propietario" en subdivisión y fusión simultánea (art. 3.1.3) (materia según índice).
-- [[ddu-esp-88-07]] — Anteproyecto en predio que requiere fusionarse y subdividirse (materia según índice).
-- [[ddu-esp-02-07]] y [[ddu-esp-62-09]] — Art. 55 LGUC y 2.1.19: construcción en área rural; viviendas hasta 1.000 UF fuera del límite urbano (materia según índice).
+- [[ddu-547]] — Instrucciones sobre el D.S. 5/2025 (urbanizaciones voluntarias): tipos de permisos de urbanización y casos en que es obligatorio urbanizar; deja sin efecto y modifica circulares.
+- [[ddu-548]] — Formularios de urbanización, subdivisión y fusión actualizados por el D.S. 5/2025.
+- [[ddu-549]] — Modifica la DDU-esp. 22/2007, la DDU 504 y la DDU 547 (franjas afectas a utilidad pública, subdivisión).
+- [[ddu-528]] — Tratamiento del espacio público: loteos, divisiones afectas y urbanizaciones voluntarias.
+- [[ddu-536]] — Obligaciones del urbanizador y art. 15 Ley 20.234: instrucciones contra los "loteos brujos".
+- [[ddu-504]] — Recepción de edificaciones en loteos con construcción simultánea con urbanización garantizada.
+- [[ddu-502]] — Art. 129 LGUC: carta de resguardo en urbanizaciones del SERVIU.
+- [[ddu-509]] — Saneamiento y regularización de loteos (Ley 20.234).
+- [[ddu-464]] y [[ddu-esp-42-07]] — Inciso 3° del art. 136 LGUC.
+- [[ddu-455]] — Recapitulación sobre el art. 55 LGUC y el D.L. 3.516 (predios rústicos y construcción rural).
+- [[ddu-417]] — Aplicación del art. 55 LGUC.
+- [[ddu-435]] — Accesibilidad en autorizaciones del art. 55 y art. 2.2.4 bis, hoy 2.2.4 Bis A.
+- [[ddu-267]] — Dictamen CGR sobre subdivisión en área rural dentro de los planes metropolitanos.
+- [[ddu-389]] — Avalúo fiscal para derechos de subdivisión y loteo.
+- [[ddu-377]] — Aplicación del art. 140 LGUC.
+- [[ddu-368]] — Fusión y subdivisión simultánea.
+- [[ddu-343]] — Improcedencia de ceder (art. 70) en un predio distinto del loteado.
+- [[ddu-299]] — Plazo de entrega de permisos de subdivisión y loteo pagados los derechos.
+- [[ddu-444]] y [[ddu-471]] — Postergación de permisos (art. 117 LGUC).
+- [[ddu-241]] — Art. 134 LGUC: obras de urbanización para ciclovías.
+- [[ddu-082]] y [[ddu-185]] — Subdivisión de terrenos de sucesiones y sociedad conyugal.
+- [[ddu-esp-22-07]] — Art. 2.2.4 N° 3: franjas afectas a utilidad pública y subdivisión; modificada por la DDU 549.
+- [[ddu-esp-48-09]] — Art. 70 LGUC y 2.2.5: obligación de ceder en toda urbanización y loteo.
+- [[ddu-esp-55-09]] — Arts. 2.2.4 y 3.2.11: plantaciones y obras de ornato.
+- [[ddu-esp-59-09]] — Subdivisión de predios con edificaciones.
+- [[ddu-esp-17-09]] — Normas aplicables a terrenos cedidos para equipamiento en zona residencial exclusiva.
+- [[ddu-esp-43-09]] — Cesiones para equipamiento en loteos con construcción simultánea y loteos DFL 2.
+- [[ddu-esp-79-07]] — Áreas verdes de cesión en franjas de servidumbre de redes.
+- [[ddu-esp-08-10]] — Concepto de "propietario" en subdivisión y fusión simultánea (art. 3.1.3).
+- [[ddu-esp-88-07]] — Anteproyecto en predio que requiere fusionarse y subdividirse.
+- [[ddu-esp-02-07]] y [[ddu-esp-62-09]] — Art. 55 LGUC y 2.1.19: construcción en área rural; viviendas hasta 1.000 UF fuera del límite urbano.
 
 ## Trámites relacionados
 

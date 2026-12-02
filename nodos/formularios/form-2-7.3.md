@@ -18,7 +18,7 @@ relaciones:
 
 ## Qué es
 
-La solicitud oficial de recepción definitiva de una obra de alteración ejecutada con permiso [[lguc-144]] [[oguc-5.2.5]] [[def-oguc-alteracion]]. Tiene el mismo contenido que [[form-2-7.2]], con un recuadro propio para el tipo de alteración (lectura del PDF). El PDF no imprime fecha ni versión; sus metadatos indican creación en septiembre de 2020 y última modificación en mayo de 2021 (lectura del PDF), es decir, es anterior al D.S. 10 de 2025. Los formularios del grupo 2 fueron reemplazados por la DDU 446 y la DDU 451 (materia según índice) [[ddu-446]] [[ddu-451]].
+La solicitud oficial de recepción definitiva de una obra de alteración ejecutada con permiso [[lguc-144]] [[oguc-5.2.5]] [[def-oguc-alteracion]]. Tiene el mismo contenido que [[form-2-7.2]], con un recuadro propio para el tipo de alteración (lectura del PDF). El PDF no imprime fecha ni versión; sus metadatos indican creación en septiembre de 2020 y última modificación en mayo de 2021 (lectura del PDF), es decir, es anterior al D.S. 10 de 2025. Los formularios del grupo 2 fueron reemplazados por la DDU 446 y la DDU 451 [[ddu-446]] [[ddu-451]].
 
 ## Cuándo se usa
 

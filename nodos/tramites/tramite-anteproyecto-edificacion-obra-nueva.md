@@ -72,7 +72,7 @@ Según su lectura, los formularios 2-1.x piden además patente del arquitecto e 
 
 ## Costos o derechos
 
-- El art. 130 LGUC no tiene una línea para anteproyectos [[lguc-130]]. La DOM puede pedir consignar al ingreso hasta el 10 % del derecho estimado [[lguc-126]], que se descuenta del derecho del permiso [[oguc-5.1.14]]. Aplicación de los arts. 126 y 130 al anteproyecto y monto de consignación: ver circulares (materia según índice) [[ddu-esp-27-07]] [[ddu-169]] [[ddu-esp-04-08]] [[ddu-esp-08-15]].
+- El art. 130 LGUC no tiene una línea para anteproyectos [[lguc-130]]. La DOM puede pedir consignar al ingreso hasta el 10 % del derecho estimado [[lguc-126]], que se descuenta del derecho del permiso [[oguc-5.1.14]]. Aplicación de los arts. 126 y 130 al anteproyecto y monto de consignación: ver circulares [[ddu-esp-27-07]] [[ddu-169]] [[ddu-esp-04-08]] [[ddu-esp-08-15]].
 
 ## Recursos si se rechaza
 
@@ -80,17 +80,17 @@ Reclamo ante la SEREMI contra la resolución de la DOM, en 30 días [[lguc-12]] 
 
 ## Casos especiales
 
-- **Ajuste del permiso al anteproyecto:** el proyecto se ajusta íntegramente al anteproyecto vigente si mantiene sus **elementos sustantivos** (destinos y volumetría general), con variaciones formales propias de su desarrollo; la **constructibilidad** puede aumentar hasta **20 %** si lo permite el plan vigente al ingresar el permiso [[oguc-1.4.7]]. Aplicación del art. 1.4.7: ver circulares (materia según índice) [[ddu-366]] [[ddu-esp-01-07]] [[ddu-esp-53-07]].
+- **Ajuste del permiso al anteproyecto:** el proyecto se ajusta íntegramente al anteproyecto vigente si mantiene sus **elementos sustantivos** (destinos y volumetría general), con variaciones formales propias de su desarrollo; la **constructibilidad** puede aumentar hasta **20 %** si lo permite el plan vigente al ingresar el permiso [[oguc-1.4.7]]. Aplicación del art. 1.4.7: ver circulares [[ddu-366]] [[ddu-esp-01-07]] [[ddu-esp-53-07]].
 - **Qué normas congela:** la ley y la OGUC dicen que las del plan **y las de la OGUC** consideradas en el anteproyecto [[lguc-116]] [[oguc-1.4.11]]. La DDU 112 (2002) dice que solo se mantienen las normas urbanísticas del plan y que el proyecto debe cumplir las normas de la OGUC vigentes al ingreso del permiso (lectura directa de PDF: DDU 112, p. 2) [[ddu-112]]; esa lectura es anterior a la redacción vigente del art. 116 y no calza con ella. Prima la ley (práctica, sin norma); ver también materia de [[ddu-esp-70-07]] y [[ddu-esp-21-10]].
-- **Plazos de permisos y vigencia de anteproyectos:** ver circular (materia según índice) [[ddu-esp-73-07]].
-- **Predios a fusionar o en dos comunas, concesiones mineras, demolición con anteproyecto (art. 60 inc. 2°), ingreso electrónico:** ver circulares (materia según índice) [[ddu-407]] [[ddu-esp-88-07]] [[ddu-297]] [[ddu-331]] [[ddu-149]] [[ddu-484]].
+- **Plazos de permisos y vigencia de anteproyectos:** ver circular [[ddu-esp-73-07]].
+- **Predios a fusionar o en dos comunas, concesiones mineras, demolición con anteproyecto (art. 60 inc. 2°), ingreso electrónico:** ver circulares [[ddu-407]] [[ddu-esp-88-07]] [[ddu-297]] [[ddu-331]] [[ddu-149]] [[ddu-484]].
 - **Fuera del límite urbano:** art. 55 LGUC [[oguc-5.1.5]].
 
 ## Fundamento
 
 LGUC: [[lguc-12]], [[lguc-55]], [[lguc-116]], [[lguc-117]], [[lguc-118]], [[lguc-118-bis]], [[lguc-126]], [[lguc-130]].
 OGUC: [[oguc-1.1.1]], [[oguc-1.2.2]], [[oguc-1.4.2]], [[oguc-1.4.7]], [[oguc-1.4.9]], [[oguc-1.4.10]], [[oguc-1.4.11]], [[oguc-1.4.18]], [[oguc-5.1.5]], [[oguc-5.1.6]], [[oguc-5.1.14]]; [[def-oguc-anteproyecto]].
-DDU leídas del PDF: [[ddu-166]], [[ddu-112]]. Solo materia según índice: las demás citadas.
+DDU leídas del PDF: [[ddu-166]], [[ddu-112]]. Antes solo por su materia en el índice (hoy transcritas): las demás citadas.
 
 ## Vacíos conocidos
 

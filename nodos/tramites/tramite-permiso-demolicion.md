@@ -84,8 +84,8 @@ Permiso: silencio negativo y reclamo ante la SEREMI [[lguc-118]] [[lguc-12]] [[l
 
 ## Casos especiales
 
-- **Demolición ordenada por la autoridad** (obras sin permiso, ruinosas, peligro de derrumbe…): régimen de los arts. 148 y siguientes LGUC, no este trámite (lectura directa de PDF: DDU 431, p. 2) [[ddu-431]] [[lguc-148]]; facultad de demolición municipal: ver circular (materia según índice) [[ddu-231]].
-- **Permiso con anteproyecto aprobado y demolición** (art. 60 inc. 2° LGUC): ver circular (materia según índice) [[ddu-149]].
+- **Demolición ordenada por la autoridad** (obras sin permiso, ruinosas, peligro de derrumbe…): régimen de los arts. 148 y siguientes LGUC, no este trámite (lectura directa de PDF: DDU 431, p. 2) [[ddu-431]] [[lguc-148]]; facultad de demolición municipal: ver circular [[ddu-231]].
+- **Permiso con anteproyecto aprobado y demolición** (art. 60 inc. 2° LGUC): ver circular [[ddu-149]].
 - **Obras auxiliares** (faenas, cierros, excavaciones) durante la demolición: DJ de obras auxiliares [[oguc-5.1.3]].
 - Tras demoler, el predio no queda "habitado", por eso no hay recepción ni DJ de término (lectura directa de PDF: DDU 542, p. 13) [[ddu-542]] [[lguc-145]].
 
@@ -93,7 +93,7 @@ Permiso: silencio negativo y reclamo ante la SEREMI [[lguc-118]] [[lguc-12]] [[l
 
 LGUC: [[lguc-12]], [[lguc-60-bis]], [[lguc-116]], [[lguc-118]], [[lguc-118-bis]], [[lguc-119-bis]], [[lguc-130]], [[lguc-145]], [[lguc-148]].
 OGUC: [[oguc-1.1.3]], [[oguc-1.4.1]], [[oguc-1.4.2]], [[oguc-1.4.4]], [[oguc-1.4.9]], [[oguc-1.4.10]], [[oguc-1.6.3]] a [[oguc-1.6.7]], [[oguc-5.1.1]], [[oguc-5.1.3]], [[oguc-5.1.4]], [[oguc-5.1.6]], [[oguc-5.1.14]], [[oguc-5.1.19]].
-DDU leídas del PDF: [[ddu-542]], [[ddu-431]]. Solo materia según índice: [[ddu-231]], [[ddu-149]].
+DDU leídas del PDF: [[ddu-542]], [[ddu-431]]. Antes solo por su materia en el índice (hoy transcritas): [[ddu-231]], [[ddu-149]].
 
 ## Vacíos conocidos
 

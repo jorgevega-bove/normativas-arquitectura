@@ -68,7 +68,7 @@ El certificado de factibilidad sanitaria y el comprobante del IMIV el art. 3.1.5
 1. CIP del predio, para conocer superficie predial mínima, afectaciones y vías [[oguc-3.1.2]].
 2. Ingreso de la solicitud y planos [[oguc-3.1.2]].
 3. Revisión de la DOM: verifica que el proyecto cumple las normas urbanísticas vigentes al ingreso, que se acompañaron los antecedentes que acreditan las demás normas, y el art. 68 LGUC (acceso de los lotes a espacio de uso público) [[oguc-3.1.8]] [[lguc-68]]. Si no se cumplen las normas urbanísticas, la DOM entrega en un solo acto un **acta de observaciones** con las normas no cumplidas; si no se subsanan en **60 días**, rechaza por resolución y devuelve los antecedentes [[oguc-3.1.8]].
-4. Pago de derechos y resolución de aprobación [[oguc-3.1.8]] [[lguc-130]]. Plazo de entrega una vez pagados: circular (materia según índice) [[ddu-299]].
+4. Pago de derechos y resolución de aprobación [[oguc-3.1.8]] [[lguc-130]]. Plazo de entrega una vez pagados: circular [[ddu-299]].
 5. Archivo del plano en el Conservador de Bienes Raíces. Las transferencias de lotes de una **subdivisión** no requieren la autorización de transferir que exige el loteo, siempre que el plano especifique que es subdivisión [[oguc-3.4.6]].
 6. **División afecta:** antes de vender, ejecutar y recibir (o garantizar) las obras en la franja afecta → [[tramite-recepcion-obras-urbanizacion]], [[tramite-garantia-obras-urbanizacion]] [[oguc-2.2.4]] [[lguc-136]]. Con el certificado de recepción o de urbanización garantizada, la DOM estampa en el plano de división su autorización para transferir los lotes [[oguc-3.4.3]]; la recepción exige el plano definitivo de la división afecta [[oguc-3.4.1]]. Las cesiones pasan a formar parte del plan regulador al recibirse las obras [[oguc-2.2.9]].
 
@@ -79,7 +79,7 @@ El certificado de factibilidad sanitaria y el comprobante del IMIV el art. 3.1.5
 
 ## Costos o derechos
 
-- **2 % del avalúo fiscal del terreno** [[lguc-130]]. Qué avalúo considerar: circular (materia según índice) [[ddu-389]].
+- **2 % del avalúo fiscal del terreno** [[lguc-130]]. Qué avalúo considerar: circular [[ddu-389]].
 - Con informe de revisor independiente, rebaja de 30 % [[oguc-3.1.8]].
 - Modificación de proyecto de subdivisión: derecho calculado sobre el área que se modifica [[lguc-130]].
 
@@ -89,11 +89,11 @@ Reclamo ante la SEREMI de Vivienda y Urbanismo [[lguc-12]]; silencio negativo de
 
 ## Casos especiales
 
-- **Fuera del límite urbano:** la solicitud se presenta primero a la SEREMI de Agricultura (informe SAG) y a la SEREMI de Vivienda, que fija el grado de urbanización; luego la DOM resuelve [[oguc-3.1.7]] [[lguc-55]]. Los predios rústicos divididos por el D.L. 3.516 no pueden acogerse a copropiedad [[ley-21442-54]]. Recapitulación de pronunciamientos sobre art. 55 y D.L. 3.516 (materia según índice) [[ddu-455]].
-- **Lotes de 2 ha o más (art. 140 LGUC):** en zonas urbanas la DOM puede autorizar, excepcionalmente, subdividir y vender lotes de al menos 2 ha frente a calles existentes sin urbanizar, si se ceden los espacios públicos del plan; cada adquirente garantiza la urbanización de su lote y cada lote se enajena a una sola persona [[lguc-140]]. Circular (materia según índice) [[ddu-377]].
-- **Predio con una vivienda económica:** en área urbana puede subdividirse en dos por una sola vez sin aplicar las normas del plan regulador, si los sitios no bajan de 100 m² (1 piso) o 60 m² (2 pisos) [[oguc-6.2.4]] [[oguc-6.2.5]] → [[tramite-vivienda-economica-dfl2]]. Circular sobre el art. 6.2.4 (materia según índice) [[ddu-esp-54-09]].
-- **Predio con edificaciones:** normativa aplicable (materia según índice) [[ddu-esp-59-09]].
-- **Sucesión hereditaria o sociedad conyugal:** circulares (materia según índice) [[ddu-082]] [[ddu-185]].
+- **Fuera del límite urbano:** la solicitud se presenta primero a la SEREMI de Agricultura (informe SAG) y a la SEREMI de Vivienda, que fija el grado de urbanización; luego la DOM resuelve [[oguc-3.1.7]] [[lguc-55]]. Los predios rústicos divididos por el D.L. 3.516 no pueden acogerse a copropiedad [[ley-21442-54]]. Recapitulación de pronunciamientos sobre art. 55 y D.L. 3.516 [[ddu-455]].
+- **Lotes de 2 ha o más (art. 140 LGUC):** en zonas urbanas la DOM puede autorizar, excepcionalmente, subdividir y vender lotes de al menos 2 ha frente a calles existentes sin urbanizar, si se ceden los espacios públicos del plan; cada adquirente garantiza la urbanización de su lote y cada lote se enajena a una sola persona [[lguc-140]]. Circular [[ddu-377]].
+- **Predio con una vivienda económica:** en área urbana puede subdividirse en dos por una sola vez sin aplicar las normas del plan regulador, si los sitios no bajan de 100 m² (1 piso) o 60 m² (2 pisos) [[oguc-6.2.4]] [[oguc-6.2.5]] → [[tramite-vivienda-economica-dfl2]]. Circular sobre el art. 6.2.4 [[ddu-esp-54-09]].
+- **Predio con edificaciones:** normativa aplicable [[ddu-esp-59-09]].
+- **Sucesión hereditaria o sociedad conyugal:** circulares [[ddu-082]] [[ddu-185]].
 - **Urbanizar y ceder sin dividir:** si el propietario solo quiere urbanizar y ceder parte de su predio (por ejemplo, la franja afecta) sin generar nuevos lotes, es una urbanización voluntaria; si la cesión fragmenta un predio no afecto, primero debe perfeccionarse la subdivisión, y en un predio afecto la cesión no puede fragmentarlo (si lo hace, corresponde división afecta) [[oguc-2.2.4-bis]] → [[tramite-urbanizacion-voluntaria]].
 - **Garantía en división afecta:** procede el certificado de urbanización garantizada para vender antes de terminar las obras [[oguc-3.4.3]] [[oguc-3.3.1]] → [[tramite-garantia-obras-urbanizacion]].
 - **Dividir sin subdividir:** un condominio tipo B (copropiedad) asigna sitios de dominio exclusivo sin subdividir; sus sitios pueden ser menores que la superficie predial mínima con la regla de compensación del art. 54 de la Ley 21.442 [[ley-21442-54]] → [[tramite-copropiedad-inmobiliaria]]. Los terrenos de un condominio no pueden subdividirse mientras exista [[ley-21442-58]].
@@ -102,7 +102,7 @@ Reclamo ante la SEREMI de Vivienda y Urbanismo [[lguc-12]]; silencio negativo de
 
 LGUC: [[lguc-12]], [[lguc-55]], [[lguc-65]] a [[lguc-69]], [[lguc-118]], [[lguc-130]], [[lguc-136]], [[lguc-140]].
 OGUC: [[def-oguc-subdivision-de-terrenos]], [[oguc-1.2.2]], [[oguc-2.2.4]], [[oguc-2.2.4-bis]], [[oguc-2.2.9]], [[oguc-2.3.6]], [[oguc-3.1.1]] a [[oguc-3.1.8]], [[oguc-3.3.1]], [[oguc-3.4.1]], [[oguc-3.4.3]], [[oguc-3.4.6]], [[oguc-6.2.4]], [[oguc-6.2.5]], [[oguc-anexo-ds-5-2026]]. Ley 21.442: [[ley-21442-54]], [[ley-21442-58]].
-DDU: [[ddu-547]] (lectura directa del PDF); materia según índice: [[ddu-389]], [[ddu-299]], [[ddu-377]], [[ddu-esp-22-07]], [[ddu-549]], [[ddu-esp-59-09]], [[ddu-082]], [[ddu-185]], [[ddu-455]], [[ddu-esp-54-09]].
+DDU: [[ddu-547]] (lectura directa del PDF); antes solo por su materia en el índice (hoy transcritas): [[ddu-389]], [[ddu-299]], [[ddu-377]], [[ddu-esp-22-07]], [[ddu-549]], [[ddu-esp-59-09]], [[ddu-082]], [[ddu-185]], [[ddu-455]], [[ddu-esp-54-09]].
 
 ## Vacíos conocidos
 

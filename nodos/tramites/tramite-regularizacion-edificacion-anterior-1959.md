@@ -30,7 +30,7 @@ Procedimiento simplificado, tramitado como **permiso de obra menor**, para regul
   - **Ampliaciones posteriores** a 1959: la parte antigua por el art. 166 y la ampliación por el procedimiento de ampliación que corresponda.
   - Obra menor con aumento de superficie: la parte antigua por el art. 166 y la obra menor por el art. 5.1.4 N° 1 letra A.
   - Reconstrucción: total, como obra nueva; parcial, como ampliación.
-- Cumplimiento de normas de habitabilidad en estas regularizaciones: ver circular (materia según índice) [[ddu-esp-12-09]].
+- Cumplimiento de normas de habitabilidad en estas regularizaciones: ver circular [[ddu-esp-12-09]].
 
 ## Quién lo presenta y ante quién
 
@@ -93,12 +93,12 @@ Silencio administrativo negativo y reclamo ante la SEREMI de Vivienda y Urbanism
 | Ley 21.741 | Regularización de asentamientos bajo tuición de SERVIU y coordinación de leyes de regularización | Materia según índice: [[ddu-523]] |
 | Leyes de Bomberos (21.031) y de establecimientos educacionales | Formularios del grupo 13 MINVU | Fuera del grafo |
 
-- **(discrepancia: [[lguc-133]] vs D.L. 3.063, art. 65)** El art. 133 LGUC mantiene en su texto un recargo del 50 % de los derechos [[lguc-133]], pero según la DDU 304, por dictamen de Contraloría ese recargo se entiende derogado por el art. 65 de la Ley de Rentas Municipales (lectura directa de PDF: DDU 304, p. 1) [[ddu-304]]. Vigencia del art. 133: circulares (materia según índice) [[ddu-esp-23-07]] [[ddu-esp-38-07]].
+- **(discrepancia: [[lguc-133]] vs D.L. 3.063, art. 65)** El art. 133 LGUC mantiene en su texto un recargo del 50 % de los derechos [[lguc-133]], pero según la DDU 304, por dictamen de Contraloría ese recargo se entiende derogado por el art. 65 de la Ley de Rentas Municipales (lectura directa de PDF: DDU 304, p. 1) [[ddu-304]]. Vigencia del art. 133: circulares [[ddu-esp-23-07]] [[ddu-esp-38-07]].
 
 ## Fundamento
 
 LGUC: [[lguc-118]], [[lguc-130]], [[lguc-133]], [[lguc-166]]. OGUC: [[oguc-1.6.3]], [[oguc-5.1.4]], [[oguc-5.2.6]].
-DDU: [[ddu-esp-61-09]] (lectura directa del PDF, escaneado), [[ddu-542]] (p. 4), [[ddu-304]] (p. 1); materia según índice: [[ddu-esp-12-09]], [[ddu-esp-23-07]], [[ddu-esp-38-07]], [[ddu-509]], [[ddu-494]], [[ddu-523]].
+DDU: [[ddu-esp-61-09]] (lectura directa del PDF, escaneado), [[ddu-542]] (p. 4), [[ddu-304]] (p. 1); antes solo por su materia en el índice (hoy transcritas): [[ddu-esp-12-09]], [[ddu-esp-23-07]], [[ddu-esp-38-07]], [[ddu-509]], [[ddu-494]], [[ddu-523]].
 
 ## Vacíos conocidos
 

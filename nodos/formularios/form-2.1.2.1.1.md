@@ -18,7 +18,7 @@ relaciones:
 
 ## Qué es
 
-El formulario que proporciona el MINVU, único medio para presentar la declaración jurada de inicio de obras [[oguc-1.6.4]] [[lguc-119-bis]]. Distribuido por la DDU 543 (materia según índice) [[ddu-543]].
+El formulario que proporciona el MINVU, único medio para presentar la declaración jurada de inicio de obras [[oguc-1.6.4]] [[lguc-119-bis]]. Distribuido por la DDU 543 [[ddu-543]].
 
 ## Cuándo se usa
 

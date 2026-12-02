@@ -18,7 +18,7 @@ relaciones:
 
 ## Qué es
 
-La solicitud oficial del permiso de obra menor del art. 5.1.4 N° 1 letra B [[oguc-5.1.4]], para obras al interior o en la fachada de una edificación existente que no alteran su estructura (aunque cambien la carga de ocupación o el destino o actividad) [[def-oguc-obra-menor]]. Es uno de los formularios únicos nacionales que entrega la DOM [[oguc-1.4.3]]. Los formularios del grupo 1 fueron reemplazados por la DDU 458 (materia según índice) [[ddu-458]].
+La solicitud oficial del permiso de obra menor del art. 5.1.4 N° 1 letra B [[oguc-5.1.4]], para obras al interior o en la fachada de una edificación existente que no alteran su estructura (aunque cambien la carga de ocupación o el destino o actividad) [[def-oguc-obra-menor]]. Es uno de los formularios únicos nacionales que entrega la DOM [[oguc-1.4.3]]. Los formularios del grupo 1 fueron reemplazados por la DDU 458 [[ddu-458]].
 
 ## Cuándo se usa
 

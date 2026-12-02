@@ -24,12 +24,12 @@ La aprobación por la DOM de la unión de dos o más terrenos en uno solo, que l
 ## Cuándo aplica
 
 - Cuando el propietario de dos o más lotes quiere un predio único, por ejemplo para un proyecto de edificación [[oguc-3.1.3]].
-- **Beneficio:** la fusión aumenta en 30 % el coeficiente de constructibilidad; si resultan 2.500 m² o más, se puede optar a los beneficios de "conjunto armónico" [[lguc-63]] [[oguc-2.6.4]]. El conjunto armónico exige además enfrentar en al menos 20 m una vía de al menos 20 m entre líneas oficiales (con calzada de 14 m desde 5.000 m², ensanchándola en el terreno propio si falta) y, si hay plano de detalle municipal, mejorar el espacio público que enfrenta; esas obras se tramitan con el permiso de urbanización del art. 3.1.6 y deben ejecutarse y recibirse antes o junto con la edificación [[oguc-2.6.4]] [[oguc-3.1.6]] → [[tema-conjunto-armonico-fusion]]. Circulares sobre este beneficio (materia según índice) [[ddu-320]] [[ddu-esp-03-09]] [[ddu-124]] [[ddu-500]].
-- **Anteproyecto en varios predios:** no se necesita fusionar para aprobar el anteproyecto; la resolución deja la obligación de fusionar antes o junto con el permiso, y es requisito para otorgarlo que la fusión esté perfeccionada [[oguc-3.1.3]]. Circulares (materia según índice) [[ddu-407]] [[ddu-esp-88-07]].
+- **Beneficio:** la fusión aumenta en 30 % el coeficiente de constructibilidad; si resultan 2.500 m² o más, se puede optar a los beneficios de "conjunto armónico" [[lguc-63]] [[oguc-2.6.4]]. El conjunto armónico exige además enfrentar en al menos 20 m una vía de al menos 20 m entre líneas oficiales (con calzada de 14 m desde 5.000 m², ensanchándola en el terreno propio si falta) y, si hay plano de detalle municipal, mejorar el espacio público que enfrenta; esas obras se tramitan con el permiso de urbanización del art. 3.1.6 y deben ejecutarse y recibirse antes o junto con la edificación [[oguc-2.6.4]] [[oguc-3.1.6]] → [[tema-conjunto-armonico-fusion]]. Circulares sobre este beneficio [[ddu-320]] [[ddu-esp-03-09]] [[ddu-124]] [[ddu-500]].
+- **Anteproyecto en varios predios:** no se necesita fusionar para aprobar el anteproyecto; la resolución deja la obligación de fusionar antes o junto con el permiso, y es requisito para otorgarlo que la fusión esté perfeccionada [[oguc-3.1.3]]. Circulares [[ddu-407]] [[ddu-esp-88-07]].
 
 ## Quién lo presenta y ante quién
 
-El propietario de los lotes, que declara bajo su exclusiva responsabilidad ser su dueño, y el arquitecto proyectista que firma el plano; ante la DOM [[oguc-3.1.3]] [[actor-propietario]] [[actor-arquitecto-proyectista]] [[actor-dom]]. En la subdivisión y fusión simultánea firma el propietario de los predios involucrados [[oguc-3.1.3]]; alcance del concepto "propietario" en ese caso (materia según índice) [[ddu-esp-08-10]].
+El propietario de los lotes, que declara bajo su exclusiva responsabilidad ser su dueño, y el arquitecto proyectista que firma el plano; ante la DOM [[oguc-3.1.3]] [[actor-propietario]] [[actor-arquitecto-proyectista]] [[actor-dom]]. En la subdivisión y fusión simultánea firma el propietario de los predios involucrados [[oguc-3.1.3]]; alcance del concepto "propietario" en ese caso [[ddu-esp-08-10]].
 
 ## Documentos
 
@@ -55,7 +55,7 @@ El propietario de los lotes, que declara bajo su exclusiva responsabilidad ser s
 
 ## Costos o derechos
 
-- Fusión: N° 9 de la tabla del art. 130 LGUC (**1 cuota de ahorro CORVI**) [[oguc-3.1.3]] [[lguc-130]]. Cobro de derechos de fusión (materia según índice) [[ddu-135]].
+- Fusión: N° 9 de la tabla del art. 130 LGUC (**1 cuota de ahorro CORVI**) [[oguc-3.1.3]] [[lguc-130]]. Cobro de derechos de fusión [[ddu-135]].
 - Subdivisión y fusión simultánea: se cobra además la subdivisión (N° 1: 2 % del avalúo fiscal del terreno) [[oguc-3.1.3]] [[lguc-130]].
 - Modificación de deslindes: 2 % del avalúo fiscal de la parte que se modifica [[lguc-130]].
 
@@ -65,14 +65,14 @@ Reclamo ante la SEREMI de Vivienda y Urbanismo [[lguc-12]] y silencio negativo [
 
 ## Casos especiales
 
-- **Subdivisión y fusión simultánea:** el resto del predio que se subdivide debe cumplir la superficie predial mínima, salvo el retazo que se fusiona en el mismo acto; el plano grafica situación anterior, intermedia y aprobada [[oguc-3.1.3]] → [[form-4.1.3]]. Circular (materia según índice) [[ddu-368]].
-- **Modificación o rectificación de deslindes:** se autoriza sin afectar derechos de terceros ni bienes nacionales de uso público, y se inscribe en el Conservador [[lguc-67]]; circular (materia según índice) [[ddu-300]].
+- **Subdivisión y fusión simultánea:** el resto del predio que se subdivide debe cumplir la superficie predial mínima, salvo el retazo que se fusiona en el mismo acto; el plano grafica situación anterior, intermedia y aprobada [[oguc-3.1.3]] → [[form-4.1.3]]. Circular [[ddu-368]].
+- **Modificación o rectificación de deslindes:** se autoriza sin afectar derechos de terceros ni bienes nacionales de uso público, y se inscribe en el Conservador [[lguc-67]]; circular [[ddu-300]].
 - **Siguiente trámite habitual:** permiso de edificación sobre el predio fusionado → [[tramite-permiso-edificacion-obra-nueva]].
 
 ## Fundamento
 
 LGUC: [[lguc-12]], [[lguc-63]], [[lguc-67]], [[lguc-118]], [[lguc-130]]. OGUC: [[oguc-2.6.4]], [[oguc-3.1.3]], [[oguc-3.1.6]], [[oguc-3.1.8]].
-DDU (materia según índice): [[ddu-368]], [[ddu-esp-08-10]], [[ddu-320]], [[ddu-esp-03-09]], [[ddu-124]], [[ddu-135]], [[ddu-407]], [[ddu-esp-88-07]], [[ddu-500]], [[ddu-300]], [[ddu-442]].
+DDU: [[ddu-368]], [[ddu-esp-08-10]], [[ddu-320]], [[ddu-esp-03-09]], [[ddu-124]], [[ddu-135]], [[ddu-407]], [[ddu-esp-88-07]], [[ddu-500]], [[ddu-300]], [[ddu-442]].
 
 ## Vacíos conocidos
 

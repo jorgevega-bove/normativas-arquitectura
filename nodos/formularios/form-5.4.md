@@ -18,7 +18,7 @@ relaciones:
 
 ## Qué es
 
-El formato del certificado de afectación a utilidad pública. **Es un documento que llena y firma la DOM**, no el solicitante; responde a la solicitud hecha con el formulario 5.3 [[form-5.3]]. Certifica si el predio está afecto a declaratoria de utilidad pública según el art. 59 LGUC [[lguc-59]]. Forma parte de los formularios únicos distribuidos por la DDU 165 (materia según índice) [[ddu-165]].
+El formato del certificado de afectación a utilidad pública. **Es un documento que llena y firma la DOM**, no el solicitante; responde a la solicitud hecha con el formulario 5.3 [[form-5.3]]. Certifica si el predio está afecto a declaratoria de utilidad pública según el art. 59 LGUC [[lguc-59]]. Forma parte de los formularios únicos distribuidos por la DDU 165 [[ddu-165]].
 
 ## Cuándo se usa
 

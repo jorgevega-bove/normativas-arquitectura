@@ -18,7 +18,7 @@ relaciones:
 
 ## Qué es
 
-La solicitud oficial de modificación de proyecto (art. 5.1.17) para permisos de "proyectos de radicación (solo inciso 2° art. 6.2.9 OGUC)", tramitados como obra menor [[oguc-5.1.17]]. Sigla "S.M.OM - Rad 6.2.9. 2°" (lectura del PDF). Los formularios del grupo 1 fueron reemplazados por la DDU 458 (materia según índice) [[ddu-458]].
+La solicitud oficial de modificación de proyecto (art. 5.1.17) para permisos de "proyectos de radicación (solo inciso 2° art. 6.2.9 OGUC)", tramitados como obra menor [[oguc-5.1.17]]. Sigla "S.M.OM - Rad 6.2.9. 2°" (lectura del PDF). Los formularios del grupo 1 fueron reemplazados por la DDU 458 [[ddu-458]].
 
 ## Cuándo se usa
 

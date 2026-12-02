@@ -50,14 +50,12 @@ No abarca las rasantes (→ [[tema-rasantes]]) ni las alturas interiores de piso
 [[def-oguc-altura-de-edificacion]] · [[def-oguc-suelo-natural]] · [[def-oguc-mansarda]] · [[def-oguc-piso-mecanico]] · [[def-oguc-primer-piso]] · [[def-oguc-piso-subterraneo]] · [[def-oguc-volumen-teorico]] · [[def-oguc-techumbre]]
 
 ## Circulares DDU
-
-No transcritas (materia según índice):
-- [[ddu-456]] — Art. 2.6.3 incisos 20 a 23: terrazas y elementos exteriores sobre los edificios; pisos mecánicos (materia según índice).
-- [[ddu-322]] — Elementos exteriores sobre edificios acogidos al art. 6.1.8 (materia según índice).
-- [[ddu-497]] — Art. 2.6.12: retranqueos, distanciamientos y alturas (materia según índice).
-- [[ddu-498]] — Altura del volumen teórico en predio irregular sin límite de altura (materia según índice).
-- [[ddu-esp-05-08]] — Art. 2.6.9: alturas de edificación en conjunto armónico (materia según índice).
-- [[ddu-esp-20-10]] — Loteos DFL 2 en altura (materia según índice).
+- [[ddu-456]] — Art. 2.6.3 incisos 20 a 23: terrazas y elementos exteriores sobre los edificios; pisos mecánicos.
+- [[ddu-322]] — Elementos exteriores sobre edificios acogidos al art. 6.1.8.
+- [[ddu-497]] — Art. 2.6.12: retranqueos, distanciamientos y alturas.
+- [[ddu-498]] — Altura del volumen teórico en predio irregular sin límite de altura.
+- [[ddu-esp-05-08]] — Art. 2.6.9: alturas de edificación en conjunto armónico.
+- [[ddu-esp-20-10]] — Loteos DFL 2 en altura.
 
 ## Trámites relacionados
 

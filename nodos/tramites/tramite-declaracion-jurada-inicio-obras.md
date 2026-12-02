@@ -36,7 +36,7 @@ Solo en los casos taxativos de la OGUC (lectura directa de PDF: DDU 542, p. 6) [
 | **Demoliciones** (art. 5.1.4 N° 5) | Misma condición patrimonial | [[oguc-5.1.4]] |
 | **Edificaciones complementarias al área verde** (sombreaderos, pérgolas, servicios higiénicos, pañoles), que no sean equipamiento ni las del art. 5.1.2 N° 11 | — | [[oguc-1.6.3]] |
 | **Piscinas privadas a 1,5 m o menos del deslinde** | — | [[oguc-1.6.3]] |
-| **Zonas de catástrofe** (art. 7.2.3): edificación y/o ampliación de una vivienda de un plan de reconstrucción (N° 1, salvo loteos con construcción simultánea); reconstrucción de una vivienda dañada (N° 2); reposición de una vivienda (N° 3) | Fuera de áreas afectas a utilidad pública, de riesgo, de restricción y de protección de recursos de valor natural y patrimonial cultural | Mismos antecedentes del permiso simplificado y derechos del N° 12 del art. 130 [[oguc-7.2.3]] [[oguc-1.6.3]]; densificación predial en catástrofe [[ddu-553]]; circular general (materia según índice) [[ddu-534]] |
+| **Zonas de catástrofe** (art. 7.2.3): edificación y/o ampliación de una vivienda de un plan de reconstrucción (N° 1, salvo loteos con construcción simultánea); reconstrucción de una vivienda dañada (N° 2); reposición de una vivienda (N° 3) | Fuera de áreas afectas a utilidad pública, de riesgo, de restricción y de protección de recursos de valor natural y patrimonial cultural | Mismos antecedentes del permiso simplificado y derechos del N° 12 del art. 130 [[oguc-7.2.3]] [[oguc-1.6.3]]; densificación predial en catástrofe [[ddu-553]]; circular general [[ddu-534]] |
 
 - La condición de emplazamiento se aplica al lugar de la obra, no a todo el predio; pero si el proyecto origina la obligación de urbanizar y ceder un área afecta a utilidad pública (art. 2.2.4 OGUC, art. 175 LGUC), no puede habilitarse por DJ (lectura directa de PDF: DDU 542, p. 6) [[ddu-542]].
 - Si el proyecto mezcla una obra de la lista con actuaciones que no pueden ir por DJ (por ejemplo, cambio de destino), estas últimas no se incluyen en la DJ y requieren su autorización (lectura directa de PDF: DDU 542, p. 6) [[ddu-542]].
@@ -63,7 +63,7 @@ Solo en los casos taxativos de la OGUC (lectura directa de PDF: DDU 542, p. 6) [
 
 ## Formularios
 
-Distribuidos por circular (materia según índice) [[ddu-543]]:
+Distribuidos por circular [[ddu-543]]:
 - Obra nueva [[form-2.1.2.1.1]]; alteración [[form-2.1.2.1.3]]; reconstrucción [[form-2.1.2.1.4]]; reparación [[form-2.1.2.1.5]].
 - Obra menor: ampliación hasta 100 m² [[form-1.1.2.1.1]]; ampliación de vivienda social y otras [[form-1.1.2.1.3]].
 - Demolición [[form-5.1.2.1.1]]; edificaciones complementarias al área verde [[form-5.1.2.1.2]]; piscinas privadas [[form-5.1.2.1.3]]; obras auxiliares [[form-5.1.2.0.1]] (grupo 5; nodos a cargo de otro agente).
@@ -109,7 +109,7 @@ No hay pronunciamiento que reclamar: la DOM solo gira y archiva (lectura directa
 
 LGUC: [[lguc-20]], [[lguc-116]], [[lguc-119-bis]], [[lguc-130]], [[lguc-145]], [[lguc-170]], [[lguc-55]].
 OGUC: [[oguc-1.2.2]], [[oguc-1.2.7]], [[oguc-1.2.9]], [[oguc-1.3.2]], [[oguc-1.6.1]] a [[oguc-1.6.10]], [[oguc-5.1.1]], [[oguc-5.1.3]], [[oguc-5.1.4]], [[oguc-5.1.6]], [[oguc-5.1.20]], [[oguc-5.1.21]], [[oguc-5.1.22]], [[oguc-7.2.1]], [[oguc-7.2.3]].
-DDU leída del PDF: [[ddu-542]]; transcrita: [[ddu-553]]. Solo materia según índice: [[ddu-543]], [[ddu-534]].
+DDU leída del PDF: [[ddu-542]]; transcrita: [[ddu-553]]. Antes solo por su materia en el índice (hoy transcritas): [[ddu-543]], [[ddu-534]].
 
 ## Vacíos conocidos
 

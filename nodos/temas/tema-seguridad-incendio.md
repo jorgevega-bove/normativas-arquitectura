@@ -74,25 +74,23 @@ No abarca el dimensionamiento de escaleras, pasillos y puertas (→ [[tema-escal
 
 Transcritas:
 - [[ddu-007]] — La zona vertical de seguridad (art. 4.3.7) no puede contener instalaciones como nichos de medidores de gas, salvo las de emergencia.
-
-No transcritas (materia según índice):
-- [[ddu-372]] — Art. 4.3.7 (materia según índice).
-- [[ddu-esp-02-11]] — Art. 4.3.7: ubicación de la zona vertical de seguridad y resistencia al fuego de sus elementos (materia según índice).
-- [[ddu-329]] — Arts. 4.3.7 y 4.2.12 (zona vertical de seguridad) y 4.3.9 en relación con el RIDAA (materia según índice).
-- [[ddu-336]] — Arts. 4.2.12, 4.2.17, 4.3.7 y 4.3.27 (materia según índice).
-- [[ddu-esp-26-09]] — Art. 4.3.7: conexiones adicionales a la red seca y húmeda (materia según índice).
-- [[ddu-345]] — Arts. 4.3.3 y 4.3.5; establecimientos industriales o de bodegaje (materia según índice).
-- [[ddu-117]] — Art. 4.3.3: divisiones entre unidades independientes, plantas libres de oficinas y locales (materia según índice).
-- [[ddu-386]] — Art. 4.3.1 y siguientes aplicados a un terminal aeroportuario (materia según índice).
-- [[ddu-esp-13-10]] — Arts. 4.3.1 y 4.3.3 (materia según índice).
-- [[ddu-esp-36-09]] — Art. 4.3.26: edificaciones de un piso de equipamiento sin protección contra fuego (materia según índice).
-- [[ddu-esp-46-07]] — Art. 4.3.14: muro cortafuego (materia según índice).
-- [[ddu-esp-66-07]] — Art. 4.3.20 (materia según índice).
-- [[ddu-esp-26-10]] — Arts. 4.3.1 y 4.3.20; complementa DDU-esp. 66/2007 (materia según índice).
-- [[ddu-esp-40-09]], [[ddu-esp-57-09]] y [[ddu-esp-63-09]] — Protección contra incendio en estadio con techumbre tipo marquesina (materia según índice).
-- [[ddu-esp-65-07]] — Seguridad exigida a unidades en copropiedad que cambian de destino (materia según índice).
-- [[ddu-esp-07-07]] — Arts. 2.6.2, 4.1.10 y 4.3.2 (materia según índice).
-- [[ddu-esp-51-09]] — Arts. 4.2.17 y 4.3.27: pasillo protegido (materia según índice).
+- [[ddu-372]] — Art. 4.3.7.
+- [[ddu-esp-02-11]] — Art. 4.3.7: ubicación de la zona vertical de seguridad y resistencia al fuego de sus elementos.
+- [[ddu-329]] — Arts. 4.3.7 y 4.2.12 (zona vertical de seguridad) y 4.3.9 en relación con el RIDAA.
+- [[ddu-336]] — Arts. 4.2.12, 4.2.17, 4.3.7 y 4.3.27.
+- [[ddu-esp-26-09]] — Art. 4.3.7: conexiones adicionales a la red seca y húmeda.
+- [[ddu-345]] — Arts. 4.3.3 y 4.3.5; establecimientos industriales o de bodegaje.
+- [[ddu-117]] — Art. 4.3.3: divisiones entre unidades independientes, plantas libres de oficinas y locales.
+- [[ddu-386]] — Art. 4.3.1 y siguientes aplicados a un terminal aeroportuario.
+- [[ddu-esp-13-10]] — Arts. 4.3.1 y 4.3.3.
+- [[ddu-esp-36-09]] — Art. 4.3.26: edificaciones de un piso de equipamiento sin protección contra fuego.
+- [[ddu-esp-46-07]] — Art. 4.3.14: muro cortafuego.
+- [[ddu-esp-66-07]] — Art. 4.3.20.
+- [[ddu-esp-26-10]] — Arts. 4.3.1 y 4.3.20; complementa DDU-esp. 66/2007.
+- [[ddu-esp-40-09]], [[ddu-esp-57-09]] y [[ddu-esp-63-09]] — Protección contra incendio en estadio con techumbre tipo marquesina.
+- [[ddu-esp-65-07]] — Seguridad exigida a unidades en copropiedad que cambian de destino.
+- [[ddu-esp-07-07]] — Arts. 2.6.2, 4.1.10 y 4.3.2.
+- [[ddu-esp-51-09]] — Arts. 4.2.17 y 4.3.27: pasillo protegido.
 
 ## Trámites relacionados
 

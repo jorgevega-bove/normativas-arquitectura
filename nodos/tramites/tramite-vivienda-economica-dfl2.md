@@ -79,7 +79,7 @@ Los del permiso de edificación (silencio negativo y reclamo ante la SEREMI) [[l
 - **Caducidad de franquicias:** si la vivienda se destruye, demuele o transforma perdiendo su carácter; la DOM debe declararlo al dar el permiso y avisar al SII [[dfl-2-1959-18]].
 - **Copropiedad:** los condominios pueden acogerse a las normas especiales del D.F.L. 2 [[ley-21442-48]] → [[tramite-copropiedad-inmobiliaria]].
 - **Supervigilancia:** la ley original encarga al MOP (Dirección de Arquitectura) supervigilar a las DOM y dejar sin efecto franquicias de construcciones infractoras [[dfl-2-1959-5]].
-- Circulares (materia según índice): conjuntos y loteos D.F.L. 2 [[ddu-esp-14-10]]; loteos D.F.L. 2 en altura y copropiedad [[ddu-esp-20-10]]; lotes sin edificación en loteos D.F.L. 2 [[ddu-esp-31-10]]; ampliaciones en condominios [[ddu-esp-25-07]]; cesiones [[ddu-esp-43-09]]; art. 6.2.4 [[ddu-esp-54-09]].
+- Circulares: conjuntos y loteos D.F.L. 2 [[ddu-esp-14-10]]; loteos D.F.L. 2 en altura y copropiedad [[ddu-esp-20-10]]; lotes sin edificación en loteos D.F.L. 2 [[ddu-esp-31-10]]; ampliaciones en condominios [[ddu-esp-25-07]]; cesiones [[ddu-esp-43-09]]; art. 6.2.4 [[ddu-esp-54-09]].
 
 ## Fundamento
 

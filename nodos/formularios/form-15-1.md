@@ -18,7 +18,7 @@ relaciones:
 
 ## Qué es
 
-El formato tipo de informe que deben usar los revisores independientes, elaborado por la DDU por circular según el art. 116 bis; si el informe no se ajusta, se rechaza el ingreso [[lguc-116-bis]]. Circulares que lo distribuyen y reemplazan (materia según índice): [[ddu-514]], [[ddu-545]].
+El formato tipo de informe que deben usar los revisores independientes, elaborado por la DDU por circular según el art. 116 bis; si el informe no se ajusta, se rechaza el ingreso [[lguc-116-bis]]. Circulares que lo distribuyen y reemplazan: [[ddu-514]], [[ddu-545]].
 
 ## Cuándo se usa
 

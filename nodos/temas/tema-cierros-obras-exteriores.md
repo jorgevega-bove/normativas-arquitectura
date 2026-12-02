@@ -56,20 +56,18 @@ No abarca qué se puede construir en el antejardín (→ [[tema-antejardin]]), e
 [[def-oguc-linea-oficial]] · [[def-oguc-linea-de-edificacion]] · [[def-oguc-ochavo]] · [[def-oguc-propiedad-abandonada]] · [[def-oguc-muro-divisorio]] · [[def-oguc-muro-medianero]] · [[def-oguc-portal]] · [[def-oguc-antena]] · [[def-oguc-publicidad]] · [[def-oguc-instalacion-de-publicidad]] · [[def-oguc-superficie-edificada]] · [[def-oguc-edificaciones-con-destinos-complementarios-al-area-verde]]
 
 ## Circulares DDU
-
-No transcritas (materia según índice):
-- [[ddu-546]] — Art. 5.1.2 N° 2: pérgolas; complementa la DDU 542 (materia según índice).
-- [[ddu-542]] — D.S. 10 de 2025: declaraciones juradas (incluye piscinas junto al deslinde) (materia según índice).
-- [[ddu-esp-50-07]] — Art. 2.6.2 en obras exteriores como piscinas, terrazas y pérgolas (materia según índice).
-- [[ddu-esp-51-07]] — Aplicación del art. 2.7.1: cuerpos salientes y plan regulador (materia según índice).
-- [[ddu-esp-82-07]] — Consulta sobre el art. 5.1.2 N° 2 (materia según índice).
-- [[ddu-esp-97-07]] — Contenedores en antejardín: arts. 2.5.8 y 5.1.2 (materia según índice).
-- [[ddu-456]] — Art. 2.6.3: terrazas y elementos exteriores en la parte superior de los edificios (materia según índice).
-- [[ddu-388]] — Pertinencia de permiso para "lagunas cristalinas" (materia según índice).
-- [[ddu-282]] — Autorización sanitaria de piscina de uso público restringido como requisito de la recepción en copropiedad (materia según índice).
-- [[ddu-171]] y [[ddu-esp-28-07]] — Art. 2.7.10: instalaciones de publicidad (materia según índice).
-- [[ddu-318]], [[ddu-310]], [[ddu-280]], [[ddu-266]], [[ddu-256]], [[ddu-255]], [[ddu-252]], [[ddu-254]] y [[ddu-274]] — Ley 20.599 de torres soporte de antenas: colocalización, formularios, silencio positivo, catálogo de diseños y régimen transitorio (materia según índice).
-- [[ddu-esp-76-07]] — Art. 2.1.24: antenas y plan regulador (materia según índice).
+- [[ddu-546]] — Art. 5.1.2 N° 2: pérgolas; complementa la DDU 542.
+- [[ddu-542]] — D.S. 10 de 2025: declaraciones juradas (incluye piscinas junto al deslinde).
+- [[ddu-esp-50-07]] — Art. 2.6.2 en obras exteriores como piscinas, terrazas y pérgolas.
+- [[ddu-esp-51-07]] — Aplicación del art. 2.7.1: cuerpos salientes y plan regulador.
+- [[ddu-esp-82-07]] — Consulta sobre el art. 5.1.2 N° 2.
+- [[ddu-esp-97-07]] — Contenedores en antejardín: arts. 2.5.8 y 5.1.2.
+- [[ddu-456]] — Art. 2.6.3: terrazas y elementos exteriores en la parte superior de los edificios.
+- [[ddu-388]] — Pertinencia de permiso para "lagunas cristalinas".
+- [[ddu-282]] — Autorización sanitaria de piscina de uso público restringido como requisito de la recepción en copropiedad.
+- [[ddu-171]] y [[ddu-esp-28-07]] — Art. 2.7.10: instalaciones de publicidad.
+- [[ddu-318]], [[ddu-310]], [[ddu-280]], [[ddu-266]], [[ddu-256]], [[ddu-255]], [[ddu-252]], [[ddu-254]] y [[ddu-274]] — Ley 20.599 de torres soporte de antenas: colocalización, formularios, silencio positivo, catálogo de diseños y régimen transitorio.
+- [[ddu-esp-76-07]] — Art. 2.1.24: antenas y plan regulador.
 
 ## Trámites relacionados
 
@@ -85,7 +83,7 @@ No transcritas (materia según índice):
 
 - **Dependencia del plan regulador:** altura y transparencia de cierros, salientes sobre 3 m, marquesinas, toldos y longitud de ochavos los fija el PRC; la OGUC solo da la regla supletoria o el marco.
 - **D.S. 10 de 2025:** cambió el régimen de piscinas junto al deslinde y otras obras exentas; las DDU específicas de 2007 son anteriores.
-- **Pérgolas:** la DDU 546 (materia según índice) es la circular vigente sobre pérgolas sin cimientos; una pérgola con fundaciones o una construcción cerrada requiere permiso.
+- **Pérgolas:** la DDU 546 es la circular vigente sobre pérgolas sin cimientos; una pérgola con fundaciones o una construcción cerrada requiere permiso.
 - **Medianería civil:** los cierros entre vecinos y la medianería también se rigen por el Código Civil, que no está en el grafo.
 
 <!-- generado:inicio -->

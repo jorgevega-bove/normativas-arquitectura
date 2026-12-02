@@ -18,7 +18,7 @@ relaciones:
 
 ## Qué es
 
-La ficha de control de trámite que debe llevar cada expediente, en la que se registran la fecha de ingreso, la de emisión del acta de observaciones, la de reingreso con las observaciones cumplidas, la de autorización para pagar derechos, la de presentación del comprobante de pago y la de entrega del permiso o aprobación [[oguc-1.4.2]]. **Es un documento que llena y firma la DOM**; el solicitante no lo presenta. Forma parte de los formularios únicos distribuidos por la DDU 165 (materia según índice) [[ddu-165]].
+La ficha de control de trámite que debe llevar cada expediente, en la que se registran la fecha de ingreso, la de emisión del acta de observaciones, la de reingreso con las observaciones cumplidas, la de autorización para pagar derechos, la de presentación del comprobante de pago y la de entrega del permiso o aprobación [[oguc-1.4.2]]. **Es un documento que llena y firma la DOM**; el solicitante no lo presenta. Forma parte de los formularios únicos distribuidos por la DDU 165 [[ddu-165]].
 
 ## Cuándo se usa
 

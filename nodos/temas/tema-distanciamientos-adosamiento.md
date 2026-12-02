@@ -52,24 +52,22 @@ No abarca las rasantes ni las sombras (→ [[tema-rasantes]]), los sistemas de a
 
 Transcritas:
 - [[ddu-270]] — Distanciamiento del art. 2.6.12 hacia los predios vecinos para aisladas acogidas al 2.6.11, también sobre edificación continua.
-
-No transcritas (materia según índice):
-- [[ddu-414]] — Artículo 2.6.2 OGUC; adosamientos (materia según índice).
-- [[ddu-352]] — Inciso sexto del art. 2.6.2 y décimo noveno del 2.6.3: adosamientos, rasantes y distanciamientos (materia según índice).
-- [[ddu-148]] — Aplicación del art. 2.6.2: ampliaciones en edificaciones pareadas (materia según índice).
-- [[ddu-369]] — Art. 2.6.12; complementa DDU 168 y 270 (materia según índice).
-- [[ddu-497]] — Art. 2.6.12: retranqueos, distanciamientos y alturas (materia según índice).
-- [[ddu-365]] — Arts. 2.6.3, 2.6.15 y 2.6.16 para permisos en dos o más predios (materia según índice).
-- [[ddu-354]] — Art. 2.6.11 con adosamiento (materia según índice).
-- [[ddu-450]] — Aerogeneradores: distanciamientos y rasantes (materia según índice).
-- [[ddu-esp-11-07]] y [[ddu-esp-08-08]] — Aplicación del art. 2.6.2; adosamientos (materia según índice).
-- [[ddu-esp-86-07]] — Altura del adosamiento en predios con nivel inclinado (art. 2.6.2 N° 3) (materia según índice).
-- [[ddu-esp-50-07]] — Art. 2.6.2 en obras exteriores: piscinas, terrazas, pérgolas (materia según índice).
-- [[ddu-esp-07-07]] — Arts. 2.6.2, 4.1.10 y 4.3.2: agrupamiento, acondicionamiento térmico (materia según índice).
-- [[ddu-esp-03-14]] — Profundidad de la edificación continua (2.6.1) y porcentajes de adosamiento (2.6.2) (materia según índice).
-- [[ddu-esp-47-07]] — Distanciamiento entre balcones y terrazas de edificio colectivo (materia según índice).
-- [[ddu-esp-96-07]] — Interconexión de edificaciones contiguas (materia según índice).
-- [[ddu-esp-25-07]] — Ampliaciones de unidades DFL 2 en condominios (arts. 6.1.5, 6.1.8 y 4.1.15) (materia según índice).
+- [[ddu-414]] — Artículo 2.6.2 OGUC; adosamientos.
+- [[ddu-352]] — Inciso sexto del art. 2.6.2 y décimo noveno del 2.6.3: adosamientos, rasantes y distanciamientos.
+- [[ddu-148]] — Aplicación del art. 2.6.2: ampliaciones en edificaciones pareadas.
+- [[ddu-369]] — Art. 2.6.12; complementa DDU 168 y 270.
+- [[ddu-497]] — Art. 2.6.12: retranqueos, distanciamientos y alturas.
+- [[ddu-365]] — Arts. 2.6.3, 2.6.15 y 2.6.16 para permisos en dos o más predios.
+- [[ddu-354]] — Art. 2.6.11 con adosamiento.
+- [[ddu-450]] — Aerogeneradores: distanciamientos y rasantes.
+- [[ddu-esp-11-07]] y [[ddu-esp-08-08]] — Aplicación del art. 2.6.2; adosamientos.
+- [[ddu-esp-86-07]] — Altura del adosamiento en predios con nivel inclinado (art. 2.6.2 N° 3).
+- [[ddu-esp-50-07]] — Art. 2.6.2 en obras exteriores: piscinas, terrazas, pérgolas.
+- [[ddu-esp-07-07]] — Arts. 2.6.2, 4.1.10 y 4.3.2: agrupamiento, acondicionamiento térmico.
+- [[ddu-esp-03-14]] — Profundidad de la edificación continua (2.6.1) y porcentajes de adosamiento (2.6.2).
+- [[ddu-esp-47-07]] — Distanciamiento entre balcones y terrazas de edificio colectivo.
+- [[ddu-esp-96-07]] — Interconexión de edificaciones contiguas.
+- [[ddu-esp-25-07]] — Ampliaciones de unidades DFL 2 en condominios (arts. 6.1.5, 6.1.8 y 4.1.15).
 
 ## Trámites relacionados
 
@@ -84,7 +82,7 @@ No transcritas (materia según índice):
 ## Advertencias
 
 - **Dependencia del plan regulador:** el PRC puede fijar distanciamientos propios, la distancia del adosamiento a la línea de edificación o prohibir los adosamientos ([[oguc-2.6.2]], [[oguc-2.1.13]]). La OGUC rige si el plan no dice nada.
-- **Cálculo del 40%:** según la materia de la DDU 414 (materia según índice) y la práctica evaluada, se calcula sobre la longitud total del deslinde común con el mismo vecino; leer la circular antes de responder casos de terrenos irregulares.
+- **Cálculo del 40%:** según la materia de la DDU 414 y la práctica evaluada, se calcula sobre la longitud total del deslinde común con el mismo vecino; leer la circular antes de responder casos de terrenos irregulares.
 - **D.S. 68:** eliminó del art. 2.6.4 la condición de conjunto armónico "por uso" con su distanciamiento de 10 m a los deslindes ([[oguc-2.6.4]]); no tocó los arts. 2.6.2 ni 2.6.3.
 - **Muro F-60:** en edificaciones no residenciales puede exigirse una resistencia mayor según destino ([[oguc-2.6.2]], [[oguc-4.3.3]]).
 

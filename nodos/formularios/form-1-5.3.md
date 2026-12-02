@@ -18,7 +18,7 @@ relaciones:
 
 ## Qué es
 
-La solicitud oficial de recepción definitiva de una ampliación de vivienda social, vivienda progresiva, vivienda de hasta 520 UF o infraestructura sanitaria con permiso del art. 5.1.4 N° 2 A [[oguc-5.1.4]] [[lguc-166]] [[lguc-144]]. Sigla "S.R.D.OM - 5.1.4. 2A" (lectura del PDF). Es una de las versiones que la DDU 520 (10-03-2025) puso en reemplazo de formularios del grupo 1 (materia según índice) [[ddu-520]].
+La solicitud oficial de recepción definitiva de una ampliación de vivienda social, vivienda progresiva, vivienda de hasta 520 UF o infraestructura sanitaria con permiso del art. 5.1.4 N° 2 A [[oguc-5.1.4]] [[lguc-166]] [[lguc-144]]. Sigla "S.R.D.OM - 5.1.4. 2A" (lectura del PDF). Es una de las versiones que la DDU 520 (10-03-2025) puso en reemplazo de formularios del grupo 1 [[ddu-520]].
 
 ## Cuándo se usa
 

@@ -53,24 +53,22 @@ No abarca la cantidad exigida por zona y destino: la fija el plan regulador comu
 [[def-oguc-edificio-de-estacionamiento]] · [[def-oguc-ruta-accesible]] · [[def-oguc-simbolo-internacional-de-accesibilidad-sia]] · [[def-oguc-persona-con-discapacidad]] · [[def-oguc-carga-de-ocupacion]] · [[def-oguc-antejardin]]
 
 ## Circulares DDU
-
-No transcritas (materia según índice):
-- [[ddu-260]] — Aplicación del art. 2.4.1 modificado por el D.S. 25 de 2012 (materia según índice).
-- [[ddu-356]] — Aplicación del art. 2.4.2: exigencia de estacionamientos en otros predios o edificaciones; deja sin efecto la DDU-esp. 19/2008 (materia según índice).
-- [[ddu-381]] — El inciso segundo del 2.4.2 no aplica a proyectos acogidos a la Ley 19.537 (materia según índice).
-- [[ddu-288]] — D.S. 109 de 2015: ciclovías y estacionamientos para bicicletas (materia según índice).
-- [[ddu-340]] — Estacionamientos para bicicletas y descuento de estacionamientos de autos; art. 2.4.1 bis y transitorio del D.S. 109 (materia según índice).
-- [[ddu-401]] — Estacionamientos de bicicletas en condominios acogidos a copropiedad (materia según índice).
-- [[ddu-197]] — Acceso de vehículos por rampas o montacargas a cualquier edificio (materia según índice).
-- [[ddu-204]] — Estacionamientos en condominios tipo A y B de la Ley 19.537 (materia según índice).
-- [[ddu-178]] — Localización de la cuota mínima obligatoria de estacionamientos del art. 8° de la Ley 19.537 (materia según índice).
-- [[ddu-esp-01-10]] — Art. 2.4.2: dimensiones de los estacionamientos (materia según índice).
-- [[ddu-esp-15-10]] — Inciso quinto del 2.4.2: equipamientos que comparten la exigencia de estacionamientos (materia según índice).
-- [[ddu-esp-36-07]] — Aplicación del art. 2.4.2 en materia de discapacidad (materia según índice).
-- [[ddu-esp-47-09]] — Arts. 2.4.1, 2.4.2 y 6.1.8: dotación del IPT en conjuntos de viviendas económicas y patios (materia según índice).
-- [[ddu-esp-24-10]] — Arts. 2.1.33 y 2.4.2: clasificación de la actividad de estacionamientos como equipamiento de servicios (materia según índice).
-- [[ddu-esp-19-10]] — Art. 2.6.15 para cumplir la cuota de estacionamientos en proyectos acogidos a copropiedad (materia según índice).
-- [[ddu-esp-83-07]] — Custodia de enseres domésticos como actividad productiva y estacionamientos aplicables (materia según índice).
+- [[ddu-260]] — Aplicación del art. 2.4.1 modificado por el D.S. 25 de 2012.
+- [[ddu-356]] — Aplicación del art. 2.4.2: exigencia de estacionamientos en otros predios o edificaciones; deja sin efecto la DDU-esp. 19/2008.
+- [[ddu-381]] — El inciso segundo del 2.4.2 no aplica a proyectos acogidos a la Ley 19.537.
+- [[ddu-288]] — D.S. 109 de 2015: ciclovías y estacionamientos para bicicletas.
+- [[ddu-340]] — Estacionamientos para bicicletas y descuento de estacionamientos de autos; art. 2.4.1 bis y transitorio del D.S. 109.
+- [[ddu-401]] — Estacionamientos de bicicletas en condominios acogidos a copropiedad.
+- [[ddu-197]] — Acceso de vehículos por rampas o montacargas a cualquier edificio.
+- [[ddu-204]] — Estacionamientos en condominios tipo A y B de la Ley 19.537.
+- [[ddu-178]] — Localización de la cuota mínima obligatoria de estacionamientos del art. 8° de la Ley 19.537.
+- [[ddu-esp-01-10]] — Art. 2.4.2: dimensiones de los estacionamientos.
+- [[ddu-esp-15-10]] — Inciso quinto del 2.4.2: equipamientos que comparten la exigencia de estacionamientos.
+- [[ddu-esp-36-07]] — Aplicación del art. 2.4.2 en materia de discapacidad.
+- [[ddu-esp-47-09]] — Arts. 2.4.1, 2.4.2 y 6.1.8: dotación del IPT en conjuntos de viviendas económicas y patios.
+- [[ddu-esp-24-10]] — Arts. 2.1.33 y 2.4.2: clasificación de la actividad de estacionamientos como equipamiento de servicios.
+- [[ddu-esp-19-10]] — Art. 2.6.15 para cumplir la cuota de estacionamientos en proyectos acogidos a copropiedad.
+- [[ddu-esp-83-07]] — Custodia de enseres domésticos como actividad productiva y estacionamientos aplicables.
 
 ## Trámites relacionados
 

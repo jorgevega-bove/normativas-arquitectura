@@ -40,9 +40,7 @@ No abarca la clasificación de edificaciones de infraestructura energética como
 [[def-oguc-elemento-constructivo]] · [[def-oguc-techumbre]] · [[def-oguc-muro-exterior]] · [[def-oguc-profesional-especialista]] · [[def-oguc-profesional-competente]] · [[def-oguc-norma-tecnica-oficial]]
 
 ## Circulares DDU
-
-No transcritas (materia según índice):
-- [[ddu-esp-07-07]] — Arts. 2.6.2, 4.1.10 y 4.3.2: sistema de agrupamiento y acondicionamiento térmico (materia según índice).
+- [[ddu-esp-07-07]] — Arts. 2.6.2, 4.1.10 y 4.3.2: sistema de agrupamiento y acondicionamiento térmico.
 
 ## Trámites relacionados
 

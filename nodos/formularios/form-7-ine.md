@@ -22,7 +22,7 @@ El "formulario único de estadísticas de edificación" exigido en el permiso de
 
 ## Cuándo se usa
 
-Al pedir el permiso (y en recepciones, según sus instrucciones). El formulario 2-3.1 pide el "certificado de ingreso en línea" de este formulario emitido por el INE ([[form-2-3.1]], lectura del PDF). Ingreso en línea: ver circular (materia según índice) [[ddu-301]].
+Al pedir el permiso (y en recepciones, según sus instrucciones). El formulario 2-3.1 pide el "certificado de ingreso en línea" de este formulario emitido por el INE ([[form-2-3.1]], lectura del PDF). Ingreso en línea: ver circular [[ddu-301]].
 
 ## Quién lo firma
 

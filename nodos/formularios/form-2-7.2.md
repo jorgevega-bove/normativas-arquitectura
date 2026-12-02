@@ -18,7 +18,7 @@ relaciones:
 
 ## Qué es
 
-La solicitud oficial de recepción definitiva de una ampliación mayor de 100 m² ejecutada con permiso [[lguc-144]] [[oguc-5.2.5]] [[def-oguc-ampliacion]]. Es igual al formulario de obra nueva [[form-2-7.1]] salvo que no trae el recuadro de condominio ni de loteo con construcción simultánea (lectura del PDF). Los formularios del grupo 2 fueron reemplazados por la DDU 446 y la DDU 451 (materia según índice) [[ddu-446]] [[ddu-451]]. El PDF no imprime fecha ni versión; sus metadatos indican creación en septiembre de 2020 y última modificación en mayo de 2021 (lectura del PDF).
+La solicitud oficial de recepción definitiva de una ampliación mayor de 100 m² ejecutada con permiso [[lguc-144]] [[oguc-5.2.5]] [[def-oguc-ampliacion]]. Es igual al formulario de obra nueva [[form-2-7.1]] salvo que no trae el recuadro de condominio ni de loteo con construcción simultánea (lectura del PDF). Los formularios del grupo 2 fueron reemplazados por la DDU 446 y la DDU 451 [[ddu-446]] [[ddu-451]]. El PDF no imprime fecha ni versión; sus metadatos indican creación en septiembre de 2020 y última modificación en mayo de 2021 (lectura del PDF).
 
 ## Cuándo se usa
 

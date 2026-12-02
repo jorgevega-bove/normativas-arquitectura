@@ -18,7 +18,7 @@ relaciones:
 
 ## Qué es
 
-La solicitud oficial de modificación de proyecto (art. 5.1.17) para un permiso de obra menor de ampliación de vivienda social, vivienda progresiva, vivienda de hasta 520 UF o infraestructura sanitaria [[oguc-5.1.17]] [[oguc-5.1.4]] [[lguc-166]] [[def-oguc-vivienda-social]] [[def-oguc-vivienda-progresiva]] [[def-oguc-infraestructura-sanitaria]]. Sigla "S.M.OM - 5.1.4. 2A" (lectura del PDF). Es una de las versiones que la DDU 520 (10-03-2025) puso en reemplazo de formularios del grupo 1 (materia según índice) [[ddu-520]].
+La solicitud oficial de modificación de proyecto (art. 5.1.17) para un permiso de obra menor de ampliación de vivienda social, vivienda progresiva, vivienda de hasta 520 UF o infraestructura sanitaria [[oguc-5.1.17]] [[oguc-5.1.4]] [[lguc-166]] [[def-oguc-vivienda-social]] [[def-oguc-vivienda-progresiva]] [[def-oguc-infraestructura-sanitaria]]. Sigla "S.M.OM - 5.1.4. 2A" (lectura del PDF). Es una de las versiones que la DDU 520 (10-03-2025) puso en reemplazo de formularios del grupo 1 [[ddu-520]].
 
 ## Cuándo se usa
 

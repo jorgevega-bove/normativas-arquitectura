@@ -18,7 +18,7 @@ relaciones:
 
 ## Qué es
 
-El formulario MINVU de declaración jurada de término de ejecución para ampliaciones de vivienda social y otras [[oguc-1.6.11]] [[lguc-144-bis]]. El PDF se titula "Declaración jurada de término de ejecución: obra menor, ampliación de vivienda social y otras", con encabezado "ART. 1.6.11 de la OGUC": es de término aunque el sitio MINVU lo rotule "Modificación" (lectura del PDF). Distribuido por la DDU 543 (materia según índice) [[ddu-543]].
+El formulario MINVU de declaración jurada de término de ejecución para ampliaciones de vivienda social y otras [[oguc-1.6.11]] [[lguc-144-bis]]. El PDF se titula "Declaración jurada de término de ejecución: obra menor, ampliación de vivienda social y otras", con encabezado "ART. 1.6.11 de la OGUC": es de término aunque el sitio MINVU lo rotule "Modificación" (lectura del PDF). Distribuido por la DDU 543 [[ddu-543]].
 
 ## Cuándo se usa
 

@@ -18,7 +18,7 @@ relaciones:
 
 ## Qué es
 
-La solicitud oficial de recepción definitiva de una obra menor de ampliación hasta 100 m² con permiso del art. 5.1.4 N° 1 A [[lguc-144]] [[oguc-5.2.5]] [[oguc-5.1.4]]. Sigla "S.R.D.OM - Am 5.1.4. 1A" (lectura del PDF). Los formularios del grupo 1 fueron reemplazados por la DDU 458 (materia según índice) [[ddu-458]].
+La solicitud oficial de recepción definitiva de una obra menor de ampliación hasta 100 m² con permiso del art. 5.1.4 N° 1 A [[lguc-144]] [[oguc-5.2.5]] [[oguc-5.1.4]]. Sigla "S.R.D.OM - Am 5.1.4. 1A" (lectura del PDF). Los formularios del grupo 1 fueron reemplazados por la DDU 458 [[ddu-458]].
 
 ## Cuándo se usa
 

@@ -39,7 +39,7 @@ Los del art. 5.1.6, que rige "la obtención del permiso de edificación de obra 
 
 ## Formularios
 
-- [[form-2-3.2]] Solicitud de permiso de edificación, ampliación mayor a 100 m² (grupo 2; materia según índice) [[ddu-446]] [[ddu-451]]. Según su lectura, no lista las especificaciones técnicas (n° 11 del art. 5.1.6), que igual se exigen [[oguc-5.1.6]].
+- [[form-2-3.2]] Solicitud de permiso de edificación, ampliación mayor a 100 m² (grupo 2) [[ddu-446]] [[ddu-451]]. Según su lectura, no lista las especificaciones técnicas (n° 11 del art. 5.1.6), que igual se exigen [[oguc-5.1.6]].
 - [[form-2-1.2]] Anteproyecto de ampliación (opcional) → [[tramite-anteproyecto-edificacion-obra-nueva]].
 - [[form-7-ine]], [[form-15-1]], [[form-18]].
 
@@ -62,7 +62,7 @@ Iguales a la obra nueva [[lguc-118]] → [[tramite-permiso-edificacion-obra-nuev
 
 ## Casos especiales
 
-- **Normas urbanísticas:** la ampliación se revisa con las normas vigentes a la fecha de la solicitud sobre el conjunto del predio [[lguc-116]] (aplicación a edificaciones pareadas, condominios tipo B, DFL 2 en condominios y establecimientos industriales: ver circulares, materia según índice) [[ddu-148]] [[ddu-158]] [[ddu-esp-25-07]] [[ddu-esp-50-09]].
+- **Normas urbanísticas:** la ampliación se revisa con las normas vigentes a la fecha de la solicitud sobre el conjunto del predio [[lguc-116]] (aplicación a edificaciones pareadas, condominios tipo B, DFL 2 en condominios y establecimientos industriales: ver circulares) [[ddu-148]] [[ddu-158]] [[ddu-esp-25-07]] [[ddu-esp-50-09]].
 - **Establecimientos de salud, educacionales y deportivos:** pueden ejecutarse a la vez dos o más permisos de ampliación en un mismo predio, patrocinados por distintos profesionales, con un registro separado en la DOM [[lguc-119]].
 - **Anteproyecto de ampliación:** disponible [[oguc-1.4.11]] → [[tramite-anteproyecto-edificacion-obra-nueva]].
 
@@ -70,7 +70,7 @@ Iguales a la obra nueva [[lguc-118]] → [[tramite-permiso-edificacion-obra-nuev
 
 LGUC: [[lguc-116]], [[lguc-116-bis]], [[lguc-118]], [[lguc-119]], [[lguc-130]], [[lguc-144]].
 OGUC: [[oguc-1.4.10]], [[oguc-1.4.11]], [[oguc-1.6.3]], [[oguc-5.1.4]], [[oguc-5.1.6]], [[oguc-5.1.7]], [[oguc-5.1.14]], [[oguc-5.2.6]]; [[def-oguc-ampliacion]], [[def-oguc-obra-menor]].
-DDU leída del PDF: [[ddu-147]]. Solo materia según índice: [[ddu-446]], [[ddu-451]], [[ddu-148]], [[ddu-158]], [[ddu-esp-25-07]], [[ddu-esp-50-09]].
+DDU leída del PDF: [[ddu-147]]. Antes solo por su materia en el índice (hoy transcritas): [[ddu-446]], [[ddu-451]], [[ddu-148]], [[ddu-158]], [[ddu-esp-25-07]], [[ddu-esp-50-09]].
 
 ## Vacíos conocidos
 
