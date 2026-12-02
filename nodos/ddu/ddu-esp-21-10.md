@@ -12,8 +12,8 @@ vigencia: vigente
 url_fuente: https://www.minvu.gob.cl/wp-content/uploads/2019/06/DDU-ESP-021-10.pdf
 paginas: 3
 transcripcion: {metodo: 'imagen, una pasada Opus + cotejo automático de cifras con OCR', fecha: '2026-11-30', revisada: false}
-resumen: ''
-palabras_clave: []
+resumen: "Aclara que el art. 1.4.7 OGUC (proyecto ajustado al anteproyecto aprobado) no se aplica a modificaciones de proyecto posteriores al permiso, que se rigen por los arts. 5.1.17 y 5.1.18 OGUC."
+palabras_clave: ["anteproyecto", "modificación de proyecto", "art. 1.4.7 OGUC", "art. 5.1.17 OGUC", "art. 5.1.18 OGUC", "permiso de edificación", "normas aplicables", "volumetría"]
 relaciones:
   interpreta: [oguc-1.4.7, oguc-5.1.17, oguc-5.1.18]
   cita: [lguc-4, ddu-esp-30-08, ddu-esp-53-07, ddu-esp-21-07]

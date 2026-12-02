@@ -33,7 +33,7 @@ De las garantías de ejecución de las mitigaciones directas consideradas en un 
 ## Referenciado por
 
 ### Citado por
-- [[ddu-449]] — Circular DDU 449
+- [[ddu-449]] — Informa que el DS 16/2020 modificó el DS 14/2017 por la Ley 21.284, difiriendo la exigibilidad de la Ley de Aportes (18.11.2020 aportes; 18.11.2021 mitigaciones); entre ambas fechas solo cabe aportes en dinero (art. 70 LGUC). Modificada por DDU 547.
 
 ### Mencionado en
 - [[oguc-titulo-1-cap-5]] — Mitigaciones directas y vigencia de los Informes de Mitigación de Impacto Vial exigidos a proyectos de urbanización y edificación (arts. 1.5.1 a 1.5.4).

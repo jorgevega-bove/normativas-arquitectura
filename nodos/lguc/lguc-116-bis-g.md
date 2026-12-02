@@ -44,12 +44,12 @@ Sin perjuicio de lo antes señalado, las torres soporte de antenas y sistemas ra
 - [[lguc-116-bis-e]] — Regula torres soporte de antenas de telecomunicaciones en áreas urbanas y rurales, con exigencias especiales en áreas de riesgo y protección y reglas de altura y distancia; remite a los arts. 116 bis F a I.
 
 ### Interpretado por
-- [[ddu-252]] — Circular DDU 252
-- [[ddu-256]] — Circular DDU 256
-- [[ddu-266]] — Circular DDU 266
-- [[ddu-280]] — Circular DDU 280
-- [[ddu-310]] — Circular DDU 310
-- [[ddu-318]] — Circular DDU 318
+- [[ddu-252]] — Instruye el régimen transitorio de los arts. 4 y 5 de la Ley 20.599 para torres soporte de antenas preexistentes: en territorios saturados, zonas de interés turístico y áreas sensibles, con obligación de colocalización o de minimizar y compensar el impacto, y los procedimientos respectivos.
+- [[ddu-256]] — Aclara que el Catálogo de Diseños de Torres Soporte de Antenas es solo una referencia optativa para evaluar torres existentes, no obligatoria; la DOM debe evaluar la armonización de la torre con su entorno y no basta afirmar que no está en el catálogo (arts. 116 bis F y G LGUC).
+- [[ddu-266]] — Distribuye los formularios únicos nacionales del grupo 11 (11.1 a 11.4) para solicitar permiso y recepción definitiva de instalación de torres soporte de antenas ante las DOM, conforme a los arts. 116 bis F y 116 bis G LGUC y al art. 1.4.3 OGUC.
+- [[ddu-280]] — Aclara el silencio positivo en el permiso de instalación de torres soporte de antenas (arts. 116 bis F y 116 bis G LGUC): se configura si la DOM no se pronuncia en plazo; el permiso equivale al expreso, y la recepción exige pagar antes los derechos del art. 130 LGUC.
+- [[ddu-310]] — Reemplaza el Formulario 11.4, certificado de recepción definitiva de instalación de torres soporte de antenas y sistemas radiantes, distribuido por la DDU 266.
+- [[ddu-318]] — Precisa que el permiso de torre de hasta 18 m por el art. 116 bis G LGUC exige acuerdo de colocalización con otro concesionario móvil o de datos, no solo con el concesionario de servicios intermedios; vale como tal el arriendo de la torre.
 
 ### Mencionado en
 - [[lguc-titulo-3-cap-2-parrafo-1]] — Permisos: artículos 116 a 120, incluidos los 116 bis A a I, 118 bis, ter y quáter, y 119 bis.

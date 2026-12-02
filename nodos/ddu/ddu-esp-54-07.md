@@ -12,8 +12,8 @@ vigencia: vigente
 url_fuente: https://www.minvu.gob.cl/wp-content/uploads/2019/06/DDU-ESP-054-07.pdf
 paginas: 3
 transcripcion: {metodo: 'imagen, una pasada Opus + cotejo automático de cifras con OCR', fecha: '2026-11-30', revisada: false}
-resumen: ''
-palabras_clave: []
+resumen: "Un establecimiento de larga estadía para adultos mayores (DS 134/2006 Salud) se asimila a hogar de acogida (uso residencial, art. 2.1.25 OGUC) o, si presta cuidados médicos permanentes, a equipamiento de salud (art. 2.1.33); la zona debe permitir ese uso."
+palabras_clave: ["larga estadía adultos mayores", "hogar de acogida", "art. 2.1.25 OGUC", "art. 2.1.33 OGUC", "equipamiento de salud", "uso residencial", "DS 134 Salud", "ELEAM"]
 relaciones:
   interpreta: [oguc-2.1.25, oguc-2.1.33]
   cita: [lguc-4, lguc-43, oguc-2.1.24]

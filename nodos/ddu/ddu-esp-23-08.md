@@ -12,8 +12,8 @@ vigencia: vigente
 url_fuente: https://www.minvu.gob.cl/wp-content/uploads/2019/06/DDU-ESP-023-08.pdf
 paginas: 2
 transcripcion: {metodo: 'imagen, una pasada Opus + cotejo automático de cifras con OCR', fecha: '2026-11-30', revisada: false}
-resumen: ''
-palabras_clave: []
+resumen: "Para predios afectos a varias zonas del PRC sin zona de dos tercios (art. 2.1.21 OGUC), rige la regla general: cumplir el uso de suelo de cada zona; con calle existente y proyectada, se considera el ancho existente. Parte final del numeral 4 sin efecto por Ley 20.791."
+palabras_clave: ["art. 2.1.21 OGUC", "uso de suelo", "predio afecto a dos zonas", "dos tercios de la superficie", "calle de mayor ancho", "plan regulador comunal", "vía existente y proyectada", "art. 2.2.4 OGUC"]
 relaciones:
   interpreta: [oguc-2.1.21]
   cita: [lguc-4, oguc-2.2.4, lguc-59]
@@ -99,7 +99,7 @@ Jefe División de Desarrollo Urbano
 ## Referenciado por
 
 ### Modificado por
-- [[ddu-287]] — Circular DDU 287
+- [[ddu-287]] — Revisa circulares a la luz de las leyes 20.417, 20.703, 20.772 y 20.791: deja sin efecto numerosas DDU (22, 23, 84, 123, 127, 157, 164, 174, 179, 201, 202, 261, 263, 273 y varias específicas) y modifica otras (156, 207, 218, 278), con el motivo de cada caso.
 
 ### Mencionado en
 - [[tema-cambio-destino-usos-suelo]] — Tipos de uso de suelo, clases y escalas de equipamiento, actividades en una vivienda, usos congelados, patentes y autorización de cambio de destino. GENERADO, no es texto oficial.

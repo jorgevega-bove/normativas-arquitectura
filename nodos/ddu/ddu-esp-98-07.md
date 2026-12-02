@@ -12,8 +12,8 @@ vigencia: vigente
 url_fuente: https://www.minvu.gob.cl/wp-content/uploads/2019/06/DDU-ESP-098-07.pdf
 paginas: 2
 transcripcion: {metodo: 'imagen, una pasada Opus + cotejo automático de cifras con OCR', fecha: '2026-11-30', revisada: false}
-resumen: ''
-palabras_clave: []
+resumen: "Aclara que la DOM solo puede rechazar el ingreso de una solicitud por falta de antecedentes (art. 1.4.2 OGUC); ingresada, debe revisar y emitir acta de observaciones (art. 1.4.9), y solo rechaza si no se subsanan en 60 días. Modificada por DDU 287."
+palabras_clave: ["acta de observaciones", "art. 1.4.9 OGUC", "art. 1.4.2 OGUC", "rechazo de solicitud", "plazo de revisión", "permiso de edificación", "comprobante de ingreso", "art. 116 LGUC"]
 relaciones:
   interpreta: [oguc-1.4.2, oguc-1.4.9]
   cita: [lguc-4, lguc-116, lguc-118, ddu-033, ddu-287]
@@ -106,7 +106,7 @@ Saluda atentamente,
 ## Referenciado por
 
 ### Modificado por
-- [[ddu-287]] — Circular DDU 287
+- [[ddu-287]] — Revisa circulares a la luz de las leyes 20.417, 20.703, 20.772 y 20.791: deja sin efecto numerosas DDU (22, 23, 84, 123, 127, 157, 164, 174, 179, 201, 202, 261, 263, 273 y varias específicas) y modifica otras (156, 207, 218, 278), con el motivo de cada caso.
 
 ### Mencionado en
 - [[tema-plazos-silencio-administrativo]] — Plazos de la DOM (25 días hábiles, art. 118 LGUC), silencio negativo, acta de observaciones, vigencias, reclamo ante la SEREMI y cómputo de días. GENERADO, no es texto oficial.

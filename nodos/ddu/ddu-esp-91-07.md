@@ -12,8 +12,8 @@ vigencia: vigente
 url_fuente: https://www.minvu.gob.cl/wp-content/uploads/2019/06/DDU-ESPECIFICA-91-CIR.973.pdf
 paginas: 2
 transcripcion: {metodo: 'imagen, una pasada Opus + cotejo automático de cifras con OCR', fecha: '2026-11-30', revisada: false}
-resumen: ''
-palabras_clave: []
+resumen: "Indica que la modificación de un proyecto con permiso de obra menor se rige por el art. 5.1.17 OGUC y el cambio del profesional responsable por el art. 5.1.20 OGUC, con los formularios 2.5 y 2.6 del Grupo 2 según la DDU 165."
+palabras_clave: ["obra menor", "modificación de proyecto", "art. 5.1.17 OGUC", "art. 5.1.20 OGUC", "cambio de profesional responsable", "art. 5.1.4 OGUC", "permiso de obra menor", "formularios DOM"]
 relaciones:
   interpreta: [oguc-5.1.17, oguc-5.1.20, oguc-5.1.4]
   cita: [lguc-4, ddu-165]

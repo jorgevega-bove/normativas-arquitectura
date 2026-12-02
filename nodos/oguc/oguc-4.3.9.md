@@ -24,10 +24,10 @@ relaciones:
 ## Referenciado por
 
 ### Citado por
-- [[ddu-esp-66-07]] — Circular DDU-Específica N° 66/2007
+- [[ddu-esp-66-07]] — Concluye que los edificios de 7 o más pisos de un conjunto de viviendas no pueden eximirse del acceso de vehículos de emergencia del art. 4.3.20 OGUC; el material mayor de Bomberos debe quedar a 3-15 m de las bocas de la red seca (art. 4.3.9 OGUC).
 
 ### Interpretado por
-- [[ddu-329]] — Circular DDU 329
+- [[ddu-329]] — Aclara que el vestíbulo del art. 4.3.7 OGUC forma parte de la zona vertical de seguridad hasta el piso de salida (art. 4.2.12) y que las cañerías de red seca y húmeda pueden pasar por ella según el art. 4.3.9 OGUC y el art. 53 del RIDAA (D.S. 50/2002).
 
 ### Mencionado en
 - [[oguc-titulo-4-cap-3]] — Seguridad contra incendio: resistencia al fuego, clasificación de edificios, compartimentación, extintores, redes, detección y alarma (arts. 4.3.1 a 4.3.29).

@@ -12,8 +12,8 @@ vigencia: vigente
 url_fuente: https://www.minvu.gob.cl/wp-content/uploads/2019/06/DDU-ESP-007-08.pdf
 paginas: 2
 transcripcion: {metodo: 'imagen, una pasada Opus + cotejo automático de cifras con OCR', fecha: '2026-11-30', revisada: false}
-resumen: ''
-palabras_clave: []
+resumen: "Aclara que la limitación de ubicación de locales de otros usos en conjuntos de viviendas económicas (art. 165 inc. 1 LGUC) no rige para superficies directamente relacionadas con la vivienda, como bodegas, lavanderías o estacionamientos exigidos."
+palabras_clave: ["art. 165 LGUC", "viviendas económicas", "bodegas", "superficie común habitacional", "locales de otros usos", "art. 6.1.6 OGUC", "edificio en altura", "estacionamientos"]
 relaciones:
   interpreta: [lguc-165]
   cita: [lguc-4, oguc-6.1.6]

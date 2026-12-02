@@ -31,11 +31,11 @@ En el caso de instrumentos de planificación territorial que se encuentren en el
 ## Referenciado por
 
 ### Citado por
-- [[ddu-544]] — Circular DDU 544
+- [[ddu-544]] — Responde consultas sobre la habilitación normativa de terrenos (HNT, arts. 92-99 LGUC) tras la ley 21.807: bienes públicos urbanos relevantes, análisis de pertinencia, equipamiento, zonas de conservación histórica y vigencia de las normas especiales. Complementa DDU 530 y 541.
 - [[lguc-93]] — Las normas urbanísticas especiales no modifican el plan comunal ni pueden alterar límite urbano, utilidad pública, riesgos o áreas de protección, ni aplicarse en suelos de valor natural o regidos por plan intercomunal (salvo supletorio).
 
 ### Interpretado por
-- [[ddu-530]] — Circular DDU 530
+- [[ddu-530]] — Informa la publicación de la ley 21.807, que moderniza el sistema de planificación territorial, y resume sus principales modificaciones a la LGUC, a leyes orgánicas y sus disposiciones transitorias.
 
 ### Es fundamento de
 - [[doc-autorizacion-seremi-conservacion-historica]] — Autorización previa de la SEREMI MINVU para demoler o refaccionar edificios en inmuebles o zonas de conservación histórica fijados por el plan regulador (art. 60 bis LGUC); se presenta a la DOM con el permiso de alteración o demolición. GENERADO, no es texto oficial.

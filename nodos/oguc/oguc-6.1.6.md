@@ -23,7 +23,7 @@ relaciones:
 ## Referenciado por
 
 ### Citado por
-- [[ddu-esp-07-08]] — Circular DDU-Específica N° 07/2008
+- [[ddu-esp-07-08]] — Aclara que la limitación de ubicación de locales de otros usos en conjuntos de viviendas económicas (art. 165 inc. 1 LGUC) no rige para superficies directamente relacionadas con la vivienda, como bodegas, lavanderías o estacionamientos exigidos.
 - [[oguc-6.1.7]] — Al calcular los porcentajes de los arts. 6.1.5 y 6.1.6 no se cuentan las superficies en subterráneos destinadas a estacionamientos, bodegas o recintos de instalaciones, con sus circulaciones.
 
 ### Es fundamento de

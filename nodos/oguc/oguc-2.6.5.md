@@ -36,7 +36,7 @@ b) Que se encuentren en alguna de las situaciones contempladas en el inciso terc
 ## Referenciado por
 
 ### Citado por
-- [[ddu-291]] — Circular DDU 291
+- [[ddu-291]] — Precisa que un proyecto acogido a conjunto armónico solo puede modificarse según el art. 5.1.18 inc. 2 OGUC (hasta 5% de aumento de superficie) si no altera las condiciones que dieron el beneficio de mayor constructibilidad o altura (arts. 2.6.5 a 2.6.9 OGUC).
 - [[oguc-2.6.8]] — En caso de fusión de terrenos, los incrementos de constructibilidad de los Conjuntos Armónicos ya incluyen el 30% de aumento que otorga el art. 63 del DFL 458 (LGUC).
 - [[oguc-2.6.10]] — En conjuntos armónicos, subir el coeficiente de constructibilidad no permite exceder las alturas incrementadas (art. 2.6.9), ni el aumento de altura excede el coeficiente; ambos siguen sujetos a rasantes y distanciamientos.
 - [[oguc-2.6.19]] — Los planes reguladores comunales pueden reducir hasta en 25% los incrementos de altura y constructibilidad del conjunto armónico (arts. 2.6.5, 2.6.7 y 2.6.9) si se ubican en zona de conservación histórica.

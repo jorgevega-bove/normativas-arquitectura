@@ -38,13 +38,13 @@ Si la ejecución de las obras de urbanización hubiere sido garantizada, el Dire
 ## Referenciado por
 
 ### Citado por
-- [[ddu-165]] — Circular DDU 165
-- [[ddu-esp-22-07]] — Circular DDU-Específica N° 22/2007
+- [[ddu-165]] — Distribuye los formularios únicos nacionales para trámites ante las DOM (art. 1.4.3 OGUC), organizados en cinco grupos temáticos, que fijan los únicos antecedentes exigibles e incorporan las leyes 20.016 y 20.071.
+- [[ddu-esp-22-07]] — Establece que no se puede subdividir un lote resultante de una división afecta a utilidad pública (art. 2.2.4 N°3 OGUC) mientras no se urbanice, ceda y recepcione la original; cabe urbanización garantizada (art. 129 LGUC, arts. 3.4.3 y 3.4.4). Modificada por DDU 547 y 549.
 - [[oguc-2.2.4]] — El propietario debe urbanizar y ceder en loteos, en copropiedad con predio afecto a utilidad pública (máx. 44% del predio) y en divisiones afectas (máx. 30%). Puede urbanizar y ceder más, con aprobación municipal y un solo permiso.
 
 ### Interpretado por
-- [[ddu-287]] — Circular DDU 287
-- [[ddu-504]] — Circular DDU 504
+- [[ddu-287]] — Revisa circulares a la luz de las leyes 20.417, 20.703, 20.772 y 20.791: deja sin efecto numerosas DDU (22, 23, 84, 123, 127, 157, 164, 174, 179, 201, 202, 261, 263, 273 y varias específicas) y modifica otras (156, 207, 218, 278), con el motivo de cada caso.
+- [[ddu-504]] — Instruye la recepción definitiva de edificaciones en loteos con construcción simultánea con urbanización garantizada (arts. 129, 136 y 144 LGUC): requiere solicitud de recepción y habilitación independiente. Deja sin efecto la DDU 132.
 
 ### Es fundamento de
 - [[doc-plano-loteo]] — Plano del loteo o de la división afecta a escala no menor de 1:1.000 con curvas de nivel, lotes, trazados y perfiles de vías nuevas, accesibilidad, cesiones, riesgos y cuadro de superficies con porcentajes de cesiones obligatorias y voluntarias (art. 3.1.4 N° 5 OGUC); al recibir las obras se entrega el plano definitivo. GENERADO, no es texto oficial.

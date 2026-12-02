@@ -26,7 +26,7 @@ Excepcionalmente, en los casos de predios interiores se podrá aceptar que acced
 ## Referenciado por
 
 ### Interpretado por
-- [[ddu-547]] — Circular DDU 547
+- [[ddu-547]] — Instruye sobre el D.S. 5/2025, que modifica la OGUC en urbanizaciones voluntarias, y sistematiza el régimen de urbanización (arts. 2.2.4 y ss., LGUC arts. 65, 70, 134-136). Deja sin efecto las DDU 224, 294, 371, 476 y otras, y modifica varias.
 
 ### Es fundamento de
 - [[form-3.1.0.1]] — Formulario único nacional para pedir a la DOM la aprobación del anteproyecto de loteo (art. 3.1.4 OGUC); trae datos del predio y afectaciones, lotes resultantes, cuadro de cesiones obligatorias y voluntarias, trámites previos, consignación sobre el 2 % del avalúo fiscal y lista de antecedentes. GENERADO, no es texto oficial.

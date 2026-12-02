@@ -24,9 +24,9 @@ relaciones:
 ## Referenciado por
 
 ### Interpretado por
-- [[ddu-269]] — Circular DDU 269
-- [[ddu-405]] — Circular DDU 405
-- [[ddu-481]] — Circular DDU 481
+- [[ddu-269]] — Instruye a municipios y SEREMI incorporar el riesgo por amenaza de incendio en los planes reguladores comunales e intercomunales, mediante estudio fundado y definición de área de riesgo (arts. 2.1.7, 2.1.10 y 2.1.17 OGUC), tras el incendio de Valparaíso de 2014.
+- [[ddu-405]] — Informa la publicación de la Ley 21.078 sobre transparencia del mercado del suelo y resume sus modificaciones a la LGUC (arts. 28 quáter a undecies, 36, 37, 43, entre otros): estándares urbanísticos mínimos, imagen objetivo, actualización de IPT cada 10 años y vigencia desde el 15.08.2018.
+- [[ddu-481]] — Informa los cambios que el D.S. 57 (2018) introdujo a la OGUC para adecuarla a las leyes 21.078 y 21.074, e instruye sobre imagen objetivo, procedimiento de aprobación y actualización de IPT, entrada en vigencia y certificado de informaciones previas.
 
 ### Mencionado en
 - [[lguc-titulo-2-cap-2-parrafo-4]] — Planificación urbana comunal: artículos 41 a 51, incluidos 43 bis y 43 ter.

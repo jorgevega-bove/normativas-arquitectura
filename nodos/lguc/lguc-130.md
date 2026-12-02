@@ -62,25 +62,25 @@ En virtud de lo dispuesto en este artículo, se entienden derogadas todas las ex
 ## Referenciado por
 
 ### Citado por
-- [[ddu-147]] — Circular DDU 147
-- [[ddu-165]] — Circular DDU 165
-- [[ddu-171]] — Circular DDU 171
-- [[ddu-252]] — Circular DDU 252
-- [[ddu-273]] — Circular DDU 273
-- [[ddu-367]] — Circular DDU 367
-- [[ddu-368]] — Circular DDU 368
-- [[ddu-389]] — Circular DDU 389
-- [[ddu-407]] — Circular DDU 407
-- [[ddu-431]] — Circular DDU 431
-- [[ddu-506]] — Circular DDU 506
-- [[ddu-521]] — Circular DDU 521
-- [[ddu-534]] — Circular DDU 534
-- [[ddu-542]] — Circular DDU 542
-- [[ddu-547]] — Circular DDU 547
+- [[ddu-147]] — Instruye sobre ampliaciones y modificaciones como obra menor (arts. 5.1.4 y 5.2.6 OGUC): hasta 100 m2 acumulados y con recepción definitiva de lo existente, con los antecedentes que se listan; sobre 100 m2 se requiere permiso de edificación y recepción.
+- [[ddu-165]] — Distribuye los formularios únicos nacionales para trámites ante las DOM (art. 1.4.3 OGUC), organizados en cinco grupos temáticos, que fijan los únicos antecedentes exigibles e incorporan las leyes 20.016 y 20.071.
+- [[ddu-171]] — Precisa el art. 2.7.10 OGUC (D.S. 193) sobre instalación de publicidad: en el espacio público no se permiten soportes de carteles salvo que el plan regulador lo autorice, y en propiedad privada rigen las normas urbanísticas y los instrumentos de planificación.
+- [[ddu-252]] — Instruye el régimen transitorio de los arts. 4 y 5 de la Ley 20.599 para torres soporte de antenas preexistentes: en territorios saturados, zonas de interés turístico y áreas sensibles, con obligación de colocalización o de minimizar y compensar el impacto, y los procedimientos respectivos.
+- [[ddu-273]] — Instruye sobre las modificaciones de la Ley 20.703 a la LGUC: responsabilidades del arquitecto, calculista, constructor, revisor independiente e ITO (arts. 18, 143, 144), y registros de ITO y revisores de cálculo estructural. Deja sin efecto las DDU 206 y 264.
+- [[ddu-367]] — Instruye que los derechos municipales por permiso de edificación (arts. 126 y 127 LGUC) se calculan con la tabla de costos unitarios por m2 vigente a la fecha de ingreso de la solicitud, no a la de otorgamiento del permiso.
+- [[ddu-368]] — Indica que la fusión y subdivisión simultánea de un mismo predio no está regulada, por lo que el DOM no puede aprobarla; el art. 3.1.3 OGUC solo regula la subdivisión y fusión simultánea de dos o más predios, o fusión y luego subdivisión (DDU 271 y 300).
+- [[ddu-389]] — Instruye que los derechos municipales de subdivisión y loteo (art. 126 LGUC) se calculan sobre el avalúo fiscal vigente al momento de solicitar el permiso, igual que los derechos de edificación se calculan con la tabla de costos vigente a la fecha de solicitud.
+- [[ddu-407]] — Precisa que según el art. 3.1.3 OGUC puede aprobarse un anteproyecto sobre predios por fusionar, aunque tengan edificaciones recibidas o permisos vigentes. La fusión no invalida las recepciones, pero genera discordancia con los permisos vigentes, otorgados para predios determinados.
+- [[ddu-431]] — Instruye que el permiso de reconstrucción (art. 5.1.4 N°3 y 6.1 OGUC) exige solo los antecedentes allí indicados, no los de obra nueva; tras demoler puede reconstruirse lo mismo, pero una edificación distinta se tramita como obra nueva con las normas vigentes al ingreso (art. 1.1.3).
+- [[ddu-506]] — Instruye la aplicación del art. 124 LGUC sobre construcciones provisorias: autorización excepcional y discrecional de la DOM, por una sola vez, con plazo máximo, recepción y retiro de las obras; también en antejardines. Modifica la DDU 330.
+- [[ddu-521]] — Informa la Ley 21.725, que amplía los plazos del procedimiento simplificado de regularización de viviendas de autoconstrucción (Ley 20.898), reemplaza formularios e imparte instrucciones. Deja sin efecto la DDU 467.
+- [[ddu-534]] — Aclara la aplicación del D.S. 28/2024 y D.S. 10/2025 en zonas declaradas afectadas por catástrofe (ley 20.582, art. 116 bis D LGUC): permisos, recepciones y declaraciones juradas. Deja sin efecto o modifica varias circulares anteriores, entre ellas DDU 232, 242, 245 y 431.
+- [[ddu-542]] — Instruye sobre el D.S. 10/2025, que regula en la OGUC las técnicas habilitantes alternativas al permiso, en especial las declaraciones juradas de inicio y término de obras (arts. 1.6.2, 1.6.3, 1.6.11, 5.1.3); rige desde el 25.04.2026. Deja sin efecto la DDU 515.
+- [[ddu-547]] — Instruye sobre el D.S. 5/2025, que modifica la OGUC en urbanizaciones voluntarias, y sistematiza el régimen de urbanización (arts. 2.2.4 y ss., LGUC arts. 65, 70, 134-136). Deja sin efecto las DDU 224, 294, 371, 476 y otras, y modifica varias.
 - [[ddu-553]] — Sobre condominios de densificación predial de hasta 4 viviendas (art. 6.2.9 OGUC) en zonas de catástrofe: se ejecutan con declaración jurada de inicio de obras, no permiso de edificación. Modifica DDU 534.
-- [[ddu-esp-04-08]] — Circular DDU-Específica N° 04/2008
-- [[ddu-esp-82-07]] — Circular DDU-Específica N° 82/2007
-- [[ddu-esp-97-07]] — Circular DDU-Específica N° 97/2007
+- [[ddu-esp-04-08]] — Aclara que la consignación al ingreso de un anteproyecto o permiso (art. 126 inciso final LGUC) es un anticipo del derecho municipal, no superior al 10% del valor del derecho (art. 130), que se descuenta al pagar el permiso.
+- [[ddu-esp-82-07]] — Concluye que locales comerciales livianos tipo "mercado persa" sobre pasillos y estacionamientos de un centro comercial son locales habitables: no se les aplica la exención de permiso del art. 5.1.2 N°2 OGUC y deben obtener permiso (art. 5.1.4) y pagar derechos.
+- [[ddu-esp-97-07]] — Concluye que contenedores habitables en el antejardín no pueden emplazarse allí (art. 2.5.8 OGUC) ni acogerse a la exención de permiso del art. 5.1.2 N°2 OGUC, por ser locales habitables; deben cumplir toda la normativa y obtener permiso.
 - [[ley-20898-2]] — Solicitud de regularización de viviendas ante la DOM con declaración, planos, informe profesional y avalúo del SII; la DOM resuelve en 90 días hábiles. Derechos rebajados 75% o 50%; 100% si hay propietario de 65 años o más o discapacidad.
 - [[ley-20898-3]] — Regularización de viviendas de hasta 140 m2 y avalúo hasta 2.000 UF, cumpliendo la OGUC, con excepciones en antejardín, estacionamientos, cierros (2,2 m), adosamientos, constructibilidad y ocupación (0,8); paga derechos plenos.
 - [[ley-20898-8]] — La DOM revisa en 180 días hábiles el cumplimiento de normas urbanísticas de microempresas y equipamiento social y otorga el certificado de regularización; se pagan los derechos del art. 130 LGUC.
@@ -105,18 +105,18 @@ En virtud de lo dispuesto en este artículo, se entienden derogadas todas las ex
 - [[oguc-7.4.1]] — La Seremi Minvu puede otorgar permisos y recepciones de zona de catástrofe si la DOM no responde en plazo, hace observaciones improcedentes o la obra está a más de 30 km de la DOM; pide informe a la DOM, que responde en 5 días hábiles.
 
 ### Interpretado por
-- [[ddu-135]] — Circular DDU 135
-- [[ddu-166]] — Circular DDU 166
-- [[ddu-169]] — Circular DDU 169
-- [[ddu-271]] — Circular DDU 271
-- [[ddu-280]] — Circular DDU 280
-- [[ddu-297]] — Circular DDU 297
-- [[ddu-511]] — Circular DDU 511
-- [[ddu-513]] — Circular DDU 513
-- [[ddu-esp-06-07]] — Circular DDU-Específica N° 06/2007
-- [[ddu-esp-08-15]] — Circular DDU-Específica N° 08/2015
-- [[ddu-esp-24-07]] — Circular DDU-Específica N° 24/2007
-- [[ddu-esp-27-07]] — Circular DDU-Específica N° 27/2007
+- [[ddu-135]] — Deja sin efecto la DDU 27: tras el D.S. 75/2001 (nuevo art. 3.1.3 OGUC) los derechos municipales por revisar el plano de fusión son los del N°9 de la tabla del art. 130 LGUC, y los municipios no pueden fijar otro monto.
+- [[ddu-166]] — Instruye que la vigencia del anteproyecto (art. 1.4.11 OGUC y art. 116 LGUC) se cuenta desde la aprobación otorgada por el Director de Obras Municipales, la cual no puede darse antes del pago de los derechos.
+- [[ddu-169]] — Complementa la DDU 166: la consignación de hasta 10% del derecho municipal (art. 126 LGUC, art. 5.1.14 OGUC) es un anticipo y no un derecho aparte; la vigencia del anteproyecto o permiso corre desde la resolución o permiso de la DOM, no desde el ingreso.
+- [[ddu-271]] — Instruye sobre el art. 67 LGUC modificado por la Ley 20.703: las DOM pueden autorizar modificación y rectificación de deslindes si se ajustan al plan regulador y no afectan derechos de terceros, con antecedentes sugeridos. Deja sin efecto la DDU 18 y partes de dos circulares específicas.
+- [[ddu-280]] — Aclara el silencio positivo en el permiso de instalación de torres soporte de antenas (arts. 116 bis F y 116 bis G LGUC): se configura si la DOM no se pronuncia en plazo; el permiso equivale al expreso, y la recepción exige pagar antes los derechos del art. 130 LGUC.
+- [[ddu-297]] — Instruye sobre proyectos en predios ubicados en dos comunas: cada DOM resuelve su parte con actuación coordinada, el art. 2.1.21 OGUC se interpreta restrictivamente (solo si hay IPT en ambas partes) y define cómo cumplir estacionamientos y numeración domiciliaria.
+- [[ddu-511]] — Informa la publicación de la Ley 21.718 sobre agilización de permisos de construcción y sus fechas de vigencia por grupos (14.01.2025, 30.05.2025 y sujetas a OGUC); incorpora el frente predial mínimo. Deja sin efecto la DDU 487.
+- [[ddu-513]] — Informa e instruye sobre las modificaciones de la Ley 21.718 a la LGUC (arts. 11, 12, 116, 116 bis, 143, 144, 145 bis, entre otros) y a la Ley 21.450 que rigen desde el 14.01.2025, sobre permisos, plazos y recepciones.
+- [[ddu-esp-06-07]] — Precisa cómo calcular los derechos municipales por modificación de proyectos de edificación (art. 5.1.14 N°5 OGUC): el presupuesto se calcula proporcionalmente sobre las superficies que modifican su estructura, y el aumento de superficie se cobra como obra nueva (1,5%).
+- [[ddu-esp-08-15]] — Instruye que el monto a consignar al ingreso de anteproyecto o permiso (máx. 10% del derecho, art. 126 LGUC) lo fija el DOM sobre el derecho calculado con la rebaja por unidades repetidas (art. 131). Complementa la DDU-Esp. 04/2008 y deja sin efecto la 07/2015.
+- [[ddu-esp-24-07]] — Fija criterios para cobrar derechos municipales en modificaciones de proyecto (art. 130 N°6 LGUC): se considera la superficie afectada estructuralmente, 100% si afecta todo el proyecto; obras sin superficie computable o alteraciones se cobran sobre presupuesto (art. 127 LGUC).
+- [[ddu-esp-27-07]] — Aclara que el monto consignado al ingresar un anteproyecto o permiso (hasta 10%, arts. 126 y 130 LGUC; art. 5.1.14 OGUC) es adelanto del derecho y se devuelve si no hay permiso; puede traspasarse a otro proyecto en el mismo predio.
 
 ### Es fundamento de
 - [[doc-certificado-avaluo-fiscal]] — Certificado del Servicio de Impuestos Internos con el avalúo fiscal del predio; base de los derechos de subdivisión y loteo (2 %) y prueba del tope de avalúo en la Ley 20.898. GENERADO, no es texto oficial.

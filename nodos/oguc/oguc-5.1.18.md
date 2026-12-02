@@ -26,23 +26,23 @@ En el mismo período señalado en el inciso anterior, el propietario podrá modi
 ## Referenciado por
 
 ### Citado por
-- [[ddu-165]] — Circular DDU 165
-- [[ddu-306]] — Circular DDU 306
-- [[ddu-514]] — Circular DDU 514
-- [[ddu-542]] — Circular DDU 542
-- [[ddu-esp-12-09]] — Circular DDU-Específica N° 12/2009
-- [[ddu-esp-95-07]] — Circular DDU-Específica N° 95/2007
+- [[ddu-165]] — Distribuye los formularios únicos nacionales para trámites ante las DOM (art. 1.4.3 OGUC), organizados en cinco grupos temáticos, que fijan los únicos antecedentes exigibles e incorporan las leyes 20.016 y 20.071.
+- [[ddu-306]] — Aclara que se pueden obtener varios permisos de obra menor simultáneos en galerías y centros comerciales abiertos con un solo rol (art. 5.1.4 OGUC), para locales independientes, siempre que la edificación tenga recepción definitiva.
+- [[ddu-514]] — Distribuye el formato tipo del Informe del revisor independiente para obras de edificación, conforme al art. 116 bis LGUC modificado por la Ley 21.718, vigente desde el 14.01.2025.
+- [[ddu-542]] — Instruye sobre el D.S. 10/2025, que regula en la OGUC las técnicas habilitantes alternativas al permiso, en especial las declaraciones juradas de inicio y término de obras (arts. 1.6.2, 1.6.3, 1.6.11, 5.1.3); rige desde el 25.04.2026. Deja sin efecto la DDU 515.
+- [[ddu-esp-12-09]] — Aclara que las ampliaciones de vivienda social por obra menor (art. 166 LGUC; art. 5.1.4 N°2 A OGUC) solo deben cumplir uso de suelo, riesgo y normas técnicas, y que edificaciones anteriores a 1959 se regularizan por obra menor con certificado especial.
+- [[ddu-esp-95-07]] — Señala que no se puede modificar el predio de un proyecto aprobado, ni de un conjunto armónico, mediante fusión o subdivisión, por generar un nuevo predio; la rectificación de deslindes sí es posible (art. 67 LGUC). Modificada por DDU 271 y DDU 300.
 - [[oguc-1.6.8]] — Modificaciones durante la obra se tramitan con el mismo procedimiento (art. 5.1.17) antes del término; derechos sobre presupuesto o tabla de costos del Minvu. Variaciones menores pueden informarse con la declaración de término.
 - [[oguc-anexo-ds-68-2026]] — Permisos de edificación sin recepción definitiva pueden acogerse al D.S. 68/2026 mediante modificación de proyecto con aumento de hasta 20% de superficie, sin nuevos destinos, dentro de 2 años.
 
 ### Interpretado por
-- [[ddu-291]] — Circular DDU 291
-- [[ddu-328]] — Circular DDU 328
-- [[ddu-427]] — Circular DDU 427
-- [[ddu-531]] — Circular DDU 531
-- [[ddu-esp-17-07]] — Circular DDU-Específica N° 17/2007
-- [[ddu-esp-21-07]] — Circular DDU-Específica N° 21/2007
-- [[ddu-esp-21-10]] — Circular DDU-Específica N° 21/2010
+- [[ddu-291]] — Precisa que un proyecto acogido a conjunto armónico solo puede modificarse según el art. 5.1.18 inc. 2 OGUC (hasta 5% de aumento de superficie) si no altera las condiciones que dieron el beneficio de mayor constructibilidad o altura (arts. 2.6.5 a 2.6.9 OGUC).
+- [[ddu-328]] — Precisa el art. 5.1.18 inc. 2 OGUC: el 5% máximo de aumento de superficie al modificar un proyecto con las normas originales se calcula sobre la superficie del permiso original y rige en total para una o varias modificaciones.
+- [[ddu-427]] — Modifica la DDU 279 y la DDU-Específica 02/2015 conforme a fallos de la Corte Suprema y del Tribunal Constitucional: la excepción del artículo transitorio de la Ley 20.791 ampara el predio de los permisos o anteproyectos previos; si pierden vigencia o se modifican, rige la declaratoria de utilidad pública.
+- [[ddu-531]] — Complementa la DDU 328: si un permiso ya tuvo modificaciones de proyecto aprobadas (art. 5.1.17 OGUC) antes de un cambio normativo, el límite del 5% de aumento de superficie del art. 5.1.18 se calcula sobre la superficie resultante de esas modificaciones.
+- [[ddu-esp-17-07]] — Aclara que al proyecto rigen las normas vigentes al ingreso del expediente (art. 1.1.3 OGUC), pero el propietario puede acogerse a normas modificadas de la OGUC o del IPT (art. 5.1.18 OGUC) sin quedar obligado a acogerse a ambas.
+- [[ddu-esp-21-07]] — Distingue los arts. 5.1.17 (norma general y antecedentes de toda modificación de proyecto) y 5.1.18 OGUC; modificar con las normas originales exige no aumentar la superficie edificada más de 5% ni incorporar destinos no admitidos hoy.
+- [[ddu-esp-21-10]] — Aclara que el art. 1.4.7 OGUC (proyecto ajustado al anteproyecto aprobado) no se aplica a modificaciones de proyecto posteriores al permiso, que se rigen por los arts. 5.1.17 y 5.1.18 OGUC.
 
 ### Es fundamento de
 - [[form-1-3.1]] — Formulario con que propietario y arquitecto piden a la DOM modificar un permiso de obra menor de ampliación hasta 100 m² (art. 5.1.4 N° 1 A OGUC) antes de la recepción; antecedentes del art. 5.1.17, cuadros permiso otorgado vs. modificado y aporte Ley 20.958. GENERADO, no es texto oficial.

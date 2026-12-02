@@ -12,8 +12,8 @@ vigencia: vigente
 url_fuente: https://www.minvu.gob.cl/wp-content/uploads/2019/06/DDU-ESP-071-07.pdf
 paginas: 2
 transcripcion: {metodo: 'imagen, doble pasada A/B + resolución', fecha: '2026-11-30', revisada: true, discrepancias_resueltas: 5}
-resumen: ''
-palabras_clave: []
+resumen: "Concluye que, para el volumen teórico del art. 2.6.11 OGUC, solo se aplican rasantes, distanciamientos, antejardines y alturas; los retranqueos del PRC dictados para evitar planos inclinados, sin ser morfología (art. 2.7.9), no se consideran."
+palabras_clave: ["volumen teórico", "retranqueo", "rasantes", "sombras", "art. 2.6.11 OGUC", "art. 2.6.3 OGUC", "envolvente máxima", "condición morfológica"]
 relaciones:
   interpreta: [oguc-2.6.11, def-oguc-volumen-teorico]
   cita: [lguc-4, oguc-1.1.2, oguc-2.6.3, oguc-2.7.9]
@@ -99,7 +99,7 @@ OFJ/MLG/CRR
 ## Referenciado por
 
 ### Citado por
-- [[ddu-354]] — Circular DDU 354
+- [[ddu-354]] — Define que el volumen teórico y el volumen del edificio para comparar sombras (art. 2.6.11 y ss. OGUC) excluyen adosamientos y elementos exteriores del inciso 20 del art. 2.6.3; complementa la DDU 168 y deja sin efecto la DDU ESP. 08/2009.
 
 ### Mencionado en
 - [[tema-rasantes]] — Entrada para rasantes (80°, 70°, 60° por región), su punto y nivel de aplicación, el volumen teórico y la opción de superarlas por sombra proyectada (arts. 2.6.11 a 2.6.14 OGUC). GENERADO, no es texto oficial.

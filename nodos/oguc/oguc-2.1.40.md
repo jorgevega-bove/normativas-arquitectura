@@ -31,12 +31,12 @@ relaciones:
 ## Referenciado por
 
 ### Citado por
-- [[ddu-489]] — Circular DDU 489
-- [[ddu-492]] — Circular DDU 492
+- [[ddu-489]] — Modifica la DDU 315 (zonas de remodelación, art. 72 LGUC) eliminando su numeral 7 y renumerando los siguientes.
+- [[ddu-492]] — Instruye el contenido, antecedentes y oportunidad para solicitar el informe de procedencia de Consulta Indígena (Convenio 169 OIT, D.S. 66/2013) al elaborar o modificar IPT, antes de la consulta pública del anteproyecto. Modifica la DDU 430.
 - [[oguc-2.1.15]] — Sin PRC vigente se pueden aprobar Planes Seccionales (con vivienda de interés público si son residenciales) y Planes Seccionales de Zona de Remodelación; fija contenido de memoria, ordenanza y planos, exentos de imagen objetivo.
 
 ### Interpretado por
-- [[ddu-315]] — Circular DDU 315
+- [[ddu-315]] — Instruye sobre las zonas de remodelación (arts. 72 a 75 LGUC; 2.1.15, 2.1.39 y 2.1.40 OGUC): criterios para fijarlas, normas urbanísticas posibles del plan seccional y sus antecedentes mínimos, como el catastro de la situación existente.
 
 ### Mencionado en
 - [[oguc-titulo-2-cap-1]] — Planificación urbana y sus instrumentos: planes intercomunales, comunales y seccionales, límite urbano, imagen objetivo, participación, clases de equipamiento, usos de suelo y normas urbanísticas (arts. 2.1.1 a 2.1.43).

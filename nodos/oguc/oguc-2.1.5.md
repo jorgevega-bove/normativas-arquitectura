@@ -64,9 +64,9 @@ Todas las publicaciones que señala este artículo deberán estar disponibles de
 ## Referenciado por
 
 ### Citado por
-- [[ddu-455]] — Circular DDU 455
-- [[ddu-517]] — Circular DDU 517
-- [[ddu-523]] — Circular DDU 523
+- [[ddu-455]] — Recopila y complementa las instrucciones sobre el art. 55 LGUC y el DL 3.516: división de predios rústicos, subdivisiones y permisos de edificación en el área rural, y concepto de nuevo núcleo urbano. Modifica las DDU 267, 219 y 218 y deja sin efecto la DDU 216.
+- [[ddu-517]] — Instruye sobre acceso a la información, promulgación, entrada en vigencia y archivo de los IPT (art. 28 septies LGUC y art. 2.1.4 OGUC), distinguiendo los tramitados antes y después de la Ley 21.078 (15.08.2018).
+- [[ddu-523]] — Informa la entrada en vigencia de la ley 21.741, que facilita regularizar asentamientos irregulares, modificar IPT para incorporar áreas de riesgo y límite urbano, y regularizar deslindes; complementa las DDU 466 y 469 (arts. 4, 28 septies, 28 octies, 28 decies LGUC).
 - [[def-oguc-imagen-objetivo]] — Propuesta de desarrollo urbano del territorio a planificar para cumplir los objetivos de planificación; su contenido y procedimiento están en el artículo 2.1.5 de la Ordenanza.
 - [[oguc-1.1.2]] — Glosario de unos 200 términos técnicos de la Ordenanza (antejardín, rasante, altura, coeficientes, superficie edificada, obras, zonas, estudios), con "urbanizar" y "urbanización voluntaria". Prevalecen sobre las definiciones de los IPT.
 - [[oguc-2.1.8]] — Documentos del Plan Regulador Intercomunal: Memoria Explicativa (objetivos, diagnóstico, estudios de movilidad, energía, sanitaria, riesgos y protección, participación, EAE), Ordenanza y Planos.
@@ -76,9 +76,9 @@ Todas las publicaciones que señala este artículo deberán estar disponibles de
 
 ### Interpretado por
 - [[ddu-155]] — Precisa la estructura de componentes del Plan Regional de Desarrollo Urbano (naturaleza indicativa, memoria, imagen objetivo, etc.) según el art. 2.1.5 OGUC; complementa la DDU 9.
-- [[ddu-481]] — Circular DDU 481
-- [[ddu-492]] — Circular DDU 492
-- [[ddu-493]] — Circular DDU 493
+- [[ddu-481]] — Informa los cambios que el D.S. 57 (2018) introdujo a la OGUC para adecuarla a las leyes 21.078 y 21.074, e instruye sobre imagen objetivo, procedimiento de aprobación y actualización de IPT, entrada en vigencia y certificado de informaciones previas.
+- [[ddu-492]] — Instruye el contenido, antecedentes y oportunidad para solicitar el informe de procedencia de Consulta Indígena (Convenio 169 OIT, D.S. 66/2013) al elaborar o modificar IPT, antes de la consulta pública del anteproyecto. Modifica la DDU 430.
+- [[ddu-493]] — Responde consultas sobre consulta pública y aprobación de la Imagen Objetivo y del Anteproyecto de los IPT, y sobre la información de hitos del proceso; ajusta y complementa la DDU 481.
 
 ### Mencionado en
 - [[oguc-titulo-2-cap-1]] — Planificación urbana y sus instrumentos: planes intercomunales, comunales y seccionales, límite urbano, imagen objetivo, participación, clases de equipamiento, usos de suelo y normas urbanísticas (arts. 2.1.1 a 2.1.43).

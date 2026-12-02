@@ -28,12 +28,12 @@ A la solicitud de recepción definitiva parcial o total de las obras, se deberá
 ## Referenciado por
 
 ### Citado por
-- [[ddu-547]] — Circular DDU 547
+- [[ddu-547]] — Instruye sobre el D.S. 5/2025, que modifica la OGUC en urbanizaciones voluntarias, y sistematiza el régimen de urbanización (arts. 2.2.4 y ss., LGUC arts. 65, 70, 134-136). Deja sin efecto las DDU 224, 294, 371, 476 y otras, y modifica varias.
 - [[oguc-1.6.13]] — Con la declaración de término se presentan: antecedentes de recepción de obra menor, pago de aportes (art. 179 LGUC), ejecución de mitigaciones del IMIV y nómina de profesionales con posible responsabilidad.
 - [[oguc-7.4.1]] — La Seremi Minvu puede otorgar permisos y recepciones de zona de catástrofe si la DOM no responde en plazo, hace observaciones improcedentes o la obra está a más de 30 km de la DOM; pide informe a la DOM, que responde en 5 días hábiles.
 
 ### Interpretado por
-- [[ddu-534]] — Circular DDU 534
+- [[ddu-534]] — Aclara la aplicación del D.S. 28/2024 y D.S. 10/2025 en zonas declaradas afectadas por catástrofe (ley 20.582, art. 116 bis D LGUC): permisos, recepciones y declaraciones juradas. Deja sin efecto o modifica varias circulares anteriores, entre ellas DDU 232, 242, 245 y 431.
 
 ### Es fundamento de
 - [[tramite-declaracion-jurada-termino-obras]] — Trámite final de las obras ejecutadas con declaración jurada de inicio: el propietario y el arquitecto declaran que se ejecutaron conforme a ella; con el comprobante de archivo la obra puede habitarse y equivale a recepción definitiva para efectos de responsabilidades. No paga derechos. GENERADO, no es texto oficial.

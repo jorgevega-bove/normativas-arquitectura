@@ -12,8 +12,8 @@ vigencia: vigente
 url_fuente: https://www.minvu.gob.cl/wp-content/uploads/2019/06/DDU-ESP-056-09.pdf
 paginas: 3
 transcripcion: {metodo: 'imagen, una pasada Opus + cotejo automático de cifras con OCR', fecha: '2026-11-30', revisada: false}
-resumen: ''
-palabras_clave: []
+resumen: "El Director de Obras sí debe verificar el cálculo de superficies, coeficientes y porcentajes antes de otorgar permiso o anteproyecto, pues el inc. 5° del art. 116 LGUC (Ley 20.016) prima sobre el inc. 2° del art. 1.2.4 OGUC."
+palabras_clave: ["verificación de cálculos", "cuadro de superficies", "art. 116 LGUC", "art. 1.2.4 OGUC", "Ley 20.016", "art. 5.1.6 OGUC", "Director de Obras", "coeficientes de constructibilidad"]
 relaciones:
   interpreta: [oguc-1.2.4, lguc-116]
   cita: [lguc-4, oguc-5.1.6, oguc-5.1.5]

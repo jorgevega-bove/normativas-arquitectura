@@ -26,7 +26,7 @@ relaciones:
 ## Referenciado por
 
 ### Interpretado por
-- [[ddu-521]] — Circular DDU 521
+- [[ddu-521]] — Informa la Ley 21.725, que amplía los plazos del procedimiento simplificado de regularización de viviendas de autoconstrucción (Ley 20.898), reemplaza formularios e imparte instrucciones. Deja sin efecto la DDU 467.
 
 ### Es fundamento de
 - [[tramite-regularizacion-vivienda-ley-20898]] — Cómo regularizar con la Ley del Mono una vivienda existente al 04-02-2016 sin recepción definitiva: modalidad 1 (hasta 90 m² y avalúo 1.000 UF, con rebajas o exención de derechos) y modalidad 2 (hasta 140 m² y 2.000 UF); un solo certificado de la DOM vale como permiso y recepción; solicitudes hasta el 31-12-2027. GENERADO, no es texto oficial.

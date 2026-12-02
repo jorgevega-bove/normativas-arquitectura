@@ -12,8 +12,8 @@ vigencia: vigente
 url_fuente: https://www.minvu.gob.cl/wp-content/uploads/2019/06/DDU-ESP-019-10.pdf
 paginas: 3
 transcripcion: {metodo: 'imagen, una pasada Opus + cotejo automático de cifras con OCR', fecha: '2026-11-30', revisada: false}
-resumen: ''
-palabras_clave: []
+resumen: "Aclara que en un conjunto armónico en dos o más predios acogido a la Ley 19.537 (art. 2.6.15 OGUC), los estacionamientos exigidos por el PRC pueden ubicarse en cualquiera de los predios, pero su enajenación sigue el art. 8 de la ley: solo a propietarios de unidades del mismo predio."
+palabras_clave: ["conjunto armónico", "art. 2.6.15 OGUC", "copropiedad inmobiliaria", "Ley 19.537", "estacionamientos", "cuota de estacionamientos", "dos o más predios", "enajenación de estacionamientos"]
 relaciones:
   interpreta: [oguc-2.6.15]
   cita: [lguc-4, ddu-esp-26-08, ddu-178]

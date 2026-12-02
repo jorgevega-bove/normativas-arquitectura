@@ -12,8 +12,8 @@ vigencia: vigente
 url_fuente: https://www.minvu.gob.cl/wp-content/uploads/2019/06/DDU-ESP-069-07.pdf
 paginas: 2
 transcripcion: {metodo: 'imagen, una pasada Opus + cotejo automático de cifras con OCR', fecha: '2026-11-30', revisada: false}
-resumen: ''
-palabras_clave: []
+resumen: "Aclara que el Plan Regulador Comunal puede fijar normas distintas a las supletorias de un plan de nivel superior (art. 2.1.3 inc. 2° OGUC); si el PRC remite expresamente al PRMS, ese estándar sigue aplicándose y la norma supletoria no queda sin efecto."
+palabras_clave: ["art. 2.1.3 OGUC", "normas supletorias", "plan regulador comunal", "plan regulador metropolitano", "art. 41 LGUC", "art. 2.1.10 OGUC", "territorios no planificados"]
 relaciones:
   interpreta: [oguc-2.1.3]
   cita: [lguc-4, lguc-41, oguc-2.1.10]

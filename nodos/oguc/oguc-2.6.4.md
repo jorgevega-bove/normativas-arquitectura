@@ -85,26 +85,26 @@ Las obras que se deban realizar en conformidad a los dos incisos anteriores del 
 
 ### Citado por
 - [[ddu-168]] — Instruye aplicar los arts. 2.6.11 a 2.6.14 OGUC: la edificación aislada puede sobrepasar rasantes si su sombra y altura no superan las del volumen teórico, con distanciamientos desde 10,50 m. Modificada por DDU 456.
-- [[ddu-365]] — Circular DDU 365
-- [[ddu-513]] — Circular DDU 513
-- [[ddu-esp-01-08]] — Circular DDU-Específica N° 01/2008
+- [[ddu-365]] — Aclara que un permiso no puede abarcar dos o más predios, salvo conjunto armónico (arts. 2.6.15 y 2.6.16 OGUC), que puede emplazarse en predios colindantes con un solo permiso y exceptuarse de rasantes y distanciamientos entre ellos; deja sin efecto la DDU ESP. 15/2007.
+- [[ddu-513]] — Informa e instruye sobre las modificaciones de la Ley 21.718 a la LGUC (arts. 11, 12, 116, 116 bis, 143, 144, 145 bis, entre otros) y a la Ley 21.450 que rigen desde el 14.01.2025, sobre permisos, plazos y recepciones.
+- [[ddu-esp-01-08]] — Precisa que en un conjunto armónico emplazado en dos o más predios (arts. 2.6.15 y 2.6.16 OGUC) la capacidad de edificación por destino se calcula como un solo predio y puede redistribuirse; no rigen rasantes ni distanciamientos entre predios del conjunto.
 - [[ddu-esp-03-08]] — El beneficio de fusión predial del art. 63 LGUC (+30% de coeficiente de constructibilidad) no permite aumentar la densidad máxima fijada por el plan regulador; esta solo se aumenta por las vías que la circular indica.
 - [[oguc-2.6.5]] — Los Conjuntos Armónicos por dimensión pueden exceder la constructibilidad del plan regulador hasta 50% (terreno o manzana) o 30% (fusión predial); hasta 75% si son viviendas de hasta 90 m2 en los casos del art. 2.1.22.
 - [[oguc-2.6.7]] — Conjuntos Armónicos por localización y ampliación (monumentos o inmuebles de conservación histórica) pueden aumentar la constructibilidad hasta 50%, y hasta 75% si son viviendas de hasta 90 m2 en situaciones del art. 2.1.22.
 - [[oguc-2.6.15]] — Un conjunto armónico puede dividirse en partes (predios de al menos 2.500 m2) o emplazarse en 2 o más predios colindantes con solicitud firmada por todos los dueños, plano de emplazamiento, servidumbres y registro especial de la DOM.
 
 ### Interpretado por
-- [[ddu-291]] — Circular DDU 291
-- [[ddu-453]] — Circular DDU 453
-- [[ddu-496]] — Circular DDU 496
-- [[ddu-547]] — Circular DDU 547
-- [[ddu-esp-01-15]] — Circular DDU-Específica N° 01/2015
-- [[ddu-esp-04-09]] — Circular DDU-Específica N° 04/2009
-- [[ddu-esp-07-09]] — Circular DDU-Específica N° 07/2009
-- [[ddu-esp-11-09]] — Circular DDU-Específica N° 11/2009
-- [[ddu-esp-14-07]] — Circular DDU-Específica N° 14/2007
-- [[ddu-esp-20-08]] — Circular DDU-Específica N° 20/2008
-- [[ddu-esp-89-07]] — Circular DDU-Específica N° 89/2007
+- [[ddu-291]] — Precisa que un proyecto acogido a conjunto armónico solo puede modificarse según el art. 5.1.18 inc. 2 OGUC (hasta 5% de aumento de superficie) si no altera las condiciones que dieron el beneficio de mayor constructibilidad o altura (arts. 2.6.5 a 2.6.9 OGUC).
+- [[ddu-453]] — En conjunto armónico (arts. 2.6.4 y 2.6.18 OGUC), si el proyecto cumple más de una condición, el interesado elige en cuál funda su solicitud; el DOM solo verifica que cumpla la señalada y no puede exigir otra.
+- [[ddu-496]] — Tras el dictamen CGR E417334/2023, para acogerse a conjunto armónico (art. 2.6.4 OGUC) la superficie predial mínima se calcula sin descontar las áreas afectas a utilidad pública. Deja sin efecto la DDU-Específica 35/2007.
+- [[ddu-547]] — Instruye sobre el D.S. 5/2025, que modifica la OGUC en urbanizaciones voluntarias, y sistematiza el régimen de urbanización (arts. 2.2.4 y ss., LGUC arts. 65, 70, 134-136). Deja sin efecto las DDU 224, 294, 371, 476 y otras, y modifica varias.
+- [[ddu-esp-01-15]] — Instruye que, si un predio está en dos zonas del plan regulador con distinta superficie predial mínima, la condición de dimensión del conjunto armónico (art. 2.6.4 N°1 a OGUC) se cumple si la superficie total iguala la suma ponderada de 5 veces cada superficie mínima.
+- [[ddu-esp-04-09]] — Señala que para acogerse a conjunto armónico (arts. 107 y 109 LGUC) basta cumplir las condiciones objetivas del art. 2.6.4 OGUC, sin criterios subjetivos de la DOM, y que debe ser una agrupación de construcciones, no una sola unidad (dictamen CGR 45301/2008).
+- [[ddu-esp-07-09]] — Aclara que la "condición de uso" de conjunto armónico (art. 2.6.4 OGUC) solo aplica a proyectos de equipamiento, no a uso mixto; un equipamiento que incluye hotel con bares o restaurantes puede acogerse si cumple los demás requisitos.
+- [[ddu-esp-11-09]] — Indica que para conjunto armónico (art. 2.6.4 OGUC) si el plan regulador no define el ancho de calzada de la vía enfrentada, se aplican supletoriamente los anchos del art. 2.3.2 OGUC; las obras de urbanización se tramitan según art. 3.1.6. Modificada por DDU 547.
+- [[ddu-esp-14-07]] — Aclara que "manzana existente" (art. 2.6.4 N°1 b OGUC, conjunto armónico) es la rodeada de bienes nacionales de uso público ya existentes e incorporados al plan regulador; un proyecto no la cumple creando nueva vialidad.
+- [[ddu-esp-20-08]] — Precisa que un loteo con construcción simultánea no puede acogerse a conjunto armónico (arts. 2.6.4, 2.6.15 y 2.6.16 OGUC), porque este rige en un solo predio y solo admite dos excepciones; la subdivisión simultánea contradice la unidad espacial.
+- [[ddu-esp-89-07]] — Aclara que un conjunto armónico ya aprobado puede dividirse en partes (art. 2.6.15 OGUC) exigiendo solo superficies prediales de al menos 2.500 m2 y cumplimiento del Título 4; no se exige a cada parte el frente de 20 m del art. 2.6.4. Modificada por DDU 547.
 
 ### Es fundamento de
 - [[tramite-fusion-predial]] — Cómo unir dos o más predios en uno ante la DOM: solicitud con declaración de dominio y plano firmado por propietario y arquitecto; la DOM aprueba sin más trámite (15 días hábiles según art. 118 LGUC); da 30 % más de constructibilidad y, desde 2.500 m², acceso a conjunto armónico (cuyas obras de vía y espacio público se tramitan con permiso de urbanización del art. 3.1.6); incluye la subdivisión y fusión simultánea. GENERADO, no es texto oficial.

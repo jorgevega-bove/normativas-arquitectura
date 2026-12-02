@@ -23,7 +23,7 @@ relaciones:
 ## Referenciado por
 
 ### Interpretado por
-- [[ddu-205]] — Circular DDU 205
+- [[ddu-205]] — Orienta a incorporar la seguridad ciudadana en los planes reguladores comunales: diagnóstico de delitos y factores físicos de inseguridad, y normas sobre cierros (altura y transparencia mayor al 60%, arts. 2.1.10, 2.5.1 y 4.13.7 OGUC), usos de suelo y otras normas urbanísticas.
 
 ### Mencionado en
 - [[oguc-titulo-2-cap-5]] — Cierros, propiedades abandonadas, líneas de edificación, ochavos y antejardines (arts. 2.5.1 a 2.5.8).

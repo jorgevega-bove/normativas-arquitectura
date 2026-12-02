@@ -25,7 +25,7 @@ ARTÍCULO TRANSITORIO.- Se entenderán prorrogados por treinta meses adicionales
 ## Referenciado por
 
 ### Interpretado por
-- [[ddu-533]] — Circular DDU 533
+- [[ddu-533]] — Instruye que la prórroga extraordinaria de 18 meses de permisos vigentes sin inicio de obras (D.S. 33/2024, art. 1.4.17 OGUC y art. 120 LGUC) se suma al plazo remanente del permiso y opera de pleno derecho, sin solicitud del interesado.
 
 ### Mencionado en
 - [[oguc-transitorios]] — Artículos transitorios de la OGUC: accesibilidad en edificios existentes (D.S. 50/2016), transición EISTU a IMIV (D.S. 12/2021), prórroga de permisos (D.S. 33/2024) y modificación de permisos (D.S. 68/2026).

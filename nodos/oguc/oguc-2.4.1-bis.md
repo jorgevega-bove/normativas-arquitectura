@@ -43,9 +43,9 @@ Con todo, el Plan Regulador Comunal no podrá hacer exigencias de estacionamient
 - [[oguc-anexo-ds-109-2015]] — Transitorio del D.S. 109/2015: si el plan regulador no fija dotación, edificios con carga de ocupación sobre 50 personas deben tener 1 estacionamiento de bicicletas por cada 2 de autos, con canjes por autos.
 
 ### Interpretado por
-- [[ddu-288]] — Circular DDU 288
-- [[ddu-340]] — Circular DDU 340
-- [[ddu-401]] — Circular DDU 401
+- [[ddu-288]] — Informa el D.S. 109 de 2015 que modifica la OGUC en ciclovías y estacionamientos de bicicletas: nuevas definiciones, emplazamiento y segregación según velocidad (arts. 2.3.2 y 2.3.2 bis), dotación mínima de bicicletas (art. 2.4.1 bis) y artículo transitorio.
+- [[ddu-340]] — Complementa la DDU 288 con preguntas y respuestas sobre estacionamientos de bicicletas (art. 2.4.1 bis OGUC y artículo transitorio del D.S. 109/2015): descuento de estacionamientos de autos, visitas, enajenación y exigencia de EISTU (art. 2.4.3).
+- [[ddu-401]] — Aclara que la exigencia de estacionamientos para bicicletas (art. 2.4.1 bis OGUC) solo exceptúa la vivienda unifamiliar con salida independiente a vía pública; los condominios de copropiedad inmobiliaria (tipo A o B) sí deben cumplirla, calculando la carga de ocupación según el art. 4.2.4 OGUC.
 
 ### Mencionado en
 - [[oguc-titulo-2-cap-4]] — Estacionamientos, accesos y salidas vehiculares (arts. 2.4.1 a 2.4.6), incluidos los de bicicletas.

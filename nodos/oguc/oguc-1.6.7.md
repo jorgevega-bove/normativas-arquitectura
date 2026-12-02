@@ -31,7 +31,7 @@ Respecto de los reclamos durante las faenas, resultará aplicable lo dispuesto e
 ## Referenciado por
 
 ### Interpretado por
-- [[ddu-542]] — Circular DDU 542
+- [[ddu-542]] — Instruye sobre el D.S. 10/2025, que regula en la OGUC las técnicas habilitantes alternativas al permiso, en especial las declaraciones juradas de inicio y término de obras (arts. 1.6.2, 1.6.3, 1.6.11, 5.1.3); rige desde el 25.04.2026. Deja sin efecto la DDU 515.
 
 ### Es fundamento de
 - [[actor-constructor]] — Profesional competente (o empresa que actúa por uno) a cargo de ejecutar la obra: mantiene en obra el Libro de Obras, el legajo y las medidas de gestión y control de calidad, informa y declara su cumplimiento al terminar y responde por fallas de construcción. GENERADO, no es texto oficial.

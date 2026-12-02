@@ -111,18 +111,18 @@ En los casos que el interesado considere que el Certificado de Informaciones Pre
 ## Referenciado por
 
 ### Citado por
-- [[ddu-165]] — Circular DDU 165
-- [[ddu-171]] — Circular DDU 171
-- [[ddu-297]] — Circular DDU 297
-- [[ddu-449]] — Circular DDU 449
-- [[ddu-504]] — Circular DDU 504
-- [[ddu-547]] — Circular DDU 547
+- [[ddu-165]] — Distribuye los formularios únicos nacionales para trámites ante las DOM (art. 1.4.3 OGUC), organizados en cinco grupos temáticos, que fijan los únicos antecedentes exigibles e incorporan las leyes 20.016 y 20.071.
+- [[ddu-171]] — Precisa el art. 2.7.10 OGUC (D.S. 193) sobre instalación de publicidad: en el espacio público no se permiten soportes de carteles salvo que el plan regulador lo autorice, y en propiedad privada rigen las normas urbanísticas y los instrumentos de planificación.
+- [[ddu-297]] — Instruye sobre proyectos en predios ubicados en dos comunas: cada DOM resuelve su parte con actuación coordinada, el art. 2.1.21 OGUC se interpreta restrictivamente (solo si hay IPT en ambas partes) y define cómo cumplir estacionamientos y numeración domiciliaria.
+- [[ddu-449]] — Informa que el DS 16/2020 modificó el DS 14/2017 por la Ley 21.284, difiriendo la exigibilidad de la Ley de Aportes (18.11.2020 aportes; 18.11.2021 mitigaciones); entre ambas fechas solo cabe aportes en dinero (art. 70 LGUC). Modificada por DDU 547.
+- [[ddu-504]] — Instruye la recepción definitiva de edificaciones en loteos con construcción simultánea con urbanización garantizada (arts. 129, 136 y 144 LGUC): requiere solicitud de recepción y habilitación independiente. Deja sin efecto la DDU 132.
+- [[ddu-547]] — Instruye sobre el D.S. 5/2025, que modifica la OGUC en urbanizaciones voluntarias, y sistematiza el régimen de urbanización (arts. 2.2.4 y ss., LGUC arts. 65, 70, 134-136). Deja sin efecto las DDU 224, 294, 371, 476 y otras, y modifica varias.
 
 ### Interpretado por
-- [[ddu-312]] — Circular DDU 312
-- [[ddu-385]] — Circular DDU 385
-- [[ddu-400]] — Circular DDU 400
-- [[ddu-esp-87-07]] — Circular DDU-Específica N° 87/2007
+- [[ddu-312]] — Informa la Ley 20.917, que modifica el art. 116 LGUC: la DOM puede emitir certificado de informaciones previas para predios o lotes resultantes de subdivisiones afectas y loteos, con línea oficial, de edificación y anchos de vía. Deja sin efecto la DDU 293.
+- [[ddu-385]] — Establece que el DOM no puede condicionar la emisión del certificado de informaciones previas (art. 1.4.4 OGUC) a una modificación de deslindes; ante discrepancias con levantamientos topográficos o fichas catastrales prevalece la inscripción de dominio.
+- [[ddu-400]] — Amplía y reemplaza las instrucciones sobre el art. 60 inciso segundo LGUC para declarar, reglamentar y reconocer áreas de protección de valor patrimonial (inmuebles y zonas de conservación histórica, zonas típicas, monumentos) en los PRC. Deja sin efecto la DDU 240.
+- [[ddu-esp-87-07]] — Concluye que el Certificado de Informaciones Previas debe contener la normativa vigente a la fecha de su emisión (art. 1.4.4 OGUC), no a la de su solicitud, mientras que los permisos se evalúan con las normas vigentes al ingreso de la solicitud (art. 1.1.3 OGUC).
 
 ### Es fundamento de
 - [[actor-dom]] — Unidad municipal que emite certificados de informaciones previas, aprueba anteproyectos, otorga permisos, recibe obras, archiva declaraciones juradas y fiscaliza. GENERADO, no es texto oficial.

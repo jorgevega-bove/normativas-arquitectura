@@ -12,8 +12,8 @@ vigencia: vigente
 url_fuente: https://www.minvu.gob.cl/wp-content/uploads/2019/06/DDU-ESP-066-07.pdf
 paginas: 2
 transcripcion: {metodo: 'imagen, una pasada Opus + cotejo automático de cifras con OCR', fecha: '2026-11-30', revisada: false}
-resumen: ''
-palabras_clave: []
+resumen: "Concluye que los edificios de 7 o más pisos de un conjunto de viviendas no pueden eximirse del acceso de vehículos de emergencia del art. 4.3.20 OGUC; el material mayor de Bomberos debe quedar a 3-15 m de las bocas de la red seca (art. 4.3.9 OGUC)."
+palabras_clave: ["art. 4.3.20 OGUC", "acceso vehículos de emergencia", "carros bomba", "red seca", "art. 4.3.9 OGUC", "edificios de 7 o más pisos", "Bomberos", "zona vertical de seguridad"]
 relaciones:
   interpreta: [oguc-4.3.20]
   cita: [lguc-4, oguc-4.3.7, oguc-4.3.9]
@@ -105,7 +105,7 @@ Art. 4.3.9. y 4.3.20. de O.G.U.C.
 ## Referenciado por
 
 ### Citado por
-- [[ddu-esp-26-10]] — Circular DDU-Específica N° 26/2010
+- [[ddu-esp-26-10]] — Complementa la DDU-Esp 66/2007: para el art. 4.3.20 OGUC la base del edificio es el nivel de acceso desde la vía pública; en edificios en pendiente o escalonados, o con acceso solo superior, se exige cumplir el art. 4.3.1 y una zona vertical de seguridad presurizada.
 
 ### Mencionado en
 - [[tema-seguridad-incendio]] — Entrada para seguridad contra incendio (Cap. 4.3 OGUC): tipos a–d y resistencia F, muros cortafuego, zona vertical de seguridad, detección, alumbrado, redes, compartimentación y Bomberos. GENERADO.

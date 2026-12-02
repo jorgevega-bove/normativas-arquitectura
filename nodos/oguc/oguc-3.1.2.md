@@ -39,8 +39,8 @@ Los planos indicados en los números 5 y 6 de este artículo podrán omitirse si
 ## Referenciado por
 
 ### Citado por
-- [[ddu-165]] — Circular DDU 165
-- [[ddu-547]] — Circular DDU 547
+- [[ddu-165]] — Distribuye los formularios únicos nacionales para trámites ante las DOM (art. 1.4.3 OGUC), organizados en cinco grupos temáticos, que fijan los únicos antecedentes exigibles e incorporan las leyes 20.016 y 20.071.
+- [[ddu-547]] — Instruye sobre el D.S. 5/2025, que modifica la OGUC en urbanizaciones voluntarias, y sistematiza el régimen de urbanización (arts. 2.2.4 y ss., LGUC arts. 65, 70, 134-136). Deja sin efecto las DDU 224, 294, 371, 476 y otras, y modifica varias.
 
 ### Es fundamento de
 - [[doc-certificado-avaluo-fiscal]] — Certificado del Servicio de Impuestos Internos con el avalúo fiscal del predio; base de los derechos de subdivisión y loteo (2 %) y prueba del tope de avalúo en la Ley 20.898. GENERADO, no es texto oficial.

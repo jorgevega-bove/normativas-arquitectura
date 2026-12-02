@@ -44,7 +44,7 @@ Cuando se trate de algunas de las obras señaladas en el inciso cuarto del artí
 - [[oguc-1.6.3]] — Casos en que basta una declaración jurada de inicio de obras previo pago de derechos: obras menores listadas en 5.1.4, 5.1.6 y 7.2.3, edificaciones complementarias al área verde y piscinas privadas a 1,5 m o menos del deslinde.
 
 ### Interpretado por
-- [[ddu-542]] — Circular DDU 542
+- [[ddu-542]] — Instruye sobre el D.S. 10/2025, que regula en la OGUC las técnicas habilitantes alternativas al permiso, en especial las declaraciones juradas de inicio y término de obras (arts. 1.6.2, 1.6.3, 1.6.11, 5.1.3); rige desde el 25.04.2026. Deja sin efecto la DDU 515.
 
 ### Es fundamento de
 - [[doc-comprobante-imiv]] — Documento emitido por el sistema electrónico de evaluación de impacto en movilidad (SEIM): comprobante de ingreso del Informe de Mitigación de Impacto Vial o certificado de que el proyecto no lo requiere. GENERADO, no es texto oficial.

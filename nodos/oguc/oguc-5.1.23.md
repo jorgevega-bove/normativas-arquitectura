@@ -36,7 +36,7 @@ En la solicitud de recepción definitiva parcial se deberán adjuntar los certif
 ## Referenciado por
 
 ### Interpretado por
-- [[ddu-317]] — Circular DDU 317
+- [[ddu-317]] — Complementa la DDU 282: un condominio puede recepcionarse parcialmente (art. 5.1.23 OGUC) dejando pendiente la piscina de uso público restringido, si las unidades son independientes y se resguarda su no uso; lo decide fundadamente la DOM.
 
 ### Es fundamento de
 - [[doc-certificado-recepcion-definitiva]] — Certificado que emite la DOM al recibir una obra (total o parcial); habilita su uso, consigna mitigaciones y condiciones garantizadas y viviendas de interés público, y paga 1 cuota de ahorro CORVI. GENERADO, no es texto oficial.

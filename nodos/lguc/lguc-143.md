@@ -45,10 +45,10 @@ Se deberá mantener en el lugar de la obra, en forma permanente y actualizada, u
 - [[lguc-142]] — La DOM fiscaliza las obras de edificación y urbanización y el destino de los edificios, con libre acceso de funcionarios y revisores independientes; Bomberos inspeccionan seguridad contra incendio en obra y tras la recepción e informan al DOM.
 
 ### Interpretado por
-- [[ddu-273]] — Circular DDU 273
-- [[ddu-287]] — Circular DDU 287
-- [[ddu-511]] — Circular DDU 511
-- [[ddu-513]] — Circular DDU 513
+- [[ddu-273]] — Instruye sobre las modificaciones de la Ley 20.703 a la LGUC: responsabilidades del arquitecto, calculista, constructor, revisor independiente e ITO (arts. 18, 143, 144), y registros de ITO y revisores de cálculo estructural. Deja sin efecto las DDU 206 y 264.
+- [[ddu-287]] — Revisa circulares a la luz de las leyes 20.417, 20.703, 20.772 y 20.791: deja sin efecto numerosas DDU (22, 23, 84, 123, 127, 157, 164, 174, 179, 201, 202, 261, 263, 273 y varias específicas) y modifica otras (156, 207, 218, 278), con el motivo de cada caso.
+- [[ddu-511]] — Informa la publicación de la Ley 21.718 sobre agilización de permisos de construcción y sus fechas de vigencia por grupos (14.01.2025, 30.05.2025 y sujetas a OGUC); incorpora el frente predial mínimo. Deja sin efecto la DDU 487.
+- [[ddu-513]] — Informa e instruye sobre las modificaciones de la Ley 21.718 a la LGUC (arts. 11, 12, 116, 116 bis, 143, 144, 145 bis, entre otros) y a la Ley 21.450 que rigen desde el 14.01.2025, sobre permisos, plazos y recepciones.
 
 ### Es fundamento de
 - [[actor-constructor]] — Profesional competente (o empresa que actúa por uno) a cargo de ejecutar la obra: mantiene en obra el Libro de Obras, el legajo y las medidas de gestión y control de calidad, informa y declara su cumplimiento al terminar y responde por fallas de construcción. GENERADO, no es texto oficial.

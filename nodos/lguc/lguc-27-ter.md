@@ -64,9 +64,9 @@ En esos casos, el acto de inicio del proceso deberá indicar expresamente los an
 - [[lguc-53]] — Trámite del límite urbano sin plan regulador: imagen objetivo, informe de Seremi Agricultura (15 días), exposición, aprobación del concejo (30 días) y promulgación; rige también para planes de comunas de hasta 20.000 habitantes.
 
 ### Interpretado por
-- [[ddu-530]] — Circular DDU 530
-- [[ddu-538]] — Circular DDU 538
-- [[ddu-550]] — Circular DDU 550
+- [[ddu-530]] — Informa la publicación de la ley 21.807, que moderniza el sistema de planificación territorial, y resume sus principales modificaciones a la LGUC, a leyes orgánicas y sus disposiciones transitorias.
+- [[ddu-538]] — Instruye cómo los procesos de IPT ya en trámite pueden acogerse a procedimientos y contenidos de la ley 21.807 (art. sexto transitorio), tanto a nivel intercomunal como comunal, y la oportunidad para hacerlo.
+- [[ddu-550]] — Aclara el art. 27 ter LGUC (ley 21.807) sobre el inicio de la elaboración o modificación de IPT: acto administrativo de inicio con acuerdo del Consejo Municipal, publicación, remisión al Consejo de Ministros para la Sustentabilidad, plazo de 3 años y término anticipado.
 
 ### Mencionado en
 - [[lguc-titulo-2-cap-1]] — Definiciones de planificación urbana en la LGUC: artículos 27, 27 bis y 27 ter.

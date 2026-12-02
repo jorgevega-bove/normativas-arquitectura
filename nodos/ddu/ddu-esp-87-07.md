@@ -12,8 +12,8 @@ vigencia: vigente
 url_fuente: https://www.minvu.gob.cl/wp-content/uploads/2019/06/DDU-ESP-087-07.pdf
 paginas: 2
 transcripcion: {metodo: 'imagen, una pasada Opus + cotejo automático de cifras con OCR', fecha: '2026-11-30', revisada: false}
-resumen: ''
-palabras_clave: []
+resumen: "Concluye que el Certificado de Informaciones Previas debe contener la normativa vigente a la fecha de su emisión (art. 1.4.4 OGUC), no a la de su solicitud, mientras que los permisos se evalúan con las normas vigentes al ingreso de la solicitud (art. 1.1.3 OGUC)."
+palabras_clave: ["certificado de informaciones previas", "CIP", "art. 1.4.4 OGUC", "art. 1.1.3 OGUC", "vigencia de normas", "fecha de emisión", "normas urbanísticas", "certeza jurídica"]
 relaciones:
   interpreta: [oguc-1.4.4, oguc-1.1.3]
   cita_externa: [Ord. Nº 3704 de 18/10/2007 del Secretario Ministerial Metropolitano de Vivienda y Urbanismo]

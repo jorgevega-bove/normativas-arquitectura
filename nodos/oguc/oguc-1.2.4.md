@@ -26,10 +26,10 @@ El proyectista será responsable respecto de los cálculos de superficie edifica
 ## Referenciado por
 
 ### Citado por
-- [[ddu-447]] — Circular DDU 447
+- [[ddu-447]] — Instruye a las DOM sobre las nuevas exigencias de la Ley 20.958 de Aportes al Espacio Público (mitigaciones directas y aportes, art. 70 y arts. 168 ss. LGUC, art. 2.2.5 bis OGUC). Modifica varias circulares y deja sin efecto la DDU 439 y DDU específicas 62/07 y 32/09.
 
 ### Interpretado por
-- [[ddu-esp-56-09]] — Circular DDU-Específica N° 56/2009
+- [[ddu-esp-56-09]] — El Director de Obras sí debe verificar el cálculo de superficies, coeficientes y porcentajes antes de otorgar permiso o anteproyecto, pues el inc. 5° del art. 116 LGUC (Ley 20.016) prima sobre el inc. 2° del art. 1.2.4 OGUC.
 
 ### Es fundamento de
 - [[actor-arquitecto-proyectista]] — Arquitecto autor del proyecto: firma la solicitud y los planos, responde por superficies y niveles declarados, y en una sola vivienda puede informar bajo declaración jurada o actuar como revisor. GENERADO, no es texto oficial.

@@ -12,8 +12,8 @@ vigencia: vigente
 url_fuente: https://www.minvu.gob.cl/wp-content/uploads/2019/06/DDU-ESP-015-10.pdf
 paginas: 2
 transcripcion: {metodo: 'imagen, una pasada Opus + cotejo automático de cifras con OCR', fecha: '2026-11-30', revisada: false}
-resumen: ''
-palabras_clave: []
+resumen: "Aclara que edificios exclusivos de equipamiento pueden cumplir en un mismo predio la exigencia de estacionamientos (art. 2.4.2 inc. 5 OGUC) si funcionan en horarios sucesivos que permitan compartirlos, cualquiera sea su clase."
+palabras_clave: ["estacionamientos compartidos", "art. 2.4.2 OGUC", "equipamiento", "exigencia de estacionamientos", "horarios sucesivos", "uso compartido", "plan regulador comunal"]
 relaciones:
   interpreta: [oguc-2.4.2]
   cita: [lguc-4]

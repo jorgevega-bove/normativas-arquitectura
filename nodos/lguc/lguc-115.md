@@ -23,7 +23,7 @@ relaciones:
 ## Referenciado por
 
 ### Citado por
-- [[ddu-130]] — Circular DDU 130
+- [[ddu-130]] — Reemplaza la DDU 25: señala los procedimientos vigentes para acogerse a la Ley 19.537 de Copropiedad Inmobiliaria, que derogó la Ley 6.071 de Propiedad Horizontal y los arts. 110 a 115 y 166 LGUC.
 
 ### Mencionado en
 - [[lguc-titulo-3-cap-1-parrafo-3]] — Edificios y viviendas acogidos a la Ley de Propiedad Horizontal: artículos 110 a 115.

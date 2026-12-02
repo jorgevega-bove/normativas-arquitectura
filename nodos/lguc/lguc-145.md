@@ -38,19 +38,19 @@ Sin perjuicio de las multas que se contemplan en el artículo 20, la infracción
 ## Referenciado por
 
 ### Citado por
-- [[ddu-460]] — Circular DDU 460
-- [[ddu-506]] — Circular DDU 506
-- [[ddu-514]] — Circular DDU 514
+- [[ddu-460]] — El "aumento del volumen de construcción" del art. 62 LGUC significa aumento de superficie edificada mediante ampliación. En terrenos congelados solo se permite para mitigar impactos ambientales o mejorar la calidad de la edificación; vale también para viviendas.
+- [[ddu-506]] — Instruye la aplicación del art. 124 LGUC sobre construcciones provisorias: autorización excepcional y discrecional de la DOM, por una sola vez, con plazo máximo, recepción y retiro de las obras; también en antejardines. Modifica la DDU 330.
+- [[ddu-514]] — Distribuye el formato tipo del Informe del revisor independiente para obras de edificación, conforme al art. 116 bis LGUC modificado por la Ley 21.718, vigente desde el 14.01.2025.
 
 ### Interpretado por
-- [[ddu-217]] — Circular DDU 217
-- [[ddu-282]] — Circular DDU 282
-- [[ddu-338]] — Circular DDU 338
-- [[ddu-474]] — Circular DDU 474
-- [[ddu-511]] — Circular DDU 511
-- [[ddu-542]] — Circular DDU 542
-- [[ddu-esp-37-09]] — Circular DDU-Específica N° 37/2009
-- [[ddu-esp-84-07]] — Circular DDU-Específica N° 84/2007
+- [[ddu-217]] — Conforme al dictamen CGR 14.976, aclara que pequeños comercios, industrias artesanales o actividad profesional en una vivienda no alteran su destino (art. 145 LGUC) si lo habitacional predomina, por lo que no se exige uso de suelo para la patente (art. 58); si superan la superficie habitacional, sí.
+- [[ddu-282]] — Instruye que la autorización de funcionamiento de la piscina de uso público restringido de un condominio, otorgada por el Servicio de Salud, es requisito para la recepción definitiva del edificio acogido a copropiedad (art. 1.4.2 OGUC, art. 15 Código Sanitario).
+- [[ddu-338]] — Instruye que, según el art. 145 LGUC y el art. 2.1.26 OGUC, instalar pequeños comercios, industrias artesanales o actividad profesional en una vivienda sin obras estructurales no requiere permiso (art. 5.1.2), y puede acogerse en vivienda nueva declarándolo en la SPE.
+- [[ddu-474]] — Informa el DS 13/2021, que modifica la OGUC sobre obras exceptuadas de permiso (arts. 1.1.2, 1.3.2, 1.4.1, 2.1.24 y 5.1.2): nuevas definiciones (alteración, obra menor, reparación) y exigencias de autorización previa aun en obras exentas.
+- [[ddu-511]] — Informa la publicación de la Ley 21.718 sobre agilización de permisos de construcción y sus fechas de vigencia por grupos (14.01.2025, 30.05.2025 y sujetas a OGUC); incorpora el frente predial mínimo. Deja sin efecto la DDU 487.
+- [[ddu-542]] — Instruye sobre el D.S. 10/2025, que regula en la OGUC las técnicas habilitantes alternativas al permiso, en especial las declaraciones juradas de inicio y término de obras (arts. 1.6.2, 1.6.3, 1.6.11, 5.1.3); rige desde el 25.04.2026. Deja sin efecto la DDU 515.
+- [[ddu-esp-37-09]] — Una postergación de permisos vigente (art. 117 LGUC) afecta las solicitudes de cambio de destino solo si estas requieren permisos del art. 116 LGUC y de los Títulos 3 y 5 OGUC (urbanización y construcción).
+- [[ddu-esp-84-07]] — Precisa la normativa del cambio de destino de viviendas (art. 145 LGUC, arts. 5.1.4 N°3, 4.2.2 y 2.1.26 OGUC): se aplican las normas del PRC, el equipamiento no puede acceder por pasaje y, si la actividad pasa del 50% de la superficie, se requiere cambio de destino.
 
 ### Es fundamento de
 - [[doc-certificado-recepcion-definitiva]] — Certificado que emite la DOM al recibir una obra (total o parcial); habilita su uso, consigna mitigaciones y condiciones garantizadas y viviendas de interés público, y paga 1 cuota de ahorro CORVI. GENERADO, no es texto oficial.

@@ -48,15 +48,15 @@ Junto con la información señalada en el inciso anterior, se deberá dar cuenta
 ## Referenciado por
 
 ### Citado por
-- [[ddu-455]] — Circular DDU 455
-- [[ddu-550]] — Circular DDU 550
+- [[ddu-455]] — Recopila y complementa las instrucciones sobre el art. 55 LGUC y el DL 3.516: división de predios rústicos, subdivisiones y permisos de edificación en el área rural, y concepto de nuevo núcleo urbano. Modifica las DDU 267, 219 y 218 y deja sin efecto la DDU 216.
+- [[ddu-550]] — Aclara el art. 27 ter LGUC (ley 21.807) sobre el inicio de la elaboración o modificación de IPT: acto administrativo de inicio con acuerdo del Consejo Municipal, publicación, remisión al Consejo de Ministros para la Sustentabilidad, plazo de 3 años y término anticipado.
 - [[oguc-7.1.6]] — El decreto supremo que aprueba planes o modificaciones por catástrofe se publica en el Diario Oficial con la ordenanza y los documentos se archivan en varios organismos; si cambia el límite urbano se informa al SII en 5 días.
 
 ### Interpretado por
 - [[ddu-155]] — Precisa la estructura de componentes del Plan Regional de Desarrollo Urbano (naturaleza indicativa, memoria, imagen objetivo, etc.) según el art. 2.1.5 OGUC; complementa la DDU 9.
-- [[ddu-481]] — Circular DDU 481
-- [[ddu-493]] — Circular DDU 493
-- [[ddu-526]] — Circular DDU 526
+- [[ddu-481]] — Informa los cambios que el D.S. 57 (2018) introdujo a la OGUC para adecuarla a las leyes 21.078 y 21.074, e instruye sobre imagen objetivo, procedimiento de aprobación y actualización de IPT, entrada en vigencia y certificado de informaciones previas.
+- [[ddu-493]] — Responde consultas sobre consulta pública y aprobación de la Imagen Objetivo y del Anteproyecto de los IPT, y sobre la información de hitos del proceso; ajusta y complementa la DDU 481.
+- [[ddu-526]] — Informa la puesta en marcha del Portal IPT (art. 28 undecies letra b LGUC), sistema público con el estado de los instrumentos de planificación; instruye cómo municipios y gobiernos regionales deben publicar sus IPT y cómo las SEREMI enlazan esa información.
 
 ### Mencionado en
 - [[oguc-titulo-2-cap-1]] — Planificación urbana y sus instrumentos: planes intercomunales, comunales y seccionales, límite urbano, imagen objetivo, participación, clases de equipamiento, usos de suelo y normas urbanísticas (arts. 2.1.1 a 2.1.43).

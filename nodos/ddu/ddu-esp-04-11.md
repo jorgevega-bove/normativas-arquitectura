@@ -12,8 +12,8 @@ vigencia: vigente
 url_fuente: https://www.minvu.gob.cl/wp-content/uploads/2019/06/DDU-ESPECIFICA-04-Cir.0233.pdf
 paginas: 3
 transcripcion: {metodo: 'imagen, una pasada Opus + cotejo automático de cifras con OCR', fecha: '2026-11-30', revisada: false}
-resumen: ''
-palabras_clave: []
+resumen: "Complementa la DDU-Específica 03/2011 con un ejemplo numérico del cálculo de densidad promedio ponderada (art. 2.1.21 OGUC) para un predio de 4,3 ha en dos zonas, que resulta en 99 hab/ha y 426 habitantes máximos."
+palabras_clave: ["art. 2.1.21 OGUC", "densidad promedio ponderada", "ejemplo de cálculo", "predio en dos zonas", "densidad hab/ha", "cabida máxima", "factor de ponderación"]
 relaciones:
   interpreta: [oguc-2.1.21]
   cita: [lguc-4, ddu-esp-03-11]

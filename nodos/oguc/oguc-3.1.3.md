@@ -34,19 +34,19 @@ Los derechos municipales a cobrar por la revisión del plano de fusión de que t
 ## Referenciado por
 
 ### Citado por
-- [[ddu-165]] — Circular DDU 165
-- [[ddu-365]] — Circular DDU 365
-- [[ddu-447]] — Circular DDU 447
+- [[ddu-165]] — Distribuye los formularios únicos nacionales para trámites ante las DOM (art. 1.4.3 OGUC), organizados en cinco grupos temáticos, que fijan los únicos antecedentes exigibles e incorporan las leyes 20.016 y 20.071.
+- [[ddu-365]] — Aclara que un permiso no puede abarcar dos o más predios, salvo conjunto armónico (arts. 2.6.15 y 2.6.16 OGUC), que puede emplazarse en predios colindantes con un solo permiso y exceptuarse de rasantes y distanciamientos entre ellos; deja sin efecto la DDU ESP. 15/2007.
+- [[ddu-447]] — Instruye a las DOM sobre las nuevas exigencias de la Ley 20.958 de Aportes al Espacio Público (mitigaciones directas y aportes, art. 70 y arts. 168 ss. LGUC, art. 2.2.5 bis OGUC). Modifica varias circulares y deja sin efecto la DDU 439 y DDU específicas 62/07 y 32/09.
 
 ### Interpretado por
-- [[ddu-124]] — Circular DDU 124
-- [[ddu-135]] — Circular DDU 135
-- [[ddu-368]] — Circular DDU 368
-- [[ddu-407]] — Circular DDU 407
-- [[ddu-442]] — Circular DDU 442
-- [[ddu-465]] — Circular DDU 465
-- [[ddu-esp-08-10]] — Circular DDU-Específica N° 08/2010
-- [[ddu-esp-88-07]] — Circular DDU-Específica N° 88/2007
+- [[ddu-124]] — Instruye sobre la fusión de terrenos del art. 63 LGUC y art. 3.1.3 OGUC: los predios fusionados deben quedar bajo un solo dominio y un solo propietario, pudiendo actuar mediante mandato, antes de solicitar cualquier permiso municipal.
+- [[ddu-135]] — Deja sin efecto la DDU 27: tras el D.S. 75/2001 (nuevo art. 3.1.3 OGUC) los derechos municipales por revisar el plano de fusión son los del N°9 de la tabla del art. 130 LGUC, y los municipios no pueden fijar otro monto.
+- [[ddu-368]] — Indica que la fusión y subdivisión simultánea de un mismo predio no está regulada, por lo que el DOM no puede aprobarla; el art. 3.1.3 OGUC solo regula la subdivisión y fusión simultánea de dos o más predios, o fusión y luego subdivisión (DDU 271 y 300).
+- [[ddu-407]] — Precisa que según el art. 3.1.3 OGUC puede aprobarse un anteproyecto sobre predios por fusionar, aunque tengan edificaciones recibidas o permisos vigentes. La fusión no invalida las recepciones, pero genera discordancia con los permisos vigentes, otorgados para predios determinados.
+- [[ddu-442]] — Modifica la DDU 407 (fusión de terrenos y efecto retroactivo de permisos), deja sin efecto la DDU 409 (no se accede por pasaje a equipamiento cedido, art. 2.3.3 OGUC) y el numeral 3 de la DDU 411 (actualización de IPT, art. 28 sexies LGUC), por dictámenes CGR.
+- [[ddu-465]] — Deja sin efecto las DDU específicas 08/2007 (anteproyecto en predios por fusionar, art. 3.1.3 OGUC) y 05/2009 (distanciamiento con retranqueos, art. 2.6.12 OGUC), porque las modificaciones posteriores de la OGUC incorporaron esos criterios.
+- [[ddu-esp-08-10]] — Reitera que en la subdivisión y fusión simultánea de predios (art. 3.1.3 OGUC) el "propietario" debe ser uno solo, aunque pueda ser varias personas actuando bajo una misma razón social; no se pueden fusionar predios de distinto dueño.
+- [[ddu-esp-88-07]] — Aclara que, con un anteproyecto sobre predios por fusionar (art. 3.1.3 OGUC), la DOM puede exigir perfeccionar la fusión antes del permiso, que debe acreditarse la calidad de propietario (art. 1.2.2) y que solo pueden pedirse la solicitud y el plano.
 
 ### Es fundamento de
 - [[doc-plano-fusion]] — Plano firmado por propietario y arquitecto con la situación anterior y la propuesta de los lotes que se fusionan: roles, medidas perimetrales, ubicación y cuadro de superficies (art. 3.1.3 OGUC). GENERADO, no es texto oficial.

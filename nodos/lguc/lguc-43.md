@@ -48,13 +48,13 @@ La Ordenanza General contemplará normas relativas a los "conjuntos armónicos d
 ## Referenciado por
 
 ### Citado por
-- [[ddu-279]] — Circular DDU 279
-- [[ddu-437]] — Circular DDU 437
-- [[ddu-466]] — Circular DDU 466
-- [[ddu-492]] — Circular DDU 492
-- [[ddu-526]] — Circular DDU 526
-- [[ddu-550]] — Circular DDU 550
-- [[ddu-esp-54-07]] — Circular DDU-Específica N° 54/2007
+- [[ddu-279]] — Instruye sobre declaratorias de utilidad pública del art. 59 LGUC y del artículo transitorio de la Ley 20.791: alcance de "circulaciones", ámbitos de competencia de cada plan (arts. 2.1.3, 2.1.7, 2.1.10, 2.1.15 OGUC) y desafectación. Deja sin efecto las DDU 143, 215, 229 y 238, entre otras.
+- [[ddu-437]] — Instruye que, durante la emergencia sanitaria por COVID-19, corresponde al alcalde determinar la suspensión o extensión de los plazos de postergación de permisos del art. 117 LGUC, según el dictamen CGR 3.610/2020 sobre caso fortuito.
+- [[ddu-466]] — Informa la Ley 21.450 sobre integración social en la planificación urbana, gestión de suelo y Plan de Emergencia Habitacional, que modifica la LGUC (nuevas exigencias e incentivos en planes, planes maestros de regeneración) y las leyes orgánicas del MINVU. Modificada por DDU 480.
+- [[ddu-492]] — Instruye el contenido, antecedentes y oportunidad para solicitar el informe de procedencia de Consulta Indígena (Convenio 169 OIT, D.S. 66/2013) al elaborar o modificar IPT, antes de la consulta pública del anteproyecto. Modifica la DDU 430.
+- [[ddu-526]] — Informa la puesta en marcha del Portal IPT (art. 28 undecies letra b LGUC), sistema público con el estado de los instrumentos de planificación; instruye cómo municipios y gobiernos regionales deben publicar sus IPT y cómo las SEREMI enlazan esa información.
+- [[ddu-550]] — Aclara el art. 27 ter LGUC (ley 21.807) sobre el inicio de la elaboración o modificación de IPT: acto administrativo de inicio con acuerdo del Consejo Municipal, publicación, remisión al Consejo de Ministros para la Sustentabilidad, plazo de 3 años y término anticipado.
+- [[ddu-esp-54-07]] — Un establecimiento de larga estadía para adultos mayores (DS 134/2006 Salud) se asimila a hogar de acogida (uso residencial, art. 2.1.25 OGUC) o, si presta cuidados médicos permanentes, a equipamiento de salud (art. 2.1.33); la zona debe permitir ese uso.
 - [[ley-20958-1]] — Modifica la LGUC: planos de detalle (art. 28 ter) y Título V (arts. 168-186) con mitigaciones viales (informe IMIV, plazo de 60 días), aportes al espacio público en dinero u obras, planes de inversión y aportes reembolsables.
 - [[lguc-27-ter]] — El proceso de un IPT parte con acto de inicio y tiene tres etapas (preparación, diseño, aprobación). Termina automáticamente a los 3 años sin acuerdo para consulta pública; prórroga única de hasta la mitad, pedida 30 días antes.
 - [[lguc-28-ter]] — Los planos de detalle también fijan diseño de espacios públicos, límites de zonas, agrupamiento y arquitectura en sectores con monumentos, conservación histórica o estilo exigido. Exigen audiencias y exposición de 30 días.
@@ -70,14 +70,14 @@ La Ordenanza General contemplará normas relativas a los "conjuntos armónicos d
 - [[oguc-anexo-ds-29-2026]] — Transitorio D.S. 29/2026: la exigencia de normas para vivienda de interés público se aplica a planes en trámite sin proceso de aprobación iniciado; otras nuevas exigencias no rigen para procedimientos con acto de inicio previo.
 
 ### Interpretado por
-- [[ddu-118]] — Circular DDU 118
-- [[ddu-129]] — Circular DDU 129
-- [[ddu-405]] — Circular DDU 405
-- [[ddu-438]] — Circular DDU 438
-- [[ddu-481]] — Circular DDU 481
-- [[ddu-493]] — Circular DDU 493
-- [[ddu-530]] — Circular DDU 530
-- [[ddu-538]] — Circular DDU 538
+- [[ddu-118]] — Aclara que si el municipio no ha constituido el Consejo Económico y Social Comunal, basta certificación del ministro de fe municipal para dar por cumplida la consulta de los N°3 y 5 del art. 43 LGUC y art. 2.1.11 OGUC en el plan regulador.
+- [[ddu-129]] — Tras la Ley 19.778 que reemplazó el art. 43 LGUC, indica que las enmiendas de planes reguladores comunales del art. 45 se tramitan según el art. 2.1.13 OGUC, sin revisión de la SEREMI ni aprobación del Gobierno Regional.
+- [[ddu-405]] — Informa la publicación de la Ley 21.078 sobre transparencia del mercado del suelo y resume sus modificaciones a la LGUC (arts. 28 quáter a undecies, 36, 37, 43, entre otros): estándares urbanísticos mínimos, imagen objetivo, actualización de IPT cada 10 años y vigencia desde el 15.08.2018.
+- [[ddu-438]] — Instruye, según el dictamen CGR 10.084/2020, cómo realizar de forma remota la participación ciudadana de los planes reguladores en pandemia: el municipio la regula por ordenanza (comunal) y la SEREMI en los planes intercomunales (art. 28 octies LGUC).
+- [[ddu-481]] — Informa los cambios que el D.S. 57 (2018) introdujo a la OGUC para adecuarla a las leyes 21.078 y 21.074, e instruye sobre imagen objetivo, procedimiento de aprobación y actualización de IPT, entrada en vigencia y certificado de informaciones previas.
+- [[ddu-493]] — Responde consultas sobre consulta pública y aprobación de la Imagen Objetivo y del Anteproyecto de los IPT, y sobre la información de hitos del proceso; ajusta y complementa la DDU 481.
+- [[ddu-530]] — Informa la publicación de la ley 21.807, que moderniza el sistema de planificación territorial, y resume sus principales modificaciones a la LGUC, a leyes orgánicas y sus disposiciones transitorias.
+- [[ddu-538]] — Instruye cómo los procesos de IPT ya en trámite pueden acogerse a procedimientos y contenidos de la ley 21.807 (art. sexto transitorio), tanto a nivel intercomunal como comunal, y la oportunidad para hacerlo.
 
 ### Mencionado en
 - [[lguc-titulo-2-cap-2-parrafo-4]] — Planificación urbana comunal: artículos 41 a 51, incluidos 43 bis y 43 ter.

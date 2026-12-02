@@ -69,7 +69,7 @@ Si la Dirección de Obras Municipales verificare durante el transcurso de la obr
 ## Referenciado por
 
 ### Citado por
-- [[ddu-184]] — Circular DDU 184
+- [[ddu-184]] — Instruye que las DOM no pueden modificar la tabla de costos unitarios del MINVU ni exigir el cuestionario de atributos al interesado (arts. 126 y 127 LGUC, 1.4.2 y 5.1.16 OGUC); deben verificar la clasificación antes de la recepción definitiva (dictamen 19885/2007).
 
 ### Mencionado en
 - [[oguc-titulo-5-cap-1]] — Capítulo sobre permisos de edificación y trámites (arts. 5.1.1 a 5.1.28): obras exentas, obra menor, anteproyecto, permiso de obra nueva, cálculo estructural, derechos, modificaciones, paralización y proyectos tipo.

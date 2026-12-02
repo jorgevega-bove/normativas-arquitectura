@@ -37,15 +37,15 @@ Asimismo, la Ordenanza General de Urbanismo y Construcciones establecerá las si
 ## Referenciado por
 
 ### Citado por
-- [[ddu-218]] — Circular DDU 218
-- [[ddu-287]] — Circular DDU 287
-- [[ddu-335]] — Circular DDU 335
-- [[ddu-447]] — Circular DDU 447
-- [[ddu-449]] — Circular DDU 449
-- [[ddu-455]] — Circular DDU 455
-- [[ddu-504]] — Circular DDU 504
-- [[ddu-esp-55-09]] — Circular DDU-Específica N° 55/2009
-- [[ddu-esp-59-07]] — Circular DDU-Específica N° 59/2007
+- [[ddu-218]] — Instruye sobre el uso de suelo infraestructura tras la modificación del art. 2.1.29 OGUC: las redes y trazados son siempre admitidos y se rigen por el organismo competente, mientras las instalaciones o edificaciones que no son red las regulan los planes dentro del límite urbano. Deja sin efecto la DDU 173.
+- [[ddu-287]] — Revisa circulares a la luz de las leyes 20.417, 20.703, 20.772 y 20.791: deja sin efecto numerosas DDU (22, 23, 84, 123, 127, 157, 164, 174, 179, 201, 202, 261, 263, 273 y varias específicas) y modifica otras (156, 207, 218, 278), con el motivo de cada caso.
+- [[ddu-335]] — Unifica criterios sobre la Ley 20.943 (arts. 55, 116 y 146 LGUC): equipamientos de salud, educación, seguridad y culto con carga bajo 1.000 personas se admiten siempre en área rural con informe de la SEREMI Minvu; también precisa urbanización e infraestructura del Estado.
+- [[ddu-447]] — Instruye a las DOM sobre las nuevas exigencias de la Ley 20.958 de Aportes al Espacio Público (mitigaciones directas y aportes, art. 70 y arts. 168 ss. LGUC, art. 2.2.5 bis OGUC). Modifica varias circulares y deja sin efecto la DDU 439 y DDU específicas 62/07 y 32/09.
+- [[ddu-449]] — Informa que el DS 16/2020 modificó el DS 14/2017 por la Ley 21.284, difiriendo la exigibilidad de la Ley de Aportes (18.11.2020 aportes; 18.11.2021 mitigaciones); entre ambas fechas solo cabe aportes en dinero (art. 70 LGUC). Modificada por DDU 547.
+- [[ddu-455]] — Recopila y complementa las instrucciones sobre el art. 55 LGUC y el DL 3.516: división de predios rústicos, subdivisiones y permisos de edificación en el área rural, y concepto de nuevo núcleo urbano. Modifica las DDU 267, 219 y 218 y deja sin efecto la DDU 216.
+- [[ddu-504]] — Instruye la recepción definitiva de edificaciones en loteos con construcción simultánea con urbanización garantizada (arts. 129, 136 y 144 LGUC): requiere solicitud de recepción y habilitación independiente. Deja sin efecto la DDU 132.
+- [[ddu-esp-55-09]] — Las plantaciones y obras de ornato (art. 3.2.11 OGUC) son parte de las obras de urbanización: su proyecto va con la solicitud de permiso y debe ser aprobado y recibido por la DOM (arts. 3.1.5 y 3.4.1). Modificada por la DDU 547 (2026) en los puntos 2 y 4.
+- [[ddu-esp-59-07]] — Las obras de paisajismo exterior en un predio privado (plazas, vías internas, miradores, luminarias, mobiliario) no requieren permiso ni recepción de la DOM, salvo que excedan el art. 5.1.2 OGUC o sean obras de urbanización del art. 3.1.1 OGUC.
 - [[def-oguc-urbanizar]] — Ejecutar las obras del artículo 134 de la LGUC, con las exigencias y efectos que fijan esa ley y la Ordenanza, tanto en el espacio público como al interior de un predio.
 - [[ley-20958-1]] — Modifica la LGUC: planos de detalle (art. 28 ter) y Título V (arts. 168-186) con mitigaciones viales (informe IMIV, plazo de 60 días), aportes al espacio público en dinero u obras, planes de inversión y aportes reembolsables.
 - [[ley-21442-59]] — Todo condominio cumple los arts. 66, 67, 69, 70, 134–136 LGUC; acceso a bien nacional de uso público (circulaciones comunes hasta 400 m), paso de vehículos de emergencia y cierros opacos limitados a un tercio del deslinde y 50 m por tramo.
@@ -57,15 +57,15 @@ Asimismo, la Ordenanza General de Urbanismo y Construcciones establecerá las si
 - [[oguc-6.3.2]] — Las sanitarias y demás empresas de servicios no pueden exigir más que las normas mínimas de urbanización del título 6; el urbanizador mantiene las obligaciones de los arts. 134 a 136 LGUC.
 
 ### Interpretado por
-- [[ddu-082]] — Circular DDU 82
-- [[ddu-185]] — Circular DDU 185
-- [[ddu-241]] — Circular DDU 241
-- [[ddu-405]] — Circular DDU 405
-- [[ddu-435]] — Circular DDU 435
-- [[ddu-481]] — Circular DDU 481
-- [[ddu-528]] — Circular DDU 528
-- [[ddu-536]] — Circular DDU 536
-- [[ddu-547]] — Circular DDU 547
+- [[ddu-082]] — Instruye que la subdivisión de predios urbanos de una comunidad hereditaria para poner fin a la indivisión no exige ejecutar ni garantizar obras de urbanización, pues la adjudicación no es enajenación (arts. 134 y ss., 136 y 140 LGUC).
+- [[ddu-185]] — Complementa la DDU 82: la excepción de no exigir urbanización al subdividir para poner fin a la indivisión también rige en la liquidación de sociedad conyugal; no aplica a otras comunidades y se debe respetar la superficie predial mínima.
+- [[ddu-241]] — Aclara que las ciclovías son obligaciones del urbanizador (art. 134 LGUC) cuando forman parte del perfil de la vía afecta a utilidad pública del plan regulador o están detalladas en un plano, y pueden incluirse en nuevas vías; deben cumplir el art. 2.3.2 OGUC.
+- [[ddu-405]] — Informa la publicación de la Ley 21.078 sobre transparencia del mercado del suelo y resume sus modificaciones a la LGUC (arts. 28 quáter a undecies, 36, 37, 43, entre otros): estándares urbanísticos mínimos, imagen objetivo, actualización de IPT cada 10 años y vigencia desde el 15.08.2018.
+- [[ddu-435]] — Aclara que los informes y autorizaciones del art. 55 LGUC (área rural) no pueden exigir enfrentar un BNUP ni una vía de cierta categoría, y que el art. 2.2.4. bis OGUC (Ley 20.958) no era exigible hasta el plazo del DS 14; modificada por DDU 447 y DDU 547.
+- [[ddu-481]] — Informa los cambios que el D.S. 57 (2018) introdujo a la OGUC para adecuarla a las leyes 21.078 y 21.074, e instruye sobre imagen objetivo, procedimiento de aprobación y actualización de IPT, entrada en vigencia y certificado de informaciones previas.
+- [[ddu-528]] — Instruye que las ordenanzas municipales solo pueden exigir tratamiento del espacio público (mobiliario, iluminación, pavimentos peatonales, vegetación) en obras de urbanización y superficies cedidas (art. 3.2.11 OGUC); no pueden añadir exigencias propias de la LGUC/OGUC. Recoge el dictamen CGR E111407/2025.
+- [[ddu-536]] — Imparte instrucciones para impedir los loteos irregulares o brujos, recordando las obligaciones del urbanizador (arts. 70, 134, 135 y 136 LGUC; art. 2.2.4 OGUC), la prohibición de enajenar sin urbanizar y el rol de notarios, conservadores y SEREMI (art. 15 ley 20.234).
+- [[ddu-547]] — Instruye sobre el D.S. 5/2025, que modifica la OGUC en urbanizaciones voluntarias, y sistematiza el régimen de urbanización (arts. 2.2.4 y ss., LGUC arts. 65, 70, 134-136). Deja sin efecto las DDU 224, 294, 371, 476 y otras, y modifica varias.
 
 ### Es fundamento de
 - [[doc-proyectos-urbanizacion]] — Planos y especificaciones de las obras de urbanización firmados por los profesionales competentes: agua potable, alcantarillado, aguas lluvias y grises, electricidad, alumbrado, gas, pavimentación, plantaciones y ornato y defensas del terreno, aprobados por cada servicio; se exigen en loteos y divisiones afectas (art. 3.1.5) y en la urbanización de predios afectos en copropiedad y urbanizaciones voluntarias (art. 3.1.6). GENERADO, no es texto oficial.

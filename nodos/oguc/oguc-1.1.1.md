@@ -29,7 +29,7 @@ Al Ministerio de Vivienda y Urbanismo le corresponde estudiar las modificaciones
 ## Referenciado por
 
 ### Citado por
-- [[ddu-449]] — Circular DDU 449
+- [[ddu-449]] — Informa que el DS 16/2020 modificó el DS 14/2017 por la Ley 21.284, difiriendo la exigibilidad de la Ley de Aportes (18.11.2020 aportes; 18.11.2021 mitigaciones); entre ambas fechas solo cabe aportes en dinero (art. 70 LGUC). Modificada por DDU 547.
 - [[oguc-anexo-ds-14-2018]] — Transitorio del D.S. 14/2018: sus modificaciones rigen a 18 o 30 meses del reglamento del art. 171 LGUC (según numeral); los primeros planes de inversiones en movilidad requieren consulta pública de 30 días.
 
 ### Es fundamento de

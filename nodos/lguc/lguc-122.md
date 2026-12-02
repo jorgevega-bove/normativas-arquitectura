@@ -29,13 +29,13 @@ Sin perjuicio de lo anterior, podrán autorizarse construcciones provisorias, co
 ## Referenciado por
 
 ### Citado por
-- [[ddu-447]] — Circular DDU 447
-- [[ddu-506]] — Circular DDU 506
+- [[ddu-447]] — Instruye a las DOM sobre las nuevas exigencias de la Ley 20.958 de Aportes al Espacio Público (mitigaciones directas y aportes, art. 70 y arts. 168 ss. LGUC, art. 2.2.5 bis OGUC). Modifica varias circulares y deja sin efecto la DDU 439 y DDU específicas 62/07 y 32/09.
+- [[ddu-506]] — Instruye la aplicación del art. 124 LGUC sobre construcciones provisorias: autorización excepcional y discrecional de la DOM, por una sola vez, con plazo máximo, recepción y retiro de las obras; también en antejardines. Modifica la DDU 330.
 - [[lguc-125]] — El DOM no da curso a permisos de edificación de los arts. 121, 122 y 123 en terrenos que la municipalidad haya resuelto expropiar según el art. 85.
 - [[lguc-148]] — El alcalde, a petición del DOM, puede ordenar demoler a costa del propietario obras disconformes con la ley o OGUC, fuera de la línea de cierro o en bien nacional de uso público, insalubres, ruinosas, o provisorias no demolidas a tiempo.
 
 ### Interpretado por
-- [[ddu-479]] — Circular DDU 479
+- [[ddu-479]] — Las cubiertas de circulaciones, lateralmente abiertas, exigidas a establecimientos de educación parvularia por el D.S. 548 de Educación, pueden ejecutarse en antejardines como obras "de similar naturaleza" del art. 2.5.8 OGUC, si el IPT no lo prohíbe.
 
 ### Mencionado en
 - [[lguc-titulo-3-cap-2-parrafo-2]] — Autorizaciones especiales para edificación: artículos 121 a 125.

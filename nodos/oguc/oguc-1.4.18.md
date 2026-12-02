@@ -38,13 +38,13 @@ En todo caso un mismo predio no podrá estar afecto a postergación de permisos 
 ## Referenciado por
 
 ### Citado por
-- [[ddu-esp-37-09]] — Circular DDU-Específica N° 37/2009
+- [[ddu-esp-37-09]] — Una postergación de permisos vigente (art. 117 LGUC) afecta las solicitudes de cambio de destino solo si estas requieren permisos del art. 116 LGUC y de los Títulos 3 y 5 OGUC (urbanización y construcción).
 
 ### Interpretado por
-- [[ddu-175]] — Circular DDU 175
-- [[ddu-236]] — Circular DDU 236
-- [[ddu-441]] — Circular DDU 441
-- [[ddu-444]] — Circular DDU 444
+- [[ddu-175]] — Transcribe la circular ministerial que actualiza las instrucciones a las SEREMI sobre postergación de permisos del art. 117 LGUC y art. 1.4.18 OGUC, limitando postergaciones y prórrogas al tiempo necesario para concluir la modificación del plan regulador.
+- [[ddu-236]] — Por el dictamen CGR 27.256/2010, deja sin efecto la DDU Específica 23/2009: las solicitudes de anteproyecto y de permiso ingresadas antes de la publicación de la postergación de permisos (art. 117 LGUC) no resultan afectadas y deben tramitarse (arts. 1.4.11 y 1.4.18 OGUC).
+- [[ddu-441]] — Complementa la DDU 437 sobre postergación de permisos (art. 117 LGUC) en la emergencia sanitaria: el alcalde no debe prescindir del informe favorable de la SEREMI, y mientras dure el caso fortuito la postergación puede exceder los 3 y los 12 meses.
+- [[ddu-444]] — Instruye sobre la postergación de permisos (art. 117 LGUC) mientras se tramita el reconocimiento de un humedal urbano (Ley 21.202): requiere informe previo favorable de la SEREMI MINVU, plazo de 3 meses y prórroga dentro de los 6 meses del Ministerio del Medio Ambiente.
 
 ### Es fundamento de
 - [[tramite-anteproyecto-edificacion-obra-nueva]] — Trámite opcional previo al permiso: la DOM aprueba los aspectos urbanísticos esenciales de un proyecto y congela las normas con que se aprobó por 180 días (1 año si supera 10.000 m² o requiere pronunciamiento de otro servicio), contados desde la aprobación. Antecedentes del art. 5.1.5 OGUC, plazo de 15 días, consignación de hasta 10 % de los derechos, y regla de ajuste del permiso al anteproyecto (destinos y volumetría, +20 % de constructibilidad). GENERADO, no es texto oficial.

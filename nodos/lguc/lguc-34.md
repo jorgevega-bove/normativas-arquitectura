@@ -35,9 +35,9 @@ Las disposiciones de los artículos siguientes, referentes al Plan Regulador Int
 ## Referenciado por
 
 ### Citado por
-- [[ddu-267]] — Circular DDU 267
-- [[ddu-492]] — Circular DDU 492
-- [[ddu-499]] — Circular DDU 499
+- [[ddu-267]] — Transcribe el dictamen CGR 41.619/2013: en el área rural de los PRM de Santiago, Valparaíso y Concepción las subdivisiones deben respetar la superficie predial mínima del plan, lo que supervigila la SEREMI de Vivienda (art. 55 LGUC), sin certificación del SAG.
+- [[ddu-492]] — Instruye el contenido, antecedentes y oportunidad para solicitar el informe de procedencia de Consulta Indígena (Convenio 169 OIT, D.S. 66/2013) al elaborar o modificar IPT, antes de la consulta pública del anteproyecto. Modifica la DDU 430.
+- [[ddu-499]] — Las viviendas de interés público (art. 27 LGUC) pueden destinarse al subsidio de arriendo; sus características las fijan los reglamentos del programa, y deben quedar singularizadas en permisos y recepciones (art. 184 bis LGUC).
 - [[lguc-45]] — Las modificaciones al plan comunal siguen los arts. 43, 43 bis y 43 ter; once tipos de enmienda (equipamiento vecinal, vialidad local, incentivos, áreas de protección) se simplifican sin informe Seremi y se promulgan por decreto alcaldicio.
 - [[lguc-184-bis]] — Las viviendas de interés público originadas en incentivos o condiciones se singularizan en permisos y recepciones; las pagadas solo con apoyo estatal solo se revenden a beneficiarios, y antes de la prohibición exigen autorización del Serviu.
 - [[oguc-1.4.1]] — Toda construcción, reconstrucción, reparación, alteración, ampliación o demolición, urbana o rural, requiere permiso de la DOM, que lo otorga si cumple IPT, LGUC y OGUC. Aprueba el uso o destino y singulariza viviendas de interés público.
@@ -49,9 +49,9 @@ Las disposiciones de los artículos siguientes, referentes al Plan Regulador Int
 - [[oguc-5.2.6]] — La recepción definitiva solo se pide con la obra terminada y la urbanización recibida; se acompañan el expediente completo y certificados de agua, electricidad, gas, ascensores, informe de control de calidad y otros.
 
 ### Interpretado por
-- [[ddu-466]] — Circular DDU 466
-- [[ddu-530]] — Circular DDU 530
-- [[ddu-540]] — Circular DDU 540
+- [[ddu-466]] — Informa la Ley 21.450 sobre integración social en la planificación urbana, gestión de suelo y Plan de Emergencia Habitacional, que modifica la LGUC (nuevas exigencias e incentivos en planes, planes maestros de regeneración) y las leyes orgánicas del MINVU. Modificada por DDU 480.
+- [[ddu-530]] — Informa la publicación de la ley 21.807, que moderniza el sistema de planificación territorial, y resume sus principales modificaciones a la LGUC, a leyes orgánicas y sus disposiciones transitorias.
+- [[ddu-540]] — Instruye sobre los arts. 183 y 184 LGUC: define condiciones (requisitos obligatorios) e incentivos (incrementos voluntarios) en las normas urbanísticas de los IPT, sus principios, lineamientos y su vínculo con el art. 28 nonies; en el marco del D.S. 29/2024.
 
 ### Mencionado en
 - [[lguc-titulo-2-cap-2-parrafo-3]] — Planificación urbana intercomunal: artículos 34 a 40 (incluido el 37 bis).

@@ -26,7 +26,7 @@ relaciones:
 ## Referenciado por
 
 ### Interpretado por
-- [[ddu-esp-14-07]] — Circular DDU-Específica N° 14/2007
+- [[ddu-esp-14-07]] — Aclara que "manzana existente" (art. 2.6.4 N°1 b OGUC, conjunto armónico) es la rodeada de bienes nacionales de uso público ya existentes e incorporados al plan regulador; un proyecto no la cumple creando nueva vialidad.
 
 ### Mencionado en
 - [[tema-conjunto-armonico-fusion]] — Entrada para el conjunto armónico (condiciones de dimensión y localización, aumentos de constructibilidad y altura, proyectos en varios predios) y el +30% de constructibilidad por fusión (art. 63 LGUC). GENERADO.

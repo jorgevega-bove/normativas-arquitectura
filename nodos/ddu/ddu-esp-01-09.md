@@ -12,8 +12,8 @@ vigencia: vigente
 url_fuente: https://www.minvu.gob.cl/wp-content/uploads/2019/06/DDU-ESP-001-09.pdf
 paginas: 3
 transcripcion: {metodo: 'imagen, una pasada Opus + cotejo automático de cifras con OCR', fecha: '2026-11-30', revisada: false}
-resumen: ''
-palabras_clave: []
+resumen: "Aclara que las ampliaciones de viviendas sociales, progresivas e infraestructuras sanitarias (art. 166 LGUC; art. 5.1.4 N°2 A OGUC) solo deben cumplir uso de suelo, zonas de riesgo o protección y utilidad pública del plan regulador, y no las demás normas urbanísticas; sí las de habitabilidad, seguridad y estabilidad."
+palabras_clave: ["ampliación de vivienda social", "vivienda progresiva", "obra menor", "art. 166 LGUC", "art. 5.1.4 OGUC", "normas urbanísticas", "infraestructura sanitaria", "seguridad y habitabilidad"]
 relaciones:
   interpreta: [oguc-5.1.4, lguc-166]
   cita: [lguc-4, lguc-116-bis-d, oguc-2.6.2]
@@ -101,7 +101,7 @@ Jefe División Desarrollo Urbano
 ## Referenciado por
 
 ### Citado por
-- [[ddu-esp-12-09]] — Circular DDU-Específica N° 12/2009
+- [[ddu-esp-12-09]] — Aclara que las ampliaciones de vivienda social por obra menor (art. 166 LGUC; art. 5.1.4 N°2 A OGUC) solo deben cumplir uso de suelo, riesgo y normas técnicas, y que edificaciones anteriores a 1959 se regularizan por obra menor con certificado especial.
 
 ### Es fundamento de
 - [[tramite-permiso-obra-menor]] — Cómo ampliar una edificación con recepción definitiva hasta 100 m², modificarla sin tocar la estructura o ampliar una vivienda social con el permiso simplificado del art. 5.1.4 OGUC: antecedentes, plazo de 15 días, derechos, casos que deben ir por declaración jurada y obras del art. 5.1.2 que no necesitan permiso. GENERADO, no es texto oficial.

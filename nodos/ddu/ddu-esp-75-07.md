@@ -12,8 +12,8 @@ vigencia: vigente
 url_fuente: https://www.minvu.gob.cl/wp-content/uploads/2019/06/DDU-ESP-075-07.pdf
 paginas: 2
 transcripcion: {metodo: 'imagen, una pasada Opus + cotejo automático de cifras con OCR', fecha: '2026-11-30', revisada: false}
-resumen: ''
-palabras_clave: []
+resumen: "Explica dos métodos para calcular la superficie edificada de escaleras que no son vía de evacuación (100% por piso, art. 5.1.11 OGUC) y que bajo el plano inclinado de escaleras interiores solo se descuenta el área con altura inferior a 1,60 m."
+palabras_clave: ["art. 5.1.11 OGUC", "superficie edificada", "cálculo de superficie", "escaleras", "bajo escalera", "altura 1,60 m", "superficie útil"]
 relaciones:
   interpreta: [oguc-5.1.11]
   cita: [lguc-4, ddu-110]

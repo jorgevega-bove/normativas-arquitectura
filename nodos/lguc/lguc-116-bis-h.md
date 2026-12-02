@@ -37,7 +37,7 @@ La instalación de antenas y sistemas radiantes en una torre ya construida produ
 - [[lguc-116-bis-g]] — Torres de antenas de más de 3 y hasta 12 m requieren permiso del DOM, con aviso a vecinos 15 días antes y posible diseño alternativo; no se puede denegar por saturación.
 
 ### Interpretado por
-- [[ddu-252]] — Circular DDU 252
+- [[ddu-252]] — Instruye el régimen transitorio de los arts. 4 y 5 de la Ley 20.599 para torres soporte de antenas preexistentes: en territorios saturados, zonas de interés turístico y áreas sensibles, con obligación de colocalización o de minimizar y compensar el impacto, y los procedimientos respectivos.
 
 ### Mencionado en
 - [[lguc-titulo-3-cap-2-parrafo-1]] — Permisos: artículos 116 a 120, incluidos los 116 bis A a I, 118 bis, ter y quáter, y 119 bis.

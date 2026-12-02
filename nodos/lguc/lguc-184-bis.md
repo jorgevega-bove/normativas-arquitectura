@@ -46,9 +46,9 @@ Lo señalado en los dos incisos precedentes será aplicable tanto a las vivienda
 - [[oguc-6.6.8]] — Se calcula la cantidad de viviendas para beneficiarios de programas del Estado sobre el total del proyecto (fracciones según art. 1.4.8); se singularizan en permiso y recepción, y la primera compraventa debe constar en escritura.
 
 ### Interpretado por
-- [[ddu-405]] — Circular DDU 405
-- [[ddu-466]] — Circular DDU 466
-- [[ddu-499]] — Circular DDU 499
+- [[ddu-405]] — Informa la publicación de la Ley 21.078 sobre transparencia del mercado del suelo y resume sus modificaciones a la LGUC (arts. 28 quáter a undecies, 36, 37, 43, entre otros): estándares urbanísticos mínimos, imagen objetivo, actualización de IPT cada 10 años y vigencia desde el 15.08.2018.
+- [[ddu-466]] — Informa la Ley 21.450 sobre integración social en la planificación urbana, gestión de suelo y Plan de Emergencia Habitacional, que modifica la LGUC (nuevas exigencias e incentivos en planes, planes maestros de regeneración) y las leyes orgánicas del MINVU. Modificada por DDU 480.
+- [[ddu-499]] — Las viviendas de interés público (art. 27 LGUC) pueden destinarse al subsidio de arriendo; sus características las fijan los reglamentos del programa, y deben quedar singularizadas en permisos y recepciones (art. 184 bis LGUC).
 
 ### Mencionado en
 - [[lguc-titulo-5-cap-4]] — Mitigación e incentivos en los instrumentos de planificación territorial: artículos 183, 184 y 184 bis.

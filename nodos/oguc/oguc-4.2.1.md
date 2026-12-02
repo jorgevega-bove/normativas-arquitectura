@@ -34,9 +34,9 @@ En aquellas instalaciones destinadas a albergar personas bajo régimen de privac
 ## Referenciado por
 
 ### Citado por
-- [[ddu-336]] — Circular DDU 336
-- [[ddu-351]] — Circular DDU 351
-- [[ddu-esp-13-08]] — Circular DDU-Específica N° 13/2008
+- [[ddu-336]] — Precisa que en la evacuación el vestíbulo del art. 4.2.12 OGUC aplica a escaleras interiores, y que un pasillo en fondo de saco solo es pasillo protegido (largo máx. 30 m) si cumple a la vez todas las condiciones del art. 4.3.27; complementa DDU ESP. 02/2011 y 51/2009.
+- [[ddu-351]] — Instruye sobre el D.S. 50/2015 (Ley 20.422) que incorpora la accesibilidad universal a la OGUC: nuevas definiciones, regímenes permanente y transitorio según fecha del permiso, ruta accesible en espacio público, condominios y edificios, y diseño de puertas, rampas y servicios higiénicos.
+- [[ddu-esp-13-08]] — Aclara que la carga de ocupación (art. 4.2.4 OGUC, 1,5 m2/persona) rige en general, pero los locales escolares se rigen por la tabla del art. 4.5.6 (capacidad de alumnos), norma especial; exige el EISTU aprobado al ingresar el permiso.
 
 ### Mencionado en
 - [[oguc-titulo-4-cap-2]] — Condiciones generales de seguridad: carga de ocupación, alturas mínimas, barandas, vías de evacuación, escaleras, pasillos, rampas, puertas de escape y señalización (arts. 4.2.1 a 4.2.29).

@@ -26,7 +26,7 @@ relaciones:
 ## Referenciado por
 
 ### Interpretado por
-- [[ddu-456]] — Circular DDU 456
+- [[ddu-456]] — Aplica los incisos vigésimo a vigésimo tercero del art. 2.6.3 OGUC: elementos sobre la azotea (salas de máquinas, terrazas, pérgolas) y pisos mecánicos pueden sobrepasar la altura máxima si cumplen rasantes y límites. Modifica DDU 322 y 168; deja sin efecto DDU 339.
 
 ### Mencionado en
 - [[tema-altura-edificacion]] — Entrada para la altura máxima: cómo se expresa y mide (metros, 3,50 m por piso), mansardas, elementos sobre la azotea, aumentos por conjunto armónico, límites por material y altura sin plan regulador. GENERADO.

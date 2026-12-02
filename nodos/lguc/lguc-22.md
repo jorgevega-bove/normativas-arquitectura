@@ -23,7 +23,7 @@ relaciones:
 ## Referenciado por
 
 ### Citado por
-- [[ddu-536]] — Circular DDU 536
+- [[ddu-536]] — Imparte instrucciones para impedir los loteos irregulares o brujos, recordando las obligaciones del urbanizador (arts. 70, 134, 135 y 136 LGUC; art. 2.2.4 OGUC), la prohibición de enajenar sin urbanizar y el rol de notarios, conservadores y SEREMI (art. 15 ley 20.234).
 - [[ley-20898-12]] — Los directores de obras municipales responden según el art. 22 LGUC por verificar las condiciones de emplazamiento, la documentación exigida y los plazos de pronunciamiento.
 
 ### Mencionado en

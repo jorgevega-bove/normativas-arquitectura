@@ -28,15 +28,15 @@ En los actos señalados se fijará el plazo dentro del cual los propietarios deb
 ## Referenciado por
 
 ### Citado por
-- [[ddu-489]] — Circular DDU 489
-- [[ddu-492]] — Circular DDU 492
-- [[ddu-550]] — Circular DDU 550
+- [[ddu-489]] — Modifica la DDU 315 (zonas de remodelación, art. 72 LGUC) eliminando su numeral 7 y renumerando los siguientes.
+- [[ddu-492]] — Instruye el contenido, antecedentes y oportunidad para solicitar el informe de procedencia de Consulta Indígena (Convenio 169 OIT, D.S. 66/2013) al elaborar o modificar IPT, antes de la consulta pública del anteproyecto. Modifica la DDU 430.
+- [[ddu-550]] — Aclara el art. 27 ter LGUC (ley 21.807) sobre el inicio de la elaboración o modificación de IPT: acto administrativo de inicio con acuerdo del Consejo Municipal, publicación, remisión al Consejo de Ministros para la Sustentabilidad, plazo de 3 años y término anticipado.
 
 ### Interpretado por
-- [[ddu-315]] — Circular DDU 315
-- [[ddu-530]] — Circular DDU 530
-- [[ddu-538]] — Circular DDU 538
-- [[ddu-541]] — Circular DDU 541
+- [[ddu-315]] — Instruye sobre las zonas de remodelación (arts. 72 a 75 LGUC; 2.1.15, 2.1.39 y 2.1.40 OGUC): criterios para fijarlas, normas urbanísticas posibles del plan seccional y sus antecedentes mínimos, como el catastro de la situación existente.
+- [[ddu-530]] — Informa la publicación de la ley 21.807, que moderniza el sistema de planificación territorial, y resume sus principales modificaciones a la LGUC, a leyes orgánicas y sus disposiciones transitorias.
+- [[ddu-538]] — Instruye cómo los procesos de IPT ya en trámite pueden acogerse a procedimientos y contenidos de la ley 21.807 (art. sexto transitorio), tanto a nivel intercomunal como comunal, y la oportunidad para hacerlo.
+- [[ddu-541]] — Informa herramientas de gestión urbana integrada de la ley 21.807: convenios de colaboración de los SERVIU (art. 26 bis) y habilitación normativa de terrenos (arts. 92-99 LGUC), útiles para proyectos como los Planes Urbanos Habitacionales.
 
 ### Mencionado en
 - [[lguc-titulo-2-cap-6-parrafo-1]] — Zonas de remodelación: artículos 72 a 75.

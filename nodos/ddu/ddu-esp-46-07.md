@@ -12,8 +12,8 @@ vigencia: vigente
 url_fuente: https://www.minvu.gob.cl/wp-content/uploads/2019/06/DDU-ESP-046-07.pdf
 paginas: 2
 transcripcion: {metodo: 'imagen, una pasada Opus + cotejo automático de cifras con OCR', fecha: '2026-11-30', revisada: false}
-resumen: ''
-palabras_clave: []
+resumen: "Los muros divisorios de viviendas continuas deben cumplir la resistencia al fuego de la tabla del art. 4.3.4 OGUC, y solo hay muros cortafuego donde la OGUC lo exige (4.3.14). Un galpón regularizado debe tener certificado de calificación sanitaria para la recepción final."
+palabras_clave: ["muro cortafuego", "prolongación del muro cortafuego", "art. 4.3.14 OGUC", "viviendas continuas", "resistencia al fuego", "regularización de galpón", "calificación sanitaria", "art. 116 LGUC"]
 relaciones:
   interpreta: [oguc-4.3.14, oguc-4.3.3, oguc-4.3.5, lguc-116]
   cita: [lguc-4, oguc-4.4.4, oguc-4.7.4, oguc-4.11.2, oguc-4.12.2, ddu-182]

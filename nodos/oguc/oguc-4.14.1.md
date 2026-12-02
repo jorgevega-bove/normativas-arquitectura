@@ -24,7 +24,7 @@ relaciones:
 ## Referenciado por
 
 ### Citado por
-- [[ddu-esp-83-07]] — Circular DDU-Específica N° 83/2007
+- [[ddu-esp-83-07]] — Resuelve que la "custodia residencial de enseres domésticos" (bodegaje) se homologa a actividades productivas (art. 2.1.28 OGUC) y la clasifica la SEREMI de Salud; si es inofensiva, se asimila a equipamiento comercio o servicios. Los estacionamientos los fija el IPT.
 
 ### Mencionado en
 - [[oguc-titulo-4-cap-14]] — Establecimientos industriales o de bodegaje (arts. 4.14.1 a 4.14.16).

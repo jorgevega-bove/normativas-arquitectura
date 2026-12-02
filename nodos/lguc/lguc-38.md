@@ -26,10 +26,10 @@ En las comunas que carezcan de Plan Regulador Comunal harán los efectos de tal 
 ## Referenciado por
 
 ### Citado por
-- [[ddu-296]] — Circular DDU 296
-- [[ddu-315]] — Circular DDU 315
-- [[ddu-473]] — Circular DDU 473
-- [[ddu-492]] — Circular DDU 492
+- [[ddu-296]] — Instruye sobre el art. 50 LGUC y 6.1.12 OGUC (dictamen CGR 52.351/2015): permite modificar un plan regulador comunal por proyectos SERVIU en terrenos de su propiedad, limitado al predio, sujeto a evaluación ambiental estratégica y con antecedentes mínimos (art. 42 LGUC).
+- [[ddu-315]] — Instruye sobre las zonas de remodelación (arts. 72 a 75 LGUC; 2.1.15, 2.1.39 y 2.1.40 OGUC): criterios para fijarlas, normas urbanísticas posibles del plan seccional y sus antecedentes mínimos, como el catastro de la situación existente.
+- [[ddu-473]] — Instruye cómo adaptar los procedimientos de modificación de planes reguladores tramitados por el art. 50 LGUC para que continúen como habilitación normativa de terrenos (Ley 21.450): resolución de inicio, diagnóstico, EAE y aprobación del Concejo. Modificada por DDU 480.
+- [[ddu-492]] — Instruye el contenido, antecedentes y oportunidad para solicitar el informe de procedencia de Consulta Indígena (Convenio 169 OIT, D.S. 66/2013) al elaborar o modificar IPT, antes de la consulta pública del anteproyecto. Modifica la DDU 430.
 - [[oguc-6.1.12]] — Define como proyectos Serviu del art. 50 LGUC los dirigidos a la marginalidad habitacional, y su procedimiento para modificar planes reguladores: solicitud a la Seremi, consulta al municipio (30 días), decreto supremo del Minvu y Diario Oficial.
 
 ### Mencionado en

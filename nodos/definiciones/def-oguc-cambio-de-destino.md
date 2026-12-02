@@ -26,7 +26,7 @@ relaciones:
 ## Referenciado por
 
 ### Citado por
-- [[ddu-474]] — Circular DDU 474
+- [[ddu-474]] — Informa el DS 13/2021, que modifica la OGUC sobre obras exceptuadas de permiso (arts. 1.1.2, 1.3.2, 1.4.1, 2.1.24 y 5.1.2): nuevas definiciones (alteración, obra menor, reparación) y exigencias de autorización previa aun en obras exentas.
 
 ### Es fundamento de
 - [[tramite-permiso-obra-menor]] — Cómo ampliar una edificación con recepción definitiva hasta 100 m², modificarla sin tocar la estructura o ampliar una vivienda social con el permiso simplificado del art. 5.1.4 OGUC: antecedentes, plazo de 15 días, derechos, casos que deben ir por declaración jurada y obras del art. 5.1.2 que no necesitan permiso. GENERADO, no es texto oficial.

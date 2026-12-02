@@ -70,36 +70,36 @@ La Dirección de Obras Municipales deberá exhibir, en el acceso principal a sus
 ## Referenciado por
 
 ### Citado por
-- [[ddu-124]] — Circular DDU 124
-- [[ddu-170]] — Circular DDU 170
-- [[ddu-219]] — Circular DDU 219
-- [[ddu-277]] — Circular DDU 277
-- [[ddu-279]] — Circular DDU 279
-- [[ddu-297]] — Circular DDU 297
-- [[ddu-338]] — Circular DDU 338
-- [[ddu-355]] — Circular DDU 355
-- [[ddu-385]] — Circular DDU 385
-- [[ddu-391]] — Circular DDU 391
-- [[ddu-396]] — Circular DDU 396
-- [[ddu-433]] — Circular DDU 433
-- [[ddu-447]] — Circular DDU 447
-- [[ddu-455]] — Circular DDU 455
-- [[ddu-466]] — Circular DDU 466
-- [[ddu-502]] — Circular DDU 502
-- [[ddu-504]] — Circular DDU 504
-- [[ddu-514]] — Circular DDU 514
-- [[ddu-521]] — Circular DDU 521
-- [[ddu-525]] — Circular DDU 525
-- [[ddu-527]] — Circular DDU 527
-- [[ddu-534]] — Circular DDU 534
-- [[ddu-547]] — Circular DDU 547
-- [[ddu-esp-03-14]] — Circular DDU-Específica N° 03/2014
-- [[ddu-esp-18-10]] — Circular DDU-Específica N° 18/2010
-- [[ddu-esp-37-09]] — Circular DDU-Específica N° 37/2009
-- [[ddu-esp-38-07]] — Circular DDU-Específica N° 38/2007
-- [[ddu-esp-70-07]] — Circular DDU-Específica N° 70/2007
-- [[ddu-esp-82-07]] — Circular DDU-Específica N° 82/2007
-- [[ddu-esp-98-07]] — Circular DDU-Específica N° 98/2007
+- [[ddu-124]] — Instruye sobre la fusión de terrenos del art. 63 LGUC y art. 3.1.3 OGUC: los predios fusionados deben quedar bajo un solo dominio y un solo propietario, pudiendo actuar mediante mandato, antes de solicitar cualquier permiso municipal.
+- [[ddu-170]] — Instruye sobre el inciso 9 del art. 162 LGUC: un jardín infantil en una vivienda económica no requiere cambio de destino, pero debe cumplir el resto de la normativa (Cap. 5 Título 4 OGUC), obtener permiso del art. 116 y dejar constancia en él.
+- [[ddu-219]] — Instruye el ámbito de acción del Plan Regulador Intercomunal o Metropolitano en área urbana y rural según el art. 2.1.7 OGUC (D.S. 10/2009): límite urbano, vialidad, infraestructura y actividades productivas de impacto intercomunal, densidades, áreas verdes. Deroga las DDU 26, 37, 146, 152 y 196.
+- [[ddu-277]] — Informa la Ley 20.791: las declaratorias de utilidad pública de circulaciones, plazas y parques anteriores a las leyes 19.939 y 20.331 rigen sin caducidad (art. 59 LGUC); pueden dejarse sin efecto por nómina hasta el 29.04.2015, y el CIP debe dejar constancia de ellas.
+- [[ddu-279]] — Instruye sobre declaratorias de utilidad pública del art. 59 LGUC y del artículo transitorio de la Ley 20.791: alcance de "circulaciones", ámbitos de competencia de cada plan (arts. 2.1.3, 2.1.7, 2.1.10, 2.1.15 OGUC) y desafectación. Deja sin efecto las DDU 143, 215, 229 y 238, entre otras.
+- [[ddu-297]] — Instruye sobre proyectos en predios ubicados en dos comunas: cada DOM resuelve su parte con actuación coordinada, el art. 2.1.21 OGUC se interpreta restrictivamente (solo si hay IPT en ambas partes) y define cómo cumplir estacionamientos y numeración domiciliaria.
+- [[ddu-338]] — Instruye que, según el art. 145 LGUC y el art. 2.1.26 OGUC, instalar pequeños comercios, industrias artesanales o actividad profesional en una vivienda sin obras estructurales no requiere permiso (art. 5.1.2), y puede acogerse en vivienda nueva declarándolo en la SPE.
+- [[ddu-355]] — Precisa que el plano de levantamiento topográfico (art. 1.4.8 OGUC) solo sirve para aplicar normas urbanísticas sobre superficie, deslindes, pendientes y niveles del predio, y no para modificar o rectificar deslindes; no confiere beneficios de conjunto armónico.
+- [[ddu-385]] — Establece que el DOM no puede condicionar la emisión del certificado de informaciones previas (art. 1.4.4 OGUC) a una modificación de deslindes; ante discrepancias con levantamientos topográficos o fichas catastrales prevalece la inscripción de dominio.
+- [[ddu-391]] — Instruye que en la edificación continua (arts. 1.1.2 y 2.6.1 OGUC) la profundidad máxima se mide desde el plano de fachada, admitiendo interrupciones o vacíos; la parte aislada que exceda esa profundidad cumple rasantes. Deja sin efecto la DDU 360.
+- [[ddu-396]] — Modifica las circulares DDU 279 y DDU-Específica 02/2015 y reemplaza la DDU 393, conforme al dictamen CGR 92.512/2016, sobre el artículo transitorio de la Ley 20.791: protege los anteproyectos aprobados y permisos obtenidos, no las solicitudes ingresadas, frente a las declaratorias de utilidad pública.
+- [[ddu-433]] — Corrige el numeral 4.2 de la DDU 279: el artículo transitorio de la Ley 20.791 restablece las declaratorias de utilidad pública vigentes al 13.02.2004 y al 12.02.2009, y excluye solo los terrenos eliminados antes de la Ley 19.939. Modifica la DDU 279 (art. 59 LGUC).
+- [[ddu-447]] — Instruye a las DOM sobre las nuevas exigencias de la Ley 20.958 de Aportes al Espacio Público (mitigaciones directas y aportes, art. 70 y arts. 168 ss. LGUC, art. 2.2.5 bis OGUC). Modifica varias circulares y deja sin efecto la DDU 439 y DDU específicas 62/07 y 32/09.
+- [[ddu-455]] — Recopila y complementa las instrucciones sobre el art. 55 LGUC y el DL 3.516: división de predios rústicos, subdivisiones y permisos de edificación en el área rural, y concepto de nuevo núcleo urbano. Modifica las DDU 267, 219 y 218 y deja sin efecto la DDU 216.
+- [[ddu-466]] — Informa la Ley 21.450 sobre integración social en la planificación urbana, gestión de suelo y Plan de Emergencia Habitacional, que modifica la LGUC (nuevas exigencias e incentivos en planes, planes maestros de regeneración) y las leyes orgánicas del MINVU. Modificada por DDU 480.
+- [[ddu-502]] — Precisa el alcance de la carta de resguardo del SERVIU (art. 129 inc. 3 LGUC, modificado por Ley 21.558): garantiza la urbanización que ejecuta el propio SERVIU, y permite recepcionar viviendas y equipamiento aun sin urbanización recibida.
+- [[ddu-504]] — Instruye la recepción definitiva de edificaciones en loteos con construcción simultánea con urbanización garantizada (arts. 129, 136 y 144 LGUC): requiere solicitud de recepción y habilitación independiente. Deja sin efecto la DDU 132.
+- [[ddu-514]] — Distribuye el formato tipo del Informe del revisor independiente para obras de edificación, conforme al art. 116 bis LGUC modificado por la Ley 21.718, vigente desde el 14.01.2025.
+- [[ddu-521]] — Informa la Ley 21.725, que amplía los plazos del procedimiento simplificado de regularización de viviendas de autoconstrucción (Ley 20.898), reemplaza formularios e imparte instrucciones. Deja sin efecto la DDU 467.
+- [[ddu-525]] — Informa e instruye sobre las normas de la ley 21.718 (agilización de permisos) vigentes desde el 30.05.2025: publicidad mensual de permisos (art. 116 bis C), plazos de otorgamiento y reclamaciones (arts. 118 y 118 bis LGUC); incluye rectificaciones posteriores.
+- [[ddu-527]] — Aclara el régimen de terrenos declarados de utilidad pública, incluidos los destinados a parque (arts. 59, 59 bis y 121 LGUC): no se rigen por el uso de suelo área verde del art. 2.1.31 OGUC, sino por las reglas especiales de la LGUC. Deja sin efecto la DDU 428.
+- [[ddu-534]] — Aclara la aplicación del D.S. 28/2024 y D.S. 10/2025 en zonas declaradas afectadas por catástrofe (ley 20.582, art. 116 bis D LGUC): permisos, recepciones y declaraciones juradas. Deja sin efecto o modifica varias circulares anteriores, entre ellas DDU 232, 242, 245 y 431.
+- [[ddu-547]] — Instruye sobre el D.S. 5/2025, que modifica la OGUC en urbanizaciones voluntarias, y sistematiza el régimen de urbanización (arts. 2.2.4 y ss., LGUC arts. 65, 70, 134-136). Deja sin efecto las DDU 224, 294, 371, 476 y otras, y modifica varias.
+- [[ddu-esp-03-14]] — Aclara que, si el plan regulador no fija la profundidad de la edificación continua (art. 2.6.1 OGUC), esta es de libre determinación del arquitecto, respetando altura máxima y demás normas. Recuerda requisitos de la edificación continua y su relación con el adosamiento (art. 2.6.2).
+- [[ddu-esp-18-10]] — Aclara que el adobe es material permitido (clases E y F, art. 5.3.1 OGUC) y que las edificaciones de adobe siempre requieren proyecto de cálculo estructural (art. 5.1.7), con normas extranjeras si no hay norma técnica (art. 5.1.27); la clase F tiene límites del art. 5.3.2.
+- [[ddu-esp-37-09]] — Una postergación de permisos vigente (art. 117 LGUC) afecta las solicitudes de cambio de destino solo si estas requieren permisos del art. 116 LGUC y de los Títulos 3 y 5 OGUC (urbanización y construcción).
+- [[ddu-esp-38-07]] — Complementa las DDU 182 y Específica 23: el art. 133 LGUC está tácitamente derogado desde 1980, no aplica la "regularización forzada"; la DOM revisa solo normas urbanísticas y otorga el permiso si el proyecto las cumple, previo pago de derechos.
+- [[ddu-esp-70-07]] — Aclara que un anteproyecto aprobado mantiene vigentes solo las normas urbanísticas con que se aprobó (art. 1.4.11 OGUC, art. 116 LGUC); las normas técnicas, como las térmicas y acústicas, rigen según su vigencia al ingreso del proyecto a la DOM (art. 1.1.3 OGUC).
+- [[ddu-esp-82-07]] — Concluye que locales comerciales livianos tipo "mercado persa" sobre pasillos y estacionamientos de un centro comercial son locales habitables: no se les aplica la exención de permiso del art. 5.1.2 N°2 OGUC y deben obtener permiso (art. 5.1.4) y pagar derechos.
+- [[ddu-esp-98-07]] — Aclara que la DOM solo puede rechazar el ingreso de una solicitud por falta de antecedentes (art. 1.4.2 OGUC); ingresada, debe revisar y emitir acta de observaciones (art. 1.4.9), y solo rechaza si no se subsanan en 60 días. Modificada por DDU 287.
 - [[lguc-62]] — Los usos no conformes con el plan quedan congelados: no puede aumentarse el volumen construido, salvo para mitigar impactos, mejorar arquitectura o ampliar cárceles hasta 50%. Industrias mal ubicadas deben trasladarse, con plazo mínimo de un año.
 - [[lguc-118-bis]] — Regula el reclamo ante la SEREMI contra resoluciones de la DOM: plazo de 30 días, contenido del escrito, admisibilidad y plazo de 40 días hábiles para resolver; permite también reposición ante la DOM.
 - [[lguc-119-bis]] — Permite ejecutar ciertas obras con declaración jurada de inicio de obras firmada por arquitecto, archivada por la DOM con comprobante, sin permiso; la OGUC fija qué obras; cambios menores se informan al término.
@@ -112,42 +112,42 @@ La Dirección de Obras Municipales deberá exhibir, en el acceso principal a sus
 - [[oguc-anexo-ds-37-2016]] — Transitorio D.S. 37/2016: ascensores y escaleras mecánicas existentes o en trámite quedan sujetos a mantención y certificación (art. 5.9.5), en el mes según último dígito del número municipal; fija primera certificación, carpeta y defectos graves.
 
 ### Interpretado por
-- [[ddu-166]] — Circular DDU 166
-- [[ddu-182]] — Circular DDU 182
-- [[ddu-218]] — Circular DDU 218
-- [[ddu-222]] — Circular DDU 222
-- [[ddu-226]] — Circular DDU 226
-- [[ddu-239]] — Circular DDU 239
-- [[ddu-278]] — Circular DDU 278
-- [[ddu-287]] — Circular DDU 287
-- [[ddu-299]] — Circular DDU 299
-- [[ddu-312]] — Circular DDU 312
-- [[ddu-327]] — Circular DDU 327
-- [[ddu-331]] — Circular DDU 331
-- [[ddu-335]] — Circular DDU 335
-- [[ddu-363]] — Circular DDU 363
-- [[ddu-375]] — Circular DDU 375
-- [[ddu-388]] — Circular DDU 388
-- [[ddu-400]] — Circular DDU 400
-- [[ddu-417]] — Circular DDU 417
-- [[ddu-419]] — Circular DDU 419
-- [[ddu-431]] — Circular DDU 431
-- [[ddu-469]] — Circular DDU 469
-- [[ddu-474]] — Circular DDU 474
-- [[ddu-477]] — Circular DDU 477
-- [[ddu-511]] — Circular DDU 511
-- [[ddu-513]] — Circular DDU 513
-- [[ddu-522]] — Circular DDU 522
-- [[ddu-524]] — Circular DDU 524
-- [[ddu-529]] — Circular DDU 529
-- [[ddu-542]] — Circular DDU 542
-- [[ddu-546]] — Circular DDU 546
-- [[ddu-esp-09-08]] — Circular DDU-Específica N° 09/2008
-- [[ddu-esp-31-08]] — Circular DDU-Específica N° 31/2008
-- [[ddu-esp-46-07]] — Circular DDU-Específica N° 46/2007
-- [[ddu-esp-56-09]] — Circular DDU-Específica N° 56/2009
-- [[ddu-esp-59-07]] — Circular DDU-Específica N° 59/2007
-- [[ddu-esp-80-07]] — Circular DDU-Específica N° 80/2007
+- [[ddu-166]] — Instruye que la vigencia del anteproyecto (art. 1.4.11 OGUC y art. 116 LGUC) se cuenta desde la aprobación otorgada por el Director de Obras Municipales, la cual no puede darse antes del pago de los derechos.
+- [[ddu-182]] — Instruye sobre construcciones sin permiso (art. 116 LGUC y vigencia del art. 133): se regularizan con las normas vigentes a la solicitud y el art. 20 LGUC, sin omitir documentos; el punto 3 (derogación de recargos) fue dejado sin efecto por la DDU 295.
+- [[ddu-218]] — Instruye sobre el uso de suelo infraestructura tras la modificación del art. 2.1.29 OGUC: las redes y trazados son siempre admitidos y se rigen por el organismo competente, mientras las instalaciones o edificaciones que no son red las regulan los planes dentro del límite urbano. Deja sin efecto la DDU 173.
+- [[ddu-222]] — Transcribe el dictamen CGR 38.735/2008: además de la nómina del art. 116 LGUC, los interesados en un permiso en trámite pueden acceder a su expediente; las solicitudes de información a la DOM se tramitan conforme a la Ley 20.285 de acceso a la información pública.
+- [[ddu-226]] — Conforme al dictamen CGR 59.204, aclara que los Centros Cerrados de Privación de Libertad y de Internación Provisoria (Ley 20.084) son obras de carácter penitenciario del art. 116 inciso 4 LGUC: no requieren permiso ni recepción de la DOM, pero sí cumplir la normativa y presentar una declaración de destino.
+- [[ddu-239]] — Transcribe el dictamen CGR 48.036/2010: los proyectos amparados por concesión minera en terreno rural también deben cumplir el art. 55 LGUC, incluido el informe favorable de la SEREMI de Vivienda y Urbanismo, pese a la servidumbre minera.
+- [[ddu-278]] — Instruye sobre la Ley 20.703: el DOM revisa solo normas urbanísticas (art. 116 LGUC), observa en un solo acto (art. 1.4.9 OGUC) y aplica lo mismo en la recepción (art. 144); denuncia a la SEREMI al revisor independiente que incumpla. Deja sin efecto la DDU 233.
+- [[ddu-287]] — Revisa circulares a la luz de las leyes 20.417, 20.703, 20.772 y 20.791: deja sin efecto numerosas DDU (22, 23, 84, 123, 127, 157, 164, 174, 179, 201, 202, 261, 263, 273 y varias específicas) y modifica otras (156, 207, 218, 278), con el motivo de cada caso.
+- [[ddu-299]] — Aclara que el art. 5.1.16 OGUC (plazo para entregar el permiso tras pagar derechos) no aplica por extensión a subdivisiones, loteos y divisiones afectas, pero otras normas (art. 116 LGUC, art. 1.4.1 OGUC, Ley 19.880) obligan al DOM a otorgarlos oportunamente.
+- [[ddu-312]] — Informa la Ley 20.917, que modifica el art. 116 LGUC: la DOM puede emitir certificado de informaciones previas para predios o lotes resultantes de subdivisiones afectas y loteos, con línea oficial, de edificación y anchos de vía. Deja sin efecto la DDU 293.
+- [[ddu-327]] — Concluye que una estación de servicio automotor en faja fiscal del MOP, en área urbana, requiere permiso de edificación (art. 116 LGUC): no es infraestructura ni obra del Estado, sino equipamiento clase comercio (art. 2.1.33 OGUC).
+- [[ddu-331]] — Aclara que una servidumbre minera no habilita a su titular a pedir permiso de edificación o anteproyecto en predio ajeno: según el art. 116 LGUC y arts. 5.1.5 y 5.1.6 OGUC siempre se requiere la autorización del dueño del terreno superficial.
+- [[ddu-335]] — Unifica criterios sobre la Ley 20.943 (arts. 55, 116 y 146 LGUC): equipamientos de salud, educación, seguridad y culto con carga bajo 1.000 personas se admiten siempre en área rural con informe de la SEREMI Minvu; también precisa urbanización e infraestructura del Estado.
+- [[ddu-363]] — Aclara que un complejo deportivo con actividades educativas del deporte corresponde al equipamiento Deporte (art. 2.1.33 OGUC) y no a Educación, por lo que no queda entre los equipamientos siempre admitidos en área rural del art. 116 inc. 3 LGUC (Ley 20.943).
+- [[ddu-375]] — Instruye que cerrar balcones y terrazas (bienes comunes, Ley 19.537) en edificios en copropiedad exige permiso ante la DOM y afecta la superficie edificada según el grado de cerramiento (art. 5.1.11 OGUC), con efectos sobre los beneficios del DFL 2.
+- [[ddu-388]] — Indica que las lagunas cristalinas o lagunas-piscinas, en tanto puedan calificarse como piscinas, no requieren permiso del DOM solo si cumplen el art. 5.1.2 N°6 OGUC (piscinas privadas a más de 1,5 m del deslinde); el DOM lo califica caso a caso.
+- [[ddu-400]] — Amplía y reemplaza las instrucciones sobre el art. 60 inciso segundo LGUC para declarar, reglamentar y reconocer áreas de protección de valor patrimonial (inmuebles y zonas de conservación histórica, zonas típicas, monumentos) en los PRC. Deja sin efecto la DDU 240.
+- [[ddu-417]] — Instruye sobre el art. 55 LGUC en el área rural: regla general de prohibición de construir y subdividir con excepciones, autorizaciones de la Seremi MINVU y del Ministerio de Agricultura que no originen nuevos núcleos urbanos, y equipamiento de salud, educación, seguridad y culto bajo 1.000 personas (art. 116 LGUC).
+- [[ddu-419]] — Aclara que las edificaciones con destinos complementarios al área verde (pérgolas, miradores, juegos, quioscos; art. 1.1.2 OGUC) no generan superficie edificada y, si cumplen el art. 5.1.2 OGUC, quedan exentas de permiso del DOM, en áreas de los arts. 2.1.30 y 2.1.31.
+- [[ddu-431]] — Instruye que el permiso de reconstrucción (art. 5.1.4 N°3 y 6.1 OGUC) exige solo los antecedentes allí indicados, no los de obra nueva; tras demoler puede reconstruirse lo mismo, pero una edificación distinta se tramita como obra nueva con las normas vigentes al ingreso (art. 1.1.3).
+- [[ddu-469]] — Instruye sobre la habilitación normativa de terrenos (art. 4 de la Ley 21.450): terrenos aplicables, procedimiento para fijar normas urbanísticas especiales (resolución de inicio, aprobación del Concejo), evaluación ambiental y efectos. Modificada por DDU 480.
+- [[ddu-474]] — Informa el DS 13/2021, que modifica la OGUC sobre obras exceptuadas de permiso (arts. 1.1.2, 1.3.2, 1.4.1, 2.1.24 y 5.1.2): nuevas definiciones (alteración, obra menor, reparación) y exigencias de autorización previa aun en obras exentas.
+- [[ddu-477]] — Las redes de fibra óptica y nodos de telecomunicaciones de proyectos subsidiados (FDT) son redes y trazados de infraestructura (art. 2.1.29 OGUC), siempre admitidos, y como obras del Estado no requieren permiso ni recepción de la DOM (art. 116 LGUC).
+- [[ddu-511]] — Informa la publicación de la Ley 21.718 sobre agilización de permisos de construcción y sus fechas de vigencia por grupos (14.01.2025, 30.05.2025 y sujetas a OGUC); incorpora el frente predial mínimo. Deja sin efecto la DDU 487.
+- [[ddu-513]] — Informa e instruye sobre las modificaciones de la Ley 21.718 a la LGUC (arts. 11, 12, 116, 116 bis, 143, 144, 145 bis, entre otros) y a la Ley 21.450 que rigen desde el 14.01.2025, sobre permisos, plazos y recepciones.
+- [[ddu-522]] — Instruye la normativa urbanística de sistemas de almacenamiento de energía con baterías: al no implicar procesos de transformación, no requieren calificación de la SEREMI de Salud (art. 2.1.29 inc. 5 y art. 4.14.2 OGUC); trata también uso de suelo y permiso.
+- [[ddu-524]] — Instruye que los proyectos de caletas pesqueras artesanales y sus obras conexas son uso de suelo infraestructura de transporte ejecutada por el Estado, por lo que no requieren permiso de edificación según el art. 116 inc. 4 LGUC (y art. 2.1.29 OGUC).
+- [[ddu-529]] — Instruye que las plantas desalinizadoras de agua de mar corresponden al uso de suelo infraestructura sanitaria (art. 2.1.29 OGUC), con calificación de SEREMI por su proceso de transformación; la exigencia de permiso de edificación se rige por la DDU 218.
+- [[ddu-542]] — Instruye sobre el D.S. 10/2025, que regula en la OGUC las técnicas habilitantes alternativas al permiso, en especial las declaraciones juradas de inicio y término de obras (arts. 1.6.2, 1.6.3, 1.6.11, 5.1.3); rige desde el 25.04.2026. Deja sin efecto la DDU 515.
+- [[ddu-546]] — Precisa que las pérgolas que sean elementos exteriores sobrepuestos que no requieren cimientos (art. 5.1.2 N°2 OGUC), incluso con cubierta liviana, no necesitan permiso ni declaración jurada y no generan superficie edificada (art. 5.1.11); complementa la DDU 542.
+- [[ddu-esp-09-08]] — Aclara que las obras de infraestructura que ejecuta el Estado en franjas fiscales de vialidad, incluso por concesión, no requieren permiso ni recepción del DOM (art. 116 inc. 3 LGUC), a diferencia de la infraestructura en suelo de uso Infraestructura.
+- [[ddu-esp-31-08]] — Señala que el DOM no puede observar permisos por sistemas de manejo de basuras (Res. 7328/1976 Minsal, arts. 4.1.8 y 4.1.9 OGUC); verifica la autoridad sanitaria y el municipio no puede dar patente sin autorización sanitaria (Código Sanitario, art. 15).
+- [[ddu-esp-46-07]] — Los muros divisorios de viviendas continuas deben cumplir la resistencia al fuego de la tabla del art. 4.3.4 OGUC, y solo hay muros cortafuego donde la OGUC lo exige (4.3.14). Un galpón regularizado debe tener certificado de calificación sanitaria para la recepción final.
+- [[ddu-esp-56-09]] — El Director de Obras sí debe verificar el cálculo de superficies, coeficientes y porcentajes antes de otorgar permiso o anteproyecto, pues el inc. 5° del art. 116 LGUC (Ley 20.016) prima sobre el inc. 2° del art. 1.2.4 OGUC.
+- [[ddu-esp-59-07]] — Las obras de paisajismo exterior en un predio privado (plazas, vías internas, miradores, luminarias, mobiliario) no requieren permiso ni recepción de la DOM, salvo que excedan el art. 5.1.2 OGUC o sean obras de urbanización del art. 3.1.1 OGUC.
+- [[ddu-esp-80-07]] — Indica que el inc. 3° del art. 2.6.11 OGUC quedó tácitamente derogado por la Ley 20.016 (art. 116 LGUC): la DOM debe verificar las rasantes. Además, derechos mal calculados sin la tabla de costos unitarios exigen reclasificar la obra (art. 127 LGUC).
 
 ### Es fundamento de
 - [[actor-arquitecto-proyectista]] — Arquitecto autor del proyecto: firma la solicitud y los planos, responde por superficies y niveles declarados, y en una sola vivienda puede informar bajo declaración jurada o actuar como revisor. GENERADO, no es texto oficial.

@@ -23,7 +23,7 @@ relaciones:
 ## Referenciado por
 
 ### Citado por
-- [[ddu-513]] — Circular DDU 513
+- [[ddu-513]] — Informa e instruye sobre las modificaciones de la Ley 21.718 a la LGUC (arts. 11, 12, 116, 116 bis, 143, 144, 145 bis, entre otros) y a la Ley 21.450 que rigen desde el 14.01.2025, sobre permisos, plazos y recepciones.
 
 ### Es fundamento de
 - [[tramite-permiso-edificacion-obra-nueva]] — Cómo obtener de la DOM el permiso para construir un edificio nuevo: documentos (art. 5.1.6 OGUC), plazos (art. 118 LGUC), derechos (1,5 % del presupuesto), revisor independiente, anteproyecto opcional y casos en que se usa declaración jurada en vez de permiso. GENERADO, no es texto oficial.

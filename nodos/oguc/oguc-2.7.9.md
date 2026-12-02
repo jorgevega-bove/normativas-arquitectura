@@ -26,11 +26,11 @@ Esta misma medida podrá imponerse cuando se trate de terrenos con menos de 15 m
 ## Referenciado por
 
 ### Citado por
-- [[ddu-esp-71-07]] — Circular DDU-Específica N° 71/2007
+- [[ddu-esp-71-07]] — Concluye que, para el volumen teórico del art. 2.6.11 OGUC, solo se aplican rasantes, distanciamientos, antejardines y alturas; los retranqueos del PRC dictados para evitar planos inclinados, sin ser morfología (art. 2.7.9), no se consideran.
 
 ### Interpretado por
-- [[ddu-205]] — Circular DDU 205
-- [[ddu-400]] — Circular DDU 400
+- [[ddu-205]] — Orienta a incorporar la seguridad ciudadana en los planes reguladores comunales: diagnóstico de delitos y factores físicos de inseguridad, y normas sobre cierros (altura y transparencia mayor al 60%, arts. 2.1.10, 2.5.1 y 4.13.7 OGUC), usos de suelo y otras normas urbanísticas.
+- [[ddu-400]] — Amplía y reemplaza las instrucciones sobre el art. 60 inciso segundo LGUC para declarar, reglamentar y reconocer áreas de protección de valor patrimonial (inmuebles y zonas de conservación histórica, zonas típicas, monumentos) en los PRC. Deja sin efecto la DDU 240.
 
 ### Mencionado en
 - [[oguc-titulo-2-cap-7]] — Salientes y decoraciones de la edificación sobre la línea de edificación y espacios públicos (arts. 2.7.1 a 2.7.11).

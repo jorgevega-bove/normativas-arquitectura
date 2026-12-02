@@ -28,15 +28,15 @@ Será responsabilidad del constructor mantener en el lugar de la obra, durante t
 ## Referenciado por
 
 ### Citado por
-- [[ddu-542]] — Circular DDU 542
-- [[ddu-esp-08-15]] — Circular DDU-Específica N° 08/2015
-- [[ddu-esp-19-07]] — Circular DDU-Específica N° 19/2007
+- [[ddu-542]] — Instruye sobre el D.S. 10/2025, que regula en la OGUC las técnicas habilitantes alternativas al permiso, en especial las declaraciones juradas de inicio y término de obras (arts. 1.6.2, 1.6.3, 1.6.11, 5.1.3); rige desde el 25.04.2026. Deja sin efecto la DDU 515.
+- [[ddu-esp-08-15]] — Instruye que el monto a consignar al ingreso de anteproyecto o permiso (máx. 10% del derecho, art. 126 LGUC) lo fija el DOM sobre el derecho calculado con la rebaja por unidades repetidas (art. 131). Complementa la DDU-Esp. 04/2008 y deja sin efecto la 07/2015.
+- [[ddu-esp-19-07]] — Indica que el DOM puede ordenar la paralización total o parcial de una obra ejecutada en disconformidad con el permiso, mediante resolución fundada (art. 146 LGUC, art. 5.1.21 OGUC), sin perjuicio de recibir parcialmente la parte conforme que pueda habilitarse independientemente.
 - [[oguc-5.1.21]] — Lista los casos en que el DOM puede ordenar la paralización de obras: sin permiso, sin constructor a cargo, sin documentos en obra, sin aviso de cambios de profesionales, riesgo a terceros o desvío del proyecto.
 - [[oguc-5.2.6]] — La recepción definitiva solo se pide con la obra terminada y la urbanización recibida; se acompañan el expediente completo y certificados de agua, electricidad, gas, ascensores, informe de control de calidad y otros.
 
 ### Interpretado por
-- [[ddu-184]] — Circular DDU 184
-- [[ddu-299]] — Circular DDU 299
+- [[ddu-184]] — Instruye que las DOM no pueden modificar la tabla de costos unitarios del MINVU ni exigir el cuestionario de atributos al interesado (arts. 126 y 127 LGUC, 1.4.2 y 5.1.16 OGUC); deben verificar la clasificación antes de la recepción definitiva (dictamen 19885/2007).
+- [[ddu-299]] — Aclara que el art. 5.1.16 OGUC (plazo para entregar el permiso tras pagar derechos) no aplica por extensión a subdivisiones, loteos y divisiones afectas, pero otras normas (art. 116 LGUC, art. 1.4.1 OGUC, Ley 19.880) obligan al DOM a otorgarlos oportunamente.
 
 ### Es fundamento de
 - [[actor-constructor]] — Profesional competente (o empresa que actúa por uno) a cargo de ejecutar la obra: mantiene en obra el Libro de Obras, el legajo y las medidas de gestión y control de calidad, informa y declara su cumplimiento al terminar y responde por fallas de construcción. GENERADO, no es texto oficial.

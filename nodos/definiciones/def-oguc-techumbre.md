@@ -26,7 +26,7 @@ relaciones:
 ## Referenciado por
 
 ### Citado por
-- [[ddu-esp-30-09]] — Circular DDU-Específica N° 30/2009
+- [[ddu-esp-30-09]] — Aclara que, para no contabilizar superficies abiertas con cubierta en volado (art. 5.1.11 OGUC), deben estar abiertas por dos o más lados convergentes sin muros ni pilares de apoyo, admitiendo solo arriostramientos menores; si no, se computan como superficie edificada.
 
 ### Mencionado en
 - [[tema-altura-edificacion]] — Entrada para la altura máxima: cómo se expresa y mide (metros, 3,50 m por piso), mansardas, elementos sobre la azotea, aumentos por conjunto armónico, límites por material y altura sin plan regulador. GENERADO.

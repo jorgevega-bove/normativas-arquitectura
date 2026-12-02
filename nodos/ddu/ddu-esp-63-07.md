@@ -12,8 +12,8 @@ vigencia: vigente
 url_fuente: https://www.minvu.gob.cl/wp-content/uploads/2019/06/DDU-ESP-063-07.pdf
 paginas: 2
 transcripcion: {metodo: 'imagen, una pasada Opus + cotejo automático de cifras con OCR', fecha: '2026-11-30', revisada: false}
-resumen: ''
-palabras_clave: []
+resumen: "Precisa que la capacidad de alumnos de un local escolar la fijan las superficies y volúmenes mínimos del art. 4.5.6 OGUC; si se opta por más superficie por alumno, se declara la cantidad real en planos y queda consignada en la recepción definitiva."
+palabras_clave: ["art. 4.5.6 OGUC", "locales escolares", "capacidad de alumnos", "superficie por alumno", "sala de clases", "recepción definitiva", "art. 4.5.4 OGUC", "EISTU"]
 relaciones:
   interpreta: [oguc-4.5.6]
   cita: [lguc-4, oguc-4.5.4]
@@ -99,5 +99,5 @@ DISTRIBUCIÓN.
 ## Referenciado por
 
 ### Citado por
-- [[ddu-esp-13-08]] — Circular DDU-Específica N° 13/2008
+- [[ddu-esp-13-08]] — Aclara que la carga de ocupación (art. 4.2.4 OGUC, 1,5 m2/persona) rige en general, pero los locales escolares se rigen por la tabla del art. 4.5.6 (capacidad de alumnos), norma especial; exige el EISTU aprobado al ingresar el permiso.
 <!-- generado:fin -->

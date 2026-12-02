@@ -26,8 +26,8 @@ La distancia máxima desde la primera grada de la escalera hasta dicho espacio e
 ## Referenciado por
 
 ### Interpretado por
-- [[ddu-329]] — Circular DDU 329
-- [[ddu-336]] — Circular DDU 336
+- [[ddu-329]] — Aclara que el vestíbulo del art. 4.3.7 OGUC forma parte de la zona vertical de seguridad hasta el piso de salida (art. 4.2.12) y que las cañerías de red seca y húmeda pueden pasar por ella según el art. 4.3.9 OGUC y el art. 53 del RIDAA (D.S. 50/2002).
+- [[ddu-336]] — Precisa que en la evacuación el vestíbulo del art. 4.2.12 OGUC aplica a escaleras interiores, y que un pasillo en fondo de saco solo es pasillo protegido (largo máx. 30 m) si cumple a la vez todas las condiciones del art. 4.3.27; complementa DDU ESP. 02/2011 y 51/2009.
 
 ### Mencionado en
 - [[oguc-titulo-4-cap-2]] — Condiciones generales de seguridad: carga de ocupación, alturas mínimas, barandas, vías de evacuación, escaleras, pasillos, rampas, puertas de escape y señalización (arts. 4.2.1 a 4.2.29).

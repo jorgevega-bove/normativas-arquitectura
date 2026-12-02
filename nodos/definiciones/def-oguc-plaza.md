@@ -25,5 +25,5 @@ relaciones:
 ## Referenciado por
 
 ### Citado por
-- [[ddu-383]] — Circular DDU 383
+- [[ddu-383]] — Precisa que una plaza que cuente con especies vegetales y elementos complementarios puede ser considerada área verde, por lo que en ella pueden autorizarse construcciones conforme al art. 2.1.30 OGUC (complementarias o de equipamiento, hasta 5% del área).
 <!-- generado:fin -->

@@ -29,7 +29,7 @@ Para efectos de las responsabilidades a las que alude el artículo 18 de la Ley 
 ## Referenciado por
 
 ### Interpretado por
-- [[ddu-542]] — Circular DDU 542
+- [[ddu-542]] — Instruye sobre el D.S. 10/2025, que regula en la OGUC las técnicas habilitantes alternativas al permiso, en especial las declaraciones juradas de inicio y término de obras (arts. 1.6.2, 1.6.3, 1.6.11, 5.1.3); rige desde el 25.04.2026. Deja sin efecto la DDU 515.
 
 ### Es fundamento de
 - [[actor-dom]] — Unidad municipal que emite certificados de informaciones previas, aprueba anteproyectos, otorga permisos, recibe obras, archiva declaraciones juradas y fiscaliza. GENERADO, no es texto oficial.

@@ -25,9 +25,9 @@ relaciones:
 ## Referenciado por
 
 ### Citado por
-- [[ddu-284]] — Circular DDU 284
-- [[ddu-466]] — Circular DDU 466
-- [[ddu-521]] — Circular DDU 521
+- [[ddu-284]] — Reitera que la revisión de la DOM debe centrarse en las normas urbanísticas sin observaciones dilatorias, y que se respeten los plazos del art. 118 LGUC y los de reclamación ante la SEREMI (art. 1.4.12 OGUC). Complementa la DDU 278; luego modificada por la DDU 525.
+- [[ddu-466]] — Informa la Ley 21.450 sobre integración social en la planificación urbana, gestión de suelo y Plan de Emergencia Habitacional, que modifica la LGUC (nuevas exigencias e incentivos en planes, planes maestros de regeneración) y las leyes orgánicas del MINVU. Modificada por DDU 480.
+- [[ddu-521]] — Informa la Ley 21.725, que amplía los plazos del procedimiento simplificado de regularización de viviendas de autoconstrucción (Ley 20.898), reemplaza formularios e imparte instrucciones. Deja sin efecto la DDU 467.
 - [[lguc-118]] — La DOM tiene 25 días hábiles para pronunciarse sobre permisos de construcción (15 con revisor independiente; 50 o 30 si carga de ocupación sobre 1.000; 15 obras menores); vencido, rige silencio negativo.
 - [[lguc-118-bis]] — Regula el reclamo ante la SEREMI contra resoluciones de la DOM: plazo de 30 días, contenido del escrito, admisibilidad y plazo de 40 días hábiles para resolver; permite también reposición ante la DOM.
 - [[lguc-118-ter]] — Las resoluciones de la SEREMI sobre reclamos se impugnan ante la Corte de Apelaciones dentro de 15 días hábiles; contra la sentencia proceden casación en la forma y el fondo en 10 días.
@@ -35,10 +35,10 @@ relaciones:
 - [[oguc-1.4.12]] — Si en una reclamación la SEREMI estima ilegal o arbitrario el acto u omisión del DOM, debe solicitar sumario a la Contraloría General de la República.
 
 ### Interpretado por
-- [[ddu-511]] — Circular DDU 511
-- [[ddu-513]] — Circular DDU 513
-- [[ddu-525]] — Circular DDU 525
-- [[ddu-esp-28-08]] — Circular DDU-Específica N° 28/2008
+- [[ddu-511]] — Informa la publicación de la Ley 21.718 sobre agilización de permisos de construcción y sus fechas de vigencia por grupos (14.01.2025, 30.05.2025 y sujetas a OGUC); incorpora el frente predial mínimo. Deja sin efecto la DDU 487.
+- [[ddu-513]] — Informa e instruye sobre las modificaciones de la Ley 21.718 a la LGUC (arts. 11, 12, 116, 116 bis, 143, 144, 145 bis, entre otros) y a la Ley 21.450 que rigen desde el 14.01.2025, sobre permisos, plazos y recepciones.
+- [[ddu-525]] — Informa e instruye sobre las normas de la ley 21.718 (agilización de permisos) vigentes desde el 30.05.2025: publicidad mensual de permisos (art. 116 bis C), plazos de otorgamiento y reclamaciones (arts. 118 y 118 bis LGUC); incluye rectificaciones posteriores.
+- [[ddu-esp-28-08]] — Aclara que el interesado puede pedir a la SEREMI pronunciamiento sobre un acta de observaciones del DOM (art. 1.4.9 OGUC) en ejercicio de la supervigilancia del art. 4 LGUC, aunque no proceda el reclamo del art. 12 por no ser acto terminal.
 
 ### Es fundamento de
 - [[form-18]] — Modelo para que el propietario, vencido el plazo de la DOM sin respuesta, declare su voluntad de tener la solicitud por rechazada y así poder reclamar ante la SEREMI. GENERADO, no es texto oficial.

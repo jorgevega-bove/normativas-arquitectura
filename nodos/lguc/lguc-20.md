@@ -29,14 +29,14 @@ Las acciones relativas a las infracciones a que se refiere este artículo, presc
 ## Referenciado por
 
 ### Citado por
-- [[ddu-181]] — Circular DDU 181
-- [[ddu-182]] — Circular DDU 182
-- [[ddu-278]] — Circular DDU 278
-- [[ddu-417]] — Circular DDU 417
-- [[ddu-455]] — Circular DDU 455
-- [[ddu-474]] — Circular DDU 474
-- [[ddu-542]] — Circular DDU 542
-- [[ddu-esp-19-07]] — Circular DDU-Específica N° 19/2007
+- [[ddu-181]] — Señala las disposiciones aplicables a socalzados, entibaciones y tensores subterráneos: autorización de la DOM para obras preliminares (art. 5.1.3 OGUC) y obligaciones del constructor (arts. 5.8.3 y 5.8.11), con reclamos conforme al art. 5.1.22.
+- [[ddu-182]] — Instruye sobre construcciones sin permiso (art. 116 LGUC y vigencia del art. 133): se regularizan con las normas vigentes a la solicitud y el art. 20 LGUC, sin omitir documentos; el punto 3 (derogación de recargos) fue dejado sin efecto por la DDU 295.
+- [[ddu-278]] — Instruye sobre la Ley 20.703: el DOM revisa solo normas urbanísticas (art. 116 LGUC), observa en un solo acto (art. 1.4.9 OGUC) y aplica lo mismo en la recepción (art. 144); denuncia a la SEREMI al revisor independiente que incumpla. Deja sin efecto la DDU 233.
+- [[ddu-417]] — Instruye sobre el art. 55 LGUC en el área rural: regla general de prohibición de construir y subdividir con excepciones, autorizaciones de la Seremi MINVU y del Ministerio de Agricultura que no originen nuevos núcleos urbanos, y equipamiento de salud, educación, seguridad y culto bajo 1.000 personas (art. 116 LGUC).
+- [[ddu-455]] — Recopila y complementa las instrucciones sobre el art. 55 LGUC y el DL 3.516: división de predios rústicos, subdivisiones y permisos de edificación en el área rural, y concepto de nuevo núcleo urbano. Modifica las DDU 267, 219 y 218 y deja sin efecto la DDU 216.
+- [[ddu-474]] — Informa el DS 13/2021, que modifica la OGUC sobre obras exceptuadas de permiso (arts. 1.1.2, 1.3.2, 1.4.1, 2.1.24 y 5.1.2): nuevas definiciones (alteración, obra menor, reparación) y exigencias de autorización previa aun en obras exentas.
+- [[ddu-542]] — Instruye sobre el D.S. 10/2025, que regula en la OGUC las técnicas habilitantes alternativas al permiso, en especial las declaraciones juradas de inicio y término de obras (arts. 1.6.2, 1.6.3, 1.6.11, 5.1.3); rige desde el 25.04.2026. Deja sin efecto la DDU 515.
+- [[ddu-esp-19-07]] — Indica que el DOM puede ordenar la paralización total o parcial de una obra ejecutada en disconformidad con el permiso, mediante resolución fundada (art. 146 LGUC, art. 5.1.21 OGUC), sin perjuicio de recibir parcialmente la parte conforme que pueda habilitarse independientemente.
 - [[lguc-142]] — La DOM fiscaliza las obras de edificación y urbanización y el destino de los edificios, con libre acceso de funcionarios y revisores independientes; Bomberos inspeccionan seguridad contra incendio en obra y tras la recepción e informan al DOM.
 - [[lguc-145]] — Prohíbe habitar u ocupar una obra antes de su recepción definitiva o archivo de la declaración jurada de término; el cambio de destino de viviendas requiere autorización; la infracción puede acarrear desalojo.
 - [[lguc-147]] — El incumplimiento de lo resuelto por el DOM se sanciona según arts. 20 y 21; el juez fija un último plazo para regularizar y luego ordena la clausura de la obra, alzable solo para subsanar las observaciones.
@@ -44,8 +44,8 @@ Las acciones relativas a las infracciones a que se refiere este artículo, presc
 - [[oguc-5.9.5]] — Instalación, mantención mensual y certificación (cada 1 o 2 años según destino) de ascensores, montacargas y escaleras mecánicas: normas NCh, registro Ley 20.296, plano general con número único, documentos de recepción y carpeta de ascensores.
 
 ### Interpretado por
-- [[ddu-511]] — Circular DDU 511
-- [[ddu-513]] — Circular DDU 513
+- [[ddu-511]] — Informa la publicación de la Ley 21.718 sobre agilización de permisos de construcción y sus fechas de vigencia por grupos (14.01.2025, 30.05.2025 y sujetas a OGUC); incorpora el frente predial mínimo. Deja sin efecto la DDU 487.
+- [[ddu-513]] — Informa e instruye sobre las modificaciones de la Ley 21.718 a la LGUC (arts. 11, 12, 116, 116 bis, 143, 144, 145 bis, entre otros) y a la Ley 21.450 que rigen desde el 14.01.2025, sobre permisos, plazos y recepciones.
 
 ### Es fundamento de
 - [[tramite-declaracion-jurada-inicio-obras]] — Procedimiento obligatorio, en vez del permiso, para las obras que la OGUC enumera (alteraciones, reparaciones, reconstrucciones y demoliciones fuera de áreas patrimoniales, ampliaciones de vivienda social, ciertas obras nuevas y obras menores, piscinas a ≤1,5 m del deslinde, edificaciones complementarias al área verde, edificación, ampliación, reconstrucción y reposición de viviendas en zonas de catástrofe): formulario, antecedentes, 0,75 % de derechos, archivo sin revisión previa y vigencia de 3 años. GENERADO, no es texto oficial.

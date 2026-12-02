@@ -29,10 +29,10 @@ No corresponderá a las Direcciones de Obras Municipales, ni al Revisor Independ
 ## Referenciado por
 
 ### Citado por
-- [[ddu-311]] — Circular DDU 311
-- [[ddu-369]] — Circular DDU 369
-- [[ddu-456]] — Circular DDU 456
-- [[ddu-465]] — Circular DDU 465
+- [[ddu-311]] — Aclara el art. 2.6.13 n.1 OGUC: el plano horizontal para proyectar la sombra es el del nivel medio de suelo natural, salvo que el plan regulador admita edificación aislada sobre la continua, caso en que es la altura máxima de la continua.
+- [[ddu-369]] — Precisa que las áreas adyacentes con uso espacio público que no se contabilizan en el cálculo de sombras (art. 2.6.12 OGUC) incluyen todo espacio público de las inmediaciones, no solo el que enfrenta directamente al predio; complementa DDU 168, 270 y ESP. 08/09.
+- [[ddu-456]] — Aplica los incisos vigésimo a vigésimo tercero del art. 2.6.3 OGUC: elementos sobre la azotea (salas de máquinas, terrazas, pérgolas) y pisos mecánicos pueden sobrepasar la altura máxima si cumplen rasantes y límites. Modifica DDU 322 y 168; deja sin efecto DDU 339.
+- [[ddu-465]] — Deja sin efecto las DDU específicas 08/2007 (anteproyecto en predios por fusionar, art. 3.1.3 OGUC) y 05/2009 (distanciamiento con retranqueos, art. 2.6.12 OGUC), porque las modificaciones posteriores de la OGUC incorporaron esos criterios.
 - [[oguc-2.6.3]] — Edificación aislada: distanciamientos a deslindes (3 a 4 m con vano; 1,4 a 4 m sin vano) y rasantes de 80°, 70° o 60° según región; reglas para subterráneos (70% de ocupación), antenas, azoteas, piso mecánico y equipos sobre la altura.
 - [[oguc-2.6.10]] — En conjuntos armónicos, subir el coeficiente de constructibilidad no permite exceder las alturas incrementadas (art. 2.6.9), ni el aumento de altura excede el coeficiente; ambos siguen sujetos a rasantes y distanciamientos.
 - [[oguc-2.6.12]] — Cálculo de sombra: no se cuenta la proyectada sobre espacio público ni se pueden superar las sombras parciales (oriente, poniente, sur) ni la altura del volumen teórico; desde 10,5 m exige distanciamiento de 1/6, 1/5 o 1/4 de la altura.
@@ -43,11 +43,11 @@ No corresponderá a las Direcciones de Obras Municipales, ni al Revisor Independ
 ### Interpretado por
 - [[ddu-168]] — Instruye aplicar los arts. 2.6.11 a 2.6.14 OGUC: la edificación aislada puede sobrepasar rasantes si su sombra y altura no superan las del volumen teórico, con distanciamientos desde 10,50 m. Modificada por DDU 456.
 - [[ddu-270]] — Instruye sobre el distanciamiento a predios vecinos (1/6, 1/5 o 1/4 de la altura, desde 10,50 m) que el art. 2.6.12 OGUC exige a edificaciones aisladas acogidas al art. 2.6.11, incluso sobre edificación continua.
-- [[ddu-354]] — Circular DDU 354
-- [[ddu-498]] — Circular DDU 498
-- [[ddu-esp-16-08]] — Circular DDU-Específica N° 16/2008
-- [[ddu-esp-71-07]] — Circular DDU-Específica N° 71/2007
-- [[ddu-esp-80-07]] — Circular DDU-Específica N° 80/2007
+- [[ddu-354]] — Define que el volumen teórico y el volumen del edificio para comparar sombras (art. 2.6.11 y ss. OGUC) excluyen adosamientos y elementos exteriores del inciso 20 del art. 2.6.3; complementa la DDU 168 y deja sin efecto la DDU ESP. 08/2009.
+- [[ddu-498]] — Corrige el punto 4 de la DDU-Específica 16/2008 sobre altura del volumen teórico en predio irregular sin límite de altura (art. 2.6.11 OGUC y ss.) y deja sin efecto la DDU-Específica 58/2007, ya recogida en la DDU 456.
+- [[ddu-esp-16-08]] — Precisa que en predios irregulares sin límite de altura que se acogen a rasantes (art. 2.6.11 y ss. OGUC), la altura máxima resulta del volumen teórico y la sombra del proyecto no puede exceder la de este (art. 2.6.12). Numeral 4 reemplazado por DDU 498.
+- [[ddu-esp-71-07]] — Concluye que, para el volumen teórico del art. 2.6.11 OGUC, solo se aplican rasantes, distanciamientos, antejardines y alturas; los retranqueos del PRC dictados para evitar planos inclinados, sin ser morfología (art. 2.7.9), no se consideran.
+- [[ddu-esp-80-07]] — Indica que el inc. 3° del art. 2.6.11 OGUC quedó tácitamente derogado por la Ley 20.016 (art. 116 LGUC): la DOM debe verificar las rasantes. Además, derechos mal calculados sin la tabla de costos unitarios exigen reclasificar la obra (art. 127 LGUC).
 
 ### Es fundamento de
 - [[doc-plano-comparativo-sombras]] — Plano exigido solo si el proyecto se acoge al art. 2.6.11 OGUC (alternativa a rasantes por sombras). GENERADO, no es texto oficial.

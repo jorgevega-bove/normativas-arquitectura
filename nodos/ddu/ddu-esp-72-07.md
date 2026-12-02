@@ -12,8 +12,8 @@ vigencia: vigente
 url_fuente: https://www.minvu.gob.cl/wp-content/uploads/2019/06/DDU-ESP-072-07.pdf
 paginas: 3
 transcripcion: {metodo: 'imagen, una pasada Opus + cotejo automático de cifras con OCR', fecha: '2026-11-30', revisada: false}
-resumen: ''
-palabras_clave: []
+resumen: "Aclara que el art. 5.2.6 N°7 OGUC exige certificados de ensayes de hormigón en la recepción definitiva de toda obra que use hormigón (NCh 170), realizados por laboratorios inscritos en el MINVU; los profesionales determinan los ensayes necesarios."
+palabras_clave: ["art. 5.2.6 OGUC", "ensayo de hormigón", "NCh 170", "recepción definitiva", "laboratorio de control de calidad", "art. 5.5.1 OGUC", "certificado de ensayes", "art. 106 LGUC"]
 relaciones:
   interpreta: [oguc-5.2.6]
   cita: [lguc-4, lguc-105, lguc-106, oguc-5.5.1]

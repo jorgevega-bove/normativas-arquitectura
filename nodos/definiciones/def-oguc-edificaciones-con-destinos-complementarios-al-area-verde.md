@@ -26,11 +26,11 @@ relaciones:
 ## Referenciado por
 
 ### Citado por
-- [[ddu-423]] — Circular DDU 423
-- [[ddu-512]] — Circular DDU 512
+- [[ddu-423]] — Aclara el art. 2.1.31 OGUC (uso Área Verde): solo admite edificios de uso público o con destinos complementarios, con ocupación máxima del 20% del predio (incluyendo vialidad interna y estacionamientos) y áreas verdes equivalentes a 4 veces la superficie usada para la recepción definitiva.
+- [[ddu-512]] — El 5% de ocupación en áreas verdes y parques (art. 2.1.30 OGUC) se calcula sobre la superficie de cada parque, no del total del IPT; incluye edificaciones en primer piso, vías internas y estacionamientos sobre el terreno, no los subterráneos.
 
 ### Interpretado por
-- [[ddu-419]] — Circular DDU 419
+- [[ddu-419]] — Aclara que las edificaciones con destinos complementarios al área verde (pérgolas, miradores, juegos, quioscos; art. 1.1.2 OGUC) no generan superficie edificada y, si cumplen el art. 5.1.2 OGUC, quedan exentas de permiso del DOM, en áreas de los arts. 2.1.30 y 2.1.31.
 
 ### Mencionado en
 - [[tema-cierros-obras-exteriores]] — Cierros, piscinas, pérgolas, quinchos, elementos en azotea, cuerpos salientes, ochavos, antenas y publicidad: si requieren permiso y qué normas cumplen. GENERADO, no es texto oficial.

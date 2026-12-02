@@ -12,8 +12,8 @@ vigencia: vigente
 url_fuente: https://www.minvu.gob.cl/wp-content/uploads/2019/06/DDU-ESP-096-07.pdf
 paginas: 3
 transcripcion: {metodo: 'imagen, una pasada Opus + cotejo automático de cifras con OCR', fecha: '2026-11-30', revisada: false}
-resumen: ''
-palabras_clave: []
+resumen: "Deja sin efecto la DDU-Esp. 64/2007: un \"pasillo\" de interconexión no equivale a \"pasarela\" del art. 2.6.3 inc. 14 OGUC, que exige elevación; esa excepción solo aplica a edificaciones aisladas. Para otros casos rigen el Código Civil y el Título 4."
+palabras_clave: ["interconexión de edificaciones", "art. 2.6.3 OGUC", "pasarela", "distanciamientos", "edificaciones contiguas", "servidumbre", "puentes y rampas", "deja sin efecto DDU 64"]
 relaciones:
   interpreta: [oguc-2.6.3]
   cita: [lguc-4, ddu-163, ddu-esp-64-07]

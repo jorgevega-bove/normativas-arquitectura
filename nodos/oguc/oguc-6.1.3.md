@@ -23,7 +23,7 @@ relaciones:
 ## Referenciado por
 
 ### Citado por
-- [[ddu-509]] — Circular DDU 509
+- [[ddu-509]] — Instruye la aplicación de la Ley 20.234 de saneamiento y regularización de loteos, con las modificaciones de las leyes 21.477 y 21.585: ámbito, requisitos, procedimiento ante DOM, recepciones y plazos. Deja sin efecto la DDU 314.
 
 ### Mencionado en
 - [[oguc-titulo-6-cap-1]] — Disposiciones generales y definiciones del reglamento de viviendas económicas (arts. 6.1.1 a 6.1.12).

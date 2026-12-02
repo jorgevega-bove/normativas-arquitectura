@@ -33,21 +33,21 @@ Las Direcciones de Obras Municipales podrán disponer que, al momento de ingresa
 ## Referenciado por
 
 ### Citado por
-- [[ddu-547]] — Circular DDU 547
-- [[ddu-esp-73-07]] — Circular DDU-Específica N° 73/2007
+- [[ddu-547]] — Instruye sobre el D.S. 5/2025, que modifica la OGUC en urbanizaciones voluntarias, y sistematiza el régimen de urbanización (arts. 2.2.4 y ss., LGUC arts. 65, 70, 134-136). Deja sin efecto las DDU 224, 294, 371, 476 y otras, y modifica varias.
+- [[ddu-esp-73-07]] — Reitera que la vigencia del anteproyecto (180 días o un año, art. 1.4.11 OGUC) corre desde su aprobación y que los plazos de revisión de la DOM (15 o 30 días, art. 1.4.10) y de subsanación de observaciones (60 días, art. 1.4.9) se cuentan desde el ingreso del expediente.
 - [[lguc-20]] — Infracciones a la ley, OGUC e IPT se multan entre 0,5% y 20% del presupuesto de obra (o 1 a 100 UTM sin presupuesto), sin perjuicio de paralización o demolición. Denuncia ante Juzgado de Policía Local; prescribe a la recepción de la obra.
 
 ### Interpretado por
-- [[ddu-166]] — Circular DDU 166
-- [[ddu-169]] — Circular DDU 169
-- [[ddu-184]] — Circular DDU 184
-- [[ddu-299]] — Circular DDU 299
-- [[ddu-367]] — Circular DDU 367
-- [[ddu-389]] — Circular DDU 389
-- [[ddu-esp-04-08]] — Circular DDU-Específica N° 04/2008
-- [[ddu-esp-08-15]] — Circular DDU-Específica N° 08/2015
-- [[ddu-esp-24-07]] — Circular DDU-Específica N° 24/2007
-- [[ddu-esp-27-07]] — Circular DDU-Específica N° 27/2007
+- [[ddu-166]] — Instruye que la vigencia del anteproyecto (art. 1.4.11 OGUC y art. 116 LGUC) se cuenta desde la aprobación otorgada por el Director de Obras Municipales, la cual no puede darse antes del pago de los derechos.
+- [[ddu-169]] — Complementa la DDU 166: la consignación de hasta 10% del derecho municipal (art. 126 LGUC, art. 5.1.14 OGUC) es un anticipo y no un derecho aparte; la vigencia del anteproyecto o permiso corre desde la resolución o permiso de la DOM, no desde el ingreso.
+- [[ddu-184]] — Instruye que las DOM no pueden modificar la tabla de costos unitarios del MINVU ni exigir el cuestionario de atributos al interesado (arts. 126 y 127 LGUC, 1.4.2 y 5.1.16 OGUC); deben verificar la clasificación antes de la recepción definitiva (dictamen 19885/2007).
+- [[ddu-299]] — Aclara que el art. 5.1.16 OGUC (plazo para entregar el permiso tras pagar derechos) no aplica por extensión a subdivisiones, loteos y divisiones afectas, pero otras normas (art. 116 LGUC, art. 1.4.1 OGUC, Ley 19.880) obligan al DOM a otorgarlos oportunamente.
+- [[ddu-367]] — Instruye que los derechos municipales por permiso de edificación (arts. 126 y 127 LGUC) se calculan con la tabla de costos unitarios por m2 vigente a la fecha de ingreso de la solicitud, no a la de otorgamiento del permiso.
+- [[ddu-389]] — Instruye que los derechos municipales de subdivisión y loteo (art. 126 LGUC) se calculan sobre el avalúo fiscal vigente al momento de solicitar el permiso, igual que los derechos de edificación se calculan con la tabla de costos vigente a la fecha de solicitud.
+- [[ddu-esp-04-08]] — Aclara que la consignación al ingreso de un anteproyecto o permiso (art. 126 inciso final LGUC) es un anticipo del derecho municipal, no superior al 10% del valor del derecho (art. 130), que se descuenta al pagar el permiso.
+- [[ddu-esp-08-15]] — Instruye que el monto a consignar al ingreso de anteproyecto o permiso (máx. 10% del derecho, art. 126 LGUC) lo fija el DOM sobre el derecho calculado con la rebaja por unidades repetidas (art. 131). Complementa la DDU-Esp. 04/2008 y deja sin efecto la 07/2015.
+- [[ddu-esp-24-07]] — Fija criterios para cobrar derechos municipales en modificaciones de proyecto (art. 130 N°6 LGUC): se considera la superficie afectada estructuralmente, 100% si afecta todo el proyecto; obras sin superficie computable o alteraciones se cobran sobre presupuesto (art. 127 LGUC).
+- [[ddu-esp-27-07]] — Aclara que el monto consignado al ingresar un anteproyecto o permiso (hasta 10%, arts. 126 y 130 LGUC; art. 5.1.14 OGUC) es adelanto del derecho y se devuelve si no hay permiso; puede traspasarse a otro proyecto en el mismo predio.
 
 ### Es fundamento de
 - [[doc-presupuesto-obras]] — Presupuesto de las obras que se exige en obras menores, alteraciones, reparaciones, demoliciones, modificaciones con obras complementarias, obras auxiliares y declaraciones juradas; base del cálculo de derechos municipales. GENERADO, no es texto oficial.

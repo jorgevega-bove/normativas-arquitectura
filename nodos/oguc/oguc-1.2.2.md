@@ -30,12 +30,12 @@ No corresponderá al Director de Obras Municipales ni al Revisor Independiente n
 ## Referenciado por
 
 ### Citado por
-- [[ddu-171]] — Circular DDU 171
-- [[ddu-271]] — Circular DDU 271
-- [[ddu-355]] — Circular DDU 355
-- [[ddu-365]] — Circular DDU 365
-- [[ddu-385]] — Circular DDU 385
-- [[ddu-465]] — Circular DDU 465
+- [[ddu-171]] — Precisa el art. 2.7.10 OGUC (D.S. 193) sobre instalación de publicidad: en el espacio público no se permiten soportes de carteles salvo que el plan regulador lo autorice, y en propiedad privada rigen las normas urbanísticas y los instrumentos de planificación.
+- [[ddu-271]] — Instruye sobre el art. 67 LGUC modificado por la Ley 20.703: las DOM pueden autorizar modificación y rectificación de deslindes si se ajustan al plan regulador y no afectan derechos de terceros, con antecedentes sugeridos. Deja sin efecto la DDU 18 y partes de dos circulares específicas.
+- [[ddu-355]] — Precisa que el plano de levantamiento topográfico (art. 1.4.8 OGUC) solo sirve para aplicar normas urbanísticas sobre superficie, deslindes, pendientes y niveles del predio, y no para modificar o rectificar deslindes; no confiere beneficios de conjunto armónico.
+- [[ddu-365]] — Aclara que un permiso no puede abarcar dos o más predios, salvo conjunto armónico (arts. 2.6.15 y 2.6.16 OGUC), que puede emplazarse en predios colindantes con un solo permiso y exceptuarse de rasantes y distanciamientos entre ellos; deja sin efecto la DDU ESP. 15/2007.
+- [[ddu-385]] — Establece que el DOM no puede condicionar la emisión del certificado de informaciones previas (art. 1.4.4 OGUC) a una modificación de deslindes; ante discrepancias con levantamientos topográficos o fichas catastrales prevalece la inscripción de dominio.
+- [[ddu-465]] — Deja sin efecto las DDU específicas 08/2007 (anteproyecto en predios por fusionar, art. 3.1.3 OGUC) y 05/2009 (distanciamiento con retranqueos, art. 2.6.12 OGUC), porque las modificaciones posteriores de la OGUC incorporaron esos criterios.
 - [[oguc-1.4.8]] — Las normas urbanísticas sobre superficie, deslindes, pendientes y niveles se aplican con el plano topográfico firmado, si se acompaña. Las fracciones desde 0,5 en coeficientes y parámetros se aproximan al entero superior.
 - [[oguc-1.6.2]] — Define la declaración jurada suscrita por propietario, arquitecto y profesionales (tipos: inicio y término de obras, obras auxiliares), los documentos que la acompañan y su aplicación fuera del límite urbano (art. 55 LGUC).
 - [[oguc-3.1.4]] — Antecedentes para aprobar anteproyectos de loteo ante la DOM: solicitud con declaración jurada, avalúo, CIP, planos (1:1.000; lotes, vías, cesiones, accesibilidad), cuadro de superficies y autorización municipal de cesiones voluntarias.
@@ -43,7 +43,7 @@ No corresponderá al Director de Obras Municipales ni al Revisor Independiente n
 - [[oguc-5.1.8]] — Anteproyectos y proyectos se firman según el art. 1.2.2; cada profesional responde por lo que suscribe. El constructor debe mantener el Libro de Obras y el control de calidad y presentarlos en la recepción.
 
 ### Interpretado por
-- [[ddu-esp-88-07]] — Circular DDU-Específica N° 88/2007
+- [[ddu-esp-88-07]] — Aclara que, con un anteproyecto sobre predios por fusionar (art. 3.1.3 OGUC), la DOM puede exigir perfeccionar la fusión antes del permiso, que debe acreditarse la calidad de propietario (art. 1.2.2) y que solo pueden pedirse la solicitud y el plano.
 
 ### Es fundamento de
 - [[actor-arquitecto-proyectista]] — Arquitecto autor del proyecto: firma la solicitud y los planos, responde por superficies y niveles declarados, y en una sola vivienda puede informar bajo declaración jurada o actuar como revisor. GENERADO, no es texto oficial.

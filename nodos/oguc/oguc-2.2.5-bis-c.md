@@ -29,10 +29,10 @@ Para efectos de lo dispuesto en este y los siguientes artículos se entenderá q
 ## Referenciado por
 
 ### Citado por
-- [[ddu-449]] — Circular DDU 449
+- [[ddu-449]] — Informa que el DS 16/2020 modificó el DS 14/2017 por la Ley 21.284, difiriendo la exigibilidad de la Ley de Aportes (18.11.2020 aportes; 18.11.2021 mitigaciones); entre ambas fechas solo cabe aportes en dinero (art. 70 LGUC). Modificada por DDU 547.
 
 ### Interpretado por
-- [[ddu-447]] — Circular DDU 447
+- [[ddu-447]] — Instruye a las DOM sobre las nuevas exigencias de la Ley 20.958 de Aportes al Espacio Público (mitigaciones directas y aportes, art. 70 y arts. 168 ss. LGUC, art. 2.2.5 bis OGUC). Modifica varias circulares y deja sin efecto la DDU 439 y DDU específicas 62/07 y 32/09.
 
 ### Es fundamento de
 - [[form-1-1.1]] — Formulario con que propietario y arquitecto piden a la DOM el permiso de obra menor para ampliar hasta 100 m² (art. 5.1.4 N° 1 letra A); trae superficies, normas urbanísticas, cesión o aporte, lista de antecedentes y cálculo de derechos (1,5 %). GENERADO, no es texto oficial.

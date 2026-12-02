@@ -30,13 +30,13 @@ En el evento que el interesado no subsane o aclare las observaciones en un plazo
 ## Referenciado por
 
 ### Citado por
-- [[ddu-165]] — Circular DDU 165
-- [[ddu-297]] — Circular DDU 297
-- [[ddu-461]] — Circular DDU 461
-- [[ddu-466]] — Circular DDU 466
-- [[ddu-506]] — Circular DDU 506
-- [[ddu-525]] — Circular DDU 525
-- [[ddu-esp-88-07]] — Circular DDU-Específica N° 88/2007
+- [[ddu-165]] — Distribuye los formularios únicos nacionales para trámites ante las DOM (art. 1.4.3 OGUC), organizados en cinco grupos temáticos, que fijan los únicos antecedentes exigibles e incorporan las leyes 20.016 y 20.071.
+- [[ddu-297]] — Instruye sobre proyectos en predios ubicados en dos comunas: cada DOM resuelve su parte con actuación coordinada, el art. 2.1.21 OGUC se interpreta restrictivamente (solo si hay IPT en ambas partes) y define cómo cumplir estacionamientos y numeración domiciliaria.
+- [[ddu-461]] — Informa el DS 12/2020 (V. y U.), que modifica OGUC y DS 30 MTT para fijar la transición del EISTU al nuevo SEIM (Ley 20.958): hasta el 17.11.2021 se pueden ingresar solicitudes de permiso con EISTU en trámite (art. 2.4.3 OGUC).
+- [[ddu-466]] — Informa la Ley 21.450 sobre integración social en la planificación urbana, gestión de suelo y Plan de Emergencia Habitacional, que modifica la LGUC (nuevas exigencias e incentivos en planes, planes maestros de regeneración) y las leyes orgánicas del MINVU. Modificada por DDU 480.
+- [[ddu-506]] — Instruye la aplicación del art. 124 LGUC sobre construcciones provisorias: autorización excepcional y discrecional de la DOM, por una sola vez, con plazo máximo, recepción y retiro de las obras; también en antejardines. Modifica la DDU 330.
+- [[ddu-525]] — Informa e instruye sobre las normas de la ley 21.718 (agilización de permisos) vigentes desde el 30.05.2025: publicidad mensual de permisos (art. 116 bis C), plazos de otorgamiento y reclamaciones (arts. 118 y 118 bis LGUC); incluye rectificaciones posteriores.
+- [[ddu-esp-88-07]] — Aclara que, con un anteproyecto sobre predios por fusionar (art. 3.1.3 OGUC), la DOM puede exigir perfeccionar la fusión antes del permiso, que debe acreditarse la calidad de propietario (art. 1.2.2) y que solo pueden pedirse la solicitud y el plano.
 - [[oguc-1.5.1]] — Proyectos de crecimiento urbano con impacto relevante en movilidad deben aprobar un IMIV. Se acompaña comprobante o certificado de exención al pedir permiso; el IMIV mayor se exige para el permiso, el básico o intermedio para la recepción.
 - [[oguc-2.1.19]] — Predios rústicos: subdivisión libre en lotes de 0,5 ha o más (DL 3.516, con certificado SAG); lotes menores y construcciones del art. 55 LGUC requieren informe Seremi Minvu y autorización Agricultura; vivienda hasta 1.000 UF (presupuesto +30%).
 - [[oguc-3.1.4]] — Antecedentes para aprobar anteproyectos de loteo ante la DOM: solicitud con declaración jurada, avalúo, CIP, planos (1:1.000; lotes, vías, cesiones, accesibilidad), cuadro de superficies y autorización municipal de cesiones voluntarias.
@@ -46,16 +46,16 @@ En el evento que el interesado no subsane o aclare las observaciones en un plazo
 - [[oguc-transitorio-2]] — Transitorio D.S. 12/2021: el EISTU como antecedente del permiso rige hasta que entre en vigencia el SEIM; regula la transición de solicitudes pendientes ante Seremitt y DOM hacia el IMIV.
 
 ### Interpretado por
-- [[ddu-169]] — Circular DDU 169
-- [[ddu-278]] — Circular DDU 278
-- [[ddu-284]] — Circular DDU 284
-- [[ddu-287]] — Circular DDU 287
-- [[ddu-429]] — Circular DDU 429
-- [[ddu-462]] — Circular DDU 462
-- [[ddu-esp-02-09]] — Circular DDU-Específica N° 02/2009
-- [[ddu-esp-28-08]] — Circular DDU-Específica N° 28/2008
-- [[ddu-esp-73-07]] — Circular DDU-Específica N° 73/2007
-- [[ddu-esp-98-07]] — Circular DDU-Específica N° 98/2007
+- [[ddu-169]] — Complementa la DDU 166: la consignación de hasta 10% del derecho municipal (art. 126 LGUC, art. 5.1.14 OGUC) es un anticipo y no un derecho aparte; la vigencia del anteproyecto o permiso corre desde la resolución o permiso de la DOM, no desde el ingreso.
+- [[ddu-278]] — Instruye sobre la Ley 20.703: el DOM revisa solo normas urbanísticas (art. 116 LGUC), observa en un solo acto (art. 1.4.9 OGUC) y aplica lo mismo en la recepción (art. 144); denuncia a la SEREMI al revisor independiente que incumpla. Deja sin efecto la DDU 233.
+- [[ddu-284]] — Reitera que la revisión de la DOM debe centrarse en las normas urbanísticas sin observaciones dilatorias, y que se respeten los plazos del art. 118 LGUC y los de reclamación ante la SEREMI (art. 1.4.12 OGUC). Complementa la DDU 278; luego modificada por la DDU 525.
+- [[ddu-287]] — Revisa circulares a la luz de las leyes 20.417, 20.703, 20.772 y 20.791: deja sin efecto numerosas DDU (22, 23, 84, 123, 127, 157, 164, 174, 179, 201, 202, 261, 263, 273 y varias específicas) y modifica otras (156, 207, 218, 278), con el motivo de cada caso.
+- [[ddu-429]] — Unifica criterios para las DOM durante el COVID-19: permite prorrogar plazos de las DOM por resolución fundada, suspende plazos de particulares (arts. 1.4.9, 1.4.11 y 1.4.17 OGUC) y pide tramitar procedimientos por medios electrónicos.
+- [[ddu-462]] — Por la mejora de la situación sanitaria, modifica las instrucciones COVID de las DDU 429, 436 y 445 sobre prórroga y suspensión de plazos y tramitación electrónica ante las DOM (arts. 1.4.9, 1.4.11 y 1.4.17 OGUC); prevalece esta circular.
+- [[ddu-esp-02-09]] — Aclara que el interesado dispone íntegramente de los 60 días del art. 1.4.9 OGUC para subsanar las observaciones de la DOM, la que no puede rechazar el anteproyecto o permiso antes de que venza ese plazo (art. 1.4.10).
+- [[ddu-esp-28-08]] — Aclara que el interesado puede pedir a la SEREMI pronunciamiento sobre un acta de observaciones del DOM (art. 1.4.9 OGUC) en ejercicio de la supervigilancia del art. 4 LGUC, aunque no proceda el reclamo del art. 12 por no ser acto terminal.
+- [[ddu-esp-73-07]] — Reitera que la vigencia del anteproyecto (180 días o un año, art. 1.4.11 OGUC) corre desde su aprobación y que los plazos de revisión de la DOM (15 o 30 días, art. 1.4.10) y de subsanación de observaciones (60 días, art. 1.4.9) se cuentan desde el ingreso del expediente.
+- [[ddu-esp-98-07]] — Aclara que la DOM solo puede rechazar el ingreso de una solicitud por falta de antecedentes (art. 1.4.2 OGUC); ingresada, debe revisar y emitir acta de observaciones (art. 1.4.9), y solo rechaza si no se subsanan en 60 días. Modificada por DDU 287.
 
 ### Es fundamento de
 - [[actor-dom]] — Unidad municipal que emite certificados de informaciones previas, aprueba anteproyectos, otorga permisos, recibe obras, archiva declaraciones juradas y fiscaliza. GENERADO, no es texto oficial.

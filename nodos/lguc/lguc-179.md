@@ -39,7 +39,7 @@ Los estudios, proyectos, obras y medidas que se materialicen de acuerdo a los tr
 ## Referenciado por
 
 ### Citado por
-- [[ddu-542]] — Circular DDU 542
+- [[ddu-542]] — Instruye sobre el D.S. 10/2025, que regula en la OGUC las técnicas habilitantes alternativas al permiso, en especial las declaraciones juradas de inicio y término de obras (arts. 1.6.2, 1.6.3, 1.6.11, 5.1.3); rige desde el 25.04.2026. Deja sin efecto la DDU 515.
 - [[def-oguc-aportes-al-espacio-publico]] — Monto equivalente al avalúo fiscal del terreno a ceder, pagado en dinero o en estudios, proyectos y obras, que reemplaza las cesiones del artículo 70 LGUC (artículo 179).
 - [[ley-20958-1]] — Modifica la LGUC: planos de detalle (art. 28 ter) y Título V (arts. 168-186) con mitigaciones viales (informe IMIV, plazo de 60 días), aportes al espacio público en dinero u obras, planes de inversión y aportes reembolsables.
 - [[ley-20958-3]] — Modifica la ley orgánica de Municipalidades: el municipio elabora y ejecuta el plan de inversiones en movilidad, recauda los aportes en cuenta especial, se pronuncia sobre informes viales y rinde cuenta de ellos.
@@ -57,12 +57,12 @@ Los estudios, proyectos, obras y medidas que se materialicen de acuerdo a los tr
 - [[oguc-5.2.6]] — La recepción definitiva solo se pide con la obra terminada y la urbanización recibida; se acompañan el expediente completo y certificados de agua, electricidad, gas, ascensores, informe de control de calidad y otros.
 
 ### Interpretado por
-- [[ddu-447]] — Circular DDU 447
-- [[ddu-448]] — Circular DDU 448
-- [[ddu-449]] — Circular DDU 449
-- [[ddu-511]] — Circular DDU 511
-- [[ddu-513]] — Circular DDU 513
-- [[ddu-551]] — Circular DDU 551
+- [[ddu-447]] — Instruye a las DOM sobre las nuevas exigencias de la Ley 20.958 de Aportes al Espacio Público (mitigaciones directas y aportes, art. 70 y arts. 168 ss. LGUC, art. 2.2.5 bis OGUC). Modifica varias circulares y deja sin efecto la DDU 439 y DDU específicas 62/07 y 32/09.
+- [[ddu-448]] — Marco legal y metodológico para elaborar los Planes de Inversiones en Infraestructura de Movilidad y Espacio Público (PIIMEP) comunales e intercomunales (arts. 176 a 178 LGUC, arts. 2.8.1 y 2.8.2 OGUC). Ajusta lo instruido en la DDU 439.
+- [[ddu-449]] — Informa que el DS 16/2020 modificó el DS 14/2017 por la Ley 21.284, difiriendo la exigibilidad de la Ley de Aportes (18.11.2020 aportes; 18.11.2021 mitigaciones); entre ambas fechas solo cabe aportes en dinero (art. 70 LGUC). Modificada por DDU 547.
+- [[ddu-511]] — Informa la publicación de la Ley 21.718 sobre agilización de permisos de construcción y sus fechas de vigencia por grupos (14.01.2025, 30.05.2025 y sujetas a OGUC); incorpora el frente predial mínimo. Deja sin efecto la DDU 487.
+- [[ddu-513]] — Informa e instruye sobre las modificaciones de la Ley 21.718 a la LGUC (arts. 11, 12, 116, 116 bis, 143, 144, 145 bis, entre otros) y a la Ley 21.450 que rigen desde el 14.01.2025, sobre permisos, plazos y recepciones.
+- [[ddu-551]] — Instruye que los SERVIU pueden otorgar a la municipalidad una carta de resguardo (art. 129 LGUC) que garantice los aportes al espacio público (arts. 175 y 179 LGUC; 2.2.5 Bis B y 5.2.6 OGUC) y reemplace el comprobante de pago para la recepción definitiva de proyectos habitacionales.
 
 ### Es fundamento de
 - [[doc-acreditacion-mitigaciones-aportes]] — Documentación que acredita (o garantiza con boleta o póliza) la ejecución de las mitigaciones del IMIV, las condiciones del Estudio de Impacto Urbano y el pago o ejecución de los aportes al espacio público o cesiones de la Ley 20.958; requisito de la recepción definitiva y de la DJ de término. GENERADO, no es texto oficial.

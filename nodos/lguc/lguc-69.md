@@ -23,11 +23,11 @@ relaciones:
 ## Referenciado por
 
 ### Citado por
-- [[ddu-466]] — Circular DDU 466
-- [[ddu-504]] — Circular DDU 504
-- [[ddu-536]] — Circular DDU 536
-- [[ddu-547]] — Circular DDU 547
-- [[ddu-esp-84-07]] — Circular DDU-Específica N° 84/2007
+- [[ddu-466]] — Informa la Ley 21.450 sobre integración social en la planificación urbana, gestión de suelo y Plan de Emergencia Habitacional, que modifica la LGUC (nuevas exigencias e incentivos en planes, planes maestros de regeneración) y las leyes orgánicas del MINVU. Modificada por DDU 480.
+- [[ddu-504]] — Instruye la recepción definitiva de edificaciones en loteos con construcción simultánea con urbanización garantizada (arts. 129, 136 y 144 LGUC): requiere solicitud de recepción y habilitación independiente. Deja sin efecto la DDU 132.
+- [[ddu-536]] — Imparte instrucciones para impedir los loteos irregulares o brujos, recordando las obligaciones del urbanizador (arts. 70, 134, 135 y 136 LGUC; art. 2.2.4 OGUC), la prohibición de enajenar sin urbanizar y el rol de notarios, conservadores y SEREMI (art. 15 ley 20.234).
+- [[ddu-547]] — Instruye sobre el D.S. 5/2025, que modifica la OGUC en urbanizaciones voluntarias, y sistematiza el régimen de urbanización (arts. 2.2.4 y ss., LGUC arts. 65, 70, 134-136). Deja sin efecto las DDU 224, 294, 371, 476 y otras, y modifica varias.
+- [[ddu-esp-84-07]] — Precisa la normativa del cambio de destino de viviendas (art. 145 LGUC, arts. 5.1.4 N°3, 4.2.2 y 2.1.26 OGUC): se aplican las normas del PRC, el equipamiento no puede acceder por pasaje y, si la actividad pasa del 50% de la superficie, se requiere cambio de destino.
 - [[ley-21442-59]] — Todo condominio cumple los arts. 66, 67, 69, 70, 134–136 LGUC; acceso a bien nacional de uso público (circulaciones comunes hasta 400 m), paso de vehículos de emergencia y cierros opacos limitados a un tercio del deslinde y 50 m por tramo.
 - [[lguc-88]] — El Plan Maestro de Regeneración (Seremi Minvu o municipio, con la comunidad) puede desafectar espacios públicos si se compraron todos los inmuebles y modificar normas sin imagen objetivo; requiere concejo, decreto alcaldicio y Diario Oficial.
 - [[oguc-2.2.9]] — Las vías y áreas verdes de loteos, divisiones afectas, copropiedad con utilidad pública y urbanizaciones voluntarias en predio pasan al Plan Regulador Comunal al recibirse las obras; regula el archivo de planos en la DOM y el Conservador.

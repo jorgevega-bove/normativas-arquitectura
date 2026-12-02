@@ -12,8 +12,8 @@ vigencia: vigente
 url_fuente: https://www.minvu.gob.cl/wp-content/uploads/2019/06/DDU-ESP-059-07.pdf
 paginas: 3
 transcripcion: {metodo: 'imagen, una pasada Opus + cotejo automático de cifras con OCR', fecha: '2026-11-30', revisada: false}
-resumen: ''
-palabras_clave: []
+resumen: "Las obras de paisajismo exterior en un predio privado (plazas, vías internas, miradores, luminarias, mobiliario) no requieren permiso ni recepción de la DOM, salvo que excedan el art. 5.1.2 OGUC o sean obras de urbanización del art. 3.1.1 OGUC."
+palabras_clave: ["paisajismo", "obras exteriores", "permiso de edificación", "art. 5.1.2 OGUC", "art. 3.1.1 OGUC", "art. 116 LGUC", "obras de urbanización", "condominio tipo B"]
 relaciones:
   interpreta: [lguc-116, oguc-5.1.2, oguc-3.1.1, oguc-2.2.1, oguc-2.6.17]
   cita: [lguc-4, lguc-134]

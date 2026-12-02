@@ -24,7 +24,7 @@ relaciones:
 ## Referenciado por
 
 ### Interpretado por
-- [[ddu-530]] — Circular DDU 530
+- [[ddu-530]] — Informa la publicación de la ley 21.807, que moderniza el sistema de planificación territorial, y resume sus principales modificaciones a la LGUC, a leyes orgánicas y sus disposiciones transitorias.
 
 ### Mencionado en
 - [[lguc-titulo-2-cap-3]] — Límites urbanos: artículos 52 a 56 (incluido el 53 bis).

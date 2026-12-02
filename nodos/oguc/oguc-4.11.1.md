@@ -27,7 +27,7 @@ La altura libre para cada piso no será inferior a 2,20 m.
 ## Referenciado por
 
 ### Interpretado por
-- [[ddu-197]] — Circular DDU 197
+- [[ddu-197]] — Aclara que el acceso de vehículos a los pisos de estacionamiento de cualquier edificio puede resolverse con sistemas mecanizados (montacargas) como alternativa a la rampa (máx. 20%, art. 4.11.1 OGUC), sea cual sea el uso de suelo permitido (art. 2.4.2 OGUC).
 
 ### Mencionado en
 - [[oguc-titulo-4-cap-11]] — Edificios de estacionamiento, centros de reparación automotor y estaciones de servicio automotor (arts. 4.11.1 a 4.11.9).

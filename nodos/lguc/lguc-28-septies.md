@@ -31,8 +31,8 @@ Estos documentos, junto con su memoria explicativa y el informe ambiental, deber
 ## Referenciado por
 
 ### Citado por
-- [[ddu-493]] — Circular DDU 493
-- [[ddu-523]] — Circular DDU 523
+- [[ddu-493]] — Responde consultas sobre consulta pública y aprobación de la Imagen Objetivo y del Anteproyecto de los IPT, y sobre la información de hitos del proceso; ajusta y complementa la DDU 481.
+- [[ddu-523]] — Informa la entrada en vigencia de la ley 21.741, que facilita regularizar asentamientos irregulares, modificar IPT para incorporar áreas de riesgo y límite urbano, y regularizar deslindes; complementa las DDU 466 y 469 (arts. 4, 28 septies, 28 octies, 28 decies LGUC).
 - [[lguc-28-undecies]] — El Minvu mantiene un Portal Único con un observatorio de precios del suelo (datos del SII), un sistema sobre la elaboración de los IPT y otro sobre el estado de tramitación de permisos. Su incumplimiento es grave falta de probidad.
 - [[oguc-2.1.4]] — Los IPT y sus modificaciones rigen desde la publicación del acto promulgatorio y su ordenanza en el sitio web del organismo (salvo vigencia diferida), con aviso en prensa o radio y Diario Oficial; se archivan en CBR, Minvu y municipio.
 - [[oguc-2.1.6]] — Municipios, gobiernos regionales y servicios informan a la Seremi nueve hitos de elaboración y aprobación de planes reguladores (inicio, imagen objetivo, acuerdo, consulta, aprobación, promulgación, publicación), por lo general en 15 días.
@@ -44,11 +44,11 @@ Estos documentos, junto con su memoria explicativa y el informe ambiental, deber
 - [[oguc-anexo-ds-57-2023]] — Transitorio D.S. 57/2023: las nuevas exigencias no rigen para planes iniciados antes de su publicación; regula el envío mensual de información de las DOM, y la actualización a 10 años de planes (2 años; 5 si es modificación integral).
 
 ### Interpretado por
-- [[ddu-405]] — Circular DDU 405
-- [[ddu-481]] — Circular DDU 481
-- [[ddu-517]] — Circular DDU 517
-- [[ddu-526]] — Circular DDU 526
-- [[ddu-530]] — Circular DDU 530
+- [[ddu-405]] — Informa la publicación de la Ley 21.078 sobre transparencia del mercado del suelo y resume sus modificaciones a la LGUC (arts. 28 quáter a undecies, 36, 37, 43, entre otros): estándares urbanísticos mínimos, imagen objetivo, actualización de IPT cada 10 años y vigencia desde el 15.08.2018.
+- [[ddu-481]] — Informa los cambios que el D.S. 57 (2018) introdujo a la OGUC para adecuarla a las leyes 21.078 y 21.074, e instruye sobre imagen objetivo, procedimiento de aprobación y actualización de IPT, entrada en vigencia y certificado de informaciones previas.
+- [[ddu-517]] — Instruye sobre acceso a la información, promulgación, entrada en vigencia y archivo de los IPT (art. 28 septies LGUC y art. 2.1.4 OGUC), distinguiendo los tramitados antes y después de la Ley 21.078 (15.08.2018).
+- [[ddu-526]] — Informa la puesta en marcha del Portal IPT (art. 28 undecies letra b LGUC), sistema público con el estado de los instrumentos de planificación; instruye cómo municipios y gobiernos regionales deben publicar sus IPT y cómo las SEREMI enlazan esa información.
+- [[ddu-530]] — Informa la publicación de la ley 21.807, que moderniza el sistema de planificación territorial, y resume sus principales modificaciones a la LGUC, a leyes orgánicas y sus disposiciones transitorias.
 
 ### Mencionado en
 - [[lguc-titulo-2-cap-2-parrafo-preliminar]] — Ámbitos de competencia y medidas de transparencia en la planificación urbana: artículos 28 a 28 undecies.

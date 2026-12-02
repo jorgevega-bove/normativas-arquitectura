@@ -32,7 +32,7 @@ No obstante que la superficie máxima de una vivienda económica es de 140 m2 ed
 ## Referenciado por
 
 ### Interpretado por
-- [[ddu-503]] — Circular DDU 503
+- [[ddu-503]] — En alteraciones y ampliaciones de edificios colectivos de vivienda económica social, la altura mínima de piso a cielo (art. 4.1.1 OGUC) puede exceptuarse: la DOM puede autorizarlo en alteraciones y el art. 6.1.11 OGUC lo exceptúa en ampliaciones.
 
 ### Mencionado en
 - [[oguc-titulo-6-cap-4]] — Arquitectura de las viviendas económicas (arts. 6.4.1 y 6.4.2).

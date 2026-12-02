@@ -145,8 +145,8 @@ Los depósitos de vehículos deberán contar con una cantidad mínima de servici
 ## Referenciado por
 
 ### Interpretado por
-- [[ddu-205]] — Circular DDU 205
-- [[ddu-esp-31-09]] — Circular DDU-Específica N° 31/2009
+- [[ddu-205]] — Orienta a incorporar la seguridad ciudadana en los planes reguladores comunales: diagnóstico de delitos y factores físicos de inseguridad, y normas sobre cierros (altura y transparencia mayor al 60%, arts. 2.1.10, 2.5.1 y 4.13.7 OGUC), usos de suelo y otras normas urbanísticas.
+- [[ddu-esp-31-09]] — Según el art. 4.13.7 OGUC, los terminales de locomoción colectiva se ubican en zonas de infraestructura o actividades productivas, y las categorías A1 a B3 también en comercio y servicios, a 1.000 m entre sí si hay uso residencial; la vía de acceso depende del uso admitido.
 
 ### Mencionado en
 - [[oguc-titulo-4-cap-13]] — Terminales de locomoción colectiva urbana: terminales de vehículos y depósitos, terminales externos y estaciones de intercambio modal (arts. 4.13.1 a 4.13.12).

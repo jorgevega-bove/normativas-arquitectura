@@ -12,8 +12,8 @@ vigencia: vigente
 url_fuente: https://www.minvu.gob.cl/wp-content/uploads/2019/06/DDU-ESP-032-10.pdf
 paginas: 2
 transcripcion: {metodo: 'imagen, una pasada Opus + cotejo automático de cifras con OCR', fecha: '2026-11-30', revisada: false}
-resumen: ''
-palabras_clave: []
+resumen: "Aclara que la condición de 3 pisos y 10,5 m del art. 6.1.8 OGUC para conjuntos de viviendas económicas es solo una limitación de altura, evitable con distanciamiento de 10 m a deslindes, y no tiene relación con los usos de suelo de la zona."
+palabras_clave: ["art. 6.1.8 OGUC", "viviendas económicas", "conjunto de viviendas económicas", "altura máxima 10,5 m", "3 pisos", "distanciamiento 10 m", "DFL 2", "instrumento de planificación territorial"]
 relaciones:
   interpreta: [oguc-6.1.8]
   cita: [lguc-4]

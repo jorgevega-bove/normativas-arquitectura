@@ -12,8 +12,8 @@ vigencia: vigente
 url_fuente: https://www.minvu.gob.cl/wp-content/uploads/2019/06/DDU-ESP-020-08.pdf
 paginas: 2
 transcripcion: {metodo: 'imagen, una pasada Opus + cotejo automático de cifras con OCR', fecha: '2026-11-30', revisada: false}
-resumen: ''
-palabras_clave: []
+resumen: "Precisa que un loteo con construcción simultánea no puede acogerse a conjunto armónico (arts. 2.6.4, 2.6.15 y 2.6.16 OGUC), porque este rige en un solo predio y solo admite dos excepciones; la subdivisión simultánea contradice la unidad espacial."
+palabras_clave: ["conjunto armónico", "loteo con construcción simultánea", "art. 2.6.4 OGUC", "art. 2.6.15 OGUC", "art. 2.6.16 OGUC", "art. 107 LGUC", "superficie predial mínima 2.500 m2", "improcedencia"]
 relaciones:
   interpreta: [oguc-2.6.4, oguc-2.6.15, oguc-2.6.16, lguc-107]
   cita: [lguc-4]

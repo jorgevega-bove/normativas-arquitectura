@@ -28,11 +28,11 @@ Con todo, las ciclovías no podrán afectar la ruta accesible a que se refiere e
 ## Referenciado por
 
 ### Citado por
-- [[ddu-241]] — Circular DDU 241
+- [[ddu-241]] — Aclara que las ciclovías son obligaciones del urbanizador (art. 134 LGUC) cuando forman parte del perfil de la vía afecta a utilidad pública del plan regulador o están detalladas en un plano, y pueden incluirse en nuevas vías; deben cumplir el art. 2.3.2 OGUC.
 - [[oguc-2.3.2]] — Clasifica las vías vehiculares (expresa, troncal, colectora, de servicio, local) con estándares mínimos: líneas oficiales 50/30/20/15/11 m, calzadas 21/14/14/7/7 m, aceras 4 a 2 m. Fija mínimos en obras de adecuación de vías existentes.
 
 ### Interpretado por
-- [[ddu-288]] — Circular DDU 288
+- [[ddu-288]] — Informa el D.S. 109 de 2015 que modifica la OGUC en ciclovías y estacionamientos de bicicletas: nuevas definiciones, emplazamiento y segregación según velocidad (arts. 2.3.2 y 2.3.2 bis), dotación mínima de bicicletas (art. 2.4.1 bis) y artículo transitorio.
 
 ### Mencionado en
 - [[oguc-titulo-2-cap-3]] — Trazados viales urbanos: clasificación y características de las vías (arts. 2.3.1 a 2.3.10).

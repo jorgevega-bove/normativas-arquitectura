@@ -12,8 +12,8 @@ vigencia: vigente
 url_fuente: https://www.minvu.gob.cl/wp-content/uploads/2019/06/DDU-ESPECIFICA-26-CIR.470.pdf
 paginas: 2
 transcripcion: {metodo: 'imagen, una pasada Opus + cotejo automático de cifras con OCR', fecha: '2026-11-30', revisada: false}
-resumen: ''
-palabras_clave: []
+resumen: "Indica que en edificios de 10 o más pisos, redes seca y húmeda adicionales a las exigidas por el art. 4.3.7 OGUC no deben estar necesariamente en el vestíbulo de la escalera presurizada, pero deben cumplir el RIDAA."
+palabras_clave: ["art. 4.3.7 OGUC", "zona vertical de seguridad", "red seca", "red húmeda", "conexiones adicionales", "escalera presurizada", "edificio de 10 o más pisos", "seguridad contra incendio"]
 relaciones:
   interpreta: [oguc-4.3.7]
   cita: [lguc-4]

@@ -12,8 +12,8 @@ vigencia: vigente
 url_fuente: https://www.minvu.gob.cl/wp-content/uploads/2019/06/DDU-ESP-053-07.pdf
 paginas: 2
 transcripcion: {metodo: 'imagen, una pasada Opus + cotejo automático de cifras con OCR', fecha: '2026-11-30', revisada: false}
-resumen: ''
-palabras_clave: []
+resumen: "Complementa la DDU-Esp. 01/2007: según el art. 1.4.7 OGUC, un proyecto puede aumentar hasta 20% la constructibilidad del anteproyecto si el plan regulador vigente al pedir el permiso lo permite; ello es variación formal, con las demás normas ligadas a las del anteproyecto."
+palabras_clave: ["anteproyecto", "art. 1.4.7 OGUC", "constructibilidad", "aumento del 20%", "variaciones formales", "densidad", "DDU-Específica 01/2007", "permiso de edificación"]
 relaciones:
   interpreta: [oguc-1.4.7, def-oguc-anteproyecto]
   cita: [lguc-4, oguc-1.1.2]
@@ -100,7 +100,7 @@ Art. 1.4.7. OGUC anteproyecto.
 ## Referenciado por
 
 ### Citado por
-- [[ddu-esp-21-10]] — Circular DDU-Específica N° 21/2010
+- [[ddu-esp-21-10]] — Aclara que el art. 1.4.7 OGUC (proyecto ajustado al anteproyecto aprobado) no se aplica a modificaciones de proyecto posteriores al permiso, que se rigen por los arts. 5.1.17 y 5.1.18 OGUC.
 
 ### Es fundamento de
 - [[tramite-anteproyecto-edificacion-obra-nueva]] — Trámite opcional previo al permiso: la DOM aprueba los aspectos urbanísticos esenciales de un proyecto y congela las normas con que se aprobó por 180 días (1 año si supera 10.000 m² o requiere pronunciamiento de otro servicio), contados desde la aprobación. Antecedentes del art. 5.1.5 OGUC, plazo de 15 días, consignación de hasta 10 % de los derechos, y regla de ajuste del permiso al anteproyecto (destinos y volumetría, +20 % de constructibilidad). GENERADO, no es texto oficial.

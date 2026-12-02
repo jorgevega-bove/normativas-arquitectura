@@ -69,8 +69,8 @@ Los plazos de prescripción se contarán desde la fecha de la recepción definit
 ## Referenciado por
 
 ### Citado por
-- [[ddu-226]] — Circular DDU 226
-- [[ddu-542]] — Circular DDU 542
+- [[ddu-226]] — Conforme al dictamen CGR 59.204, aclara que los Centros Cerrados de Privación de Libertad y de Internación Provisoria (Ley 20.084) son obras de carácter penitenciario del art. 116 inciso 4 LGUC: no requieren permiso ni recepción de la DOM, pero sí cumplir la normativa y presentar una declaración de destino.
+- [[ddu-542]] — Instruye sobre el D.S. 10/2025, que regula en la OGUC las técnicas habilitantes alternativas al permiso, en especial las declaraciones juradas de inicio y término de obras (arts. 1.6.2, 1.6.3, 1.6.11, 5.1.3); rige desde el 25.04.2026. Deja sin efecto la DDU 515.
 - [[ley-21442-articulo-segundo]] — Modifica la LGUC: añade al plan de emergencia y a la seguridad en los arts. 18, 105, 142 y 144, reemplazando "plan de evacuación" por "plan de emergencia" y "señalética" por "señalización".
 - [[lguc-19]] — Las causas por fallas del art. 18 van por juicio sumario o árbitro (5 años de ejercicio); si el inmueble comparte permiso de edificación se aplica la acción colectiva de la Ley del Consumidor, con mínimo 6 propietarios.
 - [[lguc-25]] — El Minvu debe disponer mecanismos que aseguren la calidad en viviendas con financiamiento estatal; los Serviu pueden hacerse parte en las causas por fallas del art. 18.
@@ -82,11 +82,11 @@ Los plazos de prescripción se contarán desde la fecha de la recepción definit
 - [[oguc-5.8.1]] — El propietario amenazado por maquinarias, grúas o andamios de una obra vecina puede pedir inspección a la DOM, que atiende según el art. 5.1.22; los daños se rigen por los arts. 18 y 19 de la LGUC.
 
 ### Interpretado por
-- [[ddu-273]] — Circular DDU 273
-- [[ddu-361]] — Circular DDU 361
-- [[ddu-457]] — Circular DDU 457
-- [[ddu-511]] — Circular DDU 511
-- [[ddu-513]] — Circular DDU 513
+- [[ddu-273]] — Instruye sobre las modificaciones de la Ley 20.703 a la LGUC: responsabilidades del arquitecto, calculista, constructor, revisor independiente e ITO (arts. 18, 143, 144), y registros de ITO y revisores de cálculo estructural. Deja sin efecto las DDU 206 y 264.
+- [[ddu-361]] — Precisa la Ley 21.014 (art. 18 LGUC): la publicidad e información al comprador debe indicar superficie total y útil, terrazas, bodegas y estacionamientos, y se incorpora al contrato; define esas superficies según el art. 1.1.2 OGUC.
+- [[ddu-457]] — Las solicitudes de permisos, autorizaciones y recepciones solo pueden ser suscritas por un arquitecto (y un profesional por ámbito de actuación), no por dos o más, según los arts. 18, 135 y 144 LGUC y los arts. 5.1.4 a 5.1.6 OGUC.
+- [[ddu-511]] — Informa la publicación de la Ley 21.718 sobre agilización de permisos de construcción y sus fechas de vigencia por grupos (14.01.2025, 30.05.2025 y sujetas a OGUC); incorpora el frente predial mínimo. Deja sin efecto la DDU 487.
+- [[ddu-513]] — Informa e instruye sobre las modificaciones de la Ley 21.718 a la LGUC (arts. 11, 12, 116, 116 bis, 143, 144, 145 bis, entre otros) y a la Ley 21.450 que rigen desde el 14.01.2025, sobre permisos, plazos y recepciones.
 
 ### Es fundamento de
 - [[actor-constructor]] — Profesional competente (o empresa que actúa por uno) a cargo de ejecutar la obra: mantiene en obra el Libro de Obras, el legajo y las medidas de gestión y control de calidad, informa y declara su cumplimiento al terminar y responde por fallas de construcción. GENERADO, no es texto oficial.

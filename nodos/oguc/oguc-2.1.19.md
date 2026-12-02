@@ -45,14 +45,14 @@ La obtención del permiso de la Dirección de Obras Municipales se sujetará a l
 ## Referenciado por
 
 ### Citado por
-- [[ddu-417]] — Circular DDU 417
-- [[ddu-435]] — Circular DDU 435
+- [[ddu-417]] — Instruye sobre el art. 55 LGUC en el área rural: regla general de prohibición de construir y subdividir con excepciones, autorizaciones de la Seremi MINVU y del Ministerio de Agricultura que no originen nuevos núcleos urbanos, y equipamiento de salud, educación, seguridad y culto bajo 1.000 personas (art. 116 LGUC).
+- [[ddu-435]] — Aclara que los informes y autorizaciones del art. 55 LGUC (área rural) no pueden exigir enfrentar un BNUP ni una vía de cierta categoría, y que el art. 2.2.4. bis OGUC (Ley 20.958) no era exigible hasta el plazo del DS 14; modificada por DDU 447 y DDU 547.
 - [[oguc-3.1.7]] — Subdivisión y urbanización fuera del límite urbano: trámite ante la Seremi de Agricultura (45 días, informe SAG) y la Seremi Minvu (30 días), luego la DOM. Exige IMIV si genera crecimiento urbano y conexión con una vía pública (2.2.4 Bis A).
 
 ### Interpretado por
-- [[ddu-287]] — Circular DDU 287
-- [[ddu-455]] — Circular DDU 455
-- [[ddu-esp-02-07]] — Circular DDU-Específica N° 02/2007
+- [[ddu-287]] — Revisa circulares a la luz de las leyes 20.417, 20.703, 20.772 y 20.791: deja sin efecto numerosas DDU (22, 23, 84, 123, 127, 157, 164, 174, 179, 201, 202, 261, 263, 273 y varias específicas) y modifica otras (156, 207, 218, 278), con el motivo de cada caso.
+- [[ddu-455]] — Recopila y complementa las instrucciones sobre el art. 55 LGUC y el DL 3.516: división de predios rústicos, subdivisiones y permisos de edificación en el área rural, y concepto de nuevo núcleo urbano. Modifica las DDU 267, 219 y 218 y deja sin efecto la DDU 216.
+- [[ddu-esp-02-07]] — Aclara que "urbanización suficiente" se asocia a la definición de subdivisión (art. 1.1.2 OGUC) y que las subdivisiones y construcciones en terreno rústico del art. 55 LGUC siguen el art. 2.1.19 OGUC; la SEREMI fija en su informe el grado mínimo de urbanización.
 
 ### Mencionado en
 - [[oguc-titulo-2-cap-1]] — Planificación urbana y sus instrumentos: planes intercomunales, comunales y seccionales, límite urbano, imagen objetivo, participación, clases de equipamiento, usos de suelo y normas urbanísticas (arts. 2.1.1 a 2.1.43).

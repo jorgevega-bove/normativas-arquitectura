@@ -47,12 +47,12 @@ j) Características y condiciones tendientes a prevenir los delitos y garantizar
 ## Referenciado por
 
 ### Citado por
-- [[ddu-386]] — Circular DDU 386
-- [[ddu-447]] — Circular DDU 447
-- [[ddu-480]] — Circular DDU 480
-- [[ddu-513]] — Circular DDU 513
-- [[ddu-esp-40-09]] — Circular DDU-Específica N° 40/2009
-- [[ddu-esp-72-07]] — Circular DDU-Específica N° 72/2007
+- [[ddu-386]] — Instruye que a un terminal aeroportuario, destino no previsto en las tablas del art. 4.3.4 OGUC, le rigen igualmente las normas de seguridad contra incendio (art. 4.3.1 y ss.), y que la parte de terminal de pasajeros se asimila al destino Reuniones de la Tabla 2.
+- [[ddu-447]] — Instruye a las DOM sobre las nuevas exigencias de la Ley 20.958 de Aportes al Espacio Público (mitigaciones directas y aportes, art. 70 y arts. 168 ss. LGUC, art. 2.2.5 bis OGUC). Modifica varias circulares y deja sin efecto la DDU 439 y DDU específicas 62/07 y 32/09.
+- [[ddu-480]] — Informa de modo general las modificaciones de la Ley 21.558 a la ley de Gestión de Suelo para la Integración Social (Ley 21.450): amplía la habilitación normativa de terrenos a viviendas de interés público (art. 27 LGUC). Modifica las DDU 466, 469, 472 y 473.
+- [[ddu-513]] — Informa e instruye sobre las modificaciones de la Ley 21.718 a la LGUC (arts. 11, 12, 116, 116 bis, 143, 144, 145 bis, entre otros) y a la Ley 21.450 que rigen desde el 14.01.2025, sobre permisos, plazos y recepciones.
+- [[ddu-esp-40-09]] — Un estadio nuevo debe cumplir protección contra incendio (arts. 4.3.1, 4.3.3 a 4.3.5 OGUC) aunque no figure en las tablas del 4.3.4; su techumbre tipo marquesina debe protegerse, salvo que cumpla las excepciones del 4.3.5 n° 6. Menciona la Ley 20.324.
+- [[ddu-esp-72-07]] — Aclara que el art. 5.2.6 N°7 OGUC exige certificados de ensayes de hormigón en la recepción definitiva de toda obra que use hormigón (NCh 170), realizados por laboratorios inscritos en el MINVU; los profesionales determinan los ensayes necesarios.
 - [[ley-21442-articulo-segundo]] — Modifica la LGUC: añade al plan de emergencia y a la seguridad en los arts. 18, 105, 142 y 144, reemplazando "plan de evacuación" por "plan de emergencia" y "señalética" por "señalización".
 
 ### Mencionado en

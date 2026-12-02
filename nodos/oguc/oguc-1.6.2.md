@@ -35,7 +35,7 @@ Las obras que se indican en el presente capítulo podrán ejecutarse fuera de lo
 ## Referenciado por
 
 ### Interpretado por
-- [[ddu-542]] — Circular DDU 542
+- [[ddu-542]] — Instruye sobre el D.S. 10/2025, que regula en la OGUC las técnicas habilitantes alternativas al permiso, en especial las declaraciones juradas de inicio y término de obras (arts. 1.6.2, 1.6.3, 1.6.11, 5.1.3); rige desde el 25.04.2026. Deja sin efecto la DDU 515.
 
 ### Es fundamento de
 - [[form-1.1.2.1.1]] — Formulario obligatorio para habilitar por declaración jurada (sin permiso) las obras menores del párrafo final de la letra B del numeral 1 del art. 5.1.4 OGUC: obras del subsidio rural DS 10/2015 y ampliaciones de equipamiento (no salud ni educación) de hasta 100 personas con revisor independiente. No sirve para ampliar una vivienda común. GENERADO, no es texto oficial.

@@ -51,13 +51,13 @@ La aprobación o modificación de planes reguladores comunales de aquellas comun
 ## Referenciado por
 
 ### Citado por
-- [[ddu-481]] — Circular DDU 481
-- [[ddu-550]] — Circular DDU 550
+- [[ddu-481]] — Informa los cambios que el D.S. 57 (2018) introdujo a la OGUC para adecuarla a las leyes 21.078 y 21.074, e instruye sobre imagen objetivo, procedimiento de aprobación y actualización de IPT, entrada en vigencia y certificado de informaciones previas.
+- [[ddu-550]] — Aclara el art. 27 ter LGUC (ley 21.807) sobre el inicio de la elaboración o modificación de IPT: acto administrativo de inicio con acuerdo del Consejo Municipal, publicación, remisión al Consejo de Ministros para la Sustentabilidad, plazo de 3 años y término anticipado.
 - [[lguc-28-octies]] — Exige imagen objetivo con consulta pública (observaciones 30 días, 2 audiencias; concejo responde en 30 días, silencio vale) antes del anteproyecto de planes intercomunales, comunales y modificaciones integrales, de límite urbano o del 50%.
 
 ### Interpretado por
-- [[ddu-530]] — Circular DDU 530
-- [[ddu-538]] — Circular DDU 538
+- [[ddu-530]] — Informa la publicación de la ley 21.807, que moderniza el sistema de planificación territorial, y resume sus principales modificaciones a la LGUC, a leyes orgánicas y sus disposiciones transitorias.
+- [[ddu-538]] — Instruye cómo los procesos de IPT ya en trámite pueden acogerse a procedimientos y contenidos de la ley 21.807 (art. sexto transitorio), tanto a nivel intercomunal como comunal, y la oportunidad para hacerlo.
 
 ### Mencionado en
 - [[lguc-titulo-2-cap-3]] — Límites urbanos: artículos 52 a 56 (incluido el 53 bis).

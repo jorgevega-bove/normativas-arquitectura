@@ -32,12 +32,12 @@ Tratándose de edificación continua, estos cuerpos salientes, excluidas las mar
 ## Referenciado por
 
 ### Citado por
-- [[ddu-497]] — Circular DDU 497
-- [[ddu-esp-30-09]] — Circular DDU-Específica N° 30/2009
+- [[ddu-497]] — Aclara que balcones y terrazas no son retranqueos sino parte de la fachada (el distanciamiento del art. 2.6.12 OGUC se mide desde ellos) y que "planta ortogonal" (art. 2.6.13 OGUC) es la de fachadas perpendiculares, para la orientación de rasantes.
+- [[ddu-esp-30-09]] — Aclara que, para no contabilizar superficies abiertas con cubierta en volado (art. 5.1.11 OGUC), deben estar abiertas por dos o más lados convergentes sin muros ni pilares de apoyo, admitiendo solo arriostramientos menores; si no, se computan como superficie edificada.
 - [[oguc-2.1.13]] — Enmiendas simplificadas al PRC (art. 45 LGUC) aprobadas por el Concejo: altura y densidad +-20% (50% con incentivos), constructibilidad, ocupación y predial 30% (50%), antejardín hasta 100%, cierros, rasantes, estacionamientos; sin imagen objetivo.
 
 ### Interpretado por
-- [[ddu-esp-51-07]] — Circular DDU-Específica N° 51/2007
+- [[ddu-esp-51-07]] — Los cuerpos salientes sobre la línea oficial por sobre 3,00 m (art. 2.7.1 OGUC) dependen de lo que fije el plan regulador o seccional; si el instrumento no se pronuncia, los proyectos no pueden usar esa disposición.
 
 ### Mencionado en
 - [[oguc-titulo-2-cap-7]] — Salientes y decoraciones de la edificación sobre la línea de edificación y espacios públicos (arts. 2.7.1 a 2.7.11).

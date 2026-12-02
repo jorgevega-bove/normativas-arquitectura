@@ -72,9 +72,9 @@ Excepcionalmente en el caso de techumbre no se requerirá proteger su estructura
 ## Referenciado por
 
 ### Interpretado por
-- [[ddu-345]] — Circular DDU 345
-- [[ddu-esp-40-09]] — Circular DDU-Específica N° 40/2009
-- [[ddu-esp-46-07]] — Circular DDU-Específica N° 46/2007
+- [[ddu-345]] — Establece que las minibodegas en arriendo que no sean establecimientos industriales o de bodegaje calificados (art. 4.14.2) son unidades funcionales independientes, por lo que sus muros divisorios cumplen el art. 4.3.3 OGUC; en viviendas, bodegas según art. 4.3.5 n° 16.
+- [[ddu-esp-40-09]] — Un estadio nuevo debe cumplir protección contra incendio (arts. 4.3.1, 4.3.3 a 4.3.5 OGUC) aunque no figure en las tablas del 4.3.4; su techumbre tipo marquesina debe protegerse, salvo que cumpla las excepciones del 4.3.5 n° 6. Menciona la Ley 20.324.
+- [[ddu-esp-46-07]] — Los muros divisorios de viviendas continuas deben cumplir la resistencia al fuego de la tabla del art. 4.3.4 OGUC, y solo hay muros cortafuego donde la OGUC lo exige (4.3.14). Un galpón regularizado debe tener certificado de calificación sanitaria para la recepción final.
 
 ### Mencionado en
 - [[oguc-titulo-4-cap-3]] — Seguridad contra incendio: resistencia al fuego, clasificación de edificios, compartimentación, extintores, redes, detección y alarma (arts. 4.3.1 a 4.3.29).

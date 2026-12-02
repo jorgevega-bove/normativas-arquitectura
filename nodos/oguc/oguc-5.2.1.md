@@ -25,8 +25,8 @@ relaciones:
 
 ### Citado por
 - [[ddu-126]] — Aclara la Ley 19.749 de microempresas familiares en casas habitación: actividades inofensivas permitidas, quién las califica y requisitos municipales (registro, declaración jurada, informe sanitario).
-- [[ddu-499]] — Circular DDU 499
-- [[ddu-534]] — Circular DDU 534
+- [[ddu-499]] — Las viviendas de interés público (art. 27 LGUC) pueden destinarse al subsidio de arriendo; sus características las fijan los reglamentos del programa, y deben quedar singularizadas en permisos y recepciones (art. 184 bis LGUC).
+- [[ddu-534]] — Aclara la aplicación del D.S. 28/2024 y D.S. 10/2025 en zonas declaradas afectadas por catástrofe (ley 20.582, art. 116 bis D LGUC): permisos, recepciones y declaraciones juradas. Deja sin efecto o modifica varias circulares anteriores, entre ellas DDU 232, 242, 245 y 431.
 - [[oguc-7.3.1]] — Las normas de los arts. 5.2.1 a 5.2.4 sobre construcción se aplican a obras ejecutadas conforme a los arts. 7.2.2 y 7.2.3 y a las del Capítulo 6 del Título 1.
 
 ### Es fundamento de

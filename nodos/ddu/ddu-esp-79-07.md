@@ -12,8 +12,8 @@ vigencia: vigente
 url_fuente: https://www.minvu.gob.cl/wp-content/uploads/2019/06/DDU-ESP-079-07.pdf
 paginas: 2
 transcripcion: {metodo: 'imagen, una pasada Opus + cotejo automático de cifras con OCR', fecha: '2026-11-30', revisada: false}
-resumen: ''
-palabras_clave: []
+resumen: "Confirma que es procedente emplazar las cesiones de áreas verdes del art. 2.2.5 OGUC en franjas de servidumbre de redes de infraestructura, porque su destino es área verde, vialidad o el uso propio de la red (arts. 2.1.29 y 5.1.9 OGUC); remite a DDU-Esp. 41/2007."
+palabras_clave: ["cesiones de áreas verdes", "art. 2.2.5 OGUC", "franja de servidumbre", "líneas de alta tensión", "art. 2.1.29 OGUC", "art. 5.1.9 OGUC", "infraestructura", "área verde"]
 relaciones:
   interpreta: [oguc-2.2.5, oguc-2.1.29, oguc-5.1.9]
   cita: [lguc-4, ddu-esp-41-07]

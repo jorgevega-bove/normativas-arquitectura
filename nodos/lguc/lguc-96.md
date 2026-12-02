@@ -31,9 +31,9 @@ Lo señalado en los dos incisos precedentes es sin perjuicio que la revisión de
 ## Referenciado por
 
 ### Interpretado por
-- [[ddu-530]] — Circular DDU 530
-- [[ddu-541]] — Circular DDU 541
-- [[ddu-544]] — Circular DDU 544
+- [[ddu-530]] — Informa la publicación de la ley 21.807, que moderniza el sistema de planificación territorial, y resume sus principales modificaciones a la LGUC, a leyes orgánicas y sus disposiciones transitorias.
+- [[ddu-541]] — Informa herramientas de gestión urbana integrada de la ley 21.807: convenios de colaboración de los SERVIU (art. 26 bis) y habilitación normativa de terrenos (arts. 92-99 LGUC), útiles para proyectos como los Planes Urbanos Habitacionales.
+- [[ddu-544]] — Responde consultas sobre la habilitación normativa de terrenos (HNT, arts. 92-99 LGUC) tras la ley 21.807: bienes públicos urbanos relevantes, análisis de pertinencia, equipamiento, zonas de conservación histórica y vigencia de las normas especiales. Complementa DDU 530 y 541.
 
 ### Mencionado en
 - [[lguc-titulo-2-cap-9]] — Habilitación normativa de terrenos para proyectos de vivienda de interés público u obras que promuevan el acceso equitativo a bienes públicos urbanos relevantes: artículos 92 a 99.

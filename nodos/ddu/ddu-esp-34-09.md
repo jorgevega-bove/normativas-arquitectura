@@ -12,8 +12,8 @@ vigencia: vigente
 url_fuente: https://www.minvu.gob.cl/wp-content/uploads/2019/06/DDU-ESP-034-09.pdf
 paginas: 2
 transcripcion: {metodo: 'imagen, una pasada Opus + cotejo automático de cifras con OCR', fecha: '2026-11-30', revisada: false}
-resumen: ''
-palabras_clave: []
+resumen: "Precisa que la calificación de actividades productivas (art. 4.14.2 OGUC) es requisito previo para que la DOM otorgue el permiso de edificación, haya o no ingreso al SEIA; es además un permiso ambiental sectorial (art. 94 Reglamento SEIA)."
+palabras_clave: ["calificación industrial", "actividades productivas", "art. 4.14.2 OGUC", "permiso de edificación", "SEIA", "permiso ambiental sectorial", "DDU 156"]
 relaciones:
   interpreta: [oguc-4.14.2]
   cita: [lguc-4, ddu-156]

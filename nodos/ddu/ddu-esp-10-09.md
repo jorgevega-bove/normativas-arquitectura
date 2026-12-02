@@ -12,8 +12,8 @@ vigencia: vigente
 url_fuente: https://www.minvu.gob.cl/wp-content/uploads/2019/06/DDU-ESP-010-09.pdf
 paginas: 2
 transcripcion: {metodo: 'imagen, una pasada Opus + cotejo automático de cifras con OCR', fecha: '2026-11-30', revisada: false}
-resumen: ''
-palabras_clave: []
+resumen: "Aclara que en el área rural de un plan regulador intercomunal o metropolitano, la infraestructura está siempre admitida (art. 2.1.29 inc. 4 OGUC), por lo que ese plan no puede regularla; se exige igualmente Ley 19.300 y art. 55 LGUC."
+palabras_clave: ["art. 2.1.29 OGUC", "infraestructura", "área rural", "plan regulador intercomunal", "uso de suelo infraestructura", "art. 55 LGUC", "siempre admitida", "infraestructura energética"]
 relaciones:
   interpreta: [oguc-2.1.29]
   cita: [lguc-4, lguc-52, lguc-55]

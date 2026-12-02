@@ -23,7 +23,7 @@ relaciones:
 ## Referenciado por
 
 ### Citado por
-- [[ddu-376]] — Circular DDU 376
+- [[ddu-376]] — Concluye que un supermercado (equipamiento, clase comercio) con una panadería anexa no requiere calificación industrial del art. 4.14.2 OGUC para su permiso de edificación, pues esta exigencia rige para usos de actividades productivas.
 
 ### Mencionado en
 - [[oguc-titulo-4-cap-14]] — Establecimientos industriales o de bodegaje (arts. 4.14.1 a 4.14.16).

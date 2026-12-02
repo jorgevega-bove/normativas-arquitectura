@@ -12,8 +12,8 @@ vigencia: vigente
 url_fuente: https://www.minvu.gob.cl/wp-content/uploads/2019/06/DDU-ESP-073-07.pdf
 paginas: 2
 transcripcion: {metodo: 'imagen, una pasada Opus + cotejo automático de cifras con OCR', fecha: '2026-11-30', revisada: false}
-resumen: ''
-palabras_clave: []
+resumen: "Reitera que la vigencia del anteproyecto (180 días o un año, art. 1.4.11 OGUC) corre desde su aprobación y que los plazos de revisión de la DOM (15 o 30 días, art. 1.4.10) y de subsanación de observaciones (60 días, art. 1.4.9) se cuentan desde el ingreso del expediente."
+palabras_clave: ["anteproyecto", "vigencia del anteproyecto", "art. 1.4.9 OGUC", "art. 1.4.10 OGUC", "art. 1.4.11 OGUC", "plazo de permisos", "art. 118 LGUC", "revisor independiente"]
 relaciones:
   interpreta: [oguc-1.4.9, oguc-1.4.10, oguc-1.4.11]
   cita: [lguc-4, lguc-118, lguc-126, ddu-112, ddu-169]

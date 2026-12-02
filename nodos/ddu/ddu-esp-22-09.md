@@ -12,8 +12,8 @@ vigencia: vigente
 url_fuente: https://www.minvu.gob.cl/wp-content/uploads/2019/06/DDU-ESP-022-09.pdf
 paginas: 3
 transcripcion: {metodo: 'imagen, una pasada Opus + cotejo automático de cifras con OCR', fecha: '2026-11-30', revisada: false}
-resumen: ''
-palabras_clave: []
+resumen: "Aclara que, según el art. 1.2.1 OGUC, el revisor independiente de obras de edificación o de cálculo estructural acredita su calidad solo con copia del certificado de inscripción vigente en el registro respectivo, sin patente profesional."
+palabras_clave: ["revisor independiente", "art. 1.2.1 OGUC", "acreditación", "registro nacional de revisores", "Ley 20.071", "patente profesional", "revisor de cálculo estructural", "certificado de inscripción"]
 relaciones:
   interpreta: [oguc-1.2.1]
   cita: [lguc-4]

@@ -31,11 +31,11 @@ La Ordenanza General de Urbanismo y Construcciones podrá establecer indicadores
 ## Referenciado por
 
 ### Citado por
-- [[ddu-466]] — Circular DDU 466
-- [[ddu-499]] — Circular DDU 499
-- [[ddu-510]] — Circular DDU 510
-- [[ddu-518]] — Circular DDU 518
-- [[ddu-540]] — Circular DDU 540
+- [[ddu-466]] — Informa la Ley 21.450 sobre integración social en la planificación urbana, gestión de suelo y Plan de Emergencia Habitacional, que modifica la LGUC (nuevas exigencias e incentivos en planes, planes maestros de regeneración) y las leyes orgánicas del MINVU. Modificada por DDU 480.
+- [[ddu-499]] — Las viviendas de interés público (art. 27 LGUC) pueden destinarse al subsidio de arriendo; sus características las fijan los reglamentos del programa, y deben quedar singularizadas en permisos y recepciones (art. 184 bis LGUC).
+- [[ddu-510]] — Instruye aplicar gradualmente la Guía Metodológica para Estudios de Riesgo de los planes reguladores comunales e intercomunales (art. 2.1.10 OGUC), que complementa las DDU 219, 227, 269 y 398.
+- [[ddu-518]] — Instruye la aplicación gradual de la Guía Metodológica para los Estudios de Movilidad Urbana y de Equipamiento Comunal de los planes reguladores comunales y seccionales (art. 2.1.10 OGUC).
+- [[ddu-540]] — Instruye sobre los arts. 183 y 184 LGUC: define condiciones (requisitos obligatorios) e incentivos (incrementos voluntarios) en las normas urbanísticas de los IPT, sus principios, lineamientos y su vínculo con el art. 28 nonies; en el marco del D.S. 29/2024.
 - [[def-oguc-actualizacion-de-un-instrumento-de-planificacion-territorial]] — Modificación, integral o no, de un IPT que resulta directamente de aplicar el artículo 28 sexies de la LGUC, según el procedimiento del artículo 2.1.4 bis de la OGUC.
 - [[lguc-27]] — Define la planificación urbana; los nuevos IPT y sus actualizaciones deben resguardar o incentivar viviendas de interés público (definidas aquí), con acceso a bienes públicos, participación comunitaria y reporte de seguimiento.
 - [[lguc-35]] — El Plan Regulador Intercomunal se compone de memoria explicativa (con indicadores de seguimiento), ordenanza y planos (zonificación, vialidad, riesgo, límite de extensión urbana, densidades), como un solo cuerpo normativo.
@@ -45,12 +45,12 @@ La Ordenanza General de Urbanismo y Construcciones podrá establecer indicadores
 - [[oguc-2.1.13-ter]] — Cuando la actualización del PRC se hace por enmienda, la Seremi Minvu informa en 30 días sobre integración social; puede observar (20 días para subsanar) y el proyecto solo se promulga con su informe favorable.
 
 ### Interpretado por
-- [[ddu-405]] — Circular DDU 405
-- [[ddu-411]] — Circular DDU 411
-- [[ddu-442]] — Circular DDU 442
-- [[ddu-481]] — Circular DDU 481
-- [[ddu-530]] — Circular DDU 530
-- [[ddu-538]] — Circular DDU 538
+- [[ddu-405]] — Informa la publicación de la Ley 21.078 sobre transparencia del mercado del suelo y resume sus modificaciones a la LGUC (arts. 28 quáter a undecies, 36, 37, 43, entre otros): estándares urbanísticos mínimos, imagen objetivo, actualización de IPT cada 10 años y vigencia desde el 15.08.2018.
+- [[ddu-411]] — Instruye sobre los arts. 28 quinquies (normas supletorias para zonas urbanas sin plan comunal o seccional, aplicables desde la vigencia de la ley) y 28 sexies (actualización de IPT) de la Ley 21.078. El numeral 3 fue dejado sin efecto por la DDU 442. Complementa la DDU 405.
+- [[ddu-442]] — Modifica la DDU 407 (fusión de terrenos y efecto retroactivo de permisos), deja sin efecto la DDU 409 (no se accede por pasaje a equipamiento cedido, art. 2.3.3 OGUC) y el numeral 3 de la DDU 411 (actualización de IPT, art. 28 sexies LGUC), por dictámenes CGR.
+- [[ddu-481]] — Informa los cambios que el D.S. 57 (2018) introdujo a la OGUC para adecuarla a las leyes 21.078 y 21.074, e instruye sobre imagen objetivo, procedimiento de aprobación y actualización de IPT, entrada en vigencia y certificado de informaciones previas.
+- [[ddu-530]] — Informa la publicación de la ley 21.807, que moderniza el sistema de planificación territorial, y resume sus principales modificaciones a la LGUC, a leyes orgánicas y sus disposiciones transitorias.
+- [[ddu-538]] — Instruye cómo los procesos de IPT ya en trámite pueden acogerse a procedimientos y contenidos de la ley 21.807 (art. sexto transitorio), tanto a nivel intercomunal como comunal, y la oportunidad para hacerlo.
 
 ### Mencionado en
 - [[lguc-titulo-2-cap-2-parrafo-preliminar]] — Ámbitos de competencia y medidas de transparencia en la planificación urbana: artículos 28 a 28 undecies.

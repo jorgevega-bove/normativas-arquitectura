@@ -82,11 +82,11 @@ En aquellos sectores protegidos bajo la categoría de Zona Típica o Zona de Con
 ## Referenciado por
 
 ### Citado por
-- [[ddu-447]] — Circular DDU 447
-- [[ddu-481]] — Circular DDU 481
-- [[ddu-492]] — Circular DDU 492
-- [[ddu-513]] — Circular DDU 513
-- [[ddu-517]] — Circular DDU 517
+- [[ddu-447]] — Instruye a las DOM sobre las nuevas exigencias de la Ley 20.958 de Aportes al Espacio Público (mitigaciones directas y aportes, art. 70 y arts. 168 ss. LGUC, art. 2.2.5 bis OGUC). Modifica varias circulares y deja sin efecto la DDU 439 y DDU específicas 62/07 y 32/09.
+- [[ddu-481]] — Informa los cambios que el D.S. 57 (2018) introdujo a la OGUC para adecuarla a las leyes 21.078 y 21.074, e instruye sobre imagen objetivo, procedimiento de aprobación y actualización de IPT, entrada en vigencia y certificado de informaciones previas.
+- [[ddu-492]] — Instruye el contenido, antecedentes y oportunidad para solicitar el informe de procedencia de Consulta Indígena (Convenio 169 OIT, D.S. 66/2013) al elaborar o modificar IPT, antes de la consulta pública del anteproyecto. Modifica la DDU 430.
+- [[ddu-513]] — Informa e instruye sobre las modificaciones de la Ley 21.718 a la LGUC (arts. 11, 12, 116, 116 bis, 143, 144, 145 bis, entre otros) y a la Ley 21.450 que rigen desde el 14.01.2025, sobre permisos, plazos y recepciones.
+- [[ddu-517]] — Instruye sobre acceso a la información, promulgación, entrada en vigencia y archivo de los IPT (art. 28 septies LGUC y art. 2.1.4 OGUC), distinguiendo los tramitados antes y después de la Ley 21.078 (15.08.2018).
 - [[oguc-2.1.10]] — El PRC lo elabora la Municipalidad y consta de memoria explicativa (diagnóstico, estudios técnicos), estudio de factibilidad sanitaria, ordenanza local y planos (1:20.000 a 1:2.500), con firma del Alcalde, Asesor Urbanista y arquitecto director.
 - [[oguc-anexo-ds-57-2023]] — Transitorio D.S. 57/2023: las nuevas exigencias no rigen para planes iniciados antes de su publicación; regula el envío mensual de información de las DOM, y la actualización a 10 años de planes (2 años; 5 si es modificación integral).
 

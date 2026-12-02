@@ -12,8 +12,8 @@ vigencia: vigente
 url_fuente: https://www.minvu.gob.cl/wp-content/uploads/2019/06/DDU-ESP-060-09.pdf
 paginas: 2
 transcripcion: {metodo: 'imagen, una pasada Opus + cotejo automático de cifras con OCR', fecha: '2026-11-30', revisada: false}
-resumen: ''
-palabras_clave: []
+resumen: "Aplica los arts. 4.2.10 y 4.2.15 OGUC: el número y ancho de escaleras de evacuación se calcula por la carga de ocupación; si se exigen dos o más deben ser vías alternativas, independientes y aisladas, y una escalera única en edificios de 10 o más pisos termina en terraza de evacuación."
+palabras_clave: ["escalera de evacuación", "art. 4.2.10 OGUC", "art. 4.2.15 OGUC", "carga de ocupación", "terraza de evacuación", "vías de evacuación", "ancho de escaleras", "edificios de 10 o más pisos"]
 relaciones:
   interpreta: [oguc-4.2.10, oguc-4.2.15]
   cita: [lguc-4, oguc-4.2.4]

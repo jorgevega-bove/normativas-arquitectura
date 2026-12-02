@@ -12,8 +12,8 @@ vigencia: vigente
 url_fuente: https://www.minvu.gob.cl/wp-content/uploads/2019/06/DDU-ESP-043-07.pdf
 paginas: 2
 transcripcion: {metodo: 'imagen, una pasada Opus + cotejo automático de cifras con OCR', fecha: '2026-11-30', revisada: false}
-resumen: ''
-palabras_clave: []
+resumen: "Un conjunto armónico en dos o más predios (arts. 2.6.15 y 2.6.16 OGUC) debe aprobarse en un solo permiso que acoja todo el proyecto; si ya hay permiso en un predio, se requiere nuevo permiso sin recepción final. No aplican rasantes ni distanciamientos entre predios del proyecto."
+palabras_clave: ["conjunto armónico", "art. 2.6.15 OGUC", "art. 2.6.16 OGUC", "varios predios", "rasantes", "distanciamientos", "permiso único", "modificación de proyecto"]
 relaciones:
   interpreta: [oguc-2.6.15, oguc-2.6.16]
   cita: [lguc-4, oguc-2.6.3]
@@ -90,7 +90,7 @@ DISTRIBUCIÓN.
 ## Referenciado por
 
 ### Citado por
-- [[ddu-287]] — Circular DDU 287
+- [[ddu-287]] — Revisa circulares a la luz de las leyes 20.417, 20.703, 20.772 y 20.791: deja sin efecto numerosas DDU (22, 23, 84, 123, 127, 157, 164, 174, 179, 201, 202, 261, 263, 273 y varias específicas) y modifica otras (156, 207, 218, 278), con el motivo de cada caso.
 
 ### Mencionado en
 - [[tema-conjunto-armonico-fusion]] — Entrada para el conjunto armónico (condiciones de dimensión y localización, aumentos de constructibilidad y altura, proyectos en varios predios) y el +30% de constructibilidad por fusión (art. 63 LGUC). GENERADO.

@@ -31,7 +31,7 @@ relaciones:
 ## Referenciado por
 
 ### Citado por
-- [[ddu-283]] — Circular DDU 283
+- [[ddu-283]] — Instruye sobre los planos de detalle (art. 28 bis y art. 59 inc. 2 LGUC): solo grafican con exactitud una afectación de utilidad pública ya fijada por el plan regulador, sin crear ni modificar declaratorias; fija escala, plazo de seis meses, aprobación y publicidad.
 
 ### Mencionado en
 - [[oguc-titulo-1-cap-1]] — Normas de competencia, definiciones y plazos de la OGUC (arts. 1.1.1 a 1.1.7).

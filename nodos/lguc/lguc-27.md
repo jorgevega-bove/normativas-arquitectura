@@ -36,11 +36,11 @@ La Ordenanza General podrá establecer mecanismos de reporte y seguimiento peri�
 ## Referenciado por
 
 ### Citado por
-- [[ddu-455]] — Circular DDU 455
-- [[ddu-469]] — Circular DDU 469
-- [[ddu-473]] — Circular DDU 473
-- [[ddu-492]] — Circular DDU 492
-- [[ddu-544]] — Circular DDU 544
+- [[ddu-455]] — Recopila y complementa las instrucciones sobre el art. 55 LGUC y el DL 3.516: división de predios rústicos, subdivisiones y permisos de edificación en el área rural, y concepto de nuevo núcleo urbano. Modifica las DDU 267, 219 y 218 y deja sin efecto la DDU 216.
+- [[ddu-469]] — Instruye sobre la habilitación normativa de terrenos (art. 4 de la Ley 21.450): terrenos aplicables, procedimiento para fijar normas urbanísticas especiales (resolución de inicio, aprobación del Concejo), evaluación ambiental y efectos. Modificada por DDU 480.
+- [[ddu-473]] — Instruye cómo adaptar los procedimientos de modificación de planes reguladores tramitados por el art. 50 LGUC para que continúen como habilitación normativa de terrenos (Ley 21.450): resolución de inicio, diagnóstico, EAE y aprobación del Concejo. Modificada por DDU 480.
+- [[ddu-492]] — Instruye el contenido, antecedentes y oportunidad para solicitar el informe de procedencia de Consulta Indígena (Convenio 169 OIT, D.S. 66/2013) al elaborar o modificar IPT, antes de la consulta pública del anteproyecto. Modifica la DDU 430.
+- [[ddu-544]] — Responde consultas sobre la habilitación normativa de terrenos (HNT, arts. 92-99 LGUC) tras la ley 21.807: bienes públicos urbanos relevantes, análisis de pertinencia, equipamiento, zonas de conservación histórica y vigencia de las normas especiales. Complementa DDU 530 y 541.
 - [[def-oguc-areas-de-desarrollo-prioritario-para-viviendas-de-interes-publico]] — Norma de resguardo con que los planes reguladores intercomunales o metropolitanos identifican áreas urbanas para integración social en torno a infraestructura pública y promover vivienda de interés público (art. 27 LGUC).
 - [[lguc-184-bis]] — Las viviendas de interés público originadas en incentivos o condiciones se singularizan en permisos y recepciones; las pagadas solo con apoyo estatal solo se revenden a beneficiarios, y antes de la prohibición exigen autorización del Serviu.
 - [[oguc-1.1.2]] — Glosario de unos 200 términos técnicos de la Ordenanza (antejardín, rasante, altura, coeficientes, superficie edificada, obras, zonas, estudios), con "urbanizar" y "urbanización voluntaria". Prevalecen sobre las definiciones de los IPT.
@@ -54,11 +54,11 @@ La Ordenanza General podrá establecer mecanismos de reporte y seguimiento peri�
 - [[oguc-7.5.2]] — Proyecto de interés público es el que considera viviendas de interés público o bienes públicos urbanos relevantes, según el art. 27 de la LGUC.
 
 ### Interpretado por
-- [[ddu-466]] — Circular DDU 466
-- [[ddu-480]] — Circular DDU 480
-- [[ddu-499]] — Circular DDU 499
-- [[ddu-530]] — Circular DDU 530
-- [[ddu-540]] — Circular DDU 540
+- [[ddu-466]] — Informa la Ley 21.450 sobre integración social en la planificación urbana, gestión de suelo y Plan de Emergencia Habitacional, que modifica la LGUC (nuevas exigencias e incentivos en planes, planes maestros de regeneración) y las leyes orgánicas del MINVU. Modificada por DDU 480.
+- [[ddu-480]] — Informa de modo general las modificaciones de la Ley 21.558 a la ley de Gestión de Suelo para la Integración Social (Ley 21.450): amplía la habilitación normativa de terrenos a viviendas de interés público (art. 27 LGUC). Modifica las DDU 466, 469, 472 y 473.
+- [[ddu-499]] — Las viviendas de interés público (art. 27 LGUC) pueden destinarse al subsidio de arriendo; sus características las fijan los reglamentos del programa, y deben quedar singularizadas en permisos y recepciones (art. 184 bis LGUC).
+- [[ddu-530]] — Informa la publicación de la ley 21.807, que moderniza el sistema de planificación territorial, y resume sus principales modificaciones a la LGUC, a leyes orgánicas y sus disposiciones transitorias.
+- [[ddu-540]] — Instruye sobre los arts. 183 y 184 LGUC: define condiciones (requisitos obligatorios) e incentivos (incrementos voluntarios) en las normas urbanísticas de los IPT, sus principios, lineamientos y su vínculo con el art. 28 nonies; en el marco del D.S. 29/2024.
 
 ### Mencionado en
 - [[lguc-titulo-2-cap-1]] — Definiciones de planificación urbana en la LGUC: artículos 27, 27 bis y 27 ter.

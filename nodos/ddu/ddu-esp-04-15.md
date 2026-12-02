@@ -12,8 +12,8 @@ vigencia: vigente
 url_fuente: https://www.minvu.gob.cl/wp-content/uploads/2019/06/DDU-ESPECIFICA-04-Cir0303.pdf
 paginas: 2
 transcripcion: {metodo: 'imagen, una pasada Opus + cotejo automático de cifras con OCR', fecha: '2026-11-30', revisada: false}
-resumen: ''
-palabras_clave: []
+resumen: "Complementa la DDU 271 según el dictamen CGR 39.258/2015: la autorización de modificación o rectificación de deslindes del DOM (art. 67 LGUC) no certifica los deslindes, pues los municipios no tienen facultad legal para certificarlos."
+palabras_clave: ["art. 67 LGUC", "certificado de deslindes", "rectificación de deslindes", "modificación de deslindes", "director de obras municipales", "dictamen CGR 39.258", "Ley 20.703", "DDU 271"]
 relaciones:
   interpreta: [lguc-67]
   cita: [lguc-4, ddu-271]

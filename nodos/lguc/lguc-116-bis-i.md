@@ -31,11 +31,11 @@ Este régimen también será aplicable a la franja de 500 metros contigua al lí
 ## Referenciado por
 
 ### Citado por
-- [[ddu-252]] — Circular DDU 252
+- [[ddu-252]] — Instruye el régimen transitorio de los arts. 4 y 5 de la Ley 20.599 para torres soporte de antenas preexistentes: en territorios saturados, zonas de interés turístico y áreas sensibles, con obligación de colocalización o de minimizar y compensar el impacto, y los procedimientos respectivos.
 - [[lguc-116-bis-e]] — Regula torres soporte de antenas de telecomunicaciones en áreas urbanas y rurales, con exigencias especiales en áreas de riesgo y protección y reglas de altura y distancia; remite a los arts. 116 bis F a I.
 
 ### Interpretado por
-- [[ddu-254]] — Circular DDU 254
+- [[ddu-254]] — Complementa la DDU 252 sobre el art. 4 transitorio de la Ley 20.599: precisa cuándo procede una estructura adicional, que el valor de reemplazo de la torre abarca el proyecto completo y no solo la estructura, y el certificado de la Subsecretaría de Telecomunicaciones en la colocalización.
 
 ### Mencionado en
 - [[lguc-titulo-3-cap-2-parrafo-1]] — Permisos: artículos 116 a 120, incluidos los 116 bis A a I, 118 bis, ter y quáter, y 119 bis.

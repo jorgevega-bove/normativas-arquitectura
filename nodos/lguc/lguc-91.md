@@ -24,10 +24,10 @@ relaciones:
 ## Referenciado por
 
 ### Citado por
-- [[ddu-544]] — Circular DDU 544
+- [[ddu-544]] — Responde consultas sobre la habilitación normativa de terrenos (HNT, arts. 92-99 LGUC) tras la ley 21.807: bienes públicos urbanos relevantes, análisis de pertinencia, equipamiento, zonas de conservación histórica y vigencia de las normas especiales. Complementa DDU 530 y 541.
 
 ### Interpretado por
-- [[ddu-466]] — Circular DDU 466
+- [[ddu-466]] — Informa la Ley 21.450 sobre integración social en la planificación urbana, gestión de suelo y Plan de Emergencia Habitacional, que modifica la LGUC (nuevas exigencias e incentivos en planes, planes maestros de regeneración) y las leyes orgánicas del MINVU. Modificada por DDU 480.
 
 ### Mencionado en
 - [[lguc-titulo-2-cap-8]] — Regeneración de barrios o conjuntos habitacionales de vivienda de interés público altamente segregados o deteriorados: artículos 87 a 91.

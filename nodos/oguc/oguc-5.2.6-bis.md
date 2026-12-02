@@ -30,7 +30,7 @@ De existir modificaciones o cambios al proyecto aprobado, deberán acompañarse,
 ## Referenciado por
 
 ### Citado por
-- [[ddu-534]] — Circular DDU 534
+- [[ddu-534]] — Aclara la aplicación del D.S. 28/2024 y D.S. 10/2025 en zonas declaradas afectadas por catástrofe (ley 20.582, art. 116 bis D LGUC): permisos, recepciones y declaraciones juradas. Deja sin efecto o modifica varias circulares anteriores, entre ellas DDU 232, 242, 245 y 431.
 
 ### Mencionado en
 - [[oguc-titulo-5-cap-2]] — Capítulo sobre fiscalización de obras y recepciones (arts. 5.2.1 a 5.2.10): inspección de la DOM, recepción definitiva total o parcial, documentos exigidos, ocupación antes de recibir y plano para Bomberos.

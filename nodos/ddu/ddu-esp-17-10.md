@@ -12,8 +12,8 @@ vigencia: vigente
 url_fuente: https://www.minvu.gob.cl/wp-content/uploads/2019/06/DDU-ESP-017-10.pdf
 paginas: 3
 transcripcion: {metodo: 'imagen, una pasada Opus + cotejo automático de cifras con OCR', fecha: '2026-11-30', revisada: false}
-resumen: ''
-palabras_clave: []
+resumen: "Aclara que el plan de evacuación exigido por el inc. 3 del art. 144 LGUC (Ley 20.389) para la recepción definitiva de edificios con carga de ocupación igual o superior a 100 personas se aplica incluso a obras con permiso anterior a la ley."
+palabras_clave: ["plan de evacuación", "art. 144 LGUC", "Ley 20.389", "recepción definitiva", "carga de ocupación 100 personas", "Bomberos", "permiso anterior", "vías de evacuación"]
 relaciones:
   interpreta: [lguc-144]
   cita: [lguc-4]

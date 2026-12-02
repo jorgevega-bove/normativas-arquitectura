@@ -12,8 +12,8 @@ vigencia: vigente
 url_fuente: https://www.minvu.gob.cl/wp-content/uploads/2019/06/DDU-ESP-012-08.pdf
 paginas: 2
 transcripcion: {metodo: 'imagen, una pasada Opus + cotejo automático de cifras con OCR', fecha: '2026-11-30', revisada: false}
-resumen: ''
-palabras_clave: []
+resumen: "Aclara que si el plan regulador no fija distanciamientos para subterráneos (art. 2.6.3 inc. 13 N°1 OGUC), estos pueden adosarse al deslinde, excepto bajo el antejardín (salvo rampa de acceso), con informe de seguridad y estabilidad si se adosan a vecinos."
+palabras_clave: ["subterráneos", "distanciamientos", "art. 2.6.3 OGUC", "antejardín", "adosamiento al deslinde", "estabilidad estructural", "absorción de aguas lluvia", "plan regulador comunal"]
 relaciones:
   interpreta: [oguc-2.6.3]
   cita: [lguc-4]
@@ -91,7 +91,7 @@ DISTRIBUCIÓN.
 ## Referenciado por
 
 ### Citado por
-- [[ddu-esp-01-11]] — Circular DDU-Específica N° 01/2011
+- [[ddu-esp-01-11]] — Aclara el art. 2.6.3 inc. 13 OGUC sobre subterráneos: sin norma del plan regulador, pueden adosarse (excepto bajo el antejardín) con 70% máximo de ocupación en el primer subterráneo; si el plan regula distanciamientos, estos prevalecen. Reemplaza la DDU específica 05/2010.
 
 ### Mencionado en
 - [[tema-subterraneos]] — Entrada para subterráneos: definición, adosamiento a deslindes y bajo antejardín, ocupación del 70%, constructibilidad, excavaciones y socalzados, evacuación y seguridad. GENERADO.

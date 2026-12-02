@@ -12,8 +12,8 @@ vigencia: vigente
 url_fuente: https://www.minvu.gob.cl/wp-content/uploads/2019/06/ddu-esp-037-09.pdf
 paginas: 2
 transcripcion: {metodo: 'imagen, una pasada Opus + cotejo automático de cifras con OCR', fecha: '2026-11-30', revisada: false}
-resumen: ''
-palabras_clave: []
+resumen: "Una postergación de permisos vigente (art. 117 LGUC) afecta las solicitudes de cambio de destino solo si estas requieren permisos del art. 116 LGUC y de los Títulos 3 y 5 OGUC (urbanización y construcción)."
+palabras_clave: ["cambio de destino", "postergación de permisos", "art. 117 LGUC", "art. 145 LGUC", "art. 116 LGUC", "art. 1.4.18 OGUC", "congelamiento de permisos"]
 relaciones:
   interpreta: [lguc-117, lguc-145]
   cita: [lguc-4, lguc-116, oguc-1.4.18]

@@ -12,8 +12,8 @@ vigencia: vigente
 url_fuente: https://www.minvu.gob.cl/wp-content/uploads/2019/06/DDU-ESP-019-07.pdf
 paginas: 2
 transcripcion: {metodo: 'imagen, una pasada Opus + cotejo automático de cifras con OCR', fecha: '2026-11-30', revisada: false}
-resumen: ''
-palabras_clave: []
+resumen: "Indica que el DOM puede ordenar la paralización total o parcial de una obra ejecutada en disconformidad con el permiso, mediante resolución fundada (art. 146 LGUC, art. 5.1.21 OGUC), sin perjuicio de recibir parcialmente la parte conforme que pueda habilitarse independientemente."
+palabras_clave: ["paralización de obras", "art. 146 LGUC", "art. 5.1.21 OGUC", "disconformidad con el permiso", "recepción definitiva parcial", "obras de urbanización", "franja afecta a utilidad pública", "facultades del DOM"]
 relaciones:
   interpreta: [lguc-146, oguc-5.1.21]
   cita: [lguc-4, lguc-20, oguc-5.1.16, oguc-5.1.20, oguc-2.2.4]

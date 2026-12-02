@@ -26,10 +26,10 @@ relaciones:
 ## Referenciado por
 
 ### Citado por
-- [[ddu-512]] — Circular DDU 512
+- [[ddu-512]] — El 5% de ocupación en áreas verdes y parques (art. 2.1.30 OGUC) se calcula sobre la superficie de cada parque, no del total del IPT; incluye edificaciones en primer piso, vías internas y estacionamientos sobre el terreno, no los subterráneos.
 
 ### Interpretado por
-- [[ddu-424]] — Circular DDU 424
+- [[ddu-424]] — Precisa que la línea oficial (art. 1.1.2 OGUC) puede ser el deslinde existente, en vialidad existente, o el proyectado, en ensanches y nuevas vías mientras no se materialicen. Relevante para rasantes, antejardín y franjas afectas a utilidad pública.
 
 ### Mencionado en
 - [[tema-antejardin]] — Entrada para lo que se puede construir en el antejardín (caseta, pérgola, estacionamientos de visita), subterráneos y adosamientos bajo o en él, ochavos y cuerpos salientes (balcones, volados). GENERADO.

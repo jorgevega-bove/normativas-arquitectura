@@ -30,16 +30,16 @@ Adicionalmente, sin perjuicio de los distanciamientos mínimos establecidos en e
 ## Referenciado por
 
 ### Citado por
-- [[ddu-456]] — Circular DDU 456
+- [[ddu-456]] — Aplica los incisos vigésimo a vigésimo tercero del art. 2.6.3 OGUC: elementos sobre la azotea (salas de máquinas, terrazas, pérgolas) y pisos mecánicos pueden sobrepasar la altura máxima si cumplen rasantes y límites. Modifica DDU 322 y 168; deja sin efecto DDU 339.
 
 ### Interpretado por
 - [[ddu-168]] — Instruye aplicar los arts. 2.6.11 a 2.6.14 OGUC: la edificación aislada puede sobrepasar rasantes si su sombra y altura no superan las del volumen teórico, con distanciamientos desde 10,50 m. Modificada por DDU 456.
 - [[ddu-270]] — Instruye sobre el distanciamiento a predios vecinos (1/6, 1/5 o 1/4 de la altura, desde 10,50 m) que el art. 2.6.12 OGUC exige a edificaciones aisladas acogidas al art. 2.6.11, incluso sobre edificación continua.
-- [[ddu-369]] — Circular DDU 369
-- [[ddu-465]] — Circular DDU 465
-- [[ddu-497]] — Circular DDU 497
-- [[ddu-498]] — Circular DDU 498
-- [[ddu-esp-16-08]] — Circular DDU-Específica N° 16/2008
+- [[ddu-369]] — Precisa que las áreas adyacentes con uso espacio público que no se contabilizan en el cálculo de sombras (art. 2.6.12 OGUC) incluyen todo espacio público de las inmediaciones, no solo el que enfrenta directamente al predio; complementa DDU 168, 270 y ESP. 08/09.
+- [[ddu-465]] — Deja sin efecto las DDU específicas 08/2007 (anteproyecto en predios por fusionar, art. 3.1.3 OGUC) y 05/2009 (distanciamiento con retranqueos, art. 2.6.12 OGUC), porque las modificaciones posteriores de la OGUC incorporaron esos criterios.
+- [[ddu-497]] — Aclara que balcones y terrazas no son retranqueos sino parte de la fachada (el distanciamiento del art. 2.6.12 OGUC se mide desde ellos) y que "planta ortogonal" (art. 2.6.13 OGUC) es la de fachadas perpendiculares, para la orientación de rasantes.
+- [[ddu-498]] — Corrige el punto 4 de la DDU-Específica 16/2008 sobre altura del volumen teórico en predio irregular sin límite de altura (art. 2.6.11 OGUC y ss.) y deja sin efecto la DDU-Específica 58/2007, ya recogida en la DDU 456.
+- [[ddu-esp-16-08]] — Precisa que en predios irregulares sin límite de altura que se acogen a rasantes (art. 2.6.11 y ss. OGUC), la altura máxima resulta del volumen teórico y la sombra del proyecto no puede exceder la de este (art. 2.6.12). Numeral 4 reemplazado por DDU 498.
 
 ### Ilustrado por
 - [[ddu-497-fig-1]] — Circular DDU 497, Esquema 1 (sin escala)

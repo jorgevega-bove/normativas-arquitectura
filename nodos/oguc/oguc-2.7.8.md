@@ -29,7 +29,7 @@ En el caso de inmuebles o zonas de conservación histórica, el Plano Seccional 
 - [[oguc-2.1.43]] — Fija los requisitos para declarar zonas o inmuebles de conservación histórica (valor cultural, relevancia urbanística, hito arquitectónico, relación con monumentos nacionales); pueden regirse por normas especiales del art. 2.1.10.
 
 ### Interpretado por
-- [[ddu-400]] — Circular DDU 400
+- [[ddu-400]] — Amplía y reemplaza las instrucciones sobre el art. 60 inciso segundo LGUC para declarar, reglamentar y reconocer áreas de protección de valor patrimonial (inmuebles y zonas de conservación histórica, zonas típicas, monumentos) en los PRC. Deja sin efecto la DDU 240.
 
 ### Mencionado en
 - [[oguc-titulo-2-cap-7]] — Salientes y decoraciones de la edificación sobre la línea de edificación y espacios públicos (arts. 2.7.1 a 2.7.11).

@@ -41,12 +41,12 @@ Lo dispuesto en este artículo será sin perjuicio de las limitaciones estableci
 ## Referenciado por
 
 ### Citado por
-- [[ddu-447]] — Circular DDU 447
+- [[ddu-447]] — Instruye a las DOM sobre las nuevas exigencias de la Ley 20.958 de Aportes al Espacio Público (mitigaciones directas y aportes, art. 70 y arts. 168 ss. LGUC, art. 2.2.5 bis OGUC). Modifica varias circulares y deja sin efecto la DDU 439 y DDU específicas 62/07 y 32/09.
 - [[lguc-121]] — Permite a la DOM autorizar obras en terrenos afectos a expropiación (art. 59) si el propietario renuncia por escritura pública a indemnización; se fija el valor y plazo, y la renuncia se inscribe.
 - [[oguc-7.2.3]] — Permisos simplificados en zonas de catástrofe para reconstruir viviendas o edificaciones dañadas, edificar nuevas dentro de un plan y reponer (aumento máx. 20%); solo normas urbanísticas básicas; declaración jurada de inicio si no hay restricciones.
 
 ### Interpretado por
-- [[ddu-527]] — Circular DDU 527
+- [[ddu-527]] — Aclara el régimen de terrenos declarados de utilidad pública, incluidos los destinados a parque (arts. 59, 59 bis y 121 LGUC): no se rigen por el uso de suelo área verde del art. 2.1.31 OGUC, sino por las reglas especiales de la LGUC. Deja sin efecto la DDU 428.
 
 ### Mencionado en
 - [[lguc-titulo-2-cap-4]] — Uso del suelo urbano: artículos 57 a 64 (incluidos 59 bis y 60 bis).

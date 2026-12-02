@@ -124,9 +124,9 @@ Para los destinos indicados en la TABLA 3, cuando no se presente un Estudio de C
 - [[oguc-4.12.8]] — Locales de forraje o materiales inflamables deben tener resistencia al fuego equivalente a los establecimientos de bodegaje de la Tabla 3 del art. 4.3.4.
 
 ### Interpretado por
-- [[ddu-287]] — Circular DDU 287
-- [[ddu-386]] — Circular DDU 386
-- [[ddu-esp-40-09]] — Circular DDU-Específica N° 40/2009
+- [[ddu-287]] — Revisa circulares a la luz de las leyes 20.417, 20.703, 20.772 y 20.791: deja sin efecto numerosas DDU (22, 23, 84, 123, 127, 157, 164, 174, 179, 201, 202, 261, 263, 273 y varias específicas) y modifica otras (156, 207, 218, 278), con el motivo de cada caso.
+- [[ddu-386]] — Instruye que a un terminal aeroportuario, destino no previsto en las tablas del art. 4.3.4 OGUC, le rigen igualmente las normas de seguridad contra incendio (art. 4.3.1 y ss.), y que la parte de terminal de pasajeros se asimila al destino Reuniones de la Tabla 2.
+- [[ddu-esp-40-09]] — Un estadio nuevo debe cumplir protección contra incendio (arts. 4.3.1, 4.3.3 a 4.3.5 OGUC) aunque no figure en las tablas del 4.3.4; su techumbre tipo marquesina debe protegerse, salvo que cumpla las excepciones del 4.3.5 n° 6. Menciona la Ley 20.324.
 
 ### Mencionado en
 - [[oguc-titulo-4-cap-3]] — Seguridad contra incendio: resistencia al fuego, clasificación de edificios, compartimentación, extintores, redes, detección y alarma (arts. 4.3.1 a 4.3.29).

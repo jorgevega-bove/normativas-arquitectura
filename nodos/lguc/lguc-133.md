@@ -35,13 +35,13 @@ A las ampliaciones de viviendas a que se refiere el inciso primero del artículo
 ## Referenciado por
 
 ### Citado por
-- [[ddu-447]] — Circular DDU 447
+- [[ddu-447]] — Instruye a las DOM sobre las nuevas exigencias de la Ley 20.958 de Aportes al Espacio Público (mitigaciones directas y aportes, art. 70 y arts. 168 ss. LGUC, art. 2.2.5 bis OGUC). Modifica varias circulares y deja sin efecto la DDU 439 y DDU específicas 62/07 y 32/09.
 
 ### Interpretado por
-- [[ddu-182]] — Circular DDU 182
-- [[ddu-304]] — Circular DDU 304
-- [[ddu-esp-23-07]] — Circular DDU-Específica N° 23/2007
-- [[ddu-esp-38-07]] — Circular DDU-Específica N° 38/2007
+- [[ddu-182]] — Instruye sobre construcciones sin permiso (art. 116 LGUC y vigencia del art. 133): se regularizan con las normas vigentes a la solicitud y el art. 20 LGUC, sin omitir documentos; el punto 3 (derogación de recargos) fue dejado sin efecto por la DDU 295.
+- [[ddu-304]] — Instruye sobre el art. 133 LGUC según dictamen CGR 4.056/2016: los recargos municipales por regularizar quedaron derogados por el art. 65 del DL 3.063, pero siguen la regularización como obra nueva y la denuncia al juez de policía local. Deja sin efecto la DDU 295.
+- [[ddu-esp-23-07]] — Instruye que las ampliaciones sin permiso se regularizan según la DDU 182 (art. 133 LGUC), incluso con permiso caducado (art. 1.4.17 OGUC); si hay una obra con permiso vigente, se incorporan como modificación de proyecto (art. 5.1.17 OGUC).
+- [[ddu-esp-38-07]] — Complementa las DDU 182 y Específica 23: el art. 133 LGUC está tácitamente derogado desde 1980, no aplica la "regularización forzada"; la DOM revisa solo normas urbanísticas y otorga el permiso si el proyecto las cumple, previo pago de derechos.
 
 ### Es fundamento de
 - [[tramite-regularizacion-edificacion-anterior-1959]] — Cómo regularizar ante la DOM un edificio de cualquier uso construido antes del 31-07-1959: permiso de obra menor simplificado que solo exige uso de suelo, riesgo, protección y utilidad pública del plan regulador, más normas técnicas de habitabilidad, seguridad, estabilidad e instalaciones; prueba de antigüedad; plazo de obra menor; derechos con rebaja del 50 % según la LGUC. Incluye otras vías de regularización vigentes. GENERADO, no es texto oficial.

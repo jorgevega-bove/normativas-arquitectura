@@ -12,8 +12,8 @@ vigencia: vigente
 url_fuente: https://www.minvu.gob.cl/wp-content/uploads/2019/06/DDU-ESPECIFICA-33-CIR.608.pdf
 paginas: 2
 transcripcion: {metodo: 'imagen, una pasada Opus + cotejo automático de cifras con OCR', fecha: '2026-11-30', revisada: false}
-resumen: ''
-palabras_clave: []
+resumen: "Aclara que el PRC puede permitir o prohibir los destinos del uso residencial del art. 2.1.25 OGUC (vivienda, hogares de acogida, hospedaje), pero no limitarlos con requisitos ajenos a normas urbanísticas, como un número máximo de camas."
+palabras_clave: ["uso de suelo residencial", "destino", "art. 2.1.25 OGUC", "art. 1.1.2 OGUC", "plan regulador comunal", "hospedaje", "número máximo de camas", "hogares de acogida"]
 relaciones:
   interpreta: [oguc-2.1.25, oguc-1.1.2]
   cita: [lguc-4]

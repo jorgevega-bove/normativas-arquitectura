@@ -28,15 +28,15 @@ En caso de incumplimiento del interesado, la Municipalidad podrá desalojar el e
 ## Referenciado por
 
 ### Citado por
-- [[ddu-447]] — Circular DDU 447
-- [[ddu-525]] — Circular DDU 525
+- [[ddu-447]] — Instruye a las DOM sobre las nuevas exigencias de la Ley 20.958 de Aportes al Espacio Público (mitigaciones directas y aportes, art. 70 y arts. 168 ss. LGUC, art. 2.2.5 bis OGUC). Modifica varias circulares y deja sin efecto la DDU 439 y DDU específicas 62/07 y 32/09.
+- [[ddu-525]] — Informa e instruye sobre las normas de la ley 21.718 (agilización de permisos) vigentes desde el 30.05.2025: publicidad mensual de permisos (art. 116 bis C), plazos de otorgamiento y reclamaciones (arts. 118 y 118 bis LGUC); incluye rectificaciones posteriores.
 - [[lguc-59-bis]] — Mientras no se expropie la parte afecta a utilidad pública, no puede aumentarse el volumen existente; se permite reconstruir tras fuerza mayor y una vivienda de hasta dos pisos en lotes sin construcciones; excepciones por el art. 121.
 - [[lguc-125]] — El DOM no da curso a permisos de edificación de los arts. 121, 122 y 123 en terrenos que la municipalidad haya resuelto expropiar según el art. 85.
 - [[lguc-148]] — El alcalde, a petición del DOM, puede ordenar demoler a costa del propietario obras disconformes con la ley o OGUC, fuera de la línea de cierro o en bien nacional de uso público, insalubres, ruinosas, o provisorias no demolidas a tiempo.
 
 ### Interpretado por
-- [[ddu-527]] — Circular DDU 527
-- [[ddu-esp-33-07]] — Circular DDU-Específica N° 33/2007
+- [[ddu-527]] — Aclara el régimen de terrenos declarados de utilidad pública, incluidos los destinados a parque (arts. 59, 59 bis y 121 LGUC): no se rigen por el uso de suelo área verde del art. 2.1.31 OGUC, sino por las reglas especiales de la LGUC. Deja sin efecto la DDU 428.
+- [[ddu-esp-33-07]] — Establece que un proyecto en predio afecto a utilidad pública acogido a la Ley 19.537 debe urbanizar y ceder lo afecto (art. 2.2.4 N°2 OGUC), con estacionamientos y rampas dentro del terreno; el art. 121 LGUC solo opera si no se acoge a la ley.
 
 ### Mencionado en
 - [[lguc-titulo-3-cap-2-parrafo-2]] — Autorizaciones especiales para edificación: artículos 121 a 125.

@@ -12,8 +12,8 @@ vigencia: vigente
 url_fuente: https://www.minvu.gob.cl/wp-content/uploads/2019/06/DDU-ESP-017-08.pdf
 paginas: 2
 transcripcion: {metodo: 'imagen, una pasada Opus + cotejo automático de cifras con OCR', fecha: '2026-11-30', revisada: false}
-resumen: ''
-palabras_clave: []
+resumen: "Informa que el art. 88 LGUC (descuento del mayor valor de la parte no expropiada en la indemnización) quedó derogado desde el D.L. 2.186 de 1978, Ley Orgánica de Procedimiento de Expropiaciones, según la División Jurídica y el dictamen CGR 020802/1979."
+palabras_clave: ["art. 88 LGUC", "expropiación parcial", "indemnización", "derogación", "D.L. 2.186", "declaratoria de utilidad pública", "art. 59 LGUC", "mayor valor"]
 relaciones:
   interpreta: [lguc-88]
   cita: [lguc-4, lguc-59]

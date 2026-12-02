@@ -80,12 +80,12 @@ Las modificaciones a los Planes Reguladores Comunales se sujetarán al mismo pro
 ## Referenciado por
 
 ### Citado por
-- [[ddu-279]] — Circular DDU 279
-- [[ddu-437]] — Circular DDU 437
-- [[ddu-466]] — Circular DDU 466
-- [[ddu-492]] — Circular DDU 492
-- [[ddu-517]] — Circular DDU 517
-- [[ddu-538]] — Circular DDU 538
+- [[ddu-279]] — Instruye sobre declaratorias de utilidad pública del art. 59 LGUC y del artículo transitorio de la Ley 20.791: alcance de "circulaciones", ámbitos de competencia de cada plan (arts. 2.1.3, 2.1.7, 2.1.10, 2.1.15 OGUC) y desafectación. Deja sin efecto las DDU 143, 215, 229 y 238, entre otras.
+- [[ddu-437]] — Instruye que, durante la emergencia sanitaria por COVID-19, corresponde al alcalde determinar la suspensión o extensión de los plazos de postergación de permisos del art. 117 LGUC, según el dictamen CGR 3.610/2020 sobre caso fortuito.
+- [[ddu-466]] — Informa la Ley 21.450 sobre integración social en la planificación urbana, gestión de suelo y Plan de Emergencia Habitacional, que modifica la LGUC (nuevas exigencias e incentivos en planes, planes maestros de regeneración) y las leyes orgánicas del MINVU. Modificada por DDU 480.
+- [[ddu-492]] — Instruye el contenido, antecedentes y oportunidad para solicitar el informe de procedencia de Consulta Indígena (Convenio 169 OIT, D.S. 66/2013) al elaborar o modificar IPT, antes de la consulta pública del anteproyecto. Modifica la DDU 430.
+- [[ddu-517]] — Instruye sobre acceso a la información, promulgación, entrada en vigencia y archivo de los IPT (art. 28 septies LGUC y art. 2.1.4 OGUC), distinguiendo los tramitados antes y después de la Ley 21.078 (15.08.2018).
+- [[ddu-538]] — Instruye cómo los procesos de IPT ya en trámite pueden acogerse a procedimientos y contenidos de la ley 21.807 (art. sexto transitorio), tanto a nivel intercomunal como comunal, y la oportunidad para hacerlo.
 - [[ddu-esp-03-08]] — El beneficio de fusión predial del art. 63 LGUC (+30% de coeficiente de constructibilidad) no permite aumentar la densidad máxima fijada por el plan regulador; esta solo se aumenta por las vías que la circular indica.
 - [[oguc-2.1.6]] — Municipios, gobiernos regionales y servicios informan a la Seremi nueve hitos de elaboración y aprobación de planes reguladores (inicio, imagen objetivo, acuerdo, consulta, aprobación, promulgación, publicación), por lo general en 15 días.
 - [[oguc-2.1.10]] — El PRC lo elabora la Municipalidad y consta de memoria explicativa (diagnóstico, estudios técnicos), estudio de factibilidad sanitaria, ordenanza local y planos (1:20.000 a 1:2.500), con firma del Alcalde, Asesor Urbanista y arquitecto director.
@@ -93,11 +93,11 @@ Las modificaciones a los Planes Reguladores Comunales se sujetarán al mismo pro
 - [[oguc-anexo-ds-33-2002]] — Transitorio del D.S. 33/2002: el nuevo procedimiento de aprobación de planes reguladores comunales rige para los que inicien su tramitación desde su publicación; régimen especial para los ya iniciados.
 
 ### Interpretado por
-- [[ddu-118]] — Circular DDU 118
-- [[ddu-400]] — Circular DDU 400
-- [[ddu-438]] — Circular DDU 438
-- [[ddu-481]] — Circular DDU 481
-- [[ddu-493]] — Circular DDU 493
+- [[ddu-118]] — Aclara que si el municipio no ha constituido el Consejo Económico y Social Comunal, basta certificación del ministro de fe municipal para dar por cumplida la consulta de los N°3 y 5 del art. 43 LGUC y art. 2.1.11 OGUC en el plan regulador.
+- [[ddu-400]] — Amplía y reemplaza las instrucciones sobre el art. 60 inciso segundo LGUC para declarar, reglamentar y reconocer áreas de protección de valor patrimonial (inmuebles y zonas de conservación histórica, zonas típicas, monumentos) en los PRC. Deja sin efecto la DDU 240.
+- [[ddu-438]] — Instruye, según el dictamen CGR 10.084/2020, cómo realizar de forma remota la participación ciudadana de los planes reguladores en pandemia: el municipio la regula por ordenanza (comunal) y la SEREMI en los planes intercomunales (art. 28 octies LGUC).
+- [[ddu-481]] — Informa los cambios que el D.S. 57 (2018) introdujo a la OGUC para adecuarla a las leyes 21.078 y 21.074, e instruye sobre imagen objetivo, procedimiento de aprobación y actualización de IPT, entrada en vigencia y certificado de informaciones previas.
+- [[ddu-493]] — Responde consultas sobre consulta pública y aprobación de la Imagen Objetivo y del Anteproyecto de los IPT, y sobre la información de hitos del proceso; ajusta y complementa la DDU 481.
 
 ### Mencionado en
 - [[oguc-titulo-2-cap-1]] — Planificación urbana y sus instrumentos: planes intercomunales, comunales y seccionales, límite urbano, imagen objetivo, participación, clases de equipamiento, usos de suelo y normas urbanísticas (arts. 2.1.1 a 2.1.43).

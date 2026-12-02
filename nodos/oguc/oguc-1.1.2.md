@@ -935,73 +935,73 @@ Las definiciones de los vocablos contenidos en este artículo prevalecerán sobr
 - [[def-oguc-zona-vertical-de-seguridad]] — Vía vertical de evacuación protegida del fuego que permite desde cualquier nivel hasta la salida evacuar sin ser afectado por fuego, humo o gases.
 
 ### Citado por
-- [[ddu-115]] — Circular DDU 115
-- [[ddu-124]] — Circular DDU 124
-- [[ddu-149]] — Circular DDU 149
+- [[ddu-115]] — Instruye difundir el D.S. 32/2002 (modifica D.S. 201/1999): los edificios existentes con afluencia de público deben cumplir hasta el 31.12.2003 los requisitos de accesibilidad del art. 4.1.7 OGUC, solicitando permiso a la DOM antes del 31.12.2002.
+- [[ddu-124]] — Instruye sobre la fusión de terrenos del art. 63 LGUC y art. 3.1.3 OGUC: los predios fusionados deben quedar bajo un solo dominio y un solo propietario, pudiendo actuar mediante mandato, antes de solicitar cualquier permiso municipal.
+- [[ddu-149]] — Aclara el art. 60 inc. 2 LGUC: si el anteproyecto aprobado (art. 1.4.11 OGUC) no consideró la declaración de Inmueble de Conservación Histórica del plan regulador, no puede exigirse al permiso de edificación ni al de demolición incluido en él (art. 5.1.6 OGUC).
 - [[ddu-168]] — Instruye aplicar los arts. 2.6.11 a 2.6.14 OGUC: la edificación aislada puede sobrepasar rasantes si su sombra y altura no superan las del volumen teórico, con distanciamientos desde 10,50 m. Modificada por DDU 456.
-- [[ddu-171]] — Circular DDU 171
-- [[ddu-235]] — Circular DDU 235
+- [[ddu-171]] — Precisa el art. 2.7.10 OGUC (D.S. 193) sobre instalación de publicidad: en el espacio público no se permiten soportes de carteles salvo que el plan regulador lo autorice, y en propiedad privada rigen las normas urbanísticas y los instrumentos de planificación.
+- [[ddu-235]] — Tras la Ley 20.389 que modificó los arts. 142 y 144 LGUC, entrega criterios para el Plan de Evacuación que debe ingresarse a Bomberos al pedir recepción definitiva de edificios con carga de ocupación de 100 o más personas: contenido, autor especialista y objetivos.
 - [[ddu-270]] — Instruye sobre el distanciamiento a predios vecinos (1/6, 1/5 o 1/4 de la altura, desde 10,50 m) que el art. 2.6.12 OGUC exige a edificaciones aisladas acogidas al art. 2.6.11, incluso sobre edificación continua.
-- [[ddu-306]] — Circular DDU 306
-- [[ddu-327]] — Circular DDU 327
-- [[ddu-332]] — Circular DDU 332
-- [[ddu-345]] — Circular DDU 345
-- [[ddu-354]] — Circular DDU 354
-- [[ddu-361]] — Circular DDU 361
-- [[ddu-365]] — Circular DDU 365
-- [[ddu-366]] — Circular DDU 366
-- [[ddu-372]] — Circular DDU 372
-- [[ddu-373]] — Circular DDU 373
-- [[ddu-376]] — Circular DDU 376
-- [[ddu-383]] — Circular DDU 383
-- [[ddu-388]] — Circular DDU 388
-- [[ddu-401]] — Circular DDU 401
-- [[ddu-419]] — Circular DDU 419
-- [[ddu-423]] — Circular DDU 423
-- [[ddu-448]] — Circular DDU 448
-- [[ddu-449]] — Circular DDU 449
-- [[ddu-450]] — Circular DDU 450
-- [[ddu-455]] — Circular DDU 455
-- [[ddu-456]] — Circular DDU 456
-- [[ddu-459]] — Circular DDU 459
-- [[ddu-460]] — Circular DDU 460
-- [[ddu-466]] — Circular DDU 466
-- [[ddu-469]] — Circular DDU 469
-- [[ddu-479]] — Circular DDU 479
-- [[ddu-497]] — Circular DDU 497
-- [[ddu-498]] — Circular DDU 498
-- [[ddu-506]] — Circular DDU 506
-- [[ddu-511]] — Circular DDU 511
-- [[ddu-512]] — Circular DDU 512
-- [[ddu-513]] — Circular DDU 513
-- [[ddu-521]] — Circular DDU 521
-- [[ddu-527]] — Circular DDU 527
-- [[ddu-528]] — Circular DDU 528
-- [[ddu-534]] — Circular DDU 534
-- [[ddu-536]] — Circular DDU 536
-- [[ddu-538]] — Circular DDU 538
-- [[ddu-540]] — Circular DDU 540
-- [[ddu-546]] — Circular DDU 546
-- [[ddu-552]] — Circular DDU 552
-- [[ddu-esp-02-07]] — Circular DDU-Específica N° 02/2007
+- [[ddu-306]] — Aclara que se pueden obtener varios permisos de obra menor simultáneos en galerías y centros comerciales abiertos con un solo rol (art. 5.1.4 OGUC), para locales independientes, siempre que la edificación tenga recepción definitiva.
+- [[ddu-327]] — Concluye que una estación de servicio automotor en faja fiscal del MOP, en área urbana, requiere permiso de edificación (art. 116 LGUC): no es infraestructura ni obra del Estado, sino equipamiento clase comercio (art. 2.1.33 OGUC).
+- [[ddu-332]] — Indica que una infraestructura energética que no forma parte de una red (p. ej. central hidroeléctrica) no puede localizarse sobre el álveo o cauce según el IPT, porque las aguas no son uso de suelo; los permisos los dan las autoridades sectoriales (arts. 2.1.29 y 2.1.30 OGUC).
+- [[ddu-345]] — Establece que las minibodegas en arriendo que no sean establecimientos industriales o de bodegaje calificados (art. 4.14.2) son unidades funcionales independientes, por lo que sus muros divisorios cumplen el art. 4.3.3 OGUC; en viviendas, bodegas según art. 4.3.5 n° 16.
+- [[ddu-354]] — Define que el volumen teórico y el volumen del edificio para comparar sombras (art. 2.6.11 y ss. OGUC) excluyen adosamientos y elementos exteriores del inciso 20 del art. 2.6.3; complementa la DDU 168 y deja sin efecto la DDU ESP. 08/2009.
+- [[ddu-361]] — Precisa la Ley 21.014 (art. 18 LGUC): la publicidad e información al comprador debe indicar superficie total y útil, terrazas, bodegas y estacionamientos, y se incorpora al contrato; define esas superficies según el art. 1.1.2 OGUC.
+- [[ddu-365]] — Aclara que un permiso no puede abarcar dos o más predios, salvo conjunto armónico (arts. 2.6.15 y 2.6.16 OGUC), que puede emplazarse en predios colindantes con un solo permiso y exceptuarse de rasantes y distanciamientos entre ellos; deja sin efecto la DDU ESP. 15/2007.
+- [[ddu-366]] — Precisa el art. 1.4.7 OGUC: el proyecto que se ajusta al anteproyecto aprobado debe mantener sus elementos sustantivos (destinos y volumetría general), y el aumento de hasta 20% de constructibilidad no puede alterarlos; deja sin efecto la DDU ESP. 30/2008.
+- [[ddu-372]] — Concluye que no es exigible vestíbulo contiguo a la zona vertical de seguridad inferior en subterráneos de edificios con menos de 10 pisos subterráneos, pues el n° 7 del art. 4.3.7 OGUC lo exige solo en edificios de 10 o más pisos de altura.
+- [[ddu-373]] — Precisa que la superficie de patio exigida a viviendas económicas (art. 6.1.8 OGUC) no se cumple con patios habilitados sobre losas de azoteas o terrazas, aunque se cumpla la accesibilidad del art. 4.1.7 y la ruta accesible del art. 2.6.17.
+- [[ddu-376]] — Concluye que un supermercado (equipamiento, clase comercio) con una panadería anexa no requiere calificación industrial del art. 4.14.2 OGUC para su permiso de edificación, pues esta exigencia rige para usos de actividades productivas.
+- [[ddu-383]] — Precisa que una plaza que cuente con especies vegetales y elementos complementarios puede ser considerada área verde, por lo que en ella pueden autorizarse construcciones conforme al art. 2.1.30 OGUC (complementarias o de equipamiento, hasta 5% del área).
+- [[ddu-388]] — Indica que las lagunas cristalinas o lagunas-piscinas, en tanto puedan calificarse como piscinas, no requieren permiso del DOM solo si cumplen el art. 5.1.2 N°6 OGUC (piscinas privadas a más de 1,5 m del deslinde); el DOM lo califica caso a caso.
+- [[ddu-401]] — Aclara que la exigencia de estacionamientos para bicicletas (art. 2.4.1 bis OGUC) solo exceptúa la vivienda unifamiliar con salida independiente a vía pública; los condominios de copropiedad inmobiliaria (tipo A o B) sí deben cumplirla, calculando la carga de ocupación según el art. 4.2.4 OGUC.
+- [[ddu-419]] — Aclara que las edificaciones con destinos complementarios al área verde (pérgolas, miradores, juegos, quioscos; art. 1.1.2 OGUC) no generan superficie edificada y, si cumplen el art. 5.1.2 OGUC, quedan exentas de permiso del DOM, en áreas de los arts. 2.1.30 y 2.1.31.
+- [[ddu-423]] — Aclara el art. 2.1.31 OGUC (uso Área Verde): solo admite edificios de uso público o con destinos complementarios, con ocupación máxima del 20% del predio (incluyendo vialidad interna y estacionamientos) y áreas verdes equivalentes a 4 veces la superficie usada para la recepción definitiva.
+- [[ddu-448]] — Marco legal y metodológico para elaborar los Planes de Inversiones en Infraestructura de Movilidad y Espacio Público (PIIMEP) comunales e intercomunales (arts. 176 a 178 LGUC, arts. 2.8.1 y 2.8.2 OGUC). Ajusta lo instruido en la DDU 439.
+- [[ddu-449]] — Informa que el DS 16/2020 modificó el DS 14/2017 por la Ley 21.284, difiriendo la exigibilidad de la Ley de Aportes (18.11.2020 aportes; 18.11.2021 mitigaciones); entre ambas fechas solo cabe aportes en dinero (art. 70 LGUC). Modificada por DDU 547.
+- [[ddu-450]] — Los aerogeneradores (torre, rotor, aspas y buje) son instalaciones y no edificaciones, por lo que no requieren permiso de la DOM ni les aplican distanciamientos y rasantes (art. 2.6.3 OGUC); sí requieren permiso las edificaciones del parque eólico (art. 2.1.29 OGUC).
+- [[ddu-455]] — Recopila y complementa las instrucciones sobre el art. 55 LGUC y el DL 3.516: división de predios rústicos, subdivisiones y permisos de edificación en el área rural, y concepto de nuevo núcleo urbano. Modifica las DDU 267, 219 y 218 y deja sin efecto la DDU 216.
+- [[ddu-456]] — Aplica los incisos vigésimo a vigésimo tercero del art. 2.6.3 OGUC: elementos sobre la azotea (salas de máquinas, terrazas, pérgolas) y pisos mecánicos pueden sobrepasar la altura máxima si cumplen rasantes y límites. Modifica DDU 322 y 168; deja sin efecto DDU 339.
+- [[ddu-459]] — Las edificaciones, instalaciones y redes de calefacción distrital son infraestructura energética (art. 2.1.29 OGUC), pues la expresión "tales como" hace que el listado de la norma no sea taxativo.
+- [[ddu-460]] — El "aumento del volumen de construcción" del art. 62 LGUC significa aumento de superficie edificada mediante ampliación. En terrenos congelados solo se permite para mitigar impactos ambientales o mejorar la calidad de la edificación; vale también para viviendas.
+- [[ddu-466]] — Informa la Ley 21.450 sobre integración social en la planificación urbana, gestión de suelo y Plan de Emergencia Habitacional, que modifica la LGUC (nuevas exigencias e incentivos en planes, planes maestros de regeneración) y las leyes orgánicas del MINVU. Modificada por DDU 480.
+- [[ddu-469]] — Instruye sobre la habilitación normativa de terrenos (art. 4 de la Ley 21.450): terrenos aplicables, procedimiento para fijar normas urbanísticas especiales (resolución de inicio, aprobación del Concejo), evaluación ambiental y efectos. Modificada por DDU 480.
+- [[ddu-479]] — Las cubiertas de circulaciones, lateralmente abiertas, exigidas a establecimientos de educación parvularia por el D.S. 548 de Educación, pueden ejecutarse en antejardines como obras "de similar naturaleza" del art. 2.5.8 OGUC, si el IPT no lo prohíbe.
+- [[ddu-497]] — Aclara que balcones y terrazas no son retranqueos sino parte de la fachada (el distanciamiento del art. 2.6.12 OGUC se mide desde ellos) y que "planta ortogonal" (art. 2.6.13 OGUC) es la de fachadas perpendiculares, para la orientación de rasantes.
+- [[ddu-498]] — Corrige el punto 4 de la DDU-Específica 16/2008 sobre altura del volumen teórico en predio irregular sin límite de altura (art. 2.6.11 OGUC y ss.) y deja sin efecto la DDU-Específica 58/2007, ya recogida en la DDU 456.
+- [[ddu-506]] — Instruye la aplicación del art. 124 LGUC sobre construcciones provisorias: autorización excepcional y discrecional de la DOM, por una sola vez, con plazo máximo, recepción y retiro de las obras; también en antejardines. Modifica la DDU 330.
+- [[ddu-511]] — Informa la publicación de la Ley 21.718 sobre agilización de permisos de construcción y sus fechas de vigencia por grupos (14.01.2025, 30.05.2025 y sujetas a OGUC); incorpora el frente predial mínimo. Deja sin efecto la DDU 487.
+- [[ddu-512]] — El 5% de ocupación en áreas verdes y parques (art. 2.1.30 OGUC) se calcula sobre la superficie de cada parque, no del total del IPT; incluye edificaciones en primer piso, vías internas y estacionamientos sobre el terreno, no los subterráneos.
+- [[ddu-513]] — Informa e instruye sobre las modificaciones de la Ley 21.718 a la LGUC (arts. 11, 12, 116, 116 bis, 143, 144, 145 bis, entre otros) y a la Ley 21.450 que rigen desde el 14.01.2025, sobre permisos, plazos y recepciones.
+- [[ddu-521]] — Informa la Ley 21.725, que amplía los plazos del procedimiento simplificado de regularización de viviendas de autoconstrucción (Ley 20.898), reemplaza formularios e imparte instrucciones. Deja sin efecto la DDU 467.
+- [[ddu-527]] — Aclara el régimen de terrenos declarados de utilidad pública, incluidos los destinados a parque (arts. 59, 59 bis y 121 LGUC): no se rigen por el uso de suelo área verde del art. 2.1.31 OGUC, sino por las reglas especiales de la LGUC. Deja sin efecto la DDU 428.
+- [[ddu-528]] — Instruye que las ordenanzas municipales solo pueden exigir tratamiento del espacio público (mobiliario, iluminación, pavimentos peatonales, vegetación) en obras de urbanización y superficies cedidas (art. 3.2.11 OGUC); no pueden añadir exigencias propias de la LGUC/OGUC. Recoge el dictamen CGR E111407/2025.
+- [[ddu-534]] — Aclara la aplicación del D.S. 28/2024 y D.S. 10/2025 en zonas declaradas afectadas por catástrofe (ley 20.582, art. 116 bis D LGUC): permisos, recepciones y declaraciones juradas. Deja sin efecto o modifica varias circulares anteriores, entre ellas DDU 232, 242, 245 y 431.
+- [[ddu-536]] — Imparte instrucciones para impedir los loteos irregulares o brujos, recordando las obligaciones del urbanizador (arts. 70, 134, 135 y 136 LGUC; art. 2.2.4 OGUC), la prohibición de enajenar sin urbanizar y el rol de notarios, conservadores y SEREMI (art. 15 ley 20.234).
+- [[ddu-538]] — Instruye cómo los procesos de IPT ya en trámite pueden acogerse a procedimientos y contenidos de la ley 21.807 (art. sexto transitorio), tanto a nivel intercomunal como comunal, y la oportunidad para hacerlo.
+- [[ddu-540]] — Instruye sobre los arts. 183 y 184 LGUC: define condiciones (requisitos obligatorios) e incentivos (incrementos voluntarios) en las normas urbanísticas de los IPT, sus principios, lineamientos y su vínculo con el art. 28 nonies; en el marco del D.S. 29/2024.
+- [[ddu-546]] — Precisa que las pérgolas que sean elementos exteriores sobrepuestos que no requieren cimientos (art. 5.1.2 N°2 OGUC), incluso con cubierta liviana, no necesitan permiso ni declaración jurada y no generan superficie edificada (art. 5.1.11); complementa la DDU 542.
+- [[ddu-552]] — Precisa las profesiones idóneas de los especialistas que suscriben el estudio fundado de riesgo (art. 2.1.17 inc. 5 OGUC) en predios con falla geológica, según dictamen CGR E144502/2025: en general geólogo o ingeniero civil geólogo, y otros profesionales según la amenaza.
+- [[ddu-esp-02-07]] — Aclara que "urbanización suficiente" se asocia a la definición de subdivisión (art. 1.1.2 OGUC) y que las subdivisiones y construcciones en terreno rústico del art. 55 LGUC siguen el art. 2.1.19 OGUC; la SEREMI fija en su informe el grado mínimo de urbanización.
 - [[ddu-esp-03-08]] — El beneficio de fusión predial del art. 63 LGUC (+30% de coeficiente de constructibilidad) no permite aumentar la densidad máxima fijada por el plan regulador; esta solo se aumenta por las vías que la circular indica.
-- [[ddu-esp-03-14]] — Circular DDU-Específica N° 03/2014
-- [[ddu-esp-06-07]] — Circular DDU-Específica N° 06/2007
-- [[ddu-esp-12-09]] — Circular DDU-Específica N° 12/2009
-- [[ddu-esp-12-10]] — Circular DDU-Específica N° 12/2010
-- [[ddu-esp-13-08]] — Circular DDU-Específica N° 13/2008
-- [[ddu-esp-13-09]] — Circular DDU-Específica N° 13/2009
-- [[ddu-esp-14-07]] — Circular DDU-Específica N° 14/2007
-- [[ddu-esp-21-07]] — Circular DDU-Específica N° 21/2007
-- [[ddu-esp-24-07]] — Circular DDU-Específica N° 24/2007
-- [[ddu-esp-30-09]] — Circular DDU-Específica N° 30/2009
-- [[ddu-esp-47-07]] — Circular DDU-Específica N° 47/2007
-- [[ddu-esp-47-09]] — Circular DDU-Específica N° 47/2009
-- [[ddu-esp-49-07]] — Circular DDU-Específica N° 49/2007
-- [[ddu-esp-53-07]] — Circular DDU-Específica N° 53/2007
-- [[ddu-esp-61-09]] — Circular DDU-Específica N° 61/2009
-- [[ddu-esp-63-09]] — Circular DDU-Específica N° 63/2009
-- [[ddu-esp-71-07]] — Circular DDU-Específica N° 71/2007
+- [[ddu-esp-03-14]] — Aclara que, si el plan regulador no fija la profundidad de la edificación continua (art. 2.6.1 OGUC), esta es de libre determinación del arquitecto, respetando altura máxima y demás normas. Recuerda requisitos de la edificación continua y su relación con el adosamiento (art. 2.6.2).
+- [[ddu-esp-06-07]] — Precisa cómo calcular los derechos municipales por modificación de proyectos de edificación (art. 5.1.14 N°5 OGUC): el presupuesto se calcula proporcionalmente sobre las superficies que modifican su estructura, y el aumento de superficie se cobra como obra nueva (1,5%).
+- [[ddu-esp-12-09]] — Aclara que las ampliaciones de vivienda social por obra menor (art. 166 LGUC; art. 5.1.4 N°2 A OGUC) solo deben cumplir uso de suelo, riesgo y normas técnicas, y que edificaciones anteriores a 1959 se regularizan por obra menor con certificado especial.
+- [[ddu-esp-12-10]] — Instruye que en loteos con construcción simultánea con parte del predio en área de riesgo, la densidad bruta (arts. 2.1.17 y 2.2.5 OGUC) se calcula solo sobre la porción que permite el uso, y las viviendas se emplazan en ella sin promediar (art. 2.1.21).
+- [[ddu-esp-13-08]] — Aclara que la carga de ocupación (art. 4.2.4 OGUC, 1,5 m2/persona) rige en general, pero los locales escolares se rigen por la tabla del art. 4.5.6 (capacidad de alumnos), norma especial; exige el EISTU aprobado al ingresar el permiso.
+- [[ddu-esp-13-09]] — Explica cómo calcular la superficie exterior para la densidad bruta en predios que enfrentan calles o pasajes en fondo de saco: se llega hasta el eje del espacio público adyacente en franja máxima de 30 m, sin traslapes, con casos graficados.
+- [[ddu-esp-14-07]] — Aclara que "manzana existente" (art. 2.6.4 N°1 b OGUC, conjunto armónico) es la rodeada de bienes nacionales de uso público ya existentes e incorporados al plan regulador; un proyecto no la cumple creando nueva vialidad.
+- [[ddu-esp-21-07]] — Distingue los arts. 5.1.17 (norma general y antecedentes de toda modificación de proyecto) y 5.1.18 OGUC; modificar con las normas originales exige no aumentar la superficie edificada más de 5% ni incorporar destinos no admitidos hoy.
+- [[ddu-esp-24-07]] — Fija criterios para cobrar derechos municipales en modificaciones de proyecto (art. 130 N°6 LGUC): se considera la superficie afectada estructuralmente, 100% si afecta todo el proyecto; obras sin superficie computable o alteraciones se cobran sobre presupuesto (art. 127 LGUC).
+- [[ddu-esp-30-09]] — Aclara que, para no contabilizar superficies abiertas con cubierta en volado (art. 5.1.11 OGUC), deben estar abiertas por dos o más lados convergentes sin muros ni pilares de apoyo, admitiendo solo arriostramientos menores; si no, se computan como superficie edificada.
+- [[ddu-esp-47-07]] — Terrazas y balcones forman parte de la fachada con vano (art. 1.1.2 OGUC), por lo que el distanciamiento de los arts. 4.1.13 y 4.1.14 OGUC se mide desde su paramento exterior.
+- [[ddu-esp-47-09]] — Para conjuntos de viviendas económicas de hasta 4 pisos (art. 6.1.8 OGUC), la dotación de estacionamientos la fija el plan regulador y sus características el art. 2.4.2; el patio exigido (24 m2 por vivienda) debe ser de uso de los ocupantes y sin construcciones.
+- [[ddu-esp-49-07]] — Para el coeficiente de ocupación de suelo (art. 5.1.10 OGUC) en edificaciones escalonadas se suman todas las plantas que cumplan la definición de "primer piso" del art. 1.1.2 OGUC, o sea los planos horizontales en contacto con el suelo natural o resultante.
+- [[ddu-esp-53-07]] — Complementa la DDU-Esp. 01/2007: según el art. 1.4.7 OGUC, un proyecto puede aumentar hasta 20% la constructibilidad del anteproyecto si el plan regulador vigente al pedir el permiso lo permite; ello es variación formal, con las demás normas ligadas a las del anteproyecto.
+- [[ddu-esp-61-09]] — Instruye que una edificación anterior al 31-07-1959 con alteraciones, reparaciones u obra menor sin aumento de superficie se regulariza en un solo procedimiento (art. 166 LGUC, art. 5.1.4 N°2 B OGUC); ampliaciones y reconstrucción siguen su procedimiento propio.
+- [[ddu-esp-63-09]] — Complementa las DDU-Esp. 40 y 57/2009: una techumbre tipo marquesina en un estadio existente es "rehabilitación de inmueble" (art. 1.1.2 OGUC) y puede acogerse a la excepción del art. 4.3.1 inc. 2° si mejora el edificio sin desvirtuarlo y cuenta con estudio de seguridad.
+- [[ddu-esp-71-07]] — Concluye que, para el volumen teórico del art. 2.6.11 OGUC, solo se aplican rasantes, distanciamientos, antejardines y alturas; los retranqueos del PRC dictados para evitar planos inclinados, sin ser morfología (art. 2.7.9), no se consideran.
 - [[ddu-esp-85-07]] — Para aplicar rasantes en terrenos intervenidos, el suelo natural se determina con la topografía anterior o, si no existe, con la topografía circundante en un plano de profesional competente (art. 5.1.13 OGUC).
 - [[oguc-2.1.13-bis]] — Enmiendas del PRC (art. 45 LGUC): cuota de vivienda de interés público como condición de la capacidad máxima, o incentivos en sectores definidos por cercanía a transporte (700 m), dos equipamientos (500 m) y área verde de 5.000 m2 (500 m).
 - [[oguc-2.2.5]] — Cesiones gratuitas en loteos: áreas verdes, equipamiento y circulaciones (hasta 30%) según tabla por densidad bruta (4 hab. por vivienda); 20% del área verde a deporte; ancho mínimo 3 m; equipamiento bajo 200 m2 puede ir como área verde.
@@ -1009,30 +1009,30 @@ Las definiciones de los vocablos contenidos en este artículo prevalecerán sobr
 - [[oguc-anexo-ds-75-2001]] — Transitorio del D.S. 75/2001: equipamiento admitido según art. 2.1.36 en predios con equipamiento del plan regulador; densidad bruta o neta según art. 1.1.2 (neta si no se indica); rige a los 60 días.
 
 ### Interpretado por
-- [[ddu-137]] — Circular DDU 137
-- [[ddu-147]] — Circular DDU 147
-- [[ddu-158]] — Circular DDU 158
-- [[ddu-161]] — Circular DDU 161
-- [[ddu-288]] — Circular DDU 288
-- [[ddu-313]] — Circular DDU 313
-- [[ddu-351]] — Circular DDU 351
-- [[ddu-358]] — Circular DDU 358
-- [[ddu-391]] — Circular DDU 391
-- [[ddu-400]] — Circular DDU 400
-- [[ddu-424]] — Circular DDU 424
-- [[ddu-431]] — Circular DDU 431
-- [[ddu-447]] — Circular DDU 447
-- [[ddu-474]] — Circular DDU 474
-- [[ddu-481]] — Circular DDU 481
-- [[ddu-504]] — Circular DDU 504
-- [[ddu-542]] — Circular DDU 542
-- [[ddu-547]] — Circular DDU 547
-- [[ddu-esp-11-08]] — Circular DDU-Específica N° 11/2008
-- [[ddu-esp-20-07]] — Circular DDU-Específica N° 20/2007
-- [[ddu-esp-33-09]] — Circular DDU-Específica N° 33/2009
-- [[ddu-esp-49-09]] — Circular DDU-Específica N° 49/2009
-- [[ddu-esp-63-09]] — Circular DDU-Específica N° 63/2009
-- [[ddu-esp-95-07]] — Circular DDU-Específica N° 95/2007
+- [[ddu-137]] — Instruye sobre la accesibilidad en edificios existentes de uso público y colectivos (D.S. 201/1998 y D.S. 32/2002, art. 4.1.7 OGUC): precisa el cálculo de carga de ocupación con el art. 4.2.4 y excluye a los edificios de uso exclusivamente habitacional.
+- [[ddu-147]] — Instruye sobre ampliaciones y modificaciones como obra menor (arts. 5.1.4 y 5.2.6 OGUC): hasta 100 m2 acumulados y con recepción definitiva de lo existente, con los antecedentes que se listan; sobre 100 m2 se requiere permiso de edificación y recepción.
+- [[ddu-158]] — Indica que en ampliaciones (mansardas o en extensión) de condominios tipo B de viviendas no económicas con proyectos aprobados (Ley 19.537) no procede autorizar las que excedan los coeficientes de constructibilidad y ocupación de suelo del predio total.
+- [[ddu-161]] — Concluye que no procede acoger a conjunto armónico (arts. 107 y 109 LGUC) una obra que ya tiene recepción definitiva, ni su ampliación; sólo es posible entre el permiso de edificación y la recepción. Cita el dictamen 8518/2006 de Contraloría.
+- [[ddu-288]] — Informa el D.S. 109 de 2015 que modifica la OGUC en ciclovías y estacionamientos de bicicletas: nuevas definiciones, emplazamiento y segregación según velocidad (arts. 2.3.2 y 2.3.2 bis), dotación mínima de bicicletas (art. 2.4.1 bis) y artículo transitorio.
+- [[ddu-313]] — Aclara que si el plan regulador no fija altura para la edificación continua no se puede aprobar ese agrupamiento: según los arts. 1.1.2 y 2.6.1 OGUC, otras características son de libre determinación, pero la altura es condición de la definición.
+- [[ddu-351]] — Instruye sobre el D.S. 50/2015 (Ley 20.422) que incorpora la accesibilidad universal a la OGUC: nuevas definiciones, regímenes permanente y transitorio según fecha del permiso, ruta accesible en espacio público, condominios y edificios, y diseño de puertas, rampas y servicios higiénicos.
+- [[ddu-358]] — Complementa la DDU 117 indicando que es factible conectar verticalmente dos o más unidades funcionales independientes de distintos pisos para formar una unidad mayor, mediante permiso de obra menor o alteración, según el art. 1.1.2 OGUC y la Ley 19.537.
+- [[ddu-391]] — Instruye que en la edificación continua (arts. 1.1.2 y 2.6.1 OGUC) la profundidad máxima se mide desde el plano de fachada, admitiendo interrupciones o vacíos; la parte aislada que exceda esa profundidad cumple rasantes. Deja sin efecto la DDU 360.
+- [[ddu-400]] — Amplía y reemplaza las instrucciones sobre el art. 60 inciso segundo LGUC para declarar, reglamentar y reconocer áreas de protección de valor patrimonial (inmuebles y zonas de conservación histórica, zonas típicas, monumentos) en los PRC. Deja sin efecto la DDU 240.
+- [[ddu-424]] — Precisa que la línea oficial (art. 1.1.2 OGUC) puede ser el deslinde existente, en vialidad existente, o el proyectado, en ensanches y nuevas vías mientras no se materialicen. Relevante para rasantes, antejardín y franjas afectas a utilidad pública.
+- [[ddu-431]] — Instruye que el permiso de reconstrucción (art. 5.1.4 N°3 y 6.1 OGUC) exige solo los antecedentes allí indicados, no los de obra nueva; tras demoler puede reconstruirse lo mismo, pero una edificación distinta se tramita como obra nueva con las normas vigentes al ingreso (art. 1.1.3).
+- [[ddu-447]] — Instruye a las DOM sobre las nuevas exigencias de la Ley 20.958 de Aportes al Espacio Público (mitigaciones directas y aportes, art. 70 y arts. 168 ss. LGUC, art. 2.2.5 bis OGUC). Modifica varias circulares y deja sin efecto la DDU 439 y DDU específicas 62/07 y 32/09.
+- [[ddu-474]] — Informa el DS 13/2021, que modifica la OGUC sobre obras exceptuadas de permiso (arts. 1.1.2, 1.3.2, 1.4.1, 2.1.24 y 5.1.2): nuevas definiciones (alteración, obra menor, reparación) y exigencias de autorización previa aun en obras exentas.
+- [[ddu-481]] — Informa los cambios que el D.S. 57 (2018) introdujo a la OGUC para adecuarla a las leyes 21.078 y 21.074, e instruye sobre imagen objetivo, procedimiento de aprobación y actualización de IPT, entrada en vigencia y certificado de informaciones previas.
+- [[ddu-504]] — Instruye la recepción definitiva de edificaciones en loteos con construcción simultánea con urbanización garantizada (arts. 129, 136 y 144 LGUC): requiere solicitud de recepción y habilitación independiente. Deja sin efecto la DDU 132.
+- [[ddu-542]] — Instruye sobre el D.S. 10/2025, que regula en la OGUC las técnicas habilitantes alternativas al permiso, en especial las declaraciones juradas de inicio y término de obras (arts. 1.6.2, 1.6.3, 1.6.11, 5.1.3); rige desde el 25.04.2026. Deja sin efecto la DDU 515.
+- [[ddu-547]] — Instruye sobre el D.S. 5/2025, que modifica la OGUC en urbanizaciones voluntarias, y sistematiza el régimen de urbanización (arts. 2.2.4 y ss., LGUC arts. 65, 70, 134-136). Deja sin efecto las DDU 224, 294, 371, 476 y otras, y modifica varias.
+- [[ddu-esp-11-08]] — Instruye que centros y estaciones de servicio automotor son equipamiento de comercio (art. 2.1.33 OGUC) y pueden dar lubricación, lavado y reposición de neumáticos o frenos, pero no reparaciones propias de talleres mecánicos.
+- [[ddu-esp-20-07]] — Explica la definición de piso subterráneo (art. 1.1.2 OGUC): es el nivel cuyos paramentos están bajo el terreno circundante en contacto con él, o el que emerge menos del 50% de la superficie de sus paramentos exteriores, aunque haya fachadas descubiertas.
+- [[ddu-esp-33-09]] — Aclara que el PRC puede permitir o prohibir los destinos del uso residencial del art. 2.1.25 OGUC (vivienda, hogares de acogida, hospedaje), pero no limitarlos con requisitos ajenos a normas urbanísticas, como un número máximo de camas.
+- [[ddu-esp-49-09]] — Los planes reguladores comunales no pueden fijar usos de suelo distintos para el subsuelo ni restringir subterráneos, salvo normas de distanciamiento o zonas inexcavadas (art. 2.6.3 OGUC); los pisos subterráneos siguen los usos de la zona. Aplica la Ley 19.425 al subsuelo de bienes nacionales.
+- [[ddu-esp-63-09]] — Complementa las DDU-Esp. 40 y 57/2009: una techumbre tipo marquesina en un estadio existente es "rehabilitación de inmueble" (art. 1.1.2 OGUC) y puede acogerse a la excepción del art. 4.3.1 inc. 2° si mejora el edificio sin desvirtuarlo y cuenta con estudio de seguridad.
+- [[ddu-esp-95-07]] — Señala que no se puede modificar el predio de un proyecto aprobado, ni de un conjunto armónico, mediante fusión o subdivisión, por generar un nuevo predio; la rectificación de deslindes sí es posible (art. 67 LGUC). Modificada por DDU 271 y DDU 300.
 
 ### Mencionado en
 - [[oguc-titulo-1-cap-1]] — Normas de competencia, definiciones y plazos de la OGUC (arts. 1.1.1 a 1.1.7).

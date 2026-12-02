@@ -12,8 +12,8 @@ vigencia: vigente
 url_fuente: https://www.minvu.gob.cl/wp-content/uploads/2019/06/DDU-ESP-040-09.pdf
 paginas: 3
 transcripcion: {metodo: 'imagen, una pasada Opus + cotejo automático de cifras con OCR', fecha: '2026-11-30', revisada: false}
-resumen: ''
-palabras_clave: []
+resumen: "Un estadio nuevo debe cumplir protección contra incendio (arts. 4.3.1, 4.3.3 a 4.3.5 OGUC) aunque no figure en las tablas del 4.3.4; su techumbre tipo marquesina debe protegerse, salvo que cumpla las excepciones del 4.3.5 n° 6. Menciona la Ley 20.324."
+palabras_clave: ["estadio", "techumbre marquesina", "protección contra incendio", "art. 4.3.4 OGUC", "art. 4.3.5 OGUC", "resistencia al fuego", "Ley 20.324", "equipamiento deportivo"]
 relaciones:
   interpreta: [oguc-4.3.1, oguc-4.3.3, oguc-4.3.4, oguc-4.3.5]
   cita: [lguc-4, lguc-105, lguc-106, oguc-4.3.2]
@@ -106,7 +106,7 @@ DISTRIBUCIÓN.
 ## Referenciado por
 
 ### Citado por
-- [[ddu-esp-57-09]] — Circular DDU-Específica N° 57/2009
+- [[ddu-esp-57-09]] — Complementa la DDU-Esp. 40/2009: la protección pasiva contra incendio es obligatoria (Cap. 4 OGUC) y no se reemplaza por protección activa; la protección "combinada" es la pasiva obligatoria más sistemas activos adicionales.
 
 ### Mencionado en
 - [[tema-seguridad-incendio]] — Entrada para seguridad contra incendio (Cap. 4.3 OGUC): tipos a–d y resistencia F, muros cortafuego, zona vertical de seguridad, detección, alumbrado, redes, compartimentación y Bomberos. GENERADO.

@@ -24,10 +24,10 @@ relaciones:
 ## Referenciado por
 
 ### Citado por
-- [[ddu-esp-43-09]] — Circular DDU-Específica N° 43/2009
+- [[ddu-esp-43-09]] — En loteos con o sin construcción simultánea, los terrenos cedidos para equipamiento (art. 70 LGUC, art. 2.2.5 OGUC) pasan al municipio con la recepción definitiva (art. 135 LGUC), que decide qué construir, salvo viviendas sociales, progresivas e infraestructura sanitaria, que deben construirlo.
 
 ### Interpretado por
-- [[ddu-287]] — Circular DDU 287
+- [[ddu-287]] — Revisa circulares a la luz de las leyes 20.417, 20.703, 20.772 y 20.791: deja sin efecto numerosas DDU (22, 23, 84, 123, 127, 157, 164, 174, 179, 201, 202, 261, 263, 273 y varias específicas) y modifica otras (156, 207, 218, 278), con el motivo de cada caso.
 
 ### Mencionado en
 - [[oguc-titulo-2-cap-2]] — Normas de urbanización, estándares de obras fuera del terreno propio, cesiones y aportes al espacio público (incluido su cumplimiento alternativo y pago en dinero) (arts. 2.2.1 a 2.2.10).

@@ -25,12 +25,12 @@ La presentación de la declaración jurada solo podrá realizarse mediante el fo
 ## Referenciado por
 
 ### Citado por
-- [[ddu-534]] — Circular DDU 534
+- [[ddu-534]] — Aclara la aplicación del D.S. 28/2024 y D.S. 10/2025 en zonas declaradas afectadas por catástrofe (ley 20.582, art. 116 bis D LGUC): permisos, recepciones y declaraciones juradas. Deja sin efecto o modifica varias circulares anteriores, entre ellas DDU 232, 242, 245 y 431.
 - [[oguc-1.6.2]] — Define la declaración jurada suscrita por propietario, arquitecto y profesionales (tipos: inicio y término de obras, obras auxiliares), los documentos que la acompañan y su aplicación fuera del límite urbano (art. 55 LGUC).
 - [[oguc-7.2.1]] — En zonas de catástrofe, permisos y recepciones simplificados para reconstruir, reponer o regularizar; solicitud dentro de 2 años del decreto (prórroga igual), DOM resuelve en 30 días; reposición con aumento máximo de 20%.
 
 ### Interpretado por
-- [[ddu-542]] — Circular DDU 542
+- [[ddu-542]] — Instruye sobre el D.S. 10/2025, que regula en la OGUC las técnicas habilitantes alternativas al permiso, en especial las declaraciones juradas de inicio y término de obras (arts. 1.6.2, 1.6.3, 1.6.11, 5.1.3); rige desde el 25.04.2026. Deja sin efecto la DDU 515.
 
 ### Es fundamento de
 - [[form-1.1.2.3.1]] — Formulario con que propietario y arquitecto declaran terminada una obra menor de ampliación habilitada con la DJ de inicio 1.1.2.1.1; su archivo no paga derechos y equivale a la recepción definitiva. Es de término aunque el sitio MINVU lo rotule como modificación. GENERADO, no es texto oficial.

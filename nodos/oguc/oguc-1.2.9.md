@@ -25,7 +25,7 @@ Las personas jurídicas que presten el servicio de gestión y control mencionado
 ## Referenciado por
 
 ### Citado por
-- [[ddu-542]] — Circular DDU 542
+- [[ddu-542]] — Instruye sobre el D.S. 10/2025, que regula en la OGUC las técnicas habilitantes alternativas al permiso, en especial las declaraciones juradas de inicio y término de obras (arts. 1.6.2, 1.6.3, 1.6.11, 5.1.3); rige desde el 25.04.2026. Deja sin efecto la DDU 515.
 - [[oguc-1.2.5]] — Los revisores independientes responden subsidiariamente con el proyectista si su informe favorable acompaña la solicitud. No pueden actuar donde tengan otro rol (salvo vivienda única) y en recepciones informan la conformidad con el proyecto.
 - [[oguc-1.6.7]] — Las obras deben ejecutarse conforme a la declaración jurada en 3 años desde su archivo, o se debe presentar una nueva. El constructor mantiene Libro de Obras y control de calidad, que se entregan con la declaración de término.
 - [[oguc-5.1.8]] — Anteproyectos y proyectos se firman según el art. 1.2.2; cada profesional responde por lo que suscribe. El constructor debe mantener el Libro de Obras y el control de calidad y presentarlos en la recepción.

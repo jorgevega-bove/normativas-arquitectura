@@ -25,7 +25,7 @@ La habilitación mediante dichas técnicas no exime al propietario, al arquitect
 ## Referenciado por
 
 ### Citado por
-- [[ddu-534]] — Circular DDU 534
+- [[ddu-534]] — Aclara la aplicación del D.S. 28/2024 y D.S. 10/2025 en zonas declaradas afectadas por catástrofe (ley 20.582, art. 116 bis D LGUC): permisos, recepciones y declaraciones juradas. Deja sin efecto o modifica varias circulares anteriores, entre ellas DDU 232, 242, 245 y 431.
 - [[ddu-553]] — Sobre condominios de densificación predial de hasta 4 viviendas (art. 6.2.9 OGUC) en zonas de catástrofe: se ejecutan con declaración jurada de inicio de obras, no permiso de edificación. Modifica DDU 534.
 
 ### Es fundamento de

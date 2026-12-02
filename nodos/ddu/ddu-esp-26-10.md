@@ -12,8 +12,8 @@ vigencia: vigente
 url_fuente: https://www.minvu.gob.cl/wp-content/uploads/2019/06/DDU-ESP-026-10.pdf
 paginas: 5
 transcripcion: {metodo: 'imagen, una pasada Opus + cotejo automático de cifras con OCR', fecha: '2026-12-01', revisada: false}
-resumen: ''
-palabras_clave: []
+resumen: "Complementa la DDU-Esp 66/2007: para el art. 4.3.20 OGUC la base del edificio es el nivel de acceso desde la vía pública; en edificios en pendiente o escalonados, o con acceso solo superior, se exige cumplir el art. 4.3.1 y una zona vertical de seguridad presurizada."
+palabras_clave: ["base del edificio", "art. 4.3.20 OGUC", "art. 4.3.1 OGUC", "zona vertical de seguridad", "edificio en pendiente", "edificio escalonado", "acceso de bomberos", "red seca"]
 relaciones:
   interpreta: [oguc-4.3.1, oguc-4.3.20]
   cita: [lguc-4, ddu-esp-66-07]

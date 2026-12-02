@@ -157,27 +157,27 @@ b. Proyectos en área rural que correspondan al uso de suelo actividades product
 ## Referenciado por
 
 ### Citado por
-- [[ddu-147]] — Circular DDU 147
-- [[ddu-165]] — Circular DDU 165
-- [[ddu-181]] — Circular DDU 181
-- [[ddu-184]] — Circular DDU 184
-- [[ddu-338]] — Circular DDU 338
-- [[ddu-351]] — Circular DDU 351
-- [[ddu-395]] — Circular DDU 395
-- [[ddu-431]] — Circular DDU 431
-- [[ddu-447]] — Circular DDU 447
-- [[ddu-449]] — Circular DDU 449
-- [[ddu-469]] — Circular DDU 469
-- [[ddu-474]] — Circular DDU 474
-- [[ddu-502]] — Circular DDU 502
-- [[ddu-504]] — Circular DDU 504
-- [[ddu-505]] — Circular DDU 505
-- [[ddu-506]] — Circular DDU 506
-- [[ddu-534]] — Circular DDU 534
+- [[ddu-147]] — Instruye sobre ampliaciones y modificaciones como obra menor (arts. 5.1.4 y 5.2.6 OGUC): hasta 100 m2 acumulados y con recepción definitiva de lo existente, con los antecedentes que se listan; sobre 100 m2 se requiere permiso de edificación y recepción.
+- [[ddu-165]] — Distribuye los formularios únicos nacionales para trámites ante las DOM (art. 1.4.3 OGUC), organizados en cinco grupos temáticos, que fijan los únicos antecedentes exigibles e incorporan las leyes 20.016 y 20.071.
+- [[ddu-181]] — Señala las disposiciones aplicables a socalzados, entibaciones y tensores subterráneos: autorización de la DOM para obras preliminares (art. 5.1.3 OGUC) y obligaciones del constructor (arts. 5.8.3 y 5.8.11), con reclamos conforme al art. 5.1.22.
+- [[ddu-184]] — Instruye que las DOM no pueden modificar la tabla de costos unitarios del MINVU ni exigir el cuestionario de atributos al interesado (arts. 126 y 127 LGUC, 1.4.2 y 5.1.16 OGUC); deben verificar la clasificación antes de la recepción definitiva (dictamen 19885/2007).
+- [[ddu-338]] — Instruye que, según el art. 145 LGUC y el art. 2.1.26 OGUC, instalar pequeños comercios, industrias artesanales o actividad profesional en una vivienda sin obras estructurales no requiere permiso (art. 5.1.2), y puede acogerse en vivienda nueva declarándolo en la SPE.
+- [[ddu-351]] — Instruye sobre el D.S. 50/2015 (Ley 20.422) que incorpora la accesibilidad universal a la OGUC: nuevas definiciones, regímenes permanente y transitorio según fecha del permiso, ruta accesible en espacio público, condominios y edificios, y diseño de puertas, rampas y servicios higiénicos.
+- [[ddu-395]] — Aclara que la ruta accesible del art. 4.1.7 N°1 OGUC va del espacio público a los recintos de uso público o atención de público, sin extenderse a áreas restringidas; en edificios de salud, educación, culto y cultura, hoteles y colectivos rigen las reglas específicas. Complementa la DDU 351.
+- [[ddu-431]] — Instruye que el permiso de reconstrucción (art. 5.1.4 N°3 y 6.1 OGUC) exige solo los antecedentes allí indicados, no los de obra nueva; tras demoler puede reconstruirse lo mismo, pero una edificación distinta se tramita como obra nueva con las normas vigentes al ingreso (art. 1.1.3).
+- [[ddu-447]] — Instruye a las DOM sobre las nuevas exigencias de la Ley 20.958 de Aportes al Espacio Público (mitigaciones directas y aportes, art. 70 y arts. 168 ss. LGUC, art. 2.2.5 bis OGUC). Modifica varias circulares y deja sin efecto la DDU 439 y DDU específicas 62/07 y 32/09.
+- [[ddu-449]] — Informa que el DS 16/2020 modificó el DS 14/2017 por la Ley 21.284, difiriendo la exigibilidad de la Ley de Aportes (18.11.2020 aportes; 18.11.2021 mitigaciones); entre ambas fechas solo cabe aportes en dinero (art. 70 LGUC). Modificada por DDU 547.
+- [[ddu-469]] — Instruye sobre la habilitación normativa de terrenos (art. 4 de la Ley 21.450): terrenos aplicables, procedimiento para fijar normas urbanísticas especiales (resolución de inicio, aprobación del Concejo), evaluación ambiental y efectos. Modificada por DDU 480.
+- [[ddu-474]] — Informa el DS 13/2021, que modifica la OGUC sobre obras exceptuadas de permiso (arts. 1.1.2, 1.3.2, 1.4.1, 2.1.24 y 5.1.2): nuevas definiciones (alteración, obra menor, reparación) y exigencias de autorización previa aun en obras exentas.
+- [[ddu-502]] — Precisa el alcance de la carta de resguardo del SERVIU (art. 129 inc. 3 LGUC, modificado por Ley 21.558): garantiza la urbanización que ejecuta el propio SERVIU, y permite recepcionar viviendas y equipamiento aun sin urbanización recibida.
+- [[ddu-504]] — Instruye la recepción definitiva de edificaciones en loteos con construcción simultánea con urbanización garantizada (arts. 129, 136 y 144 LGUC): requiere solicitud de recepción y habilitación independiente. Deja sin efecto la DDU 132.
+- [[ddu-505]] — Complementa la DDU 468 tras el dictamen CGR E420201/2023: una "dark kitchen" puede ser Equipamiento clase comercio (art. 2.1.33 OGUC) o Actividades Productivas (art. 2.1.28 OGUC), según atención a público y reparto, y se define caso a caso.
+- [[ddu-506]] — Instruye la aplicación del art. 124 LGUC sobre construcciones provisorias: autorización excepcional y discrecional de la DOM, por una sola vez, con plazo máximo, recepción y retiro de las obras; también en antejardines. Modifica la DDU 330.
+- [[ddu-534]] — Aclara la aplicación del D.S. 28/2024 y D.S. 10/2025 en zonas declaradas afectadas por catástrofe (ley 20.582, art. 116 bis D LGUC): permisos, recepciones y declaraciones juradas. Deja sin efecto o modifica varias circulares anteriores, entre ellas DDU 232, 242, 245 y 431.
 - [[ddu-553]] — Sobre condominios de densificación predial de hasta 4 viviendas (art. 6.2.9 OGUC) en zonas de catástrofe: se ejecutan con declaración jurada de inicio de obras, no permiso de edificación. Modifica DDU 534.
-- [[ddu-esp-13-08]] — Circular DDU-Específica N° 13/2008
-- [[ddu-esp-31-08]] — Circular DDU-Específica N° 31/2008
-- [[ddu-esp-56-09]] — Circular DDU-Específica N° 56/2009
+- [[ddu-esp-13-08]] — Aclara que la carga de ocupación (art. 4.2.4 OGUC, 1,5 m2/persona) rige en general, pero los locales escolares se rigen por la tabla del art. 4.5.6 (capacidad de alumnos), norma especial; exige el EISTU aprobado al ingresar el permiso.
+- [[ddu-esp-31-08]] — Señala que el DOM no puede observar permisos por sistemas de manejo de basuras (Res. 7328/1976 Minsal, arts. 4.1.8 y 4.1.9 OGUC); verifica la autoridad sanitaria y el municipio no puede dar patente sin autorización sanitaria (Código Sanitario, art. 15).
+- [[ddu-esp-56-09]] — El Director de Obras sí debe verificar el cálculo de superficies, coeficientes y porcentajes antes de otorgar permiso o anteproyecto, pues el inc. 5° del art. 116 LGUC (Ley 20.016) prima sobre el inc. 2° del art. 1.2.4 OGUC.
 - [[oguc-1.6.3]] — Casos en que basta una declaración jurada de inicio de obras previo pago de derechos: obras menores listadas en 5.1.4, 5.1.6 y 7.2.3, edificaciones complementarias al área verde y piscinas privadas a 1,5 m o menos del deslinde.
 - [[oguc-1.6.5]] — Antecedentes que acompañan la declaración jurada de inicio según el caso; para piscinas a 1,5 m del deslinde: dominio, planos con medianería, especificaciones y presupuesto. Más cálculo de derechos, IMIV y, en ciertos casos, informe SEREMI y SAG.
 - [[oguc-2.1.19]] — Predios rústicos: subdivisión libre en lotes de 0,5 ha o más (DL 3.516, con certificado SAG); lotes menores y construcciones del art. 55 LGUC requieren informe Seremi Minvu y autorización Agricultura; vivienda hasta 1.000 UF (presupuesto +30%).
@@ -188,11 +188,11 @@ b. Proyectos en área rural que correspondan al uso de suelo actividades product
 - [[oguc-6.2.9]] — Condominios de densificación predial (ley 21.442): hasta 3 viviendas nuevas más la existente, o 4 en predio vacío (hasta 12 con programa Minvu), en predios de 100 m2 o más, con normas propias de altura, adosamiento, distanciamientos y patio.
 
 ### Interpretado por
-- [[ddu-149]] — Circular DDU 149
-- [[ddu-301]] — Circular DDU 301
-- [[ddu-331]] — Circular DDU 331
-- [[ddu-457]] — Circular DDU 457
-- [[ddu-542]] — Circular DDU 542
+- [[ddu-149]] — Aclara el art. 60 inc. 2 LGUC: si el anteproyecto aprobado (art. 1.4.11 OGUC) no consideró la declaración de Inmueble de Conservación Histórica del plan regulador, no puede exigirse al permiso de edificación ni al de demolición incluido en él (art. 5.1.6 OGUC).
+- [[ddu-301]] — Aclara que el formulario único de estadísticas de edificación exigido por la OGUC (p. ej. art. 5.1.6) puede presentarse en papel o con el certificado de ingreso en línea del INE, impreso y firmado por el arquitecto responsable.
+- [[ddu-331]] — Aclara que una servidumbre minera no habilita a su titular a pedir permiso de edificación o anteproyecto en predio ajeno: según el art. 116 LGUC y arts. 5.1.5 y 5.1.6 OGUC siempre se requiere la autorización del dueño del terreno superficial.
+- [[ddu-457]] — Las solicitudes de permisos, autorizaciones y recepciones solo pueden ser suscritas por un arquitecto (y un profesional por ámbito de actuación), no por dos o más, según los arts. 18, 135 y 144 LGUC y los arts. 5.1.4 a 5.1.6 OGUC.
+- [[ddu-542]] — Instruye sobre el D.S. 10/2025, que regula en la OGUC las técnicas habilitantes alternativas al permiso, en especial las declaraciones juradas de inicio y término de obras (arts. 1.6.2, 1.6.3, 1.6.11, 5.1.3); rige desde el 25.04.2026. Deja sin efecto la DDU 515.
 
 ### Es fundamento de
 - [[actor-arquitecto-proyectista]] — Arquitecto autor del proyecto: firma la solicitud y los planos, responde por superficies y niveles declarados, y en una sola vivienda puede informar bajo declaración jurada o actuar como revisor. GENERADO, no es texto oficial.

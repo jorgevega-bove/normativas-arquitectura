@@ -12,8 +12,8 @@ vigencia: vigente
 url_fuente: https://www.minvu.gob.cl/wp-content/uploads/2019/06/DDU-ESPECIFICA-01-Circ.-0338.pdf
 paginas: 2
 transcripcion: {metodo: 'imagen, una pasada Opus + cotejo automático de cifras con OCR', fecha: '2026-11-30', revisada: false}
-resumen: ''
-palabras_clave: []
+resumen: "Complementa la DDU 110 sobre el cálculo de superficie edificada (art. 5.1.11 OGUC): terrazas o balcones con vacío en la losa, y espacios cubiertos abiertos por dos lados con apoyos separados del muro, computan el 50% de la superficie, descontando el vacío."
+palabras_clave: ["superficie edificada", "art. 5.1.11 OGUC", "terraza", "balcón", "vacío en losa", "superficie techada abierta", "DDU 110", "volado", "cálculo de superficie"]
 relaciones:
   interpreta: [oguc-5.1.11]
   cita: [lguc-4, ddu-110]

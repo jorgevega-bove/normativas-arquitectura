@@ -12,8 +12,8 @@ vigencia: vigente
 url_fuente: https://www.minvu.gob.cl/wp-content/uploads/2019/06/DDU-ESP-017-09.pdf
 paginas: 2
 transcripcion: {metodo: 'imagen, una pasada Opus + cotejo automático de cifras con OCR', fecha: '2026-11-30', revisada: false}
-resumen: ''
-palabras_clave: []
+resumen: "Señala que los terrenos cedidos para equipamiento municipal (art. 70 LGUC, art. 2.2.5 OGUC) no requieren reconocimiento de uso en el PRC, y para construir equipamiento allí se aplican las demás normas urbanísticas de la zona, aunque sea residencial exclusiva."
+palabras_clave: ["cesión para equipamiento", "terreno municipal", "art. 70 LGUC", "art. 2.2.5 OGUC", "art. 2.2.6 OGUC", "zona residencial exclusiva", "uso de suelo", "normas urbanísticas"]
 relaciones:
   interpreta: [lguc-70, oguc-2.2.5]
   cita: [lguc-4, oguc-2.2.6]

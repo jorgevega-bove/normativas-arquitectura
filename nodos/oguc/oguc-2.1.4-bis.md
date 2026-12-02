@@ -84,16 +84,16 @@ Con todo, si la Municipalidad respectiva no da inicio al procedimiento señalado
 ## Referenciado por
 
 ### Citado por
-- [[ddu-510]] — Circular DDU 510
-- [[ddu-518]] — Circular DDU 518
-- [[ddu-530]] — Circular DDU 530
+- [[ddu-510]] — Instruye aplicar gradualmente la Guía Metodológica para Estudios de Riesgo de los planes reguladores comunales e intercomunales (art. 2.1.10 OGUC), que complementa las DDU 219, 227, 269 y 398.
+- [[ddu-518]] — Instruye la aplicación gradual de la Guía Metodológica para los Estudios de Movilidad Urbana y de Equipamiento Comunal de los planes reguladores comunales y seccionales (art. 2.1.10 OGUC).
+- [[ddu-530]] — Informa la publicación de la ley 21.807, que moderniza el sistema de planificación territorial, y resume sus principales modificaciones a la LGUC, a leyes orgánicas y sus disposiciones transitorias.
 - [[def-oguc-actualizacion-de-un-instrumento-de-planificacion-territorial]] — Modificación, integral o no, de un IPT que resulta directamente de aplicar el artículo 28 sexies de la LGUC, según el procedimiento del artículo 2.1.4 bis de la OGUC.
 - [[oguc-1.1.2]] — Glosario de unos 200 términos técnicos de la Ordenanza (antejardín, rasante, altura, coeficientes, superficie edificada, obras, zonas, estudios), con "urbanizar" y "urbanización voluntaria". Prevalecen sobre las definiciones de los IPT.
 - [[oguc-anexo-ds-57-2023]] — Transitorio D.S. 57/2023: las nuevas exigencias no rigen para planes iniciados antes de su publicación; regula el envío mensual de información de las DOM, y la actualización a 10 años de planes (2 años; 5 si es modificación integral).
 
 ### Interpretado por
-- [[ddu-481]] — Circular DDU 481
-- [[ddu-550]] — Circular DDU 550
+- [[ddu-481]] — Informa los cambios que el D.S. 57 (2018) introdujo a la OGUC para adecuarla a las leyes 21.078 y 21.074, e instruye sobre imagen objetivo, procedimiento de aprobación y actualización de IPT, entrada en vigencia y certificado de informaciones previas.
+- [[ddu-550]] — Aclara el art. 27 ter LGUC (ley 21.807) sobre el inicio de la elaboración o modificación de IPT: acto administrativo de inicio con acuerdo del Consejo Municipal, publicación, remisión al Consejo de Ministros para la Sustentabilidad, plazo de 3 años y término anticipado.
 
 ### Mencionado en
 - [[oguc-titulo-2-cap-1]] — Planificación urbana y sus instrumentos: planes intercomunales, comunales y seccionales, límite urbano, imagen objetivo, participación, clases de equipamiento, usos de suelo y normas urbanísticas (arts. 2.1.1 a 2.1.43).

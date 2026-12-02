@@ -12,8 +12,8 @@ vigencia: vigente
 url_fuente: https://www.minvu.gob.cl/wp-content/uploads/2019/06/DDU-ESP-001-10.pdf
 paginas: 2
 transcripcion: {metodo: 'imagen, una pasada Opus + cotejo automático de cifras con OCR', fecha: '2026-11-30', revisada: false}
-resumen: ''
-palabras_clave: []
+resumen: "Aclara que, tras el D.S. 10/2009, todos los estacionamientos de un proyecto deben cumplir las dimensiones mínimas del inciso octavo del art. 2.4.2 OGUC, salvo los de personas con discapacidad (inciso noveno), pues se eliminó el inciso que permitía dimensiones distintas sobre la cuota mínima."
+palabras_clave: ["estacionamientos", "dimensiones mínimas", "art. 2.4.2 OGUC", "DS 10 de 2009", "cuota mínima", "estacionamiento discapacitados", "normas urbanísticas"]
 relaciones:
   interpreta: [oguc-2.4.2]
   cita: [lguc-4]

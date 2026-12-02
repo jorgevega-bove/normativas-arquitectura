@@ -12,8 +12,8 @@ vigencia: vigente
 url_fuente: https://www.minvu.gob.cl/wp-content/uploads/2019/06/DDU-ESP-002-09.pdf
 paginas: 2
 transcripcion: {metodo: 'imagen, una pasada Opus + cotejo automático de cifras con OCR', fecha: '2026-11-30', revisada: false}
-resumen: ''
-palabras_clave: []
+resumen: "Aclara que el interesado dispone íntegramente de los 60 días del art. 1.4.9 OGUC para subsanar las observaciones de la DOM, la que no puede rechazar el anteproyecto o permiso antes de que venza ese plazo (art. 1.4.10)."
+palabras_clave: ["art. 1.4.9 OGUC", "art. 1.4.10 OGUC", "plazo de 60 días", "observaciones DOM", "rechazo de permiso", "anteproyecto", "subsanar observaciones", "plazos de revisión"]
 relaciones:
   interpreta: [oguc-1.4.9, oguc-1.4.10]
   cita: [lguc-4]

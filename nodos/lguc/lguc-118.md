@@ -55,14 +55,14 @@ La conclusión del procedimiento por silencio administrativo negativo es sin per
 ## Referenciado por
 
 ### Citado por
-- [[ddu-252]] — Circular DDU 252
-- [[ddu-297]] — Circular DDU 297
-- [[ddu-466]] — Circular DDU 466
-- [[ddu-513]] — Circular DDU 513
-- [[ddu-esp-55-09]] — Circular DDU-Específica N° 55/2009
-- [[ddu-esp-73-07]] — Circular DDU-Específica N° 73/2007
-- [[ddu-esp-88-07]] — Circular DDU-Específica N° 88/2007
-- [[ddu-esp-98-07]] — Circular DDU-Específica N° 98/2007
+- [[ddu-252]] — Instruye el régimen transitorio de los arts. 4 y 5 de la Ley 20.599 para torres soporte de antenas preexistentes: en territorios saturados, zonas de interés turístico y áreas sensibles, con obligación de colocalización o de minimizar y compensar el impacto, y los procedimientos respectivos.
+- [[ddu-297]] — Instruye sobre proyectos en predios ubicados en dos comunas: cada DOM resuelve su parte con actuación coordinada, el art. 2.1.21 OGUC se interpreta restrictivamente (solo si hay IPT en ambas partes) y define cómo cumplir estacionamientos y numeración domiciliaria.
+- [[ddu-466]] — Informa la Ley 21.450 sobre integración social en la planificación urbana, gestión de suelo y Plan de Emergencia Habitacional, que modifica la LGUC (nuevas exigencias e incentivos en planes, planes maestros de regeneración) y las leyes orgánicas del MINVU. Modificada por DDU 480.
+- [[ddu-513]] — Informa e instruye sobre las modificaciones de la Ley 21.718 a la LGUC (arts. 11, 12, 116, 116 bis, 143, 144, 145 bis, entre otros) y a la Ley 21.450 que rigen desde el 14.01.2025, sobre permisos, plazos y recepciones.
+- [[ddu-esp-55-09]] — Las plantaciones y obras de ornato (art. 3.2.11 OGUC) son parte de las obras de urbanización: su proyecto va con la solicitud de permiso y debe ser aprobado y recibido por la DOM (arts. 3.1.5 y 3.4.1). Modificada por la DDU 547 (2026) en los puntos 2 y 4.
+- [[ddu-esp-73-07]] — Reitera que la vigencia del anteproyecto (180 días o un año, art. 1.4.11 OGUC) corre desde su aprobación y que los plazos de revisión de la DOM (15 o 30 días, art. 1.4.10) y de subsanación de observaciones (60 días, art. 1.4.9) se cuentan desde el ingreso del expediente.
+- [[ddu-esp-88-07]] — Aclara que, con un anteproyecto sobre predios por fusionar (art. 3.1.3 OGUC), la DOM puede exigir perfeccionar la fusión antes del permiso, que debe acreditarse la calidad de propietario (art. 1.2.2) y que solo pueden pedirse la solicitud y el plano.
+- [[ddu-esp-98-07]] — Aclara que la DOM solo puede rechazar el ingreso de una solicitud por falta de antecedentes (art. 1.4.2 OGUC); ingresada, debe revisar y emitir acta de observaciones (art. 1.4.9), y solo rechaza si no se subsanan en 60 días. Modificada por DDU 287.
 - [[lguc-12]] — La Seremi Minvu resuelve los reclamos de particulares contra resoluciones del Director de Obras y ciertos rechazos del art. 118, por infringir la normativa de construcción, urbanización, IPT o normas técnicas.
 - [[lguc-116-bis-d]] — Zonas afectadas por catástrofe: la OGUC puede fijar procedimientos simplificados de permiso y recepción; la SEREMI puede otorgarlos si la DOM no responde u obra a más de 30 km; vigencia de 2 años.
 - [[lguc-118-bis]] — Regula el reclamo ante la SEREMI contra resoluciones de la DOM: plazo de 30 días, contenido del escrito, admisibilidad y plazo de 40 días hábiles para resolver; permite también reposición ante la DOM.
@@ -74,11 +74,11 @@ La conclusión del procedimiento por silencio administrativo negativo es sin per
 - [[oguc-7.4.1]] — La Seremi Minvu puede otorgar permisos y recepciones de zona de catástrofe si la DOM no responde en plazo, hace observaciones improcedentes o la obra está a más de 30 km de la DOM; pide informe a la DOM, que responde en 5 días hábiles.
 
 ### Interpretado por
-- [[ddu-284]] — Circular DDU 284
-- [[ddu-511]] — Circular DDU 511
-- [[ddu-525]] — Circular DDU 525
-- [[ddu-esp-19-09]] — Circular DDU-Específica N° 19/2009
-- [[ddu-esp-28-08]] — Circular DDU-Específica N° 28/2008
+- [[ddu-284]] — Reitera que la revisión de la DOM debe centrarse en las normas urbanísticas sin observaciones dilatorias, y que se respeten los plazos del art. 118 LGUC y los de reclamación ante la SEREMI (art. 1.4.12 OGUC). Complementa la DDU 278; luego modificada por la DDU 525.
+- [[ddu-511]] — Informa la publicación de la Ley 21.718 sobre agilización de permisos de construcción y sus fechas de vigencia por grupos (14.01.2025, 30.05.2025 y sujetas a OGUC); incorpora el frente predial mínimo. Deja sin efecto la DDU 487.
+- [[ddu-525]] — Informa e instruye sobre las normas de la ley 21.718 (agilización de permisos) vigentes desde el 30.05.2025: publicidad mensual de permisos (art. 116 bis C), plazos de otorgamiento y reclamaciones (arts. 118 y 118 bis LGUC); incluye rectificaciones posteriores.
+- [[ddu-esp-19-09]] — Establece que, al no fijar la OGUC un plazo para pagar los derechos municipales del permiso, se aplica supletoriamente la Ley 19.880 (art. 43): tras 30 días de paralización el DOM advierte al interesado y, si en 7 días no actúa, declara abandonado el procedimiento.
+- [[ddu-esp-28-08]] — Aclara que el interesado puede pedir a la SEREMI pronunciamiento sobre un acta de observaciones del DOM (art. 1.4.9 OGUC) en ejercicio de la supervigilancia del art. 4 LGUC, aunque no proceda el reclamo del art. 12 por no ser acto terminal.
 
 ### Es fundamento de
 - [[actor-dom]] — Unidad municipal que emite certificados de informaciones previas, aprueba anteproyectos, otorga permisos, recibe obras, archiva declaraciones juradas y fiscaliza. GENERADO, no es texto oficial.

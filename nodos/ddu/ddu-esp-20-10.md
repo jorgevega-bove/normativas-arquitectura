@@ -12,8 +12,8 @@ vigencia: vigente
 url_fuente: https://www.minvu.gob.cl/wp-content/uploads/2019/06/DDU-ESP-020-10.pdf
 paginas: 3
 transcripcion: {metodo: 'imagen, una pasada Opus + cotejo automático de cifras con OCR', fecha: '2026-11-30', revisada: false}
-resumen: ''
-palabras_clave: []
+resumen: "Admite loteos DFL 2 de viviendas colectivas en altura si cumplen los arts. 6.2.5 y 6.1.8 OGUC (máx. 4 pisos y 14 m, patio 24 m2), pero no que el loteo mismo se acoja a la Ley 19.537; sí las construcciones en los lotes resultantes."
+palabras_clave: ["loteo DFL 2", "vivienda colectiva en altura", "art. 6.1.8 OGUC", "art. 6.2.5 OGUC", "copropiedad inmobiliaria", "Ley 19.537", "art. 65 LGUC", "condominio en lotes"]
 relaciones:
   interpreta: [oguc-6.1.8, oguc-6.2.5, lguc-65]
   cita: [lguc-4, ddu-esp-47-09]

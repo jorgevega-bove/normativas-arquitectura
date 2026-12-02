@@ -24,13 +24,13 @@ relaciones:
 ## Referenciado por
 
 ### Citado por
-- [[ddu-492]] — Circular DDU 492
-- [[ddu-526]] — Circular DDU 526
-- [[ddu-550]] — Circular DDU 550
+- [[ddu-492]] — Instruye el contenido, antecedentes y oportunidad para solicitar el informe de procedencia de Consulta Indígena (Convenio 169 OIT, D.S. 66/2013) al elaborar o modificar IPT, antes de la consulta pública del anteproyecto. Modifica la DDU 430.
+- [[ddu-526]] — Informa la puesta en marcha del Portal IPT (art. 28 undecies letra b LGUC), sistema público con el estado de los instrumentos de planificación; instruye cómo municipios y gobiernos regionales deben publicar sus IPT y cómo las SEREMI enlazan esa información.
+- [[ddu-550]] — Aclara el art. 27 ter LGUC (ley 21.807) sobre el inicio de la elaboración o modificación de IPT: acto administrativo de inicio con acuerdo del Consejo Municipal, publicación, remisión al Consejo de Ministros para la Sustentabilidad, plazo de 3 años y término anticipado.
 
 ### Interpretado por
-- [[ddu-405]] — Circular DDU 405
-- [[ddu-481]] — Circular DDU 481
+- [[ddu-405]] — Informa la publicación de la Ley 21.078 sobre transparencia del mercado del suelo y resume sus modificaciones a la LGUC (arts. 28 quáter a undecies, 36, 37, 43, entre otros): estándares urbanísticos mínimos, imagen objetivo, actualización de IPT cada 10 años y vigencia desde el 15.08.2018.
+- [[ddu-481]] — Informa los cambios que el D.S. 57 (2018) introdujo a la OGUC para adecuarla a las leyes 21.078 y 21.074, e instruye sobre imagen objetivo, procedimiento de aprobación y actualización de IPT, entrada en vigencia y certificado de informaciones previas.
 
 ### Mencionado en
 - [[lguc-titulo-2-cap-2-parrafo-3]] — Planificación urbana intercomunal: artículos 34 a 40 (incluido el 37 bis).

@@ -23,7 +23,7 @@ relaciones:
 ## Referenciado por
 
 ### Interpretado por
-- [[ddu-542]] — Circular DDU 542
+- [[ddu-542]] — Instruye sobre el D.S. 10/2025, que regula en la OGUC las técnicas habilitantes alternativas al permiso, en especial las declaraciones juradas de inicio y término de obras (arts. 1.6.2, 1.6.3, 1.6.11, 5.1.3); rige desde el 25.04.2026. Deja sin efecto la DDU 515.
 
 ### Es fundamento de
 - [[form-1.1.2.2.1]] — Formulario para modificar, antes de la DJ de término, una obra menor habilitada con la declaración jurada de inicio 1.1.2.1.1 (obras del subsidio rural DS 10 o ampliaciones de equipamiento hasta 100 personas con revisor independiente); repite las certificaciones de la DJ de inicio y pide los antecedentes del art. 5.1.17. GENERADO, no es texto oficial.

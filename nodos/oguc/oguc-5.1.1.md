@@ -35,13 +35,13 @@ Tratándose de proyectos estatales de reconstrucción de viviendas afectadas, de
 ## Referenciado por
 
 ### Citado por
-- [[ddu-124]] — Circular DDU 124
-- [[ddu-455]] — Circular DDU 455
-- [[ddu-474]] — Circular DDU 474
+- [[ddu-124]] — Instruye sobre la fusión de terrenos del art. 63 LGUC y art. 3.1.3 OGUC: los predios fusionados deben quedar bajo un solo dominio y un solo propietario, pudiendo actuar mediante mandato, antes de solicitar cualquier permiso municipal.
+- [[ddu-455]] — Recopila y complementa las instrucciones sobre el art. 55 LGUC y el DL 3.516: división de predios rústicos, subdivisiones y permisos de edificación en el área rural, y concepto de nuevo núcleo urbano. Modifica las DDU 267, 219 y 218 y deja sin efecto la DDU 216.
+- [[ddu-474]] — Informa el DS 13/2021, que modifica la OGUC sobre obras exceptuadas de permiso (arts. 1.1.2, 1.3.2, 1.4.1, 2.1.24 y 5.1.2): nuevas definiciones (alteración, obra menor, reparación) y exigencias de autorización previa aun en obras exentas.
 
 ### Interpretado por
-- [[ddu-327]] — Circular DDU 327
-- [[ddu-388]] — Circular DDU 388
+- [[ddu-327]] — Concluye que una estación de servicio automotor en faja fiscal del MOP, en área urbana, requiere permiso de edificación (art. 116 LGUC): no es infraestructura ni obra del Estado, sino equipamiento clase comercio (art. 2.1.33 OGUC).
+- [[ddu-388]] — Indica que las lagunas cristalinas o lagunas-piscinas, en tanto puedan calificarse como piscinas, no requieren permiso del DOM solo si cumplen el art. 5.1.2 N°6 OGUC (piscinas privadas a más de 1,5 m del deslinde); el DOM lo califica caso a caso.
 
 ### Es fundamento de
 - [[form-1-6.4]] — Formato del certificado que emite la DOM al regularizar una edificación construida antes del 31-07-1959 (art. 5.1.4 N° 2 B OGUC); vale como permiso y recepción definitiva. Lo llena y firma la DOM. GENERADO, no es texto oficial.

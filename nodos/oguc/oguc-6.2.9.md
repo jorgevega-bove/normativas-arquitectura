@@ -119,15 +119,15 @@ Del mismo modo, a los condominios de densificación predial que contemplen hasta
 ## Referenciado por
 
 ### Citado por
-- [[ddu-147]] — Circular DDU 147
-- [[ddu-165]] — Circular DDU 165
-- [[ddu-534]] — Circular DDU 534
-- [[ddu-esp-84-07]] — Circular DDU-Específica N° 84/2007
+- [[ddu-147]] — Instruye sobre ampliaciones y modificaciones como obra menor (arts. 5.1.4 y 5.2.6 OGUC): hasta 100 m2 acumulados y con recepción definitiva de lo existente, con los antecedentes que se listan; sobre 100 m2 se requiere permiso de edificación y recepción.
+- [[ddu-165]] — Distribuye los formularios únicos nacionales para trámites ante las DOM (art. 1.4.3 OGUC), organizados en cinco grupos temáticos, que fijan los únicos antecedentes exigibles e incorporan las leyes 20.016 y 20.071.
+- [[ddu-534]] — Aclara la aplicación del D.S. 28/2024 y D.S. 10/2025 en zonas declaradas afectadas por catástrofe (ley 20.582, art. 116 bis D LGUC): permisos, recepciones y declaraciones juradas. Deja sin efecto o modifica varias circulares anteriores, entre ellas DDU 232, 242, 245 y 431.
+- [[ddu-esp-84-07]] — Precisa la normativa del cambio de destino de viviendas (art. 145 LGUC, arts. 5.1.4 N°3, 4.2.2 y 2.1.26 OGUC): se aplican las normas del PRC, el equipamiento no puede acceder por pasaje y, si la actividad pasa del 50% de la superficie, se requiere cambio de destino.
 - [[oguc-2.6.17]] — Condominios tipo B deben dejar terreno común para vialidad, áreas verdes y equipamiento como un loteo; en tipos A y B se exige ruta accesible de 1,20 x 2,10 m y los pavimentos se reciben como obras complementarias.
 - [[oguc-7.2.3]] — Permisos simplificados en zonas de catástrofe para reconstruir viviendas o edificaciones dañadas, edificar nuevas dentro de un plan y reponer (aumento máx. 20%); solo normas urbanísticas básicas; declaración jurada de inicio si no hay restricciones.
 
 ### Interpretado por
-- [[ddu-458]] — Circular DDU 458
+- [[ddu-458]] — Reemplaza el Grupo 1 (formularios de permiso de obra menor) de la DDU 165 de formularios únicos nacionales, según el art. 1.4.3 OGUC. Deja sin efecto la DDU 210.
 - [[ddu-553]] — Sobre condominios de densificación predial de hasta 4 viviendas (art. 6.2.9 OGUC) en zonas de catástrofe: se ejecutan con declaración jurada de inicio de obras, no permiso de edificación. Modifica DDU 534.
 
 ### Es fundamento de

@@ -12,8 +12,8 @@ vigencia: vigente
 url_fuente: https://www.minvu.gob.cl/wp-content/uploads/2019/06/DDU-ESP-063-09.pdf
 paginas: 2
 transcripcion: {metodo: 'imagen, una pasada Opus + cotejo automático de cifras con OCR', fecha: '2026-11-30', revisada: false}
-resumen: ''
-palabras_clave: []
+resumen: "Complementa las DDU-Esp. 40 y 57/2009: una techumbre tipo marquesina en un estadio existente es \"rehabilitación de inmueble\" (art. 1.1.2 OGUC) y puede acogerse a la excepción del art. 4.3.1 inc. 2° si mejora el edificio sin desvirtuarlo y cuenta con estudio de seguridad."
+palabras_clave: ["marquesina", "estadio", "rehabilitación de inmueble", "estudio de seguridad", "art. 4.3.1 OGUC", "seguridad contra incendio", "techumbre"]
 relaciones:
   interpreta: [oguc-4.3.1, oguc-1.1.2]
   cita: [lguc-4, oguc-1.1.2]

@@ -12,8 +12,8 @@ vigencia: vigente
 url_fuente: https://www.minvu.gob.cl/wp-content/uploads/2019/06/DDU-ESP-038-07.pdf
 paginas: 2
 transcripcion: {metodo: 'imagen, una pasada Opus + cotejo automático de cifras con OCR', fecha: '2026-11-30', revisada: false}
-resumen: ''
-palabras_clave: []
+resumen: "Complementa las DDU 182 y Específica 23: el art. 133 LGUC está tácitamente derogado desde 1980, no aplica la \"regularización forzada\"; la DOM revisa solo normas urbanísticas y otorga el permiso si el proyecto las cumple, previo pago de derechos."
+palabras_clave: ["art. 133 LGUC", "regularización de construcciones", "edificación sin permiso", "derogación tácita", "regularización forzada", "DOM", "normas urbanísticas", "DL 3.063"]
 relaciones:
   interpreta: [lguc-133]
   cita: [lguc-4, lguc-116, lguc-144, ddu-182, ddu-esp-23-07]
@@ -98,7 +98,7 @@ Art. 133 LGUC.
 ## Referenciado por
 
 ### Citado por
-- [[ddu-447]] — Circular DDU 447
+- [[ddu-447]] — Instruye a las DOM sobre las nuevas exigencias de la Ley 20.958 de Aportes al Espacio Público (mitigaciones directas y aportes, art. 70 y arts. 168 ss. LGUC, art. 2.2.5 bis OGUC). Modifica varias circulares y deja sin efecto la DDU 439 y DDU específicas 62/07 y 32/09.
 
 ### Es fundamento de
 - [[tramite-regularizacion-edificacion-anterior-1959]] — Cómo regularizar ante la DOM un edificio de cualquier uso construido antes del 31-07-1959: permiso de obra menor simplificado que solo exige uso de suelo, riesgo, protección y utilidad pública del plan regulador, más normas técnicas de habitabilidad, seguridad, estabilidad e instalaciones; prueba de antigüedad; plazo de obra menor; derechos con rebaja del 50 % según la LGUC. Incluye otras vías de regularización vigentes. GENERADO, no es texto oficial.

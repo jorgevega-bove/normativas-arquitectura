@@ -12,8 +12,8 @@ vigencia: modificado-parcialmente
 url_fuente: https://www.minvu.gob.cl/wp-content/uploads/2019/06/DDU-ESPECIFICA-95-de-2007-modificada-por-DDU-271-y-DDU-300.pdf
 paginas: 2
 transcripcion: {metodo: imagen (pasada A) + cotejo con la capa de texto del PDF + resolución, fecha: '2026-11-30', revisada: true, discrepancias_resueltas: 5}
-resumen: ''
-palabras_clave: []
+resumen: "Señala que no se puede modificar el predio de un proyecto aprobado, ni de un conjunto armónico, mediante fusión o subdivisión, por generar un nuevo predio; la rectificación de deslindes sí es posible (art. 67 LGUC). Modificada por DDU 271 y DDU 300."
+palabras_clave: ["conjunto armónico", "modificación de proyecto", "art. 1.1.2 OGUC", "art. 5.1.14 OGUC", "art. 5.1.17 OGUC", "fusión de predios", "rectificación de deslindes", "art. 67 LGUC"]
 relaciones:
   interpreta: [oguc-1.1.2, oguc-5.1.14, oguc-5.1.17, def-oguc-modificacion-de-proyecto]
   cita: [lguc-4, lguc-67, oguc-2.6.15, oguc-2.6.16, oguc-5.1.18]
@@ -112,7 +112,7 @@ OFJ/ MEB/ MLC
 ## Referenciado por
 
 ### Modificado por
-- [[ddu-300]] — Circular DDU 300
+- [[ddu-300]] — Modifica la DDU 271 y complementa la DDU-Específica 95/2007, según dictamen CGR 87.449/2015: la modificación de deslindes no exige inconsistencia entre realidad jurídica y física; se rige por el art. 67 LGUC con antecedentes sugeridos y verificación del DOM.
 
 ### Es fundamento de
 - [[tramite-modificacion-proyecto]] — Cómo aprobar cambios a un proyecto con permiso vigente antes de la recepción definitiva (art. 5.1.17 OGUC), o a una obra con DJ de inicio archivada (art. 1.6.8): antecedentes, derechos de 0,75 % proporcional más 1,5 % por superficie nueva, regla del 5 % si cambió la norma (art. 5.1.18) y variaciones menores que se aprueban junto con la recepción (art. 5.2.8). GENERADO, no es texto oficial.

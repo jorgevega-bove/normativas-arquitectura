@@ -23,10 +23,10 @@ relaciones:
 ## Referenciado por
 
 ### Citado por
-- [[ddu-425]] — Circular DDU 425
+- [[ddu-425]] — Instruye que el art. 165 LGUC, excepción al art. 57, permite en grupos de viviendas económicas locales de comercio, bodegas y servicios hasta 20% o 30% de la superficie según el caso; los IPT no pueden restringirlo y el DOM verifica las patentes (art. 58). Complementa la DDU 374.
 
 ### Interpretado por
-- [[ddu-esp-50-09]] — Circular DDU-Específica N° 50/2009
+- [[ddu-esp-50-09]] — Para otorgar permiso a proyectos de ampliación de establecimientos industriales o de bodegaje, la DOM debe exigir la calificación de la SEREMI de Salud (art. 4.14.2 OGUC), para verificar su concordancia con el uso de suelo (arts. 57 LGUC y 2.1.28 OGUC).
 
 ### Mencionado en
 - [[lguc-titulo-2-cap-4]] — Uso del suelo urbano: artículos 57 a 64 (incluidos 59 bis y 60 bis).

@@ -34,14 +34,14 @@ Para efectos de las responsabilidades a las que alude el artículo 18, el archiv
 ## Referenciado por
 
 ### Citado por
-- [[ddu-513]] — Circular DDU 513
+- [[ddu-513]] — Informa e instruye sobre las modificaciones de la Ley 21.718 a la LGUC (arts. 11, 12, 116, 116 bis, 143, 144, 145 bis, entre otros) y a la Ley 21.450 que rigen desde el 14.01.2025, sobre permisos, plazos y recepciones.
 - [[lguc-119-bis]] — Permite ejecutar ciertas obras con declaración jurada de inicio de obras firmada por arquitecto, archivada por la DOM con comprobante, sin permiso; la OGUC fija qué obras; cambios menores se informan al término.
 - [[lguc-145]] — Prohíbe habitar u ocupar una obra antes de su recepción definitiva o archivo de la declaración jurada de término; el cambio de destino de viviendas requiere autorización; la infracción puede acarrear desalojo.
 - [[lguc-179]] — Los aportes en dinero se pagan antes de la recepción municipal; alternativamente pueden materializarse en estudios, proyectos u obras del plan de inversiones, con presupuesto aprobado por el municipio, ejecutados antes de la recepción.
 
 ### Interpretado por
-- [[ddu-511]] — Circular DDU 511
-- [[ddu-542]] — Circular DDU 542
+- [[ddu-511]] — Informa la publicación de la Ley 21.718 sobre agilización de permisos de construcción y sus fechas de vigencia por grupos (14.01.2025, 30.05.2025 y sujetas a OGUC); incorpora el frente predial mínimo. Deja sin efecto la DDU 487.
+- [[ddu-542]] — Instruye sobre el D.S. 10/2025, que regula en la OGUC las técnicas habilitantes alternativas al permiso, en especial las declaraciones juradas de inicio y término de obras (arts. 1.6.2, 1.6.3, 1.6.11, 5.1.3); rige desde el 25.04.2026. Deja sin efecto la DDU 515.
 
 ### Es fundamento de
 - [[doc-acreditacion-mitigaciones-aportes]] — Documentación que acredita (o garantiza con boleta o póliza) la ejecución de las mitigaciones del IMIV, las condiciones del Estudio de Impacto Urbano y el pago o ejecución de los aportes al espacio público o cesiones de la Ley 20.958; requisito de la recepción definitiva y de la DJ de término. GENERADO, no es texto oficial.

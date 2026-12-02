@@ -26,10 +26,10 @@ Se exceptuarán de esta obligación los predios existentes con una vivienda y qu
 ## Referenciado por
 
 ### Citado por
-- [[ddu-esp-31-10]] — Circular DDU-Específica N° 31/2010
+- [[ddu-esp-31-10]] — Instruye que en loteos DFL 2 (art. 6.2.5 OGUC) no se pueden generar lotes sin edificación, salvo cesiones del art. 70 LGUC (art. 2.2.5), áreas verdes y áreas de riesgo; comercio y servicios hasta 20% o 30% (art. 165 LGUC). Deja sin efecto las DDU-Esp 15/2009 y 10/2010.
 
 ### Interpretado por
-- [[ddu-esp-43-09]] — Circular DDU-Específica N° 43/2009
+- [[ddu-esp-43-09]] — En loteos con o sin construcción simultánea, los terrenos cedidos para equipamiento (art. 70 LGUC, art. 2.2.5 OGUC) pasan al municipio con la recepción definitiva (art. 135 LGUC), que decide qué construir, salvo viviendas sociales, progresivas e infraestructura sanitaria, que deben construirlo.
 
 ### Mencionado en
 - [[oguc-titulo-6-cap-2]] — Normas de urbanización aplicables a las viviendas económicas (arts. 6.2.1 a 6.2.9).

@@ -35,18 +35,18 @@ Para efectos de la aplicación de las disposiciones de este artículo, se consid
 
 ### Citado por
 - [[ddu-168]] — Instruye aplicar los arts. 2.6.11 a 2.6.14 OGUC: la edificación aislada puede sobrepasar rasantes si su sombra y altura no superan las del volumen teórico, con distanciamientos desde 10,50 m. Modificada por DDU 456.
-- [[ddu-esp-54-09]] — Circular DDU-Específica N° 54/2009
-- [[ddu-esp-57-07]] — Circular DDU-Específica N° 57/2007
+- [[ddu-esp-54-09]] — En un predio afecto a utilidad pública no procede subdividir según el art. 6.2.4 OGUC; el propietario de vivienda económica o social solo puede construir otra vivienda en el mismo predio, y si quiere dividir debe cumplir todas las normas urbanísticas.
+- [[ddu-esp-57-07]] — Art. 6.2.4 OGUC: el predio con vivienda económica (DFL 2) puede, por una vez, subdividirse en dos o construir otra vivienda; si se subdivide, la nueva edificación cumple todas las normas, y si no, la nueva vivienda debe ser económica. Deja sin efecto la DDU-Esp. 48/2007.
 - [[oguc-3.1.4]] — Antecedentes para aprobar anteproyectos de loteo ante la DOM: solicitud con declaración jurada, avalúo, CIP, planos (1:1.000; lotes, vías, cesiones, accesibilidad), cuadro de superficies y autorización municipal de cesiones voluntarias.
 - [[oguc-6.1.10]] — Las viviendas unifamiliares de conjuntos del art. 6.1.8 o de loteos con construcción simultánea en extensión cumplen entre sí las distancias del art. 4.1.15, sin aplicar el art. 2.6.3.
 - [[oguc-6.2.4]] — En área urbana un predio con vivienda económica puede subdividirse en dos o sumar otra vivienda una sola vez sin aplicar el IPT; en vivienda social, otras viviendas, con sitios mínimos y respetando rasantes y distanciamientos.
 
 ### Interpretado por
-- [[ddu-287]] — Circular DDU 287
-- [[ddu-esp-14-10]] — Circular DDU-Específica N° 14/2010
-- [[ddu-esp-20-10]] — Circular DDU-Específica N° 20/2010
-- [[ddu-esp-31-10]] — Circular DDU-Específica N° 31/2010
-- [[ddu-esp-43-09]] — Circular DDU-Específica N° 43/2009
+- [[ddu-287]] — Revisa circulares a la luz de las leyes 20.417, 20.703, 20.772 y 20.791: deja sin efecto numerosas DDU (22, 23, 84, 123, 127, 157, 164, 174, 179, 201, 202, 261, 263, 273 y varias específicas) y modifica otras (156, 207, 218, 278), con el motivo de cada caso.
+- [[ddu-esp-14-10]] — Aclara que los conjuntos de viviendas económicas en predio singular, sin lotes ni urbanización, pueden acogerse al art. 6.1.8 OGUC; los "loteos DFL N°2" (art. 6.2.5) exigen predios de al menos 1 ha, y si no, cumplen todo el IPT.
+- [[ddu-esp-20-10]] — Admite loteos DFL 2 de viviendas colectivas en altura si cumplen los arts. 6.2.5 y 6.1.8 OGUC (máx. 4 pisos y 14 m, patio 24 m2), pero no que el loteo mismo se acoja a la Ley 19.537; sí las construcciones en los lotes resultantes.
+- [[ddu-esp-31-10]] — Instruye que en loteos DFL 2 (art. 6.2.5 OGUC) no se pueden generar lotes sin edificación, salvo cesiones del art. 70 LGUC (art. 2.2.5), áreas verdes y áreas de riesgo; comercio y servicios hasta 20% o 30% (art. 165 LGUC). Deja sin efecto las DDU-Esp 15/2009 y 10/2010.
+- [[ddu-esp-43-09]] — En loteos con o sin construcción simultánea, los terrenos cedidos para equipamiento (art. 70 LGUC, art. 2.2.5 OGUC) pasan al municipio con la recepción definitiva (art. 135 LGUC), que decide qué construir, salvo viviendas sociales, progresivas e infraestructura sanitaria, que deben construirlo.
 
 ### Es fundamento de
 - [[tramite-loteo]] — Cómo aprobar ante la DOM la división de un terreno con apertura de calles: anteproyecto opcional (art. 3.1.4), permiso de loteo y urbanización (art. 3.1.5), cesiones obligatorias del art. 70 LGUC y 2.2.5 OGUC más cesiones voluntarias con autorización municipal (D.S. 5/2025), verificación de la DOM con acta de observaciones y 60 días para subsanar, derechos del 2 % del avalúo fiscal, prohibición de vender lotes antes de recibir o garantizar la urbanización; variantes con construcción simultánea y loteo D.F.L. 2. GENERADO, no es texto oficial.

@@ -57,15 +57,15 @@ Los procedimientos de aprobación del Plan a que se refiere el inciso anterior y
 ## Referenciado por
 
 ### Citado por
-- [[ddu-489]] — Circular DDU 489
-- [[ddu-492]] — Circular DDU 492
+- [[ddu-489]] — Modifica la DDU 315 (zonas de remodelación, art. 72 LGUC) eliminando su numeral 7 y renumerando los siguientes.
+- [[ddu-492]] — Instruye el contenido, antecedentes y oportunidad para solicitar el informe de procedencia de Consulta Indígena (Convenio 169 OIT, D.S. 66/2013) al elaborar o modificar IPT, antes de la consulta pública del anteproyecto. Modifica la DDU 430.
 - [[oguc-2.1.39]] — Procedimiento para que un municipio con PRC fije una Zona de Remodelación: Plan Seccional, consulta a Intendente e instituciones fiscales (60 días), decreto supremo del Minvu y publicación en el Diario Oficial.
 - [[oguc-2.1.40]] — Procedimiento para que la Seremi Minvu fije una Zona de Remodelación: Plan Seccional, consulta a Intendente, municipios e instituciones fiscales (60 días), decreto supremo con plazos, estímulos e impuestos y publicación en el Diario Oficial.
 
 ### Interpretado por
-- [[ddu-279]] — Circular DDU 279
-- [[ddu-315]] — Circular DDU 315
-- [[ddu-481]] — Circular DDU 481
+- [[ddu-279]] — Instruye sobre declaratorias de utilidad pública del art. 59 LGUC y del artículo transitorio de la Ley 20.791: alcance de "circulaciones", ámbitos de competencia de cada plan (arts. 2.1.3, 2.1.7, 2.1.10, 2.1.15 OGUC) y desafectación. Deja sin efecto las DDU 143, 215, 229 y 238, entre otras.
+- [[ddu-315]] — Instruye sobre las zonas de remodelación (arts. 72 a 75 LGUC; 2.1.15, 2.1.39 y 2.1.40 OGUC): criterios para fijarlas, normas urbanísticas posibles del plan seccional y sus antecedentes mínimos, como el catastro de la situación existente.
+- [[ddu-481]] — Informa los cambios que el D.S. 57 (2018) introdujo a la OGUC para adecuarla a las leyes 21.078 y 21.074, e instruye sobre imagen objetivo, procedimiento de aprobación y actualización de IPT, entrada en vigencia y certificado de informaciones previas.
 
 ### Mencionado en
 - [[oguc-titulo-2-cap-1]] — Planificación urbana y sus instrumentos: planes intercomunales, comunales y seccionales, límite urbano, imagen objetivo, participación, clases de equipamiento, usos de suelo y normas urbanísticas (arts. 2.1.1 a 2.1.43).

@@ -70,11 +70,11 @@ La imagen objetivo aprobada en estos términos podrá utilizarse para tramitar l
 ## Referenciado por
 
 ### Citado por
-- [[ddu-437]] — Circular DDU 437
-- [[ddu-466]] — Circular DDU 466
-- [[ddu-523]] — Circular DDU 523
-- [[ddu-526]] — Circular DDU 526
-- [[ddu-550]] — Circular DDU 550
+- [[ddu-437]] — Instruye que, durante la emergencia sanitaria por COVID-19, corresponde al alcalde determinar la suspensión o extensión de los plazos de postergación de permisos del art. 117 LGUC, según el dictamen CGR 3.610/2020 sobre caso fortuito.
+- [[ddu-466]] — Informa la Ley 21.450 sobre integración social en la planificación urbana, gestión de suelo y Plan de Emergencia Habitacional, que modifica la LGUC (nuevas exigencias e incentivos en planes, planes maestros de regeneración) y las leyes orgánicas del MINVU. Modificada por DDU 480.
+- [[ddu-523]] — Informa la entrada en vigencia de la ley 21.741, que facilita regularizar asentamientos irregulares, modificar IPT para incorporar áreas de riesgo y límite urbano, y regularizar deslindes; complementa las DDU 466 y 469 (arts. 4, 28 septies, 28 octies, 28 decies LGUC).
+- [[ddu-526]] — Informa la puesta en marcha del Portal IPT (art. 28 undecies letra b LGUC), sistema público con el estado de los instrumentos de planificación; instruye cómo municipios y gobiernos regionales deben publicar sus IPT y cómo las SEREMI enlazan esa información.
+- [[ddu-550]] — Aclara el art. 27 ter LGUC (ley 21.807) sobre el inicio de la elaboración o modificación de IPT: acto administrativo de inicio con acuerdo del Consejo Municipal, publicación, remisión al Consejo de Ministros para la Sustentabilidad, plazo de 3 años y término anticipado.
 - [[lguc-28-undecies]] — El Minvu mantiene un Portal Único con un observatorio de precios del suelo (datos del SII), un sistema sobre la elaboración de los IPT y otro sobre el estado de tramitación de permisos. Su incumplimiento es grave falta de probidad.
 - [[lguc-36]] — La Seremi Minvu elabora el anteproyecto de plan intercomunal o metropolitano con imagen objetivo, informe ambiental y consulta pública; las municipalidades opinan en 30 días (silencio es aprobación) y luego pasa al gobierno regional.
 - [[lguc-43]] — El municipio elabora el anteproyecto de plan comunal; opinan el gobierno regional (30 días) y la Seremi (20 días hábiles); luego audiencias (máx. 60 días), exposición de 30 días mínimo y aprobación del concejo en 60 días (silencio aprueba).
@@ -92,13 +92,13 @@ La imagen objetivo aprobada en estos términos podrá utilizarse para tramitar l
 - [[oguc-6.1.12]] — Define como proyectos Serviu del art. 50 LGUC los dirigidos a la marginalidad habitacional, y su procedimiento para modificar planes reguladores: solicitud a la Seremi, consulta al municipio (30 días), decreto supremo del Minvu y Diario Oficial.
 
 ### Interpretado por
-- [[ddu-405]] — Circular DDU 405
-- [[ddu-438]] — Circular DDU 438
-- [[ddu-481]] — Circular DDU 481
-- [[ddu-492]] — Circular DDU 492
-- [[ddu-493]] — Circular DDU 493
-- [[ddu-530]] — Circular DDU 530
-- [[ddu-538]] — Circular DDU 538
+- [[ddu-405]] — Informa la publicación de la Ley 21.078 sobre transparencia del mercado del suelo y resume sus modificaciones a la LGUC (arts. 28 quáter a undecies, 36, 37, 43, entre otros): estándares urbanísticos mínimos, imagen objetivo, actualización de IPT cada 10 años y vigencia desde el 15.08.2018.
+- [[ddu-438]] — Instruye, según el dictamen CGR 10.084/2020, cómo realizar de forma remota la participación ciudadana de los planes reguladores en pandemia: el municipio la regula por ordenanza (comunal) y la SEREMI en los planes intercomunales (art. 28 octies LGUC).
+- [[ddu-481]] — Informa los cambios que el D.S. 57 (2018) introdujo a la OGUC para adecuarla a las leyes 21.078 y 21.074, e instruye sobre imagen objetivo, procedimiento de aprobación y actualización de IPT, entrada en vigencia y certificado de informaciones previas.
+- [[ddu-492]] — Instruye el contenido, antecedentes y oportunidad para solicitar el informe de procedencia de Consulta Indígena (Convenio 169 OIT, D.S. 66/2013) al elaborar o modificar IPT, antes de la consulta pública del anteproyecto. Modifica la DDU 430.
+- [[ddu-493]] — Responde consultas sobre consulta pública y aprobación de la Imagen Objetivo y del Anteproyecto de los IPT, y sobre la información de hitos del proceso; ajusta y complementa la DDU 481.
+- [[ddu-530]] — Informa la publicación de la ley 21.807, que moderniza el sistema de planificación territorial, y resume sus principales modificaciones a la LGUC, a leyes orgánicas y sus disposiciones transitorias.
+- [[ddu-538]] — Instruye cómo los procesos de IPT ya en trámite pueden acogerse a procedimientos y contenidos de la ley 21.807 (art. sexto transitorio), tanto a nivel intercomunal como comunal, y la oportunidad para hacerlo.
 
 ### Mencionado en
 - [[lguc-titulo-2-cap-2-parrafo-preliminar]] — Ámbitos de competencia y medidas de transparencia en la planificación urbana: artículos 28 a 28 undecies.

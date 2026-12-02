@@ -32,8 +32,8 @@ Nº de Unidades Disminución derechos
 - [[oguc-5.1.14]] — Procedimiento para calcular los derechos municipales del art. 130 LGUC: tabla de costos MINVU, descuentos de 10% a 50% por unidades repetidas, facilidades de pago y rebaja de 30% con revisor independiente.
 
 ### Interpretado por
-- [[ddu-esp-06-08]] — Circular DDU-Específica N° 06/2008
-- [[ddu-esp-08-15]] — Circular DDU-Específica N° 08/2015
+- [[ddu-esp-06-08]] — Aclara la rebaja de derechos municipales por unidades repetidas en conjuntos habitacionales (art. 131 LGUC; art. 5.1.14 N°2 OGUC): unidad repetida es la casa o piso tipo físicamente idéntico; se aplica por tramos de 10% hasta 50% de rebaja.
+- [[ddu-esp-08-15]] — Instruye que el monto a consignar al ingreso de anteproyecto o permiso (máx. 10% del derecho, art. 126 LGUC) lo fija el DOM sobre el derecho calculado con la rebaja por unidades repetidas (art. 131). Complementa la DDU-Esp. 04/2008 y deja sin efecto la 07/2015.
 
 ### Es fundamento de
 - [[tramite-permiso-edificacion-obra-nueva]] — Cómo obtener de la DOM el permiso para construir un edificio nuevo: documentos (art. 5.1.6 OGUC), plazos (art. 118 LGUC), derechos (1,5 % del presupuesto), revisor independiente, anteproyecto opcional y casos en que se usa declaración jurada en vez de permiso. GENERADO, no es texto oficial.

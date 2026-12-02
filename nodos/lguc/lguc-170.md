@@ -34,12 +34,12 @@ La estimación de los flujos vehiculares y peatonales inducidos por el proyecto,
 ## Referenciado por
 
 ### Citado por
-- [[ddu-449]] — Circular DDU 449
-- [[ddu-461]] — Circular DDU 461
-- [[ddu-480]] — Circular DDU 480
-- [[ddu-481]] — Circular DDU 481
-- [[ddu-528]] — Circular DDU 528
-- [[ddu-542]] — Circular DDU 542
+- [[ddu-449]] — Informa que el DS 16/2020 modificó el DS 14/2017 por la Ley 21.284, difiriendo la exigibilidad de la Ley de Aportes (18.11.2020 aportes; 18.11.2021 mitigaciones); entre ambas fechas solo cabe aportes en dinero (art. 70 LGUC). Modificada por DDU 547.
+- [[ddu-461]] — Informa el DS 12/2020 (V. y U.), que modifica OGUC y DS 30 MTT para fijar la transición del EISTU al nuevo SEIM (Ley 20.958): hasta el 17.11.2021 se pueden ingresar solicitudes de permiso con EISTU en trámite (art. 2.4.3 OGUC).
+- [[ddu-480]] — Informa de modo general las modificaciones de la Ley 21.558 a la ley de Gestión de Suelo para la Integración Social (Ley 21.450): amplía la habilitación normativa de terrenos a viviendas de interés público (art. 27 LGUC). Modifica las DDU 466, 469, 472 y 473.
+- [[ddu-481]] — Informa los cambios que el D.S. 57 (2018) introdujo a la OGUC para adecuarla a las leyes 21.078 y 21.074, e instruye sobre imagen objetivo, procedimiento de aprobación y actualización de IPT, entrada en vigencia y certificado de informaciones previas.
+- [[ddu-528]] — Instruye que las ordenanzas municipales solo pueden exigir tratamiento del espacio público (mobiliario, iluminación, pavimentos peatonales, vegetación) en obras de urbanización y superficies cedidas (art. 3.2.11 OGUC); no pueden añadir exigencias propias de la LGUC/OGUC. Recoge el dictamen CGR E111407/2025.
+- [[ddu-542]] — Instruye sobre el D.S. 10/2025, que regula en la OGUC las técnicas habilitantes alternativas al permiso, en especial las declaraciones juradas de inicio y término de obras (arts. 1.6.2, 1.6.3, 1.6.11, 5.1.3); rige desde el 25.04.2026. Deja sin efecto la DDU 515.
 - [[def-oguc-mitigaciones-directas]] — Medidas u obras que, según el artículo 170 de la LGUC, deben ejecutar proyectos con crecimiento urbano por extensión o densificación que impacten la movilidad local, definidas en el IMIV.
 - [[ley-20958-1]] — Modifica la LGUC: planos de detalle (art. 28 ter) y Título V (arts. 168-186) con mitigaciones viales (informe IMIV, plazo de 60 días), aportes al espacio público en dinero u obras, planes de inversión y aportes reembolsables.
 - [[lguc-119-bis]] — Permite ejecutar ciertas obras con declaración jurada de inicio de obras firmada por arquitecto, archivada por la DOM con comprobante, sin permiso; la OGUC fija qué obras; cambios menores se informan al término.
@@ -52,7 +52,7 @@ La estimación de los flujos vehiculares y peatonales inducidos por el proyecto,
 - [[oguc-1.6.5]] — Antecedentes que acompañan la declaración jurada de inicio según el caso; para piscinas a 1,5 m del deslinde: dominio, planos con medianería, especificaciones y presupuesto. Más cálculo de derechos, IMIV y, en ciertos casos, informe SEREMI y SAG.
 
 ### Interpretado por
-- [[ddu-447]] — Circular DDU 447
+- [[ddu-447]] — Instruye a las DOM sobre las nuevas exigencias de la Ley 20.958 de Aportes al Espacio Público (mitigaciones directas y aportes, art. 70 y arts. 168 ss. LGUC, art. 2.2.5 bis OGUC). Modifica varias circulares y deja sin efecto la DDU 439 y DDU específicas 62/07 y 32/09.
 
 ### Es fundamento de
 - [[doc-comprobante-imiv]] — Documento emitido por el sistema electrónico de evaluación de impacto en movilidad (SEIM): comprobante de ingreso del Informe de Mitigación de Impacto Vial o certificado de que el proyecto no lo requiere. GENERADO, no es texto oficial.

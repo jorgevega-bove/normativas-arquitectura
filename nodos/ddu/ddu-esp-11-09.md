@@ -12,8 +12,8 @@ vigencia: vigente
 url_fuente: https://www.minvu.gob.cl/wp-content/uploads/2019/06/DDU-ESP-011-09-1.pdf
 paginas: 3
 transcripcion: {metodo: 'imagen, una pasada Opus + cotejo automático de cifras con OCR', fecha: '2026-11-30', revisada: false}
-resumen: ''
-palabras_clave: []
+resumen: "Indica que para conjunto armónico (art. 2.6.4 OGUC) si el plan regulador no define el ancho de calzada de la vía enfrentada, se aplican supletoriamente los anchos del art. 2.3.2 OGUC; las obras de urbanización se tramitan según art. 3.1.6. Modificada por DDU 547."
+palabras_clave: ["conjunto armónico", "art. 2.6.4 OGUC", "vía que enfrenta", "ancho de calzada", "art. 2.3.2 OGUC", "obras de urbanización", "art. 3.1.6 OGUC", "SERVIU"]
 relaciones:
   interpreta: [oguc-2.6.4, oguc-2.3.2]
   cita: [oguc-3.4.1, oguc-3.1.6, ddu-547]
@@ -106,7 +106,7 @@ DISTRIBUCIÓN.
 ## Referenciado por
 
 ### Modificado por
-- [[ddu-547]] — Circular DDU 547
+- [[ddu-547]] — Instruye sobre el D.S. 5/2025, que modifica la OGUC en urbanizaciones voluntarias, y sistematiza el régimen de urbanización (arts. 2.2.4 y ss., LGUC arts. 65, 70, 134-136). Deja sin efecto las DDU 224, 294, 371, 476 y otras, y modifica varias.
 
 ### Mencionado en
 - [[tema-conjunto-armonico-fusion]] — Entrada para el conjunto armónico (condiciones de dimensión y localización, aumentos de constructibilidad y altura, proyectos en varios predios) y el +30% de constructibilidad por fusión (art. 63 LGUC). GENERADO.

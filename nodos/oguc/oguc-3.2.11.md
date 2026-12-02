@@ -31,13 +31,13 @@ En ambos casos, será necesaria la presentación de un proyecto que señale las 
 ## Referenciado por
 
 ### Citado por
-- [[ddu-474]] — Circular DDU 474
-- [[ddu-547]] — Circular DDU 547
+- [[ddu-474]] — Informa el DS 13/2021, que modifica la OGUC sobre obras exceptuadas de permiso (arts. 1.1.2, 1.3.2, 1.4.1, 2.1.24 y 5.1.2): nuevas definiciones (alteración, obra menor, reparación) y exigencias de autorización previa aun en obras exentas.
+- [[ddu-547]] — Instruye sobre el D.S. 5/2025, que modifica la OGUC en urbanizaciones voluntarias, y sistematiza el régimen de urbanización (arts. 2.2.4 y ss., LGUC arts. 65, 70, 134-136). Deja sin efecto las DDU 224, 294, 371, 476 y otras, y modifica varias.
 - [[oguc-5.1.2]] — Lista las obras que no requieren permiso: no estructurales interiores o de fachada, cierros, mantención, piscinas a más de 1,5 m del deslinde, antenas, paneles solares, jardinería; algunas exigen archivar expediente.
 
 ### Interpretado por
-- [[ddu-528]] — Circular DDU 528
-- [[ddu-esp-55-09]] — Circular DDU-Específica N° 55/2009
+- [[ddu-528]] — Instruye que las ordenanzas municipales solo pueden exigir tratamiento del espacio público (mobiliario, iluminación, pavimentos peatonales, vegetación) en obras de urbanización y superficies cedidas (art. 3.2.11 OGUC); no pueden añadir exigencias propias de la LGUC/OGUC. Recoge el dictamen CGR E111407/2025.
+- [[ddu-esp-55-09]] — Las plantaciones y obras de ornato (art. 3.2.11 OGUC) son parte de las obras de urbanización: su proyecto va con la solicitud de permiso y debe ser aprobado y recibido por la DOM (arts. 3.1.5 y 3.4.1). Modificada por la DDU 547 (2026) en los puntos 2 y 4.
 
 ### Es fundamento de
 - [[doc-proyectos-urbanizacion]] — Planos y especificaciones de las obras de urbanización firmados por los profesionales competentes: agua potable, alcantarillado, aguas lluvias y grises, electricidad, alumbrado, gas, pavimentación, plantaciones y ornato y defensas del terreno, aprobados por cada servicio; se exigen en loteos y divisiones afectas (art. 3.1.5) y en la urbanización de predios afectos en copropiedad y urbanizaciones voluntarias (art. 3.1.6). GENERADO, no es texto oficial.

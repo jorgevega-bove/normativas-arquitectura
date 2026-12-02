@@ -26,7 +26,7 @@ relaciones:
 ## Referenciado por
 
 ### Citado por
-- [[ddu-460]] — Circular DDU 460
+- [[ddu-460]] — El "aumento del volumen de construcción" del art. 62 LGUC significa aumento de superficie edificada mediante ampliación. En terrenos congelados solo se permite para mitigar impactos ambientales o mejorar la calidad de la edificación; vale también para viviendas.
 
 ### Es fundamento de
 - [[form-1-1.1]] — Formulario con que propietario y arquitecto piden a la DOM el permiso de obra menor para ampliar hasta 100 m² (art. 5.1.4 N° 1 letra A); trae superficies, normas urbanísticas, cesión o aporte, lista de antecedentes y cálculo de derechos (1,5 %). GENERADO, no es texto oficial.

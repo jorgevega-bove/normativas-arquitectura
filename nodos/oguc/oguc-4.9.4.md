@@ -24,7 +24,7 @@ relaciones:
 ## Referenciado por
 
 ### Interpretado por
-- [[ddu-395]] — Circular DDU 395
+- [[ddu-395]] — Aclara que la ruta accesible del art. 4.1.7 N°1 OGUC va del espacio público a los recintos de uso público o atención de público, sin extenderse a áreas restringidas; en edificios de salud, educación, culto y cultura, hoteles y colectivos rigen las reglas específicas. Complementa la DDU 351.
 
 ### Mencionado en
 - [[oguc-titulo-4-cap-9]] — Hoteles, residenciales, hogares y hospederías (arts. 4.9.1 a 4.9.14).

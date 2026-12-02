@@ -12,8 +12,8 @@ vigencia: vigente
 url_fuente: https://www.minvu.gob.cl/wp-content/uploads/2019/06/DDU-ESP-017-ABR-07.pdf
 paginas: 2
 transcripcion: {metodo: 'imagen, una pasada Opus + cotejo automático de cifras con OCR', fecha: '2026-11-30', revisada: false}
-resumen: ''
-palabras_clave: []
+resumen: "Aclara que al proyecto rigen las normas vigentes al ingreso del expediente (art. 1.1.3 OGUC), pero el propietario puede acogerse a normas modificadas de la OGUC o del IPT (art. 5.1.18 OGUC) sin quedar obligado a acogerse a ambas."
+palabras_clave: ["acogerse a normas modificadas", "art. 5.1.18 OGUC", "art. 1.1.3 OGUC", "permiso de edificación vigente", "modificación de proyecto", "normas aplicables", "art. 1.4.17 OGUC", "estudio de sombras"]
 relaciones:
   interpreta: [oguc-5.1.18, oguc-1.1.3]
   cita: [lguc-4, oguc-1.4.17]

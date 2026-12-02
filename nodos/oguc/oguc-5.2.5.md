@@ -56,12 +56,12 @@ Tratándose de viviendas de interés público resultantes de la aplicación de l
 ## Referenciado por
 
 ### Citado por
-- [[ddu-165]] — Circular DDU 165
-- [[ddu-447]] — Circular DDU 447
-- [[ddu-449]] — Circular DDU 449
-- [[ddu-504]] — Circular DDU 504
-- [[ddu-508]] — Circular DDU 508
-- [[ddu-528]] — Circular DDU 528
+- [[ddu-165]] — Distribuye los formularios únicos nacionales para trámites ante las DOM (art. 1.4.3 OGUC), organizados en cinco grupos temáticos, que fijan los únicos antecedentes exigibles e incorporan las leyes 20.016 y 20.071.
+- [[ddu-447]] — Instruye a las DOM sobre las nuevas exigencias de la Ley 20.958 de Aportes al Espacio Público (mitigaciones directas y aportes, art. 70 y arts. 168 ss. LGUC, art. 2.2.5 bis OGUC). Modifica varias circulares y deja sin efecto la DDU 439 y DDU específicas 62/07 y 32/09.
+- [[ddu-449]] — Informa que el DS 16/2020 modificó el DS 14/2017 por la Ley 21.284, difiriendo la exigibilidad de la Ley de Aportes (18.11.2020 aportes; 18.11.2021 mitigaciones); entre ambas fechas solo cabe aportes en dinero (art. 70 LGUC). Modificada por DDU 547.
+- [[ddu-504]] — Instruye la recepción definitiva de edificaciones en loteos con construcción simultánea con urbanización garantizada (arts. 129, 136 y 144 LGUC): requiere solicitud de recepción y habilitación independiente. Deja sin efecto la DDU 132.
+- [[ddu-508]] — Informa que el art. 5.2.6 OGUC no impide que la DOM revise anticipadamente antecedentes de la recepción definitiva en proyectos del plan de emergencia habitacional (art. 13 Ley 21.450), sin exigir nuevas revisiones.
+- [[ddu-528]] — Instruye que las ordenanzas municipales solo pueden exigir tratamiento del espacio público (mobiliario, iluminación, pavimentos peatonales, vegetación) en obras de urbanización y superficies cedidas (art. 3.2.11 OGUC); no pueden añadir exigencias propias de la LGUC/OGUC. Recoge el dictamen CGR E111407/2025.
 - [[oguc-2.2.4]] — El propietario debe urbanizar y ceder en loteos, en copropiedad con predio afecto a utilidad pública (máx. 44% del predio) y en divisiones afectas (máx. 30%). Puede urbanizar y ceder más, con aprobación municipal y un solo permiso.
 
 ### Es fundamento de

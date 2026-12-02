@@ -12,8 +12,8 @@ vigencia: vigente
 url_fuente: https://www.minvu.gob.cl/wp-content/uploads/2019/06/DDU-ESP-070-07.pdf
 paginas: 2
 transcripcion: {metodo: 'imagen, una pasada Opus + cotejo automático de cifras con OCR', fecha: '2026-11-30', revisada: false}
-resumen: ''
-palabras_clave: []
+resumen: "Aclara que un anteproyecto aprobado mantiene vigentes solo las normas urbanísticas con que se aprobó (art. 1.4.11 OGUC, art. 116 LGUC); las normas técnicas, como las térmicas y acústicas, rigen según su vigencia al ingreso del proyecto a la DOM (art. 1.1.3 OGUC)."
+palabras_clave: ["anteproyecto", "vigencia de normas", "art. 1.4.11 OGUC", "art. 1.1.3 OGUC", "normas térmicas", "normas acústicas", "normas urbanísticas", "art. 116 LGUC"]
 relaciones:
   interpreta: [oguc-1.4.11, oguc-1.1.3]
   cita: [lguc-4, lguc-116]

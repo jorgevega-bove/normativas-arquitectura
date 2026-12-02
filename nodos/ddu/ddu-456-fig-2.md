@@ -42,5 +42,5 @@ Qué ilustra: numeral 3, letras b) y c). Los elementos del inciso vigésimo (sal
 ## Referenciado por
 
 ### Mencionado en
-- [[ddu-456]] — Circular DDU 456
+- [[ddu-456]] — Aplica los incisos vigésimo a vigésimo tercero del art. 2.6.3 OGUC: elementos sobre la azotea (salas de máquinas, terrazas, pérgolas) y pisos mecánicos pueden sobrepasar la altura máxima si cumplen rasantes y límites. Modifica DDU 322 y 168; deja sin efecto DDU 339.
 <!-- generado:fin -->

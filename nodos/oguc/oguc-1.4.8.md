@@ -27,12 +27,12 @@ Cuando de la aplicación de los coeficientes o parámetros de las normas urbaní
 ## Referenciado por
 
 ### Citado por
-- [[ddu-385]] — Circular DDU 385
+- [[ddu-385]] — Establece que el DOM no puede condicionar la emisión del certificado de informaciones previas (art. 1.4.4 OGUC) a una modificación de deslindes; ante discrepancias con levantamientos topográficos o fichas catastrales prevalece la inscripción de dominio.
 - [[oguc-6.6.8]] — Se calcula la cantidad de viviendas para beneficiarios de programas del Estado sobre el total del proyecto (fracciones según art. 1.4.8); se singularizan en permiso y recepción, y la primera compraventa debe constar en escritura.
 
 ### Interpretado por
-- [[ddu-348]] — Circular DDU 348
-- [[ddu-355]] — Circular DDU 355
+- [[ddu-348]] — Instruye que en un predio emplazado en dos zonas con distinta densidad máxima se calcula la cabida de cada zona sin aproximar, se suman y recién se aproxima al entero superior si la fracción es 0,5 o más (arts. 1.4.8, 2.1.21 y 2.1.22 OGUC).
+- [[ddu-355]] — Precisa que el plano de levantamiento topográfico (art. 1.4.8 OGUC) solo sirve para aplicar normas urbanísticas sobre superficie, deslindes, pendientes y niveles del predio, y no para modificar o rectificar deslindes; no confiere beneficios de conjunto armónico.
 
 ### Es fundamento de
 - [[doc-levantamiento-topografico]] — Plano topográfico acotado con niveles, firmado por profesional o técnico competente y refrendado por el arquitecto; se omite si la información está en las plantas. GENERADO, no es texto oficial.

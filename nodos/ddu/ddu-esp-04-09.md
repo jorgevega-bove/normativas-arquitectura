@@ -12,8 +12,8 @@ vigencia: vigente
 url_fuente: https://www.minvu.gob.cl/wp-content/uploads/2019/06/DDU-ESPECIFICA-04-CIR.180.pdf
 paginas: 2
 transcripcion: {metodo: 'imagen, una pasada Opus + cotejo automático de cifras con OCR', fecha: '2026-11-30', revisada: false}
-resumen: ''
-palabras_clave: []
+resumen: "Señala que para acogerse a conjunto armónico (arts. 107 y 109 LGUC) basta cumplir las condiciones objetivas del art. 2.6.4 OGUC, sin criterios subjetivos de la DOM, y que debe ser una agrupación de construcciones, no una sola unidad (dictamen CGR 45301/2008)."
+palabras_clave: ["conjunto armónico", "art. 107 LGUC", "art. 109 LGUC", "art. 2.6.4 OGUC", "unidad espacial propia", "agrupación de construcciones", "dictamen contraloría", "condiciones de uso localización dimensión"]
 relaciones:
   interpreta: [lguc-107, lguc-109, oguc-2.6.4]
   cita: [lguc-4]

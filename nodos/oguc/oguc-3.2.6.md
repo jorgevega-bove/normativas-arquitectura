@@ -33,7 +33,7 @@ relaciones:
 ## Referenciado por
 
 ### Citado por
-- [[ddu-509]] — Circular DDU 509
+- [[ddu-509]] — Instruye la aplicación de la Ley 20.234 de saneamiento y regularización de loteos, con las modificaciones de las leyes 21.477 y 21.585: ámbito, requisitos, procedimiento ante DOM, recepciones y plazos. Deja sin efecto la DDU 314.
 - [[oguc-5.8.3]] — Medidas obligatorias del responsable de obras de construcción o demolición: control de polvo, aseo del espacio público, programa de horarios y herramientas ruidosas, autorización de explosivos y aviso al vecino por adosamientos subterráneos.
 - [[oguc-6.3.1]] — Urbanización mínima de viviendas sociales en área urbana y de expansión: agua potable, alcantarillado, aguas lluvia, pavimentación y electricidad, con soluciones simplificadas (arranques y uniones comunes para 2 viviendas, postes de madera).
 

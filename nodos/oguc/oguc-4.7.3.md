@@ -46,7 +46,7 @@ El diseño de la línea de visión para los espacios libres a los que se refiere
 - [[oguc-4.8.1]] — Establecimientos deportivos y recreativos cumplen las condiciones generales de diseño, seguridad y habitabilidad; en graderías incluyen espacios libres de 1,20 x 0,90 m para sillas de ruedas según el art. 4.7.3.
 
 ### Interpretado por
-- [[ddu-395]] — Circular DDU 395
+- [[ddu-395]] — Aclara que la ruta accesible del art. 4.1.7 N°1 OGUC va del espacio público a los recintos de uso público o atención de público, sin extenderse a áreas restringidas; en edificios de salud, educación, culto y cultura, hoteles y colectivos rigen las reglas específicas. Complementa la DDU 351.
 
 ### Mencionado en
 - [[oguc-titulo-4-cap-7]] — Teatros y otros locales de reuniones (arts. 4.7.1 a 4.7.25).

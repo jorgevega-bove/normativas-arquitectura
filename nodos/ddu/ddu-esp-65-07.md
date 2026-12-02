@@ -12,8 +12,8 @@ vigencia: vigente
 url_fuente: https://www.minvu.gob.cl/wp-content/uploads/2019/06/DDU-ESP-065-07.pdf
 paginas: 2
 transcripcion: {metodo: 'imagen, una pasada Opus + cotejo automático de cifras con OCR', fecha: '2026-11-30', revisada: false}
-resumen: ''
-palabras_clave: []
+resumen: "Señala que el cambio de destino de unidades en copropiedad inmobiliaria exige autorización de la asamblea y permiso de la DOM, y cumplir las normas de seguridad (arts. 5.1.4 N°3 y 4.2.2 OGUC); solo se exceptúan edificaciones con carga de ocupación menor a 30 personas."
+palabras_clave: ["cambio de destino", "copropiedad inmobiliaria", "Ley 19.537", "art. 4.2.2 OGUC", "art. 5.1.4 OGUC", "edificios antiguos", "carga de ocupación", "seguridad contra incendio"]
 relaciones:
   interpreta: [oguc-4.2.2, oguc-5.1.4]
   cita: [lguc-4]

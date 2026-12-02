@@ -37,11 +37,11 @@ El plan comunal de inversiones en infraestructura de movilidad y espacio públic
 ## Referenciado por
 
 ### Citado por
-- [[ddu-449]] — Circular DDU 449
+- [[ddu-449]] — Informa que el DS 16/2020 modificó el DS 14/2017 por la Ley 21.284, difiriendo la exigibilidad de la Ley de Aportes (18.11.2020 aportes; 18.11.2021 mitigaciones); entre ambas fechas solo cabe aportes en dinero (art. 70 LGUC). Modificada por DDU 547.
 - [[oguc-anexo-ds-14-2018]] — Transitorio del D.S. 14/2018: sus modificaciones rigen a 18 o 30 meses del reglamento del art. 171 LGUC (según numeral); los primeros planes de inversiones en movilidad requieren consulta pública de 30 días.
 
 ### Interpretado por
-- [[ddu-448]] — Circular DDU 448
+- [[ddu-448]] — Marco legal y metodológico para elaborar los Planes de Inversiones en Infraestructura de Movilidad y Espacio Público (PIIMEP) comunales e intercomunales (arts. 176 a 178 LGUC, arts. 2.8.1 y 2.8.2 OGUC). Ajusta lo instruido en la DDU 439.
 
 ### Mencionado en
 - [[oguc-titulo-2-cap-8]] — Planes comunales e intercomunales de inversiones en infraestructura de movilidad y espacio público (arts. 2.8.1 a 2.8.3).

@@ -32,13 +32,13 @@ Las industrias mal ubicadas, que causen molestias o daños al vecindario, deber�
 ## Referenciado por
 
 ### Citado por
-- [[ddu-527]] — Circular DDU 527
+- [[ddu-527]] — Aclara el régimen de terrenos declarados de utilidad pública, incluidos los destinados a parque (arts. 59, 59 bis y 121 LGUC): no se rigen por el uso de suelo área verde del art. 2.1.31 OGUC, sino por las reglas especiales de la LGUC. Deja sin efecto la DDU 428.
 - [[lguc-59-bis]] — Mientras no se expropie la parte afecta a utilidad pública, no puede aumentarse el volumen existente; se permite reconstruir tras fuerza mayor y una vivienda de hasta dos pisos en lotes sin construcciones; excepciones por el art. 121.
 - [[oguc-2.1.14]] — Los Planos Seccionales precisan trazados, zonificación o usos de un PRC: exposición mínima de 30 días, observaciones 15 días, acuerdo del Concejo y Diario Oficial. Trámite simplificado para predios de hasta 5 ha en zonas industriales exclusivas.
 
 ### Interpretado por
-- [[ddu-194]] — Circular DDU 194
-- [[ddu-460]] — Circular DDU 460
+- [[ddu-194]] — Instruye sobre el congelamiento de terrenos con uso no conforme al plan (arts. 58 y 62 LGUC): solo se prohíbe aumentar el volumen construido, salvo mitigación ambiental o mejoras en actividades productivas; la patente existente puede renovarse o transferirse. Deja sin efecto la DDU 48.
+- [[ddu-460]] — El "aumento del volumen de construcción" del art. 62 LGUC significa aumento de superficie edificada mediante ampliación. En terrenos congelados solo se permite para mitigar impactos ambientales o mejorar la calidad de la edificación; vale también para viviendas.
 
 ### Mencionado en
 - [[lguc-titulo-2-cap-4]] — Uso del suelo urbano: artículos 57 a 64 (incluidos 59 bis y 60 bis).

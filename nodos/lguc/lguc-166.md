@@ -44,19 +44,19 @@ Los derechos municipales serán los que se establecen en el artículo 130, rebaj
 ## Referenciado por
 
 ### Citado por
-- [[ddu-130]] — Circular DDU 130
-- [[ddu-304]] — Circular DDU 304
-- [[ddu-447]] — Circular DDU 447
+- [[ddu-130]] — Reemplaza la DDU 25: señala los procedimientos vigentes para acogerse a la Ley 19.537 de Copropiedad Inmobiliaria, que derogó la Ley 6.071 de Propiedad Horizontal y los arts. 110 a 115 y 166 LGUC.
+- [[ddu-304]] — Instruye sobre el art. 133 LGUC según dictamen CGR 4.056/2016: los recargos municipales por regularizar quedaron derogados por el art. 65 del DL 3.063, pero siguen la regularización como obra nueva y la denuncia al juez de policía local. Deja sin efecto la DDU 295.
+- [[ddu-447]] — Instruye a las DOM sobre las nuevas exigencias de la Ley 20.958 de Aportes al Espacio Público (mitigaciones directas y aportes, art. 70 y arts. 168 ss. LGUC, art. 2.2.5 bis OGUC). Modifica varias circulares y deja sin efecto la DDU 439 y DDU específicas 62/07 y 32/09.
 - [[ley-20898-11]] — El procedimiento para viviendas del terremoto no regulariza ampliaciones posteriores al certificado del SERVIU; para ellas se usa el Título I, el art. 166 LGUC u otras leyes.
 - [[lguc-133]] — Las construcciones sin permiso pagan, al regularizarse, recargo de 50% del derecho municipal; si no regularizan, el juez cobra derechos recargados en 100% más multa. Pagado, se emite certificado y queda regularizada si cumple el Plan Regulador.
 
 ### Interpretado por
-- [[ddu-287]] — Circular DDU 287
-- [[ddu-520]] — Circular DDU 520
-- [[ddu-esp-01-09]] — Circular DDU-Específica N° 01/2009
-- [[ddu-esp-12-09]] — Circular DDU-Específica N° 12/2009
-- [[ddu-esp-22-10]] — Circular DDU-Específica N° 22/2010
-- [[ddu-esp-61-09]] — Circular DDU-Específica N° 61/2009
+- [[ddu-287]] — Revisa circulares a la luz de las leyes 20.417, 20.703, 20.772 y 20.791: deja sin efecto numerosas DDU (22, 23, 84, 123, 127, 157, 164, 174, 179, 201, 202, 261, 263, 273 y varias específicas) y modifica otras (156, 207, 218, 278), con el motivo de cada caso.
+- [[ddu-520]] — Reemplaza formularios de obra menor del Grupo 1 de la DDU 458, a raíz del dictamen CGR E20761/2025, que permite que ingenieros civiles, constructores e ingenieros constructores suscriban solicitudes (art. 5.1.4 N°2 OGUC; art. 166 LGUC).
+- [[ddu-esp-01-09]] — Aclara que las ampliaciones de viviendas sociales, progresivas e infraestructuras sanitarias (art. 166 LGUC; art. 5.1.4 N°2 A OGUC) solo deben cumplir uso de suelo, zonas de riesgo o protección y utilidad pública del plan regulador, y no las demás normas urbanísticas; sí las de habitabilidad, seguridad y estabilidad.
+- [[ddu-esp-12-09]] — Aclara que las ampliaciones de vivienda social por obra menor (art. 166 LGUC; art. 5.1.4 N°2 A OGUC) solo deben cumplir uso de suelo, riesgo y normas técnicas, y que edificaciones anteriores a 1959 se regularizan por obra menor con certificado especial.
+- [[ddu-esp-22-10]] — Indica que, según la División Jurídica, las ampliaciones de viviendas sociales, progresivas o infraestructura sanitaria de condominios pueden tramitarse como obra menor (art. 166 LGUC, arts. 5.1.4 N°2 A y 6.1.11 OGUC), cumpliendo también los arts. 17 y 18 de la Ley 19.537.
+- [[ddu-esp-61-09]] — Instruye que una edificación anterior al 31-07-1959 con alteraciones, reparaciones u obra menor sin aumento de superficie se regulariza en un solo procedimiento (art. 166 LGUC, art. 5.1.4 N°2 B OGUC); ampliaciones y reconstrucción siguen su procedimiento propio.
 
 ### Es fundamento de
 - [[doc-declaracion-arquitecto-obra-menor]] — Declaración simple del arquitecto (o del profesional competente) de que la obra menor cumple la LGUC y la OGUC; en la ampliación de vivienda social, informe que certifica cómo cumple las normas reducidas del art. 166 LGUC. GENERADO, no es texto oficial.

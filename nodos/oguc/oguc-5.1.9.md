@@ -34,9 +34,9 @@ No se autorizarán construcciones de ningún tipo debajo de las líneas de alta 
 ## Referenciado por
 
 ### Interpretado por
-- [[ddu-212]] — Circular DDU 212
-- [[ddu-esp-41-07]] — Circular DDU-Específica N° 41/2007
-- [[ddu-esp-79-07]] — Circular DDU-Específica N° 79/2007
+- [[ddu-212]] — Deja sin efecto la DDU 106: para fijar las fajas de protección de torres y tendidos eléctricos de alta tensión (arts. 2.1.17 N°4 y 5.1.9 OGUC) rige la norma del organismo competente, y el instrumento de planificación debe reconocerlas dentro del límite urbano.
+- [[ddu-esp-41-07]] — Es procedente ubicar cesiones de áreas verdes y vialidad en las franjas de protección y servidumbre de líneas de alta tensión, si el plan regulador las declara de utilidad pública (arts. 2.1.29, 2.2.5 y 5.1.9 OGUC); no se permiten construcciones bajo ellas.
+- [[ddu-esp-79-07]] — Confirma que es procedente emplazar las cesiones de áreas verdes del art. 2.2.5 OGUC en franjas de servidumbre de redes de infraestructura, porque su destino es área verde, vialidad o el uso propio de la red (arts. 2.1.29 y 5.1.9 OGUC); remite a DDU-Esp. 41/2007.
 
 ### Mencionado en
 - [[oguc-titulo-5-cap-1]] — Capítulo sobre permisos de edificación y trámites (arts. 5.1.1 a 5.1.28): obras exentas, obra menor, anteproyecto, permiso de obra nueva, cálculo estructural, derechos, modificaciones, paralización y proyectos tipo.

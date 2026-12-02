@@ -32,9 +32,9 @@ No podrá inscribirse en el Conservador de Bienes Raíces ninguna transferencia 
 ## Referenciado por
 
 ### Citado por
-- [[ddu-447]] — Circular DDU 447
-- [[ddu-502]] — Circular DDU 502
-- [[ddu-509]] — Circular DDU 509
+- [[ddu-447]] — Instruye a las DOM sobre las nuevas exigencias de la Ley 20.958 de Aportes al Espacio Público (mitigaciones directas y aportes, art. 70 y arts. 168 ss. LGUC, art. 2.2.5 bis OGUC). Modifica varias circulares y deja sin efecto la DDU 439 y DDU específicas 62/07 y 32/09.
+- [[ddu-502]] — Precisa el alcance de la carta de resguardo del SERVIU (art. 129 inc. 3 LGUC, modificado por Ley 21.558): garantiza la urbanización que ejecuta el propio SERVIU, y permite recepcionar viviendas y equipamiento aun sin urbanización recibida.
+- [[ddu-509]] — Instruye la aplicación de la Ley 20.234 de saneamiento y regularización de loteos, con las modificaciones de las leyes 21.477 y 21.585: ámbito, requisitos, procedimiento ante DOM, recepciones y plazos. Deja sin efecto la DDU 314.
 - [[ley-21442-48]] — Para acogerse a copropiedad el condominio cumple ley, LGUC, OGUC e IPT; el DOM emite el certificado, remite copia a la Secretaría Ejecutiva y archiva expediente. Regula acogimiento de proyectos aprobados y venta tras recepción.
 - [[ley-21442-59]] — Todo condominio cumple los arts. 66, 67, 69, 70, 134–136 LGUC; acceso a bien nacional de uso público (circulaciones comunes hasta 400 m), paso de vehículos de emergencia y cierros opacos limitados a un tercio del deslinde y 50 m por tramo.
 - [[lguc-140]] — El DOM puede autorizar, solo en zona urbana, subdividir y vender lotes de al menos 2 hectáreas frente a calles existentes sin urbanizar, si se ceden los espacios públicos y se rinde garantía; cada lote solo se enajena a una persona.
@@ -42,13 +42,13 @@ No podrá inscribirse en el Conservador de Bienes Raíces ninguna transferencia 
 - [[oguc-6.3.2]] — Las sanitarias y demás empresas de servicios no pueden exigir más que las normas mínimas de urbanización del título 6; el urbanizador mantiene las obligaciones de los arts. 134 a 136 LGUC.
 
 ### Interpretado por
-- [[ddu-082]] — Circular DDU 82
-- [[ddu-464]] — Circular DDU 464
-- [[ddu-504]] — Circular DDU 504
-- [[ddu-536]] — Circular DDU 536
-- [[ddu-547]] — Circular DDU 547
-- [[ddu-esp-09-10]] — Circular DDU-Específica N° 09/2010
-- [[ddu-esp-42-07]] — Circular DDU-Específica N° 42/2007
+- [[ddu-082]] — Instruye que la subdivisión de predios urbanos de una comunidad hereditaria para poner fin a la indivisión no exige ejecutar ni garantizar obras de urbanización, pues la adjudicación no es enajenación (arts. 134 y ss., 136 y 140 LGUC).
+- [[ddu-464]] — Modifica la DDU específica 42/2007 por el dictamen CGR 26.306/2019: el art. 136 inc. 3 LGUC es excepción de aplicación restrictiva que permite ventas antes de recibida la urbanización con garantía; el propietario sigue obligado a urbanizar (art. 3.3.1 OGUC).
+- [[ddu-504]] — Instruye la recepción definitiva de edificaciones en loteos con construcción simultánea con urbanización garantizada (arts. 129, 136 y 144 LGUC): requiere solicitud de recepción y habilitación independiente. Deja sin efecto la DDU 132.
+- [[ddu-536]] — Imparte instrucciones para impedir los loteos irregulares o brujos, recordando las obligaciones del urbanizador (arts. 70, 134, 135 y 136 LGUC; art. 2.2.4 OGUC), la prohibición de enajenar sin urbanizar y el rol de notarios, conservadores y SEREMI (art. 15 ley 20.234).
+- [[ddu-547]] — Instruye sobre el D.S. 5/2025, que modifica la OGUC en urbanizaciones voluntarias, y sistematiza el régimen de urbanización (arts. 2.2.4 y ss., LGUC arts. 65, 70, 134-136). Deja sin efecto las DDU 224, 294, 371, 476 y otras, y modifica varias.
+- [[ddu-esp-09-10]] — Aclara que la prohibición del art. 136 LGUC de enajenar terrenos no urbanizados rige para la venta de lotes, no para vender todo el predio como un solo paño; la venta a una comunidad se presume con fin de subdividir sin urbanizar.
+- [[ddu-esp-42-07]] — Aclara que el "podrá" del inciso 3° del art. 136 LGUC es una facultad discrecional y de uso restrictivo del Director de Obras para autorizar ventas con urbanización garantizada; el urbanizador no tiene derecho a exigirla y siempre debe urbanizar.
 
 ### Es fundamento de
 - [[doc-garantia-urbanizacion]] — Documento de garantía por el monto total de las obras de urbanización pendientes (boleta bancaria, póliza de seguro o valores hipotecarios reajustables) que permite a la DOM autorizar ventas de lotes antes de la recepción; también la garantía por el total de las obras que exige la urbanización voluntaria en el espacio público (art. 2.2.4 Bis), que no da certificado de urbanización garantizada. GENERADO, no es texto oficial.

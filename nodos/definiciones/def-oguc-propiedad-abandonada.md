@@ -26,7 +26,7 @@ relaciones:
 ## Referenciado por
 
 ### Citado por
-- [[ddu-esp-68-07]] — Circular DDU-Específica N° 68/2007
+- [[ddu-esp-68-07]] — Informa que el art. 58 bis de la Ley 20.033 (propiedades abandonadas y sitios eriazos) fue reglamentado por el D.S. 193/2005, que agregó la definición de "propiedad abandonada" y reemplazó el art. 2.5.1 OGUC.
 
 ### Mencionado en
 - [[tema-cierros-obras-exteriores]] — Cierros, piscinas, pérgolas, quinchos, elementos en azotea, cuerpos salientes, ochavos, antenas y publicidad: si requieren permiso y qué normas cumplen. GENERADO, no es texto oficial.

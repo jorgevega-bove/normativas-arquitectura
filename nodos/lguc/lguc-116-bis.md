@@ -40,21 +40,21 @@ Los derechos municipales a que se refiere el artículo 130 se reducirán en el 3
 ## Referenciado por
 
 ### Citado por
-- [[ddu-318]] — Circular DDU 318
-- [[ddu-447]] — Circular DDU 447
-- [[ddu-480]] — Circular DDU 480
-- [[ddu-513]] — Circular DDU 513
-- [[ddu-521]] — Circular DDU 521
-- [[ddu-543]] — Circular DDU 543
+- [[ddu-318]] — Precisa que el permiso de torre de hasta 18 m por el art. 116 bis G LGUC exige acuerdo de colocalización con otro concesionario móvil o de datos, no solo con el concesionario de servicios intermedios; vale como tal el arriendo de la torre.
+- [[ddu-447]] — Instruye a las DOM sobre las nuevas exigencias de la Ley 20.958 de Aportes al Espacio Público (mitigaciones directas y aportes, art. 70 y arts. 168 ss. LGUC, art. 2.2.5 bis OGUC). Modifica varias circulares y deja sin efecto la DDU 439 y DDU específicas 62/07 y 32/09.
+- [[ddu-480]] — Informa de modo general las modificaciones de la Ley 21.558 a la ley de Gestión de Suelo para la Integración Social (Ley 21.450): amplía la habilitación normativa de terrenos a viviendas de interés público (art. 27 LGUC). Modifica las DDU 466, 469, 472 y 473.
+- [[ddu-513]] — Informa e instruye sobre las modificaciones de la Ley 21.718 a la LGUC (arts. 11, 12, 116, 116 bis, 143, 144, 145 bis, entre otros) y a la Ley 21.450 que rigen desde el 14.01.2025, sobre permisos, plazos y recepciones.
+- [[ddu-521]] — Informa la Ley 21.725, que amplía los plazos del procedimiento simplificado de regularización de viviendas de autoconstrucción (Ley 20.898), reemplaza formularios e imparte instrucciones. Deja sin efecto la DDU 467.
+- [[ddu-543]] — Distribuye los formularios únicos nacionales de declaraciones juradas según el D.S. 10/2025 (art. 1.4.3 OGUC), ajustando los Grupos 1 y 2, y modifica las DDU 446 y 451.
 - [[lguc-118]] — La DOM tiene 25 días hábiles para pronunciarse sobre permisos de construcción (15 con revisor independiente; 50 o 30 si carga de ocupación sobre 1.000; 15 obras menores); vencido, rige silencio negativo.
 - [[lguc-142]] — La DOM fiscaliza las obras de edificación y urbanización y el destino de los edificios, con libre acceso de funcionarios y revisores independientes; Bomberos inspeccionan seguridad contra incendio en obra y tras la recepción e informan al DOM.
 
 ### Interpretado por
-- [[ddu-273]] — Circular DDU 273
-- [[ddu-287]] — Circular DDU 287
-- [[ddu-511]] — Circular DDU 511
-- [[ddu-514]] — Circular DDU 514
-- [[ddu-545]] — Circular DDU 545
+- [[ddu-273]] — Instruye sobre las modificaciones de la Ley 20.703 a la LGUC: responsabilidades del arquitecto, calculista, constructor, revisor independiente e ITO (arts. 18, 143, 144), y registros de ITO y revisores de cálculo estructural. Deja sin efecto las DDU 206 y 264.
+- [[ddu-287]] — Revisa circulares a la luz de las leyes 20.417, 20.703, 20.772 y 20.791: deja sin efecto numerosas DDU (22, 23, 84, 123, 127, 157, 164, 174, 179, 201, 202, 261, 263, 273 y varias específicas) y modifica otras (156, 207, 218, 278), con el motivo de cada caso.
+- [[ddu-511]] — Informa la publicación de la Ley 21.718 sobre agilización de permisos de construcción y sus fechas de vigencia por grupos (14.01.2025, 30.05.2025 y sujetas a OGUC); incorpora el frente predial mínimo. Deja sin efecto la DDU 487.
+- [[ddu-514]] — Distribuye el formato tipo del Informe del revisor independiente para obras de edificación, conforme al art. 116 bis LGUC modificado por la Ley 21.718, vigente desde el 14.01.2025.
+- [[ddu-545]] — Reemplaza los formatos tipo de Informe de Revisor Independiente del Grupo 15, distribuidos por la DDU 514, y distribuye anexos, para adecuarlos a observaciones de revisores y a modificaciones recientes de la OGUC (entre ellas D.S. 10/2025).
 
 ### Es fundamento de
 - [[actor-arquitecto-proyectista]] — Arquitecto autor del proyecto: firma la solicitud y los planos, responde por superficies y niveles declarados, y en una sola vivienda puede informar bajo declaración jurada o actuar como revisor. GENERADO, no es texto oficial.

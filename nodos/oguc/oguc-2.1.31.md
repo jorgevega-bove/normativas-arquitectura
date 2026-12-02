@@ -42,21 +42,21 @@ Las áreas verdes públicas o privadas señaladas como tales en los Instrumentos
 ## Referenciado por
 
 ### Citado por
-- [[ddu-219]] — Circular DDU 219
-- [[ddu-351]] — Circular DDU 351
-- [[ddu-513]] — Circular DDU 513
-- [[ddu-542]] — Circular DDU 542
-- [[ddu-546]] — Circular DDU 546
-- [[ddu-esp-31-10]] — Circular DDU-Específica N° 31/2010
+- [[ddu-219]] — Instruye el ámbito de acción del Plan Regulador Intercomunal o Metropolitano en área urbana y rural según el art. 2.1.7 OGUC (D.S. 10/2009): límite urbano, vialidad, infraestructura y actividades productivas de impacto intercomunal, densidades, áreas verdes. Deroga las DDU 26, 37, 146, 152 y 196.
+- [[ddu-351]] — Instruye sobre el D.S. 50/2015 (Ley 20.422) que incorpora la accesibilidad universal a la OGUC: nuevas definiciones, regímenes permanente y transitorio según fecha del permiso, ruta accesible en espacio público, condominios y edificios, y diseño de puertas, rampas y servicios higiénicos.
+- [[ddu-513]] — Informa e instruye sobre las modificaciones de la Ley 21.718 a la LGUC (arts. 11, 12, 116, 116 bis, 143, 144, 145 bis, entre otros) y a la Ley 21.450 que rigen desde el 14.01.2025, sobre permisos, plazos y recepciones.
+- [[ddu-542]] — Instruye sobre el D.S. 10/2025, que regula en la OGUC las técnicas habilitantes alternativas al permiso, en especial las declaraciones juradas de inicio y término de obras (arts. 1.6.2, 1.6.3, 1.6.11, 5.1.3); rige desde el 25.04.2026. Deja sin efecto la DDU 515.
+- [[ddu-546]] — Precisa que las pérgolas que sean elementos exteriores sobrepuestos que no requieren cimientos (art. 5.1.2 N°2 OGUC), incluso con cubierta liviana, no necesitan permiso ni declaración jurada y no generan superficie edificada (art. 5.1.11); complementa la DDU 542.
+- [[ddu-esp-31-10]] — Instruye que en loteos DFL 2 (art. 6.2.5 OGUC) no se pueden generar lotes sin edificación, salvo cesiones del art. 70 LGUC (art. 2.2.5), áreas verdes y áreas de riesgo; comercio y servicios hasta 20% o 30% (art. 165 LGUC). Deja sin efecto las DDU-Esp 15/2009 y 10/2010.
 - [[oguc-1.6.3]] — Casos en que basta una declaración jurada de inicio de obras previo pago de derechos: obras menores listadas en 5.1.4, 5.1.6 y 7.2.3, edificaciones complementarias al área verde y piscinas privadas a 1,5 m o menos del deslinde.
 - [[oguc-2.1.24]] — Los IPT definen los usos de suelo de cada zona entre seis tipos: residencial, equipamiento, actividades productivas, infraestructura, espacio público y área verde. Salas cuna y jardines infantiles siempre admitidos; regula antenas y paneles solares.
 - [[oguc-2.2.8]] — Accesibilidad en espacios públicos nuevos o remodelados: ruta accesible (vereda mín. 1,20 m; parques 2,00 m), rampas (12% hasta 1,5 m), huella podotáctil, mobiliario, baños en parques de 2 ha o más y 1% de estacionamientos accesibles.
 - [[oguc-5.1.4]] — Antecedentes y trámite para obra menor (15 días), ampliación de vivienda social, regularización anterior a 1959, alteración, reparación, reconstrucción, cambio de destino, demolición e instalaciones de residuos; algunas con declaración jurada.
 
 ### Interpretado por
-- [[ddu-419]] — Circular DDU 419
-- [[ddu-423]] — Circular DDU 423
-- [[ddu-527]] — Circular DDU 527
+- [[ddu-419]] — Aclara que las edificaciones con destinos complementarios al área verde (pérgolas, miradores, juegos, quioscos; art. 1.1.2 OGUC) no generan superficie edificada y, si cumplen el art. 5.1.2 OGUC, quedan exentas de permiso del DOM, en áreas de los arts. 2.1.30 y 2.1.31.
+- [[ddu-423]] — Aclara el art. 2.1.31 OGUC (uso Área Verde): solo admite edificios de uso público o con destinos complementarios, con ocupación máxima del 20% del predio (incluyendo vialidad interna y estacionamientos) y áreas verdes equivalentes a 4 veces la superficie usada para la recepción definitiva.
+- [[ddu-527]] — Aclara el régimen de terrenos declarados de utilidad pública, incluidos los destinados a parque (arts. 59, 59 bis y 121 LGUC): no se rigen por el uso de suelo área verde del art. 2.1.31 OGUC, sino por las reglas especiales de la LGUC. Deja sin efecto la DDU 428.
 
 ### Es fundamento de
 - [[form-5.1.2.1.2]] — Declaración jurada de inicio para edificaciones complementarias al área verde (sombreaderos, pérgolas, servicios higiénicos, pañoles), con cumplimiento de normas urbanísticas y cálculo de derechos. GENERADO, no es texto oficial.

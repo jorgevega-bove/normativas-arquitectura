@@ -35,10 +35,10 @@ El gobernador regional someterá este proyecto a la aprobación de los alcaldes 
 - [[ley-20958-1]] — Modifica la LGUC: planos de detalle (art. 28 ter) y Título V (arts. 168-186) con mitigaciones viales (informe IMIV, plazo de 60 días), aportes al espacio público en dinero u obras, planes de inversión y aportes reembolsables.
 
 ### Interpretado por
-- [[ddu-405]] — Circular DDU 405
-- [[ddu-447]] — Circular DDU 447
-- [[ddu-448]] — Circular DDU 448
-- [[ddu-481]] — Circular DDU 481
+- [[ddu-405]] — Informa la publicación de la Ley 21.078 sobre transparencia del mercado del suelo y resume sus modificaciones a la LGUC (arts. 28 quáter a undecies, 36, 37, 43, entre otros): estándares urbanísticos mínimos, imagen objetivo, actualización de IPT cada 10 años y vigencia desde el 15.08.2018.
+- [[ddu-447]] — Instruye a las DOM sobre las nuevas exigencias de la Ley 20.958 de Aportes al Espacio Público (mitigaciones directas y aportes, art. 70 y arts. 168 ss. LGUC, art. 2.2.5 bis OGUC). Modifica varias circulares y deja sin efecto la DDU 439 y DDU específicas 62/07 y 32/09.
+- [[ddu-448]] — Marco legal y metodológico para elaborar los Planes de Inversiones en Infraestructura de Movilidad y Espacio Público (PIIMEP) comunales e intercomunales (arts. 176 a 178 LGUC, arts. 2.8.1 y 2.8.2 OGUC). Ajusta lo instruido en la DDU 439.
+- [[ddu-481]] — Informa los cambios que el D.S. 57 (2018) introdujo a la OGUC para adecuarla a las leyes 21.078 y 21.074, e instruye sobre imagen objetivo, procedimiento de aprobación y actualización de IPT, entrada en vigencia y certificado de informaciones previas.
 
 ### Mencionado en
 - [[lguc-titulo-5-cap-3]] — Aportes al espacio público: artículos 175 a 182.

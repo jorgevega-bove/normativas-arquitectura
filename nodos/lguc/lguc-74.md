@@ -30,9 +30,9 @@ Asimismo, podrá consultarse en el decreto la fijación de áreas adyacentes ben
 ## Referenciado por
 
 ### Citado por
-- [[ddu-489]] — Circular DDU 489
-- [[ddu-492]] — Circular DDU 492
-- [[ddu-538]] — Circular DDU 538
+- [[ddu-489]] — Modifica la DDU 315 (zonas de remodelación, art. 72 LGUC) eliminando su numeral 7 y renumerando los siguientes.
+- [[ddu-492]] — Instruye el contenido, antecedentes y oportunidad para solicitar el informe de procedencia de Consulta Indígena (Convenio 169 OIT, D.S. 66/2013) al elaborar o modificar IPT, antes de la consulta pública del anteproyecto. Modifica la DDU 430.
+- [[ddu-538]] — Instruye cómo los procesos de IPT ya en trámite pueden acogerse a procedimientos y contenidos de la ley 21.807 (art. sexto transitorio), tanto a nivel intercomunal como comunal, y la oportunidad para hacerlo.
 - [[lguc-76]] — Las municipalidades con plan regulador pueden declarar zonas de construcción obligatoria: los dueños de sitios eriazos o inmuebles ruinosos o insalubres deben edificar en el plazo fijado, con impuesto progresivo adicional si no.
 - [[lguc-88]] — El Plan Maestro de Regeneración (Seremi Minvu o municipio, con la comunidad) puede desafectar espacios públicos si se compraron todos los inmuebles y modificar normas sin imagen objetivo; requiere concejo, decreto alcaldicio y Diario Oficial.
 - [[oguc-2.1.39]] — Procedimiento para que un municipio con PRC fije una Zona de Remodelación: Plan Seccional, consulta a Intendente e instituciones fiscales (60 días), decreto supremo del Minvu y publicación en el Diario Oficial.
@@ -40,9 +40,9 @@ Asimismo, podrá consultarse en el decreto la fijación de áreas adyacentes ben
 - [[oguc-2.1.41]] — Procedimiento para que un municipio con PRC declare Zonas de Construcción Obligatoria: plano catastral 1:1.000 y memoria, propuesta al Minvu con consulta (60 días), decreto supremo y publicación en el Diario Oficial.
 
 ### Interpretado por
-- [[ddu-315]] — Circular DDU 315
-- [[ddu-530]] — Circular DDU 530
-- [[ddu-541]] — Circular DDU 541
+- [[ddu-315]] — Instruye sobre las zonas de remodelación (arts. 72 a 75 LGUC; 2.1.15, 2.1.39 y 2.1.40 OGUC): criterios para fijarlas, normas urbanísticas posibles del plan seccional y sus antecedentes mínimos, como el catastro de la situación existente.
+- [[ddu-530]] — Informa la publicación de la ley 21.807, que moderniza el sistema de planificación territorial, y resume sus principales modificaciones a la LGUC, a leyes orgánicas y sus disposiciones transitorias.
+- [[ddu-541]] — Informa herramientas de gestión urbana integrada de la ley 21.807: convenios de colaboración de los SERVIU (art. 26 bis) y habilitación normativa de terrenos (arts. 92-99 LGUC), útiles para proyectos como los Planes Urbanos Habitacionales.
 
 ### Mencionado en
 - [[lguc-titulo-2-cap-6-parrafo-1]] — Zonas de remodelación: artículos 72 a 75.

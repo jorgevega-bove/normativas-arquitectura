@@ -12,8 +12,8 @@ vigencia: vigente
 url_fuente: https://www.minvu.gob.cl/wp-content/uploads/2019/06/DDU-ESP-042-07.pdf
 paginas: 2
 transcripcion: {metodo: 'imagen, una pasada Opus + cotejo automático de cifras con OCR', fecha: '2026-11-30', revisada: false}
-resumen: ''
-palabras_clave: []
+resumen: "Aclara que el \"podrá\" del inciso 3° del art. 136 LGUC es una facultad discrecional y de uso restrictivo del Director de Obras para autorizar ventas con urbanización garantizada; el urbanizador no tiene derecho a exigirla y siempre debe urbanizar."
+palabras_clave: ["art. 136 LGUC", "urbanización garantizada", "venta de lotes", "garantía de urbanización", "facultad discrecional", "DOM", "loteo", "obligaciones del urbanizador"]
 relaciones:
   interpreta: [lguc-136]
   cita: [lguc-4, lguc-129]
@@ -87,10 +87,10 @@ DISTRIBUCIÓN.
 ## Referenciado por
 
 ### Citado por
-- [[ddu-547]] — Circular DDU 547
+- [[ddu-547]] — Instruye sobre el D.S. 5/2025, que modifica la OGUC en urbanizaciones voluntarias, y sistematiza el régimen de urbanización (arts. 2.2.4 y ss., LGUC arts. 65, 70, 134-136). Deja sin efecto las DDU 224, 294, 371, 476 y otras, y modifica varias.
 
 ### Modificado por
-- [[ddu-464]] — Circular DDU 464
+- [[ddu-464]] — Modifica la DDU específica 42/2007 por el dictamen CGR 26.306/2019: el art. 136 inc. 3 LGUC es excepción de aplicación restrictiva que permite ventas antes de recibida la urbanización con garantía; el propietario sigue obligado a urbanizar (art. 3.3.1 OGUC).
 
 ### Es fundamento de
 - [[tramite-garantia-obras-urbanizacion]] — Cómo garantizar ante la DOM las obras de urbanización pendientes de un loteo, división afecta o predio afecto en copropiedad (boleta bancaria, póliza o valores hipotecarios por el monto total) para vender lotes antes de terminarlas: la DOM fija plazo, emite certificado de urbanización garantizada y, en loteos con construcción simultánea, puede recibir las viviendas si pueden habilitarse independientemente; no procede en urbanizaciones voluntarias (D.S. 5/2025). GENERADO, no es texto oficial.

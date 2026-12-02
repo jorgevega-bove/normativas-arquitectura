@@ -42,8 +42,8 @@ En todo caso, el afectado por la declaración de abandono de su propiedad, si va
 ## Referenciado por
 
 ### Interpretado por
-- [[ddu-205]] — Circular DDU 205
-- [[ddu-esp-68-07]] — Circular DDU-Específica N° 68/2007
+- [[ddu-205]] — Orienta a incorporar la seguridad ciudadana en los planes reguladores comunales: diagnóstico de delitos y factores físicos de inseguridad, y normas sobre cierros (altura y transparencia mayor al 60%, arts. 2.1.10, 2.5.1 y 4.13.7 OGUC), usos de suelo y otras normas urbanísticas.
+- [[ddu-esp-68-07]] — Informa que el art. 58 bis de la Ley 20.033 (propiedades abandonadas y sitios eriazos) fue reglamentado por el D.S. 193/2005, que agregó la definición de "propiedad abandonada" y reemplazó el art. 2.5.1 OGUC.
 
 ### Mencionado en
 - [[oguc-titulo-2-cap-5]] — Cierros, propiedades abandonadas, líneas de edificación, ochavos y antejardines (arts. 2.5.1 a 2.5.8).

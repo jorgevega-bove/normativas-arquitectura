@@ -37,9 +37,9 @@ El análisis de pertinencia deberá considerar, a lo menos, la existencia de ame
 ## Referenciado por
 
 ### Citado por
-- [[ddu-466]] — Circular DDU 466
-- [[ddu-474]] — Circular DDU 474
-- [[ddu-492]] — Circular DDU 492
+- [[ddu-466]] — Informa la Ley 21.450 sobre integración social en la planificación urbana, gestión de suelo y Plan de Emergencia Habitacional, que modifica la LGUC (nuevas exigencias e incentivos en planes, planes maestros de regeneración) y las leyes orgánicas del MINVU. Modificada por DDU 480.
+- [[ddu-474]] — Informa el DS 13/2021, que modifica la OGUC sobre obras exceptuadas de permiso (arts. 1.1.2, 1.3.2, 1.4.1, 2.1.24 y 5.1.2): nuevas definiciones (alteración, obra menor, reparación) y exigencias de autorización previa aun en obras exentas.
+- [[ddu-492]] — Instruye el contenido, antecedentes y oportunidad para solicitar el informe de procedencia de Consulta Indígena (Convenio 169 OIT, D.S. 66/2013) al elaborar o modificar IPT, antes de la consulta pública del anteproyecto. Modifica la DDU 430.
 - [[ds-223-2016-17]] — Contenido de las normas de intervención de una zona típica: antecedentes generales, estudios preliminares (sectorización, calificación de inmuebles) y lineamientos para edificación, espacio público, arqueología y publicidad.
 - [[lguc-93]] — Las normas urbanísticas especiales no modifican el plan comunal ni pueden alterar límite urbano, utilidad pública, riesgos o áreas de protección, ni aplicarse en suelos de valor natural o regidos por plan intercomunal (salvo supletorio).
 - [[oguc-2.1.17]] — Define zonas no edificables (franjas de infraestructura peligrosa) y áreas de riesgo (inundación, aluviones, volcanes, antrópicos); construir en área de riesgo exige estudio fundado de especialista aprobado por el organismo competente.
@@ -47,11 +47,11 @@ El análisis de pertinencia deberá considerar, a lo menos, la existencia de ame
 - [[oguc-5.1.1]] — Exige permiso del DOM para construir, reconstruir, reparar, alterar, ampliar, demoler y obras menores, salvo excepciones o técnicas habilitantes alternativas; regula regularización anterior a 1959 y reconstrucción tras catástrofe.
 
 ### Interpretado por
-- [[ddu-149]] — Circular DDU 149
-- [[ddu-400]] — Circular DDU 400
-- [[ddu-469]] — Circular DDU 469
-- [[ddu-482]] — Circular DDU 482
-- [[ddu-530]] — Circular DDU 530
+- [[ddu-149]] — Aclara el art. 60 inc. 2 LGUC: si el anteproyecto aprobado (art. 1.4.11 OGUC) no consideró la declaración de Inmueble de Conservación Histórica del plan regulador, no puede exigirse al permiso de edificación ni al de demolición incluido en él (art. 5.1.6 OGUC).
+- [[ddu-400]] — Amplía y reemplaza las instrucciones sobre el art. 60 inciso segundo LGUC para declarar, reglamentar y reconocer áreas de protección de valor patrimonial (inmuebles y zonas de conservación histórica, zonas típicas, monumentos) en los PRC. Deja sin efecto la DDU 240.
+- [[ddu-469]] — Instruye sobre la habilitación normativa de terrenos (art. 4 de la Ley 21.450): terrenos aplicables, procedimiento para fijar normas urbanísticas especiales (resolución de inicio, aprobación del Concejo), evaluación ambiental y efectos. Modificada por DDU 480.
+- [[ddu-482]] — Si se desafecta la faja de resguardo de vías férreas que fundaba una zona no edificable (art. 60 LGUC, art. 2.1.17 OGUC), el terreno puede acogerse a la habilitación normativa de la Ley 21.450, pero no se le aplican las normas de zonas adyacentes del PRC.
+- [[ddu-530]] — Informa la publicación de la ley 21.807, que moderniza el sistema de planificación territorial, y resume sus principales modificaciones a la LGUC, a leyes orgánicas y sus disposiciones transitorias.
 
 ### Es fundamento de
 - [[form-3.1.1.2]] — Formulario único nacional para subdividir un predio afecto a utilidad pública por el IPT, que obliga a urbanizar y ceder la franja afecta (máx. 30 %); trae cuadro de cesiones por circulación, plaza y parque, obras de urbanización, cálculo de derechos (2 % del avalúo fiscal) y lista de antecedentes. GENERADO, no es texto oficial.

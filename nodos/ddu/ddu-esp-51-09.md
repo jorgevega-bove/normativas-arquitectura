@@ -12,8 +12,8 @@ vigencia: vigente
 url_fuente: https://www.minvu.gob.cl/wp-content/uploads/2019/06/DDU-ESPECIFICA-51-CIR.783.pdf
 paginas: 2
 transcripcion: {metodo: 'imagen, una pasada Opus + cotejo automático de cifras con OCR', fecha: '2026-11-30', revisada: false}
-resumen: ''
-palabras_clave: []
+resumen: "Un pasillo en fondo de saco mide máximo 10 m a la escalera de evacuación (art. 4.2.17 OGUC); si pasa de 10 m es pasillo protegido (art. 4.3.27), de máximo 30 m, y debe ser protegido en toda su longitud, sin tramos mixtos."
+palabras_clave: ["pasillo fondo de saco", "pasillo protegido", "art. 4.2.17 OGUC", "art. 4.3.27 OGUC", "escalera de evacuación", "zona vertical de seguridad", "largo máximo 30 m", "evacuación"]
 relaciones:
   interpreta: [oguc-4.2.17, oguc-4.3.27]
   cita: [lguc-4]

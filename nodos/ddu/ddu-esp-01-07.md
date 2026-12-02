@@ -12,8 +12,8 @@ vigencia: vigente
 url_fuente: https://www.minvu.gob.cl/wp-content/uploads/2019/06/DDU-ESP-001-07.pdf
 paginas: 2
 transcripcion: {metodo: 'imagen, doble pasada A/B + resolución', fecha: '2026-11-30', revisada: true, discrepancias_resueltas: 2}
-resumen: ''
-palabras_clave: []
+resumen: "Aclara que los incisos 1 a 4 del art. 1.4.7 OGUC (anteproyectos) están tácitamente derogados por la ley 20.016, pero los incisos 5 a 7 siguen vigentes: un proyecto se ajusta al anteproyecto si mantiene destino y volumetría y no aumenta más de 20% la constructibilidad (o los lotes)."
+palabras_clave: ["anteproyecto", "art. 1.4.7 OGUC", "ley 20.016", "elementos sustantivos", "aumento 20% constructibilidad", "anteproyecto de loteo", "vigencia de norma", "derogación tácita"]
 relaciones:
   interpreta: [oguc-1.4.7]
   cita: [lguc-4]

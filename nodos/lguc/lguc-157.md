@@ -35,7 +35,7 @@ Los gastos que irrogue la aplicación de este artículo serán de cargo a los fo
 ## Referenciado por
 
 ### Citado por
-- [[ddu-536]] — Circular DDU 536
+- [[ddu-536]] — Imparte instrucciones para impedir los loteos irregulares o brujos, recordando las obligaciones del urbanizador (arts. 70, 134, 135 y 136 LGUC; art. 2.2.4 OGUC), la prohibición de enajenar sin urbanizar y el rol de notarios, conservadores y SEREMI (art. 15 ley 20.234).
 
 ### Mencionado en
 - [[lguc-titulo-3-cap-2-parrafo-7]] — Demoliciones: artículos 148 a 157.

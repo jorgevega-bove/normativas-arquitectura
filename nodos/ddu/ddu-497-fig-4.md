@@ -42,5 +42,5 @@ Qué ilustra: numeral 3, letras b) y c). Excepción del numeral 3 del art. 2.6.1
 ## Referenciado por
 
 ### Mencionado en
-- [[ddu-497]] — Circular DDU 497
+- [[ddu-497]] — Aclara que balcones y terrazas no son retranqueos sino parte de la fachada (el distanciamiento del art. 2.6.12 OGUC se mide desde ellos) y que "planta ortogonal" (art. 2.6.13 OGUC) es la de fachadas perpendiculares, para la orientación de rasantes.
 <!-- generado:fin -->

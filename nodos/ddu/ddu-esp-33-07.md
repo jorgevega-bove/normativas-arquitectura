@@ -12,8 +12,8 @@ vigencia: vigente
 url_fuente: https://www.minvu.gob.cl/wp-content/uploads/2019/06/DDU-ESP-033-07.pdf
 paginas: 3
 transcripcion: {metodo: 'imagen, una pasada Opus + cotejo automático de cifras con OCR', fecha: '2026-11-30', revisada: false}
-resumen: ''
-palabras_clave: []
+resumen: "Establece que un proyecto en predio afecto a utilidad pública acogido a la Ley 19.537 debe urbanizar y ceder lo afecto (art. 2.2.4 N°2 OGUC), con estacionamientos y rampas dentro del terreno; el art. 121 LGUC solo opera si no se acoge a la ley."
+palabras_clave: ["art. 2.2.4 OGUC", "art. 121 LGUC", "declaratoria de utilidad pública", "copropiedad inmobiliaria", "Ley 19.537", "cesión", "rampa", "concesión del subsuelo"]
 relaciones:
   interpreta: [lguc-121, oguc-2.2.4]
   cita: [lguc-4]

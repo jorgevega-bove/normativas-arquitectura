@@ -12,8 +12,8 @@ vigencia: vigente
 url_fuente: https://www.minvu.gob.cl/wp-content/uploads/2019/06/DDU-ESPECIFICA-02-Cir.013.pdf
 paginas: 3
 transcripcion: {metodo: 'imagen, una pasada Opus + cotejo automático de cifras con OCR', fecha: '2026-11-30', revisada: false}
-resumen: ''
-palabras_clave: []
+resumen: "Una escalera interior es zona vertical de seguridad (art. 4.3.7 OGUC) solo si es cerrada, hermética, presurizada, con iluminación de emergencia y F-60 a F-120 (art. 4.3.3); una abierta es vía complementaria. Deja sin efecto la DDU-Esp. 14/2009."
+palabras_clave: ["zona vertical de seguridad", "escalera interior", "escalera presurizada", "ventanas al exterior", "art. 4.3.7 OGUC", "art. 4.3.3 OGUC", "resistencia al fuego F-60"]
 relaciones:
   interpreta: [oguc-4.3.7, oguc-4.3.3]
   cita: [lguc-4]

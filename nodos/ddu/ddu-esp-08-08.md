@@ -12,8 +12,8 @@ vigencia: vigente
 url_fuente: https://www.minvu.gob.cl/wp-content/uploads/2019/06/DDU-ESP-008-08.pdf
 paginas: 2
 transcripcion: {metodo: 'imagen, una pasada Opus + cotejo automático de cifras con OCR', fecha: '2026-11-30', revisada: false}
-resumen: ''
-palabras_clave: []
+resumen: "Aclara el art. 2.6.2 OGUC sobre adosamiento: bajo la altura del muro de adosamiento puede haber vanos; sobre él, deben estar a más de 1,8 m del piso que sirven. El muro de adosamiento (2 a 3,5 m, F-60 en residencial) debe cubrir toda el área de adosamiento."
+palabras_clave: ["adosamiento", "art. 2.6.2 OGUC", "envolvente teórica", "muro de adosamiento", "vanos", "ventanas", "1,8 m", "art. 2.6.3 OGUC"]
 relaciones:
   interpreta: [oguc-2.6.2]
   cita: [lguc-4, oguc-2.6.3]

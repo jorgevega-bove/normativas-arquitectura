@@ -12,8 +12,8 @@ vigencia: vigente
 url_fuente: https://www.minvu.gob.cl/wp-content/uploads/2019/06/DDU-ESP-023-10.pdf
 paginas: 2
 transcripcion: {metodo: 'imagen, una pasada Opus + cotejo automático de cifras con OCR', fecha: '2026-11-30', revisada: false}
-resumen: ''
-palabras_clave: []
+resumen: "Complementa la DDU-Esp 34/2009: en bodegas para arriendo o venta, cuando se ignora la actividad, el permiso de edificación debe dejar constancia de que las actividades serán compatibles con los usos del IPT; se clasifican por giro para la patente (art. 4.14.2 OGUC, art. 58 LGUC)."
+palabras_clave: ["calificación de actividades productivas", "bodegaje", "art. 4.14.2 OGUC", "art. 58 LGUC", "patente municipal", "bodegas en arriendo o venta", "uso de suelo", "establecimiento industrial"]
 relaciones:
   interpreta: [oguc-4.14.2, lguc-58]
   cita: [lguc-4]
@@ -95,7 +95,7 @@ JEFE DIVISIÓN DE DESARROLLO URBANO
 ## Referenciado por
 
 ### Citado por
-- [[ddu-345]] — Circular DDU 345
+- [[ddu-345]] — Establece que las minibodegas en arriendo que no sean establecimientos industriales o de bodegaje calificados (art. 4.14.2) son unidades funcionales independientes, por lo que sus muros divisorios cumplen el art. 4.3.3 OGUC; en viviendas, bodegas según art. 4.3.5 n° 16.
 
 ### Mencionado en
 - [[tema-cambio-destino-usos-suelo]] — Tipos de uso de suelo, clases y escalas de equipamiento, actividades en una vivienda, usos congelados, patentes y autorización de cambio de destino. GENERADO, no es texto oficial.

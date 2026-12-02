@@ -64,17 +64,17 @@ e) En él podrán disponerse instalaciones de agua potable del edificio, siempre
 ## Referenciado por
 
 ### Citado por
-- [[ddu-337]] — Circular DDU 337
-- [[ddu-esp-66-07]] — Circular DDU-Específica N° 66/2007
+- [[ddu-337]] — Aclara que el vestíbulo contiguo a la zona vertical de seguridad (art. 4.3.7 n° 7 OGUC) no forma parte de ella, por lo que el largo del pasillo protegido (art. 4.2.17) se mide hasta la puerta de la zona vertical, en general por su eje longitudinal.
+- [[ddu-esp-66-07]] — Concluye que los edificios de 7 o más pisos de un conjunto de viviendas no pueden eximirse del acceso de vehículos de emergencia del art. 4.3.20 OGUC; el material mayor de Bomberos debe quedar a 3-15 m de las bocas de la red seca (art. 4.3.9 OGUC).
 - [[oguc-anexo-ds-183-2005]] — Transitorio del D.S. 183/2005: la modificación a la letra b) del numeral 4 del art. 4.3.7 rige un año después de publicado el decreto.
 
 ### Interpretado por
 - [[ddu-007]] — Aclara que la zona vertical de seguridad (art. 4.3.7 OGUC) no puede contener instalaciones, como nichos o gabinetes de medidores de gas, salvo las de emergencia (presurización, ventilación, iluminación).
-- [[ddu-329]] — Circular DDU 329
-- [[ddu-336]] — Circular DDU 336
-- [[ddu-372]] — Circular DDU 372
-- [[ddu-esp-02-11]] — Circular DDU-Específica N° 02/2011
-- [[ddu-esp-26-09]] — Circular DDU-Específica N° 26/2009
+- [[ddu-329]] — Aclara que el vestíbulo del art. 4.3.7 OGUC forma parte de la zona vertical de seguridad hasta el piso de salida (art. 4.2.12) y que las cañerías de red seca y húmeda pueden pasar por ella según el art. 4.3.9 OGUC y el art. 53 del RIDAA (D.S. 50/2002).
+- [[ddu-336]] — Precisa que en la evacuación el vestíbulo del art. 4.2.12 OGUC aplica a escaleras interiores, y que un pasillo en fondo de saco solo es pasillo protegido (largo máx. 30 m) si cumple a la vez todas las condiciones del art. 4.3.27; complementa DDU ESP. 02/2011 y 51/2009.
+- [[ddu-372]] — Concluye que no es exigible vestíbulo contiguo a la zona vertical de seguridad inferior en subterráneos de edificios con menos de 10 pisos subterráneos, pues el n° 7 del art. 4.3.7 OGUC lo exige solo en edificios de 10 o más pisos de altura.
+- [[ddu-esp-02-11]] — Una escalera interior es zona vertical de seguridad (art. 4.3.7 OGUC) solo si es cerrada, hermética, presurizada, con iluminación de emergencia y F-60 a F-120 (art. 4.3.3); una abierta es vía complementaria. Deja sin efecto la DDU-Esp. 14/2009.
+- [[ddu-esp-26-09]] — Indica que en edificios de 10 o más pisos, redes seca y húmeda adicionales a las exigidas por el art. 4.3.7 OGUC no deben estar necesariamente en el vestíbulo de la escalera presurizada, pero deben cumplir el RIDAA.
 
 ### Mencionado en
 - [[oguc-titulo-4-cap-3]] — Seguridad contra incendio: resistencia al fuego, clasificación de edificios, compartimentación, extintores, redes, detección y alarma (arts. 4.3.1 a 4.3.29).

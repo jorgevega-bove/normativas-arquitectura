@@ -26,7 +26,7 @@ relaciones:
 ## Referenciado por
 
 ### Interpretado por
-- [[ddu-361]] — Circular DDU 361
+- [[ddu-361]] — Precisa la Ley 21.014 (art. 18 LGUC): la publicidad e información al comprador debe indicar superficie total y útil, terrazas, bodegas y estacionamientos, y se incorpora al contrato; define esas superficies según el art. 1.1.2 OGUC.
 
 ### Mencionado en
 - [[tema-carga-ocupacion]] — Entrada para la carga de ocupación: tabla de m² por persona (art. 4.2.4 OGUC) y umbrales que gatillan exigencias de evacuación, incendio, plazos de la DOM, escalas de equipamiento y Bomberos. GENERADO.

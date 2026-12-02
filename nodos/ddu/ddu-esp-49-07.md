@@ -12,8 +12,8 @@ vigencia: vigente
 url_fuente: https://www.minvu.gob.cl/wp-content/uploads/2019/06/DDU-ESP-049-07.pdf
 paginas: 2
 transcripcion: {metodo: 'imagen, doble pasada A/B + resolución', fecha: '2026-11-30', revisada: true, discrepancias_resueltas: 8}
-resumen: ''
-palabras_clave: []
+resumen: "Para el coeficiente de ocupación de suelo (art. 5.1.10 OGUC) en edificaciones escalonadas se suman todas las plantas que cumplan la definición de \"primer piso\" del art. 1.1.2 OGUC, o sea los planos horizontales en contacto con el suelo natural o resultante."
+palabras_clave: ["coeficiente de ocupación de suelo", "edificación escalonada", "primer piso", "art. 5.1.10 OGUC", "art. 1.1.2 OGUC", "pisos superiores", "terreno en pendiente"]
 relaciones:
   interpreta: [oguc-5.1.10, def-oguc-coeficiente-de-ocupacion-del-suelo, def-oguc-primer-piso]
   cita: [lguc-4, oguc-1.1.2]

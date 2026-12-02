@@ -46,13 +46,13 @@ Una vez emitido el comprobante de archivo de la declaración jurada:
 ## Referenciado por
 
 ### Citado por
-- [[ddu-165]] — Circular DDU 165
-- [[ddu-506]] — Circular DDU 506
+- [[ddu-165]] — Distribuye los formularios únicos nacionales para trámites ante las DOM (art. 1.4.3 OGUC), organizados en cinco grupos temáticos, que fijan los únicos antecedentes exigibles e incorporan las leyes 20.016 y 20.071.
+- [[ddu-506]] — Instruye la aplicación del art. 124 LGUC sobre construcciones provisorias: autorización excepcional y discrecional de la DOM, por una sola vez, con plazo máximo, recepción y retiro de las obras; también en antejardines. Modifica la DDU 330.
 - [[oguc-1.6.2]] — Define la declaración jurada suscrita por propietario, arquitecto y profesionales (tipos: inicio y término de obras, obras auxiliares), los documentos que la acompañan y su aplicación fuera del límite urbano (art. 55 LGUC).
 
 ### Interpretado por
-- [[ddu-181]] — Circular DDU 181
-- [[ddu-542]] — Circular DDU 542
+- [[ddu-181]] — Señala las disposiciones aplicables a socalzados, entibaciones y tensores subterráneos: autorización de la DOM para obras preliminares (art. 5.1.3 OGUC) y obligaciones del constructor (arts. 5.8.3 y 5.8.11), con reclamos conforme al art. 5.1.22.
+- [[ddu-542]] — Instruye sobre el D.S. 10/2025, que regula en la OGUC las técnicas habilitantes alternativas al permiso, en especial las declaraciones juradas de inicio y término de obras (arts. 1.6.2, 1.6.3, 1.6.11, 5.1.3); rige desde el 25.04.2026. Deja sin efecto la DDU 515.
 
 ### Es fundamento de
 - [[doc-comprobante-archivo-declaracion-jurada]] — Comprobante timbrado y fechado que emite la DOM al archivar una declaración jurada de inicio de obras (tras el pago de derechos) o de término de ejecución; con el primero se puede construir y con el segundo habitar. GENERADO, no es texto oficial.

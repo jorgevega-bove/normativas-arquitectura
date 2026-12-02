@@ -217,7 +217,7 @@ Con todo, si las aceras existentes fuesen inferiores a 0,90 m de ancho y/o por l
 - [[oguc-anexo-ds-30-2023]] — Transitorio del D.S. 30/2023: la exigencia de servicios higiénicos del numeral 10 del art. 2.2.8 rige 24 meses después de su publicación.
 
 ### Interpretado por
-- [[ddu-351]] — Circular DDU 351
+- [[ddu-351]] — Instruye sobre el D.S. 50/2015 (Ley 20.422) que incorpora la accesibilidad universal a la OGUC: nuevas definiciones, regímenes permanente y transitorio según fecha del permiso, ruta accesible en espacio público, condominios y edificios, y diseño de puertas, rampas y servicios higiénicos.
 
 ### Mencionado en
 - [[oguc-titulo-2-cap-2]] — Normas de urbanización, estándares de obras fuera del terreno propio, cesiones y aportes al espacio público (incluido su cumplimiento alternativo y pago en dinero) (arts. 2.2.1 a 2.2.10).

@@ -12,8 +12,8 @@ vigencia: vigente
 url_fuente: https://www.minvu.gob.cl/wp-content/uploads/2019/06/DDU-ESP-084-07.pdf
 paginas: 4
 transcripcion: {metodo: 'imagen, una pasada Opus + cotejo automático de cifras con OCR', fecha: '2026-11-30', revisada: false}
-resumen: ''
-palabras_clave: []
+resumen: "Precisa la normativa del cambio de destino de viviendas (art. 145 LGUC, arts. 5.1.4 N°3, 4.2.2 y 2.1.26 OGUC): se aplican las normas del PRC, el equipamiento no puede acceder por pasaje y, si la actividad pasa del 50% de la superficie, se requiere cambio de destino."
+palabras_clave: ["cambio de destino de vivienda", "art. 145 LGUC", "art. 2.1.26 OGUC", "art. 2.1.36 OGUC", "DFL 2", "equipamiento", "pasaje", "pequeño comercio", "art. 162 LGUC"]
 relaciones:
   interpreta: [lguc-145, oguc-5.1.4, oguc-2.1.36, oguc-2.1.26, lguc-162]
   cita: [lguc-4, oguc-4.2.2, lguc-69, oguc-2.2.9, oguc-6.2.4, oguc-6.2.9, oguc-2.1.35, ddu-170]
@@ -127,7 +127,7 @@ DISTRIBUCIÓN.
 ## Referenciado por
 
 ### Citado por
-- [[ddu-220]] — Circular DDU 220
+- [[ddu-220]] — Con ocasión del D.S. 10/2009 que modificó la OGUC, deroga una larga lista de circulares generales y específicas (entre ellas DDU 10, 43, 52, 89, 134 y 209) y precisa cómo aplicar otras que siguen vigentes (DDU 95, 178, 181), por cambios de numeración y de contenido.
 
 ### Mencionado en
 - [[tema-cambio-destino-usos-suelo]] — Tipos de uso de suelo, clases y escalas de equipamiento, actividades en una vivienda, usos congelados, patentes y autorización de cambio de destino. GENERADO, no es texto oficial.

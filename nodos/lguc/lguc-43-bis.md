@@ -43,7 +43,7 @@ En caso de ser aprobado el proyecto de plan regulador mediante acuerdo fundado d
 - [[lguc-53]] — Trámite del límite urbano sin plan regulador: imagen objetivo, informe de Seremi Agricultura (15 días), exposición, aprobación del concejo (30 días) y promulgación; rige también para planes de comunas de hasta 20.000 habitantes.
 
 ### Interpretado por
-- [[ddu-530]] — Circular DDU 530
+- [[ddu-530]] — Informa la publicación de la ley 21.807, que moderniza el sistema de planificación territorial, y resume sus principales modificaciones a la LGUC, a leyes orgánicas y sus disposiciones transitorias.
 
 ### Mencionado en
 - [[lguc-titulo-2-cap-2-parrafo-4]] — Planificación urbana comunal: artículos 41 a 51, incluidos 43 bis y 43 ter.

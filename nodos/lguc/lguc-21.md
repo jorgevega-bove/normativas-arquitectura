@@ -25,11 +25,11 @@ relaciones:
 ## Referenciado por
 
 ### Citado por
-- [[ddu-278]] — Circular DDU 278
-- [[ddu-474]] — Circular DDU 474
-- [[ddu-513]] — Circular DDU 513
-- [[ddu-536]] — Circular DDU 536
-- [[ddu-542]] — Circular DDU 542
+- [[ddu-278]] — Instruye sobre la Ley 20.703: el DOM revisa solo normas urbanísticas (art. 116 LGUC), observa en un solo acto (art. 1.4.9 OGUC) y aplica lo mismo en la recepción (art. 144); denuncia a la SEREMI al revisor independiente que incumpla. Deja sin efecto la DDU 233.
+- [[ddu-474]] — Informa el DS 13/2021, que modifica la OGUC sobre obras exceptuadas de permiso (arts. 1.1.2, 1.3.2, 1.4.1, 2.1.24 y 5.1.2): nuevas definiciones (alteración, obra menor, reparación) y exigencias de autorización previa aun en obras exentas.
+- [[ddu-513]] — Informa e instruye sobre las modificaciones de la Ley 21.718 a la LGUC (arts. 11, 12, 116, 116 bis, 143, 144, 145 bis, entre otros) y a la Ley 21.450 que rigen desde el 14.01.2025, sobre permisos, plazos y recepciones.
+- [[ddu-536]] — Imparte instrucciones para impedir los loteos irregulares o brujos, recordando las obligaciones del urbanizador (arts. 70, 134, 135 y 136 LGUC; art. 2.2.4 OGUC), la prohibición de enajenar sin urbanizar y el rol de notarios, conservadores y SEREMI (art. 15 ley 20.234).
+- [[ddu-542]] — Instruye sobre el D.S. 10/2025, que regula en la OGUC las técnicas habilitantes alternativas al permiso, en especial las declaraciones juradas de inicio y término de obras (arts. 1.6.2, 1.6.3, 1.6.11, 5.1.3); rige desde el 25.04.2026. Deja sin efecto la DDU 515.
 - [[lguc-147]] — El incumplimiento de lo resuelto por el DOM se sanciona según arts. 20 y 21; el juez fija un último plazo para regularizar y luego ordena la clausura de la obra, alzable solo para subsanar las observaciones.
 - [[lguc-159-bis]] — Ascensores, montacargas y escaleras o rampas mecánicas deben instalarse y mantenerse por inscritos en registro Minvu, con certificación periódica visible e ingresada a la DOM. Multa de hasta 150 UF al propietario.
 - [[oguc-5.9.5]] — Instalación, mantención mensual y certificación (cada 1 o 2 años según destino) de ascensores, montacargas y escaleras mecánicas: normas NCh, registro Ley 20.296, plano general con número único, documentos de recepción y carpeta de ascensores.

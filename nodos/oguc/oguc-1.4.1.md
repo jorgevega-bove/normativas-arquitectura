@@ -40,13 +40,13 @@ Para los efectos de lo dispuesto en el inciso anterior, los expedientes y docume
 ## Referenciado por
 
 ### Citado por
-- [[ddu-484]] — Circular DDU 484
-- [[ddu-546]] — Circular DDU 546
+- [[ddu-484]] — Aclara que en solicitudes presentadas por medios electrónicos la fecha de ingreso (art. 1.1.3 OGUC) es la de presentación, aplicando la Ley 19.880 (art. 25 y 30); el comprobante de ingreso (art. 1.4.2 OGUC) debe emitirse a la brevedad, con celeridad y orden de ingreso.
+- [[ddu-546]] — Precisa que las pérgolas que sean elementos exteriores sobrepuestos que no requieren cimientos (art. 5.1.2 N°2 OGUC), incluso con cubierta liviana, no necesitan permiso ni declaración jurada y no generan superficie edificada (art. 5.1.11); complementa la DDU 542.
 
 ### Interpretado por
-- [[ddu-299]] — Circular DDU 299
-- [[ddu-463]] — Circular DDU 463
-- [[ddu-474]] — Circular DDU 474
+- [[ddu-299]] — Aclara que el art. 5.1.16 OGUC (plazo para entregar el permiso tras pagar derechos) no aplica por extensión a subdivisiones, loteos y divisiones afectas, pero otras normas (art. 116 LGUC, art. 1.4.1 OGUC, Ley 19.880) obligan al DOM a otorgarlos oportunamente.
+- [[ddu-463]] — Las DOM con sistema de tramitación digital pueden recibir solicitudes en forma electrónica, pero no pueden exigir que se presenten solo en soporte digital: el ingreso puede ser presencial, en papel o digital (arts. 1.4.1 y 1.4.2 OGUC).
+- [[ddu-474]] — Informa el DS 13/2021, que modifica la OGUC sobre obras exceptuadas de permiso (arts. 1.1.2, 1.3.2, 1.4.1, 2.1.24 y 5.1.2): nuevas definiciones (alteración, obra menor, reparación) y exigencias de autorización previa aun en obras exentas.
 
 ### Es fundamento de
 - [[doc-permiso-edificacion]] — Resolución de la DOM que autoriza la obra, entregada como cartón identificatorio, boleta y legajo de antecedentes timbrado dentro de 3 días hábiles desde el pago; su fotocopia se pide para modificar el proyecto. GENERADO, no es texto oficial.

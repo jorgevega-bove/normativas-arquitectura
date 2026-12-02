@@ -27,7 +27,7 @@ Las canalizaciones eléctricas de dichos sistemas deberán ser construidas con r
 ## Referenciado por
 
 ### Citado por
-- [[ddu-235]] — Circular DDU 235
+- [[ddu-235]] — Tras la Ley 20.389 que modificó los arts. 142 y 144 LGUC, entrega criterios para el Plan de Evacuación que debe ingresarse a Bomberos al pedir recepción definitiva de edificios con carga de ocupación de 100 o más personas: contenido, autor especialista y objetivos.
 
 ### Mencionado en
 - [[oguc-titulo-4-cap-3]] — Seguridad contra incendio: resistencia al fuego, clasificación de edificios, compartimentación, extintores, redes, detección y alarma (arts. 4.3.1 a 4.3.29).

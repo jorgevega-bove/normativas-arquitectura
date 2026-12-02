@@ -59,27 +59,27 @@ En los predios de superficie superior a 500 m2 de uso habitacional, como asimism
 ## Referenciado por
 
 ### Citado por
-- [[ddu-365]] — Circular DDU 365
-- [[ddu-449]] — Circular DDU 449
-- [[ddu-534]] — Circular DDU 534
-- [[ddu-esp-01-09]] — Circular DDU-Específica N° 01/2009
-- [[ddu-esp-60-07]] — Circular DDU-Específica N° 60/2007
+- [[ddu-365]] — Aclara que un permiso no puede abarcar dos o más predios, salvo conjunto armónico (arts. 2.6.15 y 2.6.16 OGUC), que puede emplazarse en predios colindantes con un solo permiso y exceptuarse de rasantes y distanciamientos entre ellos; deja sin efecto la DDU ESP. 15/2007.
+- [[ddu-449]] — Informa que el DS 16/2020 modificó el DS 14/2017 por la Ley 21.284, difiriendo la exigibilidad de la Ley de Aportes (18.11.2020 aportes; 18.11.2021 mitigaciones); entre ambas fechas solo cabe aportes en dinero (art. 70 LGUC). Modificada por DDU 547.
+- [[ddu-534]] — Aclara la aplicación del D.S. 28/2024 y D.S. 10/2025 en zonas declaradas afectadas por catástrofe (ley 20.582, art. 116 bis D LGUC): permisos, recepciones y declaraciones juradas. Deja sin efecto o modifica varias circulares anteriores, entre ellas DDU 232, 242, 245 y 431.
+- [[ddu-esp-01-09]] — Aclara que las ampliaciones de viviendas sociales, progresivas e infraestructuras sanitarias (art. 166 LGUC; art. 5.1.4 N°2 A OGUC) solo deben cumplir uso de suelo, zonas de riesgo o protección y utilidad pública del plan regulador, y no las demás normas urbanísticas; sí las de habitabilidad, seguridad y estabilidad.
+- [[ddu-esp-60-07]] — En subterráneos (art. 2.6.3 OGUC), las fachadas del piso subterráneo que emergen del terreno son parte del volumen aislado y deben cumplir distanciamientos y rasantes; las construcciones subterráneas cumplen el distanciamiento del inciso 13° del art. 2.6.3.
 - [[ddu-esp-85-07]] — Para aplicar rasantes en terrenos intervenidos, el suelo natural se determina con la topografía anterior o, si no existe, con la topografía circundante en un plano de profesional competente (art. 5.1.13 OGUC).
 - [[oguc-6.2.9]] — Condominios de densificación predial (ley 21.442): hasta 3 viviendas nuevas más la existente, o 4 en predio vacío (hasta 12 con programa Minvu), en predios de 100 m2 o más, con normas propias de altura, adosamiento, distanciamientos y patio.
 - [[oguc-7.2.3]] — Permisos simplificados en zonas de catástrofe para reconstruir viviendas o edificaciones dañadas, edificar nuevas dentro de un plan y reponer (aumento máx. 20%); solo normas urbanísticas básicas; declaración jurada de inicio si no hay restricciones.
 
 ### Interpretado por
-- [[ddu-148]] — Circular DDU 148
-- [[ddu-192]] — Circular DDU 192
-- [[ddu-287]] — Circular DDU 287
-- [[ddu-352]] — Circular DDU 352
-- [[ddu-414]] — Circular DDU 414
-- [[ddu-esp-03-14]] — Circular DDU-Específica N° 03/2014
-- [[ddu-esp-07-07]] — Circular DDU-Específica N° 07/2007
-- [[ddu-esp-08-08]] — Circular DDU-Específica N° 08/2008
-- [[ddu-esp-11-07]] — Circular DDU-Específica N° 11/2007
-- [[ddu-esp-50-07]] — Circular DDU-Específica N° 50/2007
-- [[ddu-esp-86-07]] — Circular DDU-Específica N° 86/2007
+- [[ddu-148]] — Aclara el art. 2.6.2 OGUC para ampliaciones de viviendas pareadas existentes: si el permiso involucra una sola vivienda, se aprueban dentro de la envolvente de rasante de 45 grados desde 3,5 m en el muro medianero, con autorización notarial del vecino si afectan dicho muro.
+- [[ddu-192]] — Instruye que un condominio tipo B (Ley 19.537) puede acogerse a la ley con solo el certificado de la DOM sobre urbanización, sin exigir proyecto de edificación simultáneo; si hay un solo permiso se aplican distanciamientos de los arts. 4.1.13 o 4.1.15 OGUC, y si son individuales, los del art. 2.6.3.
+- [[ddu-287]] — Revisa circulares a la luz de las leyes 20.417, 20.703, 20.772 y 20.791: deja sin efecto numerosas DDU (22, 23, 84, 123, 127, 157, 164, 174, 179, 201, 202, 261, 263, 273 y varias específicas) y modifica otras (156, 207, 218, 278), con el motivo de cada caso.
+- [[ddu-352]] — Aclara que las instalaciones y equipos sobre 2 m (salas de máquinas, estanques, chimeneas, climatización, paneles solares) del art. 2.6.3 inciso 19 OGUC siguen sujetos a distanciamientos y rasantes aun en adosamientos eximidos por el art. 2.6.2.
+- [[ddu-414]] — Precisa que en el adosamiento (art. 2.6.2 OGUC) la longitud total del deslinde común es toda la extensión del límite con el vecino, aunque tenga quiebres; en un terreno en L se suman ambas caras y sobre ese total se calcula el máximo de 40%.
+- [[ddu-esp-03-14]] — Aclara que, si el plan regulador no fija la profundidad de la edificación continua (art. 2.6.1 OGUC), esta es de libre determinación del arquitecto, respetando altura máxima y demás normas. Recuerda requisitos de la edificación continua y su relación con el adosamiento (art. 2.6.2).
+- [[ddu-esp-07-07]] — Responde tres consultas: usar un muro medianero con apoyos exige autorización notarial del vecino e informe estructural (art. 2.6.2 OGUC); patios cubiertos no usan la norma de estacionamientos cubiertos; los listados térmico (art. 4.1.10) y de fuego (art. 4.3.2) son independientes.
+- [[ddu-esp-08-08]] — Aclara el art. 2.6.2 OGUC sobre adosamiento: bajo la altura del muro de adosamiento puede haber vanos; sobre él, deben estar a más de 1,8 m del piso que sirven. El muro de adosamiento (2 a 3,5 m, F-60 en residencial) debe cubrir toda el área de adosamiento.
+- [[ddu-esp-11-07]] — Aclara que los planes reguladores comunales no pueden limitar la altura del adosamiento, que queda regida por el art. 2.6.2 OGUC (máximo 3,5 m, 40% del deslinde común, envolvente de 45°).
+- [[ddu-esp-50-07]] — Las normas de adosamiento del art. 2.6.2 OGUC no se aplican a elementos sin cimientos ni permiso (pavimentos, jardineras; art. 5.1.2), pero sí a escaleras exteriores o pérgolas con cimientos dentro de la envolvente; nada puede dar vista al vecino sin cumplir distanciamientos.
+- [[ddu-esp-86-07]] — Aclara que en predios con terreno inclinado la altura máxima del adosamiento (3,5 m, mínimo 2,0 m, art. 2.6.2 N°3 OGUC) se mide desde el punto promedio entre los extremos de la construcción en el deslinde, sin superar 3,5 m en ningún punto.
 
 ### Mencionado en
 - [[oguc-titulo-2-cap-6]] — Agrupamiento de los edificios y su relación con el suelo: sistemas de agrupamiento, rasantes, distanciamientos, alturas, coeficientes, subdivisión, conjuntos armónicos y densidad (arts. 2.6.1 a 2.6.19).

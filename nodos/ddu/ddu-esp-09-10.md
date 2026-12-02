@@ -12,8 +12,8 @@ vigencia: vigente
 url_fuente: https://www.minvu.gob.cl/wp-content/uploads/2019/06/DDU-ESP-009-10.pdf
 paginas: 2
 transcripcion: {metodo: 'imagen, una pasada Opus + cotejo automático de cifras con OCR', fecha: '2026-11-30', revisada: false}
-resumen: ''
-palabras_clave: []
+resumen: "Aclara que la prohibición del art. 136 LGUC de enajenar terrenos no urbanizados rige para la venta de lotes, no para vender todo el predio como un solo paño; la venta a una comunidad se presume con fin de subdividir sin urbanizar."
+palabras_clave: ["art. 136 LGUC", "loteo", "transferencia de dominio", "terreno no urbanizado", "obras de urbanización", "enajenación de lotes", "urbanizador", "comunidad"]
 relaciones:
   interpreta: [lguc-136]
   cita: [lguc-4]

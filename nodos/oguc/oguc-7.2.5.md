@@ -33,7 +33,7 @@ Una vez vencido el plazo antes señalado y hasta antes de la recepción definiti
 ## Referenciado por
 
 ### Interpretado por
-- [[ddu-534]] — Circular DDU 534
+- [[ddu-534]] — Aclara la aplicación del D.S. 28/2024 y D.S. 10/2025 en zonas declaradas afectadas por catástrofe (ley 20.582, art. 116 bis D LGUC): permisos, recepciones y declaraciones juradas. Deja sin efecto o modifica varias circulares anteriores, entre ellas DDU 232, 242, 245 y 431.
 
 ### Es fundamento de
 - [[form-2.1.2.2.1]] — Formulario para modificar, por nueva declaración jurada, una obra nueva habilitada por DJ de inicio (vivienda rural DS 10 en sitio del residente u obras rurales de apoyo hasta 100 m²) antes de la DJ de término (art. 1.6.8 OGUC). GENERADO, no es texto oficial.

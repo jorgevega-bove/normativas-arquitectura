@@ -247,15 +247,15 @@ Tratándose de viviendas de interés público que sean resultado de la aplicaci�
 
 ### Citado por
 - [[ddu-126]] — Aclara la Ley 19.749 de microempresas familiares en casas habitación: actividades inofensivas permitidas, quién las califica y requisitos municipales (registro, declaración jurada, informe sanitario).
-- [[ddu-165]] — Circular DDU 165
-- [[ddu-184]] — Circular DDU 184
-- [[ddu-370]] — Circular DDU 370
-- [[ddu-447]] — Circular DDU 447
-- [[ddu-449]] — Circular DDU 449
-- [[ddu-452]] — Circular DDU 452
-- [[ddu-534]] — Circular DDU 534
+- [[ddu-165]] — Distribuye los formularios únicos nacionales para trámites ante las DOM (art. 1.4.3 OGUC), organizados en cinco grupos temáticos, que fijan los únicos antecedentes exigibles e incorporan las leyes 20.016 y 20.071.
+- [[ddu-184]] — Instruye que las DOM no pueden modificar la tabla de costos unitarios del MINVU ni exigir el cuestionario de atributos al interesado (arts. 126 y 127 LGUC, 1.4.2 y 5.1.16 OGUC); deben verificar la clasificación antes de la recepción definitiva (dictamen 19885/2007).
+- [[ddu-370]] — Deja sin efecto las DDU 249, 262 y 275 y parcialmente la DDU 246, por término de vigencia de las leyes 20.563, 20.671 y similares de regularización que fundaban los formularios únicos nacionales para actuaciones ante las DOM.
+- [[ddu-447]] — Instruye a las DOM sobre las nuevas exigencias de la Ley 20.958 de Aportes al Espacio Público (mitigaciones directas y aportes, art. 70 y arts. 168 ss. LGUC, art. 2.2.5 bis OGUC). Modifica varias circulares y deja sin efecto la DDU 439 y DDU específicas 62/07 y 32/09.
+- [[ddu-449]] — Informa que el DS 16/2020 modificó el DS 14/2017 por la Ley 21.284, difiriendo la exigibilidad de la Ley de Aportes (18.11.2020 aportes; 18.11.2021 mitigaciones); entre ambas fechas solo cabe aportes en dinero (art. 70 LGUC). Modificada por DDU 547.
+- [[ddu-452]] — Las áreas de protección de recursos de valor natural definidas por un IPT antes del DS 10/2009 (23.05.2009), como las áreas de preservación ecológica, son áreas colocadas bajo protección oficial para el SEIA (art. 2.1.18 OGUC, dictamen CGR 39.766/2020).
+- [[ddu-534]] — Aclara la aplicación del D.S. 28/2024 y D.S. 10/2025 en zonas declaradas afectadas por catástrofe (ley 20.582, art. 116 bis D LGUC): permisos, recepciones y declaraciones juradas. Deja sin efecto o modifica varias circulares anteriores, entre ellas DDU 232, 242, 245 y 431.
 - [[ddu-553]] — Sobre condominios de densificación predial de hasta 4 viviendas (art. 6.2.9 OGUC) en zonas de catástrofe: se ejecutan con declaración jurada de inicio de obras, no permiso de edificación. Modifica DDU 534.
-- [[ddu-esp-97-07]] — Circular DDU-Específica N° 97/2007
+- [[ddu-esp-97-07]] — Concluye que contenedores habitables en el antejardín no pueden emplazarse allí (art. 2.5.8 OGUC) ni acogerse a la exención de permiso del art. 5.1.2 N°2 OGUC, por ser locales habitables; deben cumplir toda la normativa y obtener permiso.
 - [[oguc-1.6.3]] — Casos en que basta una declaración jurada de inicio de obras previo pago de derechos: obras menores listadas en 5.1.4, 5.1.6 y 7.2.3, edificaciones complementarias al área verde y piscinas privadas a 1,5 m o menos del deslinde.
 - [[oguc-1.6.5]] — Antecedentes que acompañan la declaración jurada de inicio según el caso; para piscinas a 1,5 m del deslinde: dominio, planos con medianería, especificaciones y presupuesto. Más cálculo de derechos, IMIV y, en ciertos casos, informe SEREMI y SAG.
 - [[oguc-5.1.1]] — Exige permiso del DOM para construir, reconstruir, reparar, alterar, ampliar, demoler y obras menores, salvo excepciones o técnicas habilitantes alternativas; regula regularización anterior a 1959 y reconstrucción tras catástrofe.
@@ -267,25 +267,25 @@ Tratándose de viviendas de interés público que sean resultado de la aplicaci�
 - [[oguc-anexo-ds-2-2011]] — Transitorio D.S. 2/2011: por 4 años, permiso y recepción simplificados (DOM en 15 días) para viviendas unifamiliares de damnificados del terremoto de 2010, con solo normas esenciales; exentas de derechos las sociales o de hasta 520 UF.
 
 ### Interpretado por
-- [[ddu-147]] — Circular DDU 147
-- [[ddu-287]] — Circular DDU 287
-- [[ddu-306]] — Circular DDU 306
-- [[ddu-431]] — Circular DDU 431
-- [[ddu-457]] — Circular DDU 457
-- [[ddu-458]] — Circular DDU 458
-- [[ddu-474]] — Circular DDU 474
-- [[ddu-520]] — Circular DDU 520
-- [[ddu-542]] — Circular DDU 542
-- [[ddu-esp-01-09]] — Circular DDU-Específica N° 01/2009
-- [[ddu-esp-12-09]] — Circular DDU-Específica N° 12/2009
-- [[ddu-esp-19-09]] — Circular DDU-Específica N° 19/2009
-- [[ddu-esp-22-10]] — Circular DDU-Específica N° 22/2010
-- [[ddu-esp-24-07]] — Circular DDU-Específica N° 24/2007
-- [[ddu-esp-61-09]] — Circular DDU-Específica N° 61/2009
-- [[ddu-esp-65-07]] — Circular DDU-Específica N° 65/2007
-- [[ddu-esp-82-07]] — Circular DDU-Específica N° 82/2007
-- [[ddu-esp-84-07]] — Circular DDU-Específica N° 84/2007
-- [[ddu-esp-91-07]] — Circular DDU-Específica N° 91/2007
+- [[ddu-147]] — Instruye sobre ampliaciones y modificaciones como obra menor (arts. 5.1.4 y 5.2.6 OGUC): hasta 100 m2 acumulados y con recepción definitiva de lo existente, con los antecedentes que se listan; sobre 100 m2 se requiere permiso de edificación y recepción.
+- [[ddu-287]] — Revisa circulares a la luz de las leyes 20.417, 20.703, 20.772 y 20.791: deja sin efecto numerosas DDU (22, 23, 84, 123, 127, 157, 164, 174, 179, 201, 202, 261, 263, 273 y varias específicas) y modifica otras (156, 207, 218, 278), con el motivo de cada caso.
+- [[ddu-306]] — Aclara que se pueden obtener varios permisos de obra menor simultáneos en galerías y centros comerciales abiertos con un solo rol (art. 5.1.4 OGUC), para locales independientes, siempre que la edificación tenga recepción definitiva.
+- [[ddu-431]] — Instruye que el permiso de reconstrucción (art. 5.1.4 N°3 y 6.1 OGUC) exige solo los antecedentes allí indicados, no los de obra nueva; tras demoler puede reconstruirse lo mismo, pero una edificación distinta se tramita como obra nueva con las normas vigentes al ingreso (art. 1.1.3).
+- [[ddu-457]] — Las solicitudes de permisos, autorizaciones y recepciones solo pueden ser suscritas por un arquitecto (y un profesional por ámbito de actuación), no por dos o más, según los arts. 18, 135 y 144 LGUC y los arts. 5.1.4 a 5.1.6 OGUC.
+- [[ddu-458]] — Reemplaza el Grupo 1 (formularios de permiso de obra menor) de la DDU 165 de formularios únicos nacionales, según el art. 1.4.3 OGUC. Deja sin efecto la DDU 210.
+- [[ddu-474]] — Informa el DS 13/2021, que modifica la OGUC sobre obras exceptuadas de permiso (arts. 1.1.2, 1.3.2, 1.4.1, 2.1.24 y 5.1.2): nuevas definiciones (alteración, obra menor, reparación) y exigencias de autorización previa aun en obras exentas.
+- [[ddu-520]] — Reemplaza formularios de obra menor del Grupo 1 de la DDU 458, a raíz del dictamen CGR E20761/2025, que permite que ingenieros civiles, constructores e ingenieros constructores suscriban solicitudes (art. 5.1.4 N°2 OGUC; art. 166 LGUC).
+- [[ddu-542]] — Instruye sobre el D.S. 10/2025, que regula en la OGUC las técnicas habilitantes alternativas al permiso, en especial las declaraciones juradas de inicio y término de obras (arts. 1.6.2, 1.6.3, 1.6.11, 5.1.3); rige desde el 25.04.2026. Deja sin efecto la DDU 515.
+- [[ddu-esp-01-09]] — Aclara que las ampliaciones de viviendas sociales, progresivas e infraestructuras sanitarias (art. 166 LGUC; art. 5.1.4 N°2 A OGUC) solo deben cumplir uso de suelo, zonas de riesgo o protección y utilidad pública del plan regulador, y no las demás normas urbanísticas; sí las de habitabilidad, seguridad y estabilidad.
+- [[ddu-esp-12-09]] — Aclara que las ampliaciones de vivienda social por obra menor (art. 166 LGUC; art. 5.1.4 N°2 A OGUC) solo deben cumplir uso de suelo, riesgo y normas técnicas, y que edificaciones anteriores a 1959 se regularizan por obra menor con certificado especial.
+- [[ddu-esp-19-09]] — Establece que, al no fijar la OGUC un plazo para pagar los derechos municipales del permiso, se aplica supletoriamente la Ley 19.880 (art. 43): tras 30 días de paralización el DOM advierte al interesado y, si en 7 días no actúa, declara abandonado el procedimiento.
+- [[ddu-esp-22-10]] — Indica que, según la División Jurídica, las ampliaciones de viviendas sociales, progresivas o infraestructura sanitaria de condominios pueden tramitarse como obra menor (art. 166 LGUC, arts. 5.1.4 N°2 A y 6.1.11 OGUC), cumpliendo también los arts. 17 y 18 de la Ley 19.537.
+- [[ddu-esp-24-07]] — Fija criterios para cobrar derechos municipales en modificaciones de proyecto (art. 130 N°6 LGUC): se considera la superficie afectada estructuralmente, 100% si afecta todo el proyecto; obras sin superficie computable o alteraciones se cobran sobre presupuesto (art. 127 LGUC).
+- [[ddu-esp-61-09]] — Instruye que una edificación anterior al 31-07-1959 con alteraciones, reparaciones u obra menor sin aumento de superficie se regulariza en un solo procedimiento (art. 166 LGUC, art. 5.1.4 N°2 B OGUC); ampliaciones y reconstrucción siguen su procedimiento propio.
+- [[ddu-esp-65-07]] — Señala que el cambio de destino de unidades en copropiedad inmobiliaria exige autorización de la asamblea y permiso de la DOM, y cumplir las normas de seguridad (arts. 5.1.4 N°3 y 4.2.2 OGUC); solo se exceptúan edificaciones con carga de ocupación menor a 30 personas.
+- [[ddu-esp-82-07]] — Concluye que locales comerciales livianos tipo "mercado persa" sobre pasillos y estacionamientos de un centro comercial son locales habitables: no se les aplica la exención de permiso del art. 5.1.2 N°2 OGUC y deben obtener permiso (art. 5.1.4) y pagar derechos.
+- [[ddu-esp-84-07]] — Precisa la normativa del cambio de destino de viviendas (art. 145 LGUC, arts. 5.1.4 N°3, 4.2.2 y 2.1.26 OGUC): se aplican las normas del PRC, el equipamiento no puede acceder por pasaje y, si la actividad pasa del 50% de la superficie, se requiere cambio de destino.
+- [[ddu-esp-91-07]] — Indica que la modificación de un proyecto con permiso de obra menor se rige por el art. 5.1.17 OGUC y el cambio del profesional responsable por el art. 5.1.20 OGUC, con los formularios 2.5 y 2.6 del Grupo 2 según la DDU 165.
 
 ### Es fundamento de
 - [[actor-consejo-monumentos-nacionales]] — Organismo técnico del Ministerio de las Culturas que ejerce la tuición de los monumentos nacionales y autoriza previamente toda intervención en monumentos históricos y zonas típicas; su autorización se presenta a la DOM con el permiso. GENERADO, no es texto oficial.

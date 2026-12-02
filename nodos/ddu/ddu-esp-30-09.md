@@ -12,8 +12,8 @@ vigencia: vigente
 url_fuente: https://www.minvu.gob.cl/wp-content/uploads/2019/06/DDU-ESP-030-09.pdf
 paginas: 3
 transcripcion: {metodo: 'imagen, una pasada Opus + cotejo automático de cifras con OCR', fecha: '2026-11-30', revisada: false}
-resumen: ''
-palabras_clave: []
+resumen: "Aclara que, para no contabilizar superficies abiertas con cubierta en volado (art. 5.1.11 OGUC), deben estar abiertas por dos o más lados convergentes sin muros ni pilares de apoyo, admitiendo solo arriostramientos menores; si no, se computan como superficie edificada."
+palabras_clave: ["art. 5.1.11 OGUC", "cubierta en volado", "superficie abierta", "cálculo de superficie", "superficie edificada", "techumbre", "DDU 110", "lados convergentes"]
 relaciones:
   interpreta: [oguc-5.1.11]
   cita: [lguc-4, oguc-1.1.2, def-oguc-techumbre, oguc-2.7.1, ddu-110]

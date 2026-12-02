@@ -82,11 +82,11 @@ Tratándose de la recepción definitiva de edificaciones que en todo o en parte 
 ## Referenciado por
 
 ### Citado por
-- [[ddu-165]] — Circular DDU 165
-- [[ddu-449]] — Circular DDU 449
-- [[ddu-501]] — Circular DDU 501
-- [[ddu-502]] — Circular DDU 502
-- [[ddu-esp-12-09]] — Circular DDU-Específica N° 12/2009
+- [[ddu-165]] — Distribuye los formularios únicos nacionales para trámites ante las DOM (art. 1.4.3 OGUC), organizados en cinco grupos temáticos, que fijan los únicos antecedentes exigibles e incorporan las leyes 20.016 y 20.071.
+- [[ddu-449]] — Informa que el DS 16/2020 modificó el DS 14/2017 por la Ley 21.284, difiriendo la exigibilidad de la Ley de Aportes (18.11.2020 aportes; 18.11.2021 mitigaciones); entre ambas fechas solo cabe aportes en dinero (art. 70 LGUC). Modificada por DDU 547.
+- [[ddu-501]] — La DOM no puede exigir la resolución de pertinencia ambiental para otorgar la recepción definitiva; su presentación es voluntaria (art. 25 bis ley 19.300). Complementa y modifica los puntos 11 y 15 de la DDU 488.
+- [[ddu-502]] — Precisa el alcance de la carta de resguardo del SERVIU (art. 129 inc. 3 LGUC, modificado por Ley 21.558): garantiza la urbanización que ejecuta el propio SERVIU, y permite recepcionar viviendas y equipamiento aun sin urbanización recibida.
+- [[ddu-esp-12-09]] — Aclara que las ampliaciones de vivienda social por obra menor (art. 166 LGUC; art. 5.1.4 N°2 A OGUC) solo deben cumplir uso de suelo, riesgo y normas técnicas, y que edificaciones anteriores a 1959 se regularizan por obra menor con certificado especial.
 - [[oguc-1.6.13]] — Con la declaración de término se presentan: antecedentes de recepción de obra menor, pago de aportes (art. 179 LGUC), ejecución de mitigaciones del IMIV y nómina de profesionales con posible responsabilidad.
 - [[oguc-5.1.4]] — Antecedentes y trámite para obra menor (15 días), ampliación de vivienda social, regularización anterior a 1959, alteración, reparación, reconstrucción, cambio de destino, demolición e instalaciones de residuos; algunas con declaración jurada.
 - [[oguc-5.1.16]] — Pagados los derechos, en 3 días hábiles se entrega al interesado el cartón del permiso, boleta y legajo; el cartón se exhibe en la obra, y el constructor mantiene en ella legajo, Libro de Obras y control de calidad.
@@ -94,18 +94,18 @@ Tratándose de la recepción definitiva de edificaciones que en todo o en parte 
 - [[oguc-6.1.11]] — Las ampliaciones de viviendas sociales, progresivas e infraestructura sanitaria solo cumplen uso de suelo, riesgo, utilidad pública y normas técnicas básicas; no pueden pasar de 140 m2 totales y tienen trámite simplificado.
 
 ### Interpretado por
-- [[ddu-147]] — Circular DDU 147
-- [[ddu-282]] — Circular DDU 282
-- [[ddu-326]] — Circular DDU 326
-- [[ddu-384]] — Circular DDU 384
-- [[ddu-447]] — Circular DDU 447
-- [[ddu-488]] — Circular DDU 488
-- [[ddu-504]] — Circular DDU 504
-- [[ddu-508]] — Circular DDU 508
-- [[ddu-528]] — Circular DDU 528
-- [[ddu-551]] — Circular DDU 551
-- [[ddu-esp-35-09]] — Circular DDU-Específica N° 35/2009
-- [[ddu-esp-72-07]] — Circular DDU-Específica N° 72/2007
+- [[ddu-147]] — Instruye sobre ampliaciones y modificaciones como obra menor (arts. 5.1.4 y 5.2.6 OGUC): hasta 100 m2 acumulados y con recepción definitiva de lo existente, con los antecedentes que se listan; sobre 100 m2 se requiere permiso de edificación y recepción.
+- [[ddu-282]] — Instruye que la autorización de funcionamiento de la piscina de uso público restringido de un condominio, otorgada por el Servicio de Salud, es requisito para la recepción definitiva del edificio acogido a copropiedad (art. 1.4.2 OGUC, art. 15 Código Sanitario).
+- [[ddu-326]] — Aclara el inciso quinto del art. 5.2.6 OGUC: la verificación del buen estado de aceras, soleras y pavimentos para la recepción definitiva corresponde a la DOM, no al SERVIU (dictamen CGR 23.506/2016).
+- [[ddu-384]] — Aclara que la facultad del DOM de verificar la reposición de pavimentos y obras de ornato para la recepción definitiva (art. 5.2.6 inc. 5 OGUC) no afecta la fiscalización del SERVIU. El certificado de buen estado de aceras y soleras (DDU 326) es una constatación previa al permiso, siempre que no se intervengan pavimentos.
+- [[ddu-447]] — Instruye a las DOM sobre las nuevas exigencias de la Ley 20.958 de Aportes al Espacio Público (mitigaciones directas y aportes, art. 70 y arts. 168 ss. LGUC, art. 2.2.5 bis OGUC). Modifica varias circulares y deja sin efecto la DDU 439 y DDU específicas 62/07 y 32/09.
+- [[ddu-488]] — Instruye sobre el art. 25 bis de la Ley 19.300 en la recepción definitiva (art. 144 LGUC): la DOM no puede recibir proyectos del art. 10 de dicha ley sin resolución de calificación ambiental favorable, y puede verificar la pertinencia de ingreso al SEIA.
+- [[ddu-504]] — Instruye la recepción definitiva de edificaciones en loteos con construcción simultánea con urbanización garantizada (arts. 129, 136 y 144 LGUC): requiere solicitud de recepción y habilitación independiente. Deja sin efecto la DDU 132.
+- [[ddu-508]] — Informa que el art. 5.2.6 OGUC no impide que la DOM revise anticipadamente antecedentes de la recepción definitiva en proyectos del plan de emergencia habitacional (art. 13 Ley 21.450), sin exigir nuevas revisiones.
+- [[ddu-528]] — Instruye que las ordenanzas municipales solo pueden exigir tratamiento del espacio público (mobiliario, iluminación, pavimentos peatonales, vegetación) en obras de urbanización y superficies cedidas (art. 3.2.11 OGUC); no pueden añadir exigencias propias de la LGUC/OGUC. Recoge el dictamen CGR E111407/2025.
+- [[ddu-551]] — Instruye que los SERVIU pueden otorgar a la municipalidad una carta de resguardo (art. 129 LGUC) que garantice los aportes al espacio público (arts. 175 y 179 LGUC; 2.2.5 Bis B y 5.2.6 OGUC) y reemplace el comprobante de pago para la recepción definitiva de proyectos habitacionales.
+- [[ddu-esp-35-09]] — Cuando una obra aprobada como "obra gruesa habitable" tiene variaciones menores (detalles, instalaciones, terminaciones), estas deben tramitarse con la recepción definitiva según arts. 5.1.17, 5.2.2 y 5.2.8 OGUC, incorporando los documentos actualizados.
+- [[ddu-esp-72-07]] — Aclara que el art. 5.2.6 N°7 OGUC exige certificados de ensayes de hormigón en la recepción definitiva de toda obra que use hormigón (NCh 170), realizados por laboratorios inscritos en el MINVU; los profesionales determinan los ensayes necesarios.
 
 ### Es fundamento de
 - [[doc-acreditacion-mitigaciones-aportes]] — Documentación que acredita (o garantiza con boleta o póliza) la ejecución de las mitigaciones del IMIV, las condiciones del Estudio de Impacto Urbano y el pago o ejecución de los aportes al espacio público o cesiones de la Ley 20.958; requisito de la recepción definitiva y de la DJ de término. GENERADO, no es texto oficial.

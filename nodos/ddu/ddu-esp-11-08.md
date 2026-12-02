@@ -12,8 +12,8 @@ vigencia: vigente
 url_fuente: https://www.minvu.gob.cl/wp-content/uploads/2019/06/DDU-ESP-011-08.pdf
 paginas: 2
 transcripcion: {metodo: 'imagen, una pasada Opus + cotejo automático de cifras con OCR', fecha: '2026-11-30', revisada: false}
-resumen: ''
-palabras_clave: []
+resumen: "Instruye que centros y estaciones de servicio automotor son equipamiento de comercio (art. 2.1.33 OGUC) y pueden dar lubricación, lavado y reposición de neumáticos o frenos, pero no reparaciones propias de talleres mecánicos."
+palabras_clave: ["servicio automotor", "estación de servicio", "centro de servicio automotor", "taller mecánico", "art. 2.1.33 OGUC", "art. 1.1.2 OGUC", "equipamiento comercio", "uso de suelo"]
 relaciones:
   interpreta: [oguc-2.1.33, oguc-1.1.2]
   cita: [lguc-4]

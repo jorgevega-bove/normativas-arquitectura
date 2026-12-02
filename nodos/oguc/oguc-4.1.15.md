@@ -35,8 +35,8 @@ Se exceptúan de cumplir con las distancias mínimas establecidas en el inciso a
 - [[oguc-6.1.10]] — Las viviendas unifamiliares de conjuntos del art. 6.1.8 o de loteos con construcción simultánea en extensión cumplen entre sí las distancias del art. 4.1.15, sin aplicar el art. 2.6.3.
 
 ### Interpretado por
-- [[ddu-192]] — Circular DDU 192
-- [[ddu-esp-25-07]] — Circular DDU-Específica N° 25/2007
+- [[ddu-192]] — Instruye que un condominio tipo B (Ley 19.537) puede acogerse a la ley con solo el certificado de la DOM sobre urbanización, sin exigir proyecto de edificación simultáneo; si hay un solo permiso se aplican distanciamientos de los arts. 4.1.13 o 4.1.15 OGUC, y si son individuales, los del art. 2.6.3.
+- [[ddu-esp-25-07]] — Ampliar unidades DFL 2 de un condominio ya recepcionado solo les hace perder los beneficios a esas unidades, si el IPT lo permite y la asamblea lo aprueba (Ley 19.537, art. 17); entre unidades interiores rige el art. 4.1.15 OGUC. Párrafo 1 del N°3 sin efecto por DDU 34/2017.
 
 ### Mencionado en
 - [[oguc-titulo-4-cap-1]] — Condiciones de habitabilidad: requisitos de diseño, accesibilidad, iluminación, ventilación y dimensiones de las edificaciones (arts. 4.1.1 a 4.1.17).

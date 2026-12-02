@@ -90,7 +90,7 @@ La resolución que rechace total o parcialmente la reposición sólo podrá ser 
 ## Referenciado por
 
 ### Citado por
-- [[ddu-513]] — Circular DDU 513
+- [[ddu-513]] — Informa e instruye sobre las modificaciones de la Ley 21.718 a la LGUC (arts. 11, 12, 116, 116 bis, 143, 144, 145 bis, entre otros) y a la Ley 21.450 que rigen desde el 14.01.2025, sobre permisos, plazos y recepciones.
 - [[ley-21442-53]] — El Director de Obras Municipales debe pronunciarse en 30 días corridos sobre las solicitudes de acogimiento (art. 48) o de modificación o término (art. 52); se aplican los arts. 118 bis, ter y quáter de la LGUC.
 - [[lguc-116-bis-c]] — Obliga a la municipalidad a publicar en su sitio web, antes del quinto día hábil de cada mes, la resolución con los permisos otorgados el mes anterior; desde entonces se presumen conocidos para reclamar.
 - [[lguc-116-bis-f]] — Torres de antenas de más de 12 m exigen permiso de instalación de la DOM, con requisitos de diseño, notificación a vecinos y distanciamientos; municipios fijan zonas preferentes en espacio público.
@@ -100,8 +100,8 @@ La resolución que rechace total o parcialmente la reposición sólo podrá ser 
 - [[lguc-144]] — Terminada la obra, propietario y arquitecto piden la recepción definitiva (parcial o total) a la DOM, con informes del arquitecto, revisor e ITO y plan de emergencia desde 100 personas; plazos del art. 118.
 
 ### Interpretado por
-- [[ddu-511]] — Circular DDU 511
-- [[ddu-525]] — Circular DDU 525
+- [[ddu-511]] — Informa la publicación de la Ley 21.718 sobre agilización de permisos de construcción y sus fechas de vigencia por grupos (14.01.2025, 30.05.2025 y sujetas a OGUC); incorpora el frente predial mínimo. Deja sin efecto la DDU 487.
+- [[ddu-525]] — Informa e instruye sobre las normas de la ley 21.718 (agilización de permisos) vigentes desde el 30.05.2025: publicidad mensual de permisos (art. 116 bis C), plazos de otorgamiento y reclamaciones (arts. 118 y 118 bis LGUC); incluye rectificaciones posteriores.
 
 ### Es fundamento de
 - [[form-18]] — Modelo para que el propietario, vencido el plazo de la DOM sin respuesta, declare su voluntad de tener la solicitud por rechazada y así poder reclamar ante la SEREMI. GENERADO, no es texto oficial.

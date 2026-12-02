@@ -34,7 +34,7 @@ relaciones:
 ## Referenciado por
 
 ### Citado por
-- [[ddu-369]] — Circular DDU 369
+- [[ddu-369]] — Precisa que las áreas adyacentes con uso espacio público que no se contabilizan en el cálculo de sombras (art. 2.6.12 OGUC) incluyen todo espacio público de las inmediaciones, no solo el que enfrenta directamente al predio; complementa DDU 168, 270 y ESP. 08/09.
 - [[oguc-2.6.11]] — Las edificaciones aisladas pueden sobrepasar opcionalmente las rasantes si su sombra sobre los vecinos no supera la del volumen teórico edificable, con un plano comparativo; la DOM no revisa los cálculos.
 
 ### Interpretado por

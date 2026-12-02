@@ -26,7 +26,7 @@ relaciones:
 ## Referenciado por
 
 ### Interpretado por
-- [[ddu-esp-49-07]] — Circular DDU-Específica N° 49/2007
+- [[ddu-esp-49-07]] — Para el coeficiente de ocupación de suelo (art. 5.1.10 OGUC) en edificaciones escalonadas se suman todas las plantas que cumplan la definición de "primer piso" del art. 1.1.2 OGUC, o sea los planos horizontales en contacto con el suelo natural o resultante.
 
 ### Mencionado en
 - [[tema-constructibilidad-ocupacion-densidad]] — Entrada para coeficientes de constructibilidad y ocupación de suelo, densidad (hab/ha, 2,8 y 1,4 hab/vivienda), cómo se calcula la superficie edificada (100%/50%, subterráneos) y predios en dos zonas. GENERADO.

@@ -12,8 +12,8 @@ vigencia: vigente
 url_fuente: https://www.minvu.gob.cl/wp-content/uploads/2019/06/DDU-ESP-008-10.pdf
 paginas: 2
 transcripcion: {metodo: 'imagen, una pasada Opus + cotejo automático de cifras con OCR', fecha: '2026-11-30', revisada: false}
-resumen: ''
-palabras_clave: []
+resumen: "Reitera que en la subdivisión y fusión simultánea de predios (art. 3.1.3 OGUC) el \"propietario\" debe ser uno solo, aunque pueda ser varias personas actuando bajo una misma razón social; no se pueden fusionar predios de distinto dueño."
+palabras_clave: ["art. 3.1.3 OGUC", "subdivisión y fusión simultánea", "propietario", "fusión de predios", "retazo", "superficie predial mínima", "un solo dominio", "DDU 124"]
 relaciones:
   interpreta: [oguc-3.1.3]
   cita: [lguc-4, ddu-124]

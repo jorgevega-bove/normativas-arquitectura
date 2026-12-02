@@ -34,8 +34,8 @@ No obstante lo anterior, para efectos de calcular los derechos municipales, se u
 
 ### Interpretado por
 - [[ddu-091]] — Para el límite de uso no habitacional en viviendas económicas (art. 165 LGUC: 20% o 30%), la superficie edificada se calcula sobre el terreno natural, excluyendo los pisos subterráneos del art. 6.1.7 OGUC.
-- [[ddu-110]] — Circular DDU 110
-- [[ddu-esp-25-07]] — Circular DDU-Específica N° 25/2007
+- [[ddu-110]] — Instruye sobre el cálculo de la superficie edificada según el art. 5.1.11 OGUC (grado de cerramiento, altura y estructura de cubierta) y su aplicación en viviendas económicas del art. 6.1.5, incluida la base para derechos municipales.
+- [[ddu-esp-25-07]] — Ampliar unidades DFL 2 de un condominio ya recepcionado solo les hace perder los beneficios a esas unidades, si el IPT lo permite y la asamblea lo aprueba (Ley 19.537, art. 17); entre unidades interiores rige el art. 4.1.15 OGUC. Párrafo 1 del N°3 sin efecto por DDU 34/2017.
 
 ### Es fundamento de
 - [[tramite-vivienda-economica-dfl2]] — Qué es una vivienda económica o 'DFL 2' (hasta 140 m² edificados por vivienda), cómo se acoge el proyecto al pedir el permiso, qué normas especiales tiene en la OGUC (art. 6.1.5 superficies comunes, 6.1.8 conjuntos hasta 4 pisos, 6.2.5 loteo DFL 2) y qué beneficios tributarios da (contribuciones, rentas de arriendo, herencias), solo para personas naturales y hasta dos viviendas, desde la recepción definitiva. GENERADO, no es texto oficial.

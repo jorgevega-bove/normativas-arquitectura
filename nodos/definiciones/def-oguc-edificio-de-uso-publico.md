@@ -26,7 +26,7 @@ relaciones:
 ## Referenciado por
 
 ### Citado por
-- [[ddu-423]] — Circular DDU 423
+- [[ddu-423]] — Aclara el art. 2.1.31 OGUC (uso Área Verde): solo admite edificios de uso público o con destinos complementarios, con ocupación máxima del 20% del predio (incluyendo vialidad interna y estacionamientos) y áreas verdes equivalentes a 4 veces la superficie usada para la recepción definitiva.
 
 ### Es fundamento de
 - [[actor-revisor-independiente]] — Profesional inscrito en el registro MINVU que revisa e informa a la DOM que el proyecto y la obra cumplen la normativa; obligatorio en edificios de uso público, voluntario en lo demás. Reduce plazos y derechos. GENERADO, no es texto oficial.

@@ -12,8 +12,8 @@ vigencia: modificado-parcialmente
 url_fuente: https://www.minvu.gob.cl/wp-content/uploads/2019/06/DDU-ESP-055-09-1.pdf
 paginas: 2
 transcripcion: {metodo: 'imagen, una pasada Opus + cotejo automático de cifras con OCR', fecha: '2026-11-30', revisada: false}
-resumen: ''
-palabras_clave: []
+resumen: "Las plantaciones y obras de ornato (art. 3.2.11 OGUC) son parte de las obras de urbanización: su proyecto va con la solicitud de permiso y debe ser aprobado y recibido por la DOM (arts. 3.1.5 y 3.4.1). Modificada por la DDU 547 (2026) en los puntos 2 y 4."
+palabras_clave: ["plantaciones", "obras de ornato", "art. 3.2.11 OGUC", "obras de urbanización", "áreas verdes", "art. 3.4.1 OGUC", "recepción de urbanización", "certificado de ejecución", "DDU 547"]
 relaciones:
   interpreta: [oguc-3.2.11, oguc-2.2.4, oguc-3.1.5, oguc-3.1.6, oguc-3.4.1]
   cita: [lguc-4, lguc-134, lguc-118]
@@ -105,7 +105,7 @@ Jefe División de Desarrollo Urbano
 ## Referenciado por
 
 ### Modificado por
-- [[ddu-547]] — Circular DDU 547
+- [[ddu-547]] — Instruye sobre el D.S. 5/2025, que modifica la OGUC en urbanizaciones voluntarias, y sistematiza el régimen de urbanización (arts. 2.2.4 y ss., LGUC arts. 65, 70, 134-136). Deja sin efecto las DDU 224, 294, 371, 476 y otras, y modifica varias.
 
 ### Mencionado en
 - [[tema-subdivision-loteo-urbanizacion]] — Entrada para dividir predios y urbanizar: subdivisión, loteo con urbanización, divisiones afectas, copropiedad en predio afecto, urbanizaciones voluntarias (D.S. 5/2025), cesiones obligatorias y voluntarias del art. 70 LGUC, urbanizador, garantías, recepción de urbanización y subdivisión rural. GENERADO.

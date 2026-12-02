@@ -12,8 +12,8 @@ vigencia: vigente
 url_fuente: https://www.minvu.gob.cl/wp-content/uploads/2019/06/DDU-ESP-059-09.pdf
 paginas: 2
 transcripcion: {metodo: 'imagen, una pasada Opus + cotejo automático de cifras con OCR', fecha: '2026-11-30', revisada: false}
-resumen: ''
-palabras_clave: []
+resumen: "Una subdivisión de predio con edificaciones recepcionadas procede si los sitios cumplen superficie predial mínima y ochavos del plan regulador y las edificaciones existentes siguen cumpliendo las normas con que se permitieron y recibieron."
+palabras_clave: ["subdivisión de predios", "superficie predial mínima", "ochavos", "edificaciones existentes", "recepción definitiva", "art. 2.2.2 OGUC", "obras de urbanización existentes", "normas urbanísticas"]
 relaciones:
   cita: [lguc-4]
   cita_externa: ['Ley 20.285, art. 7 letra g']

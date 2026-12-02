@@ -38,8 +38,8 @@ En todos los casos que en una misma construcción se empleen dos o más clases, 
 ## Referenciado por
 
 ### Interpretado por
-- [[ddu-esp-18-10]] — Circular DDU-Específica N° 18/2010
-- [[ddu-esp-41-09]] — Circular DDU-Específica N° 41/2009
+- [[ddu-esp-18-10]] — Aclara que el adobe es material permitido (clases E y F, art. 5.3.1 OGUC) y que las edificaciones de adobe siempre requieren proyecto de cálculo estructural (art. 5.1.7), con normas extranjeras si no hay norma técnica (art. 5.1.27); la clase F tiene límites del art. 5.3.2.
+- [[ddu-esp-41-09]] — Según los arts. 5.3.2, 5.6.6 y 5.6.8 OGUC, en construcciones de madera clases E y H toda la madera estructural y de terminación debe preservarse (NCh 819); en las demás clases, solo las maderas de categoría 5 "no durables".
 
 ### Mencionado en
 - [[oguc-titulo-5-cap-3]] — Capítulo sobre clasificación de las construcciones (arts. 5.3.1 y 5.3.2).

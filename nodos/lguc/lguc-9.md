@@ -27,12 +27,12 @@ b) Dirigir las construcciones municipales que ejecute directamente el Municipio,
 ## Referenciado por
 
 ### Citado por
-- [[ddu-105]] — Circular DDU 105
-- [[ddu-462]] — Circular DDU 462
+- [[ddu-105]] — Deja sin efecto la DDU 80 sobre subrogación del Director de Obras Municipales, conforme al dictamen 7308/2002 de Contraloría: rigen primero los arts. 78 o 79 de la Ley 18.883 y sólo en subsidio el art. 11 LGUC (reemplazo por el SEREMI).
+- [[ddu-462]] — Por la mejora de la situación sanitaria, modifica las instrucciones COVID de las DDU 429, 436 y 445 sobre prórroga y suspensión de plazos y tramitación electrónica ante las DOM (arts. 1.4.9, 1.4.11 y 1.4.17 OGUC); prevalece esta circular.
 - [[lguc-2-bis]] — Permite que la OGUC fije casos en que una técnica habilitante (p. ej. declaración o aviso) sustituya a permisos o autorizaciones de la ley, si basta para proteger su objeto, según la Ley Marco de Autorizaciones Sectoriales.
 
 ### Interpretado por
-- [[ddu-076]] — Circular DDU 76
+- [[ddu-076]] — Transcribe dictamen de Contraloría: tras la Ley 19.602 el art. 10 LGUC quedó tácitamente derogado, por lo que el Asesor Urbanista no autoriza los conjuntos armónicos; basta la autorización de la Dirección de Obras Municipales.
 
 ### Mencionado en
 - [[lguc-titulo-1-cap-2]] — Funcionarios: artículos 8 a 15 de la LGUC.

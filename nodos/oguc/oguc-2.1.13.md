@@ -77,17 +77,17 @@ Las enmiendas estarán exentas de cumplir con lo dispuesto en el artículo 28° 
 ## Referenciado por
 
 ### Citado por
-- [[ddu-466]] — Circular DDU 466
-- [[ddu-492]] — Circular DDU 492
-- [[ddu-517]] — Circular DDU 517
+- [[ddu-466]] — Informa la Ley 21.450 sobre integración social en la planificación urbana, gestión de suelo y Plan de Emergencia Habitacional, que modifica la LGUC (nuevas exigencias e incentivos en planes, planes maestros de regeneración) y las leyes orgánicas del MINVU. Modificada por DDU 480.
+- [[ddu-492]] — Instruye el contenido, antecedentes y oportunidad para solicitar el informe de procedencia de Consulta Indígena (Convenio 169 OIT, D.S. 66/2013) al elaborar o modificar IPT, antes de la consulta pública del anteproyecto. Modifica la DDU 430.
+- [[ddu-517]] — Instruye sobre acceso a la información, promulgación, entrada en vigencia y archivo de los IPT (art. 28 septies LGUC y art. 2.1.4 OGUC), distinguiendo los tramitados antes y después de la Ley 21.078 (15.08.2018).
 - [[ddu-esp-03-08]] — El beneficio de fusión predial del art. 63 LGUC (+30% de coeficiente de constructibilidad) no permite aumentar la densidad máxima fijada por el plan regulador; esta solo se aumenta por las vías que la circular indica.
 - [[oguc-2.1.9-bis]] — Enmiendas no sustantivas al plan intercomunal: densidades +-20%, áreas verdes bajo 5%, vialidad, usos productivos; municipios opinan en 30 días, exposición 30 días y observaciones 15 días; aprueba el Consejo Regional sin imagen objetivo.
 - [[oguc-2.1.13-ter]] — Cuando la actualización del PRC se hace por enmienda, la Seremi Minvu informa en 30 días sobre integración social; puede observar (20 días para subsanar) y el proyecto solo se promulga con su informe favorable.
 - [[oguc-anexo-ds-177-2003]] — Transitorio del D.S. 177/2003: por seis meses los municipios pueden aplicar las clases de equipamiento de sus planes aunque difieran del art. 2.1.33; luego rige ese artículo.
 
 ### Interpretado por
-- [[ddu-129]] — Circular DDU 129
-- [[ddu-481]] — Circular DDU 481
+- [[ddu-129]] — Tras la Ley 19.778 que reemplazó el art. 43 LGUC, indica que las enmiendas de planes reguladores comunales del art. 45 se tramitan según el art. 2.1.13 OGUC, sin revisión de la SEREMI ni aprobación del Gobierno Regional.
+- [[ddu-481]] — Informa los cambios que el D.S. 57 (2018) introdujo a la OGUC para adecuarla a las leyes 21.078 y 21.074, e instruye sobre imagen objetivo, procedimiento de aprobación y actualización de IPT, entrada en vigencia y certificado de informaciones previas.
 
 ### Mencionado en
 - [[oguc-titulo-2-cap-1]] — Planificación urbana y sus instrumentos: planes intercomunales, comunales y seccionales, límite urbano, imagen objetivo, participación, clases de equipamiento, usos de suelo y normas urbanísticas (arts. 2.1.1 a 2.1.43).

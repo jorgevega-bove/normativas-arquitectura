@@ -26,20 +26,20 @@ En caso necesario, el citado plazo de tres meses podrá ser prorrogado hasta com
 ## Referenciado por
 
 ### Citado por
-- [[ddu-521]] — Circular DDU 521
+- [[ddu-521]] — Informa la Ley 21.725, que amplía los plazos del procedimiento simplificado de regularización de viviendas de autoconstrucción (Ley 20.898), reemplaza formularios e imparte instrucciones. Deja sin efecto la DDU 467.
 - [[oguc-1.4.11]] — Regula la aprobación de anteproyectos de loteo o edificación, que mantiene las condiciones urbanísticas por 180 días (1 año si loteo >5 ha, edificación >10.000 m2 o requiere otra repartición).
 - [[oguc-1.4.18]] — Procedimiento de postergación de permisos de subdivisión, loteo y edificación por estudios de modificación del plan regulador: resolución fundada, vigente desde publicación en Diario Oficial, máximo 12 meses por predio.
 
 ### Interpretado por
-- [[ddu-175]] — Circular DDU 175
-- [[ddu-236]] — Circular DDU 236
-- [[ddu-287]] — Circular DDU 287
-- [[ddu-437]] — Circular DDU 437
-- [[ddu-441]] — Circular DDU 441
-- [[ddu-444]] — Circular DDU 444
-- [[ddu-471]] — Circular DDU 471
-- [[ddu-534]] — Circular DDU 534
-- [[ddu-esp-37-09]] — Circular DDU-Específica N° 37/2009
+- [[ddu-175]] — Transcribe la circular ministerial que actualiza las instrucciones a las SEREMI sobre postergación de permisos del art. 117 LGUC y art. 1.4.18 OGUC, limitando postergaciones y prórrogas al tiempo necesario para concluir la modificación del plan regulador.
+- [[ddu-236]] — Por el dictamen CGR 27.256/2010, deja sin efecto la DDU Específica 23/2009: las solicitudes de anteproyecto y de permiso ingresadas antes de la publicación de la postergación de permisos (art. 117 LGUC) no resultan afectadas y deben tramitarse (arts. 1.4.11 y 1.4.18 OGUC).
+- [[ddu-287]] — Revisa circulares a la luz de las leyes 20.417, 20.703, 20.772 y 20.791: deja sin efecto numerosas DDU (22, 23, 84, 123, 127, 157, 164, 174, 179, 201, 202, 261, 263, 273 y varias específicas) y modifica otras (156, 207, 218, 278), con el motivo de cada caso.
+- [[ddu-437]] — Instruye que, durante la emergencia sanitaria por COVID-19, corresponde al alcalde determinar la suspensión o extensión de los plazos de postergación de permisos del art. 117 LGUC, según el dictamen CGR 3.610/2020 sobre caso fortuito.
+- [[ddu-441]] — Complementa la DDU 437 sobre postergación de permisos (art. 117 LGUC) en la emergencia sanitaria: el alcalde no debe prescindir del informe favorable de la SEREMI, y mientras dure el caso fortuito la postergación puede exceder los 3 y los 12 meses.
+- [[ddu-444]] — Instruye sobre la postergación de permisos (art. 117 LGUC) mientras se tramita el reconocimiento de un humedal urbano (Ley 21.202): requiere informe previo favorable de la SEREMI MINVU, plazo de 3 meses y prórroga dentro de los 6 meses del Ministerio del Medio Ambiente.
+- [[ddu-471]] — Modifica la DDU 444 por el dictamen CGR E249979/2022: la postergación de permisos por humedal urbano sigue el art. 117 LGUC, con plazo de 3 meses prorrogable hasta 12, y rige desde la publicación del decreto o resolución SEREMI.
+- [[ddu-534]] — Aclara la aplicación del D.S. 28/2024 y D.S. 10/2025 en zonas declaradas afectadas por catástrofe (ley 20.582, art. 116 bis D LGUC): permisos, recepciones y declaraciones juradas. Deja sin efecto o modifica varias circulares anteriores, entre ellas DDU 232, 242, 245 y 431.
+- [[ddu-esp-37-09]] — Una postergación de permisos vigente (art. 117 LGUC) afecta las solicitudes de cambio de destino solo si estas requieren permisos del art. 116 LGUC y de los Títulos 3 y 5 OGUC (urbanización y construcción).
 
 ### Es fundamento de
 - [[form-5.2]] — Formato oficial del Certificado de Informaciones Previas que emite y firma el Director de Obras; lo llena la DOM, no el solicitante. Trae número, IPT, normas urbanísticas, líneas oficiales, utilidad pública y urbanización del predio. GENERADO, no es texto oficial.

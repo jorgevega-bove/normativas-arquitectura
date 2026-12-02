@@ -65,11 +65,11 @@ La subsanación de los errores de copia, de referencia, de cálculos numéricos 
 ## Referenciado por
 
 ### Citado por
-- [[ddu-492]] — Circular DDU 492
-- [[ddu-499]] — Circular DDU 499
-- [[ddu-526]] — Circular DDU 526
-- [[ddu-540]] — Circular DDU 540
-- [[ddu-550]] — Circular DDU 550
+- [[ddu-492]] — Instruye el contenido, antecedentes y oportunidad para solicitar el informe de procedencia de Consulta Indígena (Convenio 169 OIT, D.S. 66/2013) al elaborar o modificar IPT, antes de la consulta pública del anteproyecto. Modifica la DDU 430.
+- [[ddu-499]] — Las viviendas de interés público (art. 27 LGUC) pueden destinarse al subsidio de arriendo; sus características las fijan los reglamentos del programa, y deben quedar singularizadas en permisos y recepciones (art. 184 bis LGUC).
+- [[ddu-526]] — Informa la puesta en marcha del Portal IPT (art. 28 undecies letra b LGUC), sistema público con el estado de los instrumentos de planificación; instruye cómo municipios y gobiernos regionales deben publicar sus IPT y cómo las SEREMI enlazan esa información.
+- [[ddu-540]] — Instruye sobre los arts. 183 y 184 LGUC: define condiciones (requisitos obligatorios) e incentivos (incrementos voluntarios) en las normas urbanísticas de los IPT, sus principios, lineamientos y su vínculo con el art. 28 nonies; en el marco del D.S. 29/2024.
+- [[ddu-550]] — Aclara el art. 27 ter LGUC (ley 21.807) sobre el inicio de la elaboración o modificación de IPT: acto administrativo de inicio con acuerdo del Consejo Municipal, publicación, remisión al Consejo de Ministros para la Sustentabilidad, plazo de 3 años y término anticipado.
 - [[lguc-60]] — El plan regulador señala terrenos con riesgo (algunos no edificables ni subdivisibles) y franjas de restricción por infraestructura (aeropuertos, alta tensión, ductos) o actividades peligrosas; si se desafectan, rige la zona adyacente predominante.
 - [[lguc-184-bis]] — Las viviendas de interés público originadas en incentivos o condiciones se singularizan en permisos y recepciones; las pagadas solo con apoyo estatal solo se revenden a beneficiarios, y antes de la prohibición exigen autorización del Serviu.
 - [[oguc-1.4.1]] — Toda construcción, reconstrucción, reparación, alteración, ampliación o demolición, urbana o rural, requiere permiso de la DOM, que lo otorga si cumple IPT, LGUC y OGUC. Aprueba el uso o destino y singulariza viviendas de interés público.
@@ -82,12 +82,12 @@ La subsanación de los errores de copia, de referencia, de cálculos numéricos 
 - [[oguc-5.2.6]] — La recepción definitiva solo se pide con la obra terminada y la urbanización recibida; se acompañan el expediente completo y certificados de agua, electricidad, gas, ascensores, informe de control de calidad y otros.
 
 ### Interpretado por
-- [[ddu-129]] — Circular DDU 129
-- [[ddu-405]] — Circular DDU 405
-- [[ddu-466]] — Circular DDU 466
-- [[ddu-481]] — Circular DDU 481
-- [[ddu-530]] — Circular DDU 530
-- [[ddu-541]] — Circular DDU 541
+- [[ddu-129]] — Tras la Ley 19.778 que reemplazó el art. 43 LGUC, indica que las enmiendas de planes reguladores comunales del art. 45 se tramitan según el art. 2.1.13 OGUC, sin revisión de la SEREMI ni aprobación del Gobierno Regional.
+- [[ddu-405]] — Informa la publicación de la Ley 21.078 sobre transparencia del mercado del suelo y resume sus modificaciones a la LGUC (arts. 28 quáter a undecies, 36, 37, 43, entre otros): estándares urbanísticos mínimos, imagen objetivo, actualización de IPT cada 10 años y vigencia desde el 15.08.2018.
+- [[ddu-466]] — Informa la Ley 21.450 sobre integración social en la planificación urbana, gestión de suelo y Plan de Emergencia Habitacional, que modifica la LGUC (nuevas exigencias e incentivos en planes, planes maestros de regeneración) y las leyes orgánicas del MINVU. Modificada por DDU 480.
+- [[ddu-481]] — Informa los cambios que el D.S. 57 (2018) introdujo a la OGUC para adecuarla a las leyes 21.078 y 21.074, e instruye sobre imagen objetivo, procedimiento de aprobación y actualización de IPT, entrada en vigencia y certificado de informaciones previas.
+- [[ddu-530]] — Informa la publicación de la ley 21.807, que moderniza el sistema de planificación territorial, y resume sus principales modificaciones a la LGUC, a leyes orgánicas y sus disposiciones transitorias.
+- [[ddu-541]] — Informa herramientas de gestión urbana integrada de la ley 21.807: convenios de colaboración de los SERVIU (art. 26 bis) y habilitación normativa de terrenos (arts. 92-99 LGUC), útiles para proyectos como los Planes Urbanos Habitacionales.
 
 ### Mencionado en
 - [[lguc-titulo-2-cap-2-parrafo-4]] — Planificación urbana comunal: artículos 41 a 51, incluidos 43 bis y 43 ter.

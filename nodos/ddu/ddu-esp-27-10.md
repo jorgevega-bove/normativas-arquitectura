@@ -12,8 +12,8 @@ vigencia: vigente
 url_fuente: https://www.minvu.gob.cl/wp-content/uploads/2019/06/DDU-ESP-027-10.pdf
 paginas: 2
 transcripcion: {metodo: 'imagen, una pasada Opus + cotejo automático de cifras con OCR', fecha: '2026-11-30', revisada: false}
-resumen: ''
-palabras_clave: []
+resumen: "Complementa la DDU 208: en edificios de oficinas y locales comerciales de planta libre, las instalaciones de agua potable y desagüe cumplen el art. 5.9.1 OGUC con múltiples bajadas y conexiones que permiten ubicar baños según los futuros usuarios."
+palabras_clave: ["planta libre", "oficinas", "locales comerciales", "instalaciones domiciliarias", "agua potable", "alcantarillado", "art. 5.9.1 OGUC", "recepción de edificación"]
 relaciones:
   interpreta: [oguc-5.9.1]
   cita: [lguc-4, ddu-208]

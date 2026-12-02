@@ -23,8 +23,8 @@ relaciones:
 ## Referenciado por
 
 ### Interpretado por
-- [[ddu-esp-26-10]] — Circular DDU-Específica N° 26/2010
-- [[ddu-esp-66-07]] — Circular DDU-Específica N° 66/2007
+- [[ddu-esp-26-10]] — Complementa la DDU-Esp 66/2007: para el art. 4.3.20 OGUC la base del edificio es el nivel de acceso desde la vía pública; en edificios en pendiente o escalonados, o con acceso solo superior, se exige cumplir el art. 4.3.1 y una zona vertical de seguridad presurizada.
+- [[ddu-esp-66-07]] — Concluye que los edificios de 7 o más pisos de un conjunto de viviendas no pueden eximirse del acceso de vehículos de emergencia del art. 4.3.20 OGUC; el material mayor de Bomberos debe quedar a 3-15 m de las bocas de la red seca (art. 4.3.9 OGUC).
 
 ### Mencionado en
 - [[oguc-titulo-4-cap-3]] — Seguridad contra incendio: resistencia al fuego, clasificación de edificios, compartimentación, extintores, redes, detección y alarma (arts. 4.3.1 a 4.3.29).

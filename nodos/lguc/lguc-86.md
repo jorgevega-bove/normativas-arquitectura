@@ -27,7 +27,7 @@ Para hacer efectiva esta exención, el interesado deberá acompañar al Servicio
 ## Referenciado por
 
 ### Citado por
-- [[ddu-466]] — Circular DDU 466
+- [[ddu-466]] — Informa la Ley 21.450 sobre integración social en la planificación urbana, gestión de suelo y Plan de Emergencia Habitacional, que modifica la LGUC (nuevas exigencias e incentivos en planes, planes maestros de regeneración) y las leyes orgánicas del MINVU. Modificada por DDU 480.
 
 ### Mencionado en
 - [[lguc-titulo-2-cap-7]] — Expropiaciones: artículos 83 a 86.

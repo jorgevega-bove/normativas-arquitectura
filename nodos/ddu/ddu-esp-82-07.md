@@ -12,8 +12,8 @@ vigencia: vigente
 url_fuente: https://www.minvu.gob.cl/wp-content/uploads/2019/06/DDU-ESP-082-07.pdf
 paginas: 4
 transcripcion: {metodo: 'imagen, una pasada Opus + cotejo automático de cifras con OCR', fecha: '2026-11-30', revisada: false}
-resumen: ''
-palabras_clave: []
+resumen: "Concluye que locales comerciales livianos tipo \"mercado persa\" sobre pasillos y estacionamientos de un centro comercial son locales habitables: no se les aplica la exención de permiso del art. 5.1.2 N°2 OGUC y deben obtener permiso (art. 5.1.4) y pagar derechos."
+palabras_clave: ["art. 5.1.2 OGUC", "exención de permiso", "mercado persa", "centro comercial abierto", "local habitable", "art. 4.10.3 OGUC", "permiso de edificación", "derechos municipales"]
 relaciones:
   interpreta: [oguc-5.1.2, oguc-4.1.1, oguc-4.10.3, oguc-5.1.4]
   cita: [lguc-130, lguc-116]

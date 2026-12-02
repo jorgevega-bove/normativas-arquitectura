@@ -40,13 +40,13 @@ Sin perjuicio de lo anterior, los condominios de densificación predial que cont
 ## Referenciado por
 
 ### Citado por
-- [[ddu-373]] — Circular DDU 373
-- [[ddu-395]] — Circular DDU 395
+- [[ddu-373]] — Precisa que la superficie de patio exigida a viviendas económicas (art. 6.1.8 OGUC) no se cumple con patios habilitados sobre losas de azoteas o terrazas, aunque se cumpla la accesibilidad del art. 4.1.7 y la ruta accesible del art. 2.6.17.
+- [[ddu-395]] — Aclara que la ruta accesible del art. 4.1.7 N°1 OGUC va del espacio público a los recintos de uso público o atención de público, sin extenderse a áreas restringidas; en edificios de salud, educación, culto y cultura, hoteles y colectivos rigen las reglas específicas. Complementa la DDU 351.
 - [[oguc-6.2.9]] — Condominios de densificación predial (ley 21.442): hasta 3 viviendas nuevas más la existente, o 4 en predio vacío (hasta 12 con programa Minvu), en predios de 100 m2 o más, con normas propias de altura, adosamiento, distanciamientos y patio.
 
 ### Interpretado por
-- [[ddu-351]] — Circular DDU 351
-- [[ddu-esp-59-07]] — Circular DDU-Específica N° 59/2007
+- [[ddu-351]] — Instruye sobre el D.S. 50/2015 (Ley 20.422) que incorpora la accesibilidad universal a la OGUC: nuevas definiciones, regímenes permanente y transitorio según fecha del permiso, ruta accesible en espacio público, condominios y edificios, y diseño de puertas, rampas y servicios higiénicos.
+- [[ddu-esp-59-07]] — Las obras de paisajismo exterior en un predio privado (plazas, vías internas, miradores, luminarias, mobiliario) no requieren permiso ni recepción de la DOM, salvo que excedan el art. 5.1.2 OGUC o sean obras de urbanización del art. 3.1.1 OGUC.
 
 ### Mencionado en
 - [[oguc-titulo-2-cap-6]] — Agrupamiento de los edificios y su relación con el suelo: sistemas de agrupamiento, rasantes, distanciamientos, alturas, coeficientes, subdivisión, conjuntos armónicos y densidad (arts. 2.6.1 a 2.6.19).

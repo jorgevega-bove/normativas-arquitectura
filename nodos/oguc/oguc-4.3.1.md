@@ -42,13 +42,13 @@ Para lograr los objetivos señalados en el inciso anterior, los edificios, en lo
 ## Referenciado por
 
 ### Interpretado por
-- [[ddu-287]] — Circular DDU 287
-- [[ddu-386]] — Circular DDU 386
-- [[ddu-esp-13-10]] — Circular DDU-Específica N° 13/2010
-- [[ddu-esp-26-10]] — Circular DDU-Específica N° 26/2010
-- [[ddu-esp-40-09]] — Circular DDU-Específica N° 40/2009
-- [[ddu-esp-57-09]] — Circular DDU-Específica N° 57/2009
-- [[ddu-esp-63-09]] — Circular DDU-Específica N° 63/2009
+- [[ddu-287]] — Revisa circulares a la luz de las leyes 20.417, 20.703, 20.772 y 20.791: deja sin efecto numerosas DDU (22, 23, 84, 123, 127, 157, 164, 174, 179, 201, 202, 261, 263, 273 y varias específicas) y modifica otras (156, 207, 218, 278), con el motivo de cada caso.
+- [[ddu-386]] — Instruye que a un terminal aeroportuario, destino no previsto en las tablas del art. 4.3.4 OGUC, le rigen igualmente las normas de seguridad contra incendio (art. 4.3.1 y ss.), y que la parte de terminal de pasajeros se asimila al destino Reuniones de la Tabla 2.
+- [[ddu-esp-13-10]] — Aclara que los quiebravistas entre balcones de unidades independientes deben cumplir la resistencia al fuego del art. 4.3.3 OGUC (muros divisorios, soportantes o no soportantes, según el caso), según sean bienes comunes o parte de la unidad.
+- [[ddu-esp-26-10]] — Complementa la DDU-Esp 66/2007: para el art. 4.3.20 OGUC la base del edificio es el nivel de acceso desde la vía pública; en edificios en pendiente o escalonados, o con acceso solo superior, se exige cumplir el art. 4.3.1 y una zona vertical de seguridad presurizada.
+- [[ddu-esp-40-09]] — Un estadio nuevo debe cumplir protección contra incendio (arts. 4.3.1, 4.3.3 a 4.3.5 OGUC) aunque no figure en las tablas del 4.3.4; su techumbre tipo marquesina debe protegerse, salvo que cumpla las excepciones del 4.3.5 n° 6. Menciona la Ley 20.324.
+- [[ddu-esp-57-09]] — Complementa la DDU-Esp. 40/2009: la protección pasiva contra incendio es obligatoria (Cap. 4 OGUC) y no se reemplaza por protección activa; la protección "combinada" es la pasiva obligatoria más sistemas activos adicionales.
+- [[ddu-esp-63-09]] — Complementa las DDU-Esp. 40 y 57/2009: una techumbre tipo marquesina en un estadio existente es "rehabilitación de inmueble" (art. 1.1.2 OGUC) y puede acogerse a la excepción del art. 4.3.1 inc. 2° si mejora el edificio sin desvirtuarlo y cuenta con estudio de seguridad.
 
 ### Mencionado en
 - [[oguc-titulo-4-cap-3]] — Seguridad contra incendio: resistencia al fuego, clasificación de edificios, compartimentación, extintores, redes, detección y alarma (arts. 4.3.1 a 4.3.29).

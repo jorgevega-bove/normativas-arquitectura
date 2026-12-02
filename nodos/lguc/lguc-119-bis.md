@@ -48,12 +48,12 @@ Para introducir modificaciones o variaciones en el proyecto o en las obras respe
 ## Referenciado por
 
 ### Citado por
-- [[ddu-513]] — Circular DDU 513
+- [[ddu-513]] — Informa e instruye sobre las modificaciones de la Ley 21.718 a la LGUC (arts. 11, 12, 116, 116 bis, 143, 144, 145 bis, entre otros) y a la Ley 21.450 que rigen desde el 14.01.2025, sobre permisos, plazos y recepciones.
 - [[lguc-144-bis]] — Terminadas las obras hechas con declaración jurada de inicio, se presenta declaración jurada de término firmada por el arquitecto; su archivo, sin derechos municipales, equivale a recepción definitiva.
 
 ### Interpretado por
-- [[ddu-511]] — Circular DDU 511
-- [[ddu-542]] — Circular DDU 542
+- [[ddu-511]] — Informa la publicación de la Ley 21.718 sobre agilización de permisos de construcción y sus fechas de vigencia por grupos (14.01.2025, 30.05.2025 y sujetas a OGUC); incorpora el frente predial mínimo. Deja sin efecto la DDU 487.
+- [[ddu-542]] — Instruye sobre el D.S. 10/2025, que regula en la OGUC las técnicas habilitantes alternativas al permiso, en especial las declaraciones juradas de inicio y término de obras (arts. 1.6.2, 1.6.3, 1.6.11, 5.1.3); rige desde el 25.04.2026. Deja sin efecto la DDU 515.
 
 ### Es fundamento de
 - [[actor-arquitecto-proyectista]] — Arquitecto autor del proyecto: firma la solicitud y los planos, responde por superficies y niveles declarados, y en una sola vivienda puede informar bajo declaración jurada o actuar como revisor. GENERADO, no es texto oficial.

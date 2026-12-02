@@ -26,7 +26,7 @@ relaciones:
 ## Referenciado por
 
 ### Citado por
-- [[ddu-400]] — Circular DDU 400
+- [[ddu-400]] — Amplía y reemplaza las instrucciones sobre el art. 60 inciso segundo LGUC para declarar, reglamentar y reconocer áreas de protección de valor patrimonial (inmuebles y zonas de conservación histórica, zonas típicas, monumentos) en los PRC. Deja sin efecto la DDU 240.
 
 ### Es fundamento de
 - [[tramite-intervencion-monumento-nacional]] — Cómo obtener la autorización previa del CMN para obras en un monumento histórico (arts. 11-12 Ley 17.288) o en una zona típica (art. 30 y D.S. 223/2016): expediente técnico con carta, memoria, CIP, planimetría con demoliciones en amarillo y obra nueva en rojo, fotomontaje y especificaciones; vigencia de 3 años; luego el permiso de la DOM, que exige la autorización. Aclara que el art. 26 bis (intervenciones menores sin autorización) se refiere al patrimonio arqueológico y paleontológico. GENERADO, no es texto oficial.

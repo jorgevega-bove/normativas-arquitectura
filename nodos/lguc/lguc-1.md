@@ -23,7 +23,7 @@ relaciones:
 ## Referenciado por
 
 ### Citado por
-- [[ddu-386]] — Circular DDU 386
+- [[ddu-386]] — Instruye que a un terminal aeroportuario, destino no previsto en las tablas del art. 4.3.4 OGUC, le rigen igualmente las normas de seguridad contra incendio (art. 4.3.1 y ss.), y que la parte de terminal de pasajeros se asimila al destino Reuniones de la Tabla 2.
 
 ### Mencionado en
 - [[lguc-titulo-1-cap-1]] — Normas de competencia de la LGUC, en los artículos 1 a 7 (incluido el 2 bis).

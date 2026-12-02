@@ -100,8 +100,8 @@ Los locales escolares de nivel general básico y los hogares estudiantiles ubica
 ## Referenciado por
 
 ### Citado por
-- [[ddu-351]] — Circular DDU 351
-- [[ddu-esp-13-08]] — Circular DDU-Específica N° 13/2008
+- [[ddu-351]] — Instruye sobre el D.S. 50/2015 (Ley 20.422) que incorpora la accesibilidad universal a la OGUC: nuevas definiciones, regímenes permanente y transitorio según fecha del permiso, ruta accesible en espacio público, condominios y edificios, y diseño de puertas, rampas y servicios higiénicos.
+- [[ddu-esp-13-08]] — Aclara que la carga de ocupación (art. 4.2.4 OGUC, 1,5 m2/persona) rige en general, pero los locales escolares se rigen por la tabla del art. 4.5.6 (capacidad de alumnos), norma especial; exige el EISTU aprobado al ingresar el permiso.
 
 ### Mencionado en
 - [[oguc-titulo-4-cap-5]] — Locales escolares y hogares estudiantiles (arts. 4.5.1 a 4.5.14).

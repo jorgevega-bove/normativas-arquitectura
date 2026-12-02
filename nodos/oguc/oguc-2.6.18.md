@@ -24,7 +24,7 @@ relaciones:
 ## Referenciado por
 
 ### Interpretado por
-- [[ddu-453]] — Circular DDU 453
+- [[ddu-453]] — En conjunto armónico (arts. 2.6.4 y 2.6.18 OGUC), si el proyecto cumple más de una condición, el interesado elige en cuál funda su solicitud; el DOM solo verifica que cumpla la señalada y no puede exigir otra.
 
 ### Mencionado en
 - [[oguc-titulo-2-cap-6]] — Agrupamiento de los edificios y su relación con el suelo: sistemas de agrupamiento, rasantes, distanciamientos, alturas, coeficientes, subdivisión, conjuntos armónicos y densidad (arts. 2.6.1 a 2.6.19).

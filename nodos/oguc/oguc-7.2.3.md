@@ -216,7 +216,7 @@ Las obras de reposición de una vivienda que no se emplace en áreas afectas a u
 ## Referenciado por
 
 ### Citado por
-- [[ddu-532]] — Circular DDU 532
+- [[ddu-532]] — Reemplaza los formularios únicos nacionales del Grupo 8 (construcciones en zonas afectadas por catástrofe) y elimina el Grupo 9 (viviendas unifamiliares, D.S. 2/2011); deja sin efecto las DDU 244 y 246, con transición para solicitudes ingresadas antes del 23.02.2026.
 - [[oguc-1.6.3]] — Casos en que basta una declaración jurada de inicio de obras previo pago de derechos: obras menores listadas en 5.1.4, 5.1.6 y 7.2.3, edificaciones complementarias al área verde y piscinas privadas a 1,5 m o menos del deslinde.
 - [[oguc-1.6.5]] — Antecedentes que acompañan la declaración jurada de inicio según el caso; para piscinas a 1,5 m del deslinde: dominio, planos con medianería, especificaciones y presupuesto. Más cálculo de derechos, IMIV y, en ciertos casos, informe SEREMI y SAG.
 - [[oguc-5.1.28]] — El MINVU puede autorizar proyectos tipo, de vivienda o equipamiento vecinal no industrializados y de viviendas industrializadas, ante SEREMI o ministerio, con aprobación previa, planos y especificaciones técnicas.
@@ -226,8 +226,8 @@ Las obras de reposición de una vivienda que no se emplace en áreas afectas a u
 - [[oguc-7.4.1]] — La Seremi Minvu puede otorgar permisos y recepciones de zona de catástrofe si la DOM no responde en plazo, hace observaciones improcedentes o la obra está a más de 30 km de la DOM; pide informe a la DOM, que responde en 5 días hábiles.
 
 ### Interpretado por
-- [[ddu-534]] — Circular DDU 534
-- [[ddu-542]] — Circular DDU 542
+- [[ddu-534]] — Aclara la aplicación del D.S. 28/2024 y D.S. 10/2025 en zonas declaradas afectadas por catástrofe (ley 20.582, art. 116 bis D LGUC): permisos, recepciones y declaraciones juradas. Deja sin efecto o modifica varias circulares anteriores, entre ellas DDU 232, 242, 245 y 431.
+- [[ddu-542]] — Instruye sobre el D.S. 10/2025, que regula en la OGUC las técnicas habilitantes alternativas al permiso, en especial las declaraciones juradas de inicio y término de obras (arts. 1.6.2, 1.6.3, 1.6.11, 5.1.3); rige desde el 25.04.2026. Deja sin efecto la DDU 515.
 - [[ddu-553]] — Sobre condominios de densificación predial de hasta 4 viviendas (art. 6.2.9 OGUC) en zonas de catástrofe: se ejecutan con declaración jurada de inicio de obras, no permiso de edificación. Modifica DDU 534.
 
 ### Es fundamento de

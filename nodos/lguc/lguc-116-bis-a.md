@@ -36,15 +36,15 @@ En el desempeño de sus funciones, el revisor del proyecto de cálculo estructur
 ## Referenciado por
 
 ### Citado por
-- [[ddu-480]] — Circular DDU 480
+- [[ddu-480]] — Informa de modo general las modificaciones de la Ley 21.558 a la ley de Gestión de Suelo para la Integración Social (Ley 21.450): amplía la habilitación normativa de terrenos a viviendas de interés público (art. 27 LGUC). Modifica las DDU 466, 469, 472 y 473.
 - [[oguc-1.2.5]] — Los revisores independientes responden subsidiariamente con el proyectista si su informe favorable acompaña la solicitud. No pueden actuar donde tengan otro rol (salvo vivienda única) y en recepciones informan la conformidad con el proyecto.
 - [[oguc-1.4.7]] — Cuando la DOM omite verificar antecedentes (art. 116 bis A LGUC), la responsabilidad recae en el revisor independiente o arquitecto. Define "sin más trámite" (15 días) y ajuste al anteproyecto (constructibilidad hasta +20%).
 - [[oguc-5.2.5]] — Recepción definitiva total o parcial: la pide el propietario; con revisor independiente la DOM revisa solo lo urbanístico (obligatorio en edificios de uso público); deben acompañarse los certificados del art. 5.2.6.
 
 ### Interpretado por
-- [[ddu-273]] — Circular DDU 273
-- [[ddu-511]] — Circular DDU 511
-- [[ddu-513]] — Circular DDU 513
+- [[ddu-273]] — Instruye sobre las modificaciones de la Ley 20.703 a la LGUC: responsabilidades del arquitecto, calculista, constructor, revisor independiente e ITO (arts. 18, 143, 144), y registros de ITO y revisores de cálculo estructural. Deja sin efecto las DDU 206 y 264.
+- [[ddu-511]] — Informa la publicación de la Ley 21.718 sobre agilización de permisos de construcción y sus fechas de vigencia por grupos (14.01.2025, 30.05.2025 y sujetas a OGUC); incorpora el frente predial mínimo. Deja sin efecto la DDU 487.
+- [[ddu-513]] — Informa e instruye sobre las modificaciones de la Ley 21.718 a la LGUC (arts. 11, 12, 116, 116 bis, 143, 144, 145 bis, entre otros) y a la Ley 21.450 que rigen desde el 14.01.2025, sobre permisos, plazos y recepciones.
 
 ### Es fundamento de
 - [[actor-revisor-independiente]] — Profesional inscrito en el registro MINVU que revisa e informa a la DOM que el proyecto y la obra cumplen la normativa; obligatorio en edificios de uso público, voluntario en lo demás. Reduce plazos y derechos. GENERADO, no es texto oficial.

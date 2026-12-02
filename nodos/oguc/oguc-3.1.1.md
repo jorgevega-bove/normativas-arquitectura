@@ -32,11 +32,11 @@ La ejecución de obras de urbanización a que se refiere el numeral 2 del artíc
 ## Referenciado por
 
 ### Citado por
-- [[ddu-124]] — Circular DDU 124
+- [[ddu-124]] — Instruye sobre la fusión de terrenos del art. 63 LGUC y art. 3.1.3 OGUC: los predios fusionados deben quedar bajo un solo dominio y un solo propietario, pudiendo actuar mediante mandato, antes de solicitar cualquier permiso municipal.
 
 ### Interpretado por
-- [[ddu-547]] — Circular DDU 547
-- [[ddu-esp-59-07]] — Circular DDU-Específica N° 59/2007
+- [[ddu-547]] — Instruye sobre el D.S. 5/2025, que modifica la OGUC en urbanizaciones voluntarias, y sistematiza el régimen de urbanización (arts. 2.2.4 y ss., LGUC arts. 65, 70, 134-136). Deja sin efecto las DDU 224, 294, 371, 476 y otras, y modifica varias.
+- [[ddu-esp-59-07]] — Las obras de paisajismo exterior en un predio privado (plazas, vías internas, miradores, luminarias, mobiliario) no requieren permiso ni recepción de la DOM, salvo que excedan el art. 5.1.2 OGUC o sean obras de urbanización del art. 3.1.1 OGUC.
 
 ### Es fundamento de
 - [[tramite-copropiedad-inmobiliaria]] — Cómo obtener de la DOM el certificado que acoge un edificio o conjunto al régimen de copropiedad (condominio tipo A de unidades en terreno común, o tipo B de sitios urbanizados): primer reglamento por escritura pública inscrito en el Conservador, planos de copropiedad, cumplimiento de exigencias urbanas de la Ley 21.442; plazo de 30 días corridos; archivo de planos y certificado en el Conservador. GENERADO, no es texto oficial.

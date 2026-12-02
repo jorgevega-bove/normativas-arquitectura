@@ -73,7 +73,7 @@ Estas exigencias serán registradas en el informe de las medidas de gestión y d
 - [[oguc-anexo-ds-89-1998]] — Transitorio del D.S. 89/1998: las modificaciones rigen 180 días tras su publicación, salvo el nuevo art. 5.8.3 que rige de inmediato.
 
 ### Interpretado por
-- [[ddu-181]] — Circular DDU 181
+- [[ddu-181]] — Señala las disposiciones aplicables a socalzados, entibaciones y tensores subterráneos: autorización de la DOM para obras preliminares (art. 5.1.3 OGUC) y obligaciones del constructor (arts. 5.8.3 y 5.8.11), con reclamos conforme al art. 5.1.22.
 
 ### Mencionado en
 - [[oguc-titulo-5-cap-8]] — Capítulo sobre faenas constructivas: cierros provisionales, andamios, excavaciones para subterráneos y demoliciones (arts. 5.8.1 a 5.8.12).

@@ -26,10 +26,10 @@ relaciones:
 ## Referenciado por
 
 ### Citado por
-- [[ddu-512]] — Circular DDU 512
+- [[ddu-512]] — El 5% de ocupación en áreas verdes y parques (art. 2.1.30 OGUC) se calcula sobre la superficie de cada parque, no del total del IPT; incluye edificaciones en primer piso, vías internas y estacionamientos sobre el terreno, no los subterráneos.
 
 ### Interpretado por
-- [[ddu-esp-20-07]] — Circular DDU-Específica N° 20/2007
+- [[ddu-esp-20-07]] — Explica la definición de piso subterráneo (art. 1.1.2 OGUC): es el nivel cuyos paramentos están bajo el terreno circundante en contacto con él, o el que emerge menos del 50% de la superficie de sus paramentos exteriores, aunque haya fachadas descubiertas.
 
 ### Mencionado en
 - [[tema-altura-edificacion]] — Entrada para la altura máxima: cómo se expresa y mide (metros, 3,50 m por piso), mansardas, elementos sobre la azotea, aumentos por conjunto armónico, límites por material y altura sin plan regulador. GENERADO.

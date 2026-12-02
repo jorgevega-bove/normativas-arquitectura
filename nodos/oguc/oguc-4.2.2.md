@@ -24,11 +24,11 @@ relaciones:
 ## Referenciado por
 
 ### Citado por
-- [[ddu-474]] — Circular DDU 474
-- [[ddu-esp-84-07]] — Circular DDU-Específica N° 84/2007
+- [[ddu-474]] — Informa el DS 13/2021, que modifica la OGUC sobre obras exceptuadas de permiso (arts. 1.1.2, 1.3.2, 1.4.1, 2.1.24 y 5.1.2): nuevas definiciones (alteración, obra menor, reparación) y exigencias de autorización previa aun en obras exentas.
+- [[ddu-esp-84-07]] — Precisa la normativa del cambio de destino de viviendas (art. 145 LGUC, arts. 5.1.4 N°3, 4.2.2 y 2.1.26 OGUC): se aplican las normas del PRC, el equipamiento no puede acceder por pasaje y, si la actividad pasa del 50% de la superficie, se requiere cambio de destino.
 
 ### Interpretado por
-- [[ddu-esp-65-07]] — Circular DDU-Específica N° 65/2007
+- [[ddu-esp-65-07]] — Señala que el cambio de destino de unidades en copropiedad inmobiliaria exige autorización de la asamblea y permiso de la DOM, y cumplir las normas de seguridad (arts. 5.1.4 N°3 y 4.2.2 OGUC); solo se exceptúan edificaciones con carga de ocupación menor a 30 personas.
 
 ### Mencionado en
 - [[oguc-titulo-4-cap-2]] — Condiciones generales de seguridad: carga de ocupación, alturas mínimas, barandas, vías de evacuación, escaleras, pasillos, rampas, puertas de escape y señalización (arts. 4.2.1 a 4.2.29).

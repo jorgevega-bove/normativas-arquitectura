@@ -12,8 +12,8 @@ vigencia: vigente
 url_fuente: https://www.minvu.gob.cl/wp-content/uploads/2019/06/DDU-ESPECIFICA-52-CIR.817.pdf
 paginas: 2
 transcripcion: {metodo: 'imagen, una pasada Opus + cotejo automático de cifras con OCR', fecha: '2026-11-30', revisada: false}
-resumen: ''
-palabras_clave: []
+resumen: "Un autódromo se asimila al uso equipamiento clase deporte (art. 2.1.33 OGUC), por ser recinto destinado al deporte o actividad física."
+palabras_clave: ["autódromo", "art. 2.1.33 OGUC", "equipamiento deporte", "uso de suelo", "pista de carreras", "automovilismo", "clasificación de uso"]
 relaciones:
   interpreta: [oguc-2.1.33]
   cita: [lguc-4]

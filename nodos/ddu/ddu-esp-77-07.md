@@ -12,8 +12,8 @@ vigencia: vigente
 url_fuente: https://www.minvu.gob.cl/wp-content/uploads/2019/06/DDU-ESP-077-07.pdf
 paginas: 2
 transcripcion: {metodo: 'imagen, una pasada Opus + cotejo automático de cifras con OCR', fecha: '2026-11-30', revisada: false}
-resumen: ''
-palabras_clave: []
+resumen: "Establece que los instrumentos de planificación territorial en trámite deben adecuarse en cualquier etapa a los cambios de la LGUC y la OGUC, sin necesidad de reiniciar el proceso, nuevas exposiciones u otras tramitaciones adicionales."
+palabras_clave: ["instrumentos de planificación territorial", "adecuación normativa", "plan regulador en tramitación", "cambios a la OGUC", "plan regulador comunal", "plan regulador intercomunal", "SEREMI MINVU"]
 relaciones:
   cita: [lguc-4]
   cita_externa: ['Ord. N° 731 de 06.08.2007, SEREMI MINVU Región del Libertador B. O''Higgins (antecedente)']
@@ -90,5 +90,5 @@ Jefe División de Desarrollo Urbano
 ## Referenciado por
 
 ### Citado por
-- [[ddu-esp-39-09]] — Circular DDU-Específica N° 39/2009
+- [[ddu-esp-39-09]] — Aplicación del art. 2.1.22 OGUC (DS 10/2009): los planes en estudio o tramitación deben expresar la densidad como bruta (hab/ha); los planes ya aprobados con densidad neta la siguen aplicando como neta hasta su modificación.
 <!-- generado:fin -->

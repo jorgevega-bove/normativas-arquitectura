@@ -12,8 +12,8 @@ vigencia: vigente
 url_fuente: https://www.minvu.gob.cl/wp-content/uploads/2019/06/DDU-ESPECIFICA-45-CIR.698.pdf
 paginas: 2
 transcripcion: {metodo: 'imagen, una pasada Opus + cotejo automático de cifras con OCR', fecha: '2026-11-30', revisada: false}
-resumen: ''
-palabras_clave: []
+resumen: "Aplicando el art. 4.1.5 OGUC, un local ruidoso (como una discoteca) no puede autorizarse ni construirse a menos de 100 m de edificios del grupo 1 (escuelas, hospitales, bibliotecas), aunque el plan regulador permita el uso y cumpla el aislamiento acústico."
+palabras_clave: ["local ruidoso", "discoteca", "art. 4.1.5 OGUC", "condición acústica", "distancia 100 m", "escuelas", "hospitales", "aislamiento acústico", "ruido"]
 relaciones:
   interpreta: [oguc-4.1.5]
   cita: [lguc-4]

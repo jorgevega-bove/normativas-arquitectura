@@ -29,11 +29,11 @@ Los locales no habitables sin ventanas o con ventanas fijas deberán ventilarse 
 ## Referenciado por
 
 ### Citado por
-- [[ddu-503]] — Circular DDU 503
+- [[ddu-503]] — En alteraciones y ampliaciones de edificios colectivos de vivienda económica social, la altura mínima de piso a cielo (art. 4.1.1 OGUC) puede exceptuarse: la DOM puede autorizarlo en alteraciones y el art. 6.1.11 OGUC lo exceptúa en ampliaciones.
 - [[oguc-6.4.1]] — Las condiciones arquitectónicas de la vivienda económica quedan a iniciativa del arquitecto, respetando habitabilidad (4.1.1 a 4.1.3). Fija programa mínimo de recintos y permite 16 m2 exteriores adicionales en regiones del sur y austral.
 
 ### Interpretado por
-- [[ddu-378]] — Circular DDU 378
+- [[ddu-378]] — Aclara que los locales habitables dentro de un edificio mayor tipo galpón siempre deben tener ventana (art. 4.1.2 OGUC); solo los locales de centros comerciales cerrados pueden prescindir de ella. El art. 4.1.4 sobre ventilación industrial o comercial no sustituye esa exigencia.
 
 ### Mencionado en
 - [[oguc-titulo-4-cap-1]] — Condiciones de habitabilidad: requisitos de diseño, accesibilidad, iluminación, ventilación y dimensiones de las edificaciones (arts. 4.1.1 a 4.1.17).

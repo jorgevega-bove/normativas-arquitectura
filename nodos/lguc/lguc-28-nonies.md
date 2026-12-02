@@ -36,10 +36,10 @@ Serán aplicables las mismas reglas para las propuestas de modificación de inst
 - [[oguc-2.1.4-ter]] — Los particulares pueden proponer por escrito a municipios o Seremi nuevos IPT o modificaciones, con contenido mínimo (identificación, instrumento, descripción y fundamentos); la autoridad responde fundadamente y la menciona en la memoria.
 
 ### Interpretado por
-- [[ddu-405]] — Circular DDU 405
-- [[ddu-481]] — Circular DDU 481
-- [[ddu-530]] — Circular DDU 530
-- [[ddu-540]] — Circular DDU 540
+- [[ddu-405]] — Informa la publicación de la Ley 21.078 sobre transparencia del mercado del suelo y resume sus modificaciones a la LGUC (arts. 28 quáter a undecies, 36, 37, 43, entre otros): estándares urbanísticos mínimos, imagen objetivo, actualización de IPT cada 10 años y vigencia desde el 15.08.2018.
+- [[ddu-481]] — Informa los cambios que el D.S. 57 (2018) introdujo a la OGUC para adecuarla a las leyes 21.078 y 21.074, e instruye sobre imagen objetivo, procedimiento de aprobación y actualización de IPT, entrada en vigencia y certificado de informaciones previas.
+- [[ddu-530]] — Informa la publicación de la ley 21.807, que moderniza el sistema de planificación territorial, y resume sus principales modificaciones a la LGUC, a leyes orgánicas y sus disposiciones transitorias.
+- [[ddu-540]] — Instruye sobre los arts. 183 y 184 LGUC: define condiciones (requisitos obligatorios) e incentivos (incrementos voluntarios) en las normas urbanísticas de los IPT, sus principios, lineamientos y su vínculo con el art. 28 nonies; en el marco del D.S. 29/2024.
 
 ### Mencionado en
 - [[lguc-titulo-2-cap-2-parrafo-preliminar]] — Ámbitos de competencia y medidas de transparencia en la planificación urbana: artículos 28 a 28 undecies.

@@ -37,14 +37,14 @@ Para que el Plan Maestro de Regeneración produzca cualquiera de los efectos se�
 ## Referenciado por
 
 ### Citado por
-- [[ddu-481]] — Circular DDU 481
-- [[ddu-550]] — Circular DDU 550
+- [[ddu-481]] — Informa los cambios que el D.S. 57 (2018) introdujo a la OGUC para adecuarla a las leyes 21.078 y 21.074, e instruye sobre imagen objetivo, procedimiento de aprobación y actualización de IPT, entrada en vigencia y certificado de informaciones previas.
+- [[ddu-550]] — Aclara el art. 27 ter LGUC (ley 21.807) sobre el inicio de la elaboración o modificación de IPT: acto administrativo de inicio con acuerdo del Consejo Municipal, publicación, remisión al Consejo de Ministros para la Sustentabilidad, plazo de 3 años y término anticipado.
 
 ### Interpretado por
-- [[ddu-466]] — Circular DDU 466
-- [[ddu-530]] — Circular DDU 530
-- [[ddu-541]] — Circular DDU 541
-- [[ddu-esp-17-08]] — Circular DDU-Específica N° 17/2008
+- [[ddu-466]] — Informa la Ley 21.450 sobre integración social en la planificación urbana, gestión de suelo y Plan de Emergencia Habitacional, que modifica la LGUC (nuevas exigencias e incentivos en planes, planes maestros de regeneración) y las leyes orgánicas del MINVU. Modificada por DDU 480.
+- [[ddu-530]] — Informa la publicación de la ley 21.807, que moderniza el sistema de planificación territorial, y resume sus principales modificaciones a la LGUC, a leyes orgánicas y sus disposiciones transitorias.
+- [[ddu-541]] — Informa herramientas de gestión urbana integrada de la ley 21.807: convenios de colaboración de los SERVIU (art. 26 bis) y habilitación normativa de terrenos (arts. 92-99 LGUC), útiles para proyectos como los Planes Urbanos Habitacionales.
+- [[ddu-esp-17-08]] — Informa que el art. 88 LGUC (descuento del mayor valor de la parte no expropiada en la indemnización) quedó derogado desde el D.L. 2.186 de 1978, Ley Orgánica de Procedimiento de Expropiaciones, según la División Jurídica y el dictamen CGR 020802/1979.
 
 ### Mencionado en
 - [[lguc-titulo-2-cap-8]] — Regeneración de barrios o conjuntos habitacionales de vivienda de interés público altamente segregados o deteriorados: artículos 87 a 91.

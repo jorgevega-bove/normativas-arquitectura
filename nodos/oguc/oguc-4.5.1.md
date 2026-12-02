@@ -28,11 +28,11 @@ Sin perjuicio de lo anterior, los establecimientos educacionales que optaren a l
 ## Referenciado por
 
 ### Citado por
-- [[ddu-esp-13-08]] — Circular DDU-Específica N° 13/2008
+- [[ddu-esp-13-08]] — Aclara que la carga de ocupación (art. 4.2.4 OGUC, 1,5 m2/persona) rige en general, pero los locales escolares se rigen por la tabla del art. 4.5.6 (capacidad de alumnos), norma especial; exige el EISTU aprobado al ingresar el permiso.
 - [[oguc-4.1.7]] — Edificios de uso público, de servicio a la comunidad y colectivos deben ser accesibles: ruta accesible (mín. 1,10 x 2,10 m), rampas (8% hasta 9 m), puertas de 0,90 m, mesones, baño preferencial, ascensores y baño en salas de más de 50 personas.
 
 ### Interpretado por
-- [[ddu-395]] — Circular DDU 395
+- [[ddu-395]] — Aclara que la ruta accesible del art. 4.1.7 N°1 OGUC va del espacio público a los recintos de uso público o atención de público, sin extenderse a áreas restringidas; en edificios de salud, educación, culto y cultura, hoteles y colectivos rigen las reglas específicas. Complementa la DDU 351.
 
 ### Mencionado en
 - [[oguc-titulo-4-cap-5]] — Locales escolares y hogares estudiantiles (arts. 4.5.1 a 4.5.14).

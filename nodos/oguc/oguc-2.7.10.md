@@ -62,9 +62,9 @@ La propaganda y publicidad electoral se regirá por la Ley Nº 18.700, Orgánica
 ## Referenciado por
 
 ### Interpretado por
-- [[ddu-171]] — Circular DDU 171
-- [[ddu-205]] — Circular DDU 205
-- [[ddu-esp-28-07]] — Circular DDU-Específica N° 28/2007
+- [[ddu-171]] — Precisa el art. 2.7.10 OGUC (D.S. 193) sobre instalación de publicidad: en el espacio público no se permiten soportes de carteles salvo que el plan regulador lo autorice, y en propiedad privada rigen las normas urbanísticas y los instrumentos de planificación.
+- [[ddu-205]] — Orienta a incorporar la seguridad ciudadana en los planes reguladores comunales: diagnóstico de delitos y factores físicos de inseguridad, y normas sobre cierros (altura y transparencia mayor al 60%, arts. 2.1.10, 2.5.1 y 4.13.7 OGUC), usos de suelo y otras normas urbanísticas.
+- [[ddu-esp-28-07]] — Reitera (DDU 171) que el art. 2.7.10 OGUC prohíbe soportes de carteles publicitarios en la vía pública, pero que la publicidad sin soportes (voladizos, puentes, postes) puede instalarse allí salvo que el IPT lo prohíba.
 
 ### Mencionado en
 - [[oguc-titulo-2-cap-7]] — Salientes y decoraciones de la edificación sobre la línea de edificación y espacios públicos (arts. 2.7.1 a 2.7.11).

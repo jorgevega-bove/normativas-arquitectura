@@ -12,8 +12,8 @@ vigencia: vigente
 url_fuente: https://www.minvu.gob.cl/wp-content/uploads/2019/06/DDU-ESPECIFICA-47-CIR.702.pdf
 paginas: 3
 transcripcion: {metodo: 'imagen, una pasada Opus + cotejo automático de cifras con OCR', fecha: '2026-11-30', revisada: false}
-resumen: ''
-palabras_clave: []
+resumen: "Para conjuntos de viviendas económicas de hasta 4 pisos (art. 6.1.8 OGUC), la dotación de estacionamientos la fija el plan regulador y sus características el art. 2.4.2; el patio exigido (24 m2 por vivienda) debe ser de uso de los ocupantes y sin construcciones."
+palabras_clave: ["viviendas económicas", "art. 6.1.8 OGUC", "dotación de estacionamientos", "patio 24 m2", "área verde común", "art. 2.4.2 OGUC", "art. 2.4.1 OGUC", "conjuntos habitacionales"]
 relaciones:
   interpreta: [oguc-6.1.8, oguc-2.4.1, oguc-2.4.2, def-oguc-patio]
   cita: [lguc-4, oguc-1.1.2]
@@ -104,7 +104,7 @@ Subrogante
 ## Referenciado por
 
 ### Citado por
-- [[ddu-esp-20-10]] — Circular DDU-Específica N° 20/2010
+- [[ddu-esp-20-10]] — Admite loteos DFL 2 de viviendas colectivas en altura si cumplen los arts. 6.2.5 y 6.1.8 OGUC (máx. 4 pisos y 14 m, patio 24 m2), pero no que el loteo mismo se acoja a la Ley 19.537; sí las construcciones en los lotes resultantes.
 
 ### Mencionado en
 - [[tema-estacionamientos]] — Entrada para estacionamientos: dotación del plan regulador, rebajas, otro predio, medidas 2,5 x 5 m, cuota para discapacidad, bicicletas, accesos y rampas, edificios de estacionamiento. GENERADO.

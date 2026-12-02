@@ -24,7 +24,7 @@ relaciones:
 ## Referenciado por
 
 ### Citado por
-- [[ddu-332]] — Circular DDU 332
+- [[ddu-332]] — Indica que una infraestructura energética que no forma parte de una red (p. ej. central hidroeléctrica) no puede localizarse sobre el álveo o cauce según el IPT, porque las aguas no son uso de suelo; los permisos los dan las autoridades sectoriales (arts. 2.1.29 y 2.1.30 OGUC).
 
 ### Mencionado en
 - [[lguc-titulo-2-cap-4]] — Uso del suelo urbano: artículos 57 a 64 (incluidos 59 bis y 60 bis).

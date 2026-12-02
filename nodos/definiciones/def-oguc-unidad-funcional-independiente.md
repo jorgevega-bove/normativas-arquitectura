@@ -26,9 +26,9 @@ relaciones:
 ## Referenciado por
 
 ### Interpretado por
-- [[ddu-345]] — Circular DDU 345
-- [[ddu-358]] — Circular DDU 358
-- [[ddu-esp-13-10]] — Circular DDU-Específica N° 13/2010
+- [[ddu-345]] — Establece que las minibodegas en arriendo que no sean establecimientos industriales o de bodegaje calificados (art. 4.14.2) son unidades funcionales independientes, por lo que sus muros divisorios cumplen el art. 4.3.3 OGUC; en viviendas, bodegas según art. 4.3.5 n° 16.
+- [[ddu-358]] — Complementa la DDU 117 indicando que es factible conectar verticalmente dos o más unidades funcionales independientes de distintos pisos para formar una unidad mayor, mediante permiso de obra menor o alteración, según el art. 1.1.2 OGUC y la Ley 19.537.
+- [[ddu-esp-13-10]] — Aclara que los quiebravistas entre balcones de unidades independientes deben cumplir la resistencia al fuego del art. 4.3.3 OGUC (muros divisorios, soportantes o no soportantes, según el caso), según sean bienes comunes o parte de la unidad.
 
 ### Mencionado en
 - [[tema-copropiedad]] — Entrada para acoger un edificio o conjunto a copropiedad (Ley 21.442, D.S. 7/2025): certificado DOM, planos, exigencias urbanas, estacionamientos, cambio de destino y densificación predial. GENERADO.

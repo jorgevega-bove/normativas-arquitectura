@@ -23,12 +23,12 @@ relaciones:
 ## Referenciado por
 
 ### Citado por
-- [[ddu-435]] — Circular DDU 435
-- [[ddu-511]] — Circular DDU 511
+- [[ddu-435]] — Aclara que los informes y autorizaciones del art. 55 LGUC (área rural) no pueden exigir enfrentar un BNUP ni una vía de cierta categoría, y que el art. 2.2.4. bis OGUC (Ley 20.958) no era exigible hasta el plazo del DS 14; modificada por DDU 447 y DDU 547.
+- [[ddu-511]] — Informa la publicación de la Ley 21.718 sobre agilización de permisos de construcción y sus fechas de vigencia por grupos (14.01.2025, 30.05.2025 y sujetas a OGUC); incorpora el frente predial mínimo. Deja sin efecto la DDU 487.
 - [[oguc-3.1.8]] — La DOM otorga el permiso de loteo, urbanización o división si cumple normas y antecedentes; resuelve en 30 días (15 con revisor independiente). Con observaciones, acta única y 60 días para subsanar, o rechazo. Derechos rebajados 30% con revisor.
 
 ### Interpretado por
-- [[ddu-547]] — Circular DDU 547
+- [[ddu-547]] — Instruye sobre el D.S. 5/2025, que modifica la OGUC en urbanizaciones voluntarias, y sistematiza el régimen de urbanización (arts. 2.2.4 y ss., LGUC arts. 65, 70, 134-136). Deja sin efecto las DDU 224, 294, 371, 476 y otras, y modifica varias.
 
 ### Es fundamento de
 - [[tramite-loteo]] — Cómo aprobar ante la DOM la división de un terreno con apertura de calles: anteproyecto opcional (art. 3.1.4), permiso de loteo y urbanización (art. 3.1.5), cesiones obligatorias del art. 70 LGUC y 2.2.5 OGUC más cesiones voluntarias con autorización municipal (D.S. 5/2025), verificación de la DOM con acta de observaciones y 60 días para subsanar, derechos del 2 % del avalúo fiscal, prohibición de vender lotes antes de recibir o garantizar la urbanización; variantes con construcción simultánea y loteo D.F.L. 2. GENERADO, no es texto oficial.

@@ -34,13 +34,13 @@ Con todo, para la promoción de la integración e inclusión urbana, los destino
 ## Referenciado por
 
 ### Citado por
-- [[ddu-469]] — Circular DDU 469
-- [[ddu-492]] — Circular DDU 492
-- [[ddu-esp-69-07]] — Circular DDU-Específica N° 69/2007
+- [[ddu-469]] — Instruye sobre la habilitación normativa de terrenos (art. 4 de la Ley 21.450): terrenos aplicables, procedimiento para fijar normas urbanísticas especiales (resolución de inicio, aprobación del Concejo), evaluación ambiental y efectos. Modificada por DDU 480.
+- [[ddu-492]] — Instruye el contenido, antecedentes y oportunidad para solicitar el informe de procedencia de Consulta Indígena (Convenio 169 OIT, D.S. 66/2013) al elaborar o modificar IPT, antes de la consulta pública del anteproyecto. Modifica la DDU 430.
+- [[ddu-esp-69-07]] — Aclara que el Plan Regulador Comunal puede fijar normas distintas a las supletorias de un plan de nivel superior (art. 2.1.3 inc. 2° OGUC); si el PRC remite expresamente al PRMS, ese estándar sigue aplicándose y la norma supletoria no queda sin efecto.
 
 ### Interpretado por
-- [[ddu-466]] — Circular DDU 466
-- [[ddu-530]] — Circular DDU 530
+- [[ddu-466]] — Informa la Ley 21.450 sobre integración social en la planificación urbana, gestión de suelo y Plan de Emergencia Habitacional, que modifica la LGUC (nuevas exigencias e incentivos en planes, planes maestros de regeneración) y las leyes orgánicas del MINVU. Modificada por DDU 480.
+- [[ddu-530]] — Informa la publicación de la ley 21.807, que moderniza el sistema de planificación territorial, y resume sus principales modificaciones a la LGUC, a leyes orgánicas y sus disposiciones transitorias.
 
 ### Mencionado en
 - [[lguc-titulo-2-cap-2-parrafo-4]] — Planificación urbana comunal: artículos 41 a 51, incluidos 43 bis y 43 ter.

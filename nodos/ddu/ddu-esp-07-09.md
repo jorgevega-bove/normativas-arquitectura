@@ -12,8 +12,8 @@ vigencia: vigente
 url_fuente: https://www.minvu.gob.cl/wp-content/uploads/2019/06/DDU-ESP-007-09.pdf
 paginas: 2
 transcripcion: {metodo: 'imagen, una pasada Opus + cotejo automático de cifras con OCR', fecha: '2026-11-30', revisada: false}
-resumen: ''
-palabras_clave: []
+resumen: "Aclara que la \"condición de uso\" de conjunto armónico (art. 2.6.4 OGUC) solo aplica a proyectos de equipamiento, no a uso mixto; un equipamiento que incluye hotel con bares o restaurantes puede acogerse si cumple los demás requisitos."
+palabras_clave: ["conjunto armónico", "condición de uso", "art. 2.6.4 OGUC", "equipamiento", "hotel", "uso de suelo mixto", "art. 2.1.33 OGUC", "superficie 2.500 m2"]
 relaciones:
   interpreta: [oguc-2.6.4]
   cita: [lguc-4, lguc-107, oguc-2.1.36, oguc-2.1.33]

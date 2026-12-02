@@ -26,13 +26,13 @@ La resolución aprobatoria de las modificaciones al proyecto se podrá emitir en
 ## Referenciado por
 
 ### Citado por
-- [[ddu-534]] — Circular DDU 534
+- [[ddu-534]] — Aclara la aplicación del D.S. 28/2024 y D.S. 10/2025 en zonas declaradas afectadas por catástrofe (ley 20.582, art. 116 bis D LGUC): permisos, recepciones y declaraciones juradas. Deja sin efecto o modifica varias circulares anteriores, entre ellas DDU 232, 242, 245 y 431.
 - [[oguc-5.2.2]] — Las obras deben ejecutarse según los planos y antecedentes aprobados; las modificaciones se tramitan por el art. 5.1.17, o las menores por el art. 5.2.8.
 - [[oguc-7.2.5]] — Modificación de permisos de reconstrucción antes de la recepción: remite a los arts. 5.1.17, 3.1.9 y 1.6.8; solo dentro del plazo de 2 años, y vencido éste, hasta 5% más de superficie y 20% de lotes con las mismas normas.
 
 ### Interpretado por
-- [[ddu-319]] — Circular DDU 319
-- [[ddu-esp-35-09]] — Circular DDU-Específica N° 35/2009
+- [[ddu-319]] — Aclara el art. 5.2.8 OGUC: las variaciones menores (detalles constructivos, instalaciones o terminaciones) pueden aprobarse por resolución del DOM junto con la recepción definitiva, sin reducirla a escritura pública en viviendas económicas (DFL 2/59).
+- [[ddu-esp-35-09]] — Cuando una obra aprobada como "obra gruesa habitable" tiene variaciones menores (detalles, instalaciones, terminaciones), estas deben tramitarse con la recepción definitiva según arts. 5.1.17, 5.2.2 y 5.2.8 OGUC, incorporando los documentos actualizados.
 
 ### Es fundamento de
 - [[doc-certificado-recepcion-definitiva]] — Certificado que emite la DOM al recibir una obra (total o parcial); habilita su uso, consigna mitigaciones y condiciones garantizadas y viviendas de interés público, y paga 1 cuota de ahorro CORVI. GENERADO, no es texto oficial.

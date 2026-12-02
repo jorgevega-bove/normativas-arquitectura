@@ -50,8 +50,8 @@ e) Recepciones definitivas totales o parciales de cualquiera de las actuaciones 
 - [[oguc-anexo-ds-57-2023]] — Transitorio D.S. 57/2023: las nuevas exigencias no rigen para planes iniciados antes de su publicación; regula el envío mensual de información de las DOM, y la actualización a 10 años de planes (2 años; 5 si es modificación integral).
 
 ### Interpretado por
-- [[ddu-481]] — Circular DDU 481
-- [[ddu-507]] — Circular DDU 507
+- [[ddu-481]] — Informa los cambios que el D.S. 57 (2018) introdujo a la OGUC para adecuarla a las leyes 21.078 y 21.074, e instruye sobre imagen objetivo, procedimiento de aprobación y actualización de IPT, entrada en vigencia y certificado de informaciones previas.
+- [[ddu-507]] — Instruye la aplicación del art. 1.4.22 OGUC (D.S. 57) y 28 undecies LGUC: las municipalidades deben cargar al Portal de Seguimiento de Trámites del MINVU la información de permisos, según calendario por etapas; la omisión es infracción.
 
 ### Mencionado en
 - [[oguc-titulo-1-cap-4]] — Disposiciones comunes a los permisos de urbanización y edificación (arts. 1.4.1 a 1.4.22): solicitudes, antecedentes, certificados, plazos, vigencia y sistema de información.

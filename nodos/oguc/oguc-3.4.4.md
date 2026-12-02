@@ -24,7 +24,7 @@ relaciones:
 ## Referenciado por
 
 ### Citado por
-- [[ddu-esp-22-07]] — Circular DDU-Específica N° 22/2007
+- [[ddu-esp-22-07]] — Establece que no se puede subdividir un lote resultante de una división afecta a utilidad pública (art. 2.2.4 N°3 OGUC) mientras no se urbanice, ceda y recepcione la original; cabe urbanización garantizada (art. 129 LGUC, arts. 3.4.3 y 3.4.4). Modificada por DDU 547 y 549.
 
 ### Es fundamento de
 - [[tramite-recepcion-obras-urbanizacion]] — Cómo pedir a la DOM la recepción total o parcial de las obras de urbanización de un loteo, división afecta, predio afecto en copropiedad o urbanización voluntaria: certificados de ejecución de pavimentación (SERVIU), sanitarios, eléctricos, gas, ornato y otros; plano definitivo; efectos: calles y áreas verdes pasan a bien nacional de uso público y al plan regulador, terrenos de equipamiento al municipio, y la DOM autoriza transferir los lotes. GENERADO, no es texto oficial.

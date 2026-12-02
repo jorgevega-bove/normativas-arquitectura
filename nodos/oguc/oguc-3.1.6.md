@@ -55,13 +55,13 @@ e) Ubicación del terreno o del espacio público, a escala no inferior 1:5.000, 
 ## Referenciado por
 
 ### Citado por
-- [[ddu-esp-11-09]] — Circular DDU-Específica N° 11/2009
+- [[ddu-esp-11-09]] — Indica que para conjunto armónico (art. 2.6.4 OGUC) si el plan regulador no define el ancho de calzada de la vía enfrentada, se aplican supletoriamente los anchos del art. 2.3.2 OGUC; las obras de urbanización se tramitan según art. 3.1.6. Modificada por DDU 547.
 - [[oguc-2.6.4]] — Conjunto Armónico: terreno de 2.500 m2 o más, manzana o fusión predial, o junto a Monumentos o inmuebles de conservación histórica; exige frente de 20 m a vía de 20 m (calzada 14 m desde 5.000 m2) y mejorar el espacio público.
 
 ### Interpretado por
-- [[ddu-287]] — Circular DDU 287
-- [[ddu-547]] — Circular DDU 547
-- [[ddu-esp-55-09]] — Circular DDU-Específica N° 55/2009
+- [[ddu-287]] — Revisa circulares a la luz de las leyes 20.417, 20.703, 20.772 y 20.791: deja sin efecto numerosas DDU (22, 23, 84, 123, 127, 157, 164, 174, 179, 201, 202, 261, 263, 273 y varias específicas) y modifica otras (156, 207, 218, 278), con el motivo de cada caso.
+- [[ddu-547]] — Instruye sobre el D.S. 5/2025, que modifica la OGUC en urbanizaciones voluntarias, y sistematiza el régimen de urbanización (arts. 2.2.4 y ss., LGUC arts. 65, 70, 134-136). Deja sin efecto las DDU 224, 294, 371, 476 y otras, y modifica varias.
+- [[ddu-esp-55-09]] — Las plantaciones y obras de ornato (art. 3.2.11 OGUC) son parte de las obras de urbanización: su proyecto va con la solicitud de permiso y debe ser aprobado y recibido por la DOM (arts. 3.1.5 y 3.4.1). Modificada por la DDU 547 (2026) en los puntos 2 y 4.
 
 ### Es fundamento de
 - [[doc-autorizacion-municipal-urbanizacion-voluntaria]] — Aprobación previa de la municipalidad que exigen el art. 65 letra d) y el art. 70 LGUC para las urbanizaciones voluntarias desvinculadas de la división del suelo (art. 2.2.4 Bis OGUC) y para urbanizar y ceder más de lo obligatorio en loteos, divisiones afectas y copropiedad afecta (art. 2.2.4 inciso final); se pide con plano de perfil y memoria explicativa y se presenta luego a la DOM (arts. 3.1.4 N° 8 y 3.1.6 N° 3). GENERADO, no es texto oficial.

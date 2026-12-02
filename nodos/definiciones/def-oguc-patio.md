@@ -25,5 +25,5 @@ relaciones:
 ## Referenciado por
 
 ### Interpretado por
-- [[ddu-esp-47-09]] — Circular DDU-Específica N° 47/2009
+- [[ddu-esp-47-09]] — Para conjuntos de viviendas económicas de hasta 4 pisos (art. 6.1.8 OGUC), la dotación de estacionamientos la fija el plan regulador y sus características el art. 2.4.2; el patio exigido (24 m2 por vivienda) debe ser de uso de los ocupantes y sin construcciones.
 <!-- generado:fin -->

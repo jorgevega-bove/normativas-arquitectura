@@ -12,8 +12,8 @@ vigencia: vigente
 url_fuente: https://www.minvu.gob.cl/wp-content/uploads/2019/06/DDU-ESP-055-07.pdf
 paginas: 2
 transcripcion: {metodo: 'imagen, una pasada Opus + cotejo automático de cifras con OCR', fecha: '2026-11-30', revisada: false}
-resumen: ''
-palabras_clave: []
+resumen: "Solo los centros de privación de libertad de adolescentes con guardia armada externa de Gendarmería (cerrados e internación provisoria) se clasifican como equipamiento de seguridad (art. 2.1.33 OGUC); los demás centros, incluido el semicerrado, son equipamiento de educación."
+palabras_clave: ["art. 2.1.33 OGUC", "equipamiento de seguridad", "equipamiento de educación", "centros de privación de libertad", "Gendarmería", "centro semicerrado", "responsabilidad penal adolescente", "clases de equipamiento"]
 relaciones:
   interpreta: [oguc-2.1.33]
   cita: [lguc-4]

@@ -24,8 +24,8 @@ relaciones:
 ## Referenciado por
 
 ### Interpretado por
-- [[ddu-158]] — Circular DDU 158
-- [[ddu-esp-49-07]] — Circular DDU-Específica N° 49/2007
+- [[ddu-158]] — Indica que en ampliaciones (mansardas o en extensión) de condominios tipo B de viviendas no económicas con proyectos aprobados (Ley 19.537) no procede autorizar las que excedan los coeficientes de constructibilidad y ocupación de suelo del predio total.
+- [[ddu-esp-49-07]] — Para el coeficiente de ocupación de suelo (art. 5.1.10 OGUC) en edificaciones escalonadas se suman todas las plantas que cumplan la definición de "primer piso" del art. 1.1.2 OGUC, o sea los planos horizontales en contacto con el suelo natural o resultante.
 
 ### Mencionado en
 - [[oguc-titulo-5-cap-1]] — Capítulo sobre permisos de edificación y trámites (arts. 5.1.1 a 5.1.28): obras exentas, obra menor, anteproyecto, permiso de obra nueva, cálculo estructural, derechos, modificaciones, paralización y proyectos tipo.

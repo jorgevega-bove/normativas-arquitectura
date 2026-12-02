@@ -38,13 +38,13 @@ En aquellas zonas urbanas que no estén normadas por un Plan Regulador Comunal o
 ## Referenciado por
 
 ### Citado por
-- [[ddu-492]] — Circular DDU 492
-- [[ddu-510]] — Circular DDU 510
-- [[ddu-518]] — Circular DDU 518
+- [[ddu-492]] — Instruye el contenido, antecedentes y oportunidad para solicitar el informe de procedencia de Consulta Indígena (Convenio 169 OIT, D.S. 66/2013) al elaborar o modificar IPT, antes de la consulta pública del anteproyecto. Modifica la DDU 430.
+- [[ddu-510]] — Instruye aplicar gradualmente la Guía Metodológica para Estudios de Riesgo de los planes reguladores comunales e intercomunales (art. 2.1.10 OGUC), que complementa las DDU 219, 227, 269 y 398.
+- [[ddu-518]] — Instruye la aplicación gradual de la Guía Metodológica para los Estudios de Movilidad Urbana y de Equipamiento Comunal de los planes reguladores comunales y seccionales (art. 2.1.10 OGUC).
 - [[oguc-1.4.4]] — La DOM emite el Certificado de Informaciones Previas (CIP) en 7 días (15 sin catastro) con las normas urbanísticas del predio; vale mientras no cambie la normativa. Detalla su contenido y el reclamo ante la Seremi.
 
 ### Interpretado por
-- [[ddu-481]] — Circular DDU 481
+- [[ddu-481]] — Informa los cambios que el D.S. 57 (2018) introdujo a la OGUC para adecuarla a las leyes 21.078 y 21.074, e instruye sobre imagen objetivo, procedimiento de aprobación y actualización de IPT, entrada en vigencia y certificado de informaciones previas.
 
 ### Es fundamento de
 - [[tramite-certificado-informaciones-previas]] — Cómo pedir a la DOM el certificado con las normas urbanísticas que rigen un predio: quién puede pedirlo (cualquier interesado), formulario 5.1 con croquis, plazo de 7 días (15 sin catastro), contenido, vigencia mientras no cambien las normas, y reclamo ante la SEREMI si no se ajusta a derecho. Sirve también como certificado de número y de afectación a utilidad pública. GENERADO, no es texto oficial.

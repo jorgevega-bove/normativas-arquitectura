@@ -26,12 +26,12 @@ relaciones:
 ## Referenciado por
 
 ### Citado por
-- [[ddu-522]] — Circular DDU 522
-- [[ddu-529]] — Circular DDU 529
+- [[ddu-522]] — Instruye la normativa urbanística de sistemas de almacenamiento de energía con baterías: al no implicar procesos de transformación, no requieren calificación de la SEREMI de Salud (art. 2.1.29 inc. 5 y art. 4.14.2 OGUC); trata también uso de suelo y permiso.
+- [[ddu-529]] — Instruye que las plantas desalinizadoras de agua de mar corresponden al uso de suelo infraestructura sanitaria (art. 2.1.29 OGUC), con calificación de SEREMI por su proceso de transformación; la exigencia de permiso de edificación se rige por la DDU 218.
 
 ### Interpretado por
-- [[ddu-511]] — Circular DDU 511
-- [[ddu-513]] — Circular DDU 513
+- [[ddu-511]] — Informa la publicación de la Ley 21.718 sobre agilización de permisos de construcción y sus fechas de vigencia por grupos (14.01.2025, 30.05.2025 y sujetas a OGUC); incorpora el frente predial mínimo. Deja sin efecto la DDU 487.
+- [[ddu-513]] — Informa e instruye sobre las modificaciones de la Ley 21.718 a la LGUC (arts. 11, 12, 116, 116 bis, 143, 144, 145 bis, entre otros) y a la Ley 21.450 que rigen desde el 14.01.2025, sobre permisos, plazos y recepciones.
 
 ### Mencionado en
 - [[lguc-titulo-3-cap-2-parrafo-5]] — Inspecciones y recepciones de obras: artículos 142 a 145 bis (incluidos 144 bis y 145 bis).

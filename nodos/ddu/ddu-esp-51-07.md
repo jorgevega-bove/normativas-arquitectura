@@ -12,8 +12,8 @@ vigencia: vigente
 url_fuente: https://www.minvu.gob.cl/wp-content/uploads/2019/06/DDU-ESP-051-07.pdf
 paginas: 2
 transcripcion: {metodo: 'imagen, una pasada Opus + cotejo automático de cifras con OCR', fecha: '2026-11-30', revisada: false}
-resumen: ''
-palabras_clave: []
+resumen: "Los cuerpos salientes sobre la línea oficial por sobre 3,00 m (art. 2.7.1 OGUC) dependen de lo que fije el plan regulador o seccional; si el instrumento no se pronuncia, los proyectos no pueden usar esa disposición."
+palabras_clave: ["cuerpos salientes", "art. 2.7.1 OGUC", "línea oficial", "voladizos", "plan regulador", "plan seccional", "altura 3 m", "balcones"]
 relaciones:
   interpreta: [oguc-2.7.1]
   cita_externa: ['Ord. Nº 2023 de SMM, de fecha 12.06.07']

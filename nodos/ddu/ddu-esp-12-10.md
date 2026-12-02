@@ -12,8 +12,8 @@ vigencia: vigente
 url_fuente: https://www.minvu.gob.cl/wp-content/uploads/2019/06/DDU-ESPECIFICA-12-CIR.220.pdf
 paginas: 2
 transcripcion: {metodo: 'imagen, una pasada Opus + cotejo automático de cifras con OCR', fecha: '2026-11-30', revisada: false}
-resumen: ''
-palabras_clave: []
+resumen: "Instruye que en loteos con construcción simultánea con parte del predio en área de riesgo, la densidad bruta (arts. 2.1.17 y 2.2.5 OGUC) se calcula solo sobre la porción que permite el uso, y las viviendas se emplazan en ella sin promediar (art. 2.1.21)."
+palabras_clave: ["densidad bruta", "loteo con construcción simultánea", "área de riesgo", "art. 2.1.17 OGUC", "art. 2.2.5 OGUC", "art. 2.1.21 OGUC", "zona de riesgo", "cálculo de densidad"]
 relaciones:
   interpreta: [oguc-2.1.17, oguc-2.2.5, def-oguc-densidad-bruta]
   cita: [lguc-4, oguc-1.1.2, oguc-2.1.21]

@@ -39,15 +39,15 @@ En el caso de proyectos que requieran dos o más de las aprobaciones o permisos 
 ## Referenciado por
 
 ### Citado por
-- [[ddu-297]] — Circular DDU 297
-- [[ddu-525]] — Circular DDU 525
-- [[ddu-esp-88-07]] — Circular DDU-Específica N° 88/2007
+- [[ddu-297]] — Instruye sobre proyectos en predios ubicados en dos comunas: cada DOM resuelve su parte con actuación coordinada, el art. 2.1.21 OGUC se interpreta restrictivamente (solo si hay IPT en ambas partes) y define cómo cumplir estacionamientos y numeración domiciliaria.
+- [[ddu-525]] — Informa e instruye sobre las normas de la ley 21.718 (agilización de permisos) vigentes desde el 30.05.2025: publicidad mensual de permisos (art. 116 bis C), plazos de otorgamiento y reclamaciones (arts. 118 y 118 bis LGUC); incluye rectificaciones posteriores.
+- [[ddu-esp-88-07]] — Aclara que, con un anteproyecto sobre predios por fusionar (art. 3.1.3 OGUC), la DOM puede exigir perfeccionar la fusión antes del permiso, que debe acreditarse la calidad de propietario (art. 1.2.2) y que solo pueden pedirse la solicitud y el plano.
 
 ### Interpretado por
-- [[ddu-169]] — Circular DDU 169
-- [[ddu-esp-02-09]] — Circular DDU-Específica N° 02/2009
-- [[ddu-esp-19-09]] — Circular DDU-Específica N° 19/2009
-- [[ddu-esp-73-07]] — Circular DDU-Específica N° 73/2007
+- [[ddu-169]] — Complementa la DDU 166: la consignación de hasta 10% del derecho municipal (art. 126 LGUC, art. 5.1.14 OGUC) es un anticipo y no un derecho aparte; la vigencia del anteproyecto o permiso corre desde la resolución o permiso de la DOM, no desde el ingreso.
+- [[ddu-esp-02-09]] — Aclara que el interesado dispone íntegramente de los 60 días del art. 1.4.9 OGUC para subsanar las observaciones de la DOM, la que no puede rechazar el anteproyecto o permiso antes de que venza ese plazo (art. 1.4.10).
+- [[ddu-esp-19-09]] — Establece que, al no fijar la OGUC un plazo para pagar los derechos municipales del permiso, se aplica supletoriamente la Ley 19.880 (art. 43): tras 30 días de paralización el DOM advierte al interesado y, si en 7 días no actúa, declara abandonado el procedimiento.
+- [[ddu-esp-73-07]] — Reitera que la vigencia del anteproyecto (180 días o un año, art. 1.4.11 OGUC) corre desde su aprobación y que los plazos de revisión de la DOM (15 o 30 días, art. 1.4.10) y de subsanación de observaciones (60 días, art. 1.4.9) se cuentan desde el ingreso del expediente.
 
 ### Es fundamento de
 - [[doc-informe-arquitecto-proyectista]] — En permisos de una sola vivienda, viviendas progresivas o infraestructuras sanitarias, el arquitecto puede presentar un informe bajo declaración jurada en lugar del informe del revisor independiente. GENERADO, no es texto oficial.

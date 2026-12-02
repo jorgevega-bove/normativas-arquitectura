@@ -12,8 +12,8 @@ vigencia: vigente
 url_fuente: https://www.minvu.gob.cl/wp-content/uploads/2019/06/DDU-ESP-028-07.pdf
 paginas: 2
 transcripcion: {metodo: 'imagen, una pasada Opus + cotejo automático de cifras con OCR', fecha: '2026-11-30', revisada: false}
-resumen: ''
-palabras_clave: []
+resumen: "Reitera (DDU 171) que el art. 2.7.10 OGUC prohíbe soportes de carteles publicitarios en la vía pública, pero que la publicidad sin soportes (voladizos, puentes, postes) puede instalarse allí salvo que el IPT lo prohíba."
+palabras_clave: ["publicidad en vía pública", "art. 2.7.10 OGUC", "carteles publicitarios", "soportes", "letreros", "espacio público", "plan regulador comunal", "instalaciones de publicidad"]
 relaciones:
   interpreta: [oguc-2.7.10]
   cita: [lguc-4, ddu-171]

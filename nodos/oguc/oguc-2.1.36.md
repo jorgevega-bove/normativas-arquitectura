@@ -48,11 +48,11 @@ Por otra parte, las Municipalidades podrán aceptar equipamientos de mayor escal
 ## Referenciado por
 
 ### Citado por
-- [[ddu-513]] — Circular DDU 513
-- [[ddu-534]] — Circular DDU 534
-- [[ddu-544]] — Circular DDU 544
-- [[ddu-esp-07-09]] — Circular DDU-Específica N° 07/2009
-- [[ddu-esp-13-08]] — Circular DDU-Específica N° 13/2008
+- [[ddu-513]] — Informa e instruye sobre las modificaciones de la Ley 21.718 a la LGUC (arts. 11, 12, 116, 116 bis, 143, 144, 145 bis, entre otros) y a la Ley 21.450 que rigen desde el 14.01.2025, sobre permisos, plazos y recepciones.
+- [[ddu-534]] — Aclara la aplicación del D.S. 28/2024 y D.S. 10/2025 en zonas declaradas afectadas por catástrofe (ley 20.582, art. 116 bis D LGUC): permisos, recepciones y declaraciones juradas. Deja sin efecto o modifica varias circulares anteriores, entre ellas DDU 232, 242, 245 y 431.
+- [[ddu-544]] — Responde consultas sobre la habilitación normativa de terrenos (HNT, arts. 92-99 LGUC) tras la ley 21.807: bienes públicos urbanos relevantes, análisis de pertinencia, equipamiento, zonas de conservación histórica y vigencia de las normas especiales. Complementa DDU 530 y 541.
+- [[ddu-esp-07-09]] — Aclara que la "condición de uso" de conjunto armónico (art. 2.6.4 OGUC) solo aplica a proyectos de equipamiento, no a uso mixto; un equipamiento que incluye hotel con bares o restaurantes puede acogerse si cumple los demás requisitos.
+- [[ddu-esp-13-08]] — Aclara que la carga de ocupación (art. 4.2.4 OGUC, 1,5 m2/persona) rige en general, pero los locales escolares se rigen por la tabla del art. 4.5.6 (capacidad de alumnos), norma especial; exige el EISTU aprobado al ingresar el permiso.
 - [[oguc-2.1.25]] — El uso Residencial incluye vivienda, hogares de acogida y hospedaje sin servicios comerciales; en zonas no residenciales se admiten viviendas complementarias hasta 5% del predio. Admite siempre ELEAM, jardines infantiles y salas cuna.
 - [[oguc-2.1.32]] — Los IPT pueden distinguir clases de equipamiento y limitar o fomentar actividades; si asignan equipamiento sin especificar clase, se admiten todas según las escalas de los arts. 2.1.33 y 2.1.36.
 - [[oguc-2.3.1]] — La red vial pública la define el instrumento de planificación (trazado y ancho entre líneas oficiales); permite asimilar vías existentes y fija criterios supletorios. Solo son franjas afectas las vías graficadas en el plan.
@@ -62,10 +62,10 @@ Por otra parte, las Municipalidades podrán aceptar equipamientos de mayor escal
 - [[oguc-anexo-ds-259-2004]] — Transitorio D.S. 259/2004: por un año, se aceptan denominaciones antiguas de escalas y clases de equipamiento, y cuerpos salientes sobre antejardín hasta 2 m (antejardín de 5 m o más) o 1,20 m (menor) si el plan no los regula.
 
 ### Interpretado por
-- [[ddu-220]] — Circular DDU 220
-- [[ddu-221]] — Circular DDU 221
-- [[ddu-223]] — Circular DDU 223
-- [[ddu-esp-84-07]] — Circular DDU-Específica N° 84/2007
+- [[ddu-220]] — Con ocasión del D.S. 10/2009 que modificó la OGUC, deroga una larga lista de circulares generales y específicas (entre ellas DDU 10, 43, 52, 89, 134 y 209) y precisa cómo aplicar otras que siguen vigentes (DDU 95, 178, 181), por cambios de numeración y de contenido.
+- [[ddu-221]] — Aclara la aplicación de los arts. 2.1.35 y 2.1.36 OGUC (D.S. 10/2009) sobre escalas de equipamiento: a mayor carga de ocupación, mayor categoría de la vía que enfrenta; si hay varias vías manda la de mayor jerarquía, y esta debe estar materializada antes del permiso.
+- [[ddu-223]] — Complementa la DDU 221 sobre el art. 2.1.36 OGUC: las escalas de equipamiento las fija la Ordenanza y no los planes, que solo pueden autorizar equipamientos mayores en vías de menor categoría; las denominaciones de escala en planes antiguos están derogadas.
+- [[ddu-esp-84-07]] — Precisa la normativa del cambio de destino de viviendas (art. 145 LGUC, arts. 5.1.4 N°3, 4.2.2 y 2.1.26 OGUC): se aplican las normas del PRC, el equipamiento no puede acceder por pasaje y, si la actividad pasa del 50% de la superficie, se requiere cambio de destino.
 
 ### Mencionado en
 - [[oguc-titulo-2-cap-1]] — Planificación urbana y sus instrumentos: planes intercomunales, comunales y seccionales, límite urbano, imagen objetivo, participación, clases de equipamiento, usos de suelo y normas urbanísticas (arts. 2.1.1 a 2.1.43).

@@ -24,7 +24,7 @@ relaciones:
 ## Referenciado por
 
 ### Citado por
-- [[ddu-528]] — Circular DDU 528
+- [[ddu-528]] — Instruye que las ordenanzas municipales solo pueden exigir tratamiento del espacio público (mobiliario, iluminación, pavimentos peatonales, vegetación) en obras de urbanización y superficies cedidas (art. 3.2.11 OGUC); no pueden añadir exigencias propias de la LGUC/OGUC. Recoge el dictamen CGR E111407/2025.
 - [[lguc-28-octies]] — Exige imagen objetivo con consulta pública (observaciones 30 días, 2 audiencias; concejo responde en 30 días, silencio vale) antes del anteproyecto de planes intercomunales, comunales y modificaciones integrales, de límite urbano o del 50%.
 - [[lguc-28-septies]] — Los actos que aprueban o modifican un IPT se publican en sitio web, prensa o radio y Diario Oficial, con aviso al SII en 5 días. Memoria, planos y ordenanza se archivan en el CBR; permite textos refundidos sin nueva EAE.
 - [[lguc-174]] — Los informes de mitigación y sus resoluciones finales son públicos en los sitios electrónicos del Ministerio de Transportes y de los municipios, según la Ley de Transparencia.

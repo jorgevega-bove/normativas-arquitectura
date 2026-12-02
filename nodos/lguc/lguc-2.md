@@ -30,7 +30,7 @@ Las Normas Técnicas, que contienen y definen las características técnicas de 
 ## Referenciado por
 
 ### Citado por
-- [[ddu-514]] — Circular DDU 514
+- [[ddu-514]] — Distribuye el formato tipo del Informe del revisor independiente para obras de edificación, conforme al art. 116 bis LGUC modificado por la Ley 21.718, vigente desde el 14.01.2025.
 
 ### Mencionado en
 - [[lguc-titulo-1-cap-1]] — Normas de competencia de la LGUC, en los artículos 1 a 7 (incluido el 2 bis).

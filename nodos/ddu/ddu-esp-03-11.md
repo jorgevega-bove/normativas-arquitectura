@@ -12,8 +12,8 @@ vigencia: vigente
 url_fuente: https://www.minvu.gob.cl/wp-content/uploads/2019/06/DDU-ESPECIFICA-03-Cir.0092.pdf
 paginas: 2
 transcripcion: {metodo: 'imagen, una pasada Opus + cotejo automático de cifras con OCR', fecha: '2026-11-30', revisada: false}
-resumen: ''
-palabras_clave: []
+resumen: "Explica cómo calcular la densidad cuando un predio queda afecto a dos o más zonas (art. 2.1.21 OGUC): se pondera la densidad de cada zona por su superficie y el promedio resultante se aplica a todo el predio, respetando las alturas máximas de cada zona."
+palabras_clave: ["art. 2.1.21 OGUC", "predio afecto a dos zonas", "densidad promedio ponderada", "promediar densidad", "densidad máxima", "plan regulador comunal", "factor de ponderación"]
 relaciones:
   interpreta: [oguc-2.1.21]
   cita: [lguc-4]
@@ -96,7 +96,7 @@ Art. 2.1.2. OGUC.
 ## Referenciado por
 
 ### Citado por
-- [[ddu-esp-04-11]] — Circular DDU-Específica N° 04/2011
+- [[ddu-esp-04-11]] — Complementa la DDU-Específica 03/2011 con un ejemplo numérico del cálculo de densidad promedio ponderada (art. 2.1.21 OGUC) para un predio de 4,3 ha en dos zonas, que resulta en 99 hab/ha y 426 habitantes máximos.
 
 ### Mencionado en
 - [[tema-constructibilidad-ocupacion-densidad]] — Entrada para coeficientes de constructibilidad y ocupación de suelo, densidad (hab/ha, 2,8 y 1,4 hab/vivienda), cómo se calcula la superficie edificada (100%/50%, subterráneos) y predios en dos zonas. GENERADO.

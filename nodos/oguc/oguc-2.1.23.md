@@ -27,7 +27,7 @@ Las construcciones de uno o dos pisos siempre podrán contemplar mansarda de has
 ## Referenciado por
 
 ### Interpretado por
-- [[ddu-esp-05-08]] — Circular DDU-Específica N° 05/2008
+- [[ddu-esp-05-08]] — Aclara que si el plan regulador fija la altura en metros y en pisos, el beneficio de 25% de mayor altura del conjunto armónico (art. 2.6.9 OGUC) no puede exceder 25% en ninguna de las dos medidas, ambas deben cumplirse en paralelo.
 
 ### Mencionado en
 - [[oguc-titulo-2-cap-1]] — Planificación urbana y sus instrumentos: planes intercomunales, comunales y seccionales, límite urbano, imagen objetivo, participación, clases de equipamiento, usos de suelo y normas urbanísticas (arts. 2.1.1 a 2.1.43).

@@ -12,8 +12,8 @@ vigencia: vigente
 url_fuente: https://www.minvu.gob.cl/wp-content/uploads/2019/06/DDU-ESP-028-08.pdf
 paginas: 4
 transcripcion: {metodo: 'imagen, una pasada Opus + cotejo automático de cifras con OCR', fecha: '2026-11-30', revisada: false}
-resumen: ''
-palabras_clave: []
+resumen: "Aclara que el interesado puede pedir a la SEREMI pronunciamiento sobre un acta de observaciones del DOM (art. 1.4.9 OGUC) en ejercicio de la supervigilancia del art. 4 LGUC, aunque no proceda el reclamo del art. 12 por no ser acto terminal."
+palabras_clave: ["acta de observaciones", "art. 1.4.9 OGUC", "SEREMI MINVU", "art. 4 LGUC", "art. 12 LGUC", "art. 118 LGUC", "reclamo", "supervigilancia"]
 relaciones:
   interpreta: [oguc-1.4.9, lguc-4, lguc-12, lguc-118]
   cita_externa: ['Oficio Ord. N° 2313 de 26 de junio de 2008, SEREMI MINVU Región Metropolitana', 'Constitución Política de la República, art. 19 N° 14', Ley 19.880 (Bases de los Procedimientos Administrativos)]

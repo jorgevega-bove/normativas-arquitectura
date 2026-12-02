@@ -12,8 +12,8 @@ vigencia: vigente
 url_fuente: https://www.minvu.gob.cl/wp-content/uploads/2019/06/DDU-ESPECIFICA-03-Cir.-0547.pdf
 paginas: 3
 transcripcion: {metodo: 'imagen, doble pasada A/B + resolución', fecha: '2026-11-30', revisada: true, discrepancias_resueltas: 3}
-resumen: ''
-palabras_clave: []
+resumen: "Aclara que, si el plan regulador no fija la profundidad de la edificación continua (art. 2.6.1 OGUC), esta es de libre determinación del arquitecto, respetando altura máxima y demás normas. Recuerda requisitos de la edificación continua y su relación con el adosamiento (art. 2.6.2)."
+palabras_clave: ["edificación continua", "profundidad de la edificación continua", "art. 2.6.1 OGUC", "art. 2.6.2 OGUC", "sistema de agrupamiento", "adosamiento", "retranqueo", "antejardín"]
 relaciones:
   interpreta: [oguc-2.6.1, oguc-2.6.2, def-oguc-edificacion-continua]
   cita: [lguc-4, lguc-116, oguc-1.1.2]

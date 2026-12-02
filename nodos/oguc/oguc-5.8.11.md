@@ -32,11 +32,11 @@ Todo reclamo de cualquier persona deberá interponerse con el procedimiento esta
 ## Referenciado por
 
 ### Citado por
-- [[ddu-esp-01-11]] — Circular DDU-Específica N° 01/2011
+- [[ddu-esp-01-11]] — Aclara el art. 2.6.3 inc. 13 OGUC sobre subterráneos: sin norma del plan regulador, pueden adosarse (excepto bajo el antejardín) con 70% máximo de ocupación en el primer subterráneo; si el plan regula distanciamientos, estos prevalecen. Reemplaza la DDU específica 05/2010.
 
 ### Interpretado por
-- [[ddu-181]] — Circular DDU 181
-- [[ddu-220]] — Circular DDU 220
+- [[ddu-181]] — Señala las disposiciones aplicables a socalzados, entibaciones y tensores subterráneos: autorización de la DOM para obras preliminares (art. 5.1.3 OGUC) y obligaciones del constructor (arts. 5.8.3 y 5.8.11), con reclamos conforme al art. 5.1.22.
+- [[ddu-220]] — Con ocasión del D.S. 10/2009 que modificó la OGUC, deroga una larga lista de circulares generales y específicas (entre ellas DDU 10, 43, 52, 89, 134 y 209) y precisa cómo aplicar otras que siguen vigentes (DDU 95, 178, 181), por cambios de numeración y de contenido.
 
 ### Mencionado en
 - [[oguc-titulo-5-cap-8]] — Capítulo sobre faenas constructivas: cierros provisionales, andamios, excavaciones para subterráneos y demoliciones (arts. 5.8.1 a 5.8.12).

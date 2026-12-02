@@ -12,8 +12,8 @@ vigencia: vigente
 url_fuente: https://www.minvu.gob.cl/wp-content/uploads/2019/06/DDU-ESP-080-07.pdf
 paginas: 2
 transcripcion: {metodo: 'imagen, una pasada Opus + cotejo automático de cifras con OCR', fecha: '2026-11-30', revisada: false}
-resumen: ''
-palabras_clave: []
+resumen: "Indica que el inc. 3° del art. 2.6.11 OGUC quedó tácitamente derogado por la Ley 20.016 (art. 116 LGUC): la DOM debe verificar las rasantes. Además, derechos mal calculados sin la tabla de costos unitarios exigen reclasificar la obra (art. 127 LGUC)."
+palabras_clave: ["art. 2.6.11 OGUC", "art. 2.6.3 OGUC", "rasantes", "sombras", "Ley 20.016", "art. 116 LGUC", "tabla de costos unitarios", "derechos municipales"]
 relaciones:
   interpreta: [oguc-2.6.11, oguc-2.6.3, lguc-116]
   cita: [lguc-4, lguc-127, ddu-184]

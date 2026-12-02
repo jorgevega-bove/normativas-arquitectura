@@ -27,7 +27,7 @@ Los centros comerciales abiertos de dos o más pisos deberán cumplir, en los pi
 ## Referenciado por
 
 ### Interpretado por
-- [[ddu-esp-82-07]] — Circular DDU-Específica N° 82/2007
+- [[ddu-esp-82-07]] — Concluye que locales comerciales livianos tipo "mercado persa" sobre pasillos y estacionamientos de un centro comercial son locales habitables: no se les aplica la exención de permiso del art. 5.1.2 N°2 OGUC y deben obtener permiso (art. 5.1.4) y pagar derechos.
 
 ### Mencionado en
 - [[oguc-titulo-4-cap-10]] — Centros comerciales abiertos y cerrados y supermercados (arts. 4.10.1 a 4.10.14).

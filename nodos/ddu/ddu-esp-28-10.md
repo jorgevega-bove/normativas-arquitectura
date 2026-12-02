@@ -12,8 +12,8 @@ vigencia: vigente
 url_fuente: https://www.minvu.gob.cl/wp-content/uploads/2019/06/DDU-ESP-028-10.pdf
 paginas: 2
 transcripcion: {metodo: 'imagen, una pasada Opus + cotejo automático de cifras con OCR', fecha: '2026-11-30', revisada: false}
-resumen: ''
-palabras_clave: []
+resumen: "Concluye que los electrodos de puesta a tierra asociados a una subestación eléctrica son componentes de conducción y, por tanto, redes o trazados de infraestructura energética según el art. 2.1.29 OGUC y la DDU 218."
+palabras_clave: ["electrodos de puesta a tierra", "subestación eléctrica", "infraestructura energética", "art. 2.1.29 OGUC", "redes y trazados", "uso de suelo infraestructura", "DDU 218", "puesta a tierra"]
 relaciones:
   interpreta: [oguc-2.1.29]
   cita: [lguc-4, ddu-218]

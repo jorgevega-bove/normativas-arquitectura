@@ -769,14 +769,14 @@ Las edificaciones de la clase salud estarán eximidas del cumplimiento de las ex
 ## Referenciado por
 
 ### Citado por
-- [[ddu-160]] — Circular DDU 160
+- [[ddu-160]] — Lista las circulares DDU vigentes al 20.01.2006, con sus notas de vigencia parcial, e informa que las restantes quedaron sin efecto por modificaciones legales y reglamentarias o por haberse incorporado a la LGUC y la OGUC.
 - [[oguc-5.1.6]] — Documentos para el permiso de obra nueva: solicitud, CIP, planos, cuadro de superficies, cálculo estructural, especificaciones, topografía e informes de revisores; regla simplificada para proyectos menores.
 - [[oguc-5.2.6]] — La recepción definitiva solo se pide con la obra terminada y la urbanización recibida; se acompañan el expediente completo y certificados de agua, electricidad, gas, ascensores, informe de control de calidad y otros.
 - [[oguc-anexo-ds-115-1999]] — Transitorio del D.S. 115/1999: el art. 4.1.10 rige 180 días corridos después de la publicación del decreto.
 - [[oguc-anexo-ds-192-2006]] — Transitorio del D.S. 192/2006: el art. 4.1.10 en su nuevo texto rige un año después de publicado el decreto.
 
 ### Interpretado por
-- [[ddu-esp-07-07]] — Circular DDU-Específica N° 07/2007
+- [[ddu-esp-07-07]] — Responde tres consultas: usar un muro medianero con apoyos exige autorización notarial del vecino e informe estructural (art. 2.6.2 OGUC); patios cubiertos no usan la norma de estacionamientos cubiertos; los listados térmico (art. 4.1.10) y de fuego (art. 4.3.2) son independientes.
 
 ### Es fundamento de
 - [[doc-ensayes-hormigon-acondicionamiento-termico]] — Certificados de ensaye de los hormigones de la obra según normas oficiales y, según el destino, informe de precalificación energética, informe de ensayo, memoria de cálculo o descripción de las soluciones constructivas que acreditan el acondicionamiento térmico del art. 4.1.10. GENERADO, no es texto oficial.

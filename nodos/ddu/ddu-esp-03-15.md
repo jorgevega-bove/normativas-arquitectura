@@ -12,8 +12,8 @@ vigencia: vigente
 url_fuente: https://www.minvu.gob.cl/wp-content/uploads/2019/06/DDU-ESPECIFICA-03-Cir0293.pdf
 paginas: 2
 transcripcion: {metodo: 'imagen, una pasada Opus + cotejo automático de cifras con OCR', fecha: '2026-11-30', revisada: false}
-resumen: ''
-palabras_clave: []
+resumen: "Instruye que si un predio está en dos zonas y en una no hay límite para densidad, constructibilidad u ocupación de suelo, no se promedian (art. 2.1.21 OGUC): cada norma se calcula solo sobre la porción de la edificación emplazada en la zona normada."
+palabras_clave: ["art. 2.1.21 OGUC", "predio con dos zonas", "zona sin limitación", "promediar normas urbanísticas", "coeficiente de constructibilidad", "ocupación de suelo", "densidad", "art. 2.1.22 OGUC"]
 relaciones:
   interpreta: [oguc-2.1.21]
   cita: [lguc-4, oguc-2.1.22]

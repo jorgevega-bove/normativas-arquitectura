@@ -12,8 +12,8 @@ vigencia: vigente
 url_fuente: https://www.minvu.gob.cl/wp-content/uploads/2019/06/DDU-ESP-061-07.pdf
 paginas: 2
 transcripcion: {metodo: 'imagen, una pasada Opus + cotejo automático de cifras con OCR', fecha: '2026-11-30', revisada: false}
-resumen: ''
-palabras_clave: []
+resumen: "Los beneficios tributarios del art. 19 del DFL 2 (1959) solo alcanzan a terrenos singulares de hasta 500 m2 por vivienda; la DOM no puede reducir ese máximo. Por ser materia de avalúo y tributación, se sugiere coordinar con el SII."
+palabras_clave: ["DFL 2", "viviendas económicas", "beneficios tributarios", "art. 19 DFL 2", "terreno 500 m2", "Servicio de Impuestos Internos", "franquicias", "avalúo fiscal"]
 relaciones:
   cita: [lguc-4]
   cita_externa: ['D.F.L. Nº 2 de 1959 (Hacienda), art. 19, inciso primero', Ord. SEREMI MINVU Nº 2196 de 20.06.2007]

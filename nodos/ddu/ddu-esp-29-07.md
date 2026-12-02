@@ -12,8 +12,8 @@ vigencia: vigente
 url_fuente: https://www.minvu.gob.cl/wp-content/uploads/2019/06/DDU-ESPECIFICA-29-CIR.427.pdf
 paginas: 2
 transcripcion: {metodo: 'imagen, una pasada Opus + cotejo automático de cifras con OCR', fecha: '2026-11-30', revisada: false}
-resumen: ''
-palabras_clave: []
+resumen: "Define actividades productivas (art. 2.1.28 OGUC) como instalaciones que elaboran productos industriales o de impacto similar; la SEREMI de Salud las califica caso a caso (art. 4.14.2). Complementada por DDU 430."
+palabras_clave: ["art. 2.1.28 OGUC", "actividades productivas", "art. 4.14.2 OGUC", "calificación industrial", "industria inofensiva", "insalubre o contaminante", "bodegas industriales", "uso de suelo"]
 relaciones:
   interpreta: [oguc-2.1.28]
   cita: [lguc-4, oguc-4.14.2, ddu-430]
@@ -93,8 +93,8 @@ DISTRIBUCIÓN.
 ## Referenciado por
 
 ### Citado por
-- [[ddu-430]] — Circular DDU 430
-- [[ddu-505]] — Circular DDU 505
+- [[ddu-430]] — Instruye sobre la aplicación de la Evaluación Ambiental Estratégica en la formulación y modificación de IPT mediante el Manual de Contenidos y Procedimientos de EAE (art. 7 bis Ley 19.300 y Ley 21.078). Complementa DDU 118, 227 y Específica 29/2007; deja sin efecto la DDU 387.
+- [[ddu-505]] — Complementa la DDU 468 tras el dictamen CGR E420201/2023: una "dark kitchen" puede ser Equipamiento clase comercio (art. 2.1.33 OGUC) o Actividades Productivas (art. 2.1.28 OGUC), según atención a público y reparto, y se define caso a caso.
 
 ### Mencionado en
 - [[tema-cambio-destino-usos-suelo]] — Tipos de uso de suelo, clases y escalas de equipamiento, actividades en una vivienda, usos congelados, patentes y autorización de cambio de destino. GENERADO, no es texto oficial.

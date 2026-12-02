@@ -57,7 +57,7 @@ Elementos horizontales:
 ## Referenciado por
 
 ### Citado por
-- [[ddu-336]] — Circular DDU 336
+- [[ddu-336]] — Precisa que en la evacuación el vestíbulo del art. 4.2.12 OGUC aplica a escaleras interiores, y que un pasillo en fondo de saco solo es pasillo protegido (largo máx. 30 m) si cumple a la vez todas las condiciones del art. 4.3.27; complementa DDU ESP. 02/2011 y 51/2009.
 - [[def-oguc-muro-cortafuego]] — Muro que cumple la resistencia al fuego exigida según el artículo 4.3.3 de la Ordenanza.
 - [[oguc-1.1.2]] — Glosario de unos 200 términos técnicos de la Ordenanza (antejardín, rasante, altura, coeficientes, superficie edificada, obras, zonas, estudios), con "urbanizar" y "urbanización voluntaria". Prevalecen sobre las definiciones de los IPT.
 - [[oguc-4.1.11]] — Ascensor obligatorio desde 6 pisos en vivienda y 5 en otros usos (2 en hospitales y larga estadía); exige estudio de ascensores y fija cabina mínima 1,40 x 1,10 m, puertas de 0,90 m, caja, sala de máquinas, pozo, sensor sísmico y montacargas.
@@ -68,16 +68,16 @@ Elementos horizontales:
 - [[oguc-4.3.14]] — Muros cortafuego: sobresalen 0,50 m sobre la cubierta y 0,20 m de aleros combustibles; solo admiten vanos de circulación horizontal con cierre automático F-60; ductos que los atraviesan, con cierre automático.
 
 ### Interpretado por
-- [[ddu-117]] — Circular DDU 117
-- [[ddu-287]] — Circular DDU 287
-- [[ddu-345]] — Circular DDU 345
-- [[ddu-358]] — Circular DDU 358
-- [[ddu-386]] — Circular DDU 386
-- [[ddu-esp-02-11]] — Circular DDU-Específica N° 02/2011
-- [[ddu-esp-13-10]] — Circular DDU-Específica N° 13/2010
-- [[ddu-esp-40-09]] — Circular DDU-Específica N° 40/2009
-- [[ddu-esp-46-07]] — Circular DDU-Específica N° 46/2007
-- [[ddu-esp-57-09]] — Circular DDU-Específica N° 57/2009
+- [[ddu-117]] — Instruye sobre el art. 4.3.3 OGUC: no se exige muro divisorio resistente al fuego entre unidades contiguas de un mismo propietario o usuario con actividad funcionalmente continua en oficinas y comercio; basta graficarlo y consignarlo en el reglamento de copropiedad.
+- [[ddu-287]] — Revisa circulares a la luz de las leyes 20.417, 20.703, 20.772 y 20.791: deja sin efecto numerosas DDU (22, 23, 84, 123, 127, 157, 164, 174, 179, 201, 202, 261, 263, 273 y varias específicas) y modifica otras (156, 207, 218, 278), con el motivo de cada caso.
+- [[ddu-345]] — Establece que las minibodegas en arriendo que no sean establecimientos industriales o de bodegaje calificados (art. 4.14.2) son unidades funcionales independientes, por lo que sus muros divisorios cumplen el art. 4.3.3 OGUC; en viviendas, bodegas según art. 4.3.5 n° 16.
+- [[ddu-358]] — Complementa la DDU 117 indicando que es factible conectar verticalmente dos o más unidades funcionales independientes de distintos pisos para formar una unidad mayor, mediante permiso de obra menor o alteración, según el art. 1.1.2 OGUC y la Ley 19.537.
+- [[ddu-386]] — Instruye que a un terminal aeroportuario, destino no previsto en las tablas del art. 4.3.4 OGUC, le rigen igualmente las normas de seguridad contra incendio (art. 4.3.1 y ss.), y que la parte de terminal de pasajeros se asimila al destino Reuniones de la Tabla 2.
+- [[ddu-esp-02-11]] — Una escalera interior es zona vertical de seguridad (art. 4.3.7 OGUC) solo si es cerrada, hermética, presurizada, con iluminación de emergencia y F-60 a F-120 (art. 4.3.3); una abierta es vía complementaria. Deja sin efecto la DDU-Esp. 14/2009.
+- [[ddu-esp-13-10]] — Aclara que los quiebravistas entre balcones de unidades independientes deben cumplir la resistencia al fuego del art. 4.3.3 OGUC (muros divisorios, soportantes o no soportantes, según el caso), según sean bienes comunes o parte de la unidad.
+- [[ddu-esp-40-09]] — Un estadio nuevo debe cumplir protección contra incendio (arts. 4.3.1, 4.3.3 a 4.3.5 OGUC) aunque no figure en las tablas del 4.3.4; su techumbre tipo marquesina debe protegerse, salvo que cumpla las excepciones del 4.3.5 n° 6. Menciona la Ley 20.324.
+- [[ddu-esp-46-07]] — Los muros divisorios de viviendas continuas deben cumplir la resistencia al fuego de la tabla del art. 4.3.4 OGUC, y solo hay muros cortafuego donde la OGUC lo exige (4.3.14). Un galpón regularizado debe tener certificado de calificación sanitaria para la recepción final.
+- [[ddu-esp-57-09]] — Complementa la DDU-Esp. 40/2009: la protección pasiva contra incendio es obligatoria (Cap. 4 OGUC) y no se reemplaza por protección activa; la protección "combinada" es la pasiva obligatoria más sistemas activos adicionales.
 
 ### Mencionado en
 - [[oguc-titulo-4-cap-3]] — Seguridad contra incendio: resistencia al fuego, clasificación de edificios, compartimentación, extintores, redes, detección y alarma (arts. 4.3.1 a 4.3.29).

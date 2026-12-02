@@ -12,8 +12,8 @@ vigencia: vigente
 url_fuente: https://www.minvu.gob.cl/wp-content/uploads/2019/06/DDU-ESP-025-07-modificada-por-DDU-374.pdf
 paginas: 3
 transcripcion: {metodo: 'imagen, una pasada Opus + cotejo automático de cifras con OCR', fecha: '2026-11-30', revisada: false}
-resumen: ''
-palabras_clave: []
+resumen: "Ampliar unidades DFL 2 de un condominio ya recepcionado solo les hace perder los beneficios a esas unidades, si el IPT lo permite y la asamblea lo aprueba (Ley 19.537, art. 17); entre unidades interiores rige el art. 4.1.15 OGUC. Párrafo 1 del N°3 sin efecto por DDU 34/2017."
+palabras_clave: ["DFL 2", "ampliación de unidades", "condominio", "viviendas económicas", "art. 6.1.5 OGUC", "art. 6.1.8 OGUC", "art. 4.1.15 OGUC", "Ley 19.537"]
 relaciones:
   interpreta: [oguc-6.1.5, oguc-6.1.8, oguc-4.1.15]
   cita: [lguc-4, oguc-2.6.3]

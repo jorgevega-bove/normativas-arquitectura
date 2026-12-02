@@ -12,8 +12,8 @@ vigencia: vigente
 url_fuente: https://www.minvu.gob.cl/wp-content/uploads/2019/06/DDU-ESP-076-07.pdf
 paginas: 3
 transcripcion: {metodo: 'imagen, una pasada Opus + cotejo automático de cifras con OCR', fecha: '2026-11-30', revisada: false}
-resumen: ''
-palabras_clave: []
+resumen: "Concluye que la municipalidad solo puede permitir o prohibir antenas en bienes nacionales de uso público (art. 2.1.24 inc. 3° OGUC); en predios privados no puede prohibirlas, solo exigir mitigaciones y verificar distanciamientos (arts. 2.1.29, 2.6.3, 5.1.2 OGUC)."
+palabras_clave: ["antenas", "art. 2.1.24 OGUC", "art. 2.1.29 OGUC", "infraestructura", "bienes nacionales de uso público", "predios privados", "plan regulador comunal", "telecomunicaciones"]
 relaciones:
   interpreta: [oguc-2.1.24, oguc-2.1.29]
   cita: [lguc-4, lguc-5, oguc-2.6.3, oguc-5.1.2, ddu-173]
@@ -103,7 +103,7 @@ Jefe División de Desarrollo Urbano
 ## Referenciado por
 
 ### Citado por
-- [[ddu-220]] — Circular DDU 220
+- [[ddu-220]] — Con ocasión del D.S. 10/2009 que modificó la OGUC, deroga una larga lista de circulares generales y específicas (entre ellas DDU 10, 43, 52, 89, 134 y 209) y precisa cómo aplicar otras que siguen vigentes (DDU 95, 178, 181), por cambios de numeración y de contenido.
 
 ### Mencionado en
 - [[tema-cierros-obras-exteriores]] — Cierros, piscinas, pérgolas, quinchos, elementos en azotea, cuerpos salientes, ochavos, antenas y publicidad: si requieren permiso y qué normas cumplen. GENERADO, no es texto oficial.

@@ -84,7 +84,7 @@ La Dirección de Obras Municipales tendrá un plazo máximo de sesenta días há
 - [[oguc-5.1.6]] — Documentos para el permiso de obra nueva: solicitud, CIP, planos, cuadro de superficies, cálculo estructural, especificaciones, topografía e informes de revisores; regla simplificada para proyectos menores.
 
 ### Interpretado por
-- [[ddu-540]] — Circular DDU 540
+- [[ddu-540]] — Instruye sobre los arts. 183 y 184 LGUC: define condiciones (requisitos obligatorios) e incentivos (incrementos voluntarios) en las normas urbanísticas de los IPT, sus principios, lineamientos y su vínculo con el art. 28 nonies; en el marco del D.S. 29/2024.
 
 ### Es fundamento de
 - [[doc-estudio-impacto-urbano]] — Estudio aprobado por la SEREMI MINVU, exigido en el permiso cuando corresponde según el art. 183 LGUC y el art. 2.1.7 bis OGUC. GENERADO, no es texto oficial.

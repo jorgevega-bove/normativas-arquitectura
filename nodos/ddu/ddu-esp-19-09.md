@@ -12,8 +12,8 @@ vigencia: vigente
 url_fuente: https://www.minvu.gob.cl/wp-content/uploads/2019/06/DDU-ESP-019-09.pdf
 paginas: 3
 transcripcion: {metodo: 'imagen, una pasada Opus + cotejo automático de cifras con OCR', fecha: '2026-11-30', revisada: false}
-resumen: ''
-palabras_clave: []
+resumen: "Establece que, al no fijar la OGUC un plazo para pagar los derechos municipales del permiso, se aplica supletoriamente la Ley 19.880 (art. 43): tras 30 días de paralización el DOM advierte al interesado y, si en 7 días no actúa, declara abandonado el procedimiento."
+palabras_clave: ["derechos municipales", "pago de derechos", "abandono del procedimiento", "Ley 19.880", "plazo permiso de edificación", "art. 118 LGUC", "art. 1.4.10 OGUC", "archivo del expediente"]
 relaciones:
   interpreta: [lguc-118, oguc-1.4.10, oguc-3.1.8, oguc-5.1.4]
   cita: [lguc-4, ddu-172, ddu-esp-67-07]

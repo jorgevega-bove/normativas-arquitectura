@@ -40,17 +40,17 @@ Si el o los propietarios no dieren cumplimiento a las obligaciones establecidas 
 ## Referenciado por
 
 ### Citado por
-- [[ddu-273]] — Circular DDU 273
-- [[ddu-esp-19-07]] — Circular DDU-Específica N° 19/2007
-- [[ddu-esp-35-09]] — Circular DDU-Específica N° 35/2009
+- [[ddu-273]] — Instruye sobre las modificaciones de la Ley 20.703 a la LGUC: responsabilidades del arquitecto, calculista, constructor, revisor independiente e ITO (arts. 18, 143, 144), y registros de ITO y revisores de cálculo estructural. Deja sin efecto las DDU 206 y 264.
+- [[ddu-esp-19-07]] — Indica que el DOM puede ordenar la paralización total o parcial de una obra ejecutada en disconformidad con el permiso, mediante resolución fundada (art. 146 LGUC, art. 5.1.21 OGUC), sin perjuicio de recibir parcialmente la parte conforme que pueda habilitarse independientemente.
+- [[ddu-esp-35-09]] — Cuando una obra aprobada como "obra gruesa habitable" tiene variaciones menores (detalles, instalaciones, terminaciones), estas deben tramitarse con la recepción definitiva según arts. 5.1.17, 5.2.2 y 5.2.8 OGUC, incorporando los documentos actualizados.
 - [[oguc-1.2.7]] — El constructor debe mantener actualizado el Libro de Obras (hojas numeradas con dos copias), con datos mínimos del proyecto y profesionales; el original se entrega a la DOM en la recepción definitiva total.
 - [[oguc-1.6.10]] — El propietario informa de inmediato a la DOM el cese o desistimiento de los profesionales que firmaron la declaración jurada y el cambio de propietario, conforme al art. 5.1.20.
 - [[oguc-5.1.21]] — Lista los casos en que el DOM puede ordenar la paralización de obras: sin permiso, sin constructor a cargo, sin documentos en obra, sin aviso de cambios de profesionales, riesgo a terceros o desvío del proyecto.
 
 ### Interpretado por
-- [[ddu-542]] — Circular DDU 542
-- [[ddu-esp-05-07]] — Circular DDU-Específica N° 05/2007
-- [[ddu-esp-91-07]] — Circular DDU-Específica N° 91/2007
+- [[ddu-542]] — Instruye sobre el D.S. 10/2025, que regula en la OGUC las técnicas habilitantes alternativas al permiso, en especial las declaraciones juradas de inicio y término de obras (arts. 1.6.2, 1.6.3, 1.6.11, 5.1.3); rige desde el 25.04.2026. Deja sin efecto la DDU 515.
+- [[ddu-esp-05-07]] — Indica que cuando una modificación de proyecto la suscribe un revisor independiente distinto del que informó el permiso, se aplica el art. 5.1.20 OGUC, que regula el cese o desistimiento de los profesionales que firmaron los antecedentes.
+- [[ddu-esp-91-07]] — Indica que la modificación de un proyecto con permiso de obra menor se rige por el art. 5.1.17 OGUC y el cambio del profesional responsable por el art. 5.1.20 OGUC, con los formularios 2.5 y 2.6 del Grupo 2 según la DDU 165.
 
 ### Es fundamento de
 - [[actor-constructor]] — Profesional competente (o empresa que actúa por uno) a cargo de ejecutar la obra: mantiene en obra el Libro de Obras, el legajo y las medidas de gestión y control de calidad, informa y declara su cumplimiento al terminar y responde por fallas de construcción. GENERADO, no es texto oficial.

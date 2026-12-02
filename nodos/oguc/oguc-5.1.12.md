@@ -27,8 +27,8 @@ Con todo, cuando en los subterráneos se contemplen unidades con destino residen
 ## Referenciado por
 
 ### Interpretado por
-- [[ddu-158]] — Circular DDU 158
-- [[ddu-286]] — Circular DDU 286
+- [[ddu-158]] — Indica que en ampliaciones (mansardas o en extensión) de condominios tipo B de viviendas no económicas con proyectos aprobados (Ley 19.537) no procede autorizar las que excedan los coeficientes de constructibilidad y ocupación de suelo del predio total.
+- [[ddu-286]] — Aclara que el "destino residencial" del art. 5.1.12 inc. 2 OGUC incluye el hospedaje (art. 2.1.25 OGUC): en hoteles se cuentan para el coeficiente de constructibilidad las superficies útiles en subterráneo, habitables y no habitables.
 
 ### Es fundamento de
 - [[doc-cuadro-superficies]] — Cuadro con superficies parciales del proyecto y la carga de ocupación según destinos; base para normas urbanísticas, derechos y plazos. GENERADO, no es texto oficial.

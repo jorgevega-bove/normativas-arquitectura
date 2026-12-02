@@ -26,8 +26,8 @@ relaciones:
 ## Referenciado por
 
 ### Interpretado por
-- [[ddu-esp-06-07]] — Circular DDU-Específica N° 06/2007
-- [[ddu-esp-95-07]] — Circular DDU-Específica N° 95/2007
+- [[ddu-esp-06-07]] — Precisa cómo calcular los derechos municipales por modificación de proyectos de edificación (art. 5.1.14 N°5 OGUC): el presupuesto se calcula proporcionalmente sobre las superficies que modifican su estructura, y el aumento de superficie se cobra como obra nueva (1,5%).
+- [[ddu-esp-95-07]] — Señala que no se puede modificar el predio de un proyecto aprobado, ni de un conjunto armónico, mediante fusión o subdivisión, por generar un nuevo predio; la rectificación de deslindes sí es posible (art. 67 LGUC). Modificada por DDU 271 y DDU 300.
 
 ### Es fundamento de
 - [[form-1-3.1]] — Formulario con que propietario y arquitecto piden a la DOM modificar un permiso de obra menor de ampliación hasta 100 m² (art. 5.1.4 N° 1 A OGUC) antes de la recepción; antecedentes del art. 5.1.17, cuadros permiso otorgado vs. modificado y aporte Ley 20.958. GENERADO, no es texto oficial.

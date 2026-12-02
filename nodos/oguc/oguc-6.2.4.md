@@ -26,11 +26,11 @@ Asimismo, en áreas urbanas los predios con una vivienda social podrán subdivid
 ## Referenciado por
 
 ### Citado por
-- [[ddu-esp-84-07]] — Circular DDU-Específica N° 84/2007
+- [[ddu-esp-84-07]] — Precisa la normativa del cambio de destino de viviendas (art. 145 LGUC, arts. 5.1.4 N°3, 4.2.2 y 2.1.26 OGUC): se aplican las normas del PRC, el equipamiento no puede acceder por pasaje y, si la actividad pasa del 50% de la superficie, se requiere cambio de destino.
 
 ### Interpretado por
-- [[ddu-esp-54-09]] — Circular DDU-Específica N° 54/2009
-- [[ddu-esp-57-07]] — Circular DDU-Específica N° 57/2007
+- [[ddu-esp-54-09]] — En un predio afecto a utilidad pública no procede subdividir según el art. 6.2.4 OGUC; el propietario de vivienda económica o social solo puede construir otra vivienda en el mismo predio, y si quiere dividir debe cumplir todas las normas urbanísticas.
+- [[ddu-esp-57-07]] — Art. 6.2.4 OGUC: el predio con vivienda económica (DFL 2) puede, por una vez, subdividirse en dos o construir otra vivienda; si se subdivide, la nueva edificación cumple todas las normas, y si no, la nueva vivienda debe ser económica. Deja sin efecto la DDU-Esp. 48/2007.
 
 ### Es fundamento de
 - [[tramite-subdivision-predial]] — Cómo dividir un predio urbano en lotes sin abrir calles: permiso de subdivisión de la DOM (art. 3.1.2 OGUC), lotes con acceso a espacio público y superficie predial mínima, derechos del 2 % del avalúo fiscal, acta de observaciones con 60 días para subsanar; si el predio está afecto a utilidad pública es 'división afecta' (permiso con el legajo del art. 3.1.5) y obliga a urbanizar y ceder la franja afecta hasta 30 %, más cesiones voluntarias con autorización municipal; casos rurales, lotes de 2 ha y vivienda económica. GENERADO, no es texto oficial.

@@ -12,8 +12,8 @@ vigencia: modificado-parcialmente
 url_fuente: https://www.minvu.gob.cl/wp-content/uploads/2019/06/DDU-ESP-16-2008-modificada-por-DDU-498.pdf
 paginas: 2
 transcripcion: {metodo: 'imagen, doble pasada A/B + resolución', fecha: '2026-11-30', revisada: true, discrepancias_resueltas: 17}
-resumen: ''
-palabras_clave: []
+resumen: "Precisa que en predios irregulares sin límite de altura que se acogen a rasantes (art. 2.6.11 y ss. OGUC), la altura máxima resulta del volumen teórico y la sombra del proyecto no puede exceder la de este (art. 2.6.12). Numeral 4 reemplazado por DDU 498."
+palabras_clave: ["rasantes", "sombra proyectada", "art. 2.6.11 OGUC", "art. 2.6.12 OGUC", "volumen teórico", "predio irregular", "zona sin límite de altura", "DDU 168"]
 relaciones:
   interpreta: [oguc-2.6.11, oguc-2.6.12, def-oguc-volumen-teorico]
   cita: [lguc-4, oguc-2.6.3, ddu-168]
@@ -105,7 +105,7 @@ OFJ / MEB / MSB.
 ## Referenciado por
 
 ### Modificado por
-- [[ddu-498]] — Circular DDU 498
+- [[ddu-498]] — Corrige el punto 4 de la DDU-Específica 16/2008 sobre altura del volumen teórico en predio irregular sin límite de altura (art. 2.6.11 OGUC y ss.) y deja sin efecto la DDU-Específica 58/2007, ya recogida en la DDU 456.
 
 ### Mencionado en
 - [[tema-rasantes]] — Entrada para rasantes (80°, 70°, 60° por región), su punto y nivel de aplicación, el volumen teórico y la opción de superarlas por sombra proyectada (arts. 2.6.11 a 2.6.14 OGUC). GENERADO, no es texto oficial.

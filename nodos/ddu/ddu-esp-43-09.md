@@ -12,8 +12,8 @@ vigencia: vigente
 url_fuente: https://www.minvu.gob.cl/wp-content/uploads/2019/06/DDU-ESP-043-09.pdf
 paginas: 3
 transcripcion: {metodo: 'imagen, una pasada Opus + cotejo automático de cifras con OCR', fecha: '2026-11-30', revisada: false}
-resumen: ''
-palabras_clave: []
+resumen: "En loteos con o sin construcción simultánea, los terrenos cedidos para equipamiento (art. 70 LGUC, art. 2.2.5 OGUC) pasan al municipio con la recepción definitiva (art. 135 LGUC), que decide qué construir, salvo viviendas sociales, progresivas e infraestructura sanitaria, que deben construirlo."
+palabras_clave: ["loteo con construcción simultánea", "cesión de equipamiento", "art. 2.2.5 OGUC", "art. 70 LGUC", "art. 135 LGUC", "viviendas sociales", "loteo DFL 2", "terrenos cedidos"]
 relaciones:
   interpreta: [oguc-2.2.5, oguc-6.2.2, oguc-6.2.5]
   cita: [lguc-4, lguc-70, lguc-135, oguc-2.2.6, oguc-2.2.7]

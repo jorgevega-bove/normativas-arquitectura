@@ -12,8 +12,8 @@ vigencia: vigente
 url_fuente: https://www.minvu.gob.cl/wp-content/uploads/2019/06/DDU-ESP-083-07.pdf
 paginas: 2
 transcripcion: {metodo: 'imagen, una pasada Opus + cotejo automático de cifras con OCR', fecha: '2026-11-30', revisada: false}
-resumen: ''
-palabras_clave: []
+resumen: "Resuelve que la \"custodia residencial de enseres domésticos\" (bodegaje) se homologa a actividades productivas (art. 2.1.28 OGUC) y la clasifica la SEREMI de Salud; si es inofensiva, se asimila a equipamiento comercio o servicios. Los estacionamientos los fija el IPT."
+palabras_clave: ["art. 2.1.28 OGUC", "actividades productivas", "bodegaje", "custodia de enseres domésticos", "bodega", "uso de suelo", "estacionamientos", "clasificación sanitaria"]
 relaciones:
   interpreta: [oguc-2.1.28, def-oguc-1.1.2]
   cita: [lguc-4, oguc-4.14.1, oguc-4.14.2]

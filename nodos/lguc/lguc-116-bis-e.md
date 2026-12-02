@@ -46,14 +46,14 @@ Lo dispuesto en este artículo no será exigible para las torres soporte de ante
 ## Referenciado por
 
 ### Citado por
-- [[ddu-525]] — Circular DDU 525
+- [[ddu-525]] — Informa e instruye sobre las normas de la ley 21.718 (agilización de permisos) vigentes desde el 30.05.2025: publicidad mensual de permisos (art. 116 bis C), plazos de otorgamiento y reclamaciones (arts. 118 y 118 bis LGUC); incluye rectificaciones posteriores.
 - [[lguc-116-bis-f]] — Torres de antenas de más de 12 m exigen permiso de instalación de la DOM, con requisitos de diseño, notificación a vecinos y distanciamientos; municipios fijan zonas preferentes en espacio público.
 - [[lguc-116-bis-g]] — Torres de antenas de más de 3 y hasta 12 m requieren permiso del DOM, con aviso a vecinos 15 días antes y posible diseño alternativo; no se puede denegar por saturación.
 
 ### Interpretado por
-- [[ddu-252]] — Circular DDU 252
-- [[ddu-255]] — Circular DDU 255
-- [[ddu-274]] — Circular DDU 274
+- [[ddu-252]] — Instruye el régimen transitorio de los arts. 4 y 5 de la Ley 20.599 para torres soporte de antenas preexistentes: en territorios saturados, zonas de interés turístico y áreas sensibles, con obligación de colocalización o de minimizar y compensar el impacto, y los procedimientos respectivos.
+- [[ddu-255]] — Aclara el régimen de antenas y torres con aviso de instalación ingresado antes de la Ley 20.599 (11.06.2012): el aviso del art. 5.1.2 N°7 OGUC basta como título habilitante sin tramitar los arts. 116 bis E y siguientes, pero las obras deben respetar los plazos de la concesión; si no, se retiran.
+- [[ddu-274]] — Modifica la DDU 254 por dictámenes CGR 54.027/2013 y 68.987/2014: el "valor de reemplazo de la torre" del art. 4 transitorio de la Ley 20.599 es solo el conjunto de elementos soportantes (art. 116 bis E LGUC), sin antenas ni sistemas radiantes.
 
 ### Mencionado en
 - [[lguc-titulo-3-cap-2-parrafo-1]] — Permisos: artículos 116 a 120, incluidos los 116 bis A a I, 118 bis, ter y quáter, y 119 bis.

@@ -90,10 +90,10 @@ El anteproyecto aprobado mantendrá su vigencia por el plazo indicado en el art�
 ## Referenciado por
 
 ### Citado por
-- [[ddu-112]] — Circular DDU 112
-- [[ddu-165]] — Circular DDU 165
-- [[ddu-469]] — Circular DDU 469
-- [[ddu-547]] — Circular DDU 547
+- [[ddu-112]] — Instruye sobre el art. 1.4.11 OGUC: el anteproyecto aprobado mantiene vigentes las normas urbanísticas por 180 días (un año en casos mayores) para ingresar el permiso, pero no las normas técnicas de la OGUC.
+- [[ddu-165]] — Distribuye los formularios únicos nacionales para trámites ante las DOM (art. 1.4.3 OGUC), organizados en cinco grupos temáticos, que fijan los únicos antecedentes exigibles e incorporan las leyes 20.016 y 20.071.
+- [[ddu-469]] — Instruye sobre la habilitación normativa de terrenos (art. 4 de la Ley 21.450): terrenos aplicables, procedimiento para fijar normas urbanísticas especiales (resolución de inicio, aprobación del Concejo), evaluación ambiental y efectos. Modificada por DDU 480.
+- [[ddu-547]] — Instruye sobre el D.S. 5/2025, que modifica la OGUC en urbanizaciones voluntarias, y sistematiza el régimen de urbanización (arts. 2.2.4 y ss., LGUC arts. 65, 70, 134-136). Deja sin efecto las DDU 224, 294, 371, 476 y otras, y modifica varias.
 - [[oguc-1.4.11]] — Regula la aprobación de anteproyectos de loteo o edificación, que mantiene las condiciones urbanísticas por 180 días (1 año si loteo >5 ha, edificación >10.000 m2 o requiere otra repartición).
 - [[oguc-3.1.5]] — Legajo para permiso de loteo o división afecta y sus obras de urbanización: anteproyecto, plano, proyectos de urbanización, factibilidad sanitaria, memoria, mitigación vial (IMIV) y estudio de impacto urbano si corresponde.
 - [[oguc-5.1.5]] — Antecedentes para pedir a la DOM aprobar un anteproyecto de edificación: solicitud, CIP, planos, sombras, cuadro de superficies; en loteo con construcción simultánea suma los numerales 1, 2, 4 a 8 del 3.1.4. Revisor independiente voluntario.

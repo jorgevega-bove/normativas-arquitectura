@@ -12,8 +12,8 @@ vigencia: vigente
 url_fuente: https://www.minvu.gob.cl/wp-content/uploads/2019/06/DDU-ESP-002-07.pdf
 paginas: 2
 transcripcion: {metodo: 'imagen, una pasada Opus + cotejo automático de cifras con OCR', fecha: '2026-11-30', revisada: false}
-resumen: ''
-palabras_clave: []
+resumen: "Aclara que \"urbanización suficiente\" se asocia a la definición de subdivisión (art. 1.1.2 OGUC) y que las subdivisiones y construcciones en terreno rústico del art. 55 LGUC siguen el art. 2.1.19 OGUC; la SEREMI fija en su informe el grado mínimo de urbanización."
+palabras_clave: ["urbanización suficiente", "art. 55 LGUC", "art. 2.1.19 OGUC", "área rural", "subdivisión predial", "vivienda social", "SEREMI informe favorable", "art. 2.2.4 OGUC", "núcleo urbano"]
 relaciones:
   interpreta: [lguc-55, oguc-2.1.19]
   cita: [lguc-4, oguc-1.1.2, oguc-2.2.2, oguc-2.2.4, oguc-2.2.10, oguc-6.2.8, oguc-6.3.3]
@@ -104,7 +104,7 @@ Art. 55 LGUC Kart. 2.1.19 OGUC de división de predios rústicos.
 ## Referenciado por
 
 ### Modificado por
-- [[ddu-447]] — Circular DDU 447
+- [[ddu-447]] — Instruye a las DOM sobre las nuevas exigencias de la Ley 20.958 de Aportes al Espacio Público (mitigaciones directas y aportes, art. 70 y arts. 168 ss. LGUC, art. 2.2.5 bis OGUC). Modifica varias circulares y deja sin efecto la DDU 439 y DDU específicas 62/07 y 32/09.
 
 ### Mencionado en
 - [[tema-subdivision-loteo-urbanizacion]] — Entrada para dividir predios y urbanizar: subdivisión, loteo con urbanización, divisiones afectas, copropiedad en predio afecto, urbanizaciones voluntarias (D.S. 5/2025), cesiones obligatorias y voluntarias del art. 70 LGUC, urbanizador, garantías, recepción de urbanización y subdivisión rural. GENERADO.

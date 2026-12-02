@@ -26,5 +26,5 @@ relaciones:
 ## Referenciado por
 
 ### Interpretado por
-- [[ddu-450]] — Circular DDU 450
+- [[ddu-450]] — Los aerogeneradores (torre, rotor, aspas y buje) son instalaciones y no edificaciones, por lo que no requieren permiso de la DOM ni les aplican distanciamientos y rasantes (art. 2.6.3 OGUC); sí requieren permiso las edificaciones del parque eólico (art. 2.1.29 OGUC).
 <!-- generado:fin -->

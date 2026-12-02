@@ -208,26 +208,26 @@ e) Cuando los municipios establezcan zonas de tránsito calmado, conforme a lo d
 ## Referenciado por
 
 ### Citado por
-- [[ddu-198]] — Circular DDU 198
-- [[ddu-218]] — Circular DDU 218
-- [[ddu-351]] — Circular DDU 351
-- [[ddu-469]] — Circular DDU 469
-- [[ddu-509]] — Circular DDU 509
-- [[ddu-547]] — Circular DDU 547
+- [[ddu-198]] — Instruye que, según el art. 2.3.1 OGUC, el plan regulador comunal puede reclasificar una vía existente asimilándola a otra categoría (mayor o menor) de los arts. 2.3.2 y 2.3.3, aunque no cumpla anchos mínimos, para ajustarse a la realidad y decisiones locales de planificación.
+- [[ddu-218]] — Instruye sobre el uso de suelo infraestructura tras la modificación del art. 2.1.29 OGUC: las redes y trazados son siempre admitidos y se rigen por el organismo competente, mientras las instalaciones o edificaciones que no son red las regulan los planes dentro del límite urbano. Deja sin efecto la DDU 173.
+- [[ddu-351]] — Instruye sobre el D.S. 50/2015 (Ley 20.422) que incorpora la accesibilidad universal a la OGUC: nuevas definiciones, regímenes permanente y transitorio según fecha del permiso, ruta accesible en espacio público, condominios y edificios, y diseño de puertas, rampas y servicios higiénicos.
+- [[ddu-469]] — Instruye sobre la habilitación normativa de terrenos (art. 4 de la Ley 21.450): terrenos aplicables, procedimiento para fijar normas urbanísticas especiales (resolución de inicio, aprobación del Concejo), evaluación ambiental y efectos. Modificada por DDU 480.
+- [[ddu-509]] — Instruye la aplicación de la Ley 20.234 de saneamiento y regularización de loteos, con las modificaciones de las leyes 21.477 y 21.585: ámbito, requisitos, procedimiento ante DOM, recepciones y plazos. Deja sin efecto la DDU 314.
+- [[ddu-547]] — Instruye sobre el D.S. 5/2025, que modifica la OGUC en urbanizaciones voluntarias, y sistematiza el régimen de urbanización (arts. 2.2.4 y ss., LGUC arts. 65, 70, 134-136). Deja sin efecto las DDU 224, 294, 371, 476 y otras, y modifica varias.
 - [[oguc-1.4.4]] — La DOM emite el Certificado de Informaciones Previas (CIP) en 7 días (15 sin catastro) con las normas urbanísticas del predio; vale mientras no cambie la normativa. Detalla su contenido y el reclamo ante la Seremi.
 - [[oguc-2.1.10-bis]] — Materias del Plan Regulador Comunal: límite urbano, vialidad, utilidad pública, conservación histórica, zonificación (usos, constructibilidad, alturas, rasantes, densidad), integración social, cierros e incentivos (no en zonas típicas).
 - [[oguc-2.2.4-bis]] — Regula las urbanizaciones voluntarias desvinculadas de la división del suelo, en espacio público o dentro de un predio: requieren aprobación municipal previa y permiso DOM, con requisitos de trazado, conexión, garantía, cesión y plano con memoria.
 - [[oguc-2.3.1]] — La red vial pública la define el instrumento de planificación (trazado y ancho entre líneas oficiales); permite asimilar vías existentes y fija criterios supletorios. Solo son franjas afectas las vías graficadas en el plan.
 
 ### Interpretado por
-- [[ddu-107]] — Circular DDU 107
-- [[ddu-219]] — Circular DDU 219
-- [[ddu-223]] — Circular DDU 223
-- [[ddu-241]] — Circular DDU 241
-- [[ddu-279]] — Circular DDU 279
-- [[ddu-288]] — Circular DDU 288
-- [[ddu-esp-11-09]] — Circular DDU-Específica N° 11/2009
-- [[ddu-esp-11-10]] — Circular DDU-Específica N° 11/2010
+- [[ddu-107]] — Instruye sobre el art. 2.3.2 N°5 letra k) OGUC: en vías locales con acceso por un solo extremo (sin salida) la distancia máxima a la vía continua es 100 m, hasta 200 m con tramo inicial de 15 m entre líneas oficiales; aclara el caso de circunvalaciones.
+- [[ddu-219]] — Instruye el ámbito de acción del Plan Regulador Intercomunal o Metropolitano en área urbana y rural según el art. 2.1.7 OGUC (D.S. 10/2009): límite urbano, vialidad, infraestructura y actividades productivas de impacto intercomunal, densidades, áreas verdes. Deroga las DDU 26, 37, 146, 152 y 196.
+- [[ddu-223]] — Complementa la DDU 221 sobre el art. 2.1.36 OGUC: las escalas de equipamiento las fija la Ordenanza y no los planes, que solo pueden autorizar equipamientos mayores en vías de menor categoría; las denominaciones de escala en planes antiguos están derogadas.
+- [[ddu-241]] — Aclara que las ciclovías son obligaciones del urbanizador (art. 134 LGUC) cuando forman parte del perfil de la vía afecta a utilidad pública del plan regulador o están detalladas en un plano, y pueden incluirse en nuevas vías; deben cumplir el art. 2.3.2 OGUC.
+- [[ddu-279]] — Instruye sobre declaratorias de utilidad pública del art. 59 LGUC y del artículo transitorio de la Ley 20.791: alcance de "circulaciones", ámbitos de competencia de cada plan (arts. 2.1.3, 2.1.7, 2.1.10, 2.1.15 OGUC) y desafectación. Deja sin efecto las DDU 143, 215, 229 y 238, entre otras.
+- [[ddu-288]] — Informa el D.S. 109 de 2015 que modifica la OGUC en ciclovías y estacionamientos de bicicletas: nuevas definiciones, emplazamiento y segregación según velocidad (arts. 2.3.2 y 2.3.2 bis), dotación mínima de bicicletas (art. 2.4.1 bis) y artículo transitorio.
+- [[ddu-esp-11-09]] — Indica que para conjunto armónico (art. 2.6.4 OGUC) si el plan regulador no define el ancho de calzada de la vía enfrentada, se aplican supletoriamente los anchos del art. 2.3.2 OGUC; las obras de urbanización se tramitan según art. 3.1.6. Modificada por DDU 547.
+- [[ddu-esp-11-10]] — Aclara que una vía local (art. 2.3.2 N°5 OGUC) puede tener más de 11 m entre líneas oficiales, siendo 11 m el mínimo, con calzada de al menos 7 m; los ejemplos de la DDU 107 no constituyen precedente general.
 
 ### Es fundamento de
 - [[doc-autorizacion-municipal-urbanizacion-voluntaria]] — Aprobación previa de la municipalidad que exigen el art. 65 letra d) y el art. 70 LGUC para las urbanizaciones voluntarias desvinculadas de la división del suelo (art. 2.2.4 Bis OGUC) y para urbanizar y ceder más de lo obligatorio en loteos, divisiones afectas y copropiedad afecta (art. 2.2.4 inciso final); se pide con plano de perfil y memoria explicativa y se presenta luego a la DOM (arts. 3.1.4 N° 8 y 3.1.6 N° 3). GENERADO, no es texto oficial.

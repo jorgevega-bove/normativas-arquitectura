@@ -45,34 +45,34 @@ Las instalaciones o edificaciones de este tipo de uso que contemplen un proceso 
 ## Referenciado por
 
 ### Citado por
-- [[ddu-287]] — Circular DDU 287
-- [[ddu-327]] — Circular DDU 327
-- [[ddu-376]] — Circular DDU 376
-- [[ddu-481]] — Circular DDU 481
-- [[ddu-491]] — Circular DDU 491
-- [[ddu-esp-09-08]] — Circular DDU-Específica N° 09/2008
+- [[ddu-287]] — Revisa circulares a la luz de las leyes 20.417, 20.703, 20.772 y 20.791: deja sin efecto numerosas DDU (22, 23, 84, 123, 127, 157, 164, 174, 179, 201, 202, 261, 263, 273 y varias específicas) y modifica otras (156, 207, 218, 278), con el motivo de cada caso.
+- [[ddu-327]] — Concluye que una estación de servicio automotor en faja fiscal del MOP, en área urbana, requiere permiso de edificación (art. 116 LGUC): no es infraestructura ni obra del Estado, sino equipamiento clase comercio (art. 2.1.33 OGUC).
+- [[ddu-376]] — Concluye que un supermercado (equipamiento, clase comercio) con una panadería anexa no requiere calificación industrial del art. 4.14.2 OGUC para su permiso de edificación, pues esta exigencia rige para usos de actividades productivas.
+- [[ddu-481]] — Informa los cambios que el D.S. 57 (2018) introdujo a la OGUC para adecuarla a las leyes 21.078 y 21.074, e instruye sobre imagen objetivo, procedimiento de aprobación y actualización de IPT, entrada en vigencia y certificado de informaciones previas.
+- [[ddu-491]] — Los proyectos de infraestructura que no contemplan procesos de transformación pueden ser calificados por la SEREMI de Salud (art. 4.14.2 OGUC) para asimilarse a actividad productiva según el inciso final del art. 2.1.28 OGUC.
+- [[ddu-esp-09-08]] — Aclara que las obras de infraestructura que ejecuta el Estado en franjas fiscales de vialidad, incluso por concesión, no requieren permiso ni recepción del DOM (art. 116 inc. 3 LGUC), a diferencia de la infraestructura en suelo de uso Infraestructura.
 
 ### Interpretado por
-- [[ddu-205]] — Circular DDU 205
-- [[ddu-212]] — Circular DDU 212
-- [[ddu-218]] — Circular DDU 218
-- [[ddu-219]] — Circular DDU 219
-- [[ddu-323]] — Circular DDU 323
-- [[ddu-332]] — Circular DDU 332
-- [[ddu-450]] — Circular DDU 450
-- [[ddu-455]] — Circular DDU 455
-- [[ddu-459]] — Circular DDU 459
-- [[ddu-470]] — Circular DDU 470
-- [[ddu-477]] — Circular DDU 477
-- [[ddu-522]] — Circular DDU 522
-- [[ddu-524]] — Circular DDU 524
-- [[ddu-529]] — Circular DDU 529
-- [[ddu-esp-03-10]] — Circular DDU-Específica N° 03/2010
-- [[ddu-esp-10-09]] — Circular DDU-Específica N° 10/2009
-- [[ddu-esp-28-10]] — Circular DDU-Específica N° 28/2010
-- [[ddu-esp-41-07]] — Circular DDU-Específica N° 41/2007
-- [[ddu-esp-76-07]] — Circular DDU-Específica N° 76/2007
-- [[ddu-esp-79-07]] — Circular DDU-Específica N° 79/2007
+- [[ddu-205]] — Orienta a incorporar la seguridad ciudadana en los planes reguladores comunales: diagnóstico de delitos y factores físicos de inseguridad, y normas sobre cierros (altura y transparencia mayor al 60%, arts. 2.1.10, 2.5.1 y 4.13.7 OGUC), usos de suelo y otras normas urbanísticas.
+- [[ddu-212]] — Deja sin efecto la DDU 106: para fijar las fajas de protección de torres y tendidos eléctricos de alta tensión (arts. 2.1.17 N°4 y 5.1.9 OGUC) rige la norma del organismo competente, y el instrumento de planificación debe reconocerlas dentro del límite urbano.
+- [[ddu-218]] — Instruye sobre el uso de suelo infraestructura tras la modificación del art. 2.1.29 OGUC: las redes y trazados son siempre admitidos y se rigen por el organismo competente, mientras las instalaciones o edificaciones que no son red las regulan los planes dentro del límite urbano. Deja sin efecto la DDU 173.
+- [[ddu-219]] — Instruye el ámbito de acción del Plan Regulador Intercomunal o Metropolitano en área urbana y rural según el art. 2.1.7 OGUC (D.S. 10/2009): límite urbano, vialidad, infraestructura y actividades productivas de impacto intercomunal, densidades, áreas verdes. Deroga las DDU 26, 37, 146, 152 y 196.
+- [[ddu-323]] — Opina que un data center, por su función de transmisión de datos, corresponde al uso de suelo Infraestructura, específicamente infraestructura energética de telecomunicaciones (art. 2.1.29 OGUC). Complementa la DDU 218.
+- [[ddu-332]] — Indica que una infraestructura energética que no forma parte de una red (p. ej. central hidroeléctrica) no puede localizarse sobre el álveo o cauce según el IPT, porque las aguas no son uso de suelo; los permisos los dan las autoridades sectoriales (arts. 2.1.29 y 2.1.30 OGUC).
+- [[ddu-450]] — Los aerogeneradores (torre, rotor, aspas y buje) son instalaciones y no edificaciones, por lo que no requieren permiso de la DOM ni les aplican distanciamientos y rasantes (art. 2.6.3 OGUC); sí requieren permiso las edificaciones del parque eólico (art. 2.1.29 OGUC).
+- [[ddu-455]] — Recopila y complementa las instrucciones sobre el art. 55 LGUC y el DL 3.516: división de predios rústicos, subdivisiones y permisos de edificación en el área rural, y concepto de nuevo núcleo urbano. Modifica las DDU 267, 219 y 218 y deja sin efecto la DDU 216.
+- [[ddu-459]] — Las edificaciones, instalaciones y redes de calefacción distrital son infraestructura energética (art. 2.1.29 OGUC), pues la expresión "tales como" hace que el listado de la norma no sea taxativo.
+- [[ddu-470]] — Los proyectos de generación de hidrógeno son uso infraestructura energética (art. 2.1.29 OGUC); si el producto no es del sector energía (p. ej. amoníaco) es actividades productivas (art. 2.1.28). En área rural se aplica el art. 55 LGUC.
+- [[ddu-477]] — Las redes de fibra óptica y nodos de telecomunicaciones de proyectos subsidiados (FDT) son redes y trazados de infraestructura (art. 2.1.29 OGUC), siempre admitidos, y como obras del Estado no requieren permiso ni recepción de la DOM (art. 116 LGUC).
+- [[ddu-522]] — Instruye la normativa urbanística de sistemas de almacenamiento de energía con baterías: al no implicar procesos de transformación, no requieren calificación de la SEREMI de Salud (art. 2.1.29 inc. 5 y art. 4.14.2 OGUC); trata también uso de suelo y permiso.
+- [[ddu-524]] — Instruye que los proyectos de caletas pesqueras artesanales y sus obras conexas son uso de suelo infraestructura de transporte ejecutada por el Estado, por lo que no requieren permiso de edificación según el art. 116 inc. 4 LGUC (y art. 2.1.29 OGUC).
+- [[ddu-529]] — Instruye que las plantas desalinizadoras de agua de mar corresponden al uso de suelo infraestructura sanitaria (art. 2.1.29 OGUC), con calificación de SEREMI por su proceso de transformación; la exigencia de permiso de edificación se rige por la DDU 218.
+- [[ddu-esp-03-10]] — Instruye que las autorizaciones del art. 55 LGUC para centrales eólicas en área rural (infraestructura, art. 2.1.29 OGUC) se otorgan al conjunto de aerogeneradores y edificaciones complementarias, no a cada aerogenerador ni a todo el predio.
+- [[ddu-esp-10-09]] — Aclara que en el área rural de un plan regulador intercomunal o metropolitano, la infraestructura está siempre admitida (art. 2.1.29 inc. 4 OGUC), por lo que ese plan no puede regularla; se exige igualmente Ley 19.300 y art. 55 LGUC.
+- [[ddu-esp-28-10]] — Concluye que los electrodos de puesta a tierra asociados a una subestación eléctrica son componentes de conducción y, por tanto, redes o trazados de infraestructura energética según el art. 2.1.29 OGUC y la DDU 218.
+- [[ddu-esp-41-07]] — Es procedente ubicar cesiones de áreas verdes y vialidad en las franjas de protección y servidumbre de líneas de alta tensión, si el plan regulador las declara de utilidad pública (arts. 2.1.29, 2.2.5 y 5.1.9 OGUC); no se permiten construcciones bajo ellas.
+- [[ddu-esp-76-07]] — Concluye que la municipalidad solo puede permitir o prohibir antenas en bienes nacionales de uso público (art. 2.1.24 inc. 3° OGUC); en predios privados no puede prohibirlas, solo exigir mitigaciones y verificar distanciamientos (arts. 2.1.29, 2.6.3, 5.1.2 OGUC).
+- [[ddu-esp-79-07]] — Confirma que es procedente emplazar las cesiones de áreas verdes del art. 2.2.5 OGUC en franjas de servidumbre de redes de infraestructura, porque su destino es área verde, vialidad o el uso propio de la red (arts. 2.1.29 y 5.1.9 OGUC); remite a DDU-Esp. 41/2007.
 
 ### Mencionado en
 - [[oguc-titulo-2-cap-1]] — Planificación urbana y sus instrumentos: planes intercomunales, comunales y seccionales, límite urbano, imagen objetivo, participación, clases de equipamiento, usos de suelo y normas urbanísticas (arts. 2.1.1 a 2.1.43).

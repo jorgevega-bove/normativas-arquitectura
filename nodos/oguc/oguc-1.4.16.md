@@ -28,9 +28,9 @@ En caso de edificios de uso público y de aquellos que esta Ordenanza determina,
 ## Referenciado por
 
 ### Citado por
-- [[ddu-531]] — Circular DDU 531
-- [[ddu-esp-06-07]] — Circular DDU-Específica N° 06/2007
-- [[ddu-esp-22-07]] — Circular DDU-Específica N° 22/2007
+- [[ddu-531]] — Complementa la DDU 328: si un permiso ya tuvo modificaciones de proyecto aprobadas (art. 5.1.17 OGUC) antes de un cambio normativo, el límite del 5% de aumento de superficie del art. 5.1.18 se calcula sobre la superficie resultante de esas modificaciones.
+- [[ddu-esp-06-07]] — Precisa cómo calcular los derechos municipales por modificación de proyectos de edificación (art. 5.1.14 N°5 OGUC): el presupuesto se calcula proporcionalmente sobre las superficies que modifican su estructura, y el aumento de superficie se cobra como obra nueva (1,5%).
+- [[ddu-esp-22-07]] — Establece que no se puede subdividir un lote resultante de una división afecta a utilidad pública (art. 2.2.4 N°3 OGUC) mientras no se urbanice, ceda y recepcione la original; cabe urbanización garantizada (art. 129 LGUC, arts. 3.4.3 y 3.4.4). Modificada por DDU 547 y 549.
 
 ### Es fundamento de
 - [[doc-informe-revisor-independiente]] — Informe en formato tipo MINVU (grupo 15) en que el revisor independiente certifica que el proyecto u obra cumple la normativa; reduce plazos y derechos. Obligatorio en edificios de uso público. GENERADO, no es texto oficial.

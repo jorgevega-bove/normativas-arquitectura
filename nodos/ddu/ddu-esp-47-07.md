@@ -12,8 +12,8 @@ vigencia: vigente
 url_fuente: https://www.minvu.gob.cl/wp-content/uploads/2019/06/DDU-ESP-047-07.pdf
 paginas: 2
 transcripcion: {metodo: 'imagen, una pasada Opus + cotejo automático de cifras con OCR', fecha: '2026-11-30', revisada: false}
-resumen: ''
-palabras_clave: []
+resumen: "Terrazas y balcones forman parte de la fachada con vano (art. 1.1.2 OGUC), por lo que el distanciamiento de los arts. 4.1.13 y 4.1.14 OGUC se mide desde su paramento exterior."
+palabras_clave: ["terrazas", "balcones", "distanciamiento", "fachada con vano", "art. 4.1.13 OGUC", "art. 4.1.14 OGUC", "art. 1.1.2 OGUC", "edificios colectivos"]
 relaciones:
   interpreta: [oguc-4.1.13, oguc-4.1.14, def-oguc-fachada-con-vano]
   cita: [lguc-4, oguc-1.1.2]

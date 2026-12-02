@@ -38,20 +38,20 @@ En el caso de cuerpos salientes, se computará la superficie horizontal de ellos
 
 ### Citado por
 - [[ddu-091]] — Para el límite de uso no habitacional en viviendas económicas (art. 165 LGUC: 20% o 30%), la superficie edificada se calcula sobre el terreno natural, excluyendo los pisos subterráneos del art. 6.1.7 OGUC.
-- [[ddu-512]] — Circular DDU 512
+- [[ddu-512]] — El 5% de ocupación en áreas verdes y parques (art. 2.1.30 OGUC) se calcula sobre la superficie de cada parque, no del total del IPT; incluye edificaciones en primer piso, vías internas y estacionamientos sobre el terreno, no los subterráneos.
 - [[oguc-5.1.4]] — Antecedentes y trámite para obra menor (15 días), ampliación de vivienda social, regularización anterior a 1959, alteración, reparación, reconstrucción, cambio de destino, demolición e instalaciones de residuos; algunas con declaración jurada.
 - [[oguc-5.1.10]] — El coeficiente de ocupación de suelo se calcula con la superficie edificada del primer piso, determinada según el art. 5.1.11.
 - [[oguc-6.1.5]] — Para la superficie edificada de una vivienda no cuenta la parte de bienes comunes si es inferior al 20% de la vivienda; el excedente se prorratea y suma. Para derechos municipales se usa la superficie total sin la exención.
 
 ### Interpretado por
-- [[ddu-110]] — Circular DDU 110
-- [[ddu-158]] — Circular DDU 158
-- [[ddu-375]] — Circular DDU 375
-- [[ddu-521]] — Circular DDU 521
-- [[ddu-546]] — Circular DDU 546
-- [[ddu-esp-01-14]] — Circular DDU-Específica N° 01/2014
-- [[ddu-esp-30-09]] — Circular DDU-Específica N° 30/2009
-- [[ddu-esp-75-07]] — Circular DDU-Específica N° 75/2007
+- [[ddu-110]] — Instruye sobre el cálculo de la superficie edificada según el art. 5.1.11 OGUC (grado de cerramiento, altura y estructura de cubierta) y su aplicación en viviendas económicas del art. 6.1.5, incluida la base para derechos municipales.
+- [[ddu-158]] — Indica que en ampliaciones (mansardas o en extensión) de condominios tipo B de viviendas no económicas con proyectos aprobados (Ley 19.537) no procede autorizar las que excedan los coeficientes de constructibilidad y ocupación de suelo del predio total.
+- [[ddu-375]] — Instruye que cerrar balcones y terrazas (bienes comunes, Ley 19.537) en edificios en copropiedad exige permiso ante la DOM y afecta la superficie edificada según el grado de cerramiento (art. 5.1.11 OGUC), con efectos sobre los beneficios del DFL 2.
+- [[ddu-521]] — Informa la Ley 21.725, que amplía los plazos del procedimiento simplificado de regularización de viviendas de autoconstrucción (Ley 20.898), reemplaza formularios e imparte instrucciones. Deja sin efecto la DDU 467.
+- [[ddu-546]] — Precisa que las pérgolas que sean elementos exteriores sobrepuestos que no requieren cimientos (art. 5.1.2 N°2 OGUC), incluso con cubierta liviana, no necesitan permiso ni declaración jurada y no generan superficie edificada (art. 5.1.11); complementa la DDU 542.
+- [[ddu-esp-01-14]] — Complementa la DDU 110 sobre el cálculo de superficie edificada (art. 5.1.11 OGUC): terrazas o balcones con vacío en la losa, y espacios cubiertos abiertos por dos lados con apoyos separados del muro, computan el 50% de la superficie, descontando el vacío.
+- [[ddu-esp-30-09]] — Aclara que, para no contabilizar superficies abiertas con cubierta en volado (art. 5.1.11 OGUC), deben estar abiertas por dos o más lados convergentes sin muros ni pilares de apoyo, admitiendo solo arriostramientos menores; si no, se computan como superficie edificada.
+- [[ddu-esp-75-07]] — Explica dos métodos para calcular la superficie edificada de escaleras que no son vía de evacuación (100% por piso, art. 5.1.11 OGUC) y que bajo el plano inclinado de escaleras interiores solo se descuenta el área con altura inferior a 1,60 m.
 
 ### Es fundamento de
 - [[doc-cuadro-superficies]] — Cuadro con superficies parciales del proyecto y la carga de ocupación según destinos; base para normas urbanísticas, derechos y plazos. GENERADO, no es texto oficial.

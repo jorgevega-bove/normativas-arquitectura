@@ -28,10 +28,10 @@ Con el mérito de todos estos antecedentes, y un informe que justifique la propu
 ## Referenciado por
 
 ### Citado por
-- [[ddu-526]] — Circular DDU 526
+- [[ddu-526]] — Informa la puesta en marcha del Portal IPT (art. 28 undecies letra b LGUC), sistema público con el estado de los instrumentos de planificación; instruye cómo municipios y gobiernos regionales deben publicar sus IPT y cómo las SEREMI enlazan esa información.
 
 ### Interpretado por
-- [[ddu-283]] — Circular DDU 283
+- [[ddu-283]] — Instruye sobre los planos de detalle (art. 28 bis y art. 59 inc. 2 LGUC): solo grafican con exactitud una afectación de utilidad pública ya fijada por el plan regulador, sin crear ni modificar declaratorias; fija escala, plazo de seis meses, aprobación y publicidad.
 
 ### Mencionado en
 - [[lguc-titulo-2-cap-2-parrafo-preliminar]] — Ámbitos de competencia y medidas de transparencia en la planificación urbana: artículos 28 a 28 undecies.

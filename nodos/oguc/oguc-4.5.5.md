@@ -46,7 +46,7 @@ En salas cunas, ubicadas en pisos superiores al del terreno natural, las ventana
 ## Referenciado por
 
 ### Interpretado por
-- [[ddu-334]] — Circular DDU 334
+- [[ddu-334]] — Sobre locales escolares: la OGUC no regula el efecto del ancho de aleros o pasillos abiertos en la iluminación (art. 4.5.5; ver D.S. 548/1989), y la superficie de patio en terraza u otro recinto (art. 4.5.7) es excepción solo para salas cuna en pisos superiores.
 
 ### Mencionado en
 - [[oguc-titulo-4-cap-5]] — Locales escolares y hogares estudiantiles (arts. 4.5.1 a 4.5.14).

@@ -24,11 +24,11 @@ relaciones:
 ## Referenciado por
 
 ### Citado por
-- [[ddu-336]] — Circular DDU 336
-- [[ddu-402]] — Circular DDU 402
+- [[ddu-336]] — Precisa que en la evacuación el vestíbulo del art. 4.2.12 OGUC aplica a escaleras interiores, y que un pasillo en fondo de saco solo es pasillo protegido (largo máx. 30 m) si cumple a la vez todas las condiciones del art. 4.3.27; complementa DDU ESP. 02/2011 y 51/2009.
+- [[ddu-402]] — Precisa que una rampa de la ruta accesible en el piso de salida de un edificio debe tener un ancho mínimo igual al de la vía de evacuación de la que forma parte, calculado según los arts. 4.2.3 y ss. OGUC (art. 4.1.7). Complementa la DDU 351.
 
 ### Interpretado por
-- [[ddu-esp-33-10]] — Circular DDU-Específica N° 33/2010
+- [[ddu-esp-33-10]] — Complementa la DDU-Esp 60/2009: el área servida del art. 4.2.10 OGUC para dimensionar escaleras de evacuación comprende solo la superficie de los pisos superiores o inferiores al piso de salida que usan esa escalera, no el piso de salida (art. 4.2.3).
 
 ### Mencionado en
 - [[oguc-titulo-4-cap-2]] — Condiciones generales de seguridad: carga de ocupación, alturas mínimas, barandas, vías de evacuación, escaleras, pasillos, rampas, puertas de escape y señalización (arts. 4.2.1 a 4.2.29).

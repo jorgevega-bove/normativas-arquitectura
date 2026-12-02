@@ -26,7 +26,7 @@ relaciones:
 ## Referenciado por
 
 ### Interpretado por
-- [[ddu-552]] — Circular DDU 552
+- [[ddu-552]] — Precisa las profesiones idóneas de los especialistas que suscriben el estudio fundado de riesgo (art. 2.1.17 inc. 5 OGUC) en predios con falla geológica, según dictamen CGR E144502/2025: en general geólogo o ingeniero civil geólogo, y otros profesionales según la amenaza.
 
 ### Mencionado en
 - [[tema-areas-riesgo]] — Entrada para predios en áreas de riesgo (inundación, remoción, falla geológica, volcán) o zonas no edificables: art. 60 LGUC, 2.1.17 OGUC, estudio fundado de riesgo, protección costera. GENERADO.

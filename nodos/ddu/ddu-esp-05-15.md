@@ -12,8 +12,8 @@ vigencia: vigente
 url_fuente: https://www.minvu.gob.cl/wp-content/uploads/2019/06/DDU-ESPECIFICA-05-Cir0331.pdf
 paginas: 2
 transcripcion: {metodo: 'imagen, una pasada Opus + cotejo automático de cifras con OCR', fecha: '2026-11-30', revisada: false}
-resumen: ''
-palabras_clave: []
+resumen: "Instruye que, revocadas las declaratorias de utilidad pública según la Ley 20.791 (art. transitorio), la municipalidad debe fijar las normas urbanísticas de los terrenos desafectados en 3 meses; la SEREMI MINVU solo suple si la municipalidad no lo hace."
+palabras_clave: ["declaratoria de utilidad pública", "afectación de utilidad pública", "Ley 20.791", "artículo transitorio", "terrenos desafectados", "normas urbanísticas", "SEREMI MINVU", "plazo de tres meses"]
 relaciones:
   cita: [lguc-4]
   cita_externa: ['Ley 20.791, artículo transitorio, incisos segundo y tercero (en MAT. figura por errata como Ley N° 20.971)', 'Ley 20.285, art. 7, letra g']

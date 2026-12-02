@@ -52,7 +52,7 @@ El original de los Planos Seccionales se archivará, con todos sus antecedentes,
 ## Referenciado por
 
 ### Citado por
-- [[ddu-esp-01-08]] — Circular DDU-Específica N° 01/2008
+- [[ddu-esp-01-08]] — Precisa que en un conjunto armónico emplazado en dos o más predios (arts. 2.6.15 y 2.6.16 OGUC) la capacidad de edificación por destino se calcula como un solo predio y puede redistribuirse; no rigen rasantes ni distanciamientos entre predios del conjunto.
 - [[oguc-anexo-ds-103-2007]] — Transitorio del D.S. 103/2007: la facultad del art. 2.6.19 puede ejercerse hasta por dos años desde su publicación, con el procedimiento del art. 2.1.14 inciso segundo.
 
 ### Mencionado en

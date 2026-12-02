@@ -12,8 +12,8 @@ vigencia: vigente
 url_fuente: https://www.minvu.gob.cl/wp-content/uploads/2019/06/DDU-ESP-003-09.pdf
 paginas: 3
 transcripcion: {metodo: 'imagen, una pasada Opus + cotejo automático de cifras con OCR', fecha: '2026-11-30', revisada: false}
-resumen: ''
-palabras_clave: []
+resumen: "Aclara que el aumento de 30% de constructibilidad por fusión de predios (art. 63 LGUC) sigue vigente mientras el predio fusionado no se altere, aunque cambien las normas del plan regulador, y se aplica sobre el coeficiente vigente al ingreso. No puede reutilizarse tras demoliciones."
+palabras_clave: ["fusión de terrenos", "art. 63 LGUC", "incremento de constructibilidad 30%", "predio fusionado", "vigencia del beneficio", "coeficiente de constructibilidad", "demolición"]
 relaciones:
   interpreta: [lguc-63]
   cita: [lguc-4]

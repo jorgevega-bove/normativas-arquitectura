@@ -30,23 +30,23 @@ En aquellos casos en que el instrumento de planificación territorial permita la
 ## Referenciado por
 
 ### Citado por
-- [[ddu-219]] — Circular DDU 219
-- [[ddu-351]] — Circular DDU 351
-- [[ddu-376]] — Circular DDU 376
-- [[ddu-521]] — Circular DDU 521
+- [[ddu-219]] — Instruye el ámbito de acción del Plan Regulador Intercomunal o Metropolitano en área urbana y rural según el art. 2.1.7 OGUC (D.S. 10/2009): límite urbano, vialidad, infraestructura y actividades productivas de impacto intercomunal, densidades, áreas verdes. Deroga las DDU 26, 37, 146, 152 y 196.
+- [[ddu-351]] — Instruye sobre el D.S. 50/2015 (Ley 20.422) que incorpora la accesibilidad universal a la OGUC: nuevas definiciones, regímenes permanente y transitorio según fecha del permiso, ruta accesible en espacio público, condominios y edificios, y diseño de puertas, rampas y servicios higiénicos.
+- [[ddu-376]] — Concluye que un supermercado (equipamiento, clase comercio) con una panadería anexa no requiere calificación industrial del art. 4.14.2 OGUC para su permiso de edificación, pues esta exigencia rige para usos de actividades productivas.
+- [[ddu-521]] — Informa la Ley 21.725, que amplía los plazos del procedimiento simplificado de regularización de viviendas de autoconstrucción (Ley 20.898), reemplaza formularios e imparte instrucciones. Deja sin efecto la DDU 467.
 - [[oguc-5.1.4]] — Antecedentes y trámite para obra menor (15 días), ampliación de vivienda social, regularización anterior a 1959, alteración, reparación, reconstrucción, cambio de destino, demolición e instalaciones de residuos; algunas con declaración jurada.
 
 ### Interpretado por
-- [[ddu-205]] — Circular DDU 205
-- [[ddu-364]] — Circular DDU 364
-- [[ddu-380]] — Circular DDU 380
-- [[ddu-459]] — Circular DDU 459
-- [[ddu-470]] — Circular DDU 470
-- [[ddu-491]] — Circular DDU 491
-- [[ddu-505]] — Circular DDU 505
-- [[ddu-esp-29-07]] — Circular DDU-Específica N° 29/2007
-- [[ddu-esp-50-09]] — Circular DDU-Específica N° 50/2009
-- [[ddu-esp-83-07]] — Circular DDU-Específica N° 83/2007
+- [[ddu-205]] — Orienta a incorporar la seguridad ciudadana en los planes reguladores comunales: diagnóstico de delitos y factores físicos de inseguridad, y normas sobre cierros (altura y transparencia mayor al 60%, arts. 2.1.10, 2.5.1 y 4.13.7 OGUC), usos de suelo y otras normas urbanísticas.
+- [[ddu-364]] — Difunde el dictamen CGR 16.565/2016: las plantas de revisión técnica son instalaciones de impacto similar al industrial y pertenecen al uso Actividades Productivas (art. 2.1.28 OGUC); deja sin efecto pronunciamientos contrarios de la DDU.
+- [[ddu-380]] — Indica que si la Seremi de Salud califica una actividad productiva como inofensiva, el DOM no puede oponerse a asimilarla al equipamiento comercio o servicios (art. 2.1.28 OGUC); la calificación debe acompañar el anteproyecto y el informe de patente (art. 58 LGUC) debiera ser favorable.
+- [[ddu-459]] — Las edificaciones, instalaciones y redes de calefacción distrital son infraestructura energética (art. 2.1.29 OGUC), pues la expresión "tales como" hace que el listado de la norma no sea taxativo.
+- [[ddu-470]] — Los proyectos de generación de hidrógeno son uso infraestructura energética (art. 2.1.29 OGUC); si el producto no es del sector energía (p. ej. amoníaco) es actividades productivas (art. 2.1.28). En área rural se aplica el art. 55 LGUC.
+- [[ddu-491]] — Los proyectos de infraestructura que no contemplan procesos de transformación pueden ser calificados por la SEREMI de Salud (art. 4.14.2 OGUC) para asimilarse a actividad productiva según el inciso final del art. 2.1.28 OGUC.
+- [[ddu-505]] — Complementa la DDU 468 tras el dictamen CGR E420201/2023: una "dark kitchen" puede ser Equipamiento clase comercio (art. 2.1.33 OGUC) o Actividades Productivas (art. 2.1.28 OGUC), según atención a público y reparto, y se define caso a caso.
+- [[ddu-esp-29-07]] — Define actividades productivas (art. 2.1.28 OGUC) como instalaciones que elaboran productos industriales o de impacto similar; la SEREMI de Salud las califica caso a caso (art. 4.14.2). Complementada por DDU 430.
+- [[ddu-esp-50-09]] — Para otorgar permiso a proyectos de ampliación de establecimientos industriales o de bodegaje, la DOM debe exigir la calificación de la SEREMI de Salud (art. 4.14.2 OGUC), para verificar su concordancia con el uso de suelo (arts. 57 LGUC y 2.1.28 OGUC).
+- [[ddu-esp-83-07]] — Resuelve que la "custodia residencial de enseres domésticos" (bodegaje) se homologa a actividades productivas (art. 2.1.28 OGUC) y la clasifica la SEREMI de Salud; si es inofensiva, se asimila a equipamiento comercio o servicios. Los estacionamientos los fija el IPT.
 
 ### Mencionado en
 - [[oguc-titulo-2-cap-1]] — Planificación urbana y sus instrumentos: planes intercomunales, comunales y seccionales, límite urbano, imagen objetivo, participación, clases de equipamiento, usos de suelo y normas urbanísticas (arts. 2.1.1 a 2.1.43).

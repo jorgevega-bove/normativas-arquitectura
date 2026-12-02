@@ -36,11 +36,11 @@ c) Estudiar los programas anuales de desarrollo comunal para la materialización
 ## Referenciado por
 
 ### Citado por
-- [[ddu-287]] — Circular DDU 287
+- [[ddu-287]] — Revisa circulares a la luz de las leyes 20.417, 20.703, 20.772 y 20.791: deja sin efecto numerosas DDU (22, 23, 84, 123, 127, 157, 164, 174, 179, 201, 202, 261, 263, 273 y varias específicas) y modifica otras (156, 207, 218, 278), con el motivo de cada caso.
 
 ### Interpretado por
-- [[ddu-076]] — Circular DDU 76
-- [[ddu-530]] — Circular DDU 530
+- [[ddu-076]] — Transcribe dictamen de Contraloría: tras la Ley 19.602 el art. 10 LGUC quedó tácitamente derogado, por lo que el Asesor Urbanista no autoriza los conjuntos armónicos; basta la autorización de la Dirección de Obras Municipales.
+- [[ddu-530]] — Informa la publicación de la ley 21.807, que moderniza el sistema de planificación territorial, y resume sus principales modificaciones a la LGUC, a leyes orgánicas y sus disposiciones transitorias.
 
 ### Mencionado en
 - [[lguc-titulo-1-cap-2]] — Funcionarios: artículos 8 a 15 de la LGUC.

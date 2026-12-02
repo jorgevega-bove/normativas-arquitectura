@@ -49,15 +49,15 @@ Lo dispuesto en los artículos 12 y 118 bis será aplicable al caso de las resol
 ## Referenciado por
 
 ### Citado por
-- [[ddu-407]] — Circular DDU 407
-- [[ddu-447]] — Circular DDU 447
-- [[ddu-449]] — Circular DDU 449
-- [[ddu-466]] — Circular DDU 466
-- [[ddu-469]] — Circular DDU 469
-- [[ddu-504]] — Circular DDU 504
-- [[ddu-509]] — Circular DDU 509
-- [[ddu-525]] — Circular DDU 525
-- [[ddu-esp-38-07]] — Circular DDU-Específica N° 38/2007
+- [[ddu-407]] — Precisa que según el art. 3.1.3 OGUC puede aprobarse un anteproyecto sobre predios por fusionar, aunque tengan edificaciones recibidas o permisos vigentes. La fusión no invalida las recepciones, pero genera discordancia con los permisos vigentes, otorgados para predios determinados.
+- [[ddu-447]] — Instruye a las DOM sobre las nuevas exigencias de la Ley 20.958 de Aportes al Espacio Público (mitigaciones directas y aportes, art. 70 y arts. 168 ss. LGUC, art. 2.2.5 bis OGUC). Modifica varias circulares y deja sin efecto la DDU 439 y DDU específicas 62/07 y 32/09.
+- [[ddu-449]] — Informa que el DS 16/2020 modificó el DS 14/2017 por la Ley 21.284, difiriendo la exigibilidad de la Ley de Aportes (18.11.2020 aportes; 18.11.2021 mitigaciones); entre ambas fechas solo cabe aportes en dinero (art. 70 LGUC). Modificada por DDU 547.
+- [[ddu-466]] — Informa la Ley 21.450 sobre integración social en la planificación urbana, gestión de suelo y Plan de Emergencia Habitacional, que modifica la LGUC (nuevas exigencias e incentivos en planes, planes maestros de regeneración) y las leyes orgánicas del MINVU. Modificada por DDU 480.
+- [[ddu-469]] — Instruye sobre la habilitación normativa de terrenos (art. 4 de la Ley 21.450): terrenos aplicables, procedimiento para fijar normas urbanísticas especiales (resolución de inicio, aprobación del Concejo), evaluación ambiental y efectos. Modificada por DDU 480.
+- [[ddu-504]] — Instruye la recepción definitiva de edificaciones en loteos con construcción simultánea con urbanización garantizada (arts. 129, 136 y 144 LGUC): requiere solicitud de recepción y habilitación independiente. Deja sin efecto la DDU 132.
+- [[ddu-509]] — Instruye la aplicación de la Ley 20.234 de saneamiento y regularización de loteos, con las modificaciones de las leyes 21.477 y 21.585: ámbito, requisitos, procedimiento ante DOM, recepciones y plazos. Deja sin efecto la DDU 314.
+- [[ddu-525]] — Informa e instruye sobre las normas de la ley 21.718 (agilización de permisos) vigentes desde el 30.05.2025: publicidad mensual de permisos (art. 116 bis C), plazos de otorgamiento y reclamaciones (arts. 118 y 118 bis LGUC); incluye rectificaciones posteriores.
+- [[ddu-esp-38-07]] — Complementa las DDU 182 y Específica 23: el art. 133 LGUC está tácitamente derogado desde 1980, no aplica la "regularización forzada"; la DOM revisa solo normas urbanísticas y otorga el permiso si el proyecto las cumple, previo pago de derechos.
 - [[ley-21442-articulo-segundo]] — Modifica la LGUC: añade al plan de emergencia y a la seguridad en los arts. 18, 105, 142 y 144, reemplazando "plan de evacuación" por "plan de emergencia" y "señalética" por "señalización".
 - [[ley-21442-transitorio-4]] — Los planes de emergencia y de evacuación (art. 40 de la ley y art. 144 LGUC) se elaboran y actualizan según la Norma Técnica que oficialice el Minvu.
 - [[oguc-1.4.7]] — Cuando la DOM omite verificar antecedentes (art. 116 bis A LGUC), la responsabilidad recae en el revisor independiente o arquitecto. Define "sin más trámite" (15 días) y ajuste al anteproyecto (constructibilidad hasta +20%).
@@ -65,17 +65,17 @@ Lo dispuesto en los artículos 12 y 118 bis será aplicable al caso de las resol
 - [[oguc-3.3.1]] — Garantía de obras de urbanización pendientes: la DOM fija plazo de ejecución y exige garantía por el monto total; se puede reemplazar o ampliar plazo por fuerza mayor. No procede urbanización garantizada para urbanizaciones voluntarias (2.2.4 Bis).
 
 ### Interpretado por
-- [[ddu-235]] — Circular DDU 235
-- [[ddu-273]] — Circular DDU 273
-- [[ddu-278]] — Circular DDU 278
-- [[ddu-284]] — Circular DDU 284
-- [[ddu-457]] — Circular DDU 457
-- [[ddu-488]] — Circular DDU 488
-- [[ddu-501]] — Circular DDU 501
-- [[ddu-508]] — Circular DDU 508
-- [[ddu-511]] — Circular DDU 511
-- [[ddu-513]] — Circular DDU 513
-- [[ddu-esp-17-10]] — Circular DDU-Específica N° 17/2010
+- [[ddu-235]] — Tras la Ley 20.389 que modificó los arts. 142 y 144 LGUC, entrega criterios para el Plan de Evacuación que debe ingresarse a Bomberos al pedir recepción definitiva de edificios con carga de ocupación de 100 o más personas: contenido, autor especialista y objetivos.
+- [[ddu-273]] — Instruye sobre las modificaciones de la Ley 20.703 a la LGUC: responsabilidades del arquitecto, calculista, constructor, revisor independiente e ITO (arts. 18, 143, 144), y registros de ITO y revisores de cálculo estructural. Deja sin efecto las DDU 206 y 264.
+- [[ddu-278]] — Instruye sobre la Ley 20.703: el DOM revisa solo normas urbanísticas (art. 116 LGUC), observa en un solo acto (art. 1.4.9 OGUC) y aplica lo mismo en la recepción (art. 144); denuncia a la SEREMI al revisor independiente que incumpla. Deja sin efecto la DDU 233.
+- [[ddu-284]] — Reitera que la revisión de la DOM debe centrarse en las normas urbanísticas sin observaciones dilatorias, y que se respeten los plazos del art. 118 LGUC y los de reclamación ante la SEREMI (art. 1.4.12 OGUC). Complementa la DDU 278; luego modificada por la DDU 525.
+- [[ddu-457]] — Las solicitudes de permisos, autorizaciones y recepciones solo pueden ser suscritas por un arquitecto (y un profesional por ámbito de actuación), no por dos o más, según los arts. 18, 135 y 144 LGUC y los arts. 5.1.4 a 5.1.6 OGUC.
+- [[ddu-488]] — Instruye sobre el art. 25 bis de la Ley 19.300 en la recepción definitiva (art. 144 LGUC): la DOM no puede recibir proyectos del art. 10 de dicha ley sin resolución de calificación ambiental favorable, y puede verificar la pertinencia de ingreso al SEIA.
+- [[ddu-501]] — La DOM no puede exigir la resolución de pertinencia ambiental para otorgar la recepción definitiva; su presentación es voluntaria (art. 25 bis ley 19.300). Complementa y modifica los puntos 11 y 15 de la DDU 488.
+- [[ddu-508]] — Informa que el art. 5.2.6 OGUC no impide que la DOM revise anticipadamente antecedentes de la recepción definitiva en proyectos del plan de emergencia habitacional (art. 13 Ley 21.450), sin exigir nuevas revisiones.
+- [[ddu-511]] — Informa la publicación de la Ley 21.718 sobre agilización de permisos de construcción y sus fechas de vigencia por grupos (14.01.2025, 30.05.2025 y sujetas a OGUC); incorpora el frente predial mínimo. Deja sin efecto la DDU 487.
+- [[ddu-513]] — Informa e instruye sobre las modificaciones de la Ley 21.718 a la LGUC (arts. 11, 12, 116, 116 bis, 143, 144, 145 bis, entre otros) y a la Ley 21.450 que rigen desde el 14.01.2025, sobre permisos, plazos y recepciones.
+- [[ddu-esp-17-10]] — Aclara que el plan de evacuación exigido por el inc. 3 del art. 144 LGUC (Ley 20.389) para la recepción definitiva de edificios con carga de ocupación igual o superior a 100 personas se aplica incluso a obras con permiso anterior a la ley.
 
 ### Es fundamento de
 - [[actor-arquitecto-proyectista]] — Arquitecto autor del proyecto: firma la solicitud y los planos, responde por superficies y niveles declarados, y en una sola vivienda puede informar bajo declaración jurada o actuar como revisor. GENERADO, no es texto oficial.

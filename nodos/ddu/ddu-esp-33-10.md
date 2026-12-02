@@ -12,8 +12,8 @@ vigencia: vigente
 url_fuente: https://www.minvu.gob.cl/wp-content/uploads/2019/06/DDU-ESP-033-10.pdf
 paginas: 2
 transcripcion: {metodo: 'imagen, una pasada Opus + cotejo automático de cifras con OCR', fecha: '2026-11-30', revisada: false}
-resumen: ''
-palabras_clave: []
+resumen: "Complementa la DDU-Esp 60/2009: el área servida del art. 4.2.10 OGUC para dimensionar escaleras de evacuación comprende solo la superficie de los pisos superiores o inferiores al piso de salida que usan esa escalera, no el piso de salida (art. 4.2.3)."
+palabras_clave: ["art. 4.2.10 OGUC", "área servida", "escalera de evacuación", "vía de evacuación", "carga de ocupación", "art. 4.2.3 OGUC", "piso de salida", "seguridad"]
 relaciones:
   interpreta: [oguc-4.2.10, oguc-4.2.3]
   cita: [lguc-4]

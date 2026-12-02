@@ -28,11 +28,11 @@ Las empresas a las que corresponda proveer a la obra de servicios sanitarios y d
 ## Referenciado por
 
 ### Citado por
-- [[ddu-esp-40-09]] — Circular DDU-Específica N° 40/2009
-- [[ddu-esp-72-07]] — Circular DDU-Específica N° 72/2007
+- [[ddu-esp-40-09]] — Un estadio nuevo debe cumplir protección contra incendio (arts. 4.3.1, 4.3.3 a 4.3.5 OGUC) aunque no figure en las tablas del 4.3.4; su techumbre tipo marquesina debe protegerse, salvo que cumpla las excepciones del 4.3.5 n° 6. Menciona la Ley 20.324.
+- [[ddu-esp-72-07]] — Aclara que el art. 5.2.6 N°7 OGUC exige certificados de ensayes de hormigón en la recepción definitiva de toda obra que use hormigón (NCh 170), realizados por laboratorios inscritos en el MINVU; los profesionales determinan los ensayes necesarios.
 
 ### Interpretado por
-- [[ddu-511]] — Circular DDU 511
+- [[ddu-511]] — Informa la publicación de la Ley 21.718 sobre agilización de permisos de construcción y sus fechas de vigencia por grupos (14.01.2025, 30.05.2025 y sujetas a OGUC); incorpora el frente predial mínimo. Deja sin efecto la DDU 487.
 
 ### Mencionado en
 - [[lguc-titulo-3-cap-1-parrafo-1]] — Diseño de obras de urbanización y edificación: artículos 105 y 106.

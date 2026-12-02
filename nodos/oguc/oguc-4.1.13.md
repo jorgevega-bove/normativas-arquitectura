@@ -41,9 +41,9 @@ Los Planes Reguladores Comunales, según sean las características ambientales, 
 ## Referenciado por
 
 ### Interpretado por
-- [[ddu-192]] — Circular DDU 192
-- [[ddu-353]] — Circular DDU 353
-- [[ddu-esp-47-07]] — Circular DDU-Específica N° 47/2007
+- [[ddu-192]] — Instruye que un condominio tipo B (Ley 19.537) puede acogerse a la ley con solo el certificado de la DOM sobre urbanización, sin exigir proyecto de edificación simultáneo; si hay un solo permiso se aplican distanciamientos de los arts. 4.1.13 o 4.1.15 OGUC, y si son individuales, los del art. 2.6.3.
+- [[ddu-353]] — Confirma que tras la Ley 20.741 pueden edificarse condominios tipo A en los sitios resultantes de un condominio tipo B, y fija instrucciones: un solo certificado, superficie predial mínima, rasantes y constructibilidad sobre el predio total, reglamento y plano generales (Ley 19.537).
+- [[ddu-esp-47-07]] — Terrazas y balcones forman parte de la fachada con vano (art. 1.1.2 OGUC), por lo que el distanciamiento de los arts. 4.1.13 y 4.1.14 OGUC se mide desde su paramento exterior.
 
 ### Mencionado en
 - [[oguc-titulo-4-cap-1]] — Condiciones de habitabilidad: requisitos de diseño, accesibilidad, iluminación, ventilación y dimensiones de las edificaciones (arts. 4.1.1 a 4.1.17).

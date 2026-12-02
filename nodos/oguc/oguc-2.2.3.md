@@ -26,12 +26,12 @@ Sin embargo, se deberán considerar las obras de infraestructura sanitaria, tale
 ## Referenciado por
 
 ### Citado por
-- [[ddu-335]] — Circular DDU 335
-- [[ddu-502]] — Circular DDU 502
-- [[ddu-504]] — Circular DDU 504
+- [[ddu-335]] — Unifica criterios sobre la Ley 20.943 (arts. 55, 116 y 146 LGUC): equipamientos de salud, educación, seguridad y culto con carga bajo 1.000 personas se admiten siempre en área rural con informe de la SEREMI Minvu; también precisa urbanización e infraestructura del Estado.
+- [[ddu-502]] — Precisa el alcance de la carta de resguardo del SERVIU (art. 129 inc. 3 LGUC, modificado por Ley 21.558): garantiza la urbanización que ejecuta el propio SERVIU, y permite recepcionar viviendas y equipamiento aun sin urbanización recibida.
+- [[ddu-504]] — Instruye la recepción definitiva de edificaciones en loteos con construcción simultánea con urbanización garantizada (arts. 129, 136 y 144 LGUC): requiere solicitud de recepción y habilitación independiente. Deja sin efecto la DDU 132.
 
 ### Interpretado por
-- [[ddu-547]] — Circular DDU 547
+- [[ddu-547]] — Instruye sobre el D.S. 5/2025, que modifica la OGUC en urbanizaciones voluntarias, y sistematiza el régimen de urbanización (arts. 2.2.4 y ss., LGUC arts. 65, 70, 134-136). Deja sin efecto las DDU 224, 294, 371, 476 y otras, y modifica varias.
 
 ### Mencionado en
 - [[oguc-titulo-2-cap-2]] — Normas de urbanización, estándares de obras fuera del terreno propio, cesiones y aportes al espacio público (incluido su cumplimiento alternativo y pago en dinero) (arts. 2.2.1 a 2.2.10).

@@ -71,22 +71,22 @@ Tratándose de la recepción definitiva de proyectos de loteo o de proyectos de 
 ## Referenciado por
 
 ### Citado por
-- [[ddu-165]] — Circular DDU 165
-- [[ddu-326]] — Circular DDU 326
-- [[ddu-447]] — Circular DDU 447
-- [[ddu-449]] — Circular DDU 449
-- [[ddu-501]] — Circular DDU 501
-- [[ddu-504]] — Circular DDU 504
-- [[ddu-528]] — Circular DDU 528
-- [[ddu-esp-11-09]] — Circular DDU-Específica N° 11/2009
+- [[ddu-165]] — Distribuye los formularios únicos nacionales para trámites ante las DOM (art. 1.4.3 OGUC), organizados en cinco grupos temáticos, que fijan los únicos antecedentes exigibles e incorporan las leyes 20.016 y 20.071.
+- [[ddu-326]] — Aclara el inciso quinto del art. 5.2.6 OGUC: la verificación del buen estado de aceras, soleras y pavimentos para la recepción definitiva corresponde a la DOM, no al SERVIU (dictamen CGR 23.506/2016).
+- [[ddu-447]] — Instruye a las DOM sobre las nuevas exigencias de la Ley 20.958 de Aportes al Espacio Público (mitigaciones directas y aportes, art. 70 y arts. 168 ss. LGUC, art. 2.2.5 bis OGUC). Modifica varias circulares y deja sin efecto la DDU 439 y DDU específicas 62/07 y 32/09.
+- [[ddu-449]] — Informa que el DS 16/2020 modificó el DS 14/2017 por la Ley 21.284, difiriendo la exigibilidad de la Ley de Aportes (18.11.2020 aportes; 18.11.2021 mitigaciones); entre ambas fechas solo cabe aportes en dinero (art. 70 LGUC). Modificada por DDU 547.
+- [[ddu-501]] — La DOM no puede exigir la resolución de pertinencia ambiental para otorgar la recepción definitiva; su presentación es voluntaria (art. 25 bis ley 19.300). Complementa y modifica los puntos 11 y 15 de la DDU 488.
+- [[ddu-504]] — Instruye la recepción definitiva de edificaciones en loteos con construcción simultánea con urbanización garantizada (arts. 129, 136 y 144 LGUC): requiere solicitud de recepción y habilitación independiente. Deja sin efecto la DDU 132.
+- [[ddu-528]] — Instruye que las ordenanzas municipales solo pueden exigir tratamiento del espacio público (mobiliario, iluminación, pavimentos peatonales, vegetación) en obras de urbanización y superficies cedidas (art. 3.2.11 OGUC); no pueden añadir exigencias propias de la LGUC/OGUC. Recoge el dictamen CGR E111407/2025.
+- [[ddu-esp-11-09]] — Indica que para conjunto armónico (art. 2.6.4 OGUC) si el plan regulador no define el ancho de calzada de la vía enfrentada, se aplican supletoriamente los anchos del art. 2.3.2 OGUC; las obras de urbanización se tramitan según art. 3.1.6. Modificada por DDU 547.
 - [[oguc-3.4.1-bis]] — Si la recepción incluye terrenos cedidos para equipamiento (art. 70 LGUC), se exige certificado del Conservador de Bienes Raíces sin gravámenes y certificados de SII y servicios básicos sin deudas.
 - [[oguc-5.2.5]] — Recepción definitiva total o parcial: la pide el propietario; con revisor independiente la DOM revisa solo lo urbanístico (obligatorio en edificios de uso público); deben acompañarse los certificados del art. 5.2.6.
 
 ### Interpretado por
-- [[ddu-287]] — Circular DDU 287
-- [[ddu-488]] — Circular DDU 488
-- [[ddu-547]] — Circular DDU 547
-- [[ddu-esp-55-09]] — Circular DDU-Específica N° 55/2009
+- [[ddu-287]] — Revisa circulares a la luz de las leyes 20.417, 20.703, 20.772 y 20.791: deja sin efecto numerosas DDU (22, 23, 84, 123, 127, 157, 164, 174, 179, 201, 202, 261, 263, 273 y varias específicas) y modifica otras (156, 207, 218, 278), con el motivo de cada caso.
+- [[ddu-488]] — Instruye sobre el art. 25 bis de la Ley 19.300 en la recepción definitiva (art. 144 LGUC): la DOM no puede recibir proyectos del art. 10 de dicha ley sin resolución de calificación ambiental favorable, y puede verificar la pertinencia de ingreso al SEIA.
+- [[ddu-547]] — Instruye sobre el D.S. 5/2025, que modifica la OGUC en urbanizaciones voluntarias, y sistematiza el régimen de urbanización (arts. 2.2.4 y ss., LGUC arts. 65, 70, 134-136). Deja sin efecto las DDU 224, 294, 371, 476 y otras, y modifica varias.
+- [[ddu-esp-55-09]] — Las plantaciones y obras de ornato (art. 3.2.11 OGUC) son parte de las obras de urbanización: su proyecto va con la solicitud de permiso y debe ser aprobado y recibido por la DOM (arts. 3.1.5 y 3.4.1). Modificada por la DDU 547 (2026) en los puntos 2 y 4.
 
 ### Es fundamento de
 - [[doc-certificados-ejecucion-urbanizacion]] — Certificados que emiten SERVIU, empresas sanitarias, eléctricas y de gas, la municipalidad y otros organismos acreditando que se ejecutaron las obras de urbanización; requisito de la recepción definitiva de las obras de urbanización de loteos, divisiones afectas, copropiedad afecta y urbanizaciones voluntarias (art. 3.4.1 OGUC). GENERADO, no es texto oficial.

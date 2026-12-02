@@ -32,7 +32,7 @@ La salida del ducto al exterior, salvo especificación distinta contemplada en e
 ## Referenciado por
 
 ### Citado por
-- [[ddu-503]] — Circular DDU 503
+- [[ddu-503]] — En alteraciones y ampliaciones de edificios colectivos de vivienda económica social, la altura mínima de piso a cielo (art. 4.1.1 OGUC) puede exceptuarse: la DOM puede autorizarlo en alteraciones y el art. 6.1.11 OGUC lo exceptúa en ampliaciones.
 - [[oguc-6.4.1]] — Las condiciones arquitectónicas de la vivienda económica quedan a iniciativa del arquitecto, respetando habitabilidad (4.1.1 a 4.1.3). Fija programa mínimo de recintos y permite 16 m2 exteriores adicionales en regiones del sur y austral.
 
 ### Mencionado en

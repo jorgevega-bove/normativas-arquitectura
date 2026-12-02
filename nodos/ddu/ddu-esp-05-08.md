@@ -12,8 +12,8 @@ vigencia: vigente
 url_fuente: https://www.minvu.gob.cl/wp-content/uploads/2019/06/DDU-ESP-005-08.pdf
 paginas: 2
 transcripcion: {metodo: 'imagen, una pasada Opus + cotejo automático de cifras con OCR', fecha: '2026-11-30', revisada: false}
-resumen: ''
-palabras_clave: []
+resumen: "Aclara que si el plan regulador fija la altura en metros y en pisos, el beneficio de 25% de mayor altura del conjunto armónico (art. 2.6.9 OGUC) no puede exceder 25% en ninguna de las dos medidas, ambas deben cumplirse en paralelo."
+palabras_clave: ["art. 2.6.9 OGUC", "conjunto armónico", "altura máxima", "25% mayor altura", "altura en pisos y metros", "art. 2.1.23 OGUC", "fracción de piso"]
 relaciones:
   interpreta: [oguc-2.6.9, oguc-2.1.23]
   cita: [lguc-4]

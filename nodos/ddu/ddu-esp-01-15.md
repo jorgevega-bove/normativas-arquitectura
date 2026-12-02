@@ -12,8 +12,8 @@ vigencia: vigente
 url_fuente: https://www.minvu.gob.cl/wp-content/uploads/2019/06/DDU-ESPECIFICA-01-Cir.0079.pdf
 paginas: 2
 transcripcion: {metodo: 'imagen, una pasada Opus + cotejo automático de cifras con OCR', fecha: '2026-11-30', revisada: false}
-resumen: ''
-palabras_clave: []
+resumen: "Instruye que, si un predio está en dos zonas del plan regulador con distinta superficie predial mínima, la condición de dimensión del conjunto armónico (art. 2.6.4 N°1 a OGUC) se cumple si la superficie total iguala la suma ponderada de 5 veces cada superficie mínima."
+palabras_clave: ["conjunto armónico", "art. 2.6.4 OGUC", "superficie predial mínima", "dos zonas", "condición de dimensión", "cinco veces superficie predial", "cálculo ponderado", "normas urbanísticas"]
 relaciones:
   interpreta: [oguc-2.6.4]
   cita: [lguc-4]

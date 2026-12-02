@@ -26,7 +26,7 @@ El control de calidad de los materiales establecidos en el inciso anterior será
 ## Referenciado por
 
 ### Citado por
-- [[ddu-esp-72-07]] — Circular DDU-Específica N° 72/2007
+- [[ddu-esp-72-07]] — Aclara que el art. 5.2.6 N°7 OGUC exige certificados de ensayes de hormigón en la recepción definitiva de toda obra que use hormigón (NCh 170), realizados por laboratorios inscritos en el MINVU; los profesionales determinan los ensayes necesarios.
 
 ### Mencionado en
 - [[oguc-titulo-5-cap-5]] — Capítulo sobre materiales de construcción (arts. 5.5.1 a 5.5.7).

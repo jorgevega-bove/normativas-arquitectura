@@ -12,8 +12,8 @@ vigencia: vigente
 url_fuente: https://www.minvu.gob.cl/wp-content/uploads/2019/06/DDU-ESP-041-09.pdf
 paginas: 4
 transcripcion: {metodo: 'imagen, una pasada Opus + cotejo automático de cifras con OCR', fecha: '2026-11-30', revisada: false}
-resumen: ''
-palabras_clave: []
+resumen: "Según los arts. 5.3.2, 5.6.6 y 5.6.8 OGUC, en construcciones de madera clases E y H toda la madera estructural y de terminación debe preservarse (NCh 819); en las demás clases, solo las maderas de categoría 5 \"no durables\"."
+palabras_clave: ["madera", "preservación de la madera", "art. 5.3.2 OGUC", "art. 5.6.8 OGUC", "art. 5.6.6 OGUC", "NCh 819", "durabilidad", "maderas no durables", "entramado de pisos"]
 relaciones:
   interpreta: [oguc-5.3.2, oguc-5.6.6, oguc-5.6.8]
   cita: [lguc-4, oguc-5.3.1]

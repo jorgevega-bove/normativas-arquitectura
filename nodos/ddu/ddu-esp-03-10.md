@@ -12,8 +12,8 @@ vigencia: vigente
 url_fuente: https://www.minvu.gob.cl/wp-content/uploads/2019/06/DDU-ESPECIFICA-03-CIR.148.pdf
 paginas: 3
 transcripcion: {metodo: 'imagen, una pasada Opus + cotejo automático de cifras con OCR', fecha: '2026-11-30', revisada: false}
-resumen: ''
-palabras_clave: []
+resumen: "Instruye que las autorizaciones del art. 55 LGUC para centrales eólicas en área rural (infraestructura, art. 2.1.29 OGUC) se otorgan al conjunto de aerogeneradores y edificaciones complementarias, no a cada aerogenerador ni a todo el predio."
+palabras_clave: ["central eólica", "aerogeneradores", "área rural", "art. 55 LGUC", "art. 2.1.29 OGUC", "uso de suelo infraestructura", "generación eléctrica", "energía eólica"]
 relaciones:
   interpreta: [lguc-55, oguc-2.1.29]
   cita: [lguc-4, oguc-4.14.2, ddu-218]
@@ -107,5 +107,5 @@ MEBP / MLC
 ## Referenciado por
 
 ### Citado por
-- [[ddu-450]] — Circular DDU 450
+- [[ddu-450]] — Los aerogeneradores (torre, rotor, aspas y buje) son instalaciones y no edificaciones, por lo que no requieren permiso de la DOM ni les aplican distanciamientos y rasantes (art. 2.6.3 OGUC); sí requieren permiso las edificaciones del parque eólico (art. 2.1.29 OGUC).
 <!-- generado:fin -->

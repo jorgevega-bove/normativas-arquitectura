@@ -12,8 +12,8 @@ vigencia: vigente
 url_fuente: https://www.minvu.gob.cl/wp-content/uploads/2019/06/DDU-ESP-014-10.pdf
 paginas: 3
 transcripcion: {metodo: 'imagen, una pasada Opus + cotejo automático de cifras con OCR', fecha: '2026-11-30', revisada: false}
-resumen: ''
-palabras_clave: []
+resumen: "Aclara que los conjuntos de viviendas económicas en predio singular, sin lotes ni urbanización, pueden acogerse al art. 6.1.8 OGUC; los \"loteos DFL N°2\" (art. 6.2.5) exigen predios de al menos 1 ha, y si no, cumplen todo el IPT."
+palabras_clave: ["viviendas económicas", "loteo DFL 2", "art. 6.1.8 OGUC", "art. 6.2.5 OGUC", "conjunto de viviendas", "superficie mínima 1 ha", "copropiedad inmobiliaria", "dictamen CGR"]
 relaciones:
   interpreta: [oguc-6.1.8, oguc-6.2.5]
   cita: [lguc-4]

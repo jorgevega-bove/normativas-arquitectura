@@ -12,8 +12,8 @@ vigencia: vigente
 url_fuente: https://www.minvu.gob.cl/wp-content/uploads/2019/06/DDU-ESP-036-07.pdf
 paginas: 2
 transcripcion: {metodo: 'imagen, una pasada Opus + cotejo automático de cifras con OCR', fecha: '2026-11-30', revisada: false}
-resumen: ''
-palabras_clave: []
+resumen: "Aclara que la franja amarilla de 1,1 m del estacionamiento para discapacitados (art. 2.4.2 OGUC) forma parte de la unidad vendible: se cuenta completa (3,6 m de ancho) o, si es compartida, se prorratea entre ambos estacionamientos."
+palabras_clave: ["estacionamiento discapacitados", "art. 2.4.2 OGUC", "franja de ascenso y descenso", "accesibilidad universal", "unidad vendible", "enajenación", "estacionamiento accesible"]
 relaciones:
   interpreta: [oguc-2.4.2]
   cita: [lguc-4, oguc-4.1.7]
@@ -92,7 +92,7 @@ DISTRIBUCIÓN.
 ## Referenciado por
 
 ### Citado por
-- [[ddu-220]] — Circular DDU 220
+- [[ddu-220]] — Con ocasión del D.S. 10/2009 que modificó la OGUC, deroga una larga lista de circulares generales y específicas (entre ellas DDU 10, 43, 52, 89, 134 y 209) y precisa cómo aplicar otras que siguen vigentes (DDU 95, 178, 181), por cambios de numeración y de contenido.
 
 ### Mencionado en
 - [[tema-accesibilidad-universal]] — Entrada para accesibilidad universal: art. 4.1.7 OGUC (ruta accesible, rampas, puertas, ascensores, baño accesible), espacio público (2.2.8), Ley 20.422 y plazos para edificios existentes. GENERADO.

@@ -23,8 +23,8 @@ relaciones:
 ## Referenciado por
 
 ### Citado por
-- [[ddu-219]] — Circular DDU 219
-- [[ddu-esp-10-09]] — Circular DDU-Específica N° 10/2009
+- [[ddu-219]] — Instruye el ámbito de acción del Plan Regulador Intercomunal o Metropolitano en área urbana y rural según el art. 2.1.7 OGUC (D.S. 10/2009): límite urbano, vialidad, infraestructura y actividades productivas de impacto intercomunal, densidades, áreas verdes. Deroga las DDU 26, 37, 146, 152 y 196.
+- [[ddu-esp-10-09]] — Aclara que en el área rural de un plan regulador intercomunal o metropolitano, la infraestructura está siempre admitida (art. 2.1.29 inc. 4 OGUC), por lo que ese plan no puede regularla; se exige igualmente Ley 19.300 y art. 55 LGUC.
 
 ### Mencionado en
 - [[lguc-titulo-2-cap-3]] — Límites urbanos: artículos 52 a 56 (incluido el 53 bis).

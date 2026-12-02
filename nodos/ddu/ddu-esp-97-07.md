@@ -12,8 +12,8 @@ vigencia: vigente
 url_fuente: https://www.minvu.gob.cl/wp-content/uploads/2019/06/DDU-ESP-097-07.pdf
 paginas: 2
 transcripcion: {metodo: 'imagen, una pasada Opus + cotejo automático de cifras con OCR', fecha: '2026-11-30', revisada: false}
-resumen: ''
-palabras_clave: []
+resumen: "Concluye que contenedores habitables en el antejardín no pueden emplazarse allí (art. 2.5.8 OGUC) ni acogerse a la exención de permiso del art. 5.1.2 N°2 OGUC, por ser locales habitables; deben cumplir toda la normativa y obtener permiso."
+palabras_clave: ["contenedores", "container", "antejardín", "art. 2.5.8 OGUC", "art. 5.1.2 OGUC", "exención de permiso", "local habitable", "permiso de edificación"]
 relaciones:
   interpreta: [oguc-2.5.8, oguc-5.1.2]
   cita: [oguc-5.1.4, lguc-130, ddu-082]
@@ -95,7 +95,7 @@ Jefe División de Desarrollo Urbano
 ## Referenciado por
 
 ### Citado por
-- [[ddu-546]] — Circular DDU 546
+- [[ddu-546]] — Precisa que las pérgolas que sean elementos exteriores sobrepuestos que no requieren cimientos (art. 5.1.2 N°2 OGUC), incluso con cubierta liviana, no necesitan permiso ni declaración jurada y no generan superficie edificada (art. 5.1.11); complementa la DDU 542.
 
 ### Mencionado en
 - [[tema-antejardin]] — Entrada para lo que se puede construir en el antejardín (caseta, pérgola, estacionamientos de visita), subterráneos y adosamientos bajo o en él, ochavos y cuerpos salientes (balcones, volados). GENERADO.

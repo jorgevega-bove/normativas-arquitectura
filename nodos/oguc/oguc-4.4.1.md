@@ -36,7 +36,7 @@ En todos estos casos, los servicios higiénicos a los que se refieren los inciso
 - [[oguc-4.4.3]] — Hospedaje de enfermos: 8 m2 por enfermo en sala común y 12 m2 en pieza individual, orientación NE-SW, 2 horas de sol, un baño por cada 5 enfermos, calefacción a 16 °C, sala mortuoria, aislamiento infeccioso y accesos separados.
 
 ### Interpretado por
-- [[ddu-395]] — Circular DDU 395
+- [[ddu-395]] — Aclara que la ruta accesible del art. 4.1.7 N°1 OGUC va del espacio público a los recintos de uso público o atención de público, sin extenderse a áreas restringidas; en edificios de salud, educación, culto y cultura, hoteles y colectivos rigen las reglas específicas. Complementa la DDU 351.
 
 ### Mencionado en
 - [[oguc-titulo-4-cap-4]] — Edificios de asistencia hospitalaria: consultorios y policlínicos, clínicas y casas de salud, sanatorios y hospitales (arts. 4.4.1 a 4.4.4).

@@ -35,7 +35,7 @@ Los edificios del cuarto grupo no podrán construirse en sectores habitacionales
 ## Referenciado por
 
 ### Interpretado por
-- [[ddu-esp-45-09]] — Circular DDU-Específica N° 45/2009
+- [[ddu-esp-45-09]] — Aplicando el art. 4.1.5 OGUC, un local ruidoso (como una discoteca) no puede autorizarse ni construirse a menos de 100 m de edificios del grupo 1 (escuelas, hospitales, bibliotecas), aunque el plan regulador permita el uso y cumpla el aislamiento acústico.
 
 ### Mencionado en
 - [[oguc-titulo-4-cap-1]] — Condiciones de habitabilidad: requisitos de diseño, accesibilidad, iluminación, ventilación y dimensiones de las edificaciones (arts. 4.1.1 a 4.1.17).

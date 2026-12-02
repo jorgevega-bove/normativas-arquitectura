@@ -56,13 +56,13 @@ En caso de loteos que cuenten con recepciones parciales de las obras de urbaniza
 ## Referenciado por
 
 ### Citado por
-- [[ddu-165]] — Circular DDU 165
-- [[ddu-417]] — Circular DDU 417
-- [[ddu-449]] — Circular DDU 449
-- [[ddu-531]] — Circular DDU 531
-- [[ddu-534]] — Circular DDU 534
-- [[ddu-esp-06-07]] — Circular DDU-Específica N° 06/2007
-- [[ddu-esp-22-07]] — Circular DDU-Específica N° 22/2007
+- [[ddu-165]] — Distribuye los formularios únicos nacionales para trámites ante las DOM (art. 1.4.3 OGUC), organizados en cinco grupos temáticos, que fijan los únicos antecedentes exigibles e incorporan las leyes 20.016 y 20.071.
+- [[ddu-417]] — Instruye sobre el art. 55 LGUC en el área rural: regla general de prohibición de construir y subdividir con excepciones, autorizaciones de la Seremi MINVU y del Ministerio de Agricultura que no originen nuevos núcleos urbanos, y equipamiento de salud, educación, seguridad y culto bajo 1.000 personas (art. 116 LGUC).
+- [[ddu-449]] — Informa que el DS 16/2020 modificó el DS 14/2017 por la Ley 21.284, difiriendo la exigibilidad de la Ley de Aportes (18.11.2020 aportes; 18.11.2021 mitigaciones); entre ambas fechas solo cabe aportes en dinero (art. 70 LGUC). Modificada por DDU 547.
+- [[ddu-531]] — Complementa la DDU 328: si un permiso ya tuvo modificaciones de proyecto aprobadas (art. 5.1.17 OGUC) antes de un cambio normativo, el límite del 5% de aumento de superficie del art. 5.1.18 se calcula sobre la superficie resultante de esas modificaciones.
+- [[ddu-534]] — Aclara la aplicación del D.S. 28/2024 y D.S. 10/2025 en zonas declaradas afectadas por catástrofe (ley 20.582, art. 116 bis D LGUC): permisos, recepciones y declaraciones juradas. Deja sin efecto o modifica varias circulares anteriores, entre ellas DDU 232, 242, 245 y 431.
+- [[ddu-esp-06-07]] — Precisa cómo calcular los derechos municipales por modificación de proyectos de edificación (art. 5.1.14 N°5 OGUC): el presupuesto se calcula proporcionalmente sobre las superficies que modifican su estructura, y el aumento de superficie se cobra como obra nueva (1,5%).
+- [[ddu-esp-22-07]] — Establece que no se puede subdividir un lote resultante de una división afecta a utilidad pública (art. 2.2.4 N°3 OGUC) mientras no se urbanice, ceda y recepcione la original; cabe urbanización garantizada (art. 129 LGUC, arts. 3.4.3 y 3.4.4). Modificada por DDU 547 y 549.
 - [[oguc-1.2.5]] — Los revisores independientes responden subsidiariamente con el proyectista si su informe favorable acompaña la solicitud. No pueden actuar donde tengan otro rol (salvo vivienda única) y en recepciones informan la conformidad con el proyecto.
 - [[oguc-1.4.16]] — Las modificaciones al proyecto después del permiso se tramitan según arts. 3.1.9 y 5.1.17. En edificios de uso público exigen informe favorable de revisor independiente y de revisor de cálculo estructural.
 - [[oguc-7.2.5]] — Modificación de permisos de reconstrucción antes de la recepción: remite a los arts. 5.1.17, 3.1.9 y 1.6.8; solo dentro del plazo de 2 años, y vencido éste, hasta 5% más de superficie y 20% de lotes con las mismas normas.

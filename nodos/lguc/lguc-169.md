@@ -25,13 +25,13 @@ Lo anterior se aplicará a los proyectos ubicados dentro de los límites urbanos
 ## Referenciado por
 
 ### Citado por
-- [[ddu-032]] — Circular DDU 32
-- [[ddu-130]] — Circular DDU 130
+- [[ddu-032]] — Transcribe informe jurídico: bajo la Ley 19.537 de Copropiedad Inmobiliaria (que derogó la Ley 6.071) es procedente subdividir el terreno de un condominio, modificando ante la DOM la declaratoria de acogida al régimen y con acuerdo de asamblea con los quórum legales.
+- [[ddu-130]] — Reemplaza la DDU 25: señala los procedimientos vigentes para acogerse a la Ley 19.537 de Copropiedad Inmobiliaria, que derogó la Ley 6.071 de Propiedad Horizontal y los arts. 110 a 115 y 166 LGUC.
 - [[ley-20958-1]] — Modifica la LGUC: planos de detalle (art. 28 ter) y Título V (arts. 168-186) con mitigaciones viales (informe IMIV, plazo de 60 días), aportes al espacio público en dinero u obras, planes de inversión y aportes reembolsables.
 
 ### Interpretado por
-- [[ddu-353]] — Circular DDU 353
-- [[ddu-447]] — Circular DDU 447
+- [[ddu-353]] — Confirma que tras la Ley 20.741 pueden edificarse condominios tipo A en los sitios resultantes de un condominio tipo B, y fija instrucciones: un solo certificado, superficie predial mínima, rasantes y constructibilidad sobre el predio total, reglamento y plano generales (Ley 19.537).
+- [[ddu-447]] — Instruye a las DOM sobre las nuevas exigencias de la Ley 20.958 de Aportes al Espacio Público (mitigaciones directas y aportes, art. 70 y arts. 168 ss. LGUC, art. 2.2.5 bis OGUC). Modifica varias circulares y deja sin efecto la DDU 439 y DDU específicas 62/07 y 32/09.
 
 ### Mencionado en
 - [[lguc-titulo-5-cap-1]] — Principios aplicables a las mitigaciones y aportes: artículos 168 y 169.

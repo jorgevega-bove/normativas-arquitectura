@@ -12,8 +12,8 @@ vigencia: vigente
 url_fuente: https://www.minvu.gob.cl/wp-content/uploads/2019/06/DDU-ESP-030-10.pdf
 paginas: 2
 transcripcion: {metodo: 'imagen, una pasada Opus + cotejo automático de cifras con OCR', fecha: '2026-11-30', revisada: false}
-resumen: ''
-palabras_clave: []
+resumen: "Aclara que, por primacía de la OGUC sobre los IPT (arts. 2.1.1 y 2.1.24), las salas cuna y jardines infantiles están siempre admitidos en zonas residenciales o que permitan cualquier equipamiento, sin que el instrumento pueda restringirlos."
+palabras_clave: ["sala cuna", "jardín infantil", "art. 2.1.24 OGUC", "art. 2.1.1 OGUC", "zona residencial", "uso de suelo", "plan regulador comunal", "primacía de la ordenanza"]
 relaciones:
   interpreta: [oguc-2.1.24]
   cita: [lguc-4, oguc-2.1.1]

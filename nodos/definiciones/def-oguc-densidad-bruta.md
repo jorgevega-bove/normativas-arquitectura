@@ -26,8 +26,8 @@ relaciones:
 ## Referenciado por
 
 ### Interpretado por
-- [[ddu-esp-12-10]] — Circular DDU-Específica N° 12/2010
-- [[ddu-esp-13-09]] — Circular DDU-Específica N° 13/2009
+- [[ddu-esp-12-10]] — Instruye que en loteos con construcción simultánea con parte del predio en área de riesgo, la densidad bruta (arts. 2.1.17 y 2.2.5 OGUC) se calcula solo sobre la porción que permite el uso, y las viviendas se emplazan en ella sin promediar (art. 2.1.21).
+- [[ddu-esp-13-09]] — Explica cómo calcular la superficie exterior para la densidad bruta en predios que enfrentan calles o pasajes en fondo de saco: se llega hasta el eje del espacio público adyacente en franja máxima de 30 m, sin traslapes, con casos graficados.
 
 ### Ilustrado por
 - [[ddu-esp-13-09-fig-1]] — Circular DDU-Específica N° 13/2009, CASO 1

@@ -59,19 +59,19 @@ En todos los casos señalados en este artículo, el propietario podrá voluntari
 ## Referenciado por
 
 ### Citado por
-- [[ddu-165]] — Circular DDU 165
-- [[ddu-335]] — Circular DDU 335
-- [[ddu-440]] — Circular DDU 440
-- [[ddu-447]] — Circular DDU 447
-- [[ddu-449]] — Circular DDU 449
-- [[ddu-455]] — Circular DDU 455
-- [[ddu-502]] — Circular DDU 502
-- [[ddu-528]] — Circular DDU 528
-- [[ddu-542]] — Circular DDU 542
-- [[ddu-esp-02-07]] — Circular DDU-Específica N° 02/2007
-- [[ddu-esp-19-07]] — Circular DDU-Específica N° 19/2007
-- [[ddu-esp-23-08]] — Circular DDU-Específica N° 23/2008
-- [[ddu-esp-48-09]] — Circular DDU-Específica N° 48/2009
+- [[ddu-165]] — Distribuye los formularios únicos nacionales para trámites ante las DOM (art. 1.4.3 OGUC), organizados en cinco grupos temáticos, que fijan los únicos antecedentes exigibles e incorporan las leyes 20.016 y 20.071.
+- [[ddu-335]] — Unifica criterios sobre la Ley 20.943 (arts. 55, 116 y 146 LGUC): equipamientos de salud, educación, seguridad y culto con carga bajo 1.000 personas se admiten siempre en área rural con informe de la SEREMI Minvu; también precisa urbanización e infraestructura del Estado.
+- [[ddu-440]] — Reemplaza el numeral 3 del Manual de ordenanzas de la DDU 398 (ordenanza local de los planes reguladores comunales), para adecuarlo al DS 14/2019 que modifica la OGUC por las leyes 21.078 y 20.958. Obligatorio para planes que no han iniciado el anteproyecto.
+- [[ddu-447]] — Instruye a las DOM sobre las nuevas exigencias de la Ley 20.958 de Aportes al Espacio Público (mitigaciones directas y aportes, art. 70 y arts. 168 ss. LGUC, art. 2.2.5 bis OGUC). Modifica varias circulares y deja sin efecto la DDU 439 y DDU específicas 62/07 y 32/09.
+- [[ddu-449]] — Informa que el DS 16/2020 modificó el DS 14/2017 por la Ley 21.284, difiriendo la exigibilidad de la Ley de Aportes (18.11.2020 aportes; 18.11.2021 mitigaciones); entre ambas fechas solo cabe aportes en dinero (art. 70 LGUC). Modificada por DDU 547.
+- [[ddu-455]] — Recopila y complementa las instrucciones sobre el art. 55 LGUC y el DL 3.516: división de predios rústicos, subdivisiones y permisos de edificación en el área rural, y concepto de nuevo núcleo urbano. Modifica las DDU 267, 219 y 218 y deja sin efecto la DDU 216.
+- [[ddu-502]] — Precisa el alcance de la carta de resguardo del SERVIU (art. 129 inc. 3 LGUC, modificado por Ley 21.558): garantiza la urbanización que ejecuta el propio SERVIU, y permite recepcionar viviendas y equipamiento aun sin urbanización recibida.
+- [[ddu-528]] — Instruye que las ordenanzas municipales solo pueden exigir tratamiento del espacio público (mobiliario, iluminación, pavimentos peatonales, vegetación) en obras de urbanización y superficies cedidas (art. 3.2.11 OGUC); no pueden añadir exigencias propias de la LGUC/OGUC. Recoge el dictamen CGR E111407/2025.
+- [[ddu-542]] — Instruye sobre el D.S. 10/2025, que regula en la OGUC las técnicas habilitantes alternativas al permiso, en especial las declaraciones juradas de inicio y término de obras (arts. 1.6.2, 1.6.3, 1.6.11, 5.1.3); rige desde el 25.04.2026. Deja sin efecto la DDU 515.
+- [[ddu-esp-02-07]] — Aclara que "urbanización suficiente" se asocia a la definición de subdivisión (art. 1.1.2 OGUC) y que las subdivisiones y construcciones en terreno rústico del art. 55 LGUC siguen el art. 2.1.19 OGUC; la SEREMI fija en su informe el grado mínimo de urbanización.
+- [[ddu-esp-19-07]] — Indica que el DOM puede ordenar la paralización total o parcial de una obra ejecutada en disconformidad con el permiso, mediante resolución fundada (art. 146 LGUC, art. 5.1.21 OGUC), sin perjuicio de recibir parcialmente la parte conforme que pueda habilitarse independientemente.
+- [[ddu-esp-23-08]] — Para predios afectos a varias zonas del PRC sin zona de dos tercios (art. 2.1.21 OGUC), rige la regla general: cumplir el uso de suelo de cada zona; con calle existente y proyectada, se considera el ancho existente. Parte final del numeral 4 sin efecto por Ley 20.791.
+- [[ddu-esp-48-09]] — Todo loteo debe cumplir las cesiones gratuitas del art. 70 LGUC y art. 2.2.5 OGUC, aunque se haga sobre un predio o macrolote que provenga de otro loteo con recepción definitiva que ya cedió terrenos.
 - [[oguc-1.4.4]] — La DOM emite el Certificado de Informaciones Previas (CIP) en 7 días (15 sin catastro) con las normas urbanísticas del predio; vale mientras no cambie la normativa. Detalla su contenido y el reclamo ante la Seremi.
 - [[oguc-2.2.1]] — La urbanización solo en área urbana (rural excepcional, art. 55 LGUC) y tiene tres gestiones: obras del propietario en su predio ligadas a la división, obras públicas y urbanización voluntaria. Fija la contribución de pavimentación (Ley 8.946).
 - [[oguc-2.2.4-bis]] — Regula las urbanizaciones voluntarias desvinculadas de la división del suelo, en espacio público o dentro de un predio: requieren aprobación municipal previa y permiso DOM, con requisitos de trazado, conexión, garantía, cesión y plano con memoria.
@@ -87,12 +87,12 @@ En todos los casos señalados en este artículo, el propietario podrá voluntari
 - [[oguc-6.2.9]] — Condominios de densificación predial (ley 21.442): hasta 3 viviendas nuevas más la existente, o 4 en predio vacío (hasta 12 con programa Minvu), en predios de 100 m2 o más, con normas propias de altura, adosamiento, distanciamientos y patio.
 
 ### Interpretado por
-- [[ddu-504]] — Circular DDU 504
-- [[ddu-536]] — Circular DDU 536
-- [[ddu-547]] — Circular DDU 547
-- [[ddu-esp-22-07]] — Circular DDU-Específica N° 22/2007
-- [[ddu-esp-33-07]] — Circular DDU-Específica N° 33/2007
-- [[ddu-esp-55-09]] — Circular DDU-Específica N° 55/2009
+- [[ddu-504]] — Instruye la recepción definitiva de edificaciones en loteos con construcción simultánea con urbanización garantizada (arts. 129, 136 y 144 LGUC): requiere solicitud de recepción y habilitación independiente. Deja sin efecto la DDU 132.
+- [[ddu-536]] — Imparte instrucciones para impedir los loteos irregulares o brujos, recordando las obligaciones del urbanizador (arts. 70, 134, 135 y 136 LGUC; art. 2.2.4 OGUC), la prohibición de enajenar sin urbanizar y el rol de notarios, conservadores y SEREMI (art. 15 ley 20.234).
+- [[ddu-547]] — Instruye sobre el D.S. 5/2025, que modifica la OGUC en urbanizaciones voluntarias, y sistematiza el régimen de urbanización (arts. 2.2.4 y ss., LGUC arts. 65, 70, 134-136). Deja sin efecto las DDU 224, 294, 371, 476 y otras, y modifica varias.
+- [[ddu-esp-22-07]] — Establece que no se puede subdividir un lote resultante de una división afecta a utilidad pública (art. 2.2.4 N°3 OGUC) mientras no se urbanice, ceda y recepcione la original; cabe urbanización garantizada (art. 129 LGUC, arts. 3.4.3 y 3.4.4). Modificada por DDU 547 y 549.
+- [[ddu-esp-33-07]] — Establece que un proyecto en predio afecto a utilidad pública acogido a la Ley 19.537 debe urbanizar y ceder lo afecto (art. 2.2.4 N°2 OGUC), con estacionamientos y rampas dentro del terreno; el art. 121 LGUC solo opera si no se acoge a la ley.
+- [[ddu-esp-55-09]] — Las plantaciones y obras de ornato (art. 3.2.11 OGUC) son parte de las obras de urbanización: su proyecto va con la solicitud de permiso y debe ser aprobado y recibido por la DOM (arts. 3.1.5 y 3.4.1). Modificada por la DDU 547 (2026) en los puntos 2 y 4.
 
 ### Es fundamento de
 - [[doc-autorizacion-municipal-urbanizacion-voluntaria]] — Aprobación previa de la municipalidad que exigen el art. 65 letra d) y el art. 70 LGUC para las urbanizaciones voluntarias desvinculadas de la división del suelo (art. 2.2.4 Bis OGUC) y para urbanizar y ceder más de lo obligatorio en loteos, divisiones afectas y copropiedad afecta (art. 2.2.4 inciso final); se pide con plano de perfil y memoria explicativa y se presenta luego a la DOM (arts. 3.1.4 N° 8 y 3.1.6 N° 3). GENERADO, no es texto oficial.

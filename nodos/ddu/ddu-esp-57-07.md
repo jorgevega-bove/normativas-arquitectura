@@ -12,8 +12,8 @@ vigencia: vigente
 url_fuente: https://www.minvu.gob.cl/wp-content/uploads/2019/06/DDU-ESP-057-07.pdf
 paginas: 2
 transcripcion: {metodo: 'imagen, una pasada Opus + cotejo automático de cifras con OCR', fecha: '2026-11-30', revisada: false}
-resumen: ''
-palabras_clave: []
+resumen: "Art. 6.2.4 OGUC: el predio con vivienda económica (DFL 2) puede, por una vez, subdividirse en dos o construir otra vivienda; si se subdivide, la nueva edificación cumple todas las normas, y si no, la nueva vivienda debe ser económica. Deja sin efecto la DDU-Esp. 48/2007."
+palabras_clave: ["art. 6.2.4 OGUC", "vivienda económica", "DFL 2", "subdivisión predial", "segunda vivienda", "exención normas del plan regulador", "deja sin efecto DDU 48/2007", "una sola vez"]
 relaciones:
   interpreta: [oguc-6.2.4]
   cita: [lguc-4, oguc-6.2.5]

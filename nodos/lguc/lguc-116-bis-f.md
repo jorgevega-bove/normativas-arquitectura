@@ -99,21 +99,21 @@ Los propietarios de los inmuebles emplazados en el radio a que se refiere la let
 ## Referenciado por
 
 ### Citado por
-- [[ddu-525]] — Circular DDU 525
+- [[ddu-525]] — Informa e instruye sobre las normas de la ley 21.718 (agilización de permisos) vigentes desde el 30.05.2025: publicidad mensual de permisos (art. 116 bis C), plazos de otorgamiento y reclamaciones (arts. 118 y 118 bis LGUC); incluye rectificaciones posteriores.
 - [[lguc-116-bis-e]] — Regula torres soporte de antenas de telecomunicaciones en áreas urbanas y rurales, con exigencias especiales en áreas de riesgo y protección y reglas de altura y distancia; remite a los arts. 116 bis F a I.
 - [[lguc-116-bis-g]] — Torres de antenas de más de 3 y hasta 12 m requieren permiso del DOM, con aviso a vecinos 15 días antes y posible diseño alternativo; no se puede denegar por saturación.
 - [[lguc-116-bis-h]] — Torres de antenas de 3 m o menos, las sobre edificios de más de cinco pisos y las rurales requieren solo aviso de instalación a la DOM; colocalizar en torre existente no requiere permiso ni aviso.
 
 ### Interpretado por
-- [[ddu-252]] — Circular DDU 252
-- [[ddu-254]] — Circular DDU 254
-- [[ddu-256]] — Circular DDU 256
-- [[ddu-266]] — Circular DDU 266
-- [[ddu-274]] — Circular DDU 274
-- [[ddu-280]] — Circular DDU 280
-- [[ddu-310]] — Circular DDU 310
-- [[ddu-318]] — Circular DDU 318
-- [[ddu-511]] — Circular DDU 511
+- [[ddu-252]] — Instruye el régimen transitorio de los arts. 4 y 5 de la Ley 20.599 para torres soporte de antenas preexistentes: en territorios saturados, zonas de interés turístico y áreas sensibles, con obligación de colocalización o de minimizar y compensar el impacto, y los procedimientos respectivos.
+- [[ddu-254]] — Complementa la DDU 252 sobre el art. 4 transitorio de la Ley 20.599: precisa cuándo procede una estructura adicional, que el valor de reemplazo de la torre abarca el proyecto completo y no solo la estructura, y el certificado de la Subsecretaría de Telecomunicaciones en la colocalización.
+- [[ddu-256]] — Aclara que el Catálogo de Diseños de Torres Soporte de Antenas es solo una referencia optativa para evaluar torres existentes, no obligatoria; la DOM debe evaluar la armonización de la torre con su entorno y no basta afirmar que no está en el catálogo (arts. 116 bis F y G LGUC).
+- [[ddu-266]] — Distribuye los formularios únicos nacionales del grupo 11 (11.1 a 11.4) para solicitar permiso y recepción definitiva de instalación de torres soporte de antenas ante las DOM, conforme a los arts. 116 bis F y 116 bis G LGUC y al art. 1.4.3 OGUC.
+- [[ddu-274]] — Modifica la DDU 254 por dictámenes CGR 54.027/2013 y 68.987/2014: el "valor de reemplazo de la torre" del art. 4 transitorio de la Ley 20.599 es solo el conjunto de elementos soportantes (art. 116 bis E LGUC), sin antenas ni sistemas radiantes.
+- [[ddu-280]] — Aclara el silencio positivo en el permiso de instalación de torres soporte de antenas (arts. 116 bis F y 116 bis G LGUC): se configura si la DOM no se pronuncia en plazo; el permiso equivale al expreso, y la recepción exige pagar antes los derechos del art. 130 LGUC.
+- [[ddu-310]] — Reemplaza el Formulario 11.4, certificado de recepción definitiva de instalación de torres soporte de antenas y sistemas radiantes, distribuido por la DDU 266.
+- [[ddu-318]] — Precisa que el permiso de torre de hasta 18 m por el art. 116 bis G LGUC exige acuerdo de colocalización con otro concesionario móvil o de datos, no solo con el concesionario de servicios intermedios; vale como tal el arriendo de la torre.
+- [[ddu-511]] — Informa la publicación de la Ley 21.718 sobre agilización de permisos de construcción y sus fechas de vigencia por grupos (14.01.2025, 30.05.2025 y sujetas a OGUC); incorpora el frente predial mínimo. Deja sin efecto la DDU 487.
 
 ### Mencionado en
 - [[lguc-titulo-3-cap-2-parrafo-1]] — Permisos: artículos 116 a 120, incluidos los 116 bis A a I, 118 bis, ter y quáter, y 119 bis.

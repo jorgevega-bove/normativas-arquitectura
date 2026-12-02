@@ -27,18 +27,18 @@ Una obra se entenderá iniciada una vez realizados los trazados y comenzadas las
 ## Referenciado por
 
 ### Citado por
-- [[ddu-351]] — Circular DDU 351
-- [[ddu-esp-17-07]] — Circular DDU-Específica N° 17/2007
+- [[ddu-351]] — Instruye sobre el D.S. 50/2015 (Ley 20.422) que incorpora la accesibilidad universal a la OGUC: nuevas definiciones, regímenes permanente y transitorio según fecha del permiso, ruta accesible en espacio público, condominios y edificios, y diseño de puertas, rampas y servicios higiénicos.
+- [[ddu-esp-17-07]] — Aclara que al proyecto rigen las normas vigentes al ingreso del expediente (art. 1.1.3 OGUC), pero el propietario puede acogerse a normas modificadas de la OGUC o del IPT (art. 5.1.18 OGUC) sin quedar obligado a acogerse a ambas.
 - [[oguc-6.1.9]] — En viviendas de 1 y 2 pisos de proyectos del art. 6.1.8 se puede proyectar la envolvente y estructura de una ampliación futura, pagando su derecho municipal con el permiso y dando aviso de inicio de obras a la DOM.
 
 ### Interpretado por
-- [[ddu-169]] — Circular DDU 169
-- [[ddu-195]] — Circular DDU 195
-- [[ddu-350]] — Circular DDU 350
-- [[ddu-429]] — Circular DDU 429
-- [[ddu-462]] — Circular DDU 462
-- [[ddu-533]] — Circular DDU 533
-- [[ddu-esp-23-07]] — Circular DDU-Específica N° 23/2007
+- [[ddu-169]] — Complementa la DDU 166: la consignación de hasta 10% del derecho municipal (art. 126 LGUC, art. 5.1.14 OGUC) es un anticipo y no un derecho aparte; la vigencia del anteproyecto o permiso corre desde la resolución o permiso de la DOM, no desde el ingreso.
+- [[ddu-195]] — Aclara el art. 1.4.17 OGUC sobre caducidad automática del permiso a los tres años sin inicio o con obras paralizadas: con recepciones parciales caduca solo la parte sin recepción, y no aplica a loteos con garantía total que ya vendieron sitios; luego puede pedirse nuevo permiso.
+- [[ddu-350]] — Informa que ni la LGUC ni la OGUC contemplan la nulidad de un permiso de edificación; solo caducidad (art. 1.4.17 OGUC), desistimiento (art. 42 Ley 19.880) e invalidación de la autoridad (art. 53 Ley 19.880, dentro de 2 años).
+- [[ddu-429]] — Unifica criterios para las DOM durante el COVID-19: permite prorrogar plazos de las DOM por resolución fundada, suspende plazos de particulares (arts. 1.4.9, 1.4.11 y 1.4.17 OGUC) y pide tramitar procedimientos por medios electrónicos.
+- [[ddu-462]] — Por la mejora de la situación sanitaria, modifica las instrucciones COVID de las DDU 429, 436 y 445 sobre prórroga y suspensión de plazos y tramitación electrónica ante las DOM (arts. 1.4.9, 1.4.11 y 1.4.17 OGUC); prevalece esta circular.
+- [[ddu-533]] — Instruye que la prórroga extraordinaria de 18 meses de permisos vigentes sin inicio de obras (D.S. 33/2024, art. 1.4.17 OGUC y art. 120 LGUC) se suma al plazo remanente del permiso y opera de pleno derecho, sin solicitud del interesado.
+- [[ddu-esp-23-07]] — Instruye que las ampliaciones sin permiso se regularizan según la DDU 182 (art. 133 LGUC), incluso con permiso caducado (art. 1.4.17 OGUC); si hay una obra con permiso vigente, se incorporan como modificación de proyecto (art. 5.1.17 OGUC).
 
 ### Es fundamento de
 - [[doc-permiso-edificacion]] — Resolución de la DOM que autoriza la obra, entregada como cartón identificatorio, boleta y legajo de antecedentes timbrado dentro de 3 días hábiles desde el pago; su fotocopia se pide para modificar el proyecto. GENERADO, no es texto oficial.

@@ -33,10 +33,10 @@ Los notarios no autorizarán las escrituras ni los Conservadores de Bienes Raíc
 ## Referenciado por
 
 ### Citado por
-- [[ddu-509]] — Circular DDU 509
+- [[ddu-509]] — Instruye la aplicación de la Ley 20.234 de saneamiento y regularización de loteos, con las modificaciones de las leyes 21.477 y 21.585: ámbito, requisitos, procedimiento ante DOM, recepciones y plazos. Deja sin efecto la DDU 314.
 
 ### Interpretado por
-- [[ddu-536]] — Circular DDU 536
+- [[ddu-536]] — Imparte instrucciones para impedir los loteos irregulares o brujos, recordando las obligaciones del urbanizador (arts. 70, 134, 135 y 136 LGUC; art. 2.2.4 OGUC), la prohibición de enajenar sin urbanizar y el rol de notarios, conservadores y SEREMI (art. 15 ley 20.234).
 
 ### Mencionado en
 - [[lguc-titulo-3-cap-2-parrafo-4]] — Obligaciones del urbanizador: artículos 134 a 141, incluido el 138 bis.

@@ -26,7 +26,7 @@ relaciones:
 ## Referenciado por
 
 ### Citado por
-- [[ddu-474]] — Circular DDU 474
+- [[ddu-474]] — Informa el DS 13/2021, que modifica la OGUC sobre obras exceptuadas de permiso (arts. 1.1.2, 1.3.2, 1.4.1, 2.1.24 y 5.1.2): nuevas definiciones (alteración, obra menor, reparación) y exigencias de autorización previa aun en obras exentas.
 
 ### Es fundamento de
 - [[form-2-3.5]] — Formulario único nacional para pedir a la DOM el permiso de reparación (renovación de elementos estructurales, art. 5.1.4 n.º 3 OGUC); anterior al D.S. 10, no advierte que fuera de zonas patrimoniales va hoy por declaración jurada; derechos al 1,0 %. GENERADO, no es texto oficial.

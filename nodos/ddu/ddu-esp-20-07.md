@@ -12,8 +12,8 @@ vigencia: vigente
 url_fuente: https://www.minvu.gob.cl/wp-content/uploads/2019/06/DDU-ESP-020-07.pdf
 paginas: 2
 transcripcion: {metodo: 'imagen, una pasada Opus + cotejo automático de cifras con OCR', fecha: '2026-11-30', revisada: false}
-resumen: ''
-palabras_clave: []
+resumen: "Explica la definición de piso subterráneo (art. 1.1.2 OGUC): es el nivel cuyos paramentos están bajo el terreno circundante en contacto con él, o el que emerge menos del 50% de la superficie de sus paramentos exteriores, aunque haya fachadas descubiertas."
+palabras_clave: ["piso subterráneo", "art. 1.1.2 OGUC", "definición", "paramentos exteriores", "emerge menos del 50%", "nivel natural del terreno", "subterráneo", "fachada descubierta"]
 relaciones:
   interpreta: [def-oguc-piso-subterraneo, oguc-1.1.2]
   cita: [lguc-4]

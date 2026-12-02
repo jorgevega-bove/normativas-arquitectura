@@ -25,7 +25,7 @@ La desafectación de bienes nacionales de uso público se tramitará, por consig
 ## Referenciado por
 
 ### Interpretado por
-- [[ddu-087]] — Circular DDU 87
+- [[ddu-087]] — Transcribe informe jurídico: los bienes nacionales de uso público pueden desafectarse por dos vías, como modificación del Plan Regulador (art. 61 LGUC, vigente) o por decreto supremo del Ministerio de Bienes Nacionales (art. 64 DL 1939).
 
 ### Mencionado en
 - [[lguc-titulo-2-cap-4]] — Uso del suelo urbano: artículos 57 a 64 (incluidos 59 bis y 60 bis).

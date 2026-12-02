@@ -34,14 +34,14 @@ Los destinos correspondientes a establecimientos de larga estadía para el adult
 ## Referenciado por
 
 ### Citado por
-- [[ddu-205]] — Circular DDU 205
+- [[ddu-205]] — Orienta a incorporar la seguridad ciudadana en los planes reguladores comunales: diagnóstico de delitos y factores físicos de inseguridad, y normas sobre cierros (altura y transparencia mayor al 60%, arts. 2.1.10, 2.5.1 y 4.13.7 OGUC), usos de suelo y otras normas urbanísticas.
 - [[oguc-4.1.10]] — Acondicionamiento térmico de la envolvente en uso residencial y equipamiento de educación y salud: transmitancia U máxima por zona térmica A a I (NCh 1079) para techumbre, muros, piso y puertas; ventanas, condensación, infiltración y ventilación.
 
 ### Interpretado por
-- [[ddu-286]] — Circular DDU 286
-- [[ddu-333]] — Circular DDU 333
-- [[ddu-esp-33-09]] — Circular DDU-Específica N° 33/2009
-- [[ddu-esp-54-07]] — Circular DDU-Específica N° 54/2007
+- [[ddu-286]] — Aclara que el "destino residencial" del art. 5.1.12 inc. 2 OGUC incluye el hospedaje (art. 2.1.25 OGUC): en hoteles se cuentan para el coeficiente de constructibilidad las superficies útiles en subterráneo, habitables y no habitables.
+- [[ddu-333]] — Concluye que una sala de uso múltiple en una edificación colectiva de vivienda o equipamiento no es un teatro ni local de reuniones públicas, por lo que no le aplica el Capítulo 7 del Título 4 OGUC (art. 4.7.1), mientras sea un recinto complementario (arts. 2.1.25 y 2.1.33).
+- [[ddu-esp-33-09]] — Aclara que el PRC puede permitir o prohibir los destinos del uso residencial del art. 2.1.25 OGUC (vivienda, hogares de acogida, hospedaje), pero no limitarlos con requisitos ajenos a normas urbanísticas, como un número máximo de camas.
+- [[ddu-esp-54-07]] — Un establecimiento de larga estadía para adultos mayores (DS 134/2006 Salud) se asimila a hogar de acogida (uso residencial, art. 2.1.25 OGUC) o, si presta cuidados médicos permanentes, a equipamiento de salud (art. 2.1.33); la zona debe permitir ese uso.
 
 ### Mencionado en
 - [[oguc-titulo-2-cap-1]] — Planificación urbana y sus instrumentos: planes intercomunales, comunales y seccionales, límite urbano, imagen objetivo, participación, clases de equipamiento, usos de suelo y normas urbanísticas (arts. 2.1.1 a 2.1.43).

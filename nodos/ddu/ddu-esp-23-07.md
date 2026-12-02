@@ -12,8 +12,8 @@ vigencia: vigente
 url_fuente: https://www.minvu.gob.cl/wp-content/uploads/2019/06/DDU-ESP-023-07.pdf
 paginas: 2
 transcripcion: {metodo: 'imagen, una pasada Opus + cotejo automático de cifras con OCR', fecha: '2026-11-30', revisada: false}
-resumen: ''
-palabras_clave: []
+resumen: "Instruye que las ampliaciones sin permiso se regularizan según la DDU 182 (art. 133 LGUC), incluso con permiso caducado (art. 1.4.17 OGUC); si hay una obra con permiso vigente, se incorporan como modificación de proyecto (art. 5.1.17 OGUC)."
+palabras_clave: ["art. 133 LGUC", "regularización", "construcción sin permiso", "ampliación sin permiso", "modificación de proyecto", "art. 5.1.17 OGUC", "art. 1.4.17 OGUC", "permiso caducado"]
 relaciones:
   interpreta: [lguc-133, oguc-1.4.17, oguc-5.1.17]
   cita: [lguc-4, ddu-182]
@@ -98,7 +98,7 @@ Art. 133 LGUC 1.4.17. y 5.1.17. OGUC regularizaciones.
 ## Referenciado por
 
 ### Citado por
-- [[ddu-esp-38-07]] — Circular DDU-Específica N° 38/2007
+- [[ddu-esp-38-07]] — Complementa las DDU 182 y Específica 23: el art. 133 LGUC está tácitamente derogado desde 1980, no aplica la "regularización forzada"; la DOM revisa solo normas urbanísticas y otorga el permiso si el proyecto las cumple, previo pago de derechos.
 
 ### Es fundamento de
 - [[tramite-regularizacion-edificacion-anterior-1959]] — Cómo regularizar ante la DOM un edificio de cualquier uso construido antes del 31-07-1959: permiso de obra menor simplificado que solo exige uso de suelo, riesgo, protección y utilidad pública del plan regulador, más normas técnicas de habitabilidad, seguridad, estabilidad e instalaciones; prueba de antigüedad; plazo de obra menor; derechos con rebaja del 50 % según la LGUC. Incluye otras vías de regularización vigentes. GENERADO, no es texto oficial.

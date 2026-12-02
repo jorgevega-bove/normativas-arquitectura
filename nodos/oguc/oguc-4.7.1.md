@@ -34,7 +34,7 @@ Los anchos fijados para los patios, pasillos y otros espacios libres se medirán
 ## Referenciado por
 
 ### Interpretado por
-- [[ddu-333]] — Circular DDU 333
+- [[ddu-333]] — Concluye que una sala de uso múltiple en una edificación colectiva de vivienda o equipamiento no es un teatro ni local de reuniones públicas, por lo que no le aplica el Capítulo 7 del Título 4 OGUC (art. 4.7.1), mientras sea un recinto complementario (arts. 2.1.25 y 2.1.33).
 
 ### Mencionado en
 - [[oguc-titulo-4-cap-7]] — Teatros y otros locales de reuniones (arts. 4.7.1 a 4.7.25).

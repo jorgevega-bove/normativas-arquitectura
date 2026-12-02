@@ -25,7 +25,7 @@ relaciones:
 ## Referenciado por
 
 ### Citado por
-- [[ddu-479]] — Circular DDU 479
+- [[ddu-479]] — Las cubiertas de circulaciones, lateralmente abiertas, exigidas a establecimientos de educación parvularia por el D.S. 548 de Educación, pueden ejecutarse en antejardines como obras "de similar naturaleza" del art. 2.5.8 OGUC, si el IPT no lo prohíbe.
 
 ### Mencionado en
 - [[tema-antejardin]] — Entrada para lo que se puede construir en el antejardín (caseta, pérgola, estacionamientos de visita), subterráneos y adosamientos bajo o en él, ochavos y cuerpos salientes (balcones, volados). GENERADO.

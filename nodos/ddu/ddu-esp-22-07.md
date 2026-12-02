@@ -12,8 +12,8 @@ vigencia: vigente
 url_fuente: https://www.minvu.gob.cl/wp-content/uploads/2019/06/DDU-ESPECIFICA-22-CIR.390-modificada-por-DDU-549.pdf
 paginas: 2
 transcripcion: {metodo: 'imagen, una pasada Opus + cotejo automático de cifras con OCR', fecha: '2026-11-30', revisada: false}
-resumen: ''
-palabras_clave: []
+resumen: "Establece que no se puede subdividir un lote resultante de una división afecta a utilidad pública (art. 2.2.4 N°3 OGUC) mientras no se urbanice, ceda y recepcione la original; cabe urbanización garantizada (art. 129 LGUC, arts. 3.4.3 y 3.4.4). Modificada por DDU 547 y 549."
+palabras_clave: ["art. 2.2.4 OGUC", "subdivisión", "lote afecto a utilidad pública", "art. 129 LGUC", "urbanización garantizada", "art. 3.4.4 OGUC", "certificado de urbanización garantizada", "recepción de obras de urbanización"]
 relaciones:
   interpreta: [oguc-2.2.4]
   cita: [lguc-4, lguc-129, oguc-3.4.4, oguc-3.4.3, oguc-1.4.16, oguc-3.1.9, ddu-150, ddu-547, ddu-549]
@@ -95,8 +95,8 @@ Jefe División de Desarrollo Urbano (s)
 ## Referenciado por
 
 ### Modificado por
-- [[ddu-547]] — Circular DDU 547
-- [[ddu-549]] — Circular DDU 549
+- [[ddu-547]] — Instruye sobre el D.S. 5/2025, que modifica la OGUC en urbanizaciones voluntarias, y sistematiza el régimen de urbanización (arts. 2.2.4 y ss., LGUC arts. 65, 70, 134-136). Deja sin efecto las DDU 224, 294, 371, 476 y otras, y modifica varias.
+- [[ddu-549]] — Modifica las DDU específica 22/2007, DDU 504 y DDU 547: la restricción para subdividir sin urbanizar no rige para SERVIU que garanticen las obras con carta de resguardo (art. 129 LGUC) y destinen los lotes a proyectos del Plan de Emergencia Habitacional.
 
 ### Es fundamento de
 - [[tramite-subdivision-predial]] — Cómo dividir un predio urbano en lotes sin abrir calles: permiso de subdivisión de la DOM (art. 3.1.2 OGUC), lotes con acceso a espacio público y superficie predial mínima, derechos del 2 % del avalúo fiscal, acta de observaciones con 60 días para subsanar; si el predio está afecto a utilidad pública es 'división afecta' (permiso con el legajo del art. 3.1.5) y obliga a urbanizar y ceder la franja afecta hasta 30 %, más cesiones voluntarias con autorización municipal; casos rurales, lotes de 2 ha y vivienda económica. GENERADO, no es texto oficial.

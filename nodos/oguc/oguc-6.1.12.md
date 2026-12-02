@@ -42,12 +42,12 @@ Las modificaciones propuestas según lo dispuesto en este artículo, estarán ex
 ## Referenciado por
 
 ### Citado por
-- [[ddu-481]] — Circular DDU 481
+- [[ddu-481]] — Informa los cambios que el D.S. 57 (2018) introdujo a la OGUC para adecuarla a las leyes 21.078 y 21.074, e instruye sobre imagen objetivo, procedimiento de aprobación y actualización de IPT, entrada en vigencia y certificado de informaciones previas.
 
 ### Interpretado por
-- [[ddu-296]] — Circular DDU 296
-- [[ddu-305]] — Circular DDU 305
-- [[ddu-473]] — Circular DDU 473
+- [[ddu-296]] — Instruye sobre el art. 50 LGUC y 6.1.12 OGUC (dictamen CGR 52.351/2015): permite modificar un plan regulador comunal por proyectos SERVIU en terrenos de su propiedad, limitado al predio, sujeto a evaluación ambiental estratégica y con antecedentes mínimos (art. 42 LGUC).
+- [[ddu-305]] — Complementa el punto 6.2 de la DDU 296 (art. 50 LGUC y 6.1.12 OGUC) según dictamen CGR 12.297/2016: la propuesta de modificación del plan regulador debe incluir estudios de factibilidad de agua potable, alcantarillado, capacidad vial y equipamiento comunal.
+- [[ddu-473]] — Instruye cómo adaptar los procedimientos de modificación de planes reguladores tramitados por el art. 50 LGUC para que continúen como habilitación normativa de terrenos (Ley 21.450): resolución de inicio, diagnóstico, EAE y aprobación del Concejo. Modificada por DDU 480.
 
 ### Mencionado en
 - [[oguc-titulo-6-cap-1]] — Disposiciones generales y definiciones del reglamento de viviendas económicas (arts. 6.1.1 a 6.1.12).

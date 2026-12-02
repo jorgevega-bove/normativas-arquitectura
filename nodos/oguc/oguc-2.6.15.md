@@ -34,19 +34,19 @@ En caso de aprobarse un proyecto acogido a Conjunto Armónico emplazado en dos o
 ## Referenciado por
 
 ### Citado por
-- [[ddu-447]] — Circular DDU 447
-- [[ddu-453]] — Circular DDU 453
-- [[ddu-esp-95-07]] — Circular DDU-Específica N° 95/2007
+- [[ddu-447]] — Instruye a las DOM sobre las nuevas exigencias de la Ley 20.958 de Aportes al Espacio Público (mitigaciones directas y aportes, art. 70 y arts. 168 ss. LGUC, art. 2.2.5 bis OGUC). Modifica varias circulares y deja sin efecto la DDU 439 y DDU específicas 62/07 y 32/09.
+- [[ddu-453]] — En conjunto armónico (arts. 2.6.4 y 2.6.18 OGUC), si el proyecto cumple más de una condición, el interesado elige en cuál funda su solicitud; el DOM solo verifica que cumpla la señalada y no puede exigir otra.
+- [[ddu-esp-95-07]] — Señala que no se puede modificar el predio de un proyecto aprobado, ni de un conjunto armónico, mediante fusión o subdivisión, por generar un nuevo predio; la rectificación de deslindes sí es posible (art. 67 LGUC). Modificada por DDU 271 y DDU 300.
 - [[oguc-2.6.4]] — Conjunto Armónico: terreno de 2.500 m2 o más, manzana o fusión predial, o junto a Monumentos o inmuebles de conservación histórica; exige frente de 20 m a vía de 20 m (calzada 14 m desde 5.000 m2) y mejorar el espacio público.
 
 ### Interpretado por
-- [[ddu-346]] — Circular DDU 346
-- [[ddu-365]] — Circular DDU 365
-- [[ddu-esp-01-08]] — Circular DDU-Específica N° 01/2008
-- [[ddu-esp-19-10]] — Circular DDU-Específica N° 19/2010
-- [[ddu-esp-20-08]] — Circular DDU-Específica N° 20/2008
-- [[ddu-esp-43-07]] — Circular DDU-Específica N° 43/2007
-- [[ddu-esp-89-07]] — Circular DDU-Específica N° 89/2007
+- [[ddu-346]] — Precisa el art. 2.6.15 OGUC: un proyecto acogido a conjunto armónico puede dividirse en partes sin perder vigencia el permiso si cumple los requisitos del inciso primero; la DOM lleva un registro separado de las normas urbanísticas usadas.
+- [[ddu-365]] — Aclara que un permiso no puede abarcar dos o más predios, salvo conjunto armónico (arts. 2.6.15 y 2.6.16 OGUC), que puede emplazarse en predios colindantes con un solo permiso y exceptuarse de rasantes y distanciamientos entre ellos; deja sin efecto la DDU ESP. 15/2007.
+- [[ddu-esp-01-08]] — Precisa que en un conjunto armónico emplazado en dos o más predios (arts. 2.6.15 y 2.6.16 OGUC) la capacidad de edificación por destino se calcula como un solo predio y puede redistribuirse; no rigen rasantes ni distanciamientos entre predios del conjunto.
+- [[ddu-esp-19-10]] — Aclara que en un conjunto armónico en dos o más predios acogido a la Ley 19.537 (art. 2.6.15 OGUC), los estacionamientos exigidos por el PRC pueden ubicarse en cualquiera de los predios, pero su enajenación sigue el art. 8 de la ley: solo a propietarios de unidades del mismo predio.
+- [[ddu-esp-20-08]] — Precisa que un loteo con construcción simultánea no puede acogerse a conjunto armónico (arts. 2.6.4, 2.6.15 y 2.6.16 OGUC), porque este rige en un solo predio y solo admite dos excepciones; la subdivisión simultánea contradice la unidad espacial.
+- [[ddu-esp-43-07]] — Un conjunto armónico en dos o más predios (arts. 2.6.15 y 2.6.16 OGUC) debe aprobarse en un solo permiso que acoja todo el proyecto; si ya hay permiso en un predio, se requiere nuevo permiso sin recepción final. No aplican rasantes ni distanciamientos entre predios del proyecto.
+- [[ddu-esp-89-07]] — Aclara que un conjunto armónico ya aprobado puede dividirse en partes (art. 2.6.15 OGUC) exigiendo solo superficies prediales de al menos 2.500 m2 y cumplimiento del Título 4; no se exige a cada parte el frente de 20 m del art. 2.6.4. Modificada por DDU 547.
 
 ### Mencionado en
 - [[oguc-titulo-2-cap-6]] — Agrupamiento de los edificios y su relación con el suelo: sistemas de agrupamiento, rasantes, distanciamientos, alturas, coeficientes, subdivisión, conjuntos armónicos y densidad (arts. 2.6.1 a 2.6.19).

@@ -23,7 +23,7 @@ relaciones:
 ## Referenciado por
 
 ### Citado por
-- [[ddu-278]] — Circular DDU 278
+- [[ddu-278]] — Instruye sobre la Ley 20.703: el DOM revisa solo normas urbanísticas (art. 116 LGUC), observa en un solo acto (art. 1.4.9 OGUC) y aplica lo mismo en la recepción (art. 144); denuncia a la SEREMI al revisor independiente que incumpla. Deja sin efecto la DDU 233.
 - [[oguc-4.3.29]] — La DOM puede inspeccionar periódicamente edificios y locales de uso público ya recepcionados, con Bomberos, para verificar seguridad general e incendio; el entorpecimiento o infracciones con riesgo se sancionan según el art. 1.3.1.
 
 ### Mencionado en

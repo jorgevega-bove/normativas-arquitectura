@@ -51,10 +51,10 @@ Donde se requiere encauzar aguas lluvias se deberá consultar badenes longitudin
 ## Referenciado por
 
 ### Citado por
-- [[ddu-198]] — Circular DDU 198
-- [[ddu-509]] — Circular DDU 509
-- [[ddu-513]] — Circular DDU 513
-- [[ddu-547]] — Circular DDU 547
+- [[ddu-198]] — Instruye que, según el art. 2.3.1 OGUC, el plan regulador comunal puede reclasificar una vía existente asimilándola a otra categoría (mayor o menor) de los arts. 2.3.2 y 2.3.3, aunque no cumpla anchos mínimos, para ajustarse a la realidad y decisiones locales de planificación.
+- [[ddu-509]] — Instruye la aplicación de la Ley 20.234 de saneamiento y regularización de loteos, con las modificaciones de las leyes 21.477 y 21.585: ámbito, requisitos, procedimiento ante DOM, recepciones y plazos. Deja sin efecto la DDU 314.
+- [[ddu-513]] — Informa e instruye sobre las modificaciones de la Ley 21.718 a la LGUC (arts. 11, 12, 116, 116 bis, 143, 144, 145 bis, entre otros) y a la Ley 21.450 que rigen desde el 14.01.2025, sobre permisos, plazos y recepciones.
+- [[ddu-547]] — Instruye sobre el D.S. 5/2025, que modifica la OGUC en urbanizaciones voluntarias, y sistematiza el régimen de urbanización (arts. 2.2.4 y ss., LGUC arts. 65, 70, 134-136). Deja sin efecto las DDU 224, 294, 371, 476 y otras, y modifica varias.
 - [[oguc-2.1.10-bis]] — Materias del Plan Regulador Comunal: límite urbano, vialidad, utilidad pública, conservación histórica, zonificación (usos, constructibilidad, alturas, rasantes, densidad), integración social, cierros e incentivos (no en zonas típicas).
 - [[oguc-2.1.36]] — Cinco escalas de equipamiento por carga de ocupación y vía que enfrentan: mayor (más de 6.000 personas, vías expresas y troncales), mediano (1.000-6.000), menor (250-1.000), básico (100-250) y vecinal (hasta 100).
 - [[oguc-2.3.1]] — La red vial pública la define el instrumento de planificación (trazado y ancho entre líneas oficiales); permite asimilar vías existentes y fija criterios supletorios. Solo son franjas afectas las vías graficadas en el plan.
@@ -63,10 +63,10 @@ Donde se requiere encauzar aguas lluvias se deberá consultar badenes longitudin
 - [[oguc-anexo-ds-10-2009]] — Transitorio del D.S. 10/2009: los cambios al art. 2.3.3 rigen 180 días tras su publicación. Contraloría entiende "áreas de riesgo" del art. 2.1.10 como "áreas restringidas al desarrollo urbano".
 
 ### Interpretado por
-- [[ddu-223]] — Circular DDU 223
-- [[ddu-279]] — Circular DDU 279
-- [[ddu-442]] — Circular DDU 442
-- [[ddu-esp-05-11]] — Circular DDU-Específica N° 05/2011
+- [[ddu-223]] — Complementa la DDU 221 sobre el art. 2.1.36 OGUC: las escalas de equipamiento las fija la Ordenanza y no los planes, que solo pueden autorizar equipamientos mayores en vías de menor categoría; las denominaciones de escala en planes antiguos están derogadas.
+- [[ddu-279]] — Instruye sobre declaratorias de utilidad pública del art. 59 LGUC y del artículo transitorio de la Ley 20.791: alcance de "circulaciones", ámbitos de competencia de cada plan (arts. 2.1.3, 2.1.7, 2.1.10, 2.1.15 OGUC) y desafectación. Deja sin efecto las DDU 143, 215, 229 y 238, entre otras.
+- [[ddu-442]] — Modifica la DDU 407 (fusión de terrenos y efecto retroactivo de permisos), deja sin efecto la DDU 409 (no se accede por pasaje a equipamiento cedido, art. 2.3.3 OGUC) y el numeral 3 de la DDU 411 (actualización de IPT, art. 28 sexies LGUC), por dictámenes CGR.
+- [[ddu-esp-05-11]] — Grafica con esquemas el diseño de pasajes (art. 2.3.3 N°1 OGUC): ancho 8 a 11 m entre líneas oficiales, largo máximo 100 m con salida y 50 m sin salida, y fondo de saco con giro de radio interior mínimo 6 m. Deja sin efecto las DDU-Esp. 24/2009, 06/2010 y 07/2010.
 
 ### Mencionado en
 - [[oguc-titulo-2-cap-3]] — Trazados viales urbanos: clasificación y características de las vías (arts. 2.3.1 a 2.3.10).

@@ -26,11 +26,11 @@ relaciones:
 ## Referenciado por
 
 ### Citado por
-- [[ddu-431]] — Circular DDU 431
-- [[ddu-536]] — Circular DDU 536
+- [[ddu-431]] — Instruye que el permiso de reconstrucción (art. 5.1.4 N°3 y 6.1 OGUC) exige solo los antecedentes allí indicados, no los de obra nueva; tras demoler puede reconstruirse lo mismo, pero una edificación distinta se tramita como obra nueva con las normas vigentes al ingreso (art. 1.1.3).
+- [[ddu-536]] — Imparte instrucciones para impedir los loteos irregulares o brujos, recordando las obligaciones del urbanizador (arts. 70, 134, 135 y 136 LGUC; art. 2.2.4 OGUC), la prohibición de enajenar sin urbanizar y el rol de notarios, conservadores y SEREMI (art. 15 ley 20.234).
 
 ### Interpretado por
-- [[ddu-231]] — Circular DDU 231
+- [[ddu-231]] — Tras el terremoto de 2010, aclara que la demolición por ruina o inseguridad (arts. 148 y 156 LGUC) requiere petición del DOM al alcalde, con acta de los trabajos; esa petición debe tener justificación técnica e identificar las construcciones afectadas.
 
 ### Es fundamento de
 - [[tramite-permiso-demolicion]] — Demoler total o parcialmente un edificio: desde el 25-04-2026, fuera de inmuebles o áreas de protección patrimonial se hace con declaración jurada de inicio (0,75 %); el permiso (0,5 %) queda para inmuebles protegidos, con informe previo de arquitecto y autorización del CMN o la SEREMI en conservación histórica. Antecedentes del art. 5.1.4 N° 5 OGUC, certificado de desratización en demolición completa. GENERADO, no es texto oficial.

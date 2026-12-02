@@ -12,8 +12,8 @@ vigencia: vigente
 url_fuente: https://www.minvu.gob.cl/wp-content/uploads/2019/06/DDU-ESP-024-07.pdf
 paginas: 3
 transcripcion: {metodo: 'imagen, una pasada Opus + cotejo automático de cifras con OCR', fecha: '2026-11-30', revisada: false}
-resumen: ''
-palabras_clave: []
+resumen: "Fija criterios para cobrar derechos municipales en modificaciones de proyecto (art. 130 N°6 LGUC): se considera la superficie afectada estructuralmente, 100% si afecta todo el proyecto; obras sin superficie computable o alteraciones se cobran sobre presupuesto (art. 127 LGUC)."
+palabras_clave: ["derechos municipales", "modificación de proyecto", "art. 130 LGUC", "art. 127 LGUC", "modificación estructural", "presupuesto de obra", "obra menor", "demolición"]
 relaciones:
   interpreta: [lguc-126, lguc-127, lguc-130, oguc-5.1.14, oguc-5.1.4]
   cita: [lguc-4, oguc-1.1.2]

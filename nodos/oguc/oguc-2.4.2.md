@@ -70,23 +70,23 @@ Los estacionamientos requeridos podrán disponerse como estacionamientos dobles,
 ## Referenciado por
 
 ### Citado por
-- [[ddu-459]] — Circular DDU 459
+- [[ddu-459]] — Las edificaciones, instalaciones y redes de calefacción distrital son infraestructura energética (art. 2.1.29 OGUC), pues la expresión "tales como" hace que el listado de la norma no sea taxativo.
 - [[oguc-2.6.17]] — Condominios tipo B deben dejar terreno común para vialidad, áreas verdes y equipamiento como un loteo; en tipos A y B se exige ruta accesible de 1,20 x 2,10 m y los pavimentos se reciben como obras complementarias.
 - [[oguc-4.8.3]] — Estacionamientos de instalaciones deportivas según el IPT; los de discapacidad son el 50% de los espacios para espectadores en silla de ruedas, mínimo 2, conectados por ruta accesible.
 - [[oguc-6.2.9]] — Condominios de densificación predial (ley 21.442): hasta 3 viviendas nuevas más la existente, o 4 en predio vacío (hasta 12 con programa Minvu), en predios de 100 m2 o más, con normas propias de altura, adosamiento, distanciamientos y patio.
 
 ### Interpretado por
-- [[ddu-178]] — Circular DDU 178
-- [[ddu-197]] — Circular DDU 197
-- [[ddu-220]] — Circular DDU 220
-- [[ddu-297]] — Circular DDU 297
-- [[ddu-356]] — Circular DDU 356
-- [[ddu-381]] — Circular DDU 381
-- [[ddu-esp-01-10]] — Circular DDU-Específica N° 01/2010
-- [[ddu-esp-15-10]] — Circular DDU-Específica N° 15/2010
-- [[ddu-esp-24-10]] — Circular DDU-Específica N° 24/2010
-- [[ddu-esp-36-07]] — Circular DDU-Específica N° 36/2007
-- [[ddu-esp-47-09]] — Circular DDU-Específica N° 47/2009
+- [[ddu-178]] — Instruye que la cuota mínima obligatoria de estacionamientos de un condominio (art. 8 Ley 19.537) debe cumplirse dentro del propio condominio y graficarse en su plano; sólo los estacionamientos que excedan la cuota pueden ubicarse según el art. 2.4.2 OGUC.
+- [[ddu-197]] — Aclara que el acceso de vehículos a los pisos de estacionamiento de cualquier edificio puede resolverse con sistemas mecanizados (montacargas) como alternativa a la rampa (máx. 20%, art. 4.11.1 OGUC), sea cual sea el uso de suelo permitido (art. 2.4.2 OGUC).
+- [[ddu-220]] — Con ocasión del D.S. 10/2009 que modificó la OGUC, deroga una larga lista de circulares generales y específicas (entre ellas DDU 10, 43, 52, 89, 134 y 209) y precisa cómo aplicar otras que siguen vigentes (DDU 95, 178, 181), por cambios de numeración y de contenido.
+- [[ddu-297]] — Instruye sobre proyectos en predios ubicados en dos comunas: cada DOM resuelve su parte con actuación coordinada, el art. 2.1.21 OGUC se interpreta restrictivamente (solo si hay IPT en ambas partes) y define cómo cumplir estacionamientos y numeración domiciliaria.
+- [[ddu-356]] — Instruye que, tras el cambio al art. 2.4.2 OGUC, la exigencia de estacionamientos puede cumplirse en otros predios o edificaciones que los consulten, bajo seis condiciones copulativas (exclusividad, adscripción ante la DOM, distancia, título inscrito); deja sin efecto la DDU ESP. 19/2008.
+- [[ddu-381]] — Señala, según dictamen CGR 32.439/2017, que el art. 2.4.2 inciso segundo OGUC no aplica a condominios de la Ley 19.537: la cuota mínima de estacionamientos debe cumplirse en el mismo predio y solo el exceso puede ubicarse en otro predio. Confirma la DDU 178.
+- [[ddu-esp-01-10]] — Aclara que, tras el D.S. 10/2009, todos los estacionamientos de un proyecto deben cumplir las dimensiones mínimas del inciso octavo del art. 2.4.2 OGUC, salvo los de personas con discapacidad (inciso noveno), pues se eliminó el inciso que permitía dimensiones distintas sobre la cuota mínima.
+- [[ddu-esp-15-10]] — Aclara que edificios exclusivos de equipamiento pueden cumplir en un mismo predio la exigencia de estacionamientos (art. 2.4.2 inc. 5 OGUC) si funcionan en horarios sucesivos que permitan compartirlos, cualquiera sea su clase.
+- [[ddu-esp-24-10]] — Concluye que los estacionamientos son equipamiento de la clase servicios (art. 2.1.33 OGUC), permitidos en toda zona que admita esa clase salvo prohibición expresa; los subterráneos en predios privados son actividad complementaria a cualquier uso (art. 2.4.2 OGUC).
+- [[ddu-esp-36-07]] — Aclara que la franja amarilla de 1,1 m del estacionamiento para discapacitados (art. 2.4.2 OGUC) forma parte de la unidad vendible: se cuenta completa (3,6 m de ancho) o, si es compartida, se prorratea entre ambos estacionamientos.
+- [[ddu-esp-47-09]] — Para conjuntos de viviendas económicas de hasta 4 pisos (art. 6.1.8 OGUC), la dotación de estacionamientos la fija el plan regulador y sus características el art. 2.4.2; el patio exigido (24 m2 por vivienda) debe ser de uso de los ocupantes y sin construcciones.
 
 ### Mencionado en
 - [[oguc-titulo-2-cap-4]] — Estacionamientos, accesos y salidas vehiculares (arts. 2.4.1 a 2.4.6), incluidos los de bicicletas.

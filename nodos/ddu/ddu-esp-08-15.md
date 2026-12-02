@@ -12,8 +12,8 @@ vigencia: vigente
 url_fuente: https://www.minvu.gob.cl/wp-content/uploads/2019/06/DDU-ESPECIFICA-08-Cir0554.pdf
 paginas: 2
 transcripcion: {metodo: 'imagen, una pasada Opus + cotejo automático de cifras con OCR', fecha: '2026-11-30', revisada: false}
-resumen: ''
-palabras_clave: []
+resumen: "Instruye que el monto a consignar al ingreso de anteproyecto o permiso (máx. 10% del derecho, art. 126 LGUC) lo fija el DOM sobre el derecho calculado con la rebaja por unidades repetidas (art. 131). Complementa la DDU-Esp. 04/2008 y deja sin efecto la 07/2015."
+palabras_clave: ["art. 126 LGUC", "art. 131 LGUC", "consignación 10%", "unidades repetidas", "derechos municipales", "anteproyecto", "art. 130 LGUC", "dictamen CGR"]
 relaciones:
   interpreta: [lguc-126, lguc-131, lguc-130, oguc-5.1.14]
   cita: [lguc-4, lguc-127, oguc-5.1.16, oguc-5.1.5, ddu-esp-04-08]

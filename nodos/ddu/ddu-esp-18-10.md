@@ -12,8 +12,8 @@ vigencia: vigente
 url_fuente: https://www.minvu.gob.cl/wp-content/uploads/2019/06/DDU-ESP-018-10.pdf
 paginas: 3
 transcripcion: {metodo: 'imagen, una pasada Opus + cotejo automático de cifras con OCR', fecha: '2026-11-30', revisada: false}
-resumen: ''
-palabras_clave: []
+resumen: "Aclara que el adobe es material permitido (clases E y F, art. 5.3.1 OGUC) y que las edificaciones de adobe siempre requieren proyecto de cálculo estructural (art. 5.1.7), con normas extranjeras si no hay norma técnica (art. 5.1.27); la clase F tiene límites del art. 5.3.2."
+palabras_clave: ["adobe", "clase de construcción F", "clase de construcción E", "art. 5.3.1 OGUC", "cálculo estructural", "art. 5.1.7 OGUC", "art. 5.1.27 OGUC", "art. 5.3.2 OGUC"]
 relaciones:
   interpreta: [oguc-5.3.1, oguc-5.1.7, oguc-5.1.27, oguc-5.3.2]
   cita: [lguc-4, lguc-116]

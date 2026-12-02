@@ -12,8 +12,8 @@ vigencia: vigente
 url_fuente: https://www.minvu.gob.cl/wp-content/uploads/2019/06/DDU-ESP-007-07.pdf
 paginas: 2
 transcripcion: {metodo: 'imagen, una pasada Opus + cotejo automático de cifras con OCR', fecha: '2026-11-30', revisada: false}
-resumen: ''
-palabras_clave: []
+resumen: "Responde tres consultas: usar un muro medianero con apoyos exige autorización notarial del vecino e informe estructural (art. 2.6.2 OGUC); patios cubiertos no usan la norma de estacionamientos cubiertos; los listados térmico (art. 4.1.10) y de fuego (art. 4.3.2) son independientes."
+palabras_clave: ["art. 2.6.2 OGUC", "muro medianero", "adosamiento", "patio cubierto", "listado de soluciones constructivas", "acondicionamiento térmico", "art. 4.1.10 OGUC", "art. 4.3.2 OGUC"]
 relaciones:
   interpreta: [oguc-2.6.2, oguc-4.1.10, oguc-4.3.2]
   cita: [lguc-4, oguc-5.1.2]

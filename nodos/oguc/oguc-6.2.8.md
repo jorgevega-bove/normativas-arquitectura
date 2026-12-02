@@ -30,7 +30,7 @@ Para solicitar las autorizaciones de los conjuntos de viviendas de que trata est
 ## Referenciado por
 
 ### Citado por
-- [[ddu-esp-02-07]] — Circular DDU-Específica N° 02/2007
+- [[ddu-esp-02-07]] — Aclara que "urbanización suficiente" se asocia a la definición de subdivisión (art. 1.1.2 OGUC) y que las subdivisiones y construcciones en terreno rústico del art. 55 LGUC siguen el art. 2.1.19 OGUC; la SEREMI fija en su informe el grado mínimo de urbanización.
 - [[oguc-2.2.10]] — Grados mínimos de urbanización exigidos para subdividir o urbanizar en área rural (art. 55 LGUC): agua potable, alcantarillado, aguas lluvias, pavimentación y electricidad; casos especiales de viviendas hasta 1.000 UF.
 
 ### Es fundamento de

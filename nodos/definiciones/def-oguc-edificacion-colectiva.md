@@ -26,7 +26,7 @@ relaciones:
 ## Referenciado por
 
 ### Interpretado por
-- [[ddu-358]] — Circular DDU 358
+- [[ddu-358]] — Complementa la DDU 117 indicando que es factible conectar verticalmente dos o más unidades funcionales independientes de distintos pisos para formar una unidad mayor, mediante permiso de obra menor o alteración, según el art. 1.1.2 OGUC y la Ley 19.537.
 
 ### Mencionado en
 - [[tema-accesibilidad-universal]] — Entrada para accesibilidad universal: art. 4.1.7 OGUC (ruta accesible, rampas, puertas, ascensores, baño accesible), espacio público (2.2.8), Ley 20.422 y plazos para edificios existentes. GENERADO.

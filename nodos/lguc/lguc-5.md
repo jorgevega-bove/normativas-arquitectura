@@ -23,8 +23,8 @@ relaciones:
 ## Referenciado por
 
 ### Citado por
-- [[ddu-462]] — Circular DDU 462
-- [[ddu-esp-76-07]] — Circular DDU-Específica N° 76/2007
+- [[ddu-462]] — Por la mejora de la situación sanitaria, modifica las instrucciones COVID de las DDU 429, 436 y 445 sobre prórroga y suspensión de plazos y tramitación electrónica ante las DOM (arts. 1.4.9, 1.4.11 y 1.4.17 OGUC); prevalece esta circular.
+- [[ddu-esp-76-07]] — Concluye que la municipalidad solo puede permitir o prohibir antenas en bienes nacionales de uso público (art. 2.1.24 inc. 3° OGUC); en predios privados no puede prohibirlas, solo exigir mitigaciones y verificar distanciamientos (arts. 2.1.29, 2.6.3, 5.1.2 OGUC).
 - [[lguc-143]] — El constructor debe aplicar medidas de gestión y control de calidad (documento en obra y declaración jurada final); en edificios de uso público es obligatorio un ITO independiente inscrito. Exige Libro de Obras permanente en faena.
 
 ### Mencionado en

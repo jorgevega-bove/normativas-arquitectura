@@ -35,23 +35,23 @@ Igualmente, las construcciones industriales, de infraestructura, de equipamiento
 ## Referenciado por
 
 ### Citado por
-- [[ddu-130]] — Circular DDU 130
+- [[ddu-130]] — Reemplaza la DDU 25: señala los procedimientos vigentes para acogerse a la Ley 19.537 de Copropiedad Inmobiliaria, que derogó la Ley 6.071 de Propiedad Horizontal y los arts. 110 a 115 y 166 LGUC.
 - [[ddu-155]] — Precisa la estructura de componentes del Plan Regional de Desarrollo Urbano (naturaleza indicativa, memoria, imagen objetivo, etc.) según el art. 2.1.5 OGUC; complementa la DDU 9.
-- [[ddu-447]] — Circular DDU 447
-- [[ddu-449]] — Circular DDU 449
-- [[ddu-459]] — Circular DDU 459
-- [[ddu-477]] — Circular DDU 477
-- [[ddu-481]] — Circular DDU 481
-- [[ddu-506]] — Circular DDU 506
-- [[ddu-513]] — Circular DDU 513
-- [[ddu-521]] — Circular DDU 521
-- [[ddu-524]] — Circular DDU 524
-- [[ddu-534]] — Circular DDU 534
-- [[ddu-536]] — Circular DDU 536
-- [[ddu-540]] — Circular DDU 540
-- [[ddu-542]] — Circular DDU 542
-- [[ddu-547]] — Circular DDU 547
-- [[ddu-esp-10-09]] — Circular DDU-Específica N° 10/2009
+- [[ddu-447]] — Instruye a las DOM sobre las nuevas exigencias de la Ley 20.958 de Aportes al Espacio Público (mitigaciones directas y aportes, art. 70 y arts. 168 ss. LGUC, art. 2.2.5 bis OGUC). Modifica varias circulares y deja sin efecto la DDU 439 y DDU específicas 62/07 y 32/09.
+- [[ddu-449]] — Informa que el DS 16/2020 modificó el DS 14/2017 por la Ley 21.284, difiriendo la exigibilidad de la Ley de Aportes (18.11.2020 aportes; 18.11.2021 mitigaciones); entre ambas fechas solo cabe aportes en dinero (art. 70 LGUC). Modificada por DDU 547.
+- [[ddu-459]] — Las edificaciones, instalaciones y redes de calefacción distrital son infraestructura energética (art. 2.1.29 OGUC), pues la expresión "tales como" hace que el listado de la norma no sea taxativo.
+- [[ddu-477]] — Las redes de fibra óptica y nodos de telecomunicaciones de proyectos subsidiados (FDT) son redes y trazados de infraestructura (art. 2.1.29 OGUC), siempre admitidos, y como obras del Estado no requieren permiso ni recepción de la DOM (art. 116 LGUC).
+- [[ddu-481]] — Informa los cambios que el D.S. 57 (2018) introdujo a la OGUC para adecuarla a las leyes 21.078 y 21.074, e instruye sobre imagen objetivo, procedimiento de aprobación y actualización de IPT, entrada en vigencia y certificado de informaciones previas.
+- [[ddu-506]] — Instruye la aplicación del art. 124 LGUC sobre construcciones provisorias: autorización excepcional y discrecional de la DOM, por una sola vez, con plazo máximo, recepción y retiro de las obras; también en antejardines. Modifica la DDU 330.
+- [[ddu-513]] — Informa e instruye sobre las modificaciones de la Ley 21.718 a la LGUC (arts. 11, 12, 116, 116 bis, 143, 144, 145 bis, entre otros) y a la Ley 21.450 que rigen desde el 14.01.2025, sobre permisos, plazos y recepciones.
+- [[ddu-521]] — Informa la Ley 21.725, que amplía los plazos del procedimiento simplificado de regularización de viviendas de autoconstrucción (Ley 20.898), reemplaza formularios e imparte instrucciones. Deja sin efecto la DDU 467.
+- [[ddu-524]] — Instruye que los proyectos de caletas pesqueras artesanales y sus obras conexas son uso de suelo infraestructura de transporte ejecutada por el Estado, por lo que no requieren permiso de edificación según el art. 116 inc. 4 LGUC (y art. 2.1.29 OGUC).
+- [[ddu-534]] — Aclara la aplicación del D.S. 28/2024 y D.S. 10/2025 en zonas declaradas afectadas por catástrofe (ley 20.582, art. 116 bis D LGUC): permisos, recepciones y declaraciones juradas. Deja sin efecto o modifica varias circulares anteriores, entre ellas DDU 232, 242, 245 y 431.
+- [[ddu-536]] — Imparte instrucciones para impedir los loteos irregulares o brujos, recordando las obligaciones del urbanizador (arts. 70, 134, 135 y 136 LGUC; art. 2.2.4 OGUC), la prohibición de enajenar sin urbanizar y el rol de notarios, conservadores y SEREMI (art. 15 ley 20.234).
+- [[ddu-540]] — Instruye sobre los arts. 183 y 184 LGUC: define condiciones (requisitos obligatorios) e incentivos (incrementos voluntarios) en las normas urbanísticas de los IPT, sus principios, lineamientos y su vínculo con el art. 28 nonies; en el marco del D.S. 29/2024.
+- [[ddu-542]] — Instruye sobre el D.S. 10/2025, que regula en la OGUC las técnicas habilitantes alternativas al permiso, en especial las declaraciones juradas de inicio y término de obras (arts. 1.6.2, 1.6.3, 1.6.11, 5.1.3); rige desde el 25.04.2026. Deja sin efecto la DDU 515.
+- [[ddu-547]] — Instruye sobre el D.S. 5/2025, que modifica la OGUC en urbanizaciones voluntarias, y sistematiza el régimen de urbanización (arts. 2.2.4 y ss., LGUC arts. 65, 70, 134-136). Deja sin efecto las DDU 224, 294, 371, 476 y otras, y modifica varias.
+- [[ddu-esp-10-09]] — Aclara que en el área rural de un plan regulador intercomunal o metropolitano, la infraestructura está siempre admitida (art. 2.1.29 inc. 4 OGUC), por lo que ese plan no puede regularla; se exige igualmente Ley 19.300 y art. 55 LGUC.
 - [[ley-20958-1]] — Modifica la LGUC: planos de detalle (art. 28 ter) y Título V (arts. 168-186) con mitigaciones viales (informe IMIV, plazo de 60 días), aportes al espacio público en dinero u obras, planes de inversión y aportes reembolsables.
 - [[ley-21442-1]] — Define el régimen de copropiedad inmobiliaria: bienes exclusivos y comunes, emplazamiento urbano (rural excepcional), condominios tipo A (unidades en terreno común) y tipo B (sitios urbanizados) y sectores con administración separada.
 - [[lguc-116]] — Exige permiso de la DOM, a solicitud del propietario, para construir, ampliar, alterar, reparar o demoler edificios y urbanizar (urbano o rural); fija excepciones y condiciones de otorgamiento y rechazo.
@@ -79,23 +79,23 @@ Igualmente, las construcciones industriales, de infraestructura, de equipamiento
 - [[oguc-anexo-ds-2-2011]] — Transitorio D.S. 2/2011: por 4 años, permiso y recepción simplificados (DOM en 15 días) para viviendas unifamiliares de damnificados del terremoto de 2010, con solo normas esenciales; exentas de derechos las sociales o de hasta 520 UF.
 
 ### Interpretado por
-- [[ddu-218]] — Circular DDU 218
-- [[ddu-219]] — Circular DDU 219
-- [[ddu-239]] — Circular DDU 239
-- [[ddu-267]] — Circular DDU 267
-- [[ddu-335]] — Circular DDU 335
-- [[ddu-363]] — Circular DDU 363
-- [[ddu-417]] — Circular DDU 417
-- [[ddu-420]] — Circular DDU 420
-- [[ddu-435]] — Circular DDU 435
-- [[ddu-455]] — Circular DDU 455
-- [[ddu-470]] — Circular DDU 470
-- [[ddu-509]] — Circular DDU 509
-- [[ddu-522]] — Circular DDU 522
-- [[ddu-529]] — Circular DDU 529
-- [[ddu-esp-02-07]] — Circular DDU-Específica N° 02/2007
-- [[ddu-esp-03-10]] — Circular DDU-Específica N° 03/2010
-- [[ddu-esp-62-09]] — Circular DDU-Específica N° 62/2009
+- [[ddu-218]] — Instruye sobre el uso de suelo infraestructura tras la modificación del art. 2.1.29 OGUC: las redes y trazados son siempre admitidos y se rigen por el organismo competente, mientras las instalaciones o edificaciones que no son red las regulan los planes dentro del límite urbano. Deja sin efecto la DDU 173.
+- [[ddu-219]] — Instruye el ámbito de acción del Plan Regulador Intercomunal o Metropolitano en área urbana y rural según el art. 2.1.7 OGUC (D.S. 10/2009): límite urbano, vialidad, infraestructura y actividades productivas de impacto intercomunal, densidades, áreas verdes. Deroga las DDU 26, 37, 146, 152 y 196.
+- [[ddu-239]] — Transcribe el dictamen CGR 48.036/2010: los proyectos amparados por concesión minera en terreno rural también deben cumplir el art. 55 LGUC, incluido el informe favorable de la SEREMI de Vivienda y Urbanismo, pese a la servidumbre minera.
+- [[ddu-267]] — Transcribe el dictamen CGR 41.619/2013: en el área rural de los PRM de Santiago, Valparaíso y Concepción las subdivisiones deben respetar la superficie predial mínima del plan, lo que supervigila la SEREMI de Vivienda (art. 55 LGUC), sin certificación del SAG.
+- [[ddu-335]] — Unifica criterios sobre la Ley 20.943 (arts. 55, 116 y 146 LGUC): equipamientos de salud, educación, seguridad y culto con carga bajo 1.000 personas se admiten siempre en área rural con informe de la SEREMI Minvu; también precisa urbanización e infraestructura del Estado.
+- [[ddu-363]] — Aclara que un complejo deportivo con actividades educativas del deporte corresponde al equipamiento Deporte (art. 2.1.33 OGUC) y no a Educación, por lo que no queda entre los equipamientos siempre admitidos en área rural del art. 116 inc. 3 LGUC (Ley 20.943).
+- [[ddu-417]] — Instruye sobre el art. 55 LGUC en el área rural: regla general de prohibición de construir y subdividir con excepciones, autorizaciones de la Seremi MINVU y del Ministerio de Agricultura que no originen nuevos núcleos urbanos, y equipamiento de salud, educación, seguridad y culto bajo 1.000 personas (art. 116 LGUC).
+- [[ddu-420]] — Modifica la DDU 219 sobre el ámbito de acción del plan intercomunal en el área rural, para concordarla con el art. 55 inciso primero LGUC: elimina la posibilidad de que el plan limite el número máximo de viviendas del propietario y sus trabajadores.
+- [[ddu-435]] — Aclara que los informes y autorizaciones del art. 55 LGUC (área rural) no pueden exigir enfrentar un BNUP ni una vía de cierta categoría, y que el art. 2.2.4. bis OGUC (Ley 20.958) no era exigible hasta el plazo del DS 14; modificada por DDU 447 y DDU 547.
+- [[ddu-455]] — Recopila y complementa las instrucciones sobre el art. 55 LGUC y el DL 3.516: división de predios rústicos, subdivisiones y permisos de edificación en el área rural, y concepto de nuevo núcleo urbano. Modifica las DDU 267, 219 y 218 y deja sin efecto la DDU 216.
+- [[ddu-470]] — Los proyectos de generación de hidrógeno son uso infraestructura energética (art. 2.1.29 OGUC); si el producto no es del sector energía (p. ej. amoníaco) es actividades productivas (art. 2.1.28). En área rural se aplica el art. 55 LGUC.
+- [[ddu-509]] — Instruye la aplicación de la Ley 20.234 de saneamiento y regularización de loteos, con las modificaciones de las leyes 21.477 y 21.585: ámbito, requisitos, procedimiento ante DOM, recepciones y plazos. Deja sin efecto la DDU 314.
+- [[ddu-522]] — Instruye la normativa urbanística de sistemas de almacenamiento de energía con baterías: al no implicar procesos de transformación, no requieren calificación de la SEREMI de Salud (art. 2.1.29 inc. 5 y art. 4.14.2 OGUC); trata también uso de suelo y permiso.
+- [[ddu-529]] — Instruye que las plantas desalinizadoras de agua de mar corresponden al uso de suelo infraestructura sanitaria (art. 2.1.29 OGUC), con calificación de SEREMI por su proceso de transformación; la exigencia de permiso de edificación se rige por la DDU 218.
+- [[ddu-esp-02-07]] — Aclara que "urbanización suficiente" se asocia a la definición de subdivisión (art. 1.1.2 OGUC) y que las subdivisiones y construcciones en terreno rústico del art. 55 LGUC siguen el art. 2.1.19 OGUC; la SEREMI fija en su informe el grado mínimo de urbanización.
+- [[ddu-esp-03-10]] — Instruye que las autorizaciones del art. 55 LGUC para centrales eólicas en área rural (infraestructura, art. 2.1.29 OGUC) se otorgan al conjunto de aerogeneradores y edificaciones complementarias, no a cada aerogenerador ni a todo el predio.
+- [[ddu-esp-62-09]] — Aclara que, en área rural, el art. 55 inc. 3° LGUC permite subdividir un predio para una vivienda individual de hasta 1.000 UF con requisitos de subsidio, no solo conjuntos; la subdivisión debe incluir el proyecto previo de la vivienda.
 
 ### Es fundamento de
 - [[form-4.1.1]] — Formulario único nacional para pedir a la DOM la aprobación de una subdivisión sin obras de urbanización (art. 3.1.2 OGUC); trae predio y afectaciones, edificaciones existentes, predios resultantes vs. mínimos del IPT, consignación sobre el 2 % del avalúo fiscal y lista de antecedentes y planos. GENERADO, no es texto oficial.

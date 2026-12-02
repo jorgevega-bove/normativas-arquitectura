@@ -91,20 +91,20 @@ En caso de edificaciones con dos o más destinos se calculará la carga de ocupa
 ## Referenciado por
 
 ### Citado por
-- [[ddu-235]] — Circular DDU 235
-- [[ddu-401]] — Circular DDU 401
-- [[ddu-417]] — Circular DDU 417
-- [[ddu-449]] — Circular DDU 449
-- [[ddu-455]] — Circular DDU 455
-- [[ddu-esp-60-09]] — Circular DDU-Específica N° 60/2009
+- [[ddu-235]] — Tras la Ley 20.389 que modificó los arts. 142 y 144 LGUC, entrega criterios para el Plan de Evacuación que debe ingresarse a Bomberos al pedir recepción definitiva de edificios con carga de ocupación de 100 o más personas: contenido, autor especialista y objetivos.
+- [[ddu-401]] — Aclara que la exigencia de estacionamientos para bicicletas (art. 2.4.1 bis OGUC) solo exceptúa la vivienda unifamiliar con salida independiente a vía pública; los condominios de copropiedad inmobiliaria (tipo A o B) sí deben cumplirla, calculando la carga de ocupación según el art. 4.2.4 OGUC.
+- [[ddu-417]] — Instruye sobre el art. 55 LGUC en el área rural: regla general de prohibición de construir y subdividir con excepciones, autorizaciones de la Seremi MINVU y del Ministerio de Agricultura que no originen nuevos núcleos urbanos, y equipamiento de salud, educación, seguridad y culto bajo 1.000 personas (art. 116 LGUC).
+- [[ddu-449]] — Informa que el DS 16/2020 modificó el DS 14/2017 por la Ley 21.284, difiriendo la exigibilidad de la Ley de Aportes (18.11.2020 aportes; 18.11.2021 mitigaciones); entre ambas fechas solo cabe aportes en dinero (art. 70 LGUC). Modificada por DDU 547.
+- [[ddu-455]] — Recopila y complementa las instrucciones sobre el art. 55 LGUC y el DL 3.516: división de predios rústicos, subdivisiones y permisos de edificación en el área rural, y concepto de nuevo núcleo urbano. Modifica las DDU 267, 219 y 218 y deja sin efecto la DDU 216.
+- [[ddu-esp-60-09]] — Aplica los arts. 4.2.10 y 4.2.15 OGUC: el número y ancho de escaleras de evacuación se calcula por la carga de ocupación; si se exigen dos o más deben ser vías alternativas, independientes y aisladas, y una escalera única en edificios de 10 o más pisos termina en terraza de evacuación.
 - [[oguc-2.2.5-bis]] — Cesiones por densificación: % = (densidad de ocupación x 11)/2.000 hasta 8.000 personas/ha y 44% sobre ese valor; solo cuenta el incremento de carga de ocupación; el equipamiento no menor a 200 m2; se perfecciona en la recepción.
 - [[oguc-4.1.11]] — Ascensor obligatorio desde 6 pisos en vivienda y 5 en otros usos (2 en hospitales y larga estadía); exige estudio de ascensores y fija cabina mínima 1,40 x 1,10 m, puertas de 0,90 m, caja, sala de máquinas, pozo, sensor sísmico y montacargas.
 
 ### Interpretado por
-- [[ddu-137]] — Circular DDU 137
-- [[ddu-223]] — Circular DDU 223
-- [[ddu-447]] — Circular DDU 447
-- [[ddu-esp-13-08]] — Circular DDU-Específica N° 13/2008
+- [[ddu-137]] — Instruye sobre la accesibilidad en edificios existentes de uso público y colectivos (D.S. 201/1998 y D.S. 32/2002, art. 4.1.7 OGUC): precisa el cálculo de carga de ocupación con el art. 4.2.4 y excluye a los edificios de uso exclusivamente habitacional.
+- [[ddu-223]] — Complementa la DDU 221 sobre el art. 2.1.36 OGUC: las escalas de equipamiento las fija la Ordenanza y no los planes, que solo pueden autorizar equipamientos mayores en vías de menor categoría; las denominaciones de escala en planes antiguos están derogadas.
+- [[ddu-447]] — Instruye a las DOM sobre las nuevas exigencias de la Ley 20.958 de Aportes al Espacio Público (mitigaciones directas y aportes, art. 70 y arts. 168 ss. LGUC, art. 2.2.5 bis OGUC). Modifica varias circulares y deja sin efecto la DDU 439 y DDU específicas 62/07 y 32/09.
+- [[ddu-esp-13-08]] — Aclara que la carga de ocupación (art. 4.2.4 OGUC, 1,5 m2/persona) rige en general, pero los locales escolares se rigen por la tabla del art. 4.5.6 (capacidad de alumnos), norma especial; exige el EISTU aprobado al ingresar el permiso.
 
 ### Mencionado en
 - [[oguc-titulo-4-cap-2]] — Condiciones generales de seguridad: carga de ocupación, alturas mínimas, barandas, vías de evacuación, escaleras, pasillos, rampas, puertas de escape y señalización (arts. 4.2.1 a 4.2.29).

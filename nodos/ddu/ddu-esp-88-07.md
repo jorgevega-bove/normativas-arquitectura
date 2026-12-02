@@ -12,8 +12,8 @@ vigencia: vigente
 url_fuente: https://www.minvu.gob.cl/wp-content/uploads/2019/06/DDU-ESP-088-07.pdf
 paginas: 3
 transcripcion: {metodo: 'imagen, una pasada Opus + cotejo automático de cifras con OCR', fecha: '2026-11-30', revisada: false}
-resumen: ''
-palabras_clave: []
+resumen: "Aclara que, con un anteproyecto sobre predios por fusionar (art. 3.1.3 OGUC), la DOM puede exigir perfeccionar la fusión antes del permiso, que debe acreditarse la calidad de propietario (art. 1.2.2) y que solo pueden pedirse la solicitud y el plano."
+palabras_clave: ["fusión de predios", "art. 3.1.3 OGUC", "art. 1.2.2 OGUC", "calidad de propietario", "anteproyecto", "subdivisión", "Conservador de Bienes Raíces", "plazo de permiso"]
 relaciones:
   interpreta: [oguc-1.2.2, oguc-3.1.3]
   cita: [lguc-4, lguc-118, oguc-1.4.10, oguc-1.4.9]

@@ -50,12 +50,12 @@ Sobre el trazado resultante se calculará la superficie de cada una de las tres 
 ## Referenciado por
 
 ### Citado por
-- [[ddu-369]] — Circular DDU 369
+- [[ddu-369]] — Precisa que las áreas adyacentes con uso espacio público que no se contabilizan en el cálculo de sombras (art. 2.6.12 OGUC) incluyen todo espacio público de las inmediaciones, no solo el que enfrenta directamente al predio; complementa DDU 168, 270 y ESP. 08/09.
 
 ### Interpretado por
 - [[ddu-168]] — Instruye aplicar los arts. 2.6.11 a 2.6.14 OGUC: la edificación aislada puede sobrepasar rasantes si su sombra y altura no superan las del volumen teórico, con distanciamientos desde 10,50 m. Modificada por DDU 456.
-- [[ddu-311]] — Circular DDU 311
-- [[ddu-497]] — Circular DDU 497
+- [[ddu-311]] — Aclara el art. 2.6.13 n.1 OGUC: el plano horizontal para proyectar la sombra es el del nivel medio de suelo natural, salvo que el plan regulador admita edificación aislada sobre la continua, caso en que es la altura máxima de la continua.
+- [[ddu-497]] — Aclara que balcones y terrazas no son retranqueos sino parte de la fachada (el distanciamiento del art. 2.6.12 OGUC se mide desde ellos) y que "planta ortogonal" (art. 2.6.13 OGUC) es la de fachadas perpendiculares, para la orientación de rasantes.
 
 ### Ilustrado por
 - [[ddu-497-fig-2]] — Circular DDU 497, Esquema 2, Regla General (sin escala)

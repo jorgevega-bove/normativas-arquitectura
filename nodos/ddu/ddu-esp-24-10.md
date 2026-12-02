@@ -12,8 +12,8 @@ vigencia: vigente
 url_fuente: https://www.minvu.gob.cl/wp-content/uploads/2019/06/DDU-ESP-024-10.pdf
 paginas: 2
 transcripcion: {metodo: 'imagen, una pasada Opus + cotejo automático de cifras con OCR', fecha: '2026-11-30', revisada: false}
-resumen: ''
-palabras_clave: []
+resumen: "Concluye que los estacionamientos son equipamiento de la clase servicios (art. 2.1.33 OGUC), permitidos en toda zona que admita esa clase salvo prohibición expresa; los subterráneos en predios privados son actividad complementaria a cualquier uso (art. 2.4.2 OGUC)."
+palabras_clave: ["estacionamientos", "equipamiento de servicios", "art. 2.1.33 OGUC", "art. 2.4.2 OGUC", "estacionamiento subterráneo", "uso de suelo", "actividad complementaria", "patente municipal"]
 relaciones:
   interpreta: [oguc-2.1.33, oguc-2.4.2]
   cita: [lguc-4]

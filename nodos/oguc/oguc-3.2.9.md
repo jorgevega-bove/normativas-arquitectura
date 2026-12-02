@@ -23,11 +23,11 @@ relaciones:
 ## Referenciado por
 
 ### Citado por
-- [[ddu-509]] — Circular DDU 509
+- [[ddu-509]] — Instruye la aplicación de la Ley 20.234 de saneamiento y regularización de loteos, con las modificaciones de las leyes 21.477 y 21.585: ámbito, requisitos, procedimiento ante DOM, recepciones y plazos. Deja sin efecto la DDU 314.
 - [[oguc-7.2.1]] — En zonas de catástrofe, permisos y recepciones simplificados para reconstruir, reponer o regularizar; solicitud dentro de 2 años del decreto (prórroga igual), DOM resuelve en 30 días; reposición con aumento máximo de 20%.
 
 ### Interpretado por
-- [[ddu-133]] — Circular DDU 133
+- [[ddu-133]] — Instruye sobre el art. 6.3.3 OGUC (texto D.S. 143/2003 y D.S. 259/2003) para conjuntos de viviendas en área rural: aplican el art. 3.2.5 y las facultades de SERVIU y SEREMI sobre urbanización y alcantarillado, como normas de excepción según criterio regional.
 
 ### Mencionado en
 - [[oguc-titulo-3-cap-2]] — Ejecución de obras de urbanización: agua potable, alcantarillado y aguas lluvias, electricidad, alumbrado y gas, telecomunicaciones, pavimentación, regadío y plantaciones (arts. 3.2.1 a 3.2.11).

@@ -48,5 +48,5 @@ Qué ilustra: numeral 4. El IPT que cada organismo debe publicar en su sitio ele
 ## Referenciado por
 
 ### Mencionado en
-- [[ddu-526]] — Circular DDU 526
+- [[ddu-526]] — Informa la puesta en marcha del Portal IPT (art. 28 undecies letra b LGUC), sistema público con el estado de los instrumentos de planificación; instruye cómo municipios y gobiernos regionales deben publicar sus IPT y cómo las SEREMI enlazan esa información.
 <!-- generado:fin -->

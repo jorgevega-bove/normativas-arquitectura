@@ -37,13 +37,13 @@ En el caso de anteproyectos de loteo, se entenderá que se mantienen los element
 ## Referenciado por
 
 ### Citado por
-- [[ddu-447]] — Circular DDU 447
+- [[ddu-447]] — Instruye a las DOM sobre las nuevas exigencias de la Ley 20.958 de Aportes al Espacio Público (mitigaciones directas y aportes, art. 70 y arts. 168 ss. LGUC, art. 2.2.5 bis OGUC). Modifica varias circulares y deja sin efecto la DDU 439 y DDU específicas 62/07 y 32/09.
 
 ### Interpretado por
-- [[ddu-366]] — Circular DDU 366
-- [[ddu-esp-01-07]] — Circular DDU-Específica N° 01/2007
-- [[ddu-esp-21-10]] — Circular DDU-Específica N° 21/2010
-- [[ddu-esp-53-07]] — Circular DDU-Específica N° 53/2007
+- [[ddu-366]] — Precisa el art. 1.4.7 OGUC: el proyecto que se ajusta al anteproyecto aprobado debe mantener sus elementos sustantivos (destinos y volumetría general), y el aumento de hasta 20% de constructibilidad no puede alterarlos; deja sin efecto la DDU ESP. 30/2008.
+- [[ddu-esp-01-07]] — Aclara que los incisos 1 a 4 del art. 1.4.7 OGUC (anteproyectos) están tácitamente derogados por la ley 20.016, pero los incisos 5 a 7 siguen vigentes: un proyecto se ajusta al anteproyecto si mantiene destino y volumetría y no aumenta más de 20% la constructibilidad (o los lotes).
+- [[ddu-esp-21-10]] — Aclara que el art. 1.4.7 OGUC (proyecto ajustado al anteproyecto aprobado) no se aplica a modificaciones de proyecto posteriores al permiso, que se rigen por los arts. 5.1.17 y 5.1.18 OGUC.
+- [[ddu-esp-53-07]] — Complementa la DDU-Esp. 01/2007: según el art. 1.4.7 OGUC, un proyecto puede aumentar hasta 20% la constructibilidad del anteproyecto si el plan regulador vigente al pedir el permiso lo permite; ello es variación formal, con las demás normas ligadas a las del anteproyecto.
 
 ### Es fundamento de
 - [[actor-revisor-independiente]] — Profesional inscrito en el registro MINVU que revisa e informa a la DOM que el proyecto y la obra cumplen la normativa; obligatorio en edificios de uso público, voluntario en lo demás. Reduce plazos y derechos. GENERADO, no es texto oficial.

@@ -12,8 +12,8 @@ vigencia: vigente
 url_fuente: https://www.minvu.gob.cl/wp-content/uploads/2019/06/DDU-ESP-057-09.pdf
 paginas: 2
 transcripcion: {metodo: 'imagen, una pasada Opus + cotejo automático de cifras con OCR', fecha: '2026-11-30', revisada: false}
-resumen: ''
-palabras_clave: []
+resumen: "Complementa la DDU-Esp. 40/2009: la protección pasiva contra incendio es obligatoria (Cap. 4 OGUC) y no se reemplaza por protección activa; la protección \"combinada\" es la pasiva obligatoria más sistemas activos adicionales."
+palabras_clave: ["protección pasiva", "protección activa", "resistencia al fuego", "art. 4.3.1 OGUC", "art. 4.3.3 OGUC", "protección combinada", "DDU-Específica 40/2009", "seguridad contra incendio"]
 relaciones:
   interpreta: [oguc-4.3.1, oguc-4.3.3]
   cita: [lguc-4, ddu-esp-40-09]

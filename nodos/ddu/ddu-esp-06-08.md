@@ -12,8 +12,8 @@ vigencia: vigente
 url_fuente: https://www.minvu.gob.cl/wp-content/uploads/2019/06/DDU-ESP-006-08.pdf
 paginas: 3
 transcripcion: {metodo: 'imagen, una pasada Opus + cotejo automático de cifras con OCR', fecha: '2026-11-30', revisada: false}
-resumen: ''
-palabras_clave: []
+resumen: "Aclara la rebaja de derechos municipales por unidades repetidas en conjuntos habitacionales (art. 131 LGUC; art. 5.1.14 N°2 OGUC): unidad repetida es la casa o piso tipo físicamente idéntico; se aplica por tramos de 10% hasta 50% de rebaja."
+palabras_clave: ["derechos municipales", "unidades repetidas", "piso tipo repetido", "art. 131 LGUC", "art. 5.1.14 OGUC", "rebaja de derechos", "conjunto habitacional", "tramos de descuento"]
 relaciones:
   interpreta: [lguc-131, oguc-5.1.14]
   cita: [lguc-4]

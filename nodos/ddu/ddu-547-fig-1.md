@@ -35,5 +35,5 @@ Qué ilustra: introducción del numeral 7. Las urbanizaciones voluntarias del ar
 ## Referenciado por
 
 ### Mencionado en
-- [[ddu-547]] — Circular DDU 547
+- [[ddu-547]] — Instruye sobre el D.S. 5/2025, que modifica la OGUC en urbanizaciones voluntarias, y sistematiza el régimen de urbanización (arts. 2.2.4 y ss., LGUC arts. 65, 70, 134-136). Deja sin efecto las DDU 224, 294, 371, 476 y otras, y modifica varias.
 <!-- generado:fin -->

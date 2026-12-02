@@ -30,7 +30,7 @@ Cuando un ducto tuviere que atravesar un muro cortafuego, deberá contar con un 
 ## Referenciado por
 
 ### Interpretado por
-- [[ddu-esp-46-07]] — Circular DDU-Específica N° 46/2007
+- [[ddu-esp-46-07]] — Los muros divisorios de viviendas continuas deben cumplir la resistencia al fuego de la tabla del art. 4.3.4 OGUC, y solo hay muros cortafuego donde la OGUC lo exige (4.3.14). Un galpón regularizado debe tener certificado de calificación sanitaria para la recepción final.
 
 ### Mencionado en
 - [[oguc-titulo-4-cap-3]] — Seguridad contra incendio: resistencia al fuego, clasificación de edificios, compartimentación, extintores, redes, detección y alarma (arts. 4.3.1 a 4.3.29).

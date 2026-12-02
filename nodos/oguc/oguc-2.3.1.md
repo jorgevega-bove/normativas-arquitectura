@@ -35,15 +35,15 @@ De conformidad al artículo 59 de la Ley General de Urbanismo y Construcciones, 
 ## Referenciado por
 
 ### Citado por
-- [[ddu-424]] — Circular DDU 424
-- [[ddu-469]] — Circular DDU 469
+- [[ddu-424]] — Precisa que la línea oficial (art. 1.1.2 OGUC) puede ser el deslinde existente, en vialidad existente, o el proyectado, en ensanches y nuevas vías mientras no se materialicen. Relevante para rasantes, antejardín y franjas afectas a utilidad pública.
+- [[ddu-469]] — Instruye sobre la habilitación normativa de terrenos (art. 4 de la Ley 21.450): terrenos aplicables, procedimiento para fijar normas urbanísticas especiales (resolución de inicio, aprobación del Concejo), evaluación ambiental y efectos. Modificada por DDU 480.
 - [[oguc-2.1.7]] — Planificación intercomunal: el plan regulador intercomunal rige unidades urbanas de varias comunas (metropolitana si supera 500.000 habitantes) y define límites de extensión urbana, vialidad, parques, densidades, riesgos, artículo 55 rural, etc.
 - [[oguc-2.1.10-bis]] — Materias del Plan Regulador Comunal: límite urbano, vialidad, utilidad pública, conservación histórica, zonificación (usos, constructibilidad, alturas, rasantes, densidad), integración social, cierros e incentivos (no en zonas típicas).
 
 ### Interpretado por
-- [[ddu-198]] — Circular DDU 198
-- [[ddu-219]] — Circular DDU 219
-- [[ddu-223]] — Circular DDU 223
+- [[ddu-198]] — Instruye que, según el art. 2.3.1 OGUC, el plan regulador comunal puede reclasificar una vía existente asimilándola a otra categoría (mayor o menor) de los arts. 2.3.2 y 2.3.3, aunque no cumpla anchos mínimos, para ajustarse a la realidad y decisiones locales de planificación.
+- [[ddu-219]] — Instruye el ámbito de acción del Plan Regulador Intercomunal o Metropolitano en área urbana y rural según el art. 2.1.7 OGUC (D.S. 10/2009): límite urbano, vialidad, infraestructura y actividades productivas de impacto intercomunal, densidades, áreas verdes. Deroga las DDU 26, 37, 146, 152 y 196.
+- [[ddu-223]] — Complementa la DDU 221 sobre el art. 2.1.36 OGUC: las escalas de equipamiento las fija la Ordenanza y no los planes, que solo pueden autorizar equipamientos mayores en vías de menor categoría; las denominaciones de escala en planes antiguos están derogadas.
 
 ### Mencionado en
 - [[oguc-titulo-2-cap-3]] — Trazados viales urbanos: clasificación y características de las vías (arts. 2.3.1 a 2.3.10).

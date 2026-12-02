@@ -12,8 +12,8 @@ vigencia: vigente
 url_fuente: https://www.minvu.gob.cl/wp-content/uploads/2019/06/DDU-ESP-013-08.pdf
 paginas: 3
 transcripcion: {metodo: 'imagen, una pasada Opus + cotejo automático de cifras con OCR', fecha: '2026-11-30', revisada: false}
-resumen: ''
-palabras_clave: []
+resumen: "Aclara que la carga de ocupación (art. 4.2.4 OGUC, 1,5 m2/persona) rige en general, pero los locales escolares se rigen por la tabla del art. 4.5.6 (capacidad de alumnos), norma especial; exige el EISTU aprobado al ingresar el permiso."
+palabras_clave: ["carga de ocupación", "locales escolares", "equipamiento educacional", "art. 4.2.4 OGUC", "art. 4.5.6 OGUC", "sala de clases", "EISTU", "evacuación"]
 relaciones:
   interpreta: [oguc-4.2.4, oguc-4.5.6, def-oguc-carga-de-ocupacion]
   cita: [lguc-4, oguc-1.1.2, oguc-2.1.36, oguc-4.2.1, oguc-4.5.1, oguc-4.5.4, oguc-4.5.7, oguc-4.5.8, oguc-4.5.10, oguc-4.5.13, oguc-4.5.14, oguc-5.1.6, oguc-2.4.3, oguc-4.8.3, oguc-4.13.4, ddu-esp-63-07]

@@ -42,7 +42,7 @@ En caso de incumplimiento de las obligaciones derivadas del presente artículo s
 - [[oguc-5.2.9]] — Después de la recepción definitiva la DOM puede fiscalizar en cualquier momento seguridad, conservación, accesibilidad universal y la mantención y certificación de ascensores y escaleras mecánicas.
 
 ### Interpretado por
-- [[ddu-344]] — Circular DDU 344
+- [[ddu-344]] — Informa las normas técnicas para certificar ascensores existentes (art. 159 bis LGUC, Ley 20.296): NCh 3395/1 para edificios con recepción anterior al 23.10.2010, y NCh 440/1 y 440/2 para los posteriores, en la versión vigente al permiso.
 
 ### Mencionado en
 - [[lguc-titulo-3-cap-2-parrafo-8]] — Seguridad, conservación y reparación de edificios: artículos 158 a 161 bis (incluidos 159 bis y 161 bis).

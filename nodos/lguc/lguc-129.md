@@ -30,24 +30,24 @@ En las urbanizaciones que ejecuten los Servicios Regionales o Metropolitano del 
 ## Referenciado por
 
 ### Citado por
-- [[ddu-165]] — Circular DDU 165
-- [[ddu-377]] — Circular DDU 377
-- [[ddu-509]] — Circular DDU 509
-- [[ddu-536]] — Circular DDU 536
-- [[ddu-541]] — Circular DDU 541
-- [[ddu-547]] — Circular DDU 547
-- [[ddu-esp-22-07]] — Circular DDU-Específica N° 22/2007
-- [[ddu-esp-42-07]] — Circular DDU-Específica N° 42/2007
+- [[ddu-165]] — Distribuye los formularios únicos nacionales para trámites ante las DOM (art. 1.4.3 OGUC), organizados en cinco grupos temáticos, que fijan los únicos antecedentes exigibles e incorporan las leyes 20.016 y 20.071.
+- [[ddu-377]] — Precisa que el art. 140 LGUC es una norma de excepción que debe invocarse expresamente y que el DOM puede o no autorizar: permite subdividir lotes urbanos de al menos 2 ha frente a calles existentes, con cesión gratuita de áreas de utilidad pública y garantía de urbanización rendida por cada adquirente.
+- [[ddu-509]] — Instruye la aplicación de la Ley 20.234 de saneamiento y regularización de loteos, con las modificaciones de las leyes 21.477 y 21.585: ámbito, requisitos, procedimiento ante DOM, recepciones y plazos. Deja sin efecto la DDU 314.
+- [[ddu-536]] — Imparte instrucciones para impedir los loteos irregulares o brujos, recordando las obligaciones del urbanizador (arts. 70, 134, 135 y 136 LGUC; art. 2.2.4 OGUC), la prohibición de enajenar sin urbanizar y el rol de notarios, conservadores y SEREMI (art. 15 ley 20.234).
+- [[ddu-541]] — Informa herramientas de gestión urbana integrada de la ley 21.807: convenios de colaboración de los SERVIU (art. 26 bis) y habilitación normativa de terrenos (arts. 92-99 LGUC), útiles para proyectos como los Planes Urbanos Habitacionales.
+- [[ddu-547]] — Instruye sobre el D.S. 5/2025, que modifica la OGUC en urbanizaciones voluntarias, y sistematiza el régimen de urbanización (arts. 2.2.4 y ss., LGUC arts. 65, 70, 134-136). Deja sin efecto las DDU 224, 294, 371, 476 y otras, y modifica varias.
+- [[ddu-esp-22-07]] — Establece que no se puede subdividir un lote resultante de una división afecta a utilidad pública (art. 2.2.4 N°3 OGUC) mientras no se urbanice, ceda y recepcione la original; cabe urbanización garantizada (art. 129 LGUC, arts. 3.4.3 y 3.4.4). Modificada por DDU 547 y 549.
+- [[ddu-esp-42-07]] — Aclara que el "podrá" del inciso 3° del art. 136 LGUC es una facultad discrecional y de uso restrictivo del Director de Obras para autorizar ventas con urbanización garantizada; el urbanizador no tiene derecho a exigirla y siempre debe urbanizar.
 - [[ley-20958-1]] — Modifica la LGUC: planos de detalle (art. 28 ter) y Título V (arts. 168-186) con mitigaciones viales (informe IMIV, plazo de 60 días), aportes al espacio público en dinero u obras, planes de inversión y aportes reembolsables.
 - [[lguc-136]] — Mientras no estén ejecutadas las obras de urbanización no se puede enajenar ni prometer en venta lotes ni constituir comunidades; el DOM puede autorizar con garantía del art. 129, y el CBR exige certificado de urbanización.
 - [[lguc-140]] — El DOM puede autorizar, solo en zona urbana, subdividir y vender lotes de al menos 2 hectáreas frente a calles existentes sin urbanizar, si se ceden los espacios públicos y se rinde garantía; cada lote solo se enajena a una persona.
 
 ### Interpretado por
-- [[ddu-464]] — Circular DDU 464
-- [[ddu-502]] — Circular DDU 502
-- [[ddu-504]] — Circular DDU 504
-- [[ddu-549]] — Circular DDU 549
-- [[ddu-551]] — Circular DDU 551
+- [[ddu-464]] — Modifica la DDU específica 42/2007 por el dictamen CGR 26.306/2019: el art. 136 inc. 3 LGUC es excepción de aplicación restrictiva que permite ventas antes de recibida la urbanización con garantía; el propietario sigue obligado a urbanizar (art. 3.3.1 OGUC).
+- [[ddu-502]] — Precisa el alcance de la carta de resguardo del SERVIU (art. 129 inc. 3 LGUC, modificado por Ley 21.558): garantiza la urbanización que ejecuta el propio SERVIU, y permite recepcionar viviendas y equipamiento aun sin urbanización recibida.
+- [[ddu-504]] — Instruye la recepción definitiva de edificaciones en loteos con construcción simultánea con urbanización garantizada (arts. 129, 136 y 144 LGUC): requiere solicitud de recepción y habilitación independiente. Deja sin efecto la DDU 132.
+- [[ddu-549]] — Modifica las DDU específica 22/2007, DDU 504 y DDU 547: la restricción para subdividir sin urbanizar no rige para SERVIU que garanticen las obras con carta de resguardo (art. 129 LGUC) y destinen los lotes a proyectos del Plan de Emergencia Habitacional.
+- [[ddu-551]] — Instruye que los SERVIU pueden otorgar a la municipalidad una carta de resguardo (art. 129 LGUC) que garantice los aportes al espacio público (arts. 175 y 179 LGUC; 2.2.5 Bis B y 5.2.6 OGUC) y reemplace el comprobante de pago para la recepción definitiva de proyectos habitacionales.
 
 ### Es fundamento de
 - [[doc-garantia-urbanizacion]] — Documento de garantía por el monto total de las obras de urbanización pendientes (boleta bancaria, póliza de seguro o valores hipotecarios reajustables) que permite a la DOM autorizar ventas de lotes antes de la recepción; también la garantía por el total de las obras que exige la urbanización voluntaria en el espacio público (art. 2.2.4 Bis), que no da certificado de urbanización garantizada. GENERADO, no es texto oficial.

@@ -38,11 +38,11 @@ d) aquellos centros poblados de una comuna que la Secretaría Regional Ministeri
 ## Referenciado por
 
 ### Citado por
-- [[ddu-481]] — Circular DDU 481
+- [[ddu-481]] — Informa los cambios que el D.S. 57 (2018) introdujo a la OGUC para adecuarla a las leyes 21.078 y 21.074, e instruye sobre imagen objetivo, procedimiento de aprobación y actualización de IPT, entrada en vigencia y certificado de informaciones previas.
 - [[lguc-38]] — Las disposiciones del plan intercomunal que alteren planes comunales se incorporan automáticamente como modificaciones; en comunas sin plan comunal, el intercomunal hace sus veces.
 
 ### Interpretado por
-- [[ddu-530]] — Circular DDU 530
+- [[ddu-530]] — Informa la publicación de la ley 21.807, que moderniza el sistema de planificación territorial, y resume sus principales modificaciones a la LGUC, a leyes orgánicas y sus disposiciones transitorias.
 
 ### Mencionado en
 - [[lguc-titulo-2-cap-2-parrafo-4]] — Planificación urbana comunal: artículos 41 a 51, incluidos 43 bis y 43 ter.

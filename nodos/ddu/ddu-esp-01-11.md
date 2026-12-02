@@ -12,8 +12,8 @@ vigencia: vigente
 url_fuente: https://www.minvu.gob.cl/wp-content/uploads/2019/06/DDU-ESP-01_Cir-05.pdf
 paginas: 3
 transcripcion: {metodo: 'imagen, una pasada Opus + cotejo automático de cifras con OCR', fecha: '2026-11-30', revisada: false}
-resumen: ''
-palabras_clave: []
+resumen: "Aclara el art. 2.6.3 inc. 13 OGUC sobre subterráneos: sin norma del plan regulador, pueden adosarse (excepto bajo el antejardín) con 70% máximo de ocupación en el primer subterráneo; si el plan regula distanciamientos, estos prevalecen. Reemplaza la DDU específica 05/2010."
+palabras_clave: ["construcciones subterráneas", "subterráneo", "art. 2.6.3 OGUC", "distanciamientos", "adosamiento", "antejardín", "ocupación de suelo 70%", "zona inexcavada", "dictamen Contraloría"]
 relaciones:
   interpreta: [oguc-2.6.3]
   cita: [lguc-4, oguc-5.8.11, ddu-esp-12-08]

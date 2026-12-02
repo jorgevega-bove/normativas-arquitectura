@@ -12,8 +12,8 @@ vigencia: vigente
 url_fuente: https://www.minvu.gob.cl/wp-content/uploads/2019/06/DDU-ESP-048-09.pdf
 paginas: 2
 transcripcion: {metodo: 'imagen, una pasada Opus + cotejo automático de cifras con OCR', fecha: '2026-11-30', revisada: false}
-resumen: ''
-palabras_clave: []
+resumen: "Todo loteo debe cumplir las cesiones gratuitas del art. 70 LGUC y art. 2.2.5 OGUC, aunque se haga sobre un predio o macrolote que provenga de otro loteo con recepción definitiva que ya cedió terrenos."
+palabras_clave: ["cesiones gratuitas", "loteo", "macrolote", "art. 2.2.5 OGUC", "art. 2.2.4 OGUC", "art. 70 LGUC", "urbanización", "terrenos cedidos"]
 relaciones:
   interpreta: [lguc-70, oguc-2.2.5]
   cita: [lguc-4, oguc-2.2.4]
@@ -95,7 +95,7 @@ DISTRIBUCIÓN.
 ## Referenciado por
 
 ### Citado por
-- [[ddu-343]] — Circular DDU 343
+- [[ddu-343]] — Aclara que las cesiones obligatorias de terreno para equipamiento de un loteo (art. 70 LGUC) deben materializarse en el predio que se lotea y no en un terreno vecino, conforme al art. 2.2.5 OGUC; complementa la DDU ESP. 48/2009.
 
 ### Es fundamento de
 - [[tramite-loteo]] — Cómo aprobar ante la DOM la división de un terreno con apertura de calles: anteproyecto opcional (art. 3.1.4), permiso de loteo y urbanización (art. 3.1.5), cesiones obligatorias del art. 70 LGUC y 2.2.5 OGUC más cesiones voluntarias con autorización municipal (D.S. 5/2025), verificación de la DOM con acta de observaciones y 60 días para subsanar, derechos del 2 % del avalúo fiscal, prohibición de vender lotes antes de recibir o garantizar la urbanización; variantes con construcción simultánea y loteo D.F.L. 2. GENERADO, no es texto oficial.

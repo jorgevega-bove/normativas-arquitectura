@@ -44,13 +44,13 @@ Este estanque deberá alimentarse con bomba elevadora cuando la altura del edifi
 ## Referenciado por
 
 ### Citado por
-- [[ddu-534]] — Circular DDU 534
+- [[ddu-534]] — Aclara la aplicación del D.S. 28/2024 y D.S. 10/2025 en zonas declaradas afectadas por catástrofe (ley 20.582, art. 116 bis D LGUC): permisos, recepciones y declaraciones juradas. Deja sin efecto o modifica varias circulares anteriores, entre ellas DDU 232, 242, 245 y 431.
 - [[oguc-7.2.2]] — Regularización simplificada de construcciones sin permiso ni recepción en zona de catástrofe, dañadas y parte de un plan de reconstrucción: solo normas urbanísticas básicas, habitabilidad, estructura e instalaciones; la DOM resuelve en 30 días.
 - [[oguc-7.2.3]] — Permisos simplificados en zonas de catástrofe para reconstruir viviendas o edificaciones dañadas, edificar nuevas dentro de un plan y reponer (aumento máx. 20%); solo normas urbanísticas básicas; declaración jurada de inicio si no hay restricciones.
 
 ### Interpretado por
-- [[ddu-208]] — Circular DDU 208
-- [[ddu-esp-27-10]] — Circular DDU-Específica N° 27/2010
+- [[ddu-208]] — Deja sin efecto el numeral 4 de la DDU 117: informa el criterio de la SEC de que en edificios de oficinas y comerciales con plantas libres se puede autorizar una instalación eléctrica provisoria con suministro por máximo 11 meses (art. 147 DFL 4/2006), prorrogable una vez.
+- [[ddu-esp-27-10]] — Complementa la DDU 208: en edificios de oficinas y locales comerciales de planta libre, las instalaciones de agua potable y desagüe cumplen el art. 5.9.1 OGUC con múltiples bajadas y conexiones que permiten ubicar baños según los futuros usuarios.
 
 ### Mencionado en
 - [[oguc-titulo-5-cap-9]] — Capítulo sobre instalaciones domiciliarias y pavimentación de calzadas interiores: agua potable, alcantarillado, electricidad, gas, calefacción, ascensores y telecomunicaciones (arts. 5.9.1 a 5.9.7).

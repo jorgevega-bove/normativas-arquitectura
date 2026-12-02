@@ -25,7 +25,7 @@ Para proceder a la autorización que señala el inciso precedente, la Dirección
 ## Referenciado por
 
 ### Interpretado por
-- [[ddu-534]] — Circular DDU 534
+- [[ddu-534]] — Aclara la aplicación del D.S. 28/2024 y D.S. 10/2025 en zonas declaradas afectadas por catástrofe (ley 20.582, art. 116 bis D LGUC): permisos, recepciones y declaraciones juradas. Deja sin efecto o modifica varias circulares anteriores, entre ellas DDU 232, 242, 245 y 431.
 
 ### Mencionado en
 - [[oguc-titulo-7-cap-3]] — Recepciones de obras en zonas decretadas afectadas por catástrofe (arts. 7.3.1 a 7.3.4).

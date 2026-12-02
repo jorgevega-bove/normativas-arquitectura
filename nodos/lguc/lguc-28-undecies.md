@@ -36,9 +36,9 @@ La infracción de los deberes señalados en el inciso anterior será considerada
 ## Referenciado por
 
 ### Citado por
-- [[ddu-493]] — Circular DDU 493
-- [[ddu-517]] — Circular DDU 517
-- [[ddu-550]] — Circular DDU 550
+- [[ddu-493]] — Responde consultas sobre consulta pública y aprobación de la Imagen Objetivo y del Anteproyecto de los IPT, y sobre la información de hitos del proceso; ajusta y complementa la DDU 481.
+- [[ddu-517]] — Instruye sobre acceso a la información, promulgación, entrada en vigencia y archivo de los IPT (art. 28 septies LGUC y art. 2.1.4 OGUC), distinguiendo los tramitados antes y después de la Ley 21.078 (15.08.2018).
+- [[ddu-550]] — Aclara el art. 27 ter LGUC (ley 21.807) sobre el inicio de la elaboración o modificación de IPT: acto administrativo de inicio con acuerdo del Consejo Municipal, publicación, remisión al Consejo de Ministros para la Sustentabilidad, plazo de 3 años y término anticipado.
 - [[lguc-27-ter]] — El proceso de un IPT parte con acto de inicio y tiene tres etapas (preparación, diseño, aprobación). Termina automáticamente a los 3 años sin acuerdo para consulta pública; prórroga única de hasta la mitad, pedida 30 días antes.
 - [[lguc-28-octies]] — Exige imagen objetivo con consulta pública (observaciones 30 días, 2 audiencias; concejo responde en 30 días, silencio vale) antes del anteproyecto de planes intercomunales, comunales y modificaciones integrales, de límite urbano o del 50%.
 - [[lguc-28-sexies]] — Los instrumentos de planificación deben actualizarse: el organismo encargado elabora un informe bienal de monitoreo con indicadores, concluye si se requiere actualizar y lo publica en el último trimestre del año.
@@ -52,11 +52,11 @@ La infracción de los deberes señalados en el inciso anterior será considerada
 - [[oguc-7.1.6]] — El decreto supremo que aprueba planes o modificaciones por catástrofe se publica en el Diario Oficial con la ordenanza y los documentos se archivan en varios organismos; si cambia el límite urbano se informa al SII en 5 días.
 
 ### Interpretado por
-- [[ddu-405]] — Circular DDU 405
-- [[ddu-481]] — Circular DDU 481
-- [[ddu-507]] — Circular DDU 507
-- [[ddu-526]] — Circular DDU 526
-- [[ddu-530]] — Circular DDU 530
+- [[ddu-405]] — Informa la publicación de la Ley 21.078 sobre transparencia del mercado del suelo y resume sus modificaciones a la LGUC (arts. 28 quáter a undecies, 36, 37, 43, entre otros): estándares urbanísticos mínimos, imagen objetivo, actualización de IPT cada 10 años y vigencia desde el 15.08.2018.
+- [[ddu-481]] — Informa los cambios que el D.S. 57 (2018) introdujo a la OGUC para adecuarla a las leyes 21.078 y 21.074, e instruye sobre imagen objetivo, procedimiento de aprobación y actualización de IPT, entrada en vigencia y certificado de informaciones previas.
+- [[ddu-507]] — Instruye la aplicación del art. 1.4.22 OGUC (D.S. 57) y 28 undecies LGUC: las municipalidades deben cargar al Portal de Seguimiento de Trámites del MINVU la información de permisos, según calendario por etapas; la omisión es infracción.
+- [[ddu-526]] — Informa la puesta en marcha del Portal IPT (art. 28 undecies letra b LGUC), sistema público con el estado de los instrumentos de planificación; instruye cómo municipios y gobiernos regionales deben publicar sus IPT y cómo las SEREMI enlazan esa información.
+- [[ddu-530]] — Informa la publicación de la ley 21.807, que moderniza el sistema de planificación territorial, y resume sus principales modificaciones a la LGUC, a leyes orgánicas y sus disposiciones transitorias.
 
 ### Ilustrado por
 - [[ddu-526-fig-1]] — Circular DDU 526, Estructura general de un IPT

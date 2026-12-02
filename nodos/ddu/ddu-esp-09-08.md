@@ -12,8 +12,8 @@ vigencia: vigente
 url_fuente: https://www.minvu.gob.cl/wp-content/uploads/2019/06/DDU-ESP-009-08.pdf
 paginas: 5
 transcripcion: {metodo: 'imagen, una pasada Opus + cotejo automático de cifras con OCR', fecha: '2026-11-30', revisada: false}
-resumen: ''
-palabras_clave: []
+resumen: "Aclara que las obras de infraestructura que ejecuta el Estado en franjas fiscales de vialidad, incluso por concesión, no requieren permiso ni recepción del DOM (art. 116 inc. 3 LGUC), a diferencia de la infraestructura en suelo de uso Infraestructura."
+palabras_clave: ["art. 116 LGUC", "obras del Estado", "franja fiscal", "autopista concesionada", "permiso de edificación", "recepción definitiva", "infraestructura", "art. 2.1.29 OGUC"]
 relaciones:
   interpreta: [lguc-116]
   cita: [lguc-4, oguc-2.1.29, ddu-173]
@@ -131,5 +131,5 @@ permiso municipal obras infraestructura estado
 ## Referenciado por
 
 ### Citado por
-- [[ddu-220]] — Circular DDU 220
+- [[ddu-220]] — Con ocasión del D.S. 10/2009 que modificó la OGUC, deroga una larga lista de circulares generales y específicas (entre ellas DDU 10, 43, 52, 89, 134 y 209) y precisa cómo aplicar otras que siguen vigentes (DDU 95, 178, 181), por cambios de numeración y de contenido.
 <!-- generado:fin -->

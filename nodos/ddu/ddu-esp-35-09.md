@@ -12,8 +12,8 @@ vigencia: vigente
 url_fuente: https://www.minvu.gob.cl/wp-content/uploads/2019/06/DDU-ESP-035-09.pdf
 paginas: 3
 transcripcion: {metodo: 'imagen, una pasada Opus + cotejo automático de cifras con OCR', fecha: '2026-11-30', revisada: false}
-resumen: ''
-palabras_clave: []
+resumen: "Cuando una obra aprobada como \"obra gruesa habitable\" tiene variaciones menores (detalles, instalaciones, terminaciones), estas deben tramitarse con la recepción definitiva según arts. 5.1.17, 5.2.2 y 5.2.8 OGUC, incorporando los documentos actualizados."
+palabras_clave: ["obra gruesa habitable", "modificación de proyecto", "recepción definitiva", "art. 5.1.17 OGUC", "art. 5.2.8 OGUC", "art. 5.2.2 OGUC", "modificaciones menores"]
 relaciones:
   interpreta: [oguc-5.1.17, oguc-5.2.2, oguc-5.2.8, oguc-5.2.6]
   cita: [lguc-4, oguc-5.1.20]

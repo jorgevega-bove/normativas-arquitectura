@@ -12,8 +12,8 @@ vigencia: vigente
 url_fuente: https://www.minvu.gob.cl/wp-content/uploads/2019/06/DDU-ESP-013-09.pdf
 paginas: 3
 transcripcion: {metodo: 'imagen, doble pasada A/B + resolución', fecha: '2026-11-30', revisada: true, discrepancias_resueltas: 12}
-resumen: ''
-palabras_clave: []
+resumen: "Explica cómo calcular la superficie exterior para la densidad bruta en predios que enfrentan calles o pasajes en fondo de saco: se llega hasta el eje del espacio público adyacente en franja máxima de 30 m, sin traslapes, con casos graficados."
+palabras_clave: ["densidad bruta", "fondo de saco", "pasaje", "eje del espacio público", "art. 1.1.2 OGUC", "calle sin salida", "franja de 30 m", "cálculo de densidad"]
 relaciones:
   interpreta: [def-oguc-densidad-bruta]
   cita: [lguc-4, oguc-1.1.2]

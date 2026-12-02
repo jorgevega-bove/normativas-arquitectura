@@ -62,18 +62,18 @@ En la etapa de anteproyecto, la contratación de un Revisor Independiente siempr
 ## Referenciado por
 
 ### Citado por
-- [[ddu-112]] — Circular DDU 112
-- [[ddu-165]] — Circular DDU 165
-- [[ddu-380]] — Circular DDU 380
-- [[ddu-469]] — Circular DDU 469
-- [[ddu-esp-08-15]] — Circular DDU-Específica N° 08/2015
-- [[ddu-esp-56-09]] — Circular DDU-Específica N° 56/2009
+- [[ddu-112]] — Instruye sobre el art. 1.4.11 OGUC: el anteproyecto aprobado mantiene vigentes las normas urbanísticas por 180 días (un año en casos mayores) para ingresar el permiso, pero no las normas técnicas de la OGUC.
+- [[ddu-165]] — Distribuye los formularios únicos nacionales para trámites ante las DOM (art. 1.4.3 OGUC), organizados en cinco grupos temáticos, que fijan los únicos antecedentes exigibles e incorporan las leyes 20.016 y 20.071.
+- [[ddu-380]] — Indica que si la Seremi de Salud califica una actividad productiva como inofensiva, el DOM no puede oponerse a asimilarla al equipamiento comercio o servicios (art. 2.1.28 OGUC); la calificación debe acompañar el anteproyecto y el informe de patente (art. 58 LGUC) debiera ser favorable.
+- [[ddu-469]] — Instruye sobre la habilitación normativa de terrenos (art. 4 de la Ley 21.450): terrenos aplicables, procedimiento para fijar normas urbanísticas especiales (resolución de inicio, aprobación del Concejo), evaluación ambiental y efectos. Modificada por DDU 480.
+- [[ddu-esp-08-15]] — Instruye que el monto a consignar al ingreso de anteproyecto o permiso (máx. 10% del derecho, art. 126 LGUC) lo fija el DOM sobre el derecho calculado con la rebaja por unidades repetidas (art. 131). Complementa la DDU-Esp. 04/2008 y deja sin efecto la 07/2015.
+- [[ddu-esp-56-09]] — El Director de Obras sí debe verificar el cálculo de superficies, coeficientes y porcentajes antes de otorgar permiso o anteproyecto, pues el inc. 5° del art. 116 LGUC (Ley 20.016) prima sobre el inc. 2° del art. 1.2.4 OGUC.
 - [[oguc-1.4.11]] — Regula la aprobación de anteproyectos de loteo o edificación, que mantiene las condiciones urbanísticas por 180 días (1 año si loteo >5 ha, edificación >10.000 m2 o requiere otra repartición).
 - [[oguc-2.1.19]] — Predios rústicos: subdivisión libre en lotes de 0,5 ha o más (DL 3.516, con certificado SAG); lotes menores y construcciones del art. 55 LGUC requieren informe Seremi Minvu y autorización Agricultura; vivienda hasta 1.000 UF (presupuesto +30%).
 
 ### Interpretado por
-- [[ddu-331]] — Circular DDU 331
-- [[ddu-457]] — Circular DDU 457
+- [[ddu-331]] — Aclara que una servidumbre minera no habilita a su titular a pedir permiso de edificación o anteproyecto en predio ajeno: según el art. 116 LGUC y arts. 5.1.5 y 5.1.6 OGUC siempre se requiere la autorización del dueño del terreno superficial.
+- [[ddu-457]] — Las solicitudes de permisos, autorizaciones y recepciones solo pueden ser suscritas por un arquitecto (y un profesional por ámbito de actuación), no por dos o más, según los arts. 18, 135 y 144 LGUC y los arts. 5.1.4 a 5.1.6 OGUC.
 
 ### Es fundamento de
 - [[actor-revisor-independiente]] — Profesional inscrito en el registro MINVU que revisa e informa a la DOM que el proyecto y la obra cumplen la normativa; obligatorio en edificios de uso público, voluntario en lo demás. Reduce plazos y derechos. GENERADO, no es texto oficial.

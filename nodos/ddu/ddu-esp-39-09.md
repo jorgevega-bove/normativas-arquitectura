@@ -12,8 +12,8 @@ vigencia: vigente
 url_fuente: https://www.minvu.gob.cl/wp-content/uploads/2019/06/DDU-ESP-039-09.pdf
 paginas: 2
 transcripcion: {metodo: 'imagen, una pasada Opus + cotejo automático de cifras con OCR', fecha: '2026-11-30', revisada: false}
-resumen: ''
-palabras_clave: []
+resumen: "Aplicación del art. 2.1.22 OGUC (DS 10/2009): los planes en estudio o tramitación deben expresar la densidad como bruta (hab/ha); los planes ya aprobados con densidad neta la siguen aplicando como neta hasta su modificación."
+palabras_clave: ["densidad bruta", "densidad neta", "art. 2.1.22 OGUC", "DS 10 de 2009", "instrumentos de planificación territorial", "habitantes por hectárea", "aplicación in actum"]
 relaciones:
   interpreta: [oguc-2.1.22]
   cita: [lguc-4, ddu-esp-77-07]

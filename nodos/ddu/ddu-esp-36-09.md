@@ -12,8 +12,8 @@ vigencia: vigente
 url_fuente: https://www.minvu.gob.cl/wp-content/uploads/2019/06/DDU-ESP-036-09.pdf
 paginas: 2
 transcripcion: {metodo: 'imagen, una pasada Opus + cotejo automático de cifras con OCR', fecha: '2026-11-30', revisada: false}
-resumen: ''
-palabras_clave: []
+resumen: "Interpreta el art. 4.3.26 OGUC: la excepción de protección contra el fuego para edificaciones de un piso solo rige para destinos del uso equipamiento, no para actividades productivas ni edificaciones de apoyo de estas."
+palabras_clave: ["art. 4.3.26 OGUC", "protección contra el fuego", "edificación de un piso", "equipamiento", "actividades productivas", "carga combustible", "exención resistencia al fuego"]
 relaciones:
   interpreta: [oguc-4.3.26]
   cita: [lguc-4, oguc-2.1.33]

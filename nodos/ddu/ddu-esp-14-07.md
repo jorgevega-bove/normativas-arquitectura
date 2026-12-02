@@ -12,8 +12,8 @@ vigencia: vigente
 url_fuente: https://www.minvu.gob.cl/wp-content/uploads/2019/06/DDU-ESP-014-07.pdf
 paginas: 2
 transcripcion: {metodo: 'imagen, una pasada Opus + cotejo automático de cifras con OCR', fecha: '2026-11-30', revisada: false}
-resumen: ''
-palabras_clave: []
+resumen: "Aclara que \"manzana existente\" (art. 2.6.4 N°1 b OGUC, conjunto armónico) es la rodeada de bienes nacionales de uso público ya existentes e incorporados al plan regulador; un proyecto no la cumple creando nueva vialidad."
+palabras_clave: ["manzana existente", "conjunto armónico", "art. 2.6.4 OGUC", "art. 1.1.2 OGUC", "bienes nacionales de uso público", "vialidad nueva", "manzana", "dimensión"]
 relaciones:
   interpreta: [oguc-2.6.4, def-oguc-manzana]
   cita: [lguc-4, oguc-1.1.2]

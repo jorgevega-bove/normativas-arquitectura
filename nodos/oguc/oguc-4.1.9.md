@@ -24,7 +24,7 @@ relaciones:
 ## Referenciado por
 
 ### Interpretado por
-- [[ddu-esp-31-08]] — Circular DDU-Específica N° 31/2008
+- [[ddu-esp-31-08]] — Señala que el DOM no puede observar permisos por sistemas de manejo de basuras (Res. 7328/1976 Minsal, arts. 4.1.8 y 4.1.9 OGUC); verifica la autoridad sanitaria y el municipio no puede dar patente sin autorización sanitaria (Código Sanitario, art. 15).
 
 ### Mencionado en
 - [[oguc-titulo-4-cap-1]] — Condiciones de habitabilidad: requisitos de diseño, accesibilidad, iluminación, ventilación y dimensiones de las edificaciones (arts. 4.1.1 a 4.1.17).

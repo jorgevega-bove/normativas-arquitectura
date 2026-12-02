@@ -35,7 +35,7 @@ Se exceptúan de cumplir con las distancias mínimas establecidas en el inciso a
 - [[oguc-4.1.13]] — Edificios colectivos no contiguos de un mismo proyecto: distancia libre frente a vanos habitables de 1/4, 1/3 o 1/2 de la altura según zona, con mínimos de 4, 6 u 8 m según altura del vano. Contiguos: unidos en 1/3 de su altura.
 
 ### Interpretado por
-- [[ddu-esp-47-07]] — Circular DDU-Específica N° 47/2007
+- [[ddu-esp-47-07]] — Terrazas y balcones forman parte de la fachada con vano (art. 1.1.2 OGUC), por lo que el distanciamiento de los arts. 4.1.13 y 4.1.14 OGUC se mide desde su paramento exterior.
 
 ### Mencionado en
 - [[oguc-titulo-4-cap-1]] — Condiciones de habitabilidad: requisitos de diseño, accesibilidad, iluminación, ventilación y dimensiones de las edificaciones (arts. 4.1.1 a 4.1.17).

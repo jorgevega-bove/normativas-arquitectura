@@ -25,5 +25,5 @@ relaciones:
 ## Referenciado por
 
 ### Interpretado por
-- [[ddu-401]] — Circular DDU 401
+- [[ddu-401]] — Aclara que la exigencia de estacionamientos para bicicletas (art. 2.4.1 bis OGUC) solo exceptúa la vivienda unifamiliar con salida independiente a vía pública; los condominios de copropiedad inmobiliaria (tipo A o B) sí deben cumplirla, calculando la carga de ocupación según el art. 4.2.4 OGUC.
 <!-- generado:fin -->

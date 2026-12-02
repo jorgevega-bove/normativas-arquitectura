@@ -12,8 +12,8 @@ vigencia: vigente
 url_fuente: https://www.minvu.gob.cl/wp-content/uploads/2019/06/DDU-ESP-031-08.pdf
 paginas: 2
 transcripcion: {metodo: 'imagen, una pasada Opus + cotejo automático de cifras con OCR', fecha: '2026-11-30', revisada: false}
-resumen: ''
-palabras_clave: []
+resumen: "Señala que el DOM no puede observar permisos por sistemas de manejo de basuras (Res. 7328/1976 Minsal, arts. 4.1.8 y 4.1.9 OGUC); verifica la autoridad sanitaria y el municipio no puede dar patente sin autorización sanitaria (Código Sanitario, art. 15)."
+palabras_clave: ["manejo de basuras", "art. 116 LGUC", "art. 4.1.8 OGUC", "art. 4.1.9 OGUC", "Resolución 7328", "autoridad sanitaria", "Código Sanitario", "cuarto de basuras"]
 relaciones:
   interpreta: [lguc-116, oguc-4.1.8, oguc-4.1.9]
   cita: [lguc-4, oguc-5.1.6, oguc-1.4.2]

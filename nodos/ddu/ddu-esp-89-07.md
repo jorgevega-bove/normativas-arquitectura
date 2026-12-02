@@ -12,8 +12,8 @@ vigencia: vigente
 url_fuente: https://www.minvu.gob.cl/wp-content/uploads/2019/06/DDU-ESP-089-07-1.pdf
 paginas: 2
 transcripcion: {metodo: 'imagen, una pasada Opus + cotejo automático de cifras con OCR', fecha: '2026-11-30', revisada: false}
-resumen: ''
-palabras_clave: []
+resumen: "Aclara que un conjunto armónico ya aprobado puede dividirse en partes (art. 2.6.15 OGUC) exigiendo solo superficies prediales de al menos 2.500 m2 y cumplimiento del Título 4; no se exige a cada parte el frente de 20 m del art. 2.6.4. Modificada por DDU 547."
+palabras_clave: ["conjunto armónico", "art. 2.6.4 OGUC", "art. 2.6.15 OGUC", "subdivisión de conjunto armónico", "2.500 m2", "frente de 20 m", "división en partes", "proyecto de conjunto"]
 relaciones:
   interpreta: [oguc-2.6.4, oguc-2.6.15]
   cita: [lguc-4, ddu-547]
@@ -106,7 +106,7 @@ Saluda atentamente,
 ## Referenciado por
 
 ### Modificado por
-- [[ddu-547]] — Circular DDU 547
+- [[ddu-547]] — Instruye sobre el D.S. 5/2025, que modifica la OGUC en urbanizaciones voluntarias, y sistematiza el régimen de urbanización (arts. 2.2.4 y ss., LGUC arts. 65, 70, 134-136). Deja sin efecto las DDU 224, 294, 371, 476 y otras, y modifica varias.
 
 ### Mencionado en
 - [[tema-conjunto-armonico-fusion]] — Entrada para el conjunto armónico (condiciones de dimensión y localización, aumentos de constructibilidad y altura, proyectos en varios predios) y el +30% de constructibilidad por fusión (art. 63 LGUC). GENERADO.

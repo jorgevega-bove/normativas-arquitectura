@@ -24,12 +24,12 @@ relaciones:
 ## Referenciado por
 
 ### Citado por
-- [[ddu-449]] — Circular DDU 449
-- [[ddu-esp-13-08]] — Circular DDU-Específica N° 13/2008
+- [[ddu-449]] — Informa que el DS 16/2020 modificó el DS 14/2017 por la Ley 21.284, difiriendo la exigibilidad de la Ley de Aportes (18.11.2020 aportes; 18.11.2021 mitigaciones); entre ambas fechas solo cabe aportes en dinero (art. 70 LGUC). Modificada por DDU 547.
+- [[ddu-esp-13-08]] — Aclara que la carga de ocupación (art. 4.2.4 OGUC, 1,5 m2/persona) rige en general, pero los locales escolares se rigen por la tabla del art. 4.5.6 (capacidad de alumnos), norma especial; exige el EISTU aprobado al ingresar el permiso.
 - [[lguc-transitorio-44]] — Los aportes al espacio público exigibles 18 meses después del reglamento del artículo 171, y las mitigaciones directas 30 meses después; entre tanto se evalúan los EISTU e informes viales con las normas anteriores.
 
 ### Interpretado por
-- [[ddu-461]] — Circular DDU 461
+- [[ddu-461]] — Informa el DS 12/2020 (V. y U.), que modifica OGUC y DS 30 MTT para fijar la transición del EISTU al nuevo SEIM (Ley 20.958): hasta el 17.11.2021 se pueden ingresar solicitudes de permiso con EISTU en trámite (art. 2.4.3 OGUC).
 
 ### Mencionado en
 - [[oguc-titulo-4-cap-13]] — Terminales de locomoción colectiva urbana: terminales de vehículos y depósitos, terminales externos y estaciones de intercambio modal (arts. 4.13.1 a 4.13.12).

@@ -26,8 +26,8 @@ relaciones:
 ## Referenciado por
 
 ### Interpretado por
-- [[ddu-esp-16-08]] — Circular DDU-Específica N° 16/2008
-- [[ddu-esp-71-07]] — Circular DDU-Específica N° 71/2007
+- [[ddu-esp-16-08]] — Precisa que en predios irregulares sin límite de altura que se acogen a rasantes (art. 2.6.11 y ss. OGUC), la altura máxima resulta del volumen teórico y la sombra del proyecto no puede exceder la de este (art. 2.6.12). Numeral 4 reemplazado por DDU 498.
+- [[ddu-esp-71-07]] — Concluye que, para el volumen teórico del art. 2.6.11 OGUC, solo se aplican rasantes, distanciamientos, antejardines y alturas; los retranqueos del PRC dictados para evitar planos inclinados, sin ser morfología (art. 2.7.9), no se consideran.
 
 ### Mencionado en
 - [[tema-altura-edificacion]] — Entrada para la altura máxima: cómo se expresa y mide (metros, 3,50 m por piso), mansardas, elementos sobre la azotea, aumentos por conjunto armónico, límites por material y altura sin plan regulador. GENERADO.

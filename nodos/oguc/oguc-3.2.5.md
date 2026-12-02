@@ -59,14 +59,14 @@ Para la determinación del pavimento de las veredas se deberá considerar las di
 ## Referenciado por
 
 ### Citado por
-- [[ddu-351]] — Circular DDU 351
-- [[ddu-509]] — Circular DDU 509
+- [[ddu-351]] — Instruye sobre el D.S. 50/2015 (Ley 20.422) que incorpora la accesibilidad universal a la OGUC: nuevas definiciones, regímenes permanente y transitorio según fecha del permiso, ruta accesible en espacio público, condominios y edificios, y diseño de puertas, rampas y servicios higiénicos.
+- [[ddu-509]] — Instruye la aplicación de la Ley 20.234 de saneamiento y regularización de loteos, con las modificaciones de las leyes 21.477 y 21.585: ámbito, requisitos, procedimiento ante DOM, recepciones y plazos. Deja sin efecto la DDU 314.
 - [[oguc-2.2.10]] — Grados mínimos de urbanización exigidos para subdividir o urbanizar en área rural (art. 55 LGUC): agua potable, alcantarillado, aguas lluvias, pavimentación y electricidad; casos especiales de viviendas hasta 1.000 UF.
 - [[oguc-2.6.17]] — Condominios tipo B deben dejar terreno común para vialidad, áreas verdes y equipamiento como un loteo; en tipos A y B se exige ruta accesible de 1,20 x 2,10 m y los pavimentos se reciben como obras complementarias.
 - [[oguc-6.3.3]] — Urbanización mínima de conjuntos de viviendas en área rural: agua potable, alcantarillado (red, fosa séptica o planta, con excepciones desde 300 o 1000 m2), aguas lluvia, pavimentación del art. 3.2.5 y electricidad.
 
 ### Interpretado por
-- [[ddu-133]] — Circular DDU 133
+- [[ddu-133]] — Instruye sobre el art. 6.3.3 OGUC (texto D.S. 143/2003 y D.S. 259/2003) para conjuntos de viviendas en área rural: aplican el art. 3.2.5 y las facultades de SERVIU y SEREMI sobre urbanización y alcantarillado, como normas de excepción según criterio regional.
 
 ### Es fundamento de
 - [[doc-proyectos-urbanizacion]] — Planos y especificaciones de las obras de urbanización firmados por los profesionales competentes: agua potable, alcantarillado, aguas lluvias y grises, electricidad, alumbrado, gas, pavimentación, plantaciones y ornato y defensas del terreno, aprobados por cada servicio; se exigen en loteos y divisiones afectas (art. 3.1.5) y en la urbanización de predios afectos en copropiedad y urbanizaciones voluntarias (art. 3.1.6). GENERADO, no es texto oficial.

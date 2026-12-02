@@ -39,13 +39,13 @@ Producida esta última circunstancia, el Director de Obras Municipales podrá, p
 ## Referenciado por
 
 ### Citado por
-- [[ddu-461]] — Circular DDU 461
-- [[ddu-513]] — Circular DDU 513
+- [[ddu-461]] — Informa el DS 12/2020 (V. y U.), que modifica OGUC y DS 30 MTT para fijar la transición del EISTU al nuevo SEIM (Ley 20.958): hasta el 17.11.2021 se pueden ingresar solicitudes de permiso con EISTU en trámite (art. 2.4.3 OGUC).
+- [[ddu-513]] — Informa e instruye sobre las modificaciones de la Ley 21.718 a la LGUC (arts. 11, 12, 116, 116 bis, 143, 144, 145 bis, entre otros) y a la Ley 21.450 que rigen desde el 14.01.2025, sobre permisos, plazos y recepciones.
 - [[oguc-2.2.4-bis-a]] — Proyectos aprobados en área rural (art. 55 LGUC) sin conexión vial deben unirse a una vía pública con tierra estabilizada y aguas lluvia; en área urbana desvinculada, pavimentar frente al predio hasta el eje (máx. 7 m). Exige mitigaciones IMIV.
 
 ### Interpretado por
-- [[ddu-449]] — Circular DDU 449
-- [[ddu-528]] — Circular DDU 528
+- [[ddu-449]] — Informa que el DS 16/2020 modificó el DS 14/2017 por la Ley 21.284, difiriendo la exigibilidad de la Ley de Aportes (18.11.2020 aportes; 18.11.2021 mitigaciones); entre ambas fechas solo cabe aportes en dinero (art. 70 LGUC). Modificada por DDU 547.
+- [[ddu-528]] — Instruye que las ordenanzas municipales solo pueden exigir tratamiento del espacio público (mobiliario, iluminación, pavimentos peatonales, vegetación) en obras de urbanización y superficies cedidas (art. 3.2.11 OGUC); no pueden añadir exigencias propias de la LGUC/OGUC. Recoge el dictamen CGR E111407/2025.
 
 ### Mencionado en
 - [[oguc-titulo-1-cap-5]] — Mitigaciones directas y vigencia de los Informes de Mitigación de Impacto Vial exigidos a proyectos de urbanización y edificación (arts. 1.5.1 a 1.5.4).

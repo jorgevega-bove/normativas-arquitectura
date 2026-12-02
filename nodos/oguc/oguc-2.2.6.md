@@ -23,8 +23,8 @@ relaciones:
 ## Referenciado por
 
 ### Citado por
-- [[ddu-esp-17-09]] — Circular DDU-Específica N° 17/2009
-- [[ddu-esp-43-09]] — Circular DDU-Específica N° 43/2009
+- [[ddu-esp-17-09]] — Señala que los terrenos cedidos para equipamiento municipal (art. 70 LGUC, art. 2.2.5 OGUC) no requieren reconocimiento de uso en el PRC, y para construir equipamiento allí se aplican las demás normas urbanísticas de la zona, aunque sea residencial exclusiva.
+- [[ddu-esp-43-09]] — En loteos con o sin construcción simultánea, los terrenos cedidos para equipamiento (art. 70 LGUC, art. 2.2.5 OGUC) pasan al municipio con la recepción definitiva (art. 135 LGUC), que decide qué construir, salvo viviendas sociales, progresivas e infraestructura sanitaria, que deben construirlo.
 
 ### Mencionado en
 - [[oguc-titulo-2-cap-2]] — Normas de urbanización, estándares de obras fuera del terreno propio, cesiones y aportes al espacio público (incluido su cumplimiento alternativo y pago en dinero) (arts. 2.2.1 a 2.2.10).

@@ -27,16 +27,16 @@ La exigencia establecida en el inciso anterior será aplicada proporcionalmente 
 ## Referenciado por
 
 ### Citado por
-- [[ddu-509]] — Circular DDU 509
-- [[ddu-511]] — Circular DDU 511
-- [[ddu-513]] — Circular DDU 513
-- [[ddu-521]] — Circular DDU 521
-- [[ddu-522]] — Circular DDU 522
-- [[ddu-528]] — Circular DDU 528
-- [[ddu-529]] — Circular DDU 529
-- [[ddu-548]] — Circular DDU 548
-- [[ddu-551]] — Circular DDU 551
-- [[ddu-esp-43-09]] — Circular DDU-Específica N° 43/2009
+- [[ddu-509]] — Instruye la aplicación de la Ley 20.234 de saneamiento y regularización de loteos, con las modificaciones de las leyes 21.477 y 21.585: ámbito, requisitos, procedimiento ante DOM, recepciones y plazos. Deja sin efecto la DDU 314.
+- [[ddu-511]] — Informa la publicación de la Ley 21.718 sobre agilización de permisos de construcción y sus fechas de vigencia por grupos (14.01.2025, 30.05.2025 y sujetas a OGUC); incorpora el frente predial mínimo. Deja sin efecto la DDU 487.
+- [[ddu-513]] — Informa e instruye sobre las modificaciones de la Ley 21.718 a la LGUC (arts. 11, 12, 116, 116 bis, 143, 144, 145 bis, entre otros) y a la Ley 21.450 que rigen desde el 14.01.2025, sobre permisos, plazos y recepciones.
+- [[ddu-521]] — Informa la Ley 21.725, que amplía los plazos del procedimiento simplificado de regularización de viviendas de autoconstrucción (Ley 20.898), reemplaza formularios e imparte instrucciones. Deja sin efecto la DDU 467.
+- [[ddu-522]] — Instruye la normativa urbanística de sistemas de almacenamiento de energía con baterías: al no implicar procesos de transformación, no requieren calificación de la SEREMI de Salud (art. 2.1.29 inc. 5 y art. 4.14.2 OGUC); trata también uso de suelo y permiso.
+- [[ddu-528]] — Instruye que las ordenanzas municipales solo pueden exigir tratamiento del espacio público (mobiliario, iluminación, pavimentos peatonales, vegetación) en obras de urbanización y superficies cedidas (art. 3.2.11 OGUC); no pueden añadir exigencias propias de la LGUC/OGUC. Recoge el dictamen CGR E111407/2025.
+- [[ddu-529]] — Instruye que las plantas desalinizadoras de agua de mar corresponden al uso de suelo infraestructura sanitaria (art. 2.1.29 OGUC), con calificación de SEREMI por su proceso de transformación; la exigencia de permiso de edificación se rige por la DDU 218.
+- [[ddu-548]] — Distribuye los formularios únicos nacionales actualizados para obras de urbanización, subdivisiones y fusión predial, conforme al D.S. 5/2025 (urbanizaciones voluntarias); modifica el numeral 3 de la DDU 165.
+- [[ddu-551]] — Instruye que los SERVIU pueden otorgar a la municipalidad una carta de resguardo (art. 129 LGUC) que garantice los aportes al espacio público (arts. 175 y 179 LGUC; 2.2.5 Bis B y 5.2.6 OGUC) y reemplace el comprobante de pago para la recepción definitiva de proyectos habitacionales.
+- [[ddu-esp-43-09]] — En loteos con o sin construcción simultánea, los terrenos cedidos para equipamiento (art. 70 LGUC, art. 2.2.5 OGUC) pasan al municipio con la recepción definitiva (art. 135 LGUC), que decide qué construir, salvo viviendas sociales, progresivas e infraestructura sanitaria, que deben construirlo.
 - [[def-oguc-aportes-al-espacio-publico]] — Monto equivalente al avalúo fiscal del terreno a ceder, pagado en dinero o en estudios, proyectos y obras, que reemplaza las cesiones del artículo 70 LGUC (artículo 179).
 - [[ley-20898-2]] — Solicitud de regularización de viviendas ante la DOM con declaración, planos, informe profesional y avalúo del SII; la DOM resuelve en 90 días hábiles. Derechos rebajados 75% o 50%; 100% si hay propietario de 65 años o más o discapacidad.
 - [[ley-20958-1]] — Modifica la LGUC: planos de detalle (art. 28 ter) y Título V (arts. 168-186) con mitigaciones viales (informe IMIV, plazo de 60 días), aportes al espacio público en dinero u obras, planes de inversión y aportes reembolsables.
@@ -56,16 +56,16 @@ La exigencia establecida en el inciso anterior será aplicada proporcionalmente 
 - [[oguc-anexo-ds-99-2008]] — Transitorio del D.S. 99/2008: terrenos cedidos para equipamiento antes de la ley 20.218 pueden inscribirse a nombre de la Municipalidad en el Conservador con plano de loteo y recepción definitiva.
 
 ### Interpretado por
-- [[ddu-343]] — Circular DDU 343
-- [[ddu-442]] — Circular DDU 442
-- [[ddu-447]] — Circular DDU 447
-- [[ddu-449]] — Circular DDU 449
-- [[ddu-536]] — Circular DDU 536
-- [[ddu-547]] — Circular DDU 547
-- [[ddu-esp-17-09]] — Circular DDU-Específica N° 17/2009
-- [[ddu-esp-31-10]] — Circular DDU-Específica N° 31/2010
-- [[ddu-esp-41-07]] — Circular DDU-Específica N° 41/2007
-- [[ddu-esp-48-09]] — Circular DDU-Específica N° 48/2009
+- [[ddu-343]] — Aclara que las cesiones obligatorias de terreno para equipamiento de un loteo (art. 70 LGUC) deben materializarse en el predio que se lotea y no en un terreno vecino, conforme al art. 2.2.5 OGUC; complementa la DDU ESP. 48/2009.
+- [[ddu-442]] — Modifica la DDU 407 (fusión de terrenos y efecto retroactivo de permisos), deja sin efecto la DDU 409 (no se accede por pasaje a equipamiento cedido, art. 2.3.3 OGUC) y el numeral 3 de la DDU 411 (actualización de IPT, art. 28 sexies LGUC), por dictámenes CGR.
+- [[ddu-447]] — Instruye a las DOM sobre las nuevas exigencias de la Ley 20.958 de Aportes al Espacio Público (mitigaciones directas y aportes, art. 70 y arts. 168 ss. LGUC, art. 2.2.5 bis OGUC). Modifica varias circulares y deja sin efecto la DDU 439 y DDU específicas 62/07 y 32/09.
+- [[ddu-449]] — Informa que el DS 16/2020 modificó el DS 14/2017 por la Ley 21.284, difiriendo la exigibilidad de la Ley de Aportes (18.11.2020 aportes; 18.11.2021 mitigaciones); entre ambas fechas solo cabe aportes en dinero (art. 70 LGUC). Modificada por DDU 547.
+- [[ddu-536]] — Imparte instrucciones para impedir los loteos irregulares o brujos, recordando las obligaciones del urbanizador (arts. 70, 134, 135 y 136 LGUC; art. 2.2.4 OGUC), la prohibición de enajenar sin urbanizar y el rol de notarios, conservadores y SEREMI (art. 15 ley 20.234).
+- [[ddu-547]] — Instruye sobre el D.S. 5/2025, que modifica la OGUC en urbanizaciones voluntarias, y sistematiza el régimen de urbanización (arts. 2.2.4 y ss., LGUC arts. 65, 70, 134-136). Deja sin efecto las DDU 224, 294, 371, 476 y otras, y modifica varias.
+- [[ddu-esp-17-09]] — Señala que los terrenos cedidos para equipamiento municipal (art. 70 LGUC, art. 2.2.5 OGUC) no requieren reconocimiento de uso en el PRC, y para construir equipamiento allí se aplican las demás normas urbanísticas de la zona, aunque sea residencial exclusiva.
+- [[ddu-esp-31-10]] — Instruye que en loteos DFL 2 (art. 6.2.5 OGUC) no se pueden generar lotes sin edificación, salvo cesiones del art. 70 LGUC (art. 2.2.5), áreas verdes y áreas de riesgo; comercio y servicios hasta 20% o 30% (art. 165 LGUC). Deja sin efecto las DDU-Esp 15/2009 y 10/2010.
+- [[ddu-esp-41-07]] — Es procedente ubicar cesiones de áreas verdes y vialidad en las franjas de protección y servidumbre de líneas de alta tensión, si el plan regulador las declara de utilidad pública (arts. 2.1.29, 2.2.5 y 5.1.9 OGUC); no se permiten construcciones bajo ellas.
+- [[ddu-esp-48-09]] — Todo loteo debe cumplir las cesiones gratuitas del art. 70 LGUC y art. 2.2.5 OGUC, aunque se haga sobre un predio o macrolote que provenga de otro loteo con recepción definitiva que ya cedió terrenos.
 
 ### Es fundamento de
 - [[doc-autorizacion-municipal-urbanizacion-voluntaria]] — Aprobación previa de la municipalidad que exigen el art. 65 letra d) y el art. 70 LGUC para las urbanizaciones voluntarias desvinculadas de la división del suelo (art. 2.2.4 Bis OGUC) y para urbanizar y ceder más de lo obligatorio en loteos, divisiones afectas y copropiedad afecta (art. 2.2.4 inciso final); se pide con plano de perfil y memoria explicativa y se presenta luego a la DOM (arts. 3.1.4 N° 8 y 3.1.6 N° 3). GENERADO, no es texto oficial.

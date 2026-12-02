@@ -26,10 +26,10 @@ relaciones:
 ## Referenciado por
 
 ### Citado por
-- [[ddu-497]] — Circular DDU 497
+- [[ddu-497]] — Aclara que balcones y terrazas no son retranqueos sino parte de la fachada (el distanciamiento del art. 2.6.12 OGUC se mide desde ellos) y que "planta ortogonal" (art. 2.6.13 OGUC) es la de fachadas perpendiculares, para la orientación de rasantes.
 
 ### Interpretado por
-- [[ddu-esp-47-07]] — Circular DDU-Específica N° 47/2007
+- [[ddu-esp-47-07]] — Terrazas y balcones forman parte de la fachada con vano (art. 1.1.2 OGUC), por lo que el distanciamiento de los arts. 4.1.13 y 4.1.14 OGUC se mide desde su paramento exterior.
 
 ### Mencionado en
 - [[tema-distanciamientos-adosamiento]] — Entrada para distanciamientos a deslindes (tabla del art. 2.6.3), adosamiento (40%, 3,5 m, 45°, muro F-60; art. 2.6.2), vanos hacia el vecino y distancias entre edificios de un mismo proyecto. GENERADO.

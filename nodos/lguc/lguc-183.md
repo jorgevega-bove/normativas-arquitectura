@@ -31,10 +31,10 @@ En estos casos deberá considerarse el área de influencia total del proyecto pa
 ## Referenciado por
 
 ### Citado por
-- [[ddu-492]] — Circular DDU 492
-- [[ddu-499]] — Circular DDU 499
-- [[ddu-500]] — Circular DDU 500
-- [[ddu-517]] — Circular DDU 517
+- [[ddu-492]] — Instruye el contenido, antecedentes y oportunidad para solicitar el informe de procedencia de Consulta Indígena (Convenio 169 OIT, D.S. 66/2013) al elaborar o modificar IPT, antes de la consulta pública del anteproyecto. Modifica la DDU 430.
+- [[ddu-499]] — Las viviendas de interés público (art. 27 LGUC) pueden destinarse al subsidio de arriendo; sus características las fijan los reglamentos del programa, y deben quedar singularizadas en permisos y recepciones (art. 184 bis LGUC).
+- [[ddu-500]] — Precisa que los incentivos normativos del plan regulador (art. 184 inc. 3 LGUC) excluyen en todo su sector los arts. 63, 107, 108 y 109 LGUC, salvo lo validado por el art. 5 de la Ley 21.078. Complementa el punto 6 de la DDU 413.
+- [[ddu-517]] — Instruye sobre acceso a la información, promulgación, entrada en vigencia y archivo de los IPT (art. 28 septies LGUC y art. 2.1.4 OGUC), distinguiendo los tramitados antes y después de la Ley 21.078 (15.08.2018).
 - [[ley-20958-1]] — Modifica la LGUC: planos de detalle (art. 28 ter) y Título V (arts. 168-186) con mitigaciones viales (informe IMIV, plazo de 60 días), aportes al espacio público en dinero u obras, planes de inversión y aportes reembolsables.
 - [[lguc-184-bis]] — Las viviendas de interés público originadas en incentivos o condiciones se singularizan en permisos y recepciones; las pagadas solo con apoyo estatal solo se revenden a beneficiarios, y antes de la prohibición exigen autorización del Serviu.
 - [[oguc-1.4.1]] — Toda construcción, reconstrucción, reparación, alteración, ampliación o demolición, urbana o rural, requiere permiso de la DOM, que lo otorga si cumple IPT, LGUC y OGUC. Aprueba el uso o destino y singulariza viviendas de interés público.
@@ -51,12 +51,12 @@ En estos casos deberá considerarse el área de influencia total del proyecto pa
 - [[oguc-5.2.6]] — La recepción definitiva solo se pide con la obra terminada y la urbanización recibida; se acompañan el expediente completo y certificados de agua, electricidad, gas, ascensores, informe de control de calidad y otros.
 
 ### Interpretado por
-- [[ddu-405]] — Circular DDU 405
-- [[ddu-413]] — Circular DDU 413
-- [[ddu-475]] — Circular DDU 475
-- [[ddu-481]] — Circular DDU 481
-- [[ddu-530]] — Circular DDU 530
-- [[ddu-540]] — Circular DDU 540
+- [[ddu-405]] — Informa la publicación de la Ley 21.078 sobre transparencia del mercado del suelo y resume sus modificaciones a la LGUC (arts. 28 quáter a undecies, 36, 37, 43, entre otros): estándares urbanísticos mínimos, imagen objetivo, actualización de IPT cada 10 años y vigencia desde el 15.08.2018.
+- [[ddu-413]] — Aclara el art. quinto de la Ley 21.078: son válidos desde el 15.08.2018 los incentivos y condiciones de los PRI y PRC establecidos antes de la Ley 20.958 (15.10.2016), si se ajustan a los arts. 183 y 184 LGUC. Complementa la DDU 405; modificada por la DDU 475.
+- [[ddu-475]] — Modifica la DDU 413 por los dictámenes CGR 2.745/2019 y E240671/2022: el art. quinto de la Ley 21.078 solo excluye el inciso tercero del art. 184 LGUC; rige el resto de los arts. 183 y 184 sobre validez de incentivos y condiciones de los IPT.
+- [[ddu-481]] — Informa los cambios que el D.S. 57 (2018) introdujo a la OGUC para adecuarla a las leyes 21.078 y 21.074, e instruye sobre imagen objetivo, procedimiento de aprobación y actualización de IPT, entrada en vigencia y certificado de informaciones previas.
+- [[ddu-530]] — Informa la publicación de la ley 21.807, que moderniza el sistema de planificación territorial, y resume sus principales modificaciones a la LGUC, a leyes orgánicas y sus disposiciones transitorias.
+- [[ddu-540]] — Instruye sobre los arts. 183 y 184 LGUC: define condiciones (requisitos obligatorios) e incentivos (incrementos voluntarios) en las normas urbanísticas de los IPT, sus principios, lineamientos y su vínculo con el art. 28 nonies; en el marco del D.S. 29/2024.
 
 ### Es fundamento de
 - [[doc-estudio-impacto-urbano]] — Estudio aprobado por la SEREMI MINVU, exigido en el permiso cuando corresponde según el art. 183 LGUC y el art. 2.1.7 bis OGUC. GENERADO, no es texto oficial.

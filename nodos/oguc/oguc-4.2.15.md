@@ -29,7 +29,7 @@ Con todo, cuando un proyecto justifique, mediante un Estudio de Seguridad, la co
 - [[oguc-4.2.10]] — Tabla de cantidad y ancho mínimo de escaleras de evacuación según personas (1 escalera de 1,10 m hasta 50; 2 escaleras desde 251). Sobre 1.000 personas exige Estudio de Evacuación. Escaleras alternativas, aisladas y separadas 3 m.
 
 ### Interpretado por
-- [[ddu-esp-60-09]] — Circular DDU-Específica N° 60/2009
+- [[ddu-esp-60-09]] — Aplica los arts. 4.2.10 y 4.2.15 OGUC: el número y ancho de escaleras de evacuación se calcula por la carga de ocupación; si se exigen dos o más deben ser vías alternativas, independientes y aisladas, y una escalera única en edificios de 10 o más pisos termina en terraza de evacuación.
 
 ### Mencionado en
 - [[oguc-titulo-4-cap-2]] — Condiciones generales de seguridad: carga de ocupación, alturas mínimas, barandas, vías de evacuación, escaleras, pasillos, rampas, puertas de escape y señalización (arts. 4.2.1 a 4.2.29).

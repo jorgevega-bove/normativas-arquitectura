@@ -37,19 +37,19 @@ Lo dispuesto en este artículo es sin desmedro de la aplicación, cuando corresp
 ## Referenciado por
 
 ### Citado por
-- [[ddu-440]] — Circular DDU 440
-- [[ddu-esp-01-08]] — Circular DDU-Específica N° 01/2008
-- [[ddu-esp-12-10]] — Circular DDU-Específica N° 12/2010
+- [[ddu-440]] — Reemplaza el numeral 3 del Manual de ordenanzas de la DDU 398 (ordenanza local de los planes reguladores comunales), para adecuarlo al DS 14/2019 que modifica la OGUC por las leyes 21.078 y 20.958. Obligatorio para planes que no han iniciado el anteproyecto.
+- [[ddu-esp-01-08]] — Precisa que en un conjunto armónico emplazado en dos o más predios (arts. 2.6.15 y 2.6.16 OGUC) la capacidad de edificación por destino se calcula como un solo predio y puede redistribuirse; no rigen rasantes ni distanciamientos entre predios del conjunto.
+- [[ddu-esp-12-10]] — Instruye que en loteos con construcción simultánea con parte del predio en área de riesgo, la densidad bruta (arts. 2.1.17 y 2.2.5 OGUC) se calcula solo sobre la porción que permite el uso, y las viviendas se emplazan en ella sin promediar (art. 2.1.21).
 - [[oguc-2.6.15]] — Un conjunto armónico puede dividirse en partes (predios de al menos 2.500 m2) o emplazarse en 2 o más predios colindantes con solicitud firmada por todos los dueños, plano de emplazamiento, servidumbres y registro especial de la DOM.
 
 ### Interpretado por
-- [[ddu-287]] — Circular DDU 287
-- [[ddu-297]] — Circular DDU 297
-- [[ddu-348]] — Circular DDU 348
-- [[ddu-esp-03-11]] — Circular DDU-Específica N° 03/2011
-- [[ddu-esp-03-15]] — Circular DDU-Específica N° 03/2015
-- [[ddu-esp-04-11]] — Circular DDU-Específica N° 04/2011
-- [[ddu-esp-23-08]] — Circular DDU-Específica N° 23/2008
+- [[ddu-287]] — Revisa circulares a la luz de las leyes 20.417, 20.703, 20.772 y 20.791: deja sin efecto numerosas DDU (22, 23, 84, 123, 127, 157, 164, 174, 179, 201, 202, 261, 263, 273 y varias específicas) y modifica otras (156, 207, 218, 278), con el motivo de cada caso.
+- [[ddu-297]] — Instruye sobre proyectos en predios ubicados en dos comunas: cada DOM resuelve su parte con actuación coordinada, el art. 2.1.21 OGUC se interpreta restrictivamente (solo si hay IPT en ambas partes) y define cómo cumplir estacionamientos y numeración domiciliaria.
+- [[ddu-348]] — Instruye que en un predio emplazado en dos zonas con distinta densidad máxima se calcula la cabida de cada zona sin aproximar, se suman y recién se aproxima al entero superior si la fracción es 0,5 o más (arts. 1.4.8, 2.1.21 y 2.1.22 OGUC).
+- [[ddu-esp-03-11]] — Explica cómo calcular la densidad cuando un predio queda afecto a dos o más zonas (art. 2.1.21 OGUC): se pondera la densidad de cada zona por su superficie y el promedio resultante se aplica a todo el predio, respetando las alturas máximas de cada zona.
+- [[ddu-esp-03-15]] — Instruye que si un predio está en dos zonas y en una no hay límite para densidad, constructibilidad u ocupación de suelo, no se promedian (art. 2.1.21 OGUC): cada norma se calcula solo sobre la porción de la edificación emplazada en la zona normada.
+- [[ddu-esp-04-11]] — Complementa la DDU-Específica 03/2011 con un ejemplo numérico del cálculo de densidad promedio ponderada (art. 2.1.21 OGUC) para un predio de 4,3 ha en dos zonas, que resulta en 99 hab/ha y 426 habitantes máximos.
+- [[ddu-esp-23-08]] — Para predios afectos a varias zonas del PRC sin zona de dos tercios (art. 2.1.21 OGUC), rige la regla general: cumplir el uso de suelo de cada zona; con calle existente y proyectada, se considera el ancho existente. Parte final del numeral 4 sin efecto por Ley 20.791.
 
 ### Mencionado en
 - [[oguc-titulo-2-cap-1]] — Planificación urbana y sus instrumentos: planes intercomunales, comunales y seccionales, límite urbano, imagen objetivo, participación, clases de equipamiento, usos de suelo y normas urbanísticas (arts. 2.1.1 a 2.1.43).

@@ -12,8 +12,8 @@ vigencia: vigente
 url_fuente: https://www.minvu.gob.cl/wp-content/uploads/2019/06/DDU-ESP-006-07.pdf
 paginas: 2
 transcripcion: {metodo: 'imagen, una pasada Opus + cotejo automático de cifras con OCR', fecha: '2026-11-30', revisada: false}
-resumen: ''
-palabras_clave: []
+resumen: "Precisa cómo calcular los derechos municipales por modificación de proyectos de edificación (art. 5.1.14 N°5 OGUC): el presupuesto se calcula proporcionalmente sobre las superficies que modifican su estructura, y el aumento de superficie se cobra como obra nueva (1,5%)."
+palabras_clave: ["derechos municipales", "modificación de proyecto", "art. 5.1.14 OGUC", "cálculo de presupuesto", "ampliación", "obra nueva 1,5%", "revisor independiente"]
 relaciones:
   interpreta: [lguc-130, lguc-119, oguc-5.1.14, oguc-5.1.17, def-oguc-modificacion-de-proyecto]
   cita: [lguc-4, oguc-1.1.2, oguc-1.4.16, oguc-3.1.9]

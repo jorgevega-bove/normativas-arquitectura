@@ -40,7 +40,7 @@ Todas las escaleras a que se refiere el presente artículo deberán tener siempr
 ## Referenciado por
 
 ### Citado por
-- [[ddu-esp-13-08]] — Circular DDU-Específica N° 13/2008
+- [[ddu-esp-13-08]] — Aclara que la carga de ocupación (art. 4.2.4 OGUC, 1,5 m2/persona) rige en general, pero los locales escolares se rigen por la tabla del art. 4.5.6 (capacidad de alumnos), norma especial; exige el EISTU aprobado al ingresar el permiso.
 
 ### Mencionado en
 - [[oguc-titulo-4-cap-5]] — Locales escolares y hogares estudiantiles (arts. 4.5.1 a 4.5.14).

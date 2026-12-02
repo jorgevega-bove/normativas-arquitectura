@@ -143,7 +143,7 @@ Los edificios a los que se refiere este artículo, no contarán con la obligaci�
 ## Referenciado por
 
 ### Citado por
-- [[ddu-esp-36-07]] — Circular DDU-Específica N° 36/2007
+- [[ddu-esp-36-07]] — Aclara que la franja amarilla de 1,1 m del estacionamiento para discapacitados (art. 2.4.2 OGUC) forma parte de la unidad vendible: se cuenta completa (3,6 m de ancho) o, si es compartida, se prorratea entre ambos estacionamientos.
 - [[oguc-2.2.8]] — Accesibilidad en espacios públicos nuevos o remodelados: ruta accesible (vereda mín. 1,20 m; parques 2,00 m), rampas (12% hasta 1,5 m), huella podotáctil, mobiliario, baños en parques de 2 ha o más y 1% de estacionamientos accesibles.
 - [[oguc-2.4.2]] — Estacionamientos fuera del predio: hasta 300 m (vivienda) o 600 m (otros usos) con título acreditado; medidas mínimas 2,5 x 5 m; cuota de estacionamientos para discapacitados según tabla (1 a 1%); dobles hasta 30%.
 - [[oguc-2.6.17]] — Condominios tipo B deben dejar terreno común para vialidad, áreas verdes y equipamiento como un loteo; en tipos A y B se exige ruta accesible de 1,20 x 2,10 m y los pavimentos se reciben como obras complementarias.
@@ -161,12 +161,12 @@ Los edificios a los que se refiere este artículo, no contarán con la obligaci�
 - [[oguc-anexo-ds-201-1999]] — D.S. 201/1999: hasta el 31-12-2003 los edificios existentes de concurrencia de público (salud, educación) debían cumplir el art. 4.1.7 (accesibilidad); permiso antes del 31-12-2002; multas de 10 y 20 UTM.
 
 ### Interpretado por
-- [[ddu-115]] — Circular DDU 115
-- [[ddu-137]] — Circular DDU 137
-- [[ddu-351]] — Circular DDU 351
-- [[ddu-373]] — Circular DDU 373
-- [[ddu-395]] — Circular DDU 395
-- [[ddu-402]] — Circular DDU 402
+- [[ddu-115]] — Instruye difundir el D.S. 32/2002 (modifica D.S. 201/1999): los edificios existentes con afluencia de público deben cumplir hasta el 31.12.2003 los requisitos de accesibilidad del art. 4.1.7 OGUC, solicitando permiso a la DOM antes del 31.12.2002.
+- [[ddu-137]] — Instruye sobre la accesibilidad en edificios existentes de uso público y colectivos (D.S. 201/1998 y D.S. 32/2002, art. 4.1.7 OGUC): precisa el cálculo de carga de ocupación con el art. 4.2.4 y excluye a los edificios de uso exclusivamente habitacional.
+- [[ddu-351]] — Instruye sobre el D.S. 50/2015 (Ley 20.422) que incorpora la accesibilidad universal a la OGUC: nuevas definiciones, regímenes permanente y transitorio según fecha del permiso, ruta accesible en espacio público, condominios y edificios, y diseño de puertas, rampas y servicios higiénicos.
+- [[ddu-373]] — Precisa que la superficie de patio exigida a viviendas económicas (art. 6.1.8 OGUC) no se cumple con patios habilitados sobre losas de azoteas o terrazas, aunque se cumpla la accesibilidad del art. 4.1.7 y la ruta accesible del art. 2.6.17.
+- [[ddu-395]] — Aclara que la ruta accesible del art. 4.1.7 N°1 OGUC va del espacio público a los recintos de uso público o atención de público, sin extenderse a áreas restringidas; en edificios de salud, educación, culto y cultura, hoteles y colectivos rigen las reglas específicas. Complementa la DDU 351.
+- [[ddu-402]] — Precisa que una rampa de la ruta accesible en el piso de salida de un edificio debe tener un ancho mínimo igual al de la vía de evacuación de la que forma parte, calculado según los arts. 4.2.3 y ss. OGUC (art. 4.1.7). Complementa la DDU 351.
 
 ### Es fundamento de
 - [[doc-plano-memoria-accesibilidad]] — Plano que grafica la ruta accesible, rampas y recintos, y memoria del arquitecto que demuestra el cumplimiento de accesibilidad universal; para los edificios del art. 4.1.7 OGUC. GENERADO, no es texto oficial.

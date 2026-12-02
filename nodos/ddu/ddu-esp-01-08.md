@@ -12,8 +12,8 @@ vigencia: vigente
 url_fuente: https://www.minvu.gob.cl/wp-content/uploads/2019/06/DDU-ESP-001-08.pdf
 paginas: 3
 transcripcion: {metodo: 'imagen, una pasada Opus + cotejo automático de cifras con OCR', fecha: '2026-11-30', revisada: false}
-resumen: ''
-palabras_clave: []
+resumen: "Precisa que en un conjunto armónico emplazado en dos o más predios (arts. 2.6.15 y 2.6.16 OGUC) la capacidad de edificación por destino se calcula como un solo predio y puede redistribuirse; no rigen rasantes ni distanciamientos entre predios del conjunto."
+palabras_clave: ["conjunto armónico", "art. 2.6.15 OGUC", "art. 2.6.16 OGUC", "dos o más predios", "coeficiente de constructibilidad", "rasantes", "distanciamientos", "proyecto mixto", "redistribución de edificación"]
 relaciones:
   interpreta: [oguc-2.6.15, oguc-2.6.16]
   cita: [lguc-4, oguc-2.6.4, oguc-2.1.21, oguc-2.6.9, oguc-2.6.19, oguc-2.1.14]

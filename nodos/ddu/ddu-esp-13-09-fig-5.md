@@ -41,5 +41,5 @@ Qué ilustra: numerales 4 y 5. En calles curvas, las franjas de cada lote siguen
 ## Referenciado por
 
 ### Mencionado en
-- [[ddu-esp-13-09]] — Circular DDU-Específica N° 13/2009
+- [[ddu-esp-13-09]] — Explica cómo calcular la superficie exterior para la densidad bruta en predios que enfrentan calles o pasajes en fondo de saco: se llega hasta el eje del espacio público adyacente en franja máxima de 30 m, sin traslapes, con casos graficados.
 <!-- generado:fin -->

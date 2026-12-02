@@ -12,8 +12,8 @@ vigencia: vigente
 url_fuente: https://www.minvu.gob.cl/wp-content/uploads/2019/06/DDU-ESPECIFICA-05-Cir.0453.pdf
 paginas: 6
 transcripcion: {metodo: 'imagen, una pasada Opus + cotejo automático de cifras con OCR', fecha: '2026-11-30', revisada: false}
-resumen: ''
-palabras_clave: []
+resumen: "Grafica con esquemas el diseño de pasajes (art. 2.3.3 N°1 OGUC): ancho 8 a 11 m entre líneas oficiales, largo máximo 100 m con salida y 50 m sin salida, y fondo de saco con giro de radio interior mínimo 6 m. Deja sin efecto las DDU-Esp. 24/2009, 06/2010 y 07/2010."
+palabras_clave: ["pasaje", "art. 2.3.3 OGUC", "pasaje sin salida", "fondo de saco", "largo máximo de pasaje", "ancho entre líneas oficiales", "radio de giro 6 m", "vía de circulación vehicular continua"]
 relaciones:
   interpreta: [oguc-2.3.3]
   cita: [lguc-4, ddu-107]

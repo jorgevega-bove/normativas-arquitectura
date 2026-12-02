@@ -33,12 +33,12 @@ relaciones:
 ## Referenciado por
 
 ### Citado por
-- [[ddu-337]] — Circular DDU 337
+- [[ddu-337]] — Aclara que el vestíbulo contiguo a la zona vertical de seguridad (art. 4.3.7 n° 7 OGUC) no forma parte de ella, por lo que el largo del pasillo protegido (art. 4.2.17) se mide hasta la puerta de la zona vertical, en general por su eje longitudinal.
 - [[oguc-4.2.17]] — Pasillos en fondo de saco respecto de la escalera de evacuación: las puertas de las unidades no pueden estar a más de 10 m de la escalera, salvo pasillo protegido contra el fuego (art. 4.3.27).
 
 ### Interpretado por
-- [[ddu-336]] — Circular DDU 336
-- [[ddu-esp-51-09]] — Circular DDU-Específica N° 51/2009
+- [[ddu-336]] — Precisa que en la evacuación el vestíbulo del art. 4.2.12 OGUC aplica a escaleras interiores, y que un pasillo en fondo de saco solo es pasillo protegido (largo máx. 30 m) si cumple a la vez todas las condiciones del art. 4.3.27; complementa DDU ESP. 02/2011 y 51/2009.
+- [[ddu-esp-51-09]] — Un pasillo en fondo de saco mide máximo 10 m a la escalera de evacuación (art. 4.2.17 OGUC); si pasa de 10 m es pasillo protegido (art. 4.3.27), de máximo 30 m, y debe ser protegido en toda su longitud, sin tramos mixtos.
 
 ### Mencionado en
 - [[oguc-titulo-4-cap-3]] — Seguridad contra incendio: resistencia al fuego, clasificación de edificios, compartimentación, extintores, redes, detección y alarma (arts. 4.3.1 a 4.3.29).

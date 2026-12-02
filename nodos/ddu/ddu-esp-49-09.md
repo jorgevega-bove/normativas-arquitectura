@@ -12,8 +12,8 @@ vigencia: vigente
 url_fuente: https://www.minvu.gob.cl/wp-content/uploads/2019/06/DDU-ESPECIFICA-49-CIR.781.pdf
 paginas: 2
 transcripcion: {metodo: 'imagen, una pasada Opus + cotejo automático de cifras con OCR', fecha: '2026-11-30', revisada: false}
-resumen: ''
-palabras_clave: []
+resumen: "Los planes reguladores comunales no pueden fijar usos de suelo distintos para el subsuelo ni restringir subterráneos, salvo normas de distanciamiento o zonas inexcavadas (art. 2.6.3 OGUC); los pisos subterráneos siguen los usos de la zona. Aplica la Ley 19.425 al subsuelo de bienes nacionales."
+palabras_clave: ["subsuelo", "piso subterráneo", "plan regulador comunal", "art. 2.6.3 OGUC", "zona inexcavada", "uso de suelo", "Ley 19.425", "construcción en subterráneo"]
 relaciones:
   interpreta: [oguc-1.1.2, oguc-2.6.3]
   cita: [lguc-4]
@@ -96,7 +96,7 @@ DISTRIBUCIÓN.
 ## Referenciado por
 
 ### Citado por
-- [[ddu-459]] — Circular DDU 459
+- [[ddu-459]] — Las edificaciones, instalaciones y redes de calefacción distrital son infraestructura energética (art. 2.1.29 OGUC), pues la expresión "tales como" hace que el listado de la norma no sea taxativo.
 
 ### Mencionado en
 - [[tema-subterraneos]] — Entrada para subterráneos: definición, adosamiento a deslindes y bajo antejardín, ocupación del 70%, constructibilidad, excavaciones y socalzados, evacuación y seguridad. GENERADO.

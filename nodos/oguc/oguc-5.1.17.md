@@ -68,15 +68,15 @@ Una vez aprobados y para todos los efectos legales, los nuevos antecedentes reem
 ## Referenciado por
 
 ### Citado por
-- [[ddu-165]] — Circular DDU 165
-- [[ddu-184]] — Circular DDU 184
-- [[ddu-291]] — Circular DDU 291
-- [[ddu-306]] — Circular DDU 306
-- [[ddu-328]] — Circular DDU 328
-- [[ddu-417]] — Circular DDU 417
-- [[ddu-449]] — Circular DDU 449
-- [[ddu-461]] — Circular DDU 461
-- [[ddu-534]] — Circular DDU 534
+- [[ddu-165]] — Distribuye los formularios únicos nacionales para trámites ante las DOM (art. 1.4.3 OGUC), organizados en cinco grupos temáticos, que fijan los únicos antecedentes exigibles e incorporan las leyes 20.016 y 20.071.
+- [[ddu-184]] — Instruye que las DOM no pueden modificar la tabla de costos unitarios del MINVU ni exigir el cuestionario de atributos al interesado (arts. 126 y 127 LGUC, 1.4.2 y 5.1.16 OGUC); deben verificar la clasificación antes de la recepción definitiva (dictamen 19885/2007).
+- [[ddu-291]] — Precisa que un proyecto acogido a conjunto armónico solo puede modificarse según el art. 5.1.18 inc. 2 OGUC (hasta 5% de aumento de superficie) si no altera las condiciones que dieron el beneficio de mayor constructibilidad o altura (arts. 2.6.5 a 2.6.9 OGUC).
+- [[ddu-306]] — Aclara que se pueden obtener varios permisos de obra menor simultáneos en galerías y centros comerciales abiertos con un solo rol (art. 5.1.4 OGUC), para locales independientes, siempre que la edificación tenga recepción definitiva.
+- [[ddu-328]] — Precisa el art. 5.1.18 inc. 2 OGUC: el 5% máximo de aumento de superficie al modificar un proyecto con las normas originales se calcula sobre la superficie del permiso original y rige en total para una o varias modificaciones.
+- [[ddu-417]] — Instruye sobre el art. 55 LGUC en el área rural: regla general de prohibición de construir y subdividir con excepciones, autorizaciones de la Seremi MINVU y del Ministerio de Agricultura que no originen nuevos núcleos urbanos, y equipamiento de salud, educación, seguridad y culto bajo 1.000 personas (art. 116 LGUC).
+- [[ddu-449]] — Informa que el DS 16/2020 modificó el DS 14/2017 por la Ley 21.284, difiriendo la exigibilidad de la Ley de Aportes (18.11.2020 aportes; 18.11.2021 mitigaciones); entre ambas fechas solo cabe aportes en dinero (art. 70 LGUC). Modificada por DDU 547.
+- [[ddu-461]] — Informa el DS 12/2020 (V. y U.), que modifica OGUC y DS 30 MTT para fijar la transición del EISTU al nuevo SEIM (Ley 20.958): hasta el 17.11.2021 se pueden ingresar solicitudes de permiso con EISTU en trámite (art. 2.4.3 OGUC).
+- [[ddu-534]] — Aclara la aplicación del D.S. 28/2024 y D.S. 10/2025 en zonas declaradas afectadas por catástrofe (ley 20.582, art. 116 bis D LGUC): permisos, recepciones y declaraciones juradas. Deja sin efecto o modifica varias circulares anteriores, entre ellas DDU 232, 242, 245 y 431.
 - [[oguc-1.2.5]] — Los revisores independientes responden subsidiariamente con el proyectista si su informe favorable acompaña la solicitud. No pueden actuar donde tengan otro rol (salvo vivienda única) y en recepciones informan la conformidad con el proyecto.
 - [[oguc-1.4.16]] — Las modificaciones al proyecto después del permiso se tramitan según arts. 3.1.9 y 5.1.17. En edificios de uso público exigen informe favorable de revisor independiente y de revisor de cálculo estructural.
 - [[oguc-1.6.8]] — Modificaciones durante la obra se tramitan con el mismo procedimiento (art. 5.1.17) antes del término; derechos sobre presupuesto o tabla de costos del Minvu. Variaciones menores pueden informarse con la declaración de término.
@@ -85,16 +85,16 @@ Una vez aprobados y para todos los efectos legales, los nuevos antecedentes reem
 - [[oguc-anexo-ds-68-2026]] — Permisos de edificación sin recepción definitiva pueden acogerse al D.S. 68/2026 mediante modificación de proyecto con aumento de hasta 20% de superficie, sin nuevos destinos, dentro de 2 años.
 
 ### Interpretado por
-- [[ddu-447]] — Circular DDU 447
-- [[ddu-531]] — Circular DDU 531
-- [[ddu-542]] — Circular DDU 542
-- [[ddu-esp-06-07]] — Circular DDU-Específica N° 06/2007
-- [[ddu-esp-21-07]] — Circular DDU-Específica N° 21/2007
-- [[ddu-esp-21-10]] — Circular DDU-Específica N° 21/2010
-- [[ddu-esp-23-07]] — Circular DDU-Específica N° 23/2007
-- [[ddu-esp-35-09]] — Circular DDU-Específica N° 35/2009
-- [[ddu-esp-91-07]] — Circular DDU-Específica N° 91/2007
-- [[ddu-esp-95-07]] — Circular DDU-Específica N° 95/2007
+- [[ddu-447]] — Instruye a las DOM sobre las nuevas exigencias de la Ley 20.958 de Aportes al Espacio Público (mitigaciones directas y aportes, art. 70 y arts. 168 ss. LGUC, art. 2.2.5 bis OGUC). Modifica varias circulares y deja sin efecto la DDU 439 y DDU específicas 62/07 y 32/09.
+- [[ddu-531]] — Complementa la DDU 328: si un permiso ya tuvo modificaciones de proyecto aprobadas (art. 5.1.17 OGUC) antes de un cambio normativo, el límite del 5% de aumento de superficie del art. 5.1.18 se calcula sobre la superficie resultante de esas modificaciones.
+- [[ddu-542]] — Instruye sobre el D.S. 10/2025, que regula en la OGUC las técnicas habilitantes alternativas al permiso, en especial las declaraciones juradas de inicio y término de obras (arts. 1.6.2, 1.6.3, 1.6.11, 5.1.3); rige desde el 25.04.2026. Deja sin efecto la DDU 515.
+- [[ddu-esp-06-07]] — Precisa cómo calcular los derechos municipales por modificación de proyectos de edificación (art. 5.1.14 N°5 OGUC): el presupuesto se calcula proporcionalmente sobre las superficies que modifican su estructura, y el aumento de superficie se cobra como obra nueva (1,5%).
+- [[ddu-esp-21-07]] — Distingue los arts. 5.1.17 (norma general y antecedentes de toda modificación de proyecto) y 5.1.18 OGUC; modificar con las normas originales exige no aumentar la superficie edificada más de 5% ni incorporar destinos no admitidos hoy.
+- [[ddu-esp-21-10]] — Aclara que el art. 1.4.7 OGUC (proyecto ajustado al anteproyecto aprobado) no se aplica a modificaciones de proyecto posteriores al permiso, que se rigen por los arts. 5.1.17 y 5.1.18 OGUC.
+- [[ddu-esp-23-07]] — Instruye que las ampliaciones sin permiso se regularizan según la DDU 182 (art. 133 LGUC), incluso con permiso caducado (art. 1.4.17 OGUC); si hay una obra con permiso vigente, se incorporan como modificación de proyecto (art. 5.1.17 OGUC).
+- [[ddu-esp-35-09]] — Cuando una obra aprobada como "obra gruesa habitable" tiene variaciones menores (detalles, instalaciones, terminaciones), estas deben tramitarse con la recepción definitiva según arts. 5.1.17, 5.2.2 y 5.2.8 OGUC, incorporando los documentos actualizados.
+- [[ddu-esp-91-07]] — Indica que la modificación de un proyecto con permiso de obra menor se rige por el art. 5.1.17 OGUC y el cambio del profesional responsable por el art. 5.1.20 OGUC, con los formularios 2.5 y 2.6 del Grupo 2 según la DDU 165.
+- [[ddu-esp-95-07]] — Señala que no se puede modificar el predio de un proyecto aprobado, ni de un conjunto armónico, mediante fusión o subdivisión, por generar un nuevo predio; la rectificación de deslindes sí es posible (art. 67 LGUC). Modificada por DDU 271 y DDU 300.
 
 ### Es fundamento de
 - [[actor-dom]] — Unidad municipal que emite certificados de informaciones previas, aprueba anteproyectos, otorga permisos, recibe obras, archiva declaraciones juradas y fiscaliza. GENERADO, no es texto oficial.

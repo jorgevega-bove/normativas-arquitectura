@@ -50,23 +50,23 @@ Para acceder al beneficio señalado en el inciso anterior, estos conjuntos deber
 
 ### Citado por
 - [[ddu-168]] — Instruye aplicar los arts. 2.6.11 a 2.6.14 OGUC: la edificación aislada puede sobrepasar rasantes si su sombra y altura no superan las del volumen teórico, con distanciamientos desde 10,50 m. Modificada por DDU 456.
-- [[ddu-447]] — Circular DDU 447
-- [[ddu-456]] — Circular DDU 456
-- [[ddu-469]] — Circular DDU 469
-- [[ddu-498]] — Circular DDU 498
+- [[ddu-447]] — Instruye a las DOM sobre las nuevas exigencias de la Ley 20.958 de Aportes al Espacio Público (mitigaciones directas y aportes, art. 70 y arts. 168 ss. LGUC, art. 2.2.5 bis OGUC). Modifica varias circulares y deja sin efecto la DDU 439 y DDU específicas 62/07 y 32/09.
+- [[ddu-456]] — Aplica los incisos vigésimo a vigésimo tercero del art. 2.6.3 OGUC: elementos sobre la azotea (salas de máquinas, terrazas, pérgolas) y pisos mecánicos pueden sobrepasar la altura máxima si cumplen rasantes y límites. Modifica DDU 322 y 168; deja sin efecto DDU 339.
+- [[ddu-469]] — Instruye sobre la habilitación normativa de terrenos (art. 4 de la Ley 21.450): terrenos aplicables, procedimiento para fijar normas urbanísticas especiales (resolución de inicio, aprobación del Concejo), evaluación ambiental y efectos. Modificada por DDU 480.
+- [[ddu-498]] — Corrige el punto 4 de la DDU-Específica 16/2008 sobre altura del volumen teórico en predio irregular sin límite de altura (art. 2.6.11 OGUC y ss.) y deja sin efecto la DDU-Específica 58/2007, ya recogida en la DDU 456.
 - [[ddu-esp-03-08]] — El beneficio de fusión predial del art. 63 LGUC (+30% de coeficiente de constructibilidad) no permite aumentar la densidad máxima fijada por el plan regulador; esta solo se aumenta por las vías que la circular indica.
 - [[oguc-6.1.10]] — Las viviendas unifamiliares de conjuntos del art. 6.1.8 o de loteos con construcción simultánea en extensión cumplen entre sí las distancias del art. 4.1.15, sin aplicar el art. 2.6.3.
 - [[oguc-6.2.5]] — Loteos con construcción simultánea de viviendas en terrenos de 1 ha o más (Loteos DFL 2) pueden alterar normas del IPT; sitios mínimos de 60 m2 (2 pisos o más) o 100 m2 (1 piso), con reglas para pendientes sobre 20% y 25%.
 
 ### Interpretado por
-- [[ddu-220]] — Circular DDU 220
-- [[ddu-322]] — Circular DDU 322
-- [[ddu-373]] — Circular DDU 373
-- [[ddu-esp-14-10]] — Circular DDU-Específica N° 14/2010
-- [[ddu-esp-20-10]] — Circular DDU-Específica N° 20/2010
-- [[ddu-esp-25-07]] — Circular DDU-Específica N° 25/2007
-- [[ddu-esp-32-10]] — Circular DDU-Específica N° 32/2010
-- [[ddu-esp-47-09]] — Circular DDU-Específica N° 47/2009
+- [[ddu-220]] — Con ocasión del D.S. 10/2009 que modificó la OGUC, deroga una larga lista de circulares generales y específicas (entre ellas DDU 10, 43, 52, 89, 134 y 209) y precisa cómo aplicar otras que siguen vigentes (DDU 95, 178, 181), por cambios de numeración y de contenido.
+- [[ddu-322]] — Aclara que en conjuntos de viviendas de hasta cuatro pisos y 14 m (art. 6.1.8 OGUC), los elementos exteriores en la parte superior de los edificios pueden sobrepasar la altura máxima según los incisos 20 a 22 del art. 2.6.3 OGUC.
+- [[ddu-373]] — Precisa que la superficie de patio exigida a viviendas económicas (art. 6.1.8 OGUC) no se cumple con patios habilitados sobre losas de azoteas o terrazas, aunque se cumpla la accesibilidad del art. 4.1.7 y la ruta accesible del art. 2.6.17.
+- [[ddu-esp-14-10]] — Aclara que los conjuntos de viviendas económicas en predio singular, sin lotes ni urbanización, pueden acogerse al art. 6.1.8 OGUC; los "loteos DFL N°2" (art. 6.2.5) exigen predios de al menos 1 ha, y si no, cumplen todo el IPT.
+- [[ddu-esp-20-10]] — Admite loteos DFL 2 de viviendas colectivas en altura si cumplen los arts. 6.2.5 y 6.1.8 OGUC (máx. 4 pisos y 14 m, patio 24 m2), pero no que el loteo mismo se acoja a la Ley 19.537; sí las construcciones en los lotes resultantes.
+- [[ddu-esp-25-07]] — Ampliar unidades DFL 2 de un condominio ya recepcionado solo les hace perder los beneficios a esas unidades, si el IPT lo permite y la asamblea lo aprueba (Ley 19.537, art. 17); entre unidades interiores rige el art. 4.1.15 OGUC. Párrafo 1 del N°3 sin efecto por DDU 34/2017.
+- [[ddu-esp-32-10]] — Aclara que la condición de 3 pisos y 10,5 m del art. 6.1.8 OGUC para conjuntos de viviendas económicas es solo una limitación de altura, evitable con distanciamiento de 10 m a deslindes, y no tiene relación con los usos de suelo de la zona.
+- [[ddu-esp-47-09]] — Para conjuntos de viviendas económicas de hasta 4 pisos (art. 6.1.8 OGUC), la dotación de estacionamientos la fija el plan regulador y sus características el art. 2.4.2; el patio exigido (24 m2 por vivienda) debe ser de uso de los ocupantes y sin construcciones.
 
 ### Es fundamento de
 - [[form-15-1.c]] — Anexo de una página del informe favorable del revisor independiente (formato 15-1) para conjuntos de viviendas económicas del art. 6.1.8 OGUC; chequea patio de 24 m² por vivienda y alturas máximas, y compara constructibilidad, ocupación y densidad (hasta +25 %) del IPT con el proyecto. GENERADO, no es texto oficial.

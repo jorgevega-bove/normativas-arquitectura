@@ -130,16 +130,16 @@ Los Planes Reguladores Comunales, según sean las características ambientales, 
 ### Citado por
 - [[ddu-168]] — Instruye aplicar los arts. 2.6.11 a 2.6.14 OGUC: la edificación aislada puede sobrepasar rasantes si su sombra y altura no superan las del volumen teórico, con distanciamientos desde 10,50 m. Modificada por DDU 456.
 - [[ddu-270]] — Instruye sobre el distanciamiento a predios vecinos (1/6, 1/5 o 1/4 de la altura, desde 10,50 m) que el art. 2.6.12 OGUC exige a edificaciones aisladas acogidas al art. 2.6.11, incluso sobre edificación continua.
-- [[ddu-311]] — Circular DDU 311
-- [[ddu-459]] — Circular DDU 459
-- [[ddu-498]] — Circular DDU 498
-- [[ddu-534]] — Circular DDU 534
-- [[ddu-esp-08-08]] — Circular DDU-Específica N° 08/2008
-- [[ddu-esp-16-08]] — Circular DDU-Específica N° 16/2008
-- [[ddu-esp-25-07]] — Circular DDU-Específica N° 25/2007
-- [[ddu-esp-43-07]] — Circular DDU-Específica N° 43/2007
-- [[ddu-esp-71-07]] — Circular DDU-Específica N° 71/2007
-- [[ddu-esp-76-07]] — Circular DDU-Específica N° 76/2007
+- [[ddu-311]] — Aclara el art. 2.6.13 n.1 OGUC: el plano horizontal para proyectar la sombra es el del nivel medio de suelo natural, salvo que el plan regulador admita edificación aislada sobre la continua, caso en que es la altura máxima de la continua.
+- [[ddu-459]] — Las edificaciones, instalaciones y redes de calefacción distrital son infraestructura energética (art. 2.1.29 OGUC), pues la expresión "tales como" hace que el listado de la norma no sea taxativo.
+- [[ddu-498]] — Corrige el punto 4 de la DDU-Específica 16/2008 sobre altura del volumen teórico en predio irregular sin límite de altura (art. 2.6.11 OGUC y ss.) y deja sin efecto la DDU-Específica 58/2007, ya recogida en la DDU 456.
+- [[ddu-534]] — Aclara la aplicación del D.S. 28/2024 y D.S. 10/2025 en zonas declaradas afectadas por catástrofe (ley 20.582, art. 116 bis D LGUC): permisos, recepciones y declaraciones juradas. Deja sin efecto o modifica varias circulares anteriores, entre ellas DDU 232, 242, 245 y 431.
+- [[ddu-esp-08-08]] — Aclara el art. 2.6.2 OGUC sobre adosamiento: bajo la altura del muro de adosamiento puede haber vanos; sobre él, deben estar a más de 1,8 m del piso que sirven. El muro de adosamiento (2 a 3,5 m, F-60 en residencial) debe cubrir toda el área de adosamiento.
+- [[ddu-esp-16-08]] — Precisa que en predios irregulares sin límite de altura que se acogen a rasantes (art. 2.6.11 y ss. OGUC), la altura máxima resulta del volumen teórico y la sombra del proyecto no puede exceder la de este (art. 2.6.12). Numeral 4 reemplazado por DDU 498.
+- [[ddu-esp-25-07]] — Ampliar unidades DFL 2 de un condominio ya recepcionado solo les hace perder los beneficios a esas unidades, si el IPT lo permite y la asamblea lo aprueba (Ley 19.537, art. 17); entre unidades interiores rige el art. 4.1.15 OGUC. Párrafo 1 del N°3 sin efecto por DDU 34/2017.
+- [[ddu-esp-43-07]] — Un conjunto armónico en dos o más predios (arts. 2.6.15 y 2.6.16 OGUC) debe aprobarse en un solo permiso que acoja todo el proyecto; si ya hay permiso en un predio, se requiere nuevo permiso sin recepción final. No aplican rasantes ni distanciamientos entre predios del proyecto.
+- [[ddu-esp-71-07]] — Concluye que, para el volumen teórico del art. 2.6.11 OGUC, solo se aplican rasantes, distanciamientos, antejardines y alturas; los retranqueos del PRC dictados para evitar planos inclinados, sin ser morfología (art. 2.7.9), no se consideran.
+- [[ddu-esp-76-07]] — Concluye que la municipalidad solo puede permitir o prohibir antenas en bienes nacionales de uso público (art. 2.1.24 inc. 3° OGUC); en predios privados no puede prohibirlas, solo exigir mitigaciones y verificar distanciamientos (arts. 2.1.29, 2.6.3, 5.1.2 OGUC).
 - [[oguc-2.1.13]] — Enmiendas simplificadas al PRC (art. 45 LGUC) aprobadas por el Concejo: altura y densidad +-20% (50% con incentivos), constructibilidad, ocupación y predial 30% (50%), antejardín hasta 100%, cierros, rasantes, estacionamientos; sin imagen objetivo.
 - [[oguc-2.1.24]] — Los IPT definen los usos de suelo de cada zona entre seis tipos: residencial, equipamiento, actividades productivas, infraestructura, espacio público y área verde. Salas cuna y jardines infantiles siempre admitidos; regula antenas y paneles solares.
 - [[oguc-2.6.2]] — Adosamiento al deslinde: hasta 40% del deslinde común, altura máx. 3,5 m, envolvente de 45°, muro de 2 m mín. con F-60; no en antejardín. Se excede con autorización notarial del vecino; estacionamientos cubiertos hasta 2,5 m.
@@ -154,23 +154,23 @@ Los Planes Reguladores Comunales, según sean las características ambientales, 
 
 ### Interpretado por
 - [[ddu-109]] — Instruye aplicar rasantes (art. 2.6.3 OGUC) desde el suelo natural en deslindes y al medio del espacio público; con edificación continua sobre el máximo, desde su altura; no aplican si el ancho supera 100 m.
-- [[ddu-163]] — Circular DDU 163
-- [[ddu-189]] — Circular DDU 189
-- [[ddu-192]] — Circular DDU 192
-- [[ddu-287]] — Circular DDU 287
-- [[ddu-322]] — Circular DDU 322
-- [[ddu-352]] — Circular DDU 352
-- [[ddu-353]] — Circular DDU 353
-- [[ddu-354]] — Circular DDU 354
-- [[ddu-365]] — Circular DDU 365
-- [[ddu-450]] — Circular DDU 450
-- [[ddu-456]] — Circular DDU 456
-- [[ddu-esp-01-11]] — Circular DDU-Específica N° 01/2011
-- [[ddu-esp-12-08]] — Circular DDU-Específica N° 12/2008
-- [[ddu-esp-49-09]] — Circular DDU-Específica N° 49/2009
-- [[ddu-esp-60-07]] — Circular DDU-Específica N° 60/2007
-- [[ddu-esp-80-07]] — Circular DDU-Específica N° 80/2007
-- [[ddu-esp-96-07]] — Circular DDU-Específica N° 96/2007
+- [[ddu-163]] — Informa que no hay prohibición para interconectar físicamente edificaciones colindantes de distintos dueños, en cualquier nivel, con consentimiento de los propietarios, permiso de la DOM y resguardos estructurales (arts. 2.6.3 y 2.7.2 OGUC).
+- [[ddu-189]] — Explica que el D.S. 103 cambió el art. 2.6.3 OGUC: los subterráneos deben cumplir distanciamientos y zonas inexcavadas del PRC; el DOM puede autorizar adosamientos a deslindes solo excepcionalmente, con informe de seguridad estructural y proyecto de absorción de aguas lluvias.
+- [[ddu-192]] — Instruye que un condominio tipo B (Ley 19.537) puede acogerse a la ley con solo el certificado de la DOM sobre urbanización, sin exigir proyecto de edificación simultáneo; si hay un solo permiso se aplican distanciamientos de los arts. 4.1.13 o 4.1.15 OGUC, y si son individuales, los del art. 2.6.3.
+- [[ddu-287]] — Revisa circulares a la luz de las leyes 20.417, 20.703, 20.772 y 20.791: deja sin efecto numerosas DDU (22, 23, 84, 123, 127, 157, 164, 174, 179, 201, 202, 261, 263, 273 y varias específicas) y modifica otras (156, 207, 218, 278), con el motivo de cada caso.
+- [[ddu-322]] — Aclara que en conjuntos de viviendas de hasta cuatro pisos y 14 m (art. 6.1.8 OGUC), los elementos exteriores en la parte superior de los edificios pueden sobrepasar la altura máxima según los incisos 20 a 22 del art. 2.6.3 OGUC.
+- [[ddu-352]] — Aclara que las instalaciones y equipos sobre 2 m (salas de máquinas, estanques, chimeneas, climatización, paneles solares) del art. 2.6.3 inciso 19 OGUC siguen sujetos a distanciamientos y rasantes aun en adosamientos eximidos por el art. 2.6.2.
+- [[ddu-353]] — Confirma que tras la Ley 20.741 pueden edificarse condominios tipo A en los sitios resultantes de un condominio tipo B, y fija instrucciones: un solo certificado, superficie predial mínima, rasantes y constructibilidad sobre el predio total, reglamento y plano generales (Ley 19.537).
+- [[ddu-354]] — Define que el volumen teórico y el volumen del edificio para comparar sombras (art. 2.6.11 y ss. OGUC) excluyen adosamientos y elementos exteriores del inciso 20 del art. 2.6.3; complementa la DDU 168 y deja sin efecto la DDU ESP. 08/2009.
+- [[ddu-365]] — Aclara que un permiso no puede abarcar dos o más predios, salvo conjunto armónico (arts. 2.6.15 y 2.6.16 OGUC), que puede emplazarse en predios colindantes con un solo permiso y exceptuarse de rasantes y distanciamientos entre ellos; deja sin efecto la DDU ESP. 15/2007.
+- [[ddu-450]] — Los aerogeneradores (torre, rotor, aspas y buje) son instalaciones y no edificaciones, por lo que no requieren permiso de la DOM ni les aplican distanciamientos y rasantes (art. 2.6.3 OGUC); sí requieren permiso las edificaciones del parque eólico (art. 2.1.29 OGUC).
+- [[ddu-456]] — Aplica los incisos vigésimo a vigésimo tercero del art. 2.6.3 OGUC: elementos sobre la azotea (salas de máquinas, terrazas, pérgolas) y pisos mecánicos pueden sobrepasar la altura máxima si cumplen rasantes y límites. Modifica DDU 322 y 168; deja sin efecto DDU 339.
+- [[ddu-esp-01-11]] — Aclara el art. 2.6.3 inc. 13 OGUC sobre subterráneos: sin norma del plan regulador, pueden adosarse (excepto bajo el antejardín) con 70% máximo de ocupación en el primer subterráneo; si el plan regula distanciamientos, estos prevalecen. Reemplaza la DDU específica 05/2010.
+- [[ddu-esp-12-08]] — Aclara que si el plan regulador no fija distanciamientos para subterráneos (art. 2.6.3 inc. 13 N°1 OGUC), estos pueden adosarse al deslinde, excepto bajo el antejardín (salvo rampa de acceso), con informe de seguridad y estabilidad si se adosan a vecinos.
+- [[ddu-esp-49-09]] — Los planes reguladores comunales no pueden fijar usos de suelo distintos para el subsuelo ni restringir subterráneos, salvo normas de distanciamiento o zonas inexcavadas (art. 2.6.3 OGUC); los pisos subterráneos siguen los usos de la zona. Aplica la Ley 19.425 al subsuelo de bienes nacionales.
+- [[ddu-esp-60-07]] — En subterráneos (art. 2.6.3 OGUC), las fachadas del piso subterráneo que emergen del terreno son parte del volumen aislado y deben cumplir distanciamientos y rasantes; las construcciones subterráneas cumplen el distanciamiento del inciso 13° del art. 2.6.3.
+- [[ddu-esp-80-07]] — Indica que el inc. 3° del art. 2.6.11 OGUC quedó tácitamente derogado por la Ley 20.016 (art. 116 LGUC): la DOM debe verificar las rasantes. Además, derechos mal calculados sin la tabla de costos unitarios exigen reclasificar la obra (art. 127 LGUC).
+- [[ddu-esp-96-07]] — Deja sin efecto la DDU-Esp. 64/2007: un "pasillo" de interconexión no equivale a "pasarela" del art. 2.6.3 inc. 14 OGUC, que exige elevación; esa excepción solo aplica a edificaciones aisladas. Para otros casos rigen el Código Civil y el Título 4.
 
 ### Ilustrado por
 - [[ddu-109-fig-1]] — Circular DDU 109, Figura 1)

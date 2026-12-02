@@ -12,8 +12,8 @@ vigencia: vigente
 url_fuente: https://www.minvu.gob.cl/wp-content/uploads/2019/06/DDU-ESP-011-10.pdf
 paginas: 2
 transcripcion: {metodo: 'imagen, una pasada Opus + cotejo automático de cifras con OCR', fecha: '2026-11-30', revisada: false}
-resumen: ''
-palabras_clave: []
+resumen: "Aclara que una vía local (art. 2.3.2 N°5 OGUC) puede tener más de 11 m entre líneas oficiales, siendo 11 m el mínimo, con calzada de al menos 7 m; los ejemplos de la DDU 107 no constituyen precedente general."
+palabras_clave: ["vía local", "art. 2.3.2 OGUC", "distancia entre líneas oficiales", "ancho de calzada", "11 m", "7 m", "DDU 107", "clasificación de vías"]
 relaciones:
   interpreta: [oguc-2.3.2, ddu-107]
   cita: [lguc-4]

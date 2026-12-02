@@ -12,8 +12,8 @@ vigencia: vigente
 url_fuente: https://www.minvu.gob.cl/wp-content/uploads/2019/06/DDU-ESP-021-07.pdf
 paginas: 3
 transcripcion: {metodo: 'imagen, una pasada Opus + cotejo automático de cifras con OCR', fecha: '2026-11-30', revisada: false}
-resumen: ''
-palabras_clave: []
+resumen: "Distingue los arts. 5.1.17 (norma general y antecedentes de toda modificación de proyecto) y 5.1.18 OGUC; modificar con las normas originales exige no aumentar la superficie edificada más de 5% ni incorporar destinos no admitidos hoy."
+palabras_clave: ["modificación de proyecto", "art. 5.1.17 OGUC", "art. 5.1.18 OGUC", "aumento 5% superficie edificada", "normas con que se aprobó", "permiso de edificación", "altura y densidad", "nuevos destinos"]
 relaciones:
   interpreta: [oguc-5.1.17, oguc-5.1.18]
   cita: [lguc-4, oguc-1.1.2, oguc-5.1.14]
@@ -100,7 +100,7 @@ Jefe División de Desarrollo Urbano
 ## Referenciado por
 
 ### Citado por
-- [[ddu-esp-21-10]] — Circular DDU-Específica N° 21/2010
+- [[ddu-esp-21-10]] — Aclara que el art. 1.4.7 OGUC (proyecto ajustado al anteproyecto aprobado) no se aplica a modificaciones de proyecto posteriores al permiso, que se rigen por los arts. 5.1.17 y 5.1.18 OGUC.
 
 ### Es fundamento de
 - [[tramite-modificacion-proyecto]] — Cómo aprobar cambios a un proyecto con permiso vigente antes de la recepción definitiva (art. 5.1.17 OGUC), o a una obra con DJ de inicio archivada (art. 1.6.8): antecedentes, derechos de 0,75 % proporcional más 1,5 % por superficie nueva, regla del 5 % si cambió la norma (art. 5.1.18) y variaciones menores que se aprueban junto con la recepción (art. 5.2.8). GENERADO, no es texto oficial.

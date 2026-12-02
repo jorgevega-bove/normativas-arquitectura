@@ -12,8 +12,8 @@ vigencia: vigente
 url_fuente: https://www.minvu.gob.cl/wp-content/uploads/2019/06/DDU-ESPECIFICA-50-CIR.782.pdf
 paginas: 2
 transcripcion: {metodo: 'imagen, una pasada Opus + cotejo automático de cifras con OCR', fecha: '2026-11-30', revisada: false}
-resumen: ''
-palabras_clave: []
+resumen: "Para otorgar permiso a proyectos de ampliación de establecimientos industriales o de bodegaje, la DOM debe exigir la calificación de la SEREMI de Salud (art. 4.14.2 OGUC), para verificar su concordancia con el uso de suelo (arts. 57 LGUC y 2.1.28 OGUC)."
+palabras_clave: ["ampliación industrial", "bodegaje", "calificación industrial", "art. 4.14.2 OGUC", "art. 2.1.28 OGUC", "art. 57 LGUC", "actividades productivas", "SEREMI de Salud"]
 relaciones:
   interpreta: [lguc-57, oguc-2.1.28, oguc-4.14.2]
   cita: [lguc-4]

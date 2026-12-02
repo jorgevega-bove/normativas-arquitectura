@@ -27,7 +27,7 @@ Contra las resoluciones del Alcalde que ordenaren la demolición de obras ejecut
 ## Referenciado por
 
 ### Citado por
-- [[ddu-533]] — Circular DDU 533
+- [[ddu-533]] — Instruye que la prórroga extraordinaria de 18 meses de permisos vigentes sin inicio de obras (D.S. 33/2024, art. 1.4.17 OGUC y art. 120 LGUC) se suma al plazo remanente del permiso y opera de pleno derecho, sin solicitud del interesado.
 
 ### Es fundamento de
 - [[tramite-permiso-alteracion-reparacion-reconstruccion]] — Permiso del art. 5.1.4 N° 3 OGUC para alterar (incluye restauración, rehabilitación y remodelación), reparar o reconstruir un edificio existente: antecedentes de las partes que cambian, derechos del 1 %, y regla clave desde el 25-04-2026: fuera de inmuebles o áreas de protección patrimonial estas obras deben ir por declaración jurada, no por permiso. GENERADO, no es texto oficial.

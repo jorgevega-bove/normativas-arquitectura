@@ -12,8 +12,8 @@ vigencia: vigente
 url_fuente: https://www.minvu.gob.cl/wp-content/uploads/2019/06/DDU-ESP-022-10.pdf
 paginas: 2
 transcripcion: {metodo: 'imagen, una pasada Opus + cotejo automático de cifras con OCR', fecha: '2026-11-30', revisada: false}
-resumen: ''
-palabras_clave: []
+resumen: "Indica que, según la División Jurídica, las ampliaciones de viviendas sociales, progresivas o infraestructura sanitaria de condominios pueden tramitarse como obra menor (art. 166 LGUC, arts. 5.1.4 N°2 A y 6.1.11 OGUC), cumpliendo también los arts. 17 y 18 de la Ley 19.537."
+palabras_clave: ["art. 166 LGUC", "ampliación de vivienda social", "obra menor", "art. 5.1.4 OGUC", "art. 6.1.11 OGUC", "vivienda progresiva", "condominio", "Ley 19.537"]
 relaciones:
   interpreta: [lguc-166, oguc-5.1.4, oguc-6.1.11]
   cita: [lguc-4, ddu-207]

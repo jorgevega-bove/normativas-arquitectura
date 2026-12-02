@@ -24,20 +24,20 @@ relaciones:
 ## Referenciado por
 
 ### Citado por
-- [[ddu-266]] — Circular DDU 266
-- [[ddu-457]] — Circular DDU 457
-- [[ddu-520]] — Circular DDU 520
-- [[ddu-532]] — Circular DDU 532
+- [[ddu-266]] — Distribuye los formularios únicos nacionales del grupo 11 (11.1 a 11.4) para solicitar permiso y recepción definitiva de instalación de torres soporte de antenas ante las DOM, conforme a los arts. 116 bis F y 116 bis G LGUC y al art. 1.4.3 OGUC.
+- [[ddu-457]] — Las solicitudes de permisos, autorizaciones y recepciones solo pueden ser suscritas por un arquitecto (y un profesional por ámbito de actuación), no por dos o más, según los arts. 18, 135 y 144 LGUC y los arts. 5.1.4 a 5.1.6 OGUC.
+- [[ddu-520]] — Reemplaza formularios de obra menor del Grupo 1 de la DDU 458, a raíz del dictamen CGR E20761/2025, que permite que ingenieros civiles, constructores e ingenieros constructores suscriban solicitudes (art. 5.1.4 N°2 OGUC; art. 166 LGUC).
+- [[ddu-532]] — Reemplaza los formularios únicos nacionales del Grupo 8 (construcciones en zonas afectadas por catástrofe) y elimina el Grupo 9 (viviendas unifamiliares, D.S. 2/2011); deja sin efecto las DDU 244 y 246, con transición para solicitudes ingresadas antes del 23.02.2026.
 
 ### Interpretado por
-- [[ddu-165]] — Circular DDU 165
-- [[ddu-446]] — Circular DDU 446
-- [[ddu-451]] — Circular DDU 451
-- [[ddu-458]] — Circular DDU 458
-- [[ddu-494]] — Circular DDU 494
-- [[ddu-543]] — Circular DDU 543
-- [[ddu-545]] — Circular DDU 545
-- [[ddu-548]] — Circular DDU 548
+- [[ddu-165]] — Distribuye los formularios únicos nacionales para trámites ante las DOM (art. 1.4.3 OGUC), organizados en cinco grupos temáticos, que fijan los únicos antecedentes exigibles e incorporan las leyes 20.016 y 20.071.
+- [[ddu-446]] — Reemplaza el Grupo 2 (formularios de permiso de edificación: anteproyecto, permiso, obra nueva, ampliación mayor a 100 m2, alteración, reconstrucción, reparación) de los formularios únicos nacionales de la DDU 165, según el art. 1.4.3 OGUC.
+- [[ddu-451]] — Reemplaza algunos formularios del Grupo 2 (permisos de edificación) distribuidos por la DDU 446, que habían sido modificados, conforme al art. 1.4.3 OGUC. Modifica la DDU 446.
+- [[ddu-458]] — Reemplaza el Grupo 1 (formularios de permiso de obra menor) de la DDU 165 de formularios únicos nacionales, según el art. 1.4.3 OGUC. Deja sin efecto la DDU 210.
+- [[ddu-494]] — Distribuye los formularios únicos del Grupo 14 (14.1 solicitud, 14.2 recepción provisoria y 14.3 recepción definitiva de urbanización) para el saneamiento y regularización de loteos de la Ley 20.234, modificada por la Ley 21.477, y el catastro de campamentos 2019.
+- [[ddu-543]] — Distribuye los formularios únicos nacionales de declaraciones juradas según el D.S. 10/2025 (art. 1.4.3 OGUC), ajustando los Grupos 1 y 2, y modifica las DDU 446 y 451.
+- [[ddu-545]] — Reemplaza los formatos tipo de Informe de Revisor Independiente del Grupo 15, distribuidos por la DDU 514, y distribuye anexos, para adecuarlos a observaciones de revisores y a modificaciones recientes de la OGUC (entre ellas D.S. 10/2025).
+- [[ddu-548]] — Distribuye los formularios únicos nacionales actualizados para obras de urbanización, subdivisiones y fusión predial, conforme al D.S. 5/2025 (urbanizaciones voluntarias); modifica el numeral 3 de la DDU 165.
 
 ### Es fundamento de
 - [[form-1-1.1]] — Formulario con que propietario y arquitecto piden a la DOM el permiso de obra menor para ampliar hasta 100 m² (art. 5.1.4 N° 1 letra A); trae superficies, normas urbanísticas, cesión o aporte, lista de antecedentes y cálculo de derechos (1,5 %). GENERADO, no es texto oficial.

@@ -31,26 +31,26 @@ No podrá rechazarse el ingreso de una solicitud, si ésta cuenta con informe fa
 ## Referenciado por
 
 ### Citado por
-- [[ddu-165]] — Circular DDU 165
-- [[ddu-184]] — Circular DDU 184
-- [[ddu-474]] — Circular DDU 474
-- [[ddu-513]] — Circular DDU 513
-- [[ddu-514]] — Circular DDU 514
-- [[ddu-534]] — Circular DDU 534
-- [[ddu-esp-31-08]] — Circular DDU-Específica N° 31/2008
+- [[ddu-165]] — Distribuye los formularios únicos nacionales para trámites ante las DOM (art. 1.4.3 OGUC), organizados en cinco grupos temáticos, que fijan los únicos antecedentes exigibles e incorporan las leyes 20.016 y 20.071.
+- [[ddu-184]] — Instruye que las DOM no pueden modificar la tabla de costos unitarios del MINVU ni exigir el cuestionario de atributos al interesado (arts. 126 y 127 LGUC, 1.4.2 y 5.1.16 OGUC); deben verificar la clasificación antes de la recepción definitiva (dictamen 19885/2007).
+- [[ddu-474]] — Informa el DS 13/2021, que modifica la OGUC sobre obras exceptuadas de permiso (arts. 1.1.2, 1.3.2, 1.4.1, 2.1.24 y 5.1.2): nuevas definiciones (alteración, obra menor, reparación) y exigencias de autorización previa aun en obras exentas.
+- [[ddu-513]] — Informa e instruye sobre las modificaciones de la Ley 21.718 a la LGUC (arts. 11, 12, 116, 116 bis, 143, 144, 145 bis, entre otros) y a la Ley 21.450 que rigen desde el 14.01.2025, sobre permisos, plazos y recepciones.
+- [[ddu-514]] — Distribuye el formato tipo del Informe del revisor independiente para obras de edificación, conforme al art. 116 bis LGUC modificado por la Ley 21.718, vigente desde el 14.01.2025.
+- [[ddu-534]] — Aclara la aplicación del D.S. 28/2024 y D.S. 10/2025 en zonas declaradas afectadas por catástrofe (ley 20.582, art. 116 bis D LGUC): permisos, recepciones y declaraciones juradas. Deja sin efecto o modifica varias circulares anteriores, entre ellas DDU 232, 242, 245 y 431.
+- [[ddu-esp-31-08]] — Señala que el DOM no puede observar permisos por sistemas de manejo de basuras (Res. 7328/1976 Minsal, arts. 4.1.8 y 4.1.9 OGUC); verifica la autoridad sanitaria y el municipio no puede dar patente sin autorización sanitaria (Código Sanitario, art. 15).
 
 ### Interpretado por
-- [[ddu-234]] — Circular DDU 234
-- [[ddu-278]] — Circular DDU 278
-- [[ddu-282]] — Circular DDU 282
-- [[ddu-287]] — Circular DDU 287
-- [[ddu-443]] — Circular DDU 443
-- [[ddu-463]] — Circular DDU 463
-- [[ddu-484]] — Circular DDU 484
-- [[ddu-488]] — Circular DDU 488
-- [[ddu-501]] — Circular DDU 501
-- [[ddu-528]] — Circular DDU 528
-- [[ddu-esp-98-07]] — Circular DDU-Específica N° 98/2007
+- [[ddu-234]] — Transcribe el dictamen CGR 47.762/2009, que reconsidera el 3.234/2006: el distanciamiento de 100 m del art. 8 inc. 4 de la Ley de Alcoholes solo se exige al otorgar la patente de alcoholes, no a otros establecimientos que se instalen después (art. 1.4.2 OGUC).
+- [[ddu-278]] — Instruye sobre la Ley 20.703: el DOM revisa solo normas urbanísticas (art. 116 LGUC), observa en un solo acto (art. 1.4.9 OGUC) y aplica lo mismo en la recepción (art. 144); denuncia a la SEREMI al revisor independiente que incumpla. Deja sin efecto la DDU 233.
+- [[ddu-282]] — Instruye que la autorización de funcionamiento de la piscina de uso público restringido de un condominio, otorgada por el Servicio de Salud, es requisito para la recepción definitiva del edificio acogido a copropiedad (art. 1.4.2 OGUC, art. 15 Código Sanitario).
+- [[ddu-287]] — Revisa circulares a la luz de las leyes 20.417, 20.703, 20.772 y 20.791: deja sin efecto numerosas DDU (22, 23, 84, 123, 127, 157, 164, 174, 179, 201, 202, 261, 263, 273 y varias específicas) y modifica otras (156, 207, 218, 278), con el motivo de cada caso.
+- [[ddu-443]] — La DOM no debe exigir el informe de pertinencia del SEA ni la RCA para otorgar permisos de construcción o urbanización (art. 1.4.2 OGUC); la RCA favorable solo se exige para la recepción definitiva, incluso parcial (art. 25 bis Ley 19.300).
+- [[ddu-463]] — Las DOM con sistema de tramitación digital pueden recibir solicitudes en forma electrónica, pero no pueden exigir que se presenten solo en soporte digital: el ingreso puede ser presencial, en papel o digital (arts. 1.4.1 y 1.4.2 OGUC).
+- [[ddu-484]] — Aclara que en solicitudes presentadas por medios electrónicos la fecha de ingreso (art. 1.1.3 OGUC) es la de presentación, aplicando la Ley 19.880 (art. 25 y 30); el comprobante de ingreso (art. 1.4.2 OGUC) debe emitirse a la brevedad, con celeridad y orden de ingreso.
+- [[ddu-488]] — Instruye sobre el art. 25 bis de la Ley 19.300 en la recepción definitiva (art. 144 LGUC): la DOM no puede recibir proyectos del art. 10 de dicha ley sin resolución de calificación ambiental favorable, y puede verificar la pertinencia de ingreso al SEIA.
+- [[ddu-501]] — La DOM no puede exigir la resolución de pertinencia ambiental para otorgar la recepción definitiva; su presentación es voluntaria (art. 25 bis ley 19.300). Complementa y modifica los puntos 11 y 15 de la DDU 488.
+- [[ddu-528]] — Instruye que las ordenanzas municipales solo pueden exigir tratamiento del espacio público (mobiliario, iluminación, pavimentos peatonales, vegetación) en obras de urbanización y superficies cedidas (art. 3.2.11 OGUC); no pueden añadir exigencias propias de la LGUC/OGUC. Recoge el dictamen CGR E111407/2025.
+- [[ddu-esp-98-07]] — Aclara que la DOM solo puede rechazar el ingreso de una solicitud por falta de antecedentes (art. 1.4.2 OGUC); ingresada, debe revisar y emitir acta de observaciones (art. 1.4.9), y solo rechaza si no se subsanan en 60 días. Modificada por DDU 287.
 
 ### Es fundamento de
 - [[actor-dom]] — Unidad municipal que emite certificados de informaciones previas, aprueba anteproyectos, otorga permisos, recibe obras, archiva declaraciones juradas y fiscaliza. GENERADO, no es texto oficial.

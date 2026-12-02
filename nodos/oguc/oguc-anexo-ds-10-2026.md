@@ -33,7 +33,7 @@ No obstante, considerando que las disposiciones que habilitan la ejecución de o
 ## Referenciado por
 
 ### Interpretado por
-- [[ddu-543]] — Circular DDU 543
+- [[ddu-543]] — Distribuye los formularios únicos nacionales de declaraciones juradas según el D.S. 10/2025 (art. 1.4.3 OGUC), ajustando los Grupos 1 y 2, y modifica las DDU 446 y 451.
 
 ### Mencionado en
 - [[oguc-anexo]] — Anexo de la OGUC con los artículos transitorios y las disposiciones de Contraloría de cada decreto modificatorio, desde el D.S. 89 de 1998 hasta el D.S. 29 de 2026.

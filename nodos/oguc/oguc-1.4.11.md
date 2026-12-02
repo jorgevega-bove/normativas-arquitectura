@@ -34,20 +34,20 @@ Las postergaciones de permisos a que se refiere el artículo 117 de la Ley Gener
 ## Referenciado por
 
 ### Citado por
-- [[ddu-547]] — Circular DDU 547
+- [[ddu-547]] — Instruye sobre el D.S. 5/2025, que modifica la OGUC en urbanizaciones voluntarias, y sistematiza el régimen de urbanización (arts. 2.2.4 y ss., LGUC arts. 65, 70, 134-136). Deja sin efecto las DDU 224, 294, 371, 476 y otras, y modifica varias.
 - [[oguc-3.1.4]] — Antecedentes para aprobar anteproyectos de loteo ante la DOM: solicitud con declaración jurada, avalúo, CIP, planos (1:1.000; lotes, vías, cesiones, accesibilidad), cuadro de superficies y autorización municipal de cesiones voluntarias.
 
 ### Interpretado por
-- [[ddu-112]] — Circular DDU 112
-- [[ddu-149]] — Circular DDU 149
-- [[ddu-166]] — Circular DDU 166
-- [[ddu-169]] — Circular DDU 169
-- [[ddu-236]] — Circular DDU 236
-- [[ddu-429]] — Circular DDU 429
-- [[ddu-444]] — Circular DDU 444
-- [[ddu-462]] — Circular DDU 462
-- [[ddu-esp-70-07]] — Circular DDU-Específica N° 70/2007
-- [[ddu-esp-73-07]] — Circular DDU-Específica N° 73/2007
+- [[ddu-112]] — Instruye sobre el art. 1.4.11 OGUC: el anteproyecto aprobado mantiene vigentes las normas urbanísticas por 180 días (un año en casos mayores) para ingresar el permiso, pero no las normas técnicas de la OGUC.
+- [[ddu-149]] — Aclara el art. 60 inc. 2 LGUC: si el anteproyecto aprobado (art. 1.4.11 OGUC) no consideró la declaración de Inmueble de Conservación Histórica del plan regulador, no puede exigirse al permiso de edificación ni al de demolición incluido en él (art. 5.1.6 OGUC).
+- [[ddu-166]] — Instruye que la vigencia del anteproyecto (art. 1.4.11 OGUC y art. 116 LGUC) se cuenta desde la aprobación otorgada por el Director de Obras Municipales, la cual no puede darse antes del pago de los derechos.
+- [[ddu-169]] — Complementa la DDU 166: la consignación de hasta 10% del derecho municipal (art. 126 LGUC, art. 5.1.14 OGUC) es un anticipo y no un derecho aparte; la vigencia del anteproyecto o permiso corre desde la resolución o permiso de la DOM, no desde el ingreso.
+- [[ddu-236]] — Por el dictamen CGR 27.256/2010, deja sin efecto la DDU Específica 23/2009: las solicitudes de anteproyecto y de permiso ingresadas antes de la publicación de la postergación de permisos (art. 117 LGUC) no resultan afectadas y deben tramitarse (arts. 1.4.11 y 1.4.18 OGUC).
+- [[ddu-429]] — Unifica criterios para las DOM durante el COVID-19: permite prorrogar plazos de las DOM por resolución fundada, suspende plazos de particulares (arts. 1.4.9, 1.4.11 y 1.4.17 OGUC) y pide tramitar procedimientos por medios electrónicos.
+- [[ddu-444]] — Instruye sobre la postergación de permisos (art. 117 LGUC) mientras se tramita el reconocimiento de un humedal urbano (Ley 21.202): requiere informe previo favorable de la SEREMI MINVU, plazo de 3 meses y prórroga dentro de los 6 meses del Ministerio del Medio Ambiente.
+- [[ddu-462]] — Por la mejora de la situación sanitaria, modifica las instrucciones COVID de las DDU 429, 436 y 445 sobre prórroga y suspensión de plazos y tramitación electrónica ante las DOM (arts. 1.4.9, 1.4.11 y 1.4.17 OGUC); prevalece esta circular.
+- [[ddu-esp-70-07]] — Aclara que un anteproyecto aprobado mantiene vigentes solo las normas urbanísticas con que se aprobó (art. 1.4.11 OGUC, art. 116 LGUC); las normas técnicas, como las térmicas y acústicas, rigen según su vigencia al ingreso del proyecto a la DOM (art. 1.1.3 OGUC).
+- [[ddu-esp-73-07]] — Reitera que la vigencia del anteproyecto (180 días o un año, art. 1.4.11 OGUC) corre desde su aprobación y que los plazos de revisión de la DOM (15 o 30 días, art. 1.4.10) y de subsanación de observaciones (60 días, art. 1.4.9) se cuentan desde el ingreso del expediente.
 
 ### Es fundamento de
 - [[doc-resolucion-anteproyecto]] — Resolución de la DOM que aprueba un anteproyecto; su fotocopia se acompaña al permiso para que este se rija por las normas con que se aprobó. GENERADO, no es texto oficial.

@@ -34,13 +34,13 @@ En el evento de que, en cualquiera de dichos lotes, se efectuare posteriormente 
 ## Referenciado por
 
 ### Citado por
-- [[ddu-536]] — Circular DDU 536
-- [[ddu-547]] — Circular DDU 547
+- [[ddu-536]] — Imparte instrucciones para impedir los loteos irregulares o brujos, recordando las obligaciones del urbanizador (arts. 70, 134, 135 y 136 LGUC; art. 2.2.4 OGUC), la prohibición de enajenar sin urbanizar y el rol de notarios, conservadores y SEREMI (art. 15 ley 20.234).
+- [[ddu-547]] — Instruye sobre el D.S. 5/2025, que modifica la OGUC en urbanizaciones voluntarias, y sistematiza el régimen de urbanización (arts. 2.2.4 y ss., LGUC arts. 65, 70, 134-136). Deja sin efecto las DDU 224, 294, 371, 476 y otras, y modifica varias.
 - [[ley-20958-1]] — Modifica la LGUC: planos de detalle (art. 28 ter) y Título V (arts. 168-186) con mitigaciones viales (informe IMIV, plazo de 60 días), aportes al espacio público en dinero u obras, planes de inversión y aportes reembolsables.
 
 ### Interpretado por
-- [[ddu-082]] — Circular DDU 82
-- [[ddu-377]] — Circular DDU 377
+- [[ddu-082]] — Instruye que la subdivisión de predios urbanos de una comunidad hereditaria para poner fin a la indivisión no exige ejecutar ni garantizar obras de urbanización, pues la adjudicación no es enajenación (arts. 134 y ss., 136 y 140 LGUC).
+- [[ddu-377]] — Precisa que el art. 140 LGUC es una norma de excepción que debe invocarse expresamente y que el DOM puede o no autorizar: permite subdividir lotes urbanos de al menos 2 ha frente a calles existentes, con cesión gratuita de áreas de utilidad pública y garantía de urbanización rendida por cada adquirente.
 
 ### Es fundamento de
 - [[doc-garantia-urbanizacion]] — Documento de garantía por el monto total de las obras de urbanización pendientes (boleta bancaria, póliza de seguro o valores hipotecarios reajustables) que permite a la DOM autorizar ventas de lotes antes de la recepción; también la garantía por el total de las obras que exige la urbanización voluntaria en el espacio público (art. 2.2.4 Bis), que no da certificado de urbanización garantizada. GENERADO, no es texto oficial.

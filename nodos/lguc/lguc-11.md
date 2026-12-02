@@ -24,14 +24,14 @@ relaciones:
 ## Referenciado por
 
 ### Citado por
-- [[ddu-507]] — Circular DDU 507
-- [[ddu-525]] — Circular DDU 525
+- [[ddu-507]] — Instruye la aplicación del art. 1.4.22 OGUC (D.S. 57) y 28 undecies LGUC: las municipalidades deben cargar al Portal de Seguimiento de Trámites del MINVU la información de permisos, según calendario por etapas; la omisión es infracción.
+- [[ddu-525]] — Informa e instruye sobre las normas de la ley 21.718 (agilización de permisos) vigentes desde el 30.05.2025: publicidad mensual de permisos (art. 116 bis C), plazos de otorgamiento y reclamaciones (arts. 118 y 118 bis LGUC); incluye rectificaciones posteriores.
 - [[lguc-118-bis]] — Regula el reclamo ante la SEREMI contra resoluciones de la DOM: plazo de 30 días, contenido del escrito, admisibilidad y plazo de 40 días hábiles para resolver; permite también reposición ante la DOM.
 
 ### Interpretado por
-- [[ddu-105]] — Circular DDU 105
-- [[ddu-511]] — Circular DDU 511
-- [[ddu-513]] — Circular DDU 513
+- [[ddu-105]] — Deja sin efecto la DDU 80 sobre subrogación del Director de Obras Municipales, conforme al dictamen 7308/2002 de Contraloría: rigen primero los arts. 78 o 79 de la Ley 18.883 y sólo en subsidio el art. 11 LGUC (reemplazo por el SEREMI).
+- [[ddu-511]] — Informa la publicación de la Ley 21.718 sobre agilización de permisos de construcción y sus fechas de vigencia por grupos (14.01.2025, 30.05.2025 y sujetas a OGUC); incorpora el frente predial mínimo. Deja sin efecto la DDU 487.
+- [[ddu-513]] — Informa e instruye sobre las modificaciones de la Ley 21.718 a la LGUC (arts. 11, 12, 116, 116 bis, 143, 144, 145 bis, entre otros) y a la Ley 21.450 que rigen desde el 14.01.2025, sobre permisos, plazos y recepciones.
 
 ### Mencionado en
 - [[lguc-titulo-1-cap-2]] — Funcionarios: artículos 8 a 15 de la LGUC.

@@ -12,8 +12,8 @@ vigencia: vigente
 url_fuente: https://www.minvu.gob.cl/wp-content/uploads/2019/06/DDU-ESP-031-10.pdf
 paginas: 4
 transcripcion: {metodo: 'imagen, una pasada Opus + cotejo automático de cifras con OCR', fecha: '2026-11-30', revisada: false}
-resumen: ''
-palabras_clave: []
+resumen: "Instruye que en loteos DFL 2 (art. 6.2.5 OGUC) no se pueden generar lotes sin edificación, salvo cesiones del art. 70 LGUC (art. 2.2.5), áreas verdes y áreas de riesgo; comercio y servicios hasta 20% o 30% (art. 165 LGUC). Deja sin efecto las DDU-Esp 15/2009 y 10/2010."
+palabras_clave: ["loteo DFL 2", "viviendas económicas", "lotes sin edificación", "art. 6.2.5 OGUC", "art. 2.2.5 OGUC", "art. 70 LGUC", "art. 165 LGUC", "cesiones"]
 relaciones:
   interpreta: [oguc-2.2.5, oguc-6.2.5, lguc-165, lguc-70]
   cita: [lguc-4, oguc-6.2.2, oguc-2.1.31, oguc-2.1.17, ddu-132]

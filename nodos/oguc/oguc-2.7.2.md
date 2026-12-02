@@ -32,7 +32,7 @@ relaciones:
 ## Referenciado por
 
 ### Interpretado por
-- [[ddu-163]] — Circular DDU 163
+- [[ddu-163]] — Informa que no hay prohibición para interconectar físicamente edificaciones colindantes de distintos dueños, en cualquier nivel, con consentimiento de los propietarios, permiso de la DOM y resguardos estructurales (arts. 2.6.3 y 2.7.2 OGUC).
 
 ### Mencionado en
 - [[oguc-titulo-2-cap-7]] — Salientes y decoraciones de la edificación sobre la línea de edificación y espacios públicos (arts. 2.7.1 a 2.7.11).

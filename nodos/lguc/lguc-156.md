@@ -28,7 +28,7 @@ En este caso, deberán hacerse constar en un acta los trabajos que se ejecuten, 
 - [[lguc-154]] — El propietario puede reclamar la demolición ante la justicia ordinaria en 10 días hábiles desde la notificación; sin orden de no innovar el alcalde demuele; con ella se suspende hasta fallo. Rige sin perjuicio del art. 156.
 
 ### Interpretado por
-- [[ddu-231]] — Circular DDU 231
+- [[ddu-231]] — Tras el terremoto de 2010, aclara que la demolición por ruina o inseguridad (arts. 148 y 156 LGUC) requiere petición del DOM al alcalde, con acta de los trabajos; esa petición debe tener justificación técnica e identificar las construcciones afectadas.
 
 ### Mencionado en
 - [[lguc-titulo-3-cap-2-parrafo-7]] — Demoliciones: artículos 148 a 157.

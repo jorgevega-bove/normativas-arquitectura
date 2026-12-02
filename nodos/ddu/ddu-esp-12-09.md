@@ -12,8 +12,8 @@ vigencia: vigente
 url_fuente: https://www.minvu.gob.cl/wp-content/uploads/2019/06/DDU-ESP-012-09.pdf
 paginas: 3
 transcripcion: {metodo: 'imagen, una pasada Opus + cotejo automático de cifras con OCR', fecha: '2026-11-30', revisada: false}
-resumen: ''
-palabras_clave: []
+resumen: "Aclara que las ampliaciones de vivienda social por obra menor (art. 166 LGUC; art. 5.1.4 N°2 A OGUC) solo deben cumplir uso de suelo, riesgo y normas técnicas, y que edificaciones anteriores a 1959 se regularizan por obra menor con certificado especial."
+palabras_clave: ["art. 166 LGUC", "art. 5.1.4 OGUC", "obra menor", "ampliación de vivienda social", "regularización", "edificación anterior a 1959", "certificado de regularización", "Ley 20.251"]
 relaciones:
   interpreta: [lguc-166, oguc-5.1.4]
   cita: [lguc-4, oguc-5.1.18, oguc-5.2.6, oguc-1.1.2, ddu-207, ddu-esp-01-09, ddu-210]

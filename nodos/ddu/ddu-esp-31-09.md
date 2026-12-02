@@ -12,8 +12,8 @@ vigencia: vigente
 url_fuente: https://www.minvu.gob.cl/wp-content/uploads/2019/06/DDU-ESP-031-09.pdf
 paginas: 3
 transcripcion: {metodo: 'imagen, una pasada Opus + cotejo automático de cifras con OCR', fecha: '2026-11-30', revisada: false}
-resumen: ''
-palabras_clave: []
+resumen: "Según el art. 4.13.7 OGUC, los terminales de locomoción colectiva se ubican en zonas de infraestructura o actividades productivas, y las categorías A1 a B3 también en comercio y servicios, a 1.000 m entre sí si hay uso residencial; la vía de acceso depende del uso admitido."
+palabras_clave: ["art. 4.13.7 OGUC", "terminal de locomoción colectiva", "depósito de vehículos", "transporte público", "vía de acceso", "distanciamiento 1.000 m", "uso de suelo", "categorías A1 B3"]
 relaciones:
   interpreta: [oguc-4.13.7]
   cita: [lguc-4]

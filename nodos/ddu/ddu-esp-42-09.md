@@ -12,8 +12,8 @@ vigencia: vigente
 url_fuente: https://www.minvu.gob.cl/wp-content/uploads/2019/06/DDU-ESP-042-09.pdf
 paginas: 2
 transcripcion: {metodo: 'imagen, una pasada Opus + cotejo automático de cifras con OCR', fecha: '2026-11-30', revisada: false}
-resumen: ''
-palabras_clave: []
+resumen: "Los planes reguladores intercomunales y comunales pueden fijar normas transitorias supletorias del otro nivel en territorios no planificados (art. 2.1.3 OGUC), pero solo en un articulado transitorio que cae al regir el instrumento competente."
+palabras_clave: ["art. 2.1.3 OGUC", "normas supletorias", "disposiciones transitorias", "plan regulador intercomunal", "plan regulador comunal", "territorio no planificado", "niveles de planificación"]
 relaciones:
   interpreta: [oguc-2.1.3]
   cita: [lguc-4, oguc-2.1.7, oguc-2.1.10]

@@ -38,15 +38,15 @@ Asimismo, después de recepcionadas las obras, las Direcciones de Obras Municipa
 ## Referenciado por
 
 ### Citado por
-- [[ddu-407]] — Circular DDU 407
-- [[ddu-508]] — Circular DDU 508
-- [[ddu-513]] — Circular DDU 513
-- [[ddu-521]] — Circular DDU 521
+- [[ddu-407]] — Precisa que según el art. 3.1.3 OGUC puede aprobarse un anteproyecto sobre predios por fusionar, aunque tengan edificaciones recibidas o permisos vigentes. La fusión no invalida las recepciones, pero genera discordancia con los permisos vigentes, otorgados para predios determinados.
+- [[ddu-508]] — Informa que el art. 5.2.6 OGUC no impide que la DOM revise anticipadamente antecedentes de la recepción definitiva en proyectos del plan de emergencia habitacional (art. 13 Ley 21.450), sin exigir nuevas revisiones.
+- [[ddu-513]] — Informa e instruye sobre las modificaciones de la Ley 21.718 a la LGUC (arts. 11, 12, 116, 116 bis, 143, 144, 145 bis, entre otros) y a la Ley 21.450 que rigen desde el 14.01.2025, sobre permisos, plazos y recepciones.
+- [[ddu-521]] — Informa la Ley 21.725, que amplía los plazos del procedimiento simplificado de regularización de viviendas de autoconstrucción (Ley 20.898), reemplaza formularios e imparte instrucciones. Deja sin efecto la DDU 467.
 - [[ley-21442-articulo-segundo]] — Modifica la LGUC: añade al plan de emergencia y a la seguridad en los arts. 18, 105, 142 y 144, reemplazando "plan de evacuación" por "plan de emergencia" y "señalética" por "señalización".
 
 ### Interpretado por
-- [[ddu-235]] — Circular DDU 235
-- [[ddu-278]] — Circular DDU 278
+- [[ddu-235]] — Tras la Ley 20.389 que modificó los arts. 142 y 144 LGUC, entrega criterios para el Plan de Evacuación que debe ingresarse a Bomberos al pedir recepción definitiva de edificios con carga de ocupación de 100 o más personas: contenido, autor especialista y objetivos.
+- [[ddu-278]] — Instruye sobre la Ley 20.703: el DOM revisa solo normas urbanísticas (art. 116 LGUC), observa en un solo acto (art. 1.4.9 OGUC) y aplica lo mismo en la recepción (art. 144); denuncia a la SEREMI al revisor independiente que incumpla. Deja sin efecto la DDU 233.
 
 ### Es fundamento de
 - [[actor-dom]] — Unidad municipal que emite certificados de informaciones previas, aprueba anteproyectos, otorga permisos, recibe obras, archiva declaraciones juradas y fiscaliza. GENERADO, no es texto oficial.

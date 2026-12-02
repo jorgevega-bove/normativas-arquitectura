@@ -12,8 +12,8 @@ vigencia: vigente
 url_fuente: https://www.minvu.gob.cl/wp-content/uploads/2019/06/DDU-ESP-050-07.pdf
 paginas: 3
 transcripcion: {metodo: 'imagen, una pasada Opus + cotejo automático de cifras con OCR', fecha: '2026-11-30', revisada: false}
-resumen: ''
-palabras_clave: []
+resumen: "Las normas de adosamiento del art. 2.6.2 OGUC no se aplican a elementos sin cimientos ni permiso (pavimentos, jardineras; art. 5.1.2), pero sí a escaleras exteriores o pérgolas con cimientos dentro de la envolvente; nada puede dar vista al vecino sin cumplir distanciamientos."
+palabras_clave: ["adosamiento", "art. 2.6.2 OGUC", "envolvente teórica", "pérgolas", "terrazas", "escaleras exteriores", "abalconamiento", "distanciamientos", "art. 5.1.2 OGUC"]
 relaciones:
   interpreta: [oguc-2.6.2, oguc-5.1.2]
   cita: [lguc-4]

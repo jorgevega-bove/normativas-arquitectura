@@ -12,8 +12,8 @@ vigencia: vigente
 url_fuente: https://www.minvu.gob.cl/wp-content/uploads/2019/06/DDU-ESP-027-07.pdf
 paginas: 2
 transcripcion: {metodo: 'imagen, una pasada Opus + cotejo automático de cifras con OCR', fecha: '2026-11-30', revisada: false}
-resumen: ''
-palabras_clave: []
+resumen: "Aclara que el monto consignado al ingresar un anteproyecto o permiso (hasta 10%, arts. 126 y 130 LGUC; art. 5.1.14 OGUC) es adelanto del derecho y se devuelve si no hay permiso; puede traspasarse a otro proyecto en el mismo predio."
+palabras_clave: ["derechos municipales", "consignación", "anteproyecto", "art. 126 LGUC", "art. 130 LGUC", "art. 5.1.14 OGUC", "devolución de monto", "adelanto de derechos"]
 relaciones:
   interpreta: [lguc-126, lguc-130, oguc-5.1.14]
   cita: [lguc-4, ddu-169]
@@ -98,7 +98,7 @@ Art. 126 y 130 LGUC 5.1.14. OGUC derechos municipales consignados en anteproyect
 ## Referenciado por
 
 ### Citado por
-- [[ddu-430]] — Circular DDU 430
+- [[ddu-430]] — Instruye sobre la aplicación de la Evaluación Ambiental Estratégica en la formulación y modificación de IPT mediante el Manual de Contenidos y Procedimientos de EAE (art. 7 bis Ley 19.300 y Ley 21.078). Complementa DDU 118, 227 y Específica 29/2007; deja sin efecto la DDU 387.
 
 ### Es fundamento de
 - [[tramite-anteproyecto-edificacion-obra-nueva]] — Trámite opcional previo al permiso: la DOM aprueba los aspectos urbanísticos esenciales de un proyecto y congela las normas con que se aprobó por 180 días (1 año si supera 10.000 m² o requiere pronunciamiento de otro servicio), contados desde la aprobación. Antecedentes del art. 5.1.5 OGUC, plazo de 15 días, consignación de hasta 10 % de los derechos, y regla de ajuste del permiso al anteproyecto (destinos y volumetría, +20 % de constructibilidad). GENERADO, no es texto oficial.

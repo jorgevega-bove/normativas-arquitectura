@@ -25,8 +25,8 @@ El Director de Obras podrá otorgar facilidades para el pago de derechos por per
 ## Referenciado por
 
 ### Citado por
-- [[ddu-480]] — Circular DDU 480
-- [[ddu-542]] — Circular DDU 542
+- [[ddu-480]] — Informa de modo general las modificaciones de la Ley 21.558 a la ley de Gestión de Suelo para la Integración Social (Ley 21.450): amplía la habilitación normativa de terrenos a viviendas de interés público (art. 27 LGUC). Modifica las DDU 466, 469, 472 y 473.
+- [[ddu-542]] — Instruye sobre el D.S. 10/2025, que regula en la OGUC las técnicas habilitantes alternativas al permiso, en especial las declaraciones juradas de inicio y término de obras (arts. 1.6.2, 1.6.3, 1.6.11, 5.1.3); rige desde el 25.04.2026. Deja sin efecto la DDU 515.
 - [[lguc-116]] — Exige permiso de la DOM, a solicitud del propietario, para construir, ampliar, alterar, reparar o demoler edificios y urbanizar (urbano o rural); fija excepciones y condiciones de otorgamiento y rechazo.
 - [[oguc-1.6.6]] — Presentada la declaración jurada de inicio, la DOM emite el giro de derechos en 3 días hábiles; pagado, la archiva y emite comprobante, desde lo cual pueden ejecutarse las obras. No hay facilidades de pago.
 - [[oguc-5.1.14]] — Procedimiento para calcular los derechos municipales del art. 130 LGUC: tabla de costos MINVU, descuentos de 10% a 50% por unidades repetidas, facilidades de pago y rebaja de 30% con revisor independiente.

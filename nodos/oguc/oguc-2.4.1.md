@@ -36,13 +36,13 @@ Tratándose de instalaciones para la recepción y almacenamiento de residuos de 
 ## Referenciado por
 
 ### Citado por
-- [[ddu-400]] — Circular DDU 400
+- [[ddu-400]] — Amplía y reemplaza las instrucciones sobre el art. 60 inciso segundo LGUC para declarar, reglamentar y reconocer áreas de protección de valor patrimonial (inmuebles y zonas de conservación histórica, zonas típicas, monumentos) en los PRC. Deja sin efecto la DDU 240.
 - [[oguc-5.1.4]] — Antecedentes y trámite para obra menor (15 días), ampliación de vivienda social, regularización anterior a 1959, alteración, reparación, reconstrucción, cambio de destino, demolición e instalaciones de residuos; algunas con declaración jurada.
 
 ### Interpretado por
-- [[ddu-260]] — Circular DDU 260
-- [[ddu-297]] — Circular DDU 297
-- [[ddu-esp-47-09]] — Circular DDU-Específica N° 47/2009
+- [[ddu-260]] — Aplica el art. 2.4.1 OGUC (D.S. 25/2012): el DOM debe aprobar o rechazar fundadamente las excepciones a las normas de estacionamientos en proyectos patrimoniales o en vías de más de 100 años; la rebaja a la mitad cerca de estaciones de tranvía o tren, y la dotación en ampliaciones y alteraciones.
+- [[ddu-297]] — Instruye sobre proyectos en predios ubicados en dos comunas: cada DOM resuelve su parte con actuación coordinada, el art. 2.1.21 OGUC se interpreta restrictivamente (solo si hay IPT en ambas partes) y define cómo cumplir estacionamientos y numeración domiciliaria.
+- [[ddu-esp-47-09]] — Para conjuntos de viviendas económicas de hasta 4 pisos (art. 6.1.8 OGUC), la dotación de estacionamientos la fija el plan regulador y sus características el art. 2.4.2; el patio exigido (24 m2 por vivienda) debe ser de uso de los ocupantes y sin construcciones.
 
 ### Mencionado en
 - [[oguc-titulo-2-cap-4]] — Estacionamientos, accesos y salidas vehiculares (arts. 2.4.1 a 2.4.6), incluidos los de bicicletas.

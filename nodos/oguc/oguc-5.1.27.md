@@ -73,7 +73,7 @@ En casos en que se justifique debidamente que no existen normas técnicas aplica
 ## Referenciado por
 
 ### Interpretado por
-- [[ddu-esp-18-10]] — Circular DDU-Específica N° 18/2010
+- [[ddu-esp-18-10]] — Aclara que el adobe es material permitido (clases E y F, art. 5.3.1 OGUC) y que las edificaciones de adobe siempre requieren proyecto de cálculo estructural (art. 5.1.7), con normas extranjeras si no hay norma técnica (art. 5.1.27); la clase F tiene límites del art. 5.3.2.
 
 ### Mencionado en
 - [[oguc-titulo-5-cap-1]] — Capítulo sobre permisos de edificación y trámites (arts. 5.1.1 a 5.1.28): obras exentas, obra menor, anteproyecto, permiso de obra nueva, cálculo estructural, derechos, modificaciones, paralización y proyectos tipo.

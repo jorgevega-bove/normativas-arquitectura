@@ -12,8 +12,8 @@ vigencia: vigente
 url_fuente: https://www.minvu.gob.cl/wp-content/uploads/2019/06/DDU-ESP-060-07.pdf
 paginas: 2
 transcripcion: {metodo: 'imagen, una pasada Opus + cotejo automático de cifras con OCR', fecha: '2026-11-30', revisada: false}
-resumen: ''
-palabras_clave: []
+resumen: "En subterráneos (art. 2.6.3 OGUC), las fachadas del piso subterráneo que emergen del terreno son parte del volumen aislado y deben cumplir distanciamientos y rasantes; las construcciones subterráneas cumplen el distanciamiento del inciso 13° del art. 2.6.3."
+palabras_clave: ["piso subterráneo", "art. 2.6.3 OGUC", "distanciamiento", "rasantes", "edificación aislada", "subterráneo", "deslindes", "art. 2.6.2 OGUC"]
 relaciones:
   interpreta: [oguc-2.6.3]
   cita: [lguc-4, oguc-2.6.2]

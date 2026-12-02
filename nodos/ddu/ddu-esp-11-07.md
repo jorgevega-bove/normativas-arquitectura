@@ -12,8 +12,8 @@ vigencia: vigente
 url_fuente: https://www.minvu.gob.cl/wp-content/uploads/2019/06/DDU-ESP-011-07.pdf
 paginas: 2
 transcripcion: {metodo: 'imagen, una pasada Opus + cotejo automático de cifras con OCR', fecha: '2026-11-30', revisada: false}
-resumen: ''
-palabras_clave: []
+resumen: "Aclara que los planes reguladores comunales no pueden limitar la altura del adosamiento, que queda regida por el art. 2.6.2 OGUC (máximo 3,5 m, 40% del deslinde común, envolvente de 45°)."
+palabras_clave: ["adosamiento", "art. 2.6.2 OGUC", "altura del adosamiento", "plan regulador comunal", "3,5 m", "40% del deslinde", "envolvente teórica", "agrupamiento"]
 relaciones:
   interpreta: [oguc-2.6.2]
   cita: [oguc-2.6.1, lguc-4]

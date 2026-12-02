@@ -26,8 +26,8 @@ relaciones:
 ## Referenciado por
 
 ### Citado por
-- [[ddu-383]] — Circular DDU 383
-- [[ddu-512]] — Circular DDU 512
+- [[ddu-383]] — Precisa que una plaza que cuente con especies vegetales y elementos complementarios puede ser considerada área verde, por lo que en ella pueden autorizarse construcciones conforme al art. 2.1.30 OGUC (complementarias o de equipamiento, hasta 5% del área).
+- [[ddu-512]] — El 5% de ocupación en áreas verdes y parques (art. 2.1.30 OGUC) se calcula sobre la superficie de cada parque, no del total del IPT; incluye edificaciones en primer piso, vías internas y estacionamientos sobre el terreno, no los subterráneos.
 
 ### Mencionado en
 - [[tema-cambio-destino-usos-suelo]] — Tipos de uso de suelo, clases y escalas de equipamiento, actividades en una vivienda, usos congelados, patentes y autorización de cambio de destino. GENERADO, no es texto oficial.

@@ -72,9 +72,9 @@ Para efectos de solicitar la autorización previa de la municipalidad, el intere
 ## Referenciado por
 
 ### Citado por
-- [[ddu-447]] — Circular DDU 447
-- [[ddu-534]] — Circular DDU 534
-- [[ddu-536]] — Circular DDU 536
+- [[ddu-447]] — Instruye a las DOM sobre las nuevas exigencias de la Ley 20.958 de Aportes al Espacio Público (mitigaciones directas y aportes, art. 70 y arts. 168 ss. LGUC, art. 2.2.5 bis OGUC). Modifica varias circulares y deja sin efecto la DDU 439 y DDU específicas 62/07 y 32/09.
+- [[ddu-534]] — Aclara la aplicación del D.S. 28/2024 y D.S. 10/2025 en zonas declaradas afectadas por catástrofe (ley 20.582, art. 116 bis D LGUC): permisos, recepciones y declaraciones juradas. Deja sin efecto o modifica varias circulares anteriores, entre ellas DDU 232, 242, 245 y 431.
+- [[ddu-536]] — Imparte instrucciones para impedir los loteos irregulares o brujos, recordando las obligaciones del urbanizador (arts. 70, 134, 135 y 136 LGUC; art. 2.2.4 OGUC), la prohibición de enajenar sin urbanizar y el rol de notarios, conservadores y SEREMI (art. 15 ley 20.234).
 - [[oguc-2.2.1]] — La urbanización solo en área urbana (rural excepcional, art. 55 LGUC) y tiene tres gestiones: obras del propietario en su predio ligadas a la división, obras públicas y urbanización voluntaria. Fija la contribución de pavimentación (Ley 8.946).
 - [[oguc-2.2.4-bis-a]] — Proyectos aprobados en área rural (art. 55 LGUC) sin conexión vial deben unirse a una vía pública con tierra estabilizada y aguas lluvia; en área urbana desvinculada, pavimentar frente al predio hasta el eje (máx. 7 m). Exige mitigaciones IMIV.
 - [[oguc-2.2.9]] — Las vías y áreas verdes de loteos, divisiones afectas, copropiedad con utilidad pública y urbanizaciones voluntarias en predio pasan al Plan Regulador Comunal al recibirse las obras; regula el archivo de planos en la DOM y el Conservador.
@@ -87,11 +87,11 @@ Para efectos de solicitar la autorización previa de la municipalidad, el intere
 - [[oguc-3.4.3]] — Un loteo se entiende recibido al emitir la DOM el certificado de recepción definitiva de la urbanización (igual en casos de 2.2.4 y 2.2.4 Bis); fija contenido, recepciones parciales y urbanización garantizada, y autoriza enajenar.
 
 ### Interpretado por
-- [[ddu-435]] — Circular DDU 435
-- [[ddu-449]] — Circular DDU 449
-- [[ddu-455]] — Circular DDU 455
-- [[ddu-528]] — Circular DDU 528
-- [[ddu-547]] — Circular DDU 547
+- [[ddu-435]] — Aclara que los informes y autorizaciones del art. 55 LGUC (área rural) no pueden exigir enfrentar un BNUP ni una vía de cierta categoría, y que el art. 2.2.4. bis OGUC (Ley 20.958) no era exigible hasta el plazo del DS 14; modificada por DDU 447 y DDU 547.
+- [[ddu-449]] — Informa que el DS 16/2020 modificó el DS 14/2017 por la Ley 21.284, difiriendo la exigibilidad de la Ley de Aportes (18.11.2020 aportes; 18.11.2021 mitigaciones); entre ambas fechas solo cabe aportes en dinero (art. 70 LGUC). Modificada por DDU 547.
+- [[ddu-455]] — Recopila y complementa las instrucciones sobre el art. 55 LGUC y el DL 3.516: división de predios rústicos, subdivisiones y permisos de edificación en el área rural, y concepto de nuevo núcleo urbano. Modifica las DDU 267, 219 y 218 y deja sin efecto la DDU 216.
+- [[ddu-528]] — Instruye que las ordenanzas municipales solo pueden exigir tratamiento del espacio público (mobiliario, iluminación, pavimentos peatonales, vegetación) en obras de urbanización y superficies cedidas (art. 3.2.11 OGUC); no pueden añadir exigencias propias de la LGUC/OGUC. Recoge el dictamen CGR E111407/2025.
+- [[ddu-547]] — Instruye sobre el D.S. 5/2025, que modifica la OGUC en urbanizaciones voluntarias, y sistematiza el régimen de urbanización (arts. 2.2.4 y ss., LGUC arts. 65, 70, 134-136). Deja sin efecto las DDU 224, 294, 371, 476 y otras, y modifica varias.
 
 ### Ilustrado por
 - [[ddu-547-fig-1]] — Circular DDU 547, Rótulos literales: Urbanizaciones voluntarias desvinculadas del proceso de división del suelo · En el espacio público por un interesado · Al interior de un predio por parte de su propietario · Predio afecto a declaratoria de utilidad pública · Predio no afecto a declaratoria de utilidad pública

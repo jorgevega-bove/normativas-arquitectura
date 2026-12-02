@@ -12,8 +12,8 @@ vigencia: vigente
 url_fuente: https://www.minvu.gob.cl/wp-content/uploads/2019/06/DDU-ESP-013-10.pdf
 paginas: 2
 transcripcion: {metodo: 'imagen, una pasada Opus + cotejo automático de cifras con OCR', fecha: '2026-11-30', revisada: false}
-resumen: ''
-palabras_clave: []
+resumen: "Aclara que los quiebravistas entre balcones de unidades independientes deben cumplir la resistencia al fuego del art. 4.3.3 OGUC (muros divisorios, soportantes o no soportantes, según el caso), según sean bienes comunes o parte de la unidad."
+palabras_clave: ["quiebravista", "balcones", "muro divisorio", "resistencia al fuego", "art. 4.3.1 OGUC", "art. 4.3.3 OGUC", "copropiedad inmobiliaria", "Ley 19.537"]
 relaciones:
   interpreta: [oguc-4.3.1, oguc-4.3.3, def-oguc-unidad-funcional-independiente]
   cita: [lguc-4]
