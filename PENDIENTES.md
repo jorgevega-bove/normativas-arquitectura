@@ -24,8 +24,8 @@ Estado al 2026-12-02. Las 468 circulares vigentes (311 generales + 157 específi
 | 2.4 | **Confirmar vigencia en la página oficial** de los grupos 4, 5, 11 y 14 (solo se basó en el índice del 27-10-2026) y revisar los de confianza media (grupos 11, 13, 3 garantías, anexos del 15). | Pendiente | |
 | 2.5 | **174 enlaces rotos** (`python3 herramientas/validar.py --max 0`). Casi todos son circulares no vigentes sin nodo (DDU-106, 132, 173, 033, 142, 439…) y específicas derogadas; el resto, leyes sin nodo (Ley 18.168, 16.391, 21.455, 19.175 art. 104…). | En decisión | Crear nodos mínimos "derogado", crear los nodos de ley que faltan, o aceptarlos como advertencia. |
 | 2.6 | **Resúmenes y palabras clave** de los 458 nodos DDU que los tenían vacíos. | Hecho | Redactados por agentes `claude-sonnet-5-5` el 2026-12-02 a partir del oficio y títulos (en las circulares muy largas, solo del oficio). |
-| 2.7 | **Integrar con temas y trámites:** solo 220 de ~495 circulares están enlazadas desde algún `tema-*` o `tramite-*` (30 temas, 23 trámites). | Pendiente | |
-| 2.8 | **53 nodos huérfanos** (sin enlaces entrantes) según el validador. | Pendiente | |
+| 2.7 | **Integrar con temas y trámites** (30 temas, 23 trámites). | Hecho | 2026-12-02: se quitó la marca "no transcritas" de 523 menciones y se agregaron 48 líneas en temas y 56 en trámites. Hoy 413 de 468 circulares están enlazadas desde algún tema o trámite; las 55 restantes (COVID/art. 117, declaratorias de utilidad pública, planes reguladores, etc.) no encajaban en los temas actuales: habría que crear temas nuevos si se quiere cubrirlas. |
+| 2.8 | **Nodos huérfanos** (sin enlaces entrantes) según el validador. | Pendiente | Bajaron de 53 a 22 tras los enlaces nuevos. |
 
 ## Prioridad 3 — Anexos parciales y alcance
 
