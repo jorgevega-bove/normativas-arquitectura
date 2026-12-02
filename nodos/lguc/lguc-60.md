@@ -37,6 +37,9 @@ El análisis de pertinencia deberá considerar, a lo menos, la existencia de ame
 ## Referenciado por
 
 ### Citado por
+- [[ddu-466]] — Circular DDU 466
+- [[ddu-474]] — Circular DDU 474
+- [[ddu-492]] — Circular DDU 492
 - [[ds-223-2016-17]] — Contenido de las normas de intervención de una zona típica: antecedentes generales, estudios preliminares (sectorización, calificación de inmuebles) y lineamientos para edificación, espacio público, arqueología y publicidad.
 - [[lguc-93]] — Las normas urbanísticas especiales no modifican el plan comunal ni pueden alterar límite urbano, utilidad pública, riesgos o áreas de protección, ni aplicarse en suelos de valor natural o regidos por plan intercomunal (salvo supletorio).
 - [[oguc-2.1.17]] — Define zonas no edificables (franjas de infraestructura peligrosa) y áreas de riesgo (inundación, aluviones, volcanes, antrópicos); construir en área de riesgo exige estudio fundado de especialista aprobado por el organismo competente.
@@ -44,8 +47,11 @@ El análisis de pertinencia deberá considerar, a lo menos, la existencia de ame
 - [[oguc-5.1.1]] — Exige permiso del DOM para construir, reconstruir, reparar, alterar, ampliar, demoler y obras menores, salvo excepciones o técnicas habilitantes alternativas; regula regularización anterior a 1959 y reconstrucción tras catástrofe.
 
 ### Interpretado por
-- [[ddu-400]] — Declaración, reglamentación y reconocimiento, según corresponda, de las áreas de protección de recursos de valor patrimonial cultural, en PRC, referidos a Zonas y/o Inmuebles de Conservación Histórica y Monumentos…
-- [[ddu-482]] — Aplicación artículo 60º de la Ley General de Urbanismo y Construcciones, artículos 2.1.17. de la Ordenanza Genera l de Urbanismo y Construcciones en relación a las "Zonas no edificables". Aplicación del Párrafo 2° del…
+- [[ddu-149]] — Circular DDU 149
+- [[ddu-400]] — Circular DDU 400
+- [[ddu-469]] — Circular DDU 469
+- [[ddu-482]] — Circular DDU 482
+- [[ddu-530]] — Circular DDU 530
 
 ### Es fundamento de
 - [[form-3.1.1.2]] — Formulario único nacional para subdividir un predio afecto a utilidad pública por el IPT, que obliga a urbanizar y ceder la franja afecta (máx. 30 %); trae cuadro de cesiones por circulación, plaza y parque, obras de urbanización, cálculo de derechos (2 % del avalúo fiscal) y lista de antecedentes. GENERADO, no es texto oficial.

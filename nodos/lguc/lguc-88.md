@@ -36,8 +36,15 @@ Para que el Plan Maestro de Regeneración produzca cualquiera de los efectos se�
 <!-- generado:inicio -->
 ## Referenciado por
 
+### Citado por
+- [[ddu-481]] — Circular DDU 481
+- [[ddu-550]] — Circular DDU 550
+
 ### Interpretado por
-- [[ddu-esp-17-08]] — Aplicación del artículo 88 de la Ley General de Urbanismo y Construcciones
+- [[ddu-466]] — Circular DDU 466
+- [[ddu-530]] — Circular DDU 530
+- [[ddu-541]] — Circular DDU 541
+- [[ddu-esp-17-08]] — Circular DDU-Específica N° 17/2008
 
 ### Mencionado en
 - [[lguc-titulo-2-cap-8]] — Regeneración de barrios o conjuntos habitacionales de vivienda de interés público altamente segregados o deteriorados: artículos 87 a 91.

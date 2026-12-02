@@ -91,3 +91,13 @@ Art. 2.1.2. OGUC.
 - La referencia de pie de oficio dice "Art. 2.1.2. OGUC." (probablemente por 2.1.21.); se conserva tal cual.
 - "NORMAS URBANISTICAS" y "DENSIDADES MAXIMAS" sin tilde en el original; se conservan.
 - Número de DDU-Específica "03", de circular "0092" y la fecha "02 FEB. 2011" manuscritos/timbrados en el original.
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Citado por
+- [[ddu-esp-04-11]] — Circular DDU-Específica N° 04/2011
+
+### Mencionado en
+- [[tema-constructibilidad-ocupacion-densidad]] — Entrada para coeficientes de constructibilidad y ocupación de suelo, densidad (hab/ha, 2,8 y 1,4 hab/vivienda), cómo se calcula la superficie edificada (100%/50%, subterráneos) y predios en dos zonas. GENERADO.
+<!-- generado:fin -->

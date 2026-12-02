@@ -30,13 +30,23 @@ En aquellos casos en que el instrumento de planificación territorial permita la
 ## Referenciado por
 
 ### Citado por
+- [[ddu-219]] — Circular DDU 219
+- [[ddu-351]] — Circular DDU 351
+- [[ddu-376]] — Circular DDU 376
+- [[ddu-521]] — Circular DDU 521
 - [[oguc-5.1.4]] — Antecedentes y trámite para obra menor (15 días), ampliación de vivienda social, regularización anterior a 1959, alteración, reparación, reconstrucción, cambio de destino, demolición e instalaciones de residuos; algunas con declaración jurada.
 
 ### Interpretado por
-- [[ddu-380]] — Artículos 2.1.28. inciso segundo de la Ordenanza General de Urbanismo y Construcciones (OGUC).
-- [[ddu-491]] — Aplicación artículo 2.1.28. inciso final de la Ordenanza General de Urbanismo y Construcciones.
-- [[ddu-esp-29-07]] — Artículo 2.1.28. OGUC Tipo de uso de suelo actividades productivas
-- [[ddu-esp-83-07]] — Aplicación del artículo 2.1.28. de la OGUC, homologación de actividad "Custodia de Enseres Domésticos" a actividad productiva y normativa sobre estacionamientos aplicables
+- [[ddu-205]] — Circular DDU 205
+- [[ddu-364]] — Circular DDU 364
+- [[ddu-380]] — Circular DDU 380
+- [[ddu-459]] — Circular DDU 459
+- [[ddu-470]] — Circular DDU 470
+- [[ddu-491]] — Circular DDU 491
+- [[ddu-505]] — Circular DDU 505
+- [[ddu-esp-29-07]] — Circular DDU-Específica N° 29/2007
+- [[ddu-esp-50-09]] — Circular DDU-Específica N° 50/2009
+- [[ddu-esp-83-07]] — Circular DDU-Específica N° 83/2007
 
 ### Mencionado en
 - [[oguc-titulo-2-cap-1]] — Planificación urbana y sus instrumentos: planes intercomunales, comunales y seccionales, límite urbano, imagen objetivo, participación, clases de equipamiento, usos de suelo y normas urbanísticas (arts. 2.1.1 a 2.1.43).

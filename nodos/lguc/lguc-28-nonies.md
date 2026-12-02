@@ -35,6 +35,12 @@ Serán aplicables las mismas reglas para las propuestas de modificación de inst
 ### Citado por
 - [[oguc-2.1.4-ter]] — Los particulares pueden proponer por escrito a municipios o Seremi nuevos IPT o modificaciones, con contenido mínimo (identificación, instrumento, descripción y fundamentos); la autoridad responde fundadamente y la menciona en la memoria.
 
+### Interpretado por
+- [[ddu-405]] — Circular DDU 405
+- [[ddu-481]] — Circular DDU 481
+- [[ddu-530]] — Circular DDU 530
+- [[ddu-540]] — Circular DDU 540
+
 ### Mencionado en
 - [[lguc-titulo-2-cap-2-parrafo-preliminar]] — Ámbitos de competencia y medidas de transparencia en la planificación urbana: artículos 28 a 28 undecies.
 <!-- generado:fin -->

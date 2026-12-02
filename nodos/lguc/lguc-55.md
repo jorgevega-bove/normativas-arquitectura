@@ -35,7 +35,23 @@ Igualmente, las construcciones industriales, de infraestructura, de equipamiento
 ## Referenciado por
 
 ### Citado por
+- [[ddu-130]] — Circular DDU 130
 - [[ddu-155]] — Precisa la estructura de componentes del Plan Regional de Desarrollo Urbano (naturaleza indicativa, memoria, imagen objetivo, etc.) según el art. 2.1.5 OGUC; complementa la DDU 9.
+- [[ddu-447]] — Circular DDU 447
+- [[ddu-449]] — Circular DDU 449
+- [[ddu-459]] — Circular DDU 459
+- [[ddu-477]] — Circular DDU 477
+- [[ddu-481]] — Circular DDU 481
+- [[ddu-506]] — Circular DDU 506
+- [[ddu-513]] — Circular DDU 513
+- [[ddu-521]] — Circular DDU 521
+- [[ddu-524]] — Circular DDU 524
+- [[ddu-534]] — Circular DDU 534
+- [[ddu-536]] — Circular DDU 536
+- [[ddu-540]] — Circular DDU 540
+- [[ddu-542]] — Circular DDU 542
+- [[ddu-547]] — Circular DDU 547
+- [[ddu-esp-10-09]] — Circular DDU-Específica N° 10/2009
 - [[ley-20958-1]] — Modifica la LGUC: planos de detalle (art. 28 ter) y Título V (arts. 168-186) con mitigaciones viales (informe IMIV, plazo de 60 días), aportes al espacio público en dinero u obras, planes de inversión y aportes reembolsables.
 - [[ley-21442-1]] — Define el régimen de copropiedad inmobiliaria: bienes exclusivos y comunes, emplazamiento urbano (rural excepcional), condominios tipo A (unidades en terreno común) y tipo B (sitios urbanizados) y sectores con administración separada.
 - [[lguc-116]] — Exige permiso de la DOM, a solicitud del propietario, para construir, ampliar, alterar, reparar o demoler edificios y urbanizar (urbano o rural); fija excepciones y condiciones de otorgamiento y rechazo.
@@ -63,14 +79,23 @@ Igualmente, las construcciones industriales, de infraestructura, de equipamiento
 - [[oguc-anexo-ds-2-2011]] — Transitorio D.S. 2/2011: por 4 años, permiso y recepción simplificados (DOM en 15 días) para viviendas unifamiliares de damnificados del terremoto de 2010, con solo normas esenciales; exentas de derechos las sociales o de hasta 520 UF.
 
 ### Interpretado por
-- [[ddu-335]] — Aplicación de las disposiciones que introdujo en los artículos 55°, 116 y 146 de la Ley General de Urbanismo y Construcciones, la Ley N°20.943.-
-- [[ddu-363]] — Aplicación de las disposiciones que introdujo en los artículos 55°, 116 y 146 de la Ley General de Urbanismo y Construcciones, la Ley N°20.943, en relación a complejos deportivos con actividades educativas
-- [[ddu-417]] — Instruye sobre aplicación de ciertas disposiciones del artículo 55° de la Ley General de Urbanismo y Construcciones.
-- [[ddu-435]] — Pertinencia de exigir condiciones especiales de accesibilidad en las autorizaciones a que alude el artículo 55 de la LGUC y aplicación del artículo 2.2.4. bis de la OGUC.
-- [[ddu-455]] — Informa, recapitulativamente, sobre los pronunciamientos emitidos por la División de Desarrollo Urbano respecto del artículo 55 de la Ley General de Urbanismo y Construcciones y del Decreto Ley N° 3.516 de 1980, y…
-- [[ddu-esp-02-07]] — Aplicación artículo 55º y 2.1.19. de la L.G.U.C. y O.G.U.C.
-- [[ddu-esp-03-10]] — Aplicación del artículo 55 de la LGUC y artículo 2.1.29. de la OGUC, sobre centrales de generación eléctrica eólica, a emplazar en el área rural
-- [[ddu-esp-62-09]] — Aplicación artículo 55 de la LGUC sobre alcances relativos a viviendas de hasta un valor de 1.000 UF a construir fuera de los límites urbanos
+- [[ddu-218]] — Circular DDU 218
+- [[ddu-219]] — Circular DDU 219
+- [[ddu-239]] — Circular DDU 239
+- [[ddu-267]] — Circular DDU 267
+- [[ddu-335]] — Circular DDU 335
+- [[ddu-363]] — Circular DDU 363
+- [[ddu-417]] — Circular DDU 417
+- [[ddu-420]] — Circular DDU 420
+- [[ddu-435]] — Circular DDU 435
+- [[ddu-455]] — Circular DDU 455
+- [[ddu-470]] — Circular DDU 470
+- [[ddu-509]] — Circular DDU 509
+- [[ddu-522]] — Circular DDU 522
+- [[ddu-529]] — Circular DDU 529
+- [[ddu-esp-02-07]] — Circular DDU-Específica N° 02/2007
+- [[ddu-esp-03-10]] — Circular DDU-Específica N° 03/2010
+- [[ddu-esp-62-09]] — Circular DDU-Específica N° 62/2009
 
 ### Es fundamento de
 - [[form-4.1.1]] — Formulario único nacional para pedir a la DOM la aprobación de una subdivisión sin obras de urbanización (art. 3.1.2 OGUC); trae predio y afectaciones, edificaciones existentes, predios resultantes vs. mínimos del IPT, consignación sobre el 2 % del avalúo fiscal y lista de antecedentes y planos. GENERADO, no es texto oficial.

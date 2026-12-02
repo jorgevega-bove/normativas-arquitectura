@@ -23,13 +23,15 @@ relaciones:
 ## Referenciado por
 
 ### Citado por
+- [[ddu-449]] — Circular DDU 449
 - [[oguc-2.2.5-bis-a]] — Los proyectos en sitios de condominios tipo B ya acogidos, o en lotes de un loteo recibido, que aumenten la intensidad de ocupación del suelo se consideran densificación y deben ceder o aportar.
 - [[oguc-2.2.5-bis-c]] — Tope de cesiones o aportes por densificación: 44% del terreno original o su avalúo fiscal, acumulativo por terreno; fija el criterio de mismo predio, ajuste por beneficios de constructibilidad y regla de conjunto armónico en varios predios.
 - [[oguc-2.2.5-bis-d]] — El aporte en dinero por densificación se paga al municipio antes de la recepción definitiva (proporcional si es parcial) y, en cambios de destino o ampliaciones de patente, antes de la autorización respectiva.
 - [[oguc-5.1.4]] — Antecedentes y trámite para obra menor (15 días), ampliación de vivienda social, regularización anterior a 1959, alteración, reparación, reconstrucción, cambio de destino, demolición e instalaciones de residuos; algunas con declaración jurada.
 
 ### Interpretado por
-- [[ddu-551]] — Artículos 129, 175 y 179 de la Ley General de Urbanismo y Construcciones. Artículos 2.2.5. Bis B, 2.2.5. Bis E y 5.2.6. de la Ordenanza General de Urbanismo y Construcciones.
+- [[ddu-447]] — Circular DDU 447
+- [[ddu-551]] — Circular DDU 551
 
 ### Mencionado en
 - [[oguc-titulo-2-cap-2]] — Normas de urbanización, estándares de obras fuera del terreno propio, cesiones y aportes al espacio público (incluido su cumplimiento alternativo y pago en dinero) (arts. 2.2.1 a 2.2.10).

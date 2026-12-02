@@ -90,6 +90,10 @@ El anteproyecto aprobado mantendrá su vigencia por el plazo indicado en el art�
 ## Referenciado por
 
 ### Citado por
+- [[ddu-112]] — Circular DDU 112
+- [[ddu-165]] — Circular DDU 165
+- [[ddu-469]] — Circular DDU 469
+- [[ddu-547]] — Circular DDU 547
 - [[oguc-1.4.11]] — Regula la aprobación de anteproyectos de loteo o edificación, que mantiene las condiciones urbanísticas por 180 días (1 año si loteo >5 ha, edificación >10.000 m2 o requiere otra repartición).
 - [[oguc-3.1.5]] — Legajo para permiso de loteo o división afecta y sus obras de urbanización: anteproyecto, plano, proyectos de urbanización, factibilidad sanitaria, memoria, mitigación vial (IMIV) y estudio de impacto urbano si corresponde.
 - [[oguc-5.1.5]] — Antecedentes para pedir a la DOM aprobar un anteproyecto de edificación: solicitud, CIP, planos, sombras, cuadro de superficies; en loteo con construcción simultánea suma los numerales 1, 2, 4 a 8 del 3.1.4. Revisor independiente voluntario.

@@ -31,7 +31,11 @@ Este régimen también será aplicable a la franja de 500 metros contigua al lí
 ## Referenciado por
 
 ### Citado por
+- [[ddu-252]] — Circular DDU 252
 - [[lguc-116-bis-e]] — Regula torres soporte de antenas de telecomunicaciones en áreas urbanas y rurales, con exigencias especiales en áreas de riesgo y protección y reglas de altura y distancia; remite a los arts. 116 bis F a I.
+
+### Interpretado por
+- [[ddu-254]] — Circular DDU 254
 
 ### Mencionado en
 - [[lguc-titulo-3-cap-2-parrafo-1]] — Permisos: artículos 116 a 120, incluidos los 116 bis A a I, 118 bis, ter y quáter, y 119 bis.

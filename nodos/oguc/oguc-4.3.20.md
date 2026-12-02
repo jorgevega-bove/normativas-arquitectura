@@ -23,8 +23,8 @@ relaciones:
 ## Referenciado por
 
 ### Interpretado por
-- [[ddu-esp-26-10]] — Aplicación artículos 4.3.1. y 4.3.20. de la OGUC Complementa DDU ESPECIFICA N°66 de 2007
-- [[ddu-esp-66-07]] — Aplicación art. 4.3.20. de la OGUC.
+- [[ddu-esp-26-10]] — Circular DDU-Específica N° 26/2010
+- [[ddu-esp-66-07]] — Circular DDU-Específica N° 66/2007
 
 ### Mencionado en
 - [[oguc-titulo-4-cap-3]] — Seguridad contra incendio: resistencia al fuego, clasificación de edificios, compartimentación, extintores, redes, detección y alarma (arts. 4.3.1 a 4.3.29).

@@ -23,6 +23,13 @@ relaciones:
 <!-- generado:inicio -->
 ## Referenciado por
 
+### Citado por
+- [[ddu-474]] — Circular DDU 474
+- [[ddu-esp-84-07]] — Circular DDU-Específica N° 84/2007
+
+### Interpretado por
+- [[ddu-esp-65-07]] — Circular DDU-Específica N° 65/2007
+
 ### Mencionado en
 - [[oguc-titulo-4-cap-2]] — Condiciones generales de seguridad: carga de ocupación, alturas mínimas, barandas, vías de evacuación, escaleras, pasillos, rampas, puertas de escape y señalización (arts. 4.2.1 a 4.2.29).
 - [[tema-cambio-destino-usos-suelo]] — Tipos de uso de suelo, clases y escalas de equipamiento, actividades en una vivienda, usos congelados, patentes y autorización de cambio de destino. GENERADO, no es texto oficial.

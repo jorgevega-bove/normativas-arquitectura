@@ -85,3 +85,11 @@ Cálculo de superficies edificadas./ Art. 5.1.11. OGUC.
 20. Mapoteca D.D.U.
 21. Oficina de Partes D.D.U.
 22. Oficina de Partes MINVU
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Mencionado en
+- [[tema-constructibilidad-ocupacion-densidad]] — Entrada para coeficientes de constructibilidad y ocupación de suelo, densidad (hab/ha, 2,8 y 1,4 hab/vivienda), cómo se calcula la superficie edificada (100%/50%, subterráneos) y predios en dos zonas. GENERADO.
+- [[tema-escaleras-rampas-evacuacion]] — Entrada para vías de evacuación (Cap. 4.2 OGUC): número y ancho de escaleras, huella y contrahuella, distancias máximas, pasillos, rampas, puertas de escape, barandas y reglas por destino. GENERADO.
+<!-- generado:fin -->

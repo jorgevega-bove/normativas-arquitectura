@@ -25,8 +25,11 @@ Se exceptuarán de esta obligación los predios existentes con una vivienda y qu
 <!-- generado:inicio -->
 ## Referenciado por
 
+### Citado por
+- [[ddu-esp-31-10]] — Circular DDU-Específica N° 31/2010
+
 ### Interpretado por
-- [[ddu-esp-43-09]] — Aplicación artículo 2.2.5., 6.2.2. y 6.2.5. de la OGUC en lo relativo a cesiones de terrenos para equipamiento en loteos con construcción simultánea y loteos DFL-2.
+- [[ddu-esp-43-09]] — Circular DDU-Específica N° 43/2009
 
 ### Mencionado en
 - [[oguc-titulo-6-cap-2]] — Normas de urbanización aplicables a las viviendas económicas (arts. 6.2.1 a 6.2.9).

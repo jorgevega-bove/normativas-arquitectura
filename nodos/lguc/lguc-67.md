@@ -27,11 +27,17 @@ Las modificaciones y rectificaciones de deslindes autorizadas por la Dirección 
 ## Referenciado por
 
 ### Citado por
+- [[ddu-368]] — Circular DDU 368
+- [[ddu-447]] — Circular DDU 447
 - [[ddu-esp-95-07]] — Circular DDU-Específica N° 95/2007
 - [[ley-21442-59]] — Todo condominio cumple los arts. 66, 67, 69, 70, 134–136 LGUC; acceso a bien nacional de uso público (circulaciones comunes hasta 400 m), paso de vehículos de emergencia y cierros opacos limitados a un tercio del deslinde y 50 m por tramo.
 
 ### Interpretado por
-- [[ddu-271]] — Modificación al artículo 67 de la Ley General de Urbanismo y Construcciones por la Ley N°20.703 (D.O. 05.11.2013) que incorporó las autorizaciones de modificación y rectificación de deslindes. Deja sin efecto circulares.
+- [[ddu-271]] — Circular DDU 271
+- [[ddu-300]] — Circular DDU 300
+- [[ddu-511]] — Circular DDU 511
+- [[ddu-513]] — Circular DDU 513
+- [[ddu-esp-04-15]] — Circular DDU-Específica N° 04/2015
 
 ### Es fundamento de
 - [[doc-plano-fusion]] — Plano firmado por propietario y arquitecto con la situación anterior y la propuesta de los lotes que se fusionan: roles, medidas perimetrales, ubicación y cuadro de superficies (art. 3.1.3 OGUC). GENERADO, no es texto oficial.

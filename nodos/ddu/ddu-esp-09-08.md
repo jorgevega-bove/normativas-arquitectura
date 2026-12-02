@@ -126,3 +126,10 @@ dto 294/84 moopp art/86
 **Descriptores**
 
 permiso municipal obras infraestructura estado
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Citado por
+- [[ddu-220]] — Circular DDU 220
+<!-- generado:fin -->

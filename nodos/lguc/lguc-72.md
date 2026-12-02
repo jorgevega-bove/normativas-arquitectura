@@ -32,8 +32,18 @@ El mismo procedimiento contemplado en este párrafo podrá aplicarse en el caso 
 ## Referenciado por
 
 ### Citado por
+- [[ddu-481]] — Circular DDU 481
+- [[ddu-492]] — Circular DDU 492
 - [[ddu-526]] — Circular DDU 526
+- [[ddu-550]] — Circular DDU 550
 - [[oguc-2.1.15]] — Sin PRC vigente se pueden aprobar Planes Seccionales (con vivienda de interés público si son residenciales) y Planes Seccionales de Zona de Remodelación; fija contenido de memoria, ordenanza y planos, exentos de imagen objetivo.
+
+### Interpretado por
+- [[ddu-315]] — Circular DDU 315
+- [[ddu-430]] — Circular DDU 430
+- [[ddu-489]] — Circular DDU 489
+- [[ddu-530]] — Circular DDU 530
+- [[ddu-541]] — Circular DDU 541
 
 ### Mencionado en
 - [[lguc-titulo-2-cap-6-parrafo-1]] — Zonas de remodelación: artículos 72 a 75.

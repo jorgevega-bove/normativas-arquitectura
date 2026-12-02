@@ -23,14 +23,20 @@ relaciones:
 ## Referenciado por
 
 ### Citado por
+- [[ddu-466]] — Circular DDU 466
+- [[ddu-469]] — Circular DDU 469
+- [[ddu-481]] — Circular DDU 481
+- [[ddu-492]] — Circular DDU 492
 - [[ddu-526]] — Circular DDU 526
+- [[ddu-550]] — Circular DDU 550
 - [[lguc-116-bis-d]] — Zonas afectadas por catástrofe: la OGUC puede fijar procedimientos simplificados de permiso y recepción; la SEREMI puede otorgarlos si la DOM no responde u obra a más de 30 km; vigencia de 2 años.
 - [[oguc-6.1.12]] — Define como proyectos Serviu del art. 50 LGUC los dirigidos a la marginalidad habitacional, y su procedimiento para modificar planes reguladores: solicitud a la Seremi, consulta al municipio (30 días), decreto supremo del Minvu y Diario Oficial.
 
 ### Interpretado por
-- [[ddu-296]] — Artículo 50 de la LGUC y 6.1.12. de la OGUC
-- [[ddu-305]] — Artículo 50 de la LGUC y 6.1.12. de la OGUC. Dictamen N°012297 del 16.02.16. Complementa Circular DDU 296.
-- [[ddu-473]] — Imparte instrucciones para la adaptación de los procedimientos acogidos al artículo 50 de la Ley General de Urbanismo y Construcciones, con el objeto de que puedan continuar su tramitación acogiéndose al procedimiento…
+- [[ddu-296]] — Circular DDU 296
+- [[ddu-305]] — Circular DDU 305
+- [[ddu-430]] — Circular DDU 430
+- [[ddu-473]] — Circular DDU 473
 
 ### Mencionado en
 - [[lguc-titulo-2-cap-2-parrafo-4]] — Planificación urbana comunal: artículos 41 a 51, incluidos 43 bis y 43 ter.

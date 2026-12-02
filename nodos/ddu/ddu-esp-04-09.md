@@ -98,3 +98,10 @@ DISTRIBUCIÓN.
 
 - Número de DDU-Específica "04", de circular "0180" y fecha "23 MAR 2009" manuscritos/timbrados en el original.
 - En la distribución, ítem 1, el original dice "Sra. Ministro"; se conserva.
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Mencionado en
+- [[tema-conjunto-armonico-fusion]] — Entrada para el conjunto armónico (condiciones de dimensión y localización, aumentos de constructibilidad y altura, proyectos en varios predios) y el +30% de constructibilidad por fusión (art. 63 LGUC). GENERADO.
+<!-- generado:fin -->

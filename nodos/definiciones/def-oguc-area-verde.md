@@ -25,6 +25,10 @@ relaciones:
 <!-- generado:inicio -->
 ## Referenciado por
 
+### Citado por
+- [[ddu-383]] — Circular DDU 383
+- [[ddu-512]] — Circular DDU 512
+
 ### Mencionado en
 - [[tema-cambio-destino-usos-suelo]] — Tipos de uso de suelo, clases y escalas de equipamiento, actividades en una vivienda, usos congelados, patentes y autorización de cambio de destino. GENERADO, no es texto oficial.
 <!-- generado:fin -->

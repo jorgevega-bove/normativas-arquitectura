@@ -64,6 +64,9 @@ Todas las publicaciones que señala este artículo deberán estar disponibles de
 ## Referenciado por
 
 ### Citado por
+- [[ddu-455]] — Circular DDU 455
+- [[ddu-517]] — Circular DDU 517
+- [[ddu-523]] — Circular DDU 523
 - [[def-oguc-imagen-objetivo]] — Propuesta de desarrollo urbano del territorio a planificar para cumplir los objetivos de planificación; su contenido y procedimiento están en el artículo 2.1.5 de la Ordenanza.
 - [[oguc-1.1.2]] — Glosario de unos 200 términos técnicos de la Ordenanza (antejardín, rasante, altura, coeficientes, superficie edificada, obras, zonas, estudios), con "urbanizar" y "urbanización voluntaria". Prevalecen sobre las definiciones de los IPT.
 - [[oguc-2.1.8]] — Documentos del Plan Regulador Intercomunal: Memoria Explicativa (objetivos, diagnóstico, estudios de movilidad, energía, sanitaria, riesgos y protección, participación, EAE), Ordenanza y Planos.
@@ -73,6 +76,9 @@ Todas las publicaciones que señala este artículo deberán estar disponibles de
 
 ### Interpretado por
 - [[ddu-155]] — Precisa la estructura de componentes del Plan Regional de Desarrollo Urbano (naturaleza indicativa, memoria, imagen objetivo, etc.) según el art. 2.1.5 OGUC; complementa la DDU 9.
+- [[ddu-481]] — Circular DDU 481
+- [[ddu-492]] — Circular DDU 492
+- [[ddu-493]] — Circular DDU 493
 
 ### Mencionado en
 - [[oguc-titulo-2-cap-1]] — Planificación urbana y sus instrumentos: planes intercomunales, comunales y seccionales, límite urbano, imagen objetivo, participación, clases de equipamiento, usos de suelo y normas urbanísticas (arts. 2.1.1 a 2.1.43).

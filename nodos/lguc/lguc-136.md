@@ -32,6 +32,9 @@ No podrá inscribirse en el Conservador de Bienes Raíces ninguna transferencia 
 ## Referenciado por
 
 ### Citado por
+- [[ddu-447]] — Circular DDU 447
+- [[ddu-502]] — Circular DDU 502
+- [[ddu-509]] — Circular DDU 509
 - [[ley-21442-48]] — Para acogerse a copropiedad el condominio cumple ley, LGUC, OGUC e IPT; el DOM emite el certificado, remite copia a la Secretaría Ejecutiva y archiva expediente. Regula acogimiento de proyectos aprobados y venta tras recepción.
 - [[ley-21442-59]] — Todo condominio cumple los arts. 66, 67, 69, 70, 134–136 LGUC; acceso a bien nacional de uso público (circulaciones comunes hasta 400 m), paso de vehículos de emergencia y cierros opacos limitados a un tercio del deslinde y 50 m por tramo.
 - [[lguc-140]] — El DOM puede autorizar, solo en zona urbana, subdividir y vender lotes de al menos 2 hectáreas frente a calles existentes sin urbanizar, si se ceden los espacios públicos y se rinde garantía; cada lote solo se enajena a una persona.
@@ -39,9 +42,13 @@ No podrá inscribirse en el Conservador de Bienes Raíces ninguna transferencia 
 - [[oguc-6.3.2]] — Las sanitarias y demás empresas de servicios no pueden exigir más que las normas mínimas de urbanización del título 6; el urbanizador mantiene las obligaciones de los arts. 134 a 136 LGUC.
 
 ### Interpretado por
-- [[ddu-464]] — Modifica Circular Ord. N° 0491, de 15 junio de 2007, DDU Específica N°42/2007, referida a la aplicación del inciso tercero del artículo 136 de la Ley General de Urbanismo y Construcciones.
-- [[ddu-esp-09-10]] — Aplicación de artículo 136 de la Ley General de Urbanismo y Construcciones, en relación a la prohibición que recae sobre el propietario, !oteador o urbanizador de terrenos no urbanizados, específicamente en relación a…
-- [[ddu-esp-42-07]] — Aplicación inciso tercero de artículo 136 LGUC
+- [[ddu-082]] — Circular DDU 82
+- [[ddu-464]] — Circular DDU 464
+- [[ddu-504]] — Circular DDU 504
+- [[ddu-536]] — Circular DDU 536
+- [[ddu-547]] — Circular DDU 547
+- [[ddu-esp-09-10]] — Circular DDU-Específica N° 09/2010
+- [[ddu-esp-42-07]] — Circular DDU-Específica N° 42/2007
 
 ### Es fundamento de
 - [[doc-garantia-urbanizacion]] — Documento de garantía por el monto total de las obras de urbanización pendientes (boleta bancaria, póliza de seguro o valores hipotecarios reajustables) que permite a la DOM autorizar ventas de lotes antes de la recepción; también la garantía por el total de las obras que exige la urbanización voluntaria en el espacio público (art. 2.2.4 Bis), que no da certificado de urbanización garantizada. GENERADO, no es texto oficial.

@@ -89,3 +89,10 @@ Art. 70 LGUC y Art. 2.2.5. OGUC, sobre normas urbanísticas aplicables a predio 
 
 - (No oficial) En la distribución (ítem 22) el original dice "Lo Bamechea"; se conserva. En el encabezado "SEGÚN DISTRIBUCION" sin tilde y en el ítem 1 "Sra. Ministro"; se conservan.
 - Número de DDU-Específica "17" manuscrito y de circular "0424" y fecha timbrados en el original.
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Mencionado en
+- [[tema-subdivision-loteo-urbanizacion]] — Entrada para dividir predios y urbanizar: subdivisión, loteo con urbanización, divisiones afectas, copropiedad en predio afecto, urbanizaciones voluntarias (D.S. 5/2025), cesiones obligatorias y voluntarias del art. 70 LGUC, urbanizador, garantías, recepción de urbanización y subdivisión rural. GENERADO.
+<!-- generado:fin -->

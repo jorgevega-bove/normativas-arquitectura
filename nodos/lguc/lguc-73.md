@@ -27,6 +27,17 @@ En los actos señalados se fijará el plazo dentro del cual los propietarios deb
 <!-- generado:inicio -->
 ## Referenciado por
 
+### Citado por
+- [[ddu-489]] — Circular DDU 489
+- [[ddu-492]] — Circular DDU 492
+- [[ddu-550]] — Circular DDU 550
+
+### Interpretado por
+- [[ddu-315]] — Circular DDU 315
+- [[ddu-530]] — Circular DDU 530
+- [[ddu-538]] — Circular DDU 538
+- [[ddu-541]] — Circular DDU 541
+
 ### Mencionado en
 - [[lguc-titulo-2-cap-6-parrafo-1]] — Zonas de remodelación: artículos 72 a 75.
 <!-- generado:fin -->

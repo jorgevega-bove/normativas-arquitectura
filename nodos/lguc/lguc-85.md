@@ -24,6 +24,7 @@ relaciones:
 ## Referenciado por
 
 ### Citado por
+- [[ddu-466]] — Circular DDU 466
 - [[lguc-125]] — El DOM no da curso a permisos de edificación de los arts. 121, 122 y 123 en terrenos que la municipalidad haya resuelto expropiar según el art. 85.
 
 ### Mencionado en

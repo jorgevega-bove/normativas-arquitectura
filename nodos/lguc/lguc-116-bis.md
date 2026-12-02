@@ -40,11 +40,21 @@ Los derechos municipales a que se refiere el artículo 130 se reducirán en el 3
 ## Referenciado por
 
 ### Citado por
+- [[ddu-318]] — Circular DDU 318
+- [[ddu-447]] — Circular DDU 447
+- [[ddu-480]] — Circular DDU 480
+- [[ddu-513]] — Circular DDU 513
+- [[ddu-521]] — Circular DDU 521
+- [[ddu-543]] — Circular DDU 543
 - [[lguc-118]] — La DOM tiene 25 días hábiles para pronunciarse sobre permisos de construcción (15 con revisor independiente; 50 o 30 si carga de ocupación sobre 1.000; 15 obras menores); vencido, rige silencio negativo.
 - [[lguc-142]] — La DOM fiscaliza las obras de edificación y urbanización y el destino de los edificios, con libre acceso de funcionarios y revisores independientes; Bomberos inspeccionan seguridad contra incendio en obra y tras la recepción e informan al DOM.
 
 ### Interpretado por
-- [[ddu-514]] — Distribuye Formulario con formato tipo del Informe del revisor independiente para proyectos de obras de edificación, según lo dispuesto en la Ley N® 21.718 que modifica el artículo 116 bis de la Ley General de…
+- [[ddu-273]] — Circular DDU 273
+- [[ddu-287]] — Circular DDU 287
+- [[ddu-511]] — Circular DDU 511
+- [[ddu-514]] — Circular DDU 514
+- [[ddu-545]] — Circular DDU 545
 
 ### Es fundamento de
 - [[actor-arquitecto-proyectista]] — Arquitecto autor del proyecto: firma la solicitud y los planos, responde por superficies y niveles declarados, y en una sola vivienda puede informar bajo declaración jurada o actuar como revisor. GENERADO, no es texto oficial.

@@ -100,3 +100,10 @@ Art. 2.1.25. OGUC uso de suelo .
 ## Notas
 
 - Erratas del original conservadas: "Ordenanza Genral" (num. 3); "D.O. del 15/03/2003" junto a "Publicado en Diario Oficial de 15 de marzo de 2006" (nums. 1 y 2).
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Mencionado en
+- [[tema-cambio-destino-usos-suelo]] — Tipos de uso de suelo, clases y escalas de equipamiento, actividades en una vivienda, usos congelados, patentes y autorización de cambio de destino. GENERADO, no es texto oficial.
+<!-- generado:fin -->

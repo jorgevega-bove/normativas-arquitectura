@@ -25,8 +25,12 @@ La presentación de la declaración jurada solo podrá realizarse mediante el fo
 ## Referenciado por
 
 ### Citado por
+- [[ddu-534]] — Circular DDU 534
 - [[oguc-1.6.2]] — Define la declaración jurada suscrita por propietario, arquitecto y profesionales (tipos: inicio y término de obras, obras auxiliares), los documentos que la acompañan y su aplicación fuera del límite urbano (art. 55 LGUC).
 - [[oguc-7.2.1]] — En zonas de catástrofe, permisos y recepciones simplificados para reconstruir, reponer o regularizar; solicitud dentro de 2 años del decreto (prórroga igual), DOM resuelve en 30 días; reposición con aumento máximo de 20%.
+
+### Interpretado por
+- [[ddu-542]] — Circular DDU 542
 
 ### Es fundamento de
 - [[form-1.1.2.3.1]] — Formulario con que propietario y arquitecto declaran terminada una obra menor de ampliación habilitada con la DJ de inicio 1.1.2.1.1; su archivo no paga derechos y equivale a la recepción definitiva. Es de término aunque el sitio MINVU lo rotule como modificación. GENERADO, no es texto oficial.

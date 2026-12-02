@@ -64,7 +64,12 @@ Las multas se aplicarán a quienes resulten responsables de la infracción, de a
 ## Referenciado por
 
 ### Citado por
+- [[ddu-504]] — Circular DDU 504
+- [[ddu-542]] — Circular DDU 542
 - [[oguc-5.1.26]] — El informe favorable del revisor de cálculo debe entregarse con la solicitud de permiso, o hasta su otorgamiento si ya se acreditó la contratación; su falta se sanciona con paralización de la obra.
+
+### Interpretado por
+- [[ddu-474]] — Circular DDU 474
 
 ### Es fundamento de
 - [[tramite-declaracion-jurada-inicio-obras]] — Procedimiento obligatorio, en vez del permiso, para las obras que la OGUC enumera (alteraciones, reparaciones, reconstrucciones y demoliciones fuera de áreas patrimoniales, ampliaciones de vivienda social, ciertas obras nuevas y obras menores, piscinas a ≤1,5 m del deslinde, edificaciones complementarias al área verde, edificación, ampliación, reconstrucción y reposición de viviendas en zonas de catástrofe): formulario, antecedentes, 0,75 % de derechos, archivo sin revisión previa y vigencia de 3 años. GENERADO, no es texto oficial.

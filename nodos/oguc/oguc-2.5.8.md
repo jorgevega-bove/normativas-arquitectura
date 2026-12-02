@@ -23,6 +23,15 @@ relaciones:
 <!-- generado:inicio -->
 ## Referenciado por
 
+### Citado por
+- [[ddu-506]] — Circular DDU 506
+- [[ddu-546]] — Circular DDU 546
+
+### Interpretado por
+- [[ddu-205]] — Circular DDU 205
+- [[ddu-479]] — Circular DDU 479
+- [[ddu-esp-97-07]] — Circular DDU-Específica N° 97/2007
+
 ### Mencionado en
 - [[oguc-titulo-2-cap-5]] — Cierros, propiedades abandonadas, líneas de edificación, ochavos y antejardines (arts. 2.5.1 a 2.5.8).
 - [[tema-antejardin]] — Entrada para lo que se puede construir en el antejardín (caseta, pérgola, estacionamientos de visita), subterráneos y adosamientos bajo o en él, ochavos y cuerpos salientes (balcones, volados). GENERADO.

@@ -33,8 +33,13 @@ Para la ejecución de las obras incluidas en los planes comunales de inversiones
 ## Referenciado por
 
 ### Citado por
+- [[ddu-449]] — Circular DDU 449
 - [[ley-20958-1]] — Modifica la LGUC: planos de detalle (art. 28 ter) y Título V (arts. 168-186) con mitigaciones viales (informe IMIV, plazo de 60 días), aportes al espacio público en dinero u obras, planes de inversión y aportes reembolsables.
 - [[oguc-2.8.1]] — Cada municipio debe elaborar un plan comunal de inversiones en infraestructura de movilidad y espacio público (cartera priorizada y plano), aprobado por el Concejo, publicado en el Diario Oficial y actualizado al menos cada 10 años.
+
+### Interpretado por
+- [[ddu-447]] — Circular DDU 447
+- [[ddu-448]] — Circular DDU 448
 
 ### Mencionado en
 - [[lguc-titulo-5-cap-3]] — Aportes al espacio público: artículos 175 a 182.

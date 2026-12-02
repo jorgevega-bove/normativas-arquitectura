@@ -25,6 +25,13 @@ relaciones:
 <!-- generado:inicio -->
 ## Referenciado por
 
+### Citado por
+- [[ddu-423]] — Circular DDU 423
+- [[ddu-512]] — Circular DDU 512
+
+### Interpretado por
+- [[ddu-419]] — Circular DDU 419
+
 ### Mencionado en
 - [[tema-cierros-obras-exteriores]] — Cierros, piscinas, pérgolas, quinchos, elementos en azotea, cuerpos salientes, ochavos, antenas y publicidad: si requieren permiso y qué normas cumplen. GENERADO, no es texto oficial.
 - [[tema-obras-menores-sin-permiso]] — Obras sin permiso (art. 5.1.2), permiso de obra menor (hasta 100 m² acumulados), ampliación de vivienda social y casos de declaración jurada de inicio. GENERADO, no es texto oficial.

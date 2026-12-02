@@ -25,6 +25,9 @@ relaciones:
 <!-- generado:inicio -->
 ## Referenciado por
 
+### Interpretado por
+- [[ddu-361]] — Circular DDU 361
+
 ### Mencionado en
 - [[tema-carga-ocupacion]] — Entrada para la carga de ocupación: tabla de m² por persona (art. 4.2.4 OGUC) y umbrales que gatillan exigencias de evacuación, incendio, plazos de la DOM, escalas de equipamiento y Bomberos. GENERADO.
 - [[tema-constructibilidad-ocupacion-densidad]] — Entrada para coeficientes de constructibilidad y ocupación de suelo, densidad (hab/ha, 2,8 y 1,4 hab/vivienda), cómo se calcula la superficie edificada (100%/50%, subterráneos) y predios en dos zonas. GENERADO.

@@ -28,6 +28,9 @@ En el piso de salida del edificio, la puerta de salida de la escalera de evacuac
 <!-- generado:inicio -->
 ## Referenciado por
 
+### Citado por
+- [[ddu-351]] — Circular DDU 351
+
 ### Mencionado en
 - [[oguc-titulo-4-cap-2]] — Condiciones generales de seguridad: carga de ocupación, alturas mínimas, barandas, vías de evacuación, escaleras, pasillos, rampas, puertas de escape y señalización (arts. 4.2.1 a 4.2.29).
 <!-- generado:fin -->

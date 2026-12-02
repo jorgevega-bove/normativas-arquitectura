@@ -35,6 +35,10 @@ En el trámite de toma de razón, la Contraloría General de la República se pr
 - [[lguc-47]] — Deben tener y mantener actualizado el plan comunal las comunas sujetas a planificación intercomunal, los centros poblados de 7.000 hab. o más, los afectados por destrucción y los que la SEREMI disponga por resolución.
 - [[lguc-53]] — Trámite del límite urbano sin plan regulador: imagen objetivo, informe de Seremi Agricultura (15 días), exposición, aprobación del concejo (30 días) y promulgación; rige también para planes de comunas de hasta 20.000 habitantes.
 
+### Interpretado por
+- [[ddu-530]] — Circular DDU 530
+- [[ddu-538]] — Circular DDU 538
+
 ### Mencionado en
 - [[lguc-titulo-2-cap-2-parrafo-4]] — Planificación urbana comunal: artículos 41 a 51, incluidos 43 bis y 43 ter.
 <!-- generado:fin -->

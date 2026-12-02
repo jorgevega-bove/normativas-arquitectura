@@ -41,6 +41,9 @@ En caso de incumplimiento de las obligaciones derivadas del presente artículo s
 ### Citado por
 - [[oguc-5.2.9]] — Después de la recepción definitiva la DOM puede fiscalizar en cualquier momento seguridad, conservación, accesibilidad universal y la mantención y certificación de ascensores y escaleras mecánicas.
 
+### Interpretado por
+- [[ddu-344]] — Circular DDU 344
+
 ### Mencionado en
 - [[lguc-titulo-3-cap-2-parrafo-8]] — Seguridad, conservación y reparación de edificios: artículos 158 a 161 bis (incluidos 159 bis y 161 bis).
 - [[tema-instalaciones-servicios-higienicos]] — Entrada para instalaciones domiciliarias y su acreditación en la recepción (5.9.x OGUC), aguas grises, ascensores, telecomunicaciones y dotación de servicios higiénicos por destino. GENERADO.

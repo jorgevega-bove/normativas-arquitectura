@@ -34,10 +34,13 @@ En el evento de que, en cualquiera de dichos lotes, se efectuare posteriormente 
 ## Referenciado por
 
 ### Citado por
+- [[ddu-536]] — Circular DDU 536
+- [[ddu-547]] — Circular DDU 547
 - [[ley-20958-1]] — Modifica la LGUC: planos de detalle (art. 28 ter) y Título V (arts. 168-186) con mitigaciones viales (informe IMIV, plazo de 60 días), aportes al espacio público en dinero u obras, planes de inversión y aportes reembolsables.
 
 ### Interpretado por
-- [[ddu-377]] — Aplicación del artículo 140° de la Ley General de Urbanismo y Construcciones (LGUC).
+- [[ddu-082]] — Circular DDU 82
+- [[ddu-377]] — Circular DDU 377
 
 ### Es fundamento de
 - [[doc-garantia-urbanizacion]] — Documento de garantía por el monto total de las obras de urbanización pendientes (boleta bancaria, póliza de seguro o valores hipotecarios reajustables) que permite a la DOM autorizar ventas de lotes antes de la recepción; también la garantía por el total de las obras que exige la urbanización voluntaria en el espacio público (art. 2.2.4 Bis), que no da certificado de urbanización garantizada. GENERADO, no es texto oficial.

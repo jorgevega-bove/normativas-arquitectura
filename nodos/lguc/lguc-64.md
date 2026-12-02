@@ -23,6 +23,9 @@ relaciones:
 <!-- generado:inicio -->
 ## Referenciado por
 
+### Citado por
+- [[ddu-332]] — Circular DDU 332
+
 ### Mencionado en
 - [[lguc-titulo-2-cap-4]] — Uso del suelo urbano: artículos 57 a 64 (incluidos 59 bis y 60 bis).
 <!-- generado:fin -->

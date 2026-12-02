@@ -25,6 +25,9 @@ relaciones:
 <!-- generado:inicio -->
 ## Referenciado por
 
+### Citado por
+- [[ddu-460]] — Circular DDU 460
+
 ### Es fundamento de
 - [[form-1-1.1]] — Formulario con que propietario y arquitecto piden a la DOM el permiso de obra menor para ampliar hasta 100 m² (art. 5.1.4 N° 1 letra A); trae superficies, normas urbanísticas, cesión o aporte, lista de antecedentes y cálculo de derechos (1,5 %). GENERADO, no es texto oficial.
 - [[form-1.1.2.1.1]] — Formulario obligatorio para habilitar por declaración jurada (sin permiso) las obras menores del párrafo final de la letra B del numeral 1 del art. 5.1.4 OGUC: obras del subsidio rural DS 10/2015 y ampliaciones de equipamiento (no salud ni educación) de hasta 100 personas con revisor independiente. No sirve para ampliar una vivienda común. GENERADO, no es texto oficial.

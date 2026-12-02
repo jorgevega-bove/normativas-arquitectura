@@ -84,10 +84,16 @@ Con todo, si la Municipalidad respectiva no da inicio al procedimiento señalado
 ## Referenciado por
 
 ### Citado por
+- [[ddu-510]] — Circular DDU 510
 - [[ddu-518]] — Circular DDU 518
+- [[ddu-530]] — Circular DDU 530
 - [[def-oguc-actualizacion-de-un-instrumento-de-planificacion-territorial]] — Modificación, integral o no, de un IPT que resulta directamente de aplicar el artículo 28 sexies de la LGUC, según el procedimiento del artículo 2.1.4 bis de la OGUC.
 - [[oguc-1.1.2]] — Glosario de unos 200 términos técnicos de la Ordenanza (antejardín, rasante, altura, coeficientes, superficie edificada, obras, zonas, estudios), con "urbanizar" y "urbanización voluntaria". Prevalecen sobre las definiciones de los IPT.
 - [[oguc-anexo-ds-57-2023]] — Transitorio D.S. 57/2023: las nuevas exigencias no rigen para planes iniciados antes de su publicación; regula el envío mensual de información de las DOM, y la actualización a 10 años de planes (2 años; 5 si es modificación integral).
+
+### Interpretado por
+- [[ddu-481]] — Circular DDU 481
+- [[ddu-550]] — Circular DDU 550
 
 ### Mencionado en
 - [[oguc-titulo-2-cap-1]] — Planificación urbana y sus instrumentos: planes intercomunales, comunales y seccionales, límite urbano, imagen objetivo, participación, clases de equipamiento, usos de suelo y normas urbanísticas (arts. 2.1.1 a 2.1.43).

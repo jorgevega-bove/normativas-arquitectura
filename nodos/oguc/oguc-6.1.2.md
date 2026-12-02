@@ -47,6 +47,7 @@ relaciones:
 - [[def-oguc-vivienda-social]] — Vivienda económica de carácter definitivo con valor de tasación hasta 400 UF (hasta un 30% más en condominios de viviendas sociales), con características técnicas del título.
 
 ### Citado por
+- [[ddu-374]] — Circular DDU 374
 - [[oguc-2.1.19]] — Predios rústicos: subdivisión libre en lotes de 0,5 ha o más (DL 3.516, con certificado SAG); lotes menores y construcciones del art. 55 LGUC requieren informe Seremi Minvu y autorización Agricultura; vivienda hasta 1.000 UF (presupuesto +30%).
 - [[oguc-6.4.1]] — Las condiciones arquitectónicas de la vivienda económica quedan a iniciativa del arquitecto, respetando habitabilidad (4.1.1 a 4.1.3). Fija programa mínimo de recintos y permite 16 m2 exteriores adicionales en regiones del sur y austral.
 

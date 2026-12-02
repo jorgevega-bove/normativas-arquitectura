@@ -26,6 +26,7 @@ relaciones:
 ## Referenciado por
 
 ### Interpretado por
+- [[ddu-esp-12-10]] — Circular DDU-Específica N° 12/2010
 - [[ddu-esp-13-09]] — Circular DDU-Específica N° 13/2009
 
 ### Ilustrado por

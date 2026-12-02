@@ -30,6 +30,10 @@ La restricción indicada en el inciso primero de este artículo no afectará el 
 <!-- generado:inicio -->
 ## Referenciado por
 
+### Interpretado por
+- [[ddu-287]] — Circular DDU 287
+- [[ddu-536]] — Circular DDU 536
+
 ### Es fundamento de
 - [[doc-plano-loteo]] — Plano del loteo o de la división afecta a escala no menor de 1:1.000 con curvas de nivel, lotes, trazados y perfiles de vías nuevas, accesibilidad, cesiones, riesgos y cuadro de superficies con porcentajes de cesiones obligatorias y voluntarias (art. 3.1.4 N° 5 OGUC); al recibir las obras se entrega el plano definitivo. GENERADO, no es texto oficial.
 - [[doc-plano-subdivision]] — Plano firmado por propietario y arquitecto que muestra el predio original y los lotes resultantes de una subdivisión, con escala, curvas de nivel, dimensiones, cuadro de superficies y restricciones (art. 3.1.2 OGUC). GENERADO, no es texto oficial.

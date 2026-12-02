@@ -90,3 +90,10 @@ Jefe División de Desarrollo Urbano
 
 - (No oficial) Número de DDU-Específica "62", de circular "0990" y fecha "22 DIC. 2009" manuscritos/timbrados en el original.
 - Sin tilde en el original: "AREA RURAL", "CONSTRUCCION" (encabezado en mayúsculas); se conserva.
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Mencionado en
+- [[tema-subdivision-loteo-urbanizacion]] — Entrada para dividir predios y urbanizar: subdivisión, loteo con urbanización, divisiones afectas, copropiedad en predio afecto, urbanizaciones voluntarias (D.S. 5/2025), cesiones obligatorias y voluntarias del art. 70 LGUC, urbanizador, garantías, recepción de urbanización y subdivisión rural. GENERADO.
+<!-- generado:fin -->

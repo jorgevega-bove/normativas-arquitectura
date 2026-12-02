@@ -23,6 +23,7 @@ relaciones:
 ## Referenciado por
 
 ### Citado por
+- [[ddu-esp-07-08]] — Circular DDU-Específica N° 07/2008
 - [[oguc-6.1.7]] — Al calcular los porcentajes de los arts. 6.1.5 y 6.1.6 no se cuentan las superficies en subterráneos destinadas a estacionamientos, bodegas o recintos de instalaciones, con sus circulaciones.
 
 ### Es fundamento de

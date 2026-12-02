@@ -98,13 +98,31 @@ En todos los casos previstos en este artículo, la ejecución de las obras que n
 ## Referenciado por
 
 ### Citado por
+- [[ddu-147]] — Circular DDU 147
+- [[ddu-182]] — Circular DDU 182
+- [[ddu-306]] — Circular DDU 306
+- [[ddu-431]] — Circular DDU 431
+- [[ddu-455]] — Circular DDU 455
+- [[ddu-506]] — Circular DDU 506
+- [[ddu-esp-07-07]] — Circular DDU-Específica N° 07/2007
+- [[ddu-esp-76-07]] — Circular DDU-Específica N° 76/2007
 - [[oguc-1.3.2]] — Infracciones sancionables con multa, entre otras: obra sin permiso o disconforme con él, adulterar planos, faltar profesionales, revisor, ITO o Libro de Obras, cambiar destino sin autorización, negar acceso. Las aplica el Juzgado de Policía Local.
 - [[oguc-5.1.19]] — No puede iniciarse obra alguna sin el permiso o autorización de la DOM, salvo las exentas del art. 5.1.2 o que la ley no sujeta a permiso.
 
 ### Interpretado por
-- [[ddu-327]] — Obligación de obtener permiso de edificación para estación de servicio automotor emplazada en faja fiscal del MOP, en área urbana; artículo 116 de la LGUC, artículos 5.1.1. y 5.1.2. de la OGUC
-- [[ddu-546]] — Aplicación del artículo 5.1.2. numeral 2 de la Ordenanza General de Urbanismo y Construcciones; pérgolas. Complementa Circular Ord. Nº 265, de fecha 24 de abril de 2026, DDU 542.
-- [[ddu-esp-82-07]] — Responde consulta sobre aplicación de artículo 5.1.2. N°2 OGUC
+- [[ddu-255]] — Circular DDU 255
+- [[ddu-327]] — Circular DDU 327
+- [[ddu-338]] — Circular DDU 338
+- [[ddu-342]] — Circular DDU 342
+- [[ddu-388]] — Circular DDU 388
+- [[ddu-419]] — Circular DDU 419
+- [[ddu-474]] — Circular DDU 474
+- [[ddu-542]] — Circular DDU 542
+- [[ddu-546]] — Circular DDU 546
+- [[ddu-esp-50-07]] — Circular DDU-Específica N° 50/2007
+- [[ddu-esp-59-07]] — Circular DDU-Específica N° 59/2007
+- [[ddu-esp-82-07]] — Circular DDU-Específica N° 82/2007
+- [[ddu-esp-97-07]] — Circular DDU-Específica N° 97/2007
 
 ### Es fundamento de
 - [[doc-certificados-instalaciones]] — Certificados y declaraciones de las instalaciones interiores ejecutadas, emitidos por la empresa sanitaria o autoridad, la SEC o los instaladores; se exigen para la recepción definitiva, la DJ de término y el expediente de obras sin permiso del art. 5.1.2. GENERADO, no es texto oficial.

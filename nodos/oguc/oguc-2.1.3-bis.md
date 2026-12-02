@@ -34,6 +34,9 @@ En cumplimiento de lo dispuesto en este artículo, los señalados instrumentos d
 ### Citado por
 - [[oguc-anexo-ds-29-2026]] — Transitorio D.S. 29/2026: la exigencia de normas para vivienda de interés público se aplica a planes en trámite sin proceso de aprobación iniciado; otras nuevas exigencias no rigen para procedimientos con acto de inicio previo.
 
+### Interpretado por
+- [[ddu-540]] — Circular DDU 540
+
 ### Mencionado en
 - [[oguc-titulo-2-cap-1]] — Planificación urbana y sus instrumentos: planes intercomunales, comunales y seccionales, límite urbano, imagen objetivo, participación, clases de equipamiento, usos de suelo y normas urbanísticas (arts. 2.1.1 a 2.1.43).
 <!-- generado:fin -->

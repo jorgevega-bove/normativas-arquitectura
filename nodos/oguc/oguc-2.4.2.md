@@ -70,18 +70,23 @@ Los estacionamientos requeridos podrán disponerse como estacionamientos dobles,
 ## Referenciado por
 
 ### Citado por
+- [[ddu-459]] — Circular DDU 459
 - [[oguc-2.6.17]] — Condominios tipo B deben dejar terreno común para vialidad, áreas verdes y equipamiento como un loteo; en tipos A y B se exige ruta accesible de 1,20 x 2,10 m y los pavimentos se reciben como obras complementarias.
 - [[oguc-4.8.3]] — Estacionamientos de instalaciones deportivas según el IPT; los de discapacidad son el 50% de los espacios para espectadores en silla de ruedas, mínimo 2, conectados por ruta accesible.
 - [[oguc-6.2.9]] — Condominios de densificación predial (ley 21.442): hasta 3 viviendas nuevas más la existente, o 4 en predio vacío (hasta 12 con programa Minvu), en predios de 100 m2 o más, con normas propias de altura, adosamiento, distanciamientos y patio.
 
 ### Interpretado por
-- [[ddu-356]] — Aplicación del artículo 2.4.2. de la Ordenanza General de Urbanismo y Construcciones. Deja sin efecto Circular Ord. N°0528 del 30.06.2008, DDU-ESPECÍFICA N°19/2008.
-- [[ddu-381]] — Inciso segundo de artículo 2.4.2., de la OGUC no aplica en caso de proyectos acogidos a Ley N°19.537. Aplica Circular DDU 178.
-- [[ddu-esp-01-10]] — Artículo 2.4.2. de OGUC, sobre dimensiones de los estacionamientos.
-- [[ddu-esp-15-10]] — Aplicación inciso quinto de artículo 2.4.2. de la OGUC, que permite a equipamientos compartir exigencia de estacionamientos
-- [[ddu-esp-24-10]] — Aplicación de los artículos 2.1.33. y 2.4.2. de la OGUC, en los casos de clasificar la actividad destinada a estacionamientos.
-- [[ddu-esp-36-07]] — Aplicación artículo 2.4.2. de la OGUC
-- [[ddu-esp-47-09]] — Aplicación de los artículos 2.4.1., 2.4.2. y 6.1.8. de la OGUC, en relación con las exigencia de cumplir con la dotación de estacionamientos establecida en el instrumento de planificación territorial y condiciones a…
+- [[ddu-178]] — Circular DDU 178
+- [[ddu-197]] — Circular DDU 197
+- [[ddu-220]] — Circular DDU 220
+- [[ddu-297]] — Circular DDU 297
+- [[ddu-356]] — Circular DDU 356
+- [[ddu-381]] — Circular DDU 381
+- [[ddu-esp-01-10]] — Circular DDU-Específica N° 01/2010
+- [[ddu-esp-15-10]] — Circular DDU-Específica N° 15/2010
+- [[ddu-esp-24-10]] — Circular DDU-Específica N° 24/2010
+- [[ddu-esp-36-07]] — Circular DDU-Específica N° 36/2007
+- [[ddu-esp-47-09]] — Circular DDU-Específica N° 47/2009
 
 ### Mencionado en
 - [[oguc-titulo-2-cap-4]] — Estacionamientos, accesos y salidas vehiculares (arts. 2.4.1 a 2.4.6), incluidos los de bicicletas.

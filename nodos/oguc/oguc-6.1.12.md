@@ -41,6 +41,14 @@ Las modificaciones propuestas según lo dispuesto en este artículo, estarán ex
 <!-- generado:inicio -->
 ## Referenciado por
 
+### Citado por
+- [[ddu-481]] — Circular DDU 481
+
+### Interpretado por
+- [[ddu-296]] — Circular DDU 296
+- [[ddu-305]] — Circular DDU 305
+- [[ddu-473]] — Circular DDU 473
+
 ### Mencionado en
 - [[oguc-titulo-6-cap-1]] — Disposiciones generales y definiciones del reglamento de viviendas económicas (arts. 6.1.1 a 6.1.12).
 - [[tema-vivienda-economica-dfl2]] — Entrada para viviendas económicas hasta 140 m² (DFL 2 y Título 6 OGUC): beneficios, conjuntos del art. 6.1.8, loteos DFL 2, vivienda social y progresiva, densificación e integradas. GENERADO.

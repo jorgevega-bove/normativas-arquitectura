@@ -24,7 +24,13 @@ relaciones:
 ## Referenciado por
 
 ### Citado por
+- [[ddu-492]] — Circular DDU 492
 - [[ddu-526]] — Circular DDU 526
+- [[ddu-550]] — Circular DDU 550
+
+### Interpretado por
+- [[ddu-405]] — Circular DDU 405
+- [[ddu-481]] — Circular DDU 481
 
 ### Mencionado en
 - [[lguc-titulo-2-cap-2-parrafo-3]] — Planificación urbana intercomunal: artículos 34 a 40 (incluido el 37 bis).

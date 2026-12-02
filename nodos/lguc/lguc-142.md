@@ -38,10 +38,15 @@ Asimismo, después de recepcionadas las obras, las Direcciones de Obras Municipa
 ## Referenciado por
 
 ### Citado por
+- [[ddu-407]] — Circular DDU 407
+- [[ddu-508]] — Circular DDU 508
+- [[ddu-513]] — Circular DDU 513
+- [[ddu-521]] — Circular DDU 521
 - [[ley-21442-articulo-segundo]] — Modifica la LGUC: añade al plan de emergencia y a la seguridad en los arts. 18, 105, 142 y 144, reemplazando "plan de evacuación" por "plan de emergencia" y "señalética" por "señalización".
 
 ### Interpretado por
-- [[ddu-235]] — Artículos 142 y 144 de la LGUC, modificados por Ley N°20.389 (D.O. del 24.10.2009)
+- [[ddu-235]] — Circular DDU 235
+- [[ddu-278]] — Circular DDU 278
 
 ### Es fundamento de
 - [[actor-dom]] — Unidad municipal que emite certificados de informaciones previas, aprueba anteproyectos, otorga permisos, recibe obras, archiva declaraciones juradas y fiscaliza. GENERADO, no es texto oficial.

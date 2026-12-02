@@ -30,7 +30,13 @@ Los Planos Reguladores Comunales podrán establecer porcentajes distintos para t
 ## Referenciado por
 
 ### Citado por
+- [[ddu-521]] — Circular DDU 521
 - [[oguc-6.2.9]] — Condominios de densificación predial (ley 21.442): hasta 3 viviendas nuevas más la existente, o 4 en predio vacío (hasta 12 con programa Minvu), en predios de 100 m2 o más, con normas propias de altura, adosamiento, distanciamientos y patio.
+
+### Interpretado por
+- [[ddu-217]] — Circular DDU 217
+- [[ddu-338]] — Circular DDU 338
+- [[ddu-esp-84-07]] — Circular DDU-Específica N° 84/2007
 
 ### Mencionado en
 - [[oguc-titulo-2-cap-1]] — Planificación urbana y sus instrumentos: planes intercomunales, comunales y seccionales, límite urbano, imagen objetivo, participación, clases de equipamiento, usos de suelo y normas urbanísticas (arts. 2.1.1 a 2.1.43).

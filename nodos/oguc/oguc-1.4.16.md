@@ -29,6 +29,8 @@ En caso de edificios de uso público y de aquellos que esta Ordenanza determina,
 
 ### Citado por
 - [[ddu-531]] — Circular DDU 531
+- [[ddu-esp-06-07]] — Circular DDU-Específica N° 06/2007
+- [[ddu-esp-22-07]] — Circular DDU-Específica N° 22/2007
 
 ### Es fundamento de
 - [[doc-informe-revisor-independiente]] — Informe en formato tipo MINVU (grupo 15) en que el revisor independiente certifica que el proyecto u obra cumple la normativa; reduce plazos y derechos. Obligatorio en edificios de uso público. GENERADO, no es texto oficial.

@@ -25,7 +25,19 @@ relaciones:
 
 ### Citado por
 - [[ddu-266]] — Circular DDU 266
+- [[ddu-457]] — Circular DDU 457
+- [[ddu-520]] — Circular DDU 520
 - [[ddu-532]] — Circular DDU 532
+
+### Interpretado por
+- [[ddu-165]] — Circular DDU 165
+- [[ddu-446]] — Circular DDU 446
+- [[ddu-451]] — Circular DDU 451
+- [[ddu-458]] — Circular DDU 458
+- [[ddu-494]] — Circular DDU 494
+- [[ddu-543]] — Circular DDU 543
+- [[ddu-545]] — Circular DDU 545
+- [[ddu-548]] — Circular DDU 548
 
 ### Es fundamento de
 - [[form-1-1.1]] — Formulario con que propietario y arquitecto piden a la DOM el permiso de obra menor para ampliar hasta 100 m² (art. 5.1.4 N° 1 letra A); trae superficies, normas urbanísticas, cesión o aporte, lista de antecedentes y cálculo de derechos (1,5 %). GENERADO, no es texto oficial.

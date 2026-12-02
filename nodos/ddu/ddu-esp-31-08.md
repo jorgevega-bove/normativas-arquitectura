@@ -90,3 +90,11 @@ DISTRIBUCIÓN.
 21. Mapoteca D.D.U.
 22. Oficina de Partes D.D.U.
 23. Oficina de Partes MINVU
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Mencionado en
+- [[tema-habitabilidad]] — Entrada para habitabilidad (Cap. 4.1 OGUC): locales habitables, altura mínima 2,30 m, ventanas, ductos, acústica, distancias entre edificios de un proyecto, mansarda y exigencias por destino. GENERADO.
+- [[tema-instalaciones-servicios-higienicos]] — Entrada para instalaciones domiciliarias y su acreditación en la recepción (5.9.x OGUC), aguas grises, ascensores, telecomunicaciones y dotación de servicios higiénicos por destino. GENERADO.
+<!-- generado:fin -->

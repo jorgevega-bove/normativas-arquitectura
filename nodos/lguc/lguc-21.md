@@ -25,6 +25,11 @@ relaciones:
 ## Referenciado por
 
 ### Citado por
+- [[ddu-278]] — Circular DDU 278
+- [[ddu-474]] — Circular DDU 474
+- [[ddu-513]] — Circular DDU 513
+- [[ddu-536]] — Circular DDU 536
+- [[ddu-542]] — Circular DDU 542
 - [[lguc-147]] — El incumplimiento de lo resuelto por el DOM se sanciona según arts. 20 y 21; el juez fija un último plazo para regularizar y luego ordena la clausura de la obra, alzable solo para subsanar las observaciones.
 - [[lguc-159-bis]] — Ascensores, montacargas y escaleras o rampas mecánicas deben instalarse y mantenerse por inscritos en registro Minvu, con certificación periódica visible e ingresada a la DOM. Multa de hasta 150 UF al propietario.
 - [[oguc-5.9.5]] — Instalación, mantención mensual y certificación (cada 1 o 2 años según destino) de ascensores, montacargas y escaleras mecánicas: normas NCh, registro Ley 20.296, plano general con número único, documentos de recepción y carpeta de ascensores.

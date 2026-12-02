@@ -25,7 +25,11 @@ relaciones:
 <!-- generado:inicio -->
 ## Referenciado por
 
+### Citado por
+- [[ddu-391]] — Circular DDU 391
+
 ### Interpretado por
+- [[ddu-313]] — Circular DDU 313
 - [[ddu-esp-03-14]] — Circular DDU-Específica N° 03/2014
 
 ### Mencionado en

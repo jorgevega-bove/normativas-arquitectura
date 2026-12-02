@@ -25,6 +25,9 @@ Cuando estos establecimientos consideren graderías para espectadores, incluirá
 <!-- generado:inicio -->
 ## Referenciado por
 
+### Interpretado por
+- [[ddu-395]] — Circular DDU 395
+
 ### Mencionado en
 - [[oguc-titulo-4-cap-8]] — Establecimientos deportivos y recreativos (arts. 4.8.1 a 4.8.5).
 - [[tema-accesibilidad-universal]] — Entrada para accesibilidad universal: art. 4.1.7 OGUC (ruta accesible, rampas, puertas, ascensores, baño accesible), espacio público (2.2.8), Ley 20.422 y plazos para edificios existentes. GENERADO.

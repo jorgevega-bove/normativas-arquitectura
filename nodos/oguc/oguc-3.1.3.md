@@ -33,10 +33,20 @@ Los derechos municipales a cobrar por la revisión del plano de fusión de que t
 <!-- generado:inicio -->
 ## Referenciado por
 
+### Citado por
+- [[ddu-165]] — Circular DDU 165
+- [[ddu-365]] — Circular DDU 365
+- [[ddu-447]] — Circular DDU 447
+
 ### Interpretado por
-- [[ddu-407]] — Anteproyecto en predios que se pretenden fusionar y que cuentan con edificaciones con recepción definitiva o con permisos de edificación vigentes. Efectos de la fusión de terrenos y otorgamiento de permisos en el…
-- [[ddu-esp-08-10]] — Aplicación de artículo 3.1.3 de la Ordenanza General de Urbanismo y Construcciones, en relación al alcance del concepto "propietario" en el caso de subdivisión y fusión simultánea de terrenos.
-- [[ddu-esp-88-07]] — Señala aplicación artículos 1.2.2. y 3.1.3. OGUC, para el caso de aprobar anteproyecto en predio que requiere ser fusionado y subdividido
+- [[ddu-124]] — Circular DDU 124
+- [[ddu-135]] — Circular DDU 135
+- [[ddu-368]] — Circular DDU 368
+- [[ddu-407]] — Circular DDU 407
+- [[ddu-442]] — Circular DDU 442
+- [[ddu-465]] — Circular DDU 465
+- [[ddu-esp-08-10]] — Circular DDU-Específica N° 08/2010
+- [[ddu-esp-88-07]] — Circular DDU-Específica N° 88/2007
 
 ### Es fundamento de
 - [[doc-plano-fusion]] — Plano firmado por propietario y arquitecto con la situación anterior y la propuesta de los lotes que se fusionan: roles, medidas perimetrales, ubicación y cuadro de superficies (art. 3.1.3 OGUC). GENERADO, no es texto oficial.

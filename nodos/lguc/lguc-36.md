@@ -34,11 +34,21 @@ Terminadas las consultas anteriores, la secretaría regional ministerial de Vivi
 ## Referenciado por
 
 ### Citado por
+- [[ddu-267]] — Circular DDU 267
+- [[ddu-466]] — Circular DDU 466
+- [[ddu-492]] — Circular DDU 492
 - [[ddu-526]] — Circular DDU 526
+- [[ddu-550]] — Circular DDU 550
 - [[lguc-27-ter]] — El proceso de un IPT parte con acto de inicio y tiene tres etapas (preparación, diseño, aprobación). Termina automáticamente a los 3 años sin acuerdo para consulta pública; prórroga única de hasta la mitad, pedida 30 días antes.
 - [[lguc-60-bis]] — El plan regulador debe señalar inmuebles y zonas de conservación histórica (no se demuelen ni refaccionan sin autorización de la SEREMI) e incluir los humedales urbanos como áreas de protección de valor natural.
 - [[oguc-2.1.6]] — Municipios, gobiernos regionales y servicios informan a la Seremi nueve hitos de elaboración y aprobación de planes reguladores (inicio, imagen objetivo, acuerdo, consulta, aprobación, promulgación, publicación), por lo general en 15 días.
 - [[oguc-anexo-ds-29-2026]] — Transitorio D.S. 29/2026: la exigencia de normas para vivienda de interés público se aplica a planes en trámite sin proceso de aprobación iniciado; otras nuevas exigencias no rigen para procedimientos con acto de inicio previo.
+
+### Interpretado por
+- [[ddu-405]] — Circular DDU 405
+- [[ddu-481]] — Circular DDU 481
+- [[ddu-493]] — Circular DDU 493
+- [[ddu-530]] — Circular DDU 530
 
 ### Mencionado en
 - [[lguc-titulo-2-cap-2-parrafo-3]] — Planificación urbana intercomunal: artículos 34 a 40 (incluido el 37 bis).

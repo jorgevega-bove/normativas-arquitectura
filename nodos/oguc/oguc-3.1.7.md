@@ -55,8 +55,14 @@ Los proyectos a que se refiere este artículo deberán conectarse con al menos u
 ## Referenciado por
 
 ### Citado por
+- [[ddu-435]] — Circular DDU 435
+- [[ddu-447]] — Circular DDU 447
+- [[ddu-449]] — Circular DDU 449
 - [[oguc-2.1.19]] — Predios rústicos: subdivisión libre en lotes de 0,5 ha o más (DL 3.516, con certificado SAG); lotes menores y construcciones del art. 55 LGUC requieren informe Seremi Minvu y autorización Agricultura; vivienda hasta 1.000 UF (presupuesto +30%).
 - [[oguc-6.2.8]] — Conjuntos de viviendas económicas en área rural (art. 55 LGUC) requieren infraestructura y servicios mínimos informados por la SEREMI, y se tramitan como loteo con construcción simultánea.
+
+### Interpretado por
+- [[ddu-455]] — Circular DDU 455
 
 ### Es fundamento de
 - [[tramite-loteo]] — Cómo aprobar ante la DOM la división de un terreno con apertura de calles: anteproyecto opcional (art. 3.1.4), permiso de loteo y urbanización (art. 3.1.5), cesiones obligatorias del art. 70 LGUC y 2.2.5 OGUC más cesiones voluntarias con autorización municipal (D.S. 5/2025), verificación de la DOM con acta de observaciones y 60 días para subsanar, derechos del 2 % del avalúo fiscal, prohibición de vender lotes antes de recibir o garantizar la urbanización; variantes con construcción simultánea y loteo D.F.L. 2. GENERADO, no es texto oficial.

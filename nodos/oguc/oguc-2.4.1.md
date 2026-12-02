@@ -36,11 +36,13 @@ Tratándose de instalaciones para la recepción y almacenamiento de residuos de 
 ## Referenciado por
 
 ### Citado por
+- [[ddu-400]] — Circular DDU 400
 - [[oguc-5.1.4]] — Antecedentes y trámite para obra menor (15 días), ampliación de vivienda social, regularización anterior a 1959, alteración, reparación, reconstrucción, cambio de destino, demolición e instalaciones de residuos; algunas con declaración jurada.
 
 ### Interpretado por
-- [[ddu-260]] — Aplicación del artículo 2.4.1. de la OGUC, modificado por Decreto Supremo N°25, del 21 de Noviembre del 2012.
-- [[ddu-esp-47-09]] — Aplicación de los artículos 2.4.1., 2.4.2. y 6.1.8. de la OGUC, en relación con las exigencia de cumplir con la dotación de estacionamientos establecida en el instrumento de planificación territorial y condiciones a…
+- [[ddu-260]] — Circular DDU 260
+- [[ddu-297]] — Circular DDU 297
+- [[ddu-esp-47-09]] — Circular DDU-Específica N° 47/2009
 
 ### Mencionado en
 - [[oguc-titulo-2-cap-4]] — Estacionamientos, accesos y salidas vehiculares (arts. 2.4.1 a 2.4.6), incluidos los de bicicletas.

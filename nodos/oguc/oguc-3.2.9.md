@@ -23,7 +23,11 @@ relaciones:
 ## Referenciado por
 
 ### Citado por
+- [[ddu-509]] — Circular DDU 509
 - [[oguc-7.2.1]] — En zonas de catástrofe, permisos y recepciones simplificados para reconstruir, reponer o regularizar; solicitud dentro de 2 años del decreto (prórroga igual), DOM resuelve en 30 días; reposición con aumento máximo de 20%.
+
+### Interpretado por
+- [[ddu-133]] — Circular DDU 133
 
 ### Mencionado en
 - [[oguc-titulo-3-cap-2]] — Ejecución de obras de urbanización: agua potable, alcantarillado y aguas lluvias, electricidad, alumbrado y gas, telecomunicaciones, pavimentación, regadío y plantaciones (arts. 3.2.1 a 3.2.11).

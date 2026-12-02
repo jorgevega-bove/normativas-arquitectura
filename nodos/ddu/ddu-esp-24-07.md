@@ -108,3 +108,13 @@ Jefe División de Desarrollo Urbano (S)
 - El nombre de pila del firmante (subrogante) queda tapado por el timbre; solo se lee "... FONCEA JIMENEZ".
 - El punto 4 cita "artículo 5.1.4." de la OGUC y el punto 5 "artículo 5.1.14"; ambos se conservan tal cual (5.1.4 podría ser errata por 5.1.14).
 - Se omite el bloque de visación (iniciales "CRR 752/(16-9)" y la referencia "Art. 126, 127 y 130 LGUC 5.1.14. OGUC modificación de proyecto.").
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Es fundamento de
+- [[tramite-modificacion-proyecto]] — Cómo aprobar cambios a un proyecto con permiso vigente antes de la recepción definitiva (art. 5.1.17 OGUC), o a una obra con DJ de inicio archivada (art. 1.6.8): antecedentes, derechos de 0,75 % proporcional más 1,5 % por superficie nueva, regla del 5 % si cambió la norma (art. 5.1.18) y variaciones menores que se aprueban junto con la recepción (art. 5.2.8). GENERADO, no es texto oficial.
+
+### Mencionado en
+- [[tema-permisos-recepcion]] — Qué requiere permiso, tipos de permiso, CIP, anteproyecto, acta de observaciones, derechos, modificación de proyecto (5.1.17, 5.1.18, D.S. 68), caducidad y recepción definitiva. GENERADO, no es texto oficial.
+<!-- generado:fin -->

@@ -25,6 +25,11 @@ relaciones:
 <!-- generado:inicio -->
 ## Referenciado por
 
+### Interpretado por
+- [[ddu-345]] — Circular DDU 345
+- [[ddu-358]] — Circular DDU 358
+- [[ddu-esp-13-10]] — Circular DDU-Específica N° 13/2010
+
 ### Mencionado en
 - [[tema-copropiedad]] — Entrada para acoger un edificio o conjunto a copropiedad (Ley 21.442, D.S. 7/2025): certificado DOM, planos, exigencias urbanas, estacionamientos, cambio de destino y densificación predial. GENERADO.
 - [[tema-escaleras-rampas-evacuacion]] — Entrada para vías de evacuación (Cap. 4.2 OGUC): número y ancho de escaleras, huella y contrahuella, distancias máximas, pasillos, rampas, puertas de escape, barandas y reglas por destino. GENERADO.

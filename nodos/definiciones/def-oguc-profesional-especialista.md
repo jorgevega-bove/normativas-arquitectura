@@ -25,6 +25,9 @@ relaciones:
 <!-- generado:inicio -->
 ## Referenciado por
 
+### Interpretado por
+- [[ddu-552]] — Circular DDU 552
+
 ### Mencionado en
 - [[tema-areas-riesgo]] — Entrada para predios en áreas de riesgo (inundación, remoción, falla geológica, volcán) o zonas no edificables: art. 60 LGUC, 2.1.17 OGUC, estudio fundado de riesgo, protección costera. GENERADO.
 - [[tema-eficiencia-energetica]] — Entrada para acondicionamiento térmico (art. 4.1.10 OGUC, texto D.S. 15 vigente desde 28.11.2025): transmitancia por zona, condensación, infiltración; permiso, recepción y PPDA. GENERADO.

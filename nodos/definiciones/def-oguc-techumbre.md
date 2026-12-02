@@ -25,6 +25,9 @@ relaciones:
 <!-- generado:inicio -->
 ## Referenciado por
 
+### Citado por
+- [[ddu-esp-30-09]] — Circular DDU-Específica N° 30/2009
+
 ### Mencionado en
 - [[tema-altura-edificacion]] — Entrada para la altura máxima: cómo se expresa y mide (metros, 3,50 m por piso), mansardas, elementos sobre la azotea, aumentos por conjunto armónico, límites por material y altura sin plan regulador. GENERADO.
 - [[tema-eficiencia-energetica]] — Entrada para acondicionamiento térmico (art. 4.1.10 OGUC, texto D.S. 15 vigente desde 28.11.2025): transmitancia por zona, condensación, infiltración; permiso, recepción y PPDA. GENERADO.

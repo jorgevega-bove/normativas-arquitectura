@@ -42,7 +42,15 @@ No procederá el otorgamiento del certificado de urbanización garantizada, de a
 ## Referenciado por
 
 ### Citado por
+- [[ddu-165]] — Circular DDU 165
+- [[ddu-449]] — Circular DDU 449
+- [[ddu-502]] — Circular DDU 502
 - [[oguc-2.2.4]] — El propietario debe urbanizar y ceder en loteos, en copropiedad con predio afecto a utilidad pública (máx. 44% del predio) y en divisiones afectas (máx. 30%). Puede urbanizar y ceder más, con aprobación municipal y un solo permiso.
+
+### Interpretado por
+- [[ddu-464]] — Circular DDU 464
+- [[ddu-504]] — Circular DDU 504
+- [[ddu-547]] — Circular DDU 547
 
 ### Es fundamento de
 - [[doc-garantia-urbanizacion]] — Documento de garantía por el monto total de las obras de urbanización pendientes (boleta bancaria, póliza de seguro o valores hipotecarios reajustables) que permite a la DOM autorizar ventas de lotes antes de la recepción; también la garantía por el total de las obras que exige la urbanización voluntaria en el espacio público (art. 2.2.4 Bis), que no da certificado de urbanización garantizada. GENERADO, no es texto oficial.

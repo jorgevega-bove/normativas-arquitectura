@@ -93,3 +93,10 @@ Saluda atentamente a Ud.,
 
 - (No oficial) Erratas del original conservadas: "los elementos que se utilice" (num. 3), "DIVISION" y "DISTRIBUCION" sin tilde en el encabezado, "ESPECIFICA" sin tilde.
 - Número de DDU-Específica "57", número de circular "0887" y fecha "17 NOV. 2009" manuscritos/timbrados en el original (último dígito del año del timbre empastado; coincide con "/2009").
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Mencionado en
+- [[tema-seguridad-incendio]] — Entrada para seguridad contra incendio (Cap. 4.3 OGUC): tipos a–d y resistencia F, muros cortafuego, zona vertical de seguridad, detección, alumbrado, redes, compartimentación y Bomberos. GENERADO.
+<!-- generado:fin -->

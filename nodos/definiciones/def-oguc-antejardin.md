@@ -24,6 +24,9 @@ relaciones:
 <!-- generado:inicio -->
 ## Referenciado por
 
+### Citado por
+- [[ddu-479]] — Circular DDU 479
+
 ### Mencionado en
 - [[tema-antejardin]] — Entrada para lo que se puede construir en el antejardín (caseta, pérgola, estacionamientos de visita), subterráneos y adosamientos bajo o en él, ochavos y cuerpos salientes (balcones, volados). GENERADO.
 - [[tema-estacionamientos]] — Entrada para estacionamientos: dotación del plan regulador, rebajas, otro predio, medidas 2,5 x 5 m, cuota para discapacidad, bicicletas, accesos y rampas, edificios de estacionamiento. GENERADO.

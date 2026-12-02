@@ -129,3 +129,11 @@ Por su parte, el artículo 4.1.1., N° 1, del citado cuerpo reglamentario, dispo
 Ahora bien, de los antecedentes allegados y lo expresado por el Ministerio de Vivienda y Urbanismo, es posible advertir que si bien las obras indicadas se refieren a un campamento conformado esencialmente por módulos metálicos que por su carácter provisorio no requieren cimientos, los que debidamente dispuestos y con sus servicios correspondientes permitirán albergar las labores de trabajo de la mina Riochilex S.A., y dar alojamiento a sus trabajadores, en su gran mayoría corresponden a recintos habitables, en los términos previstos en el artículo 4.1.1, N° 1, de la Ordenanza General de Urbanismo y Construcciones, por lo que no es posible aplicar a su respecto lo dispuesto en los artículos 116, inciso tercero, de la Ley General de Urbanismo y Construcciones y 5.1.2, N° 2, de su Ordenanza.
 
 En mérito de lo precedentemente expuesto, se concluye que las obras precitadas, en cuanto revisten el carácter de locales habitables, deben cumplir con todas las disposiciones del ordenamiento jurídico vigente, entre las cuales se encuentran, la obligación de obtener el permiso respectivo y pagar los derechos municipales correspondientes establecidos el artículo 130 del DFL. N° 458, de 1975, del Ministerio de Vivienda y Urbanismo.
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Mencionado en
+- [[tema-cierros-obras-exteriores]] — Cierros, piscinas, pérgolas, quinchos, elementos en azotea, cuerpos salientes, ochavos, antenas y publicidad: si requieren permiso y qué normas cumplen. GENERADO, no es texto oficial.
+- [[tema-obras-menores-sin-permiso]] — Obras sin permiso (art. 5.1.2), permiso de obra menor (hasta 100 m² acumulados), ampliación de vivienda social y casos de declaración jurada de inicio. GENERADO, no es texto oficial.
+<!-- generado:fin -->

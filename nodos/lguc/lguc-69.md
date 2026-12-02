@@ -23,6 +23,11 @@ relaciones:
 ## Referenciado por
 
 ### Citado por
+- [[ddu-466]] — Circular DDU 466
+- [[ddu-504]] — Circular DDU 504
+- [[ddu-536]] — Circular DDU 536
+- [[ddu-547]] — Circular DDU 547
+- [[ddu-esp-84-07]] — Circular DDU-Específica N° 84/2007
 - [[ley-21442-59]] — Todo condominio cumple los arts. 66, 67, 69, 70, 134–136 LGUC; acceso a bien nacional de uso público (circulaciones comunes hasta 400 m), paso de vehículos de emergencia y cierros opacos limitados a un tercio del deslinde y 50 m por tramo.
 - [[lguc-88]] — El Plan Maestro de Regeneración (Seremi Minvu o municipio, con la comunidad) puede desafectar espacios públicos si se compraron todos los inmuebles y modificar normas sin imagen objetivo; requiere concejo, decreto alcaldicio y Diario Oficial.
 - [[oguc-2.2.9]] — Las vías y áreas verdes de loteos, divisiones afectas, copropiedad con utilidad pública y urbanizaciones voluntarias en predio pasan al Plan Regulador Comunal al recibirse las obras; regula el archivo de planos en la DOM y el Conservador.

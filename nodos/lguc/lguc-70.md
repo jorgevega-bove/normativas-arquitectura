@@ -27,7 +27,16 @@ La exigencia establecida en el inciso anterior será aplicada proporcionalmente 
 ## Referenciado por
 
 ### Citado por
+- [[ddu-509]] — Circular DDU 509
+- [[ddu-511]] — Circular DDU 511
+- [[ddu-513]] — Circular DDU 513
+- [[ddu-521]] — Circular DDU 521
+- [[ddu-522]] — Circular DDU 522
 - [[ddu-528]] — Circular DDU 528
+- [[ddu-529]] — Circular DDU 529
+- [[ddu-548]] — Circular DDU 548
+- [[ddu-551]] — Circular DDU 551
+- [[ddu-esp-43-09]] — Circular DDU-Específica N° 43/2009
 - [[def-oguc-aportes-al-espacio-publico]] — Monto equivalente al avalúo fiscal del terreno a ceder, pagado en dinero o en estudios, proyectos y obras, que reemplaza las cesiones del artículo 70 LGUC (artículo 179).
 - [[ley-20898-2]] — Solicitud de regularización de viviendas ante la DOM con declaración, planos, informe profesional y avalúo del SII; la DOM resuelve en 90 días hábiles. Derechos rebajados 75% o 50%; 100% si hay propietario de 65 años o más o discapacidad.
 - [[ley-20958-1]] — Modifica la LGUC: planos de detalle (art. 28 ter) y Título V (arts. 168-186) con mitigaciones viales (informe IMIV, plazo de 60 días), aportes al espacio público en dinero u obras, planes de inversión y aportes reembolsables.
@@ -47,9 +56,16 @@ La exigencia establecida en el inciso anterior será aplicada proporcionalmente 
 - [[oguc-anexo-ds-99-2008]] — Transitorio del D.S. 99/2008: terrenos cedidos para equipamiento antes de la ley 20.218 pueden inscribirse a nombre de la Municipalidad en el Conservador con plano de loteo y recepción definitiva.
 
 ### Interpretado por
-- [[ddu-343]] — Aplicación artículo 2.2.5. de la OGUC. Sobre improcedencia de cesión obligatoria dispuesta por artículo 70 LGUC, en predio distinto al que genera el loteo.
-- [[ddu-esp-17-09]] — Normas urbanísticas aplicables a los terrenos que son cedidos para equipamiento conforme artículo 70 de la LGUC y artículo 2.2.5. de la OGUC, emplazados en zona residencial exclusiva del PRC
-- [[ddu-esp-48-09]] — Aplicación artículo 70 de la LGUC y 2.2.5. de su Ordenanza General, obligación de ceder gratuitamente superficie de terreno en toda urbanización y loteo de terreno.
+- [[ddu-343]] — Circular DDU 343
+- [[ddu-442]] — Circular DDU 442
+- [[ddu-447]] — Circular DDU 447
+- [[ddu-449]] — Circular DDU 449
+- [[ddu-536]] — Circular DDU 536
+- [[ddu-547]] — Circular DDU 547
+- [[ddu-esp-17-09]] — Circular DDU-Específica N° 17/2009
+- [[ddu-esp-31-10]] — Circular DDU-Específica N° 31/2010
+- [[ddu-esp-41-07]] — Circular DDU-Específica N° 41/2007
+- [[ddu-esp-48-09]] — Circular DDU-Específica N° 48/2009
 
 ### Es fundamento de
 - [[doc-autorizacion-municipal-urbanizacion-voluntaria]] — Aprobación previa de la municipalidad que exigen el art. 65 letra d) y el art. 70 LGUC para las urbanizaciones voluntarias desvinculadas de la división del suelo (art. 2.2.4 Bis OGUC) y para urbanizar y ceder más de lo obligatorio en loteos, divisiones afectas y copropiedad afecta (art. 2.2.4 inciso final); se pide con plano de perfil y memoria explicativa y se presenta luego a la DOM (arts. 3.1.4 N° 8 y 3.1.6 N° 3). GENERADO, no es texto oficial.

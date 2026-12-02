@@ -24,10 +24,12 @@ relaciones:
 ## Referenciado por
 
 ### Citado por
+- [[ddu-544]] — Circular DDU 544
+- [[ddu-esp-84-07]] — Circular DDU-Específica N° 84/2007
 - [[oguc-anexo-ds-259-2004]] — Transitorio D.S. 259/2004: por un año, se aceptan denominaciones antiguas de escalas y clases de equipamiento, y cuerpos salientes sobre antejardín hasta 2 m (antejardín de 5 m o más) o 1,20 m (menor) si el plan no los regula.
 
 ### Interpretado por
-- [[ddu-221]] — Aplicación de artículos 2.1.35. y 2.1.36. de la OGUC, referidos a la escala o nivel de equipamiento, a la luz de lo dispuesto en D.S. N°10 (V. Y U.) del año 2009
+- [[ddu-221]] — Circular DDU 221
 
 ### Mencionado en
 - [[oguc-titulo-2-cap-1]] — Planificación urbana y sus instrumentos: planes intercomunales, comunales y seccionales, límite urbano, imagen objetivo, participación, clases de equipamiento, usos de suelo y normas urbanísticas (arts. 2.1.1 a 2.1.43).

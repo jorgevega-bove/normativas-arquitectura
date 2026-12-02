@@ -247,7 +247,15 @@ Tratándose de viviendas de interés público que sean resultado de la aplicaci�
 
 ### Citado por
 - [[ddu-126]] — Aclara la Ley 19.749 de microempresas familiares en casas habitación: actividades inofensivas permitidas, quién las califica y requisitos municipales (registro, declaración jurada, informe sanitario).
+- [[ddu-165]] — Circular DDU 165
+- [[ddu-184]] — Circular DDU 184
+- [[ddu-370]] — Circular DDU 370
+- [[ddu-447]] — Circular DDU 447
+- [[ddu-449]] — Circular DDU 449
+- [[ddu-452]] — Circular DDU 452
+- [[ddu-534]] — Circular DDU 534
 - [[ddu-553]] — Sobre condominios de densificación predial de hasta 4 viviendas (art. 6.2.9 OGUC) en zonas de catástrofe: se ejecutan con declaración jurada de inicio de obras, no permiso de edificación. Modifica DDU 534.
+- [[ddu-esp-97-07]] — Circular DDU-Específica N° 97/2007
 - [[oguc-1.6.3]] — Casos en que basta una declaración jurada de inicio de obras previo pago de derechos: obras menores listadas en 5.1.4, 5.1.6 y 7.2.3, edificaciones complementarias al área verde y piscinas privadas a 1,5 m o menos del deslinde.
 - [[oguc-1.6.5]] — Antecedentes que acompañan la declaración jurada de inicio según el caso; para piscinas a 1,5 m del deslinde: dominio, planos con medianería, especificaciones y presupuesto. Más cálculo de derechos, IMIV y, en ciertos casos, informe SEREMI y SAG.
 - [[oguc-5.1.1]] — Exige permiso del DOM para construir, reconstruir, reparar, alterar, ampliar, demoler y obras menores, salvo excepciones o técnicas habilitantes alternativas; regula regularización anterior a 1959 y reconstrucción tras catástrofe.
@@ -259,12 +267,25 @@ Tratándose de viviendas de interés público que sean resultado de la aplicaci�
 - [[oguc-anexo-ds-2-2011]] — Transitorio D.S. 2/2011: por 4 años, permiso y recepción simplificados (DOM en 15 días) para viviendas unifamiliares de damnificados del terremoto de 2010, con solo normas esenciales; exentas de derechos las sociales o de hasta 520 UF.
 
 ### Interpretado por
-- [[ddu-147]] — Aplicación artículos 5.1.4. y 5.2.6. de la OGUC para Obra Menor
-- [[ddu-431]] — Permiso de Reconstrucción, aplicación de los numerales 3 y 6.1. del artículo 5.1.4. de la Ordenanza General de Urbanismo y Construcciones.
-- [[ddu-esp-01-09]] — Aplicación artículo 5.1.4. N°2 letra A de la OGUC. Cumplimiento de normas urbanísticas en ampliaciones de viviendas sociales, viviendas progresivas e infraestructuras sanitarias
-- [[ddu-esp-12-09]] — Aplicación artículo 166 de la LGUC y artículo 5.1.4. N°2 letras A y B de la OGUC. Cumplimiento de normas de habitabilidad en ampliaciones, cumplimiento de normas en regularizaciones anteriores a 1959
-- [[ddu-esp-22-10]] — Aplicación del artículo 166 de la LGUC, reglamentada en los artículos 5.1.4. N°2 letra A y 6.1.11. de la OGUC sobre ampliaciones de viviendas sociales, viviendas progresivas e infraestructuras sanitarias, emplazadas en…
-- [[ddu-esp-61-09]] — Aplicación artículo 166 de la LGUC y artículo 5.1.4. N°2 letra B, sobre regularización de construcciones anteriores al 31 de Julio de 1959.
+- [[ddu-147]] — Circular DDU 147
+- [[ddu-287]] — Circular DDU 287
+- [[ddu-306]] — Circular DDU 306
+- [[ddu-431]] — Circular DDU 431
+- [[ddu-457]] — Circular DDU 457
+- [[ddu-458]] — Circular DDU 458
+- [[ddu-474]] — Circular DDU 474
+- [[ddu-520]] — Circular DDU 520
+- [[ddu-542]] — Circular DDU 542
+- [[ddu-esp-01-09]] — Circular DDU-Específica N° 01/2009
+- [[ddu-esp-12-09]] — Circular DDU-Específica N° 12/2009
+- [[ddu-esp-19-09]] — Circular DDU-Específica N° 19/2009
+- [[ddu-esp-22-10]] — Circular DDU-Específica N° 22/2010
+- [[ddu-esp-24-07]] — Circular DDU-Específica N° 24/2007
+- [[ddu-esp-61-09]] — Circular DDU-Específica N° 61/2009
+- [[ddu-esp-65-07]] — Circular DDU-Específica N° 65/2007
+- [[ddu-esp-82-07]] — Circular DDU-Específica N° 82/2007
+- [[ddu-esp-84-07]] — Circular DDU-Específica N° 84/2007
+- [[ddu-esp-91-07]] — Circular DDU-Específica N° 91/2007
 
 ### Es fundamento de
 - [[actor-consejo-monumentos-nacionales]] — Organismo técnico del Ministerio de las Culturas que ejerce la tuición de los monumentos nacionales y autoriza previamente toda intervención en monumentos históricos y zonas típicas; su autorización se presenta a la DOM con el permiso. GENERADO, no es texto oficial.

@@ -85,3 +85,10 @@ DISTRIBUCIÓN
 21. Mapoteca D.D.U.
 22. Oficina de Partes D.D.U.
 23. Oficina de Partes MINVU. Ley N° 20.285, artículo 7, letra g.
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Mencionado en
+- [[tema-seguridad-incendio]] — Entrada para seguridad contra incendio (Cap. 4.3 OGUC): tipos a–d y resistencia F, muros cortafuego, zona vertical de seguridad, detección, alumbrado, redes, compartimentación y Bomberos. GENERADO.
+<!-- generado:fin -->

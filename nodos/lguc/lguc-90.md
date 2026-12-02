@@ -29,6 +29,11 @@ En consecuencia, para el otorgamiento del o los permisos de edificación y/o de 
 <!-- generado:inicio -->
 ## Referenciado por
 
+### Interpretado por
+- [[ddu-466]] — Circular DDU 466
+- [[ddu-530]] — Circular DDU 530
+- [[ddu-541]] — Circular DDU 541
+
 ### Mencionado en
 - [[lguc-titulo-2-cap-8]] — Regeneración de barrios o conjuntos habitacionales de vivienda de interés público altamente segregados o deteriorados: artículos 87 a 91.
 <!-- generado:fin -->

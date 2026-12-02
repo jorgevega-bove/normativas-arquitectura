@@ -32,6 +32,9 @@ No obstante, considerando que las disposiciones que habilitan la ejecución de o
 <!-- generado:inicio -->
 ## Referenciado por
 
+### Interpretado por
+- [[ddu-543]] — Circular DDU 543
+
 ### Mencionado en
 - [[oguc-anexo]] — Anexo de la OGUC con los artículos transitorios y las disposiciones de Contraloría de cada decreto modificatorio, desde el D.S. 89 de 1998 hasta el D.S. 29 de 2026.
 - [[tema-catastrofe-reconstruccion]] — Entrada para construir, reparar o regularizar en zonas de catástrofe: art. 116 bis D LGUC y Título 7 OGUC (permisos, recepciones y declaraciones juradas simplificadas, rol de la SEREMI). GENERADO.

@@ -25,6 +25,14 @@ relaciones:
 <!-- generado:inicio -->
 ## Referenciado por
 
+### Citado por
+- [[ddu-522]] — Circular DDU 522
+- [[ddu-529]] — Circular DDU 529
+
+### Interpretado por
+- [[ddu-511]] — Circular DDU 511
+- [[ddu-513]] — Circular DDU 513
+
 ### Mencionado en
 - [[lguc-titulo-3-cap-2-parrafo-5]] — Inspecciones y recepciones de obras: artículos 142 a 145 bis (incluidos 144 bis y 145 bis).
 <!-- generado:fin -->

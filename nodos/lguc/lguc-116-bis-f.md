@@ -99,12 +99,21 @@ Los propietarios de los inmuebles emplazados en el radio a que se refiere la let
 ## Referenciado por
 
 ### Citado por
+- [[ddu-525]] — Circular DDU 525
 - [[lguc-116-bis-e]] — Regula torres soporte de antenas de telecomunicaciones en áreas urbanas y rurales, con exigencias especiales en áreas de riesgo y protección y reglas de altura y distancia; remite a los arts. 116 bis F a I.
 - [[lguc-116-bis-g]] — Torres de antenas de más de 3 y hasta 12 m requieren permiso del DOM, con aviso a vecinos 15 días antes y posible diseño alternativo; no se puede denegar por saturación.
 - [[lguc-116-bis-h]] — Torres de antenas de 3 m o menos, las sobre edificios de más de cinco pisos y las rurales requieren solo aviso de instalación a la DOM; colocalizar en torre existente no requiere permiso ni aviso.
 
 ### Interpretado por
+- [[ddu-252]] — Circular DDU 252
+- [[ddu-254]] — Circular DDU 254
+- [[ddu-256]] — Circular DDU 256
 - [[ddu-266]] — Circular DDU 266
+- [[ddu-274]] — Circular DDU 274
+- [[ddu-280]] — Circular DDU 280
+- [[ddu-310]] — Circular DDU 310
+- [[ddu-318]] — Circular DDU 318
+- [[ddu-511]] — Circular DDU 511
 
 ### Mencionado en
 - [[lguc-titulo-3-cap-2-parrafo-1]] — Permisos: artículos 116 a 120, incluidos los 116 bis A a I, 118 bis, ter y quáter, y 119 bis.

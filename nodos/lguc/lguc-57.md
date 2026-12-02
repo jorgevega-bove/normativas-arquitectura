@@ -22,8 +22,11 @@ relaciones:
 <!-- generado:inicio -->
 ## Referenciado por
 
+### Citado por
+- [[ddu-425]] — Circular DDU 425
+
 ### Interpretado por
-- [[ddu-esp-50-09]] — Aplicación de los artículos 57 de la LGUC; 2.1.28. y 4.14.2. de la OGUC, en los casos de proyectos de ampliación de establecimientos industriales y de bodegajes.
+- [[ddu-esp-50-09]] — Circular DDU-Específica N° 50/2009
 
 ### Mencionado en
 - [[lguc-titulo-2-cap-4]] — Uso del suelo urbano: artículos 57 a 64 (incluidos 59 bis y 60 bis).

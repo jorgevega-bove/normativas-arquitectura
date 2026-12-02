@@ -48,6 +48,11 @@ Por otra parte, las Municipalidades podrán aceptar equipamientos de mayor escal
 ## Referenciado por
 
 ### Citado por
+- [[ddu-513]] — Circular DDU 513
+- [[ddu-534]] — Circular DDU 534
+- [[ddu-544]] — Circular DDU 544
+- [[ddu-esp-07-09]] — Circular DDU-Específica N° 07/2009
+- [[ddu-esp-13-08]] — Circular DDU-Específica N° 13/2008
 - [[oguc-2.1.25]] — El uso Residencial incluye vivienda, hogares de acogida y hospedaje sin servicios comerciales; en zonas no residenciales se admiten viviendas complementarias hasta 5% del predio. Admite siempre ELEAM, jardines infantiles y salas cuna.
 - [[oguc-2.1.32]] — Los IPT pueden distinguir clases de equipamiento y limitar o fomentar actividades; si asignan equipamiento sin especificar clase, se admiten todas según las escalas de los arts. 2.1.33 y 2.1.36.
 - [[oguc-2.3.1]] — La red vial pública la define el instrumento de planificación (trazado y ancho entre líneas oficiales); permite asimilar vías existentes y fija criterios supletorios. Solo son franjas afectas las vías graficadas en el plan.
@@ -57,8 +62,10 @@ Por otra parte, las Municipalidades podrán aceptar equipamientos de mayor escal
 - [[oguc-anexo-ds-259-2004]] — Transitorio D.S. 259/2004: por un año, se aceptan denominaciones antiguas de escalas y clases de equipamiento, y cuerpos salientes sobre antejardín hasta 2 m (antejardín de 5 m o más) o 1,20 m (menor) si el plan no los regula.
 
 ### Interpretado por
-- [[ddu-221]] — Aplicación de artículos 2.1.35. y 2.1.36. de la OGUC, referidos a la escala o nivel de equipamiento, a la luz de lo dispuesto en D.S. N°10 (V. Y U.) del año 2009
-- [[ddu-223]] — Modificación del artículo 2.1.36. de la OGUC, D.S. N°10, D.O. 23.05.2009, sobre escalas de equipamientos, complementa Circular DDU 221
+- [[ddu-220]] — Circular DDU 220
+- [[ddu-221]] — Circular DDU 221
+- [[ddu-223]] — Circular DDU 223
+- [[ddu-esp-84-07]] — Circular DDU-Específica N° 84/2007
 
 ### Mencionado en
 - [[oguc-titulo-2-cap-1]] — Planificación urbana y sus instrumentos: planes intercomunales, comunales y seccionales, límite urbano, imagen objetivo, participación, clases de equipamiento, usos de suelo y normas urbanísticas (arts. 2.1.1 a 2.1.43).

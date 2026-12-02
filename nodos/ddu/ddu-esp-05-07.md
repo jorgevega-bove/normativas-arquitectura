@@ -82,3 +82,10 @@ DISTRIBUCIÓN.
 - En el numeral 1, tras "proyecto" hay una pequeña marca que no se distingue como coma (posible ruido de escaneo); no se transcribe.
 - Bajo las iniciales de visación figura la referencia "Art. 5.1.20. O.G.U.C. Cambio de profesionales competentes"; se transcribe.
 - Se conservan literales: "Sra. Ministro de Vivienda y Urbanismo" y "SEREMI Regionales ." (punto separado) en la distribución.
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Mencionado en
+- [[tema-revisores]] — Cuándo es obligatorio el revisor independiente o el de cálculo, qué revisan, efecto en plazos y derechos (-30%), responsabilidad e inspector técnico de obra. GENERADO, no es texto oficial.
+<!-- generado:fin -->

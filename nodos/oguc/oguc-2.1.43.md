@@ -41,6 +41,9 @@ Los inmuebles o zonas de conservación histórica que se declaren como tales con
 <!-- generado:inicio -->
 ## Referenciado por
 
+### Interpretado por
+- [[ddu-400]] — Circular DDU 400
+
 ### Mencionado en
 - [[oguc-titulo-2-cap-1]] — Planificación urbana y sus instrumentos: planes intercomunales, comunales y seccionales, límite urbano, imagen objetivo, participación, clases de equipamiento, usos de suelo y normas urbanísticas (arts. 2.1.1 a 2.1.43).
 - [[tema-monumentos-zonas-tipicas]] — Entrada para obras en monumentos históricos y zonas típicas (Ley 17.288, D.S. 223/2016, Consejo de Monumentos) e inmuebles o zonas de conservación histórica (art. 60 bis LGUC). GENERADO.

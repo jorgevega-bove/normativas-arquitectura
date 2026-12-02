@@ -48,7 +48,12 @@ Para introducir modificaciones o variaciones en el proyecto o en las obras respe
 ## Referenciado por
 
 ### Citado por
+- [[ddu-513]] — Circular DDU 513
 - [[lguc-144-bis]] — Terminadas las obras hechas con declaración jurada de inicio, se presenta declaración jurada de término firmada por el arquitecto; su archivo, sin derechos municipales, equivale a recepción definitiva.
+
+### Interpretado por
+- [[ddu-511]] — Circular DDU 511
+- [[ddu-542]] — Circular DDU 542
 
 ### Es fundamento de
 - [[actor-arquitecto-proyectista]] — Arquitecto autor del proyecto: firma la solicitud y los planos, responde por superficies y niveles declarados, y en una sola vivienda puede informar bajo declaración jurada o actuar como revisor. GENERADO, no es texto oficial.

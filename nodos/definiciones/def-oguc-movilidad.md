@@ -25,6 +25,10 @@ relaciones:
 <!-- generado:inicio -->
 ## Referenciado por
 
+### Citado por
+- [[ddu-448]] — Circular DDU 448
+- [[ddu-481]] — Circular DDU 481
+
 ### Mencionado en
 - [[tema-aportes-espacio-publico-imiv]] — Aporte al espacio público por densificación (densidad × 11 / 2.000, tope 44%, pago antes de la recepción), IMIV y planes de inversiones (Ley 20.958). GENERADO, no es texto oficial.
 <!-- generado:fin -->

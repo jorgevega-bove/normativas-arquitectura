@@ -43,6 +43,9 @@ Cuando se trate de algunas de las obras señaladas en el inciso cuarto del artí
 ### Citado por
 - [[oguc-1.6.3]] — Casos en que basta una declaración jurada de inicio de obras previo pago de derechos: obras menores listadas en 5.1.4, 5.1.6 y 7.2.3, edificaciones complementarias al área verde y piscinas privadas a 1,5 m o menos del deslinde.
 
+### Interpretado por
+- [[ddu-542]] — Circular DDU 542
+
 ### Es fundamento de
 - [[doc-comprobante-imiv]] — Documento emitido por el sistema electrónico de evaluación de impacto en movilidad (SEIM): comprobante de ingreso del Informe de Mitigación de Impacto Vial o certificado de que el proyecto no lo requiere. GENERADO, no es texto oficial.
 - [[doc-croquis-emplazamiento]] — Croquis a escala que grafica la edificación existente y la obra menor o ampliación, con distancias a deslindes y puntos de aplicación de rasantes; en obras menores sin ampliación basta un croquis de ubicación de las obras. GENERADO, no es texto oficial.

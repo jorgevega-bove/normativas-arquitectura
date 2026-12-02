@@ -87,3 +87,10 @@ Saluda atentamente a Ud.,
 - (No oficial) El día del timbre de fecha está borroso: se lee "2_ ENE. 2010"; el segundo dígito parece 8 o 3 (probablemente 28), por eso se marca [ilegible].
 - "NORMAS URBANISTICAS" sin tilde en el original; se conserva.
 - Número de DDU-Específica "01" y de circular "0060" manuscritos/timbrados en el original.
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Mencionado en
+- [[tema-estacionamientos]] — Entrada para estacionamientos: dotación del plan regulador, rebajas, otro predio, medidas 2,5 x 5 m, cuota para discapacidad, bicicletas, accesos y rampas, edificios de estacionamiento. GENERADO.
+<!-- generado:fin -->

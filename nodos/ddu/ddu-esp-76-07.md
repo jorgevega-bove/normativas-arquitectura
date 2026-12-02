@@ -98,3 +98,13 @@ Jefe División de Desarrollo Urbano
 
 - (No oficial) En el timbre de fecha solo se lee "0 SET. 2007"; el primer dígito no se imprimió. Por la correlación con las Circulares Ord. 0817 y 0819 (ambas "10 SET. 2007") probablemente sea 10.09.2007.
 - (No oficial) En el numeral 6 el original dice "Por lo tando"; se conserva y se marca como errata.
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Citado por
+- [[ddu-220]] — Circular DDU 220
+
+### Mencionado en
+- [[tema-cierros-obras-exteriores]] — Cierros, piscinas, pérgolas, quinchos, elementos en azotea, cuerpos salientes, ochavos, antenas y publicidad: si requieren permiso y qué normas cumplen. GENERADO, no es texto oficial.
+<!-- generado:fin -->

@@ -39,6 +39,15 @@ Para los efectos de lo dispuesto en el inciso anterior, los expedientes y docume
 <!-- generado:inicio -->
 ## Referenciado por
 
+### Citado por
+- [[ddu-484]] — Circular DDU 484
+- [[ddu-546]] — Circular DDU 546
+
+### Interpretado por
+- [[ddu-299]] — Circular DDU 299
+- [[ddu-463]] — Circular DDU 463
+- [[ddu-474]] — Circular DDU 474
+
 ### Es fundamento de
 - [[doc-permiso-edificacion]] — Resolución de la DOM que autoriza la obra, entregada como cartón identificatorio, boleta y legajo de antecedentes timbrado dentro de 3 días hábiles desde el pago; su fotocopia se pide para modificar el proyecto. GENERADO, no es texto oficial.
 - [[tramite-permiso-alteracion-reparacion-reconstruccion]] — Permiso del art. 5.1.4 N° 3 OGUC para alterar (incluye restauración, rehabilitación y remodelación), reparar o reconstruir un edificio existente: antecedentes de las partes que cambian, derechos del 1 %, y regla clave desde el 25-04-2026: fuera de inmuebles o áreas de protección patrimonial estas obras deben ir por declaración jurada, no por permiso. GENERADO, no es texto oficial.

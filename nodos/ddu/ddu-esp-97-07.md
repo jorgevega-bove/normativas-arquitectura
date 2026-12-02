@@ -90,3 +90,15 @@ Jefe División de Desarrollo Urbano
 
 - Números de DDU-Específica "97" y de circular "1074" manuscritos/timbrados en el original.
 - Se conserva "excluídos" (con tilde) del original.
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Citado por
+- [[ddu-546]] — Circular DDU 546
+
+### Mencionado en
+- [[tema-antejardin]] — Entrada para lo que se puede construir en el antejardín (caseta, pérgola, estacionamientos de visita), subterráneos y adosamientos bajo o en él, ochavos y cuerpos salientes (balcones, volados). GENERADO.
+- [[tema-cierros-obras-exteriores]] — Cierros, piscinas, pérgolas, quinchos, elementos en azotea, cuerpos salientes, ochavos, antenas y publicidad: si requieren permiso y qué normas cumplen. GENERADO, no es texto oficial.
+- [[tema-obras-menores-sin-permiso]] — Obras sin permiso (art. 5.1.2), permiso de obra menor (hasta 100 m² acumulados), ampliación de vivienda social y casos de declaración jurada de inicio. GENERADO, no es texto oficial.
+<!-- generado:fin -->

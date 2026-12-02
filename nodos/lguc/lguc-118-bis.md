@@ -90,6 +90,7 @@ La resolución que rechace total o parcialmente la reposición sólo podrá ser 
 ## Referenciado por
 
 ### Citado por
+- [[ddu-513]] — Circular DDU 513
 - [[ley-21442-53]] — El Director de Obras Municipales debe pronunciarse en 30 días corridos sobre las solicitudes de acogimiento (art. 48) o de modificación o término (art. 52); se aplican los arts. 118 bis, ter y quáter de la LGUC.
 - [[lguc-116-bis-c]] — Obliga a la municipalidad a publicar en su sitio web, antes del quinto día hábil de cada mes, la resolución con los permisos otorgados el mes anterior; desde entonces se presumen conocidos para reclamar.
 - [[lguc-116-bis-f]] — Torres de antenas de más de 12 m exigen permiso de instalación de la DOM, con requisitos de diseño, notificación a vecinos y distanciamientos; municipios fijan zonas preferentes en espacio público.
@@ -97,6 +98,10 @@ La resolución que rechace total o parcialmente la reposición sólo podrá ser 
 - [[lguc-118-quater]] — Interpuesto un reclamo contra una resolución, la DOM debe abstenerse de conocer otra reclamación o revisar de oficio esa misma resolución.
 - [[lguc-118-ter]] — Las resoluciones de la SEREMI sobre reclamos se impugnan ante la Corte de Apelaciones dentro de 15 días hábiles; contra la sentencia proceden casación en la forma y el fondo en 10 días.
 - [[lguc-144]] — Terminada la obra, propietario y arquitecto piden la recepción definitiva (parcial o total) a la DOM, con informes del arquitecto, revisor e ITO y plan de emergencia desde 100 personas; plazos del art. 118.
+
+### Interpretado por
+- [[ddu-511]] — Circular DDU 511
+- [[ddu-525]] — Circular DDU 525
 
 ### Es fundamento de
 - [[form-18]] — Modelo para que el propietario, vencido el plazo de la DOM sin respuesta, declare su voluntad de tener la solicitud por rechazada y así poder reclamar ante la SEREMI. GENERADO, no es texto oficial.

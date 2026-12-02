@@ -42,7 +42,12 @@ Clase I: Construcciones de placas o paneles prefabricados. Paneles de hormigón 
 ## Referenciado por
 
 ### Citado por
+- [[ddu-235]] — Circular DDU 235
+- [[ddu-esp-41-09]] — Circular DDU-Específica N° 41/2009
 - [[oguc-4.7.3]] — Teatros y locales de reunión: prevalecen las normas de su capítulo; clase A o B si superan 1.000 personas o tienen más de un piso de aposentadurías; espacios para sillas de ruedas de 1,20 x 0,90 m según número de asientos (1 hasta 50, 5 hasta 500).
+
+### Interpretado por
+- [[ddu-esp-18-10]] — Circular DDU-Específica N° 18/2010
 
 ### Mencionado en
 - [[oguc-titulo-5-cap-3]] — Capítulo sobre clasificación de las construcciones (arts. 5.3.1 y 5.3.2).

@@ -44,8 +44,13 @@ Este estanque deberá alimentarse con bomba elevadora cuando la altura del edifi
 ## Referenciado por
 
 ### Citado por
+- [[ddu-534]] — Circular DDU 534
 - [[oguc-7.2.2]] — Regularización simplificada de construcciones sin permiso ni recepción en zona de catástrofe, dañadas y parte de un plan de reconstrucción: solo normas urbanísticas básicas, habitabilidad, estructura e instalaciones; la DOM resuelve en 30 días.
 - [[oguc-7.2.3]] — Permisos simplificados en zonas de catástrofe para reconstruir viviendas o edificaciones dañadas, edificar nuevas dentro de un plan y reponer (aumento máx. 20%); solo normas urbanísticas básicas; declaración jurada de inicio si no hay restricciones.
+
+### Interpretado por
+- [[ddu-208]] — Circular DDU 208
+- [[ddu-esp-27-10]] — Circular DDU-Específica N° 27/2010
 
 ### Mencionado en
 - [[oguc-titulo-5-cap-9]] — Capítulo sobre instalaciones domiciliarias y pavimentación de calzadas interiores: agua potable, alcantarillado, electricidad, gas, calefacción, ascensores y telecomunicaciones (arts. 5.9.1 a 5.9.7).

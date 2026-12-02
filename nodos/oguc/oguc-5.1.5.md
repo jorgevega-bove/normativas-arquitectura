@@ -62,8 +62,18 @@ En la etapa de anteproyecto, la contratación de un Revisor Independiente siempr
 ## Referenciado por
 
 ### Citado por
+- [[ddu-112]] — Circular DDU 112
+- [[ddu-165]] — Circular DDU 165
+- [[ddu-380]] — Circular DDU 380
+- [[ddu-469]] — Circular DDU 469
+- [[ddu-esp-08-15]] — Circular DDU-Específica N° 08/2015
+- [[ddu-esp-56-09]] — Circular DDU-Específica N° 56/2009
 - [[oguc-1.4.11]] — Regula la aprobación de anteproyectos de loteo o edificación, que mantiene las condiciones urbanísticas por 180 días (1 año si loteo >5 ha, edificación >10.000 m2 o requiere otra repartición).
 - [[oguc-2.1.19]] — Predios rústicos: subdivisión libre en lotes de 0,5 ha o más (DL 3.516, con certificado SAG); lotes menores y construcciones del art. 55 LGUC requieren informe Seremi Minvu y autorización Agricultura; vivienda hasta 1.000 UF (presupuesto +30%).
+
+### Interpretado por
+- [[ddu-331]] — Circular DDU 331
+- [[ddu-457]] — Circular DDU 457
 
 ### Es fundamento de
 - [[actor-revisor-independiente]] — Profesional inscrito en el registro MINVU que revisa e informa a la DOM que el proyecto y la obra cumplen la normativa; obligatorio en edificios de uso público, voluntario en lo demás. Reduce plazos y derechos. GENERADO, no es texto oficial.

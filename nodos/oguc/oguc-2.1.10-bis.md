@@ -82,6 +82,11 @@ En aquellos sectores protegidos bajo la categoría de Zona Típica o Zona de Con
 ## Referenciado por
 
 ### Citado por
+- [[ddu-447]] — Circular DDU 447
+- [[ddu-481]] — Circular DDU 481
+- [[ddu-492]] — Circular DDU 492
+- [[ddu-513]] — Circular DDU 513
+- [[ddu-517]] — Circular DDU 517
 - [[oguc-2.1.10]] — El PRC lo elabora la Municipalidad y consta de memoria explicativa (diagnóstico, estudios técnicos), estudio de factibilidad sanitaria, ordenanza local y planos (1:20.000 a 1:2.500), con firma del Alcalde, Asesor Urbanista y arquitecto director.
 - [[oguc-anexo-ds-57-2023]] — Transitorio D.S. 57/2023: las nuevas exigencias no rigen para planes iniciados antes de su publicación; regula el envío mensual de información de las DOM, y la actualización a 10 años de planes (2 años; 5 si es modificación integral).
 

@@ -68,6 +68,15 @@ Una vez aprobados y para todos los efectos legales, los nuevos antecedentes reem
 ## Referenciado por
 
 ### Citado por
+- [[ddu-165]] — Circular DDU 165
+- [[ddu-184]] — Circular DDU 184
+- [[ddu-291]] — Circular DDU 291
+- [[ddu-306]] — Circular DDU 306
+- [[ddu-328]] — Circular DDU 328
+- [[ddu-417]] — Circular DDU 417
+- [[ddu-449]] — Circular DDU 449
+- [[ddu-461]] — Circular DDU 461
+- [[ddu-534]] — Circular DDU 534
 - [[oguc-1.2.5]] — Los revisores independientes responden subsidiariamente con el proyectista si su informe favorable acompaña la solicitud. No pueden actuar donde tengan otro rol (salvo vivienda única) y en recepciones informan la conformidad con el proyecto.
 - [[oguc-1.4.16]] — Las modificaciones al proyecto después del permiso se tramitan según arts. 3.1.9 y 5.1.17. En edificios de uso público exigen informe favorable de revisor independiente y de revisor de cálculo estructural.
 - [[oguc-1.6.8]] — Modificaciones durante la obra se tramitan con el mismo procedimiento (art. 5.1.17) antes del término; derechos sobre presupuesto o tabla de costos del Minvu. Variaciones menores pueden informarse con la declaración de término.
@@ -76,10 +85,15 @@ Una vez aprobados y para todos los efectos legales, los nuevos antecedentes reem
 - [[oguc-anexo-ds-68-2026]] — Permisos de edificación sin recepción definitiva pueden acogerse al D.S. 68/2026 mediante modificación de proyecto con aumento de hasta 20% de superficie, sin nuevos destinos, dentro de 2 años.
 
 ### Interpretado por
+- [[ddu-447]] — Circular DDU 447
 - [[ddu-531]] — Circular DDU 531
-- [[ddu-esp-21-07]] — Aplicación artículos 5.1.17. y 5.1.18. de la OGUC.
-- [[ddu-esp-35-09]] — Aplicación de los artículos 5.1.17., 5.2.2. y 5.2.8. de la OGUC, en relación a los procedimientos a seguir para aprobar una modificación de proyecto cuando una obra ha sido aprobada como "obra gruesa habitable"
-- [[ddu-esp-91-07]] — Aplicación artículos 5.1.17, 5.1.20. OGUC, Modificación de proyecto aprobado y cambio de profesional responsable, para obras menores
+- [[ddu-542]] — Circular DDU 542
+- [[ddu-esp-06-07]] — Circular DDU-Específica N° 06/2007
+- [[ddu-esp-21-07]] — Circular DDU-Específica N° 21/2007
+- [[ddu-esp-21-10]] — Circular DDU-Específica N° 21/2010
+- [[ddu-esp-23-07]] — Circular DDU-Específica N° 23/2007
+- [[ddu-esp-35-09]] — Circular DDU-Específica N° 35/2009
+- [[ddu-esp-91-07]] — Circular DDU-Específica N° 91/2007
 - [[ddu-esp-95-07]] — Circular DDU-Específica N° 95/2007
 
 ### Es fundamento de

@@ -82,3 +82,10 @@ Jefe División de Desarrollo Urbano
 
 - (No oficial) Número de DDU-Específica "39", de circular "0659" y fecha "26 AGO. 2009" manuscritos/timbrados en el original.
 - En la firma, el nombre aparece sobreimpreso parcialmente con la palabra "JEFE"; se transcribe el nombre completo.
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Mencionado en
+- [[tema-constructibilidad-ocupacion-densidad]] — Entrada para coeficientes de constructibilidad y ocupación de suelo, densidad (hab/ha, 2,8 y 1,4 hab/vivienda), cómo se calcula la superficie edificada (100%/50%, subterráneos) y predios en dos zonas. GENERADO.
+<!-- generado:fin -->

@@ -145,7 +145,8 @@ Los depósitos de vehículos deberán contar con una cantidad mínima de servici
 ## Referenciado por
 
 ### Interpretado por
-- [[ddu-esp-31-09]] — Aplicación artículo 4.13.7. de la OGUC, respecto de emplazamiento y acceso a Terminales de Locomoción Colectiva Urbana conforme a usos de suelo admitidos por el IPT
+- [[ddu-205]] — Circular DDU 205
+- [[ddu-esp-31-09]] — Circular DDU-Específica N° 31/2009
 
 ### Mencionado en
 - [[oguc-titulo-4-cap-13]] — Terminales de locomoción colectiva urbana: terminales de vehículos y depósitos, terminales externos y estaciones de intercambio modal (arts. 4.13.1 a 4.13.12).

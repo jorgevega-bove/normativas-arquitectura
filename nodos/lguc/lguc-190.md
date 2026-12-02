@@ -26,6 +26,9 @@ Con todo, siempre que el último día de un plazo contemplado en esta ley sea in
 ## Referenciado por
 
 ### Citado por
+- [[ddu-493]] — Circular DDU 493
+- [[ddu-513]] — Circular DDU 513
+- [[ddu-525]] — Circular DDU 525
 - [[ley-20958-1]] — Modifica la LGUC: planos de detalle (art. 28 ter) y Título V (arts. 168-186) con mitigaciones viales (informe IMIV, plazo de 60 días), aportes al espacio público en dinero u obras, planes de inversión y aportes reembolsables.
 
 ### Interpretado por

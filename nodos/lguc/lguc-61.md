@@ -24,6 +24,9 @@ La desafectación de bienes nacionales de uso público se tramitará, por consig
 <!-- generado:inicio -->
 ## Referenciado por
 
+### Interpretado por
+- [[ddu-087]] — Circular DDU 87
+
 ### Mencionado en
 - [[lguc-titulo-2-cap-4]] — Uso del suelo urbano: artículos 57 a 64 (incluidos 59 bis y 60 bis).
 - [[tema-cambio-destino-usos-suelo]] — Tipos de uso de suelo, clases y escalas de equipamiento, actividades en una vivienda, usos congelados, patentes y autorización de cambio de destino. GENERADO, no es texto oficial.

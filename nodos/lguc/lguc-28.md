@@ -33,8 +33,17 @@ Excepcionalmente, si un plan regulador intercomunal o metropolitano modifica nor
 ## Referenciado por
 
 ### Citado por
+- [[ddu-296]] — Circular DDU 296
+- [[ddu-411]] — Circular DDU 411
+- [[ddu-473]] — Circular DDU 473
+- [[ddu-481]] — Circular DDU 481
+- [[ddu-492]] — Circular DDU 492
 - [[lguc-93]] — Las normas urbanísticas especiales no modifican el plan comunal ni pueden alterar límite urbano, utilidad pública, riesgos o áreas de protección, ni aplicarse en suelos de valor natural o regidos por plan intercomunal (salvo supletorio).
 - [[oguc-2.1.10-bis]] — Materias del Plan Regulador Comunal: límite urbano, vialidad, utilidad pública, conservación histórica, zonificación (usos, constructibilidad, alturas, rasantes, densidad), integración social, cierros e incentivos (no en zonas típicas).
+
+### Interpretado por
+- [[ddu-279]] — Circular DDU 279
+- [[ddu-530]] — Circular DDU 530
 
 ### Mencionado en
 - [[lguc-titulo-2-cap-2-parrafo-preliminar]] — Ámbitos de competencia y medidas de transparencia en la planificación urbana: artículos 28 a 28 undecies.

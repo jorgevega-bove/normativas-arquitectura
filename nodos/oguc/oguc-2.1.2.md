@@ -38,8 +38,13 @@ En aquellas zonas urbanas que no estén normadas por un Plan Regulador Comunal o
 ## Referenciado por
 
 ### Citado por
+- [[ddu-492]] — Circular DDU 492
+- [[ddu-510]] — Circular DDU 510
 - [[ddu-518]] — Circular DDU 518
 - [[oguc-1.4.4]] — La DOM emite el Certificado de Informaciones Previas (CIP) en 7 días (15 sin catastro) con las normas urbanísticas del predio; vale mientras no cambie la normativa. Detalla su contenido y el reclamo ante la Seremi.
+
+### Interpretado por
+- [[ddu-481]] — Circular DDU 481
 
 ### Es fundamento de
 - [[tramite-certificado-informaciones-previas]] — Cómo pedir a la DOM el certificado con las normas urbanísticas que rigen un predio: quién puede pedirlo (cualquier interesado), formulario 5.1 con croquis, plazo de 7 días (15 sin catastro), contenido, vigencia mientras no cambien las normas, y reclamo ante la SEREMI si no se ajusta a derecho. Sirve también como certificado de número y de afectación a utilidad pública. GENERADO, no es texto oficial.

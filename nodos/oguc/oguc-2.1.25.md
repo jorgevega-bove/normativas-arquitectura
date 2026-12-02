@@ -34,11 +34,14 @@ Los destinos correspondientes a establecimientos de larga estadía para el adult
 ## Referenciado por
 
 ### Citado por
+- [[ddu-205]] — Circular DDU 205
 - [[oguc-4.1.10]] — Acondicionamiento térmico de la envolvente en uso residencial y equipamiento de educación y salud: transmitancia U máxima por zona térmica A a I (NCh 1079) para techumbre, muros, piso y puertas; ventanas, condensación, infiltración y ventilación.
 
 ### Interpretado por
-- [[ddu-333]] — Artículos 2.1.25. - 2.1.33. y 4.7.1. de la Ordenanza General de Urbanismo y Construcciones (OGUC)
-- [[ddu-esp-54-07]] — Aplicación artículo 2.1.25. de la OGUC
+- [[ddu-286]] — Circular DDU 286
+- [[ddu-333]] — Circular DDU 333
+- [[ddu-esp-33-09]] — Circular DDU-Específica N° 33/2009
+- [[ddu-esp-54-07]] — Circular DDU-Específica N° 54/2007
 
 ### Mencionado en
 - [[oguc-titulo-2-cap-1]] — Planificación urbana y sus instrumentos: planes intercomunales, comunales y seccionales, límite urbano, imagen objetivo, participación, clases de equipamiento, usos de suelo y normas urbanísticas (arts. 2.1.1 a 2.1.43).

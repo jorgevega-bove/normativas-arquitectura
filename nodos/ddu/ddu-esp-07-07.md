@@ -101,3 +101,13 @@ Art. 4.1.10 y 4.3.2. ambos listados son independientes
 ## Notas
 
 - (No oficial) En el numeral 5 el original dice "condicionamiento térmico" (en lugar de "acondicionamiento"); se conserva tal cual. En la distribución, "Sra. Ministro" también es literal.
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Mencionado en
+- [[tema-distanciamientos-adosamiento]] — Entrada para distanciamientos a deslindes (tabla del art. 2.6.3), adosamiento (40%, 3,5 m, 45°, muro F-60; art. 2.6.2), vanos hacia el vecino y distancias entre edificios de un mismo proyecto. GENERADO.
+- [[tema-eficiencia-energetica]] — Entrada para acondicionamiento térmico (art. 4.1.10 OGUC, texto D.S. 15 vigente desde 28.11.2025): transmitancia por zona, condensación, infiltración; permiso, recepción y PPDA. GENERADO.
+- [[tema-seguridad-incendio]] — Entrada para seguridad contra incendio (Cap. 4.3 OGUC): tipos a–d y resistencia F, muros cortafuego, zona vertical de seguridad, detección, alumbrado, redes, compartimentación y Bomberos. GENERADO.
+- [[tema-sistemas-agrupamiento]] — Entrada para los tipos de agrupamiento (aislada, pareada, continua), el pareo simultáneo, la edificación continua y sus excepciones, aislada sobre continua y ampliaciones de casas pareadas. GENERADO.
+<!-- generado:fin -->

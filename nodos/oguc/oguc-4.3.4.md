@@ -124,7 +124,9 @@ Para los destinos indicados en la TABLA 3, cuando no se presente un Estudio de C
 - [[oguc-4.12.8]] — Locales de forraje o materiales inflamables deben tener resistencia al fuego equivalente a los establecimientos de bodegaje de la Tabla 3 del art. 4.3.4.
 
 ### Interpretado por
-- [[ddu-esp-40-09]] — Aplicación artículos 4.3.1., 4.3.3., 4.3.4. y 4.3.5. de la OGUC, en lo relativo a exigencias de protección contra incendio, en el caso de un proyecto destinado a estadio, el cual contempla una estructura de techumbre…
+- [[ddu-287]] — Circular DDU 287
+- [[ddu-386]] — Circular DDU 386
+- [[ddu-esp-40-09]] — Circular DDU-Específica N° 40/2009
 
 ### Mencionado en
 - [[oguc-titulo-4-cap-3]] — Seguridad contra incendio: resistencia al fuego, clasificación de edificios, compartimentación, extintores, redes, detección y alarma (arts. 4.3.1 a 4.3.29).

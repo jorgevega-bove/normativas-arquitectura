@@ -39,6 +39,10 @@ Si se da algunas de las causales anteriores se ordenará de inmediato, mediante 
 <!-- generado:inicio -->
 ## Referenciado por
 
+### Interpretado por
+- [[ddu-542]] — Circular DDU 542
+- [[ddu-esp-19-07]] — Circular DDU-Específica N° 19/2007
+
 ### Es fundamento de
 - [[actor-constructor]] — Profesional competente (o empresa que actúa por uno) a cargo de ejecutar la obra: mantiene en obra el Libro de Obras, el legajo y las medidas de gestión y control de calidad, informa y declara su cumplimiento al terminar y responde por fallas de construcción. GENERADO, no es texto oficial.
 - [[tramite-declaracion-jurada-inicio-obras]] — Procedimiento obligatorio, en vez del permiso, para las obras que la OGUC enumera (alteraciones, reparaciones, reconstrucciones y demoliciones fuera de áreas patrimoniales, ampliaciones de vivienda social, ciertas obras nuevas y obras menores, piscinas a ≤1,5 m del deslinde, edificaciones complementarias al área verde, edificación, ampliación, reconstrucción y reposición de viviendas en zonas de catástrofe): formulario, antecedentes, 0,75 % de derechos, archivo sin revisión previa y vigencia de 3 años. GENERADO, no es texto oficial.

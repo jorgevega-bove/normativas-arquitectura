@@ -75,6 +75,10 @@ De las cesiones gratuitas y obligatorias de los proyectos que generen crecimient
 ## Referenciado por
 
 ### Citado por
+- [[ddu-447]] — Circular DDU 447
+- [[ddu-449]] — Circular DDU 449
+- [[ddu-509]] — Circular DDU 509
+- [[ddu-534]] — Circular DDU 534
 - [[oguc-2.1.42]] — Los decretos supremos de Zonas de Remodelación y de Construcción Obligatoria pueden fijar cesiones menores a las de los arts. 2.2.5 y 6.2.1.
 - [[oguc-2.2.4]] — El propietario debe urbanizar y ceder en loteos, en copropiedad con predio afecto a utilidad pública (máx. 44% del predio) y en divisiones afectas (máx. 30%). Puede urbanizar y ceder más, con aprobación municipal y un solo permiso.
 - [[oguc-2.2.5-bis]] — Cesiones por densificación: % = (densidad de ocupación x 11)/2.000 hasta 8.000 personas/ha y 44% sobre ese valor; solo cuenta el incremento de carga de ocupación; el equipamiento no menor a 200 m2; se perfecciona en la recepción.
@@ -83,11 +87,16 @@ De las cesiones gratuitas y obligatorias de los proyectos que generen crecimient
 - [[oguc-6.2.2]] — En conjuntos de viviendas sociales, progresivas e infraestructura sanitaria se construye el equipamiento comunitario mínimo del MINVU en los terrenos cedidos, salvo densificaciones de una vivienda más y zonas de remodelación.
 
 ### Interpretado por
-- [[ddu-343]] — Aplicación artículo 2.2.5. de la OGUC. Sobre improcedencia de cesión obligatoria dispuesta por artículo 70 LGUC, en predio distinto al que genera el loteo.
-- [[ddu-esp-12-10]] — Aplicación de los artículos 2.1.17. y 2.2.5. de la OGUC sobre cálculo de densidad bruta en un proyecto de loteo de viviendas con construcción simultánea, en los casos de predios afectados por áreas de riesgo.
-- [[ddu-esp-17-09]] — Normas urbanísticas aplicables a los terrenos que son cedidos para equipamiento conforme artículo 70 de la LGUC y artículo 2.2.5. de la OGUC, emplazados en zona residencial exclusiva del PRC
-- [[ddu-esp-43-09]] — Aplicación artículo 2.2.5., 6.2.2. y 6.2.5. de la OGUC en lo relativo a cesiones de terrenos para equipamiento en loteos con construcción simultánea y loteos DFL-2.
-- [[ddu-esp-79-07]] — Emplazamiento de áreas verdes - cedidas en virtud del Art. 2.2.5. OGUC-, en las franjas de servidumbre de redes de infraestructura
+- [[ddu-205]] — Circular DDU 205
+- [[ddu-343]] — Circular DDU 343
+- [[ddu-547]] — Circular DDU 547
+- [[ddu-esp-12-10]] — Circular DDU-Específica N° 12/2010
+- [[ddu-esp-17-09]] — Circular DDU-Específica N° 17/2009
+- [[ddu-esp-31-10]] — Circular DDU-Específica N° 31/2010
+- [[ddu-esp-41-07]] — Circular DDU-Específica N° 41/2007
+- [[ddu-esp-43-09]] — Circular DDU-Específica N° 43/2009
+- [[ddu-esp-48-09]] — Circular DDU-Específica N° 48/2009
+- [[ddu-esp-79-07]] — Circular DDU-Específica N° 79/2007
 
 ### Es fundamento de
 - [[doc-plano-loteo]] — Plano del loteo o de la división afecta a escala no menor de 1:1.000 con curvas de nivel, lotes, trazados y perfiles de vías nuevas, accesibilidad, cesiones, riesgos y cuadro de superficies con porcentajes de cesiones obligatorias y voluntarias (art. 3.1.4 N° 5 OGUC); al recibir las obras se entrega el plano definitivo. GENERADO, no es texto oficial.

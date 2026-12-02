@@ -23,7 +23,12 @@ relaciones:
 ## Referenciado por
 
 ### Citado por
+- [[ddu-435]] — Circular DDU 435
+- [[ddu-511]] — Circular DDU 511
 - [[oguc-3.1.8]] — La DOM otorga el permiso de loteo, urbanización o división si cumple normas y antecedentes; resuelve en 30 días (15 con revisor independiente). Con observaciones, acta única y 60 días para subsanar, o rechazo. Derechos rebajados 30% con revisor.
+
+### Interpretado por
+- [[ddu-547]] — Circular DDU 547
 
 ### Es fundamento de
 - [[tramite-loteo]] — Cómo aprobar ante la DOM la división de un terreno con apertura de calles: anteproyecto opcional (art. 3.1.4), permiso de loteo y urbanización (art. 3.1.5), cesiones obligatorias del art. 70 LGUC y 2.2.5 OGUC más cesiones voluntarias con autorización municipal (D.S. 5/2025), verificación de la DOM con acta de observaciones y 60 días para subsanar, derechos del 2 % del avalúo fiscal, prohibición de vender lotes antes de recibir o garantizar la urbanización; variantes con construcción simultánea y loteo D.F.L. 2. GENERADO, no es texto oficial.

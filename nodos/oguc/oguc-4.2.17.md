@@ -27,8 +27,9 @@ relaciones:
 - [[oguc-4.2.13]] — Distancia máxima de 40 m desde la puerta de un departamento, oficina o local hasta la escalera de evacuación en pisos distintos al de salida; 60 m con rociadores automáticos y Estudio de Seguridad.
 
 ### Interpretado por
-- [[ddu-337]] — Artículo 4.2.17. Ordenanza General de Urbanismo y Construcciones (OGUC),
-- [[ddu-esp-51-09]] — Aplicación artículos 4.2.17. y 4.3.27. de OGUC
+- [[ddu-336]] — Circular DDU 336
+- [[ddu-337]] — Circular DDU 337
+- [[ddu-esp-51-09]] — Circular DDU-Específica N° 51/2009
 
 ### Mencionado en
 - [[oguc-titulo-4-cap-2]] — Condiciones generales de seguridad: carga de ocupación, alturas mínimas, barandas, vías de evacuación, escaleras, pasillos, rampas, puertas de escape y señalización (arts. 4.2.1 a 4.2.29).

@@ -70,7 +70,11 @@ La imagen objetivo aprobada en estos términos podrá utilizarse para tramitar l
 ## Referenciado por
 
 ### Citado por
+- [[ddu-437]] — Circular DDU 437
+- [[ddu-466]] — Circular DDU 466
+- [[ddu-523]] — Circular DDU 523
 - [[ddu-526]] — Circular DDU 526
+- [[ddu-550]] — Circular DDU 550
 - [[lguc-28-undecies]] — El Minvu mantiene un Portal Único con un observatorio de precios del suelo (datos del SII), un sistema sobre la elaboración de los IPT y otro sobre el estado de tramitación de permisos. Su incumplimiento es grave falta de probidad.
 - [[lguc-36]] — La Seremi Minvu elabora el anteproyecto de plan intercomunal o metropolitano con imagen objetivo, informe ambiental y consulta pública; las municipalidades opinan en 30 días (silencio es aprobación) y luego pasa al gobierno regional.
 - [[lguc-43]] — El municipio elabora el anteproyecto de plan comunal; opinan el gobierno regional (30 días) y la Seremi (20 días hábiles); luego audiencias (máx. 60 días), exposición de 30 días mínimo y aprobación del concejo en 60 días (silencio aprueba).
@@ -86,6 +90,15 @@ La imagen objetivo aprobada en estos términos podrá utilizarse para tramitar l
 - [[oguc-2.1.13]] — Enmiendas simplificadas al PRC (art. 45 LGUC) aprobadas por el Concejo: altura y densidad +-20% (50% con incentivos), constructibilidad, ocupación y predial 30% (50%), antejardín hasta 100%, cierros, rasantes, estacionamientos; sin imagen objetivo.
 - [[oguc-2.1.15]] — Sin PRC vigente se pueden aprobar Planes Seccionales (con vivienda de interés público si son residenciales) y Planes Seccionales de Zona de Remodelación; fija contenido de memoria, ordenanza y planos, exentos de imagen objetivo.
 - [[oguc-6.1.12]] — Define como proyectos Serviu del art. 50 LGUC los dirigidos a la marginalidad habitacional, y su procedimiento para modificar planes reguladores: solicitud a la Seremi, consulta al municipio (30 días), decreto supremo del Minvu y Diario Oficial.
+
+### Interpretado por
+- [[ddu-405]] — Circular DDU 405
+- [[ddu-438]] — Circular DDU 438
+- [[ddu-481]] — Circular DDU 481
+- [[ddu-492]] — Circular DDU 492
+- [[ddu-493]] — Circular DDU 493
+- [[ddu-530]] — Circular DDU 530
+- [[ddu-538]] — Circular DDU 538
 
 ### Mencionado en
 - [[lguc-titulo-2-cap-2-parrafo-preliminar]] — Ámbitos de competencia y medidas de transparencia en la planificación urbana: artículos 28 a 28 undecies.

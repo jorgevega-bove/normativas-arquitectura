@@ -25,6 +25,9 @@ El control de calidad de los materiales establecidos en el inciso anterior será
 <!-- generado:inicio -->
 ## Referenciado por
 
+### Citado por
+- [[ddu-esp-72-07]] — Circular DDU-Específica N° 72/2007
+
 ### Mencionado en
 - [[oguc-titulo-5-cap-5]] — Capítulo sobre materiales de construcción (arts. 5.5.1 a 5.5.7).
 <!-- generado:fin -->

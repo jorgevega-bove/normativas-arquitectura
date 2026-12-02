@@ -27,11 +27,18 @@ Una obra se entenderá iniciada una vez realizados los trazados y comenzadas las
 ## Referenciado por
 
 ### Citado por
+- [[ddu-351]] — Circular DDU 351
+- [[ddu-esp-17-07]] — Circular DDU-Específica N° 17/2007
 - [[oguc-6.1.9]] — En viviendas de 1 y 2 pisos de proyectos del art. 6.1.8 se puede proyectar la envolvente y estructura de una ampliación futura, pagando su derecho municipal con el permiso y dando aviso de inicio de obras a la DOM.
 
 ### Interpretado por
-- [[ddu-195]] — Aplicación artículo 1.4.17. de la OGUC
+- [[ddu-169]] — Circular DDU 169
+- [[ddu-195]] — Circular DDU 195
+- [[ddu-350]] — Circular DDU 350
+- [[ddu-429]] — Circular DDU 429
+- [[ddu-462]] — Circular DDU 462
 - [[ddu-533]] — Circular DDU 533
+- [[ddu-esp-23-07]] — Circular DDU-Específica N° 23/2007
 
 ### Es fundamento de
 - [[doc-permiso-edificacion]] — Resolución de la DOM que autoriza la obra, entregada como cartón identificatorio, boleta y legajo de antecedentes timbrado dentro de 3 días hábiles desde el pago; su fotocopia se pide para modificar el proyecto. GENERADO, no es texto oficial.

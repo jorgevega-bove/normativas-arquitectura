@@ -75,9 +75,22 @@ d) Establecer los usos de suelo, para los efectos de la aplicación del artícul
 ## Referenciado por
 
 ### Citado por
+- [[ddu-469]] — Circular DDU 469
+- [[ddu-492]] — Circular DDU 492
+- [[ddu-517]] — Circular DDU 517
+- [[ddu-esp-42-09]] — Circular DDU-Específica N° 42/2009
 - [[oguc-2.1.8]] — Documentos del Plan Regulador Intercomunal: Memoria Explicativa (objetivos, diagnóstico, estudios de movilidad, energía, sanitaria, riesgos y protección, participación, EAE), Ordenanza y Planos.
 - [[oguc-2.1.9-bis]] — Enmiendas no sustantivas al plan intercomunal: densidades +-20%, áreas verdes bajo 5%, vialidad, usos productivos; municipios opinan en 30 días, exposición 30 días y observaciones 15 días; aprueba el Consejo Regional sin imagen objetivo.
 - [[oguc-2.1.10-bis]] — Materias del Plan Regulador Comunal: límite urbano, vialidad, utilidad pública, conservación histórica, zonificación (usos, constructibilidad, alturas, rasantes, densidad), integración social, cierros e incentivos (no en zonas típicas).
+
+### Interpretado por
+- [[ddu-219]] — Circular DDU 219
+- [[ddu-267]] — Circular DDU 267
+- [[ddu-269]] — Circular DDU 269
+- [[ddu-279]] — Circular DDU 279
+- [[ddu-481]] — Circular DDU 481
+- [[ddu-538]] — Circular DDU 538
+- [[ddu-540]] — Circular DDU 540
 
 ### Mencionado en
 - [[oguc-titulo-2-cap-1]] — Planificación urbana y sus instrumentos: planes intercomunales, comunales y seccionales, límite urbano, imagen objetivo, participación, clases de equipamiento, usos de suelo y normas urbanísticas (arts. 2.1.1 a 2.1.43).

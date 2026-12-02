@@ -26,6 +26,8 @@ La Dirección de Obras Municipales deberá comunicar oportunamente al supervisor
 ## Referenciado por
 
 ### Citado por
+- [[ddu-181]] — Circular DDU 181
+- [[ddu-542]] — Circular DDU 542
 - [[oguc-1.6.7]] — Las obras deben ejecutarse conforme a la declaración jurada en 3 años desde su archivo, o se debe presentar una nueva. El constructor mantiene Libro de Obras y control de calidad, que se entregan con la declaración de término.
 - [[oguc-5.8.1]] — El propietario amenazado por maquinarias, grúas o andamios de una obra vecina puede pedir inspección a la DOM, que atiende según el art. 5.1.22; los daños se rigen por los arts. 18 y 19 de la LGUC.
 - [[oguc-5.8.11]] — Antes de excavar subterráneos junto a la vía pública se avisa a las empresas de servicios. Si la excavación llega al nivel de cimientos vecinos se exige informe de ingeniero civil con medidas para no afectarlos.

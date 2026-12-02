@@ -27,6 +27,10 @@ relaciones:
 ### Citado por
 - [[lguc-116-bis-f]] — Torres de antenas de más de 12 m exigen permiso de instalación de la DOM, con requisitos de diseño, notificación a vecinos y distanciamientos; municipios fijan zonas preferentes en espacio público.
 
+### Interpretado por
+- [[ddu-511]] — Circular DDU 511
+- [[ddu-525]] — Circular DDU 525
+
 ### Es fundamento de
 - [[tramite-copropiedad-inmobiliaria]] — Cómo obtener de la DOM el certificado que acoge un edificio o conjunto al régimen de copropiedad (condominio tipo A de unidades en terreno común, o tipo B de sitios urbanizados): primer reglamento por escritura pública inscrito en el Conservador, planos de copropiedad, cumplimiento de exigencias urbanas de la Ley 21.442; plazo de 30 días corridos; archivo de planos y certificado en el Conservador. GENERADO, no es texto oficial.
 - [[tramite-permiso-edificacion-obra-nueva]] — Cómo obtener de la DOM el permiso para construir un edificio nuevo: documentos (art. 5.1.6 OGUC), plazos (art. 118 LGUC), derechos (1,5 % del presupuesto), revisor independiente, anteproyecto opcional y casos en que se usa declaración jurada en vez de permiso. GENERADO, no es texto oficial.

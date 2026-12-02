@@ -40,6 +40,10 @@ Previa autorización de la Secretaría Regional Ministerial de Vivienda y Urbani
 ## Referenciado por
 
 ### Citado por
+- [[ddu-435]] — Circular DDU 435
+- [[ddu-455]] — Circular DDU 455
+- [[ddu-534]] — Circular DDU 534
+- [[ddu-esp-02-07]] — Circular DDU-Específica N° 02/2007
 - [[oguc-2.1.19]] — Predios rústicos: subdivisión libre en lotes de 0,5 ha o más (DL 3.516, con certificado SAG); lotes menores y construcciones del art. 55 LGUC requieren informe Seremi Minvu y autorización Agricultura; vivienda hasta 1.000 UF (presupuesto +30%).
 - [[oguc-2.2.10]] — Grados mínimos de urbanización exigidos para subdividir o urbanizar en área rural (art. 55 LGUC): agua potable, alcantarillado, aguas lluvias, pavimentación y electricidad; casos especiales de viviendas hasta 1.000 UF.
 - [[oguc-3.1.7]] — Subdivisión y urbanización fuera del límite urbano: trámite ante la Seremi de Agricultura (45 días, informe SAG) y la Seremi Minvu (30 días), luego la DOM. Exige IMIV si genera crecimiento urbano y conexión con una vía pública (2.2.4 Bis A).
@@ -47,7 +51,7 @@ Previa autorización de la Secretaría Regional Ministerial de Vivienda y Urbani
 - [[oguc-7.2.3]] — Permisos simplificados en zonas de catástrofe para reconstruir viviendas o edificaciones dañadas, edificar nuevas dentro de un plan y reponer (aumento máx. 20%); solo normas urbanísticas básicas; declaración jurada de inicio si no hay restricciones.
 
 ### Interpretado por
-- [[ddu-133]] — Aplicación del artículo 6.3.3. de la O.G.U.C..
+- [[ddu-133]] — Circular DDU 133
 
 ### Mencionado en
 - [[oguc-titulo-6-cap-3]] — Ejecución de las obras de urbanización de viviendas económicas (arts. 6.3.1 a 6.3.4).

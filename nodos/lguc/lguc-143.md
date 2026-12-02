@@ -44,6 +44,12 @@ Se deberá mantener en el lugar de la obra, en forma permanente y actualizada, u
 - [[lguc-18]] — Responsabilidad por fallas de construcción: primer vendedor, arquitecto, calculista, mecánico de suelos, especialistas, constructor e ITO. Prescriben en 10 años (estructura), 5 (instalaciones) y 3 (terminaciones) desde la recepción.
 - [[lguc-142]] — La DOM fiscaliza las obras de edificación y urbanización y el destino de los edificios, con libre acceso de funcionarios y revisores independientes; Bomberos inspeccionan seguridad contra incendio en obra y tras la recepción e informan al DOM.
 
+### Interpretado por
+- [[ddu-273]] — Circular DDU 273
+- [[ddu-287]] — Circular DDU 287
+- [[ddu-511]] — Circular DDU 511
+- [[ddu-513]] — Circular DDU 513
+
 ### Es fundamento de
 - [[actor-constructor]] — Profesional competente (o empresa que actúa por uno) a cargo de ejecutar la obra: mantiene en obra el Libro de Obras, el legajo y las medidas de gestión y control de calidad, informa y declara su cumplimiento al terminar y responde por fallas de construcción. GENERADO, no es texto oficial.
 - [[actor-inspector-tecnico-obra]] — Profesional independiente del constructor, inscrito en el registro MINVU, que supervisa que la obra se ejecute conforme a las normas técnicas, al permiso y a sus modificaciones; obligatorio en edificios de uso público; informa en la recepción definitiva. GENERADO, no es texto oficial.

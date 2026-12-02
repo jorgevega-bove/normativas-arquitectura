@@ -110,6 +110,20 @@ En los casos que el interesado considere que el Certificado de Informaciones Pre
 <!-- generado:inicio -->
 ## Referenciado por
 
+### Citado por
+- [[ddu-165]] — Circular DDU 165
+- [[ddu-171]] — Circular DDU 171
+- [[ddu-297]] — Circular DDU 297
+- [[ddu-449]] — Circular DDU 449
+- [[ddu-504]] — Circular DDU 504
+- [[ddu-547]] — Circular DDU 547
+
+### Interpretado por
+- [[ddu-312]] — Circular DDU 312
+- [[ddu-385]] — Circular DDU 385
+- [[ddu-400]] — Circular DDU 400
+- [[ddu-esp-87-07]] — Circular DDU-Específica N° 87/2007
+
 ### Es fundamento de
 - [[actor-dom]] — Unidad municipal que emite certificados de informaciones previas, aprueba anteproyectos, otorga permisos, recibe obras, archiva declaraciones juradas y fiscaliza. GENERADO, no es texto oficial.
 - [[doc-certificado-informaciones-previas]] — Certificado que emite la DOM con las normas urbanísticas aplicables a un predio; es el punto de partida del anteproyecto y del permiso. GENERADO, no es texto oficial.

@@ -27,6 +27,9 @@ El propietario, el arquitecto y los demás profesionales que suscriban la declar
 ### Citado por
 - [[oguc-1.6.3]] — Casos en que basta una declaración jurada de inicio de obras previo pago de derechos: obras menores listadas en 5.1.4, 5.1.6 y 7.2.3, edificaciones complementarias al área verde y piscinas privadas a 1,5 m o menos del deslinde.
 
+### Interpretado por
+- [[ddu-542]] — Circular DDU 542
+
 ### Es fundamento de
 - [[actor-arquitecto-proyectista]] — Arquitecto autor del proyecto: firma la solicitud y los planos, responde por superficies y niveles declarados, y en una sola vivienda puede informar bajo declaración jurada o actuar como revisor. GENERADO, no es texto oficial.
 - [[form-1.1.2.1.1]] — Formulario obligatorio para habilitar por declaración jurada (sin permiso) las obras menores del párrafo final de la letra B del numeral 1 del art. 5.1.4 OGUC: obras del subsidio rural DS 10/2015 y ampliaciones de equipamiento (no salud ni educación) de hasta 100 personas con revisor independiente. No sirve para ampliar una vivienda común. GENERADO, no es texto oficial.

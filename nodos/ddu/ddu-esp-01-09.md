@@ -96,3 +96,16 @@ Jefe División Desarrollo Urbano
 
 - (No oficial) Erratas del original conservadas: "sin limitación de la superficies" (num. 2), "en el en el Título 4" y "en toda el área" (num. 5).
 - Número de DDU-Específica "01" y de circular "0001" manuscritos/timbrados en el original.
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Citado por
+- [[ddu-esp-12-09]] — Circular DDU-Específica N° 12/2009
+
+### Es fundamento de
+- [[tramite-permiso-obra-menor]] — Cómo ampliar una edificación con recepción definitiva hasta 100 m², modificarla sin tocar la estructura o ampliar una vivienda social con el permiso simplificado del art. 5.1.4 OGUC: antecedentes, plazo de 15 días, derechos, casos que deben ir por declaración jurada y obras del art. 5.1.2 que no necesitan permiso. GENERADO, no es texto oficial.
+
+### Mencionado en
+- [[tema-obras-menores-sin-permiso]] — Obras sin permiso (art. 5.1.2), permiso de obra menor (hasta 100 m² acumulados), ampliación de vivienda social y casos de declaración jurada de inicio. GENERADO, no es texto oficial.
+<!-- generado:fin -->

@@ -26,6 +26,10 @@ relaciones:
 <!-- generado:inicio -->
 ## Referenciado por
 
+### Interpretado por
+- [[ddu-511]] — Circular DDU 511
+- [[ddu-513]] — Circular DDU 513
+
 ### Mencionado en
 - [[lguc-titulo-final]] — Título final de la LGUC: artículos 187 a 191.
 - [[tema-plazos-silencio-administrativo]] — Plazos de la DOM (25 días hábiles, art. 118 LGUC), silencio negativo, acta de observaciones, vigencias, reclamo ante la SEREMI y cómputo de días. GENERADO, no es texto oficial.

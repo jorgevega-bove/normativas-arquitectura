@@ -39,6 +39,7 @@ Los estudios, proyectos, obras y medidas que se materialicen de acuerdo a los tr
 ## Referenciado por
 
 ### Citado por
+- [[ddu-542]] — Circular DDU 542
 - [[def-oguc-aportes-al-espacio-publico]] — Monto equivalente al avalúo fiscal del terreno a ceder, pagado en dinero o en estudios, proyectos y obras, que reemplaza las cesiones del artículo 70 LGUC (artículo 179).
 - [[ley-20958-1]] — Modifica la LGUC: planos de detalle (art. 28 ter) y Título V (arts. 168-186) con mitigaciones viales (informe IMIV, plazo de 60 días), aportes al espacio público en dinero u obras, planes de inversión y aportes reembolsables.
 - [[ley-20958-3]] — Modifica la ley orgánica de Municipalidades: el municipio elabora y ejecuta el plan de inversiones en movilidad, recauda los aportes en cuenta especial, se pronuncia sobre informes viales y rinde cuenta de ellos.
@@ -56,7 +57,12 @@ Los estudios, proyectos, obras y medidas que se materialicen de acuerdo a los tr
 - [[oguc-5.2.6]] — La recepción definitiva solo se pide con la obra terminada y la urbanización recibida; se acompañan el expediente completo y certificados de agua, electricidad, gas, ascensores, informe de control de calidad y otros.
 
 ### Interpretado por
-- [[ddu-551]] — Artículos 129, 175 y 179 de la Ley General de Urbanismo y Construcciones. Artículos 2.2.5. Bis B, 2.2.5. Bis E y 5.2.6. de la Ordenanza General de Urbanismo y Construcciones.
+- [[ddu-447]] — Circular DDU 447
+- [[ddu-448]] — Circular DDU 448
+- [[ddu-449]] — Circular DDU 449
+- [[ddu-511]] — Circular DDU 511
+- [[ddu-513]] — Circular DDU 513
+- [[ddu-551]] — Circular DDU 551
 
 ### Es fundamento de
 - [[doc-acreditacion-mitigaciones-aportes]] — Documentación que acredita (o garantiza con boleta o póliza) la ejecución de las mitigaciones del IMIV, las condiciones del Estudio de Impacto Urbano y el pago o ejecución de los aportes al espacio público o cesiones de la Ley 20.958; requisito de la recepción definitiva y de la DJ de término. GENERADO, no es texto oficial.

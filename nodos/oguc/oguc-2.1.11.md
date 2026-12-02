@@ -80,6 +80,12 @@ Las modificaciones a los Planes Reguladores Comunales se sujetarán al mismo pro
 ## Referenciado por
 
 ### Citado por
+- [[ddu-279]] — Circular DDU 279
+- [[ddu-437]] — Circular DDU 437
+- [[ddu-466]] — Circular DDU 466
+- [[ddu-492]] — Circular DDU 492
+- [[ddu-517]] — Circular DDU 517
+- [[ddu-538]] — Circular DDU 538
 - [[ddu-esp-03-08]] — El beneficio de fusión predial del art. 63 LGUC (+30% de coeficiente de constructibilidad) no permite aumentar la densidad máxima fijada por el plan regulador; esta solo se aumenta por las vías que la circular indica.
 - [[oguc-2.1.6]] — Municipios, gobiernos regionales y servicios informan a la Seremi nueve hitos de elaboración y aprobación de planes reguladores (inicio, imagen objetivo, acuerdo, consulta, aprobación, promulgación, publicación), por lo general en 15 días.
 - [[oguc-2.1.10]] — El PRC lo elabora la Municipalidad y consta de memoria explicativa (diagnóstico, estudios técnicos), estudio de factibilidad sanitaria, ordenanza local y planos (1:20.000 a 1:2.500), con firma del Alcalde, Asesor Urbanista y arquitecto director.
@@ -87,7 +93,11 @@ Las modificaciones a los Planes Reguladores Comunales se sujetarán al mismo pro
 - [[oguc-anexo-ds-33-2002]] — Transitorio del D.S. 33/2002: el nuevo procedimiento de aprobación de planes reguladores comunales rige para los que inicien su tramitación desde su publicación; régimen especial para los ya iniciados.
 
 ### Interpretado por
-- [[ddu-118]] — Artículo 43 de la L.G.U.C. y artículo 2.1.11 de su O.G.U.C.
+- [[ddu-118]] — Circular DDU 118
+- [[ddu-400]] — Circular DDU 400
+- [[ddu-438]] — Circular DDU 438
+- [[ddu-481]] — Circular DDU 481
+- [[ddu-493]] — Circular DDU 493
 
 ### Mencionado en
 - [[oguc-titulo-2-cap-1]] — Planificación urbana y sus instrumentos: planes intercomunales, comunales y seccionales, límite urbano, imagen objetivo, participación, clases de equipamiento, usos de suelo y normas urbanísticas (arts. 2.1.1 a 2.1.43).

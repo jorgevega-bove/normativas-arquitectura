@@ -85,3 +85,10 @@ Jefe División de Desarrollo Urbano
 ## Notas
 
 - (No oficial) La circular trata en general la adecuación de los IPT en trámite a cambios de la LGUC y la OGUC; no interpreta un artículo específico.
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Citado por
+- [[ddu-esp-39-09]] — Circular DDU-Específica N° 39/2009
+<!-- generado:fin -->

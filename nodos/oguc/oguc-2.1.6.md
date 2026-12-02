@@ -48,10 +48,14 @@ Junto con la información señalada en el inciso anterior, se deberá dar cuenta
 ## Referenciado por
 
 ### Citado por
+- [[ddu-455]] — Circular DDU 455
+- [[ddu-550]] — Circular DDU 550
 - [[oguc-7.1.6]] — El decreto supremo que aprueba planes o modificaciones por catástrofe se publica en el Diario Oficial con la ordenanza y los documentos se archivan en varios organismos; si cambia el límite urbano se informa al SII en 5 días.
 
 ### Interpretado por
 - [[ddu-155]] — Precisa la estructura de componentes del Plan Regional de Desarrollo Urbano (naturaleza indicativa, memoria, imagen objetivo, etc.) según el art. 2.1.5 OGUC; complementa la DDU 9.
+- [[ddu-481]] — Circular DDU 481
+- [[ddu-493]] — Circular DDU 493
 - [[ddu-526]] — Circular DDU 526
 
 ### Mencionado en

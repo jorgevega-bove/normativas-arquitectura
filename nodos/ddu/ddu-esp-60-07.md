@@ -84,3 +84,10 @@ DISTRIBUCIÓN.
 20. Mapoteca D.D.U.
 21. Oficina de Partes D.D.U.
 22. Oficina de Partes MINVU
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Mencionado en
+- [[tema-subterraneos]] — Entrada para subterráneos: definición, adosamiento a deslindes y bajo antejardín, ocupación del 70%, constructibilidad, excavaciones y socalzados, evacuación y seguridad. GENERADO.
+<!-- generado:fin -->

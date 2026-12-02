@@ -28,6 +28,10 @@ Esta misma medida podrá imponerse cuando se trate de terrenos con menos de 15 m
 ### Citado por
 - [[ddu-esp-71-07]] — Circular DDU-Específica N° 71/2007
 
+### Interpretado por
+- [[ddu-205]] — Circular DDU 205
+- [[ddu-400]] — Circular DDU 400
+
 ### Mencionado en
 - [[oguc-titulo-2-cap-7]] — Salientes y decoraciones de la edificación sobre la línea de edificación y espacios públicos (arts. 2.7.1 a 2.7.11).
 - [[tema-altura-edificacion]] — Entrada para la altura máxima: cómo se expresa y mide (metros, 3,50 m por piso), mansardas, elementos sobre la azotea, aumentos por conjunto armónico, límites por material y altura sin plan regulador. GENERADO.

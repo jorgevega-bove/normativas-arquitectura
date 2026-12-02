@@ -51,16 +51,20 @@ En caso de edificaciones que ocupen íntegramente el porcentaje señalado, la su
 ## Referenciado por
 
 ### Citado por
+- [[ddu-423]] — Circular DDU 423
+- [[ddu-513]] — Circular DDU 513
+- [[ddu-542]] — Circular DDU 542
+- [[ddu-546]] — Circular DDU 546
 - [[oguc-1.6.3]] — Casos en que basta una declaración jurada de inicio de obras previo pago de derechos: obras menores listadas en 5.1.4, 5.1.6 y 7.2.3, edificaciones complementarias al área verde y piscinas privadas a 1,5 m o menos del deslinde.
 - [[oguc-2.1.24]] — Los IPT definen los usos de suelo de cada zona entre seis tipos: residencial, equipamiento, actividades productivas, infraestructura, espacio público y área verde. Salas cuna y jardines infantiles siempre admitidos; regula antenas y paneles solares.
 - [[oguc-5.1.2]] — Lista las obras que no requieren permiso: no estructurales interiores o de fachada, cierros, mantención, piscinas a más de 1,5 m del deslinde, antenas, paneles solares, jardinería; algunas exigen archivar expediente.
 - [[oguc-5.1.4]] — Antecedentes y trámite para obra menor (15 días), ampliación de vivienda social, regularización anterior a 1959, alteración, reparación, reconstrucción, cambio de destino, demolición e instalaciones de residuos; algunas con declaración jurada.
 
 ### Interpretado por
-- [[ddu-332]] — Aplicación de los artículos 2.1.29. y 2.1.30. de la Ordenanza General de Urbanismo y Construcciones (OGUC).
-- [[ddu-383]] — Aplicación del artículo 2.1.30. de la Ordenanza General de Urbanismo y Construcciones (OGUC), respecto de construcciones en plazas, parques y áreas verdes públicas.
-- [[ddu-419]] — Artículos 116° de Ley General de Urbanismo y Construcciones y Artículos 2.1.30. y 2.1.31. de Ordenanza General de Urbanismo y Construcciones
-- [[ddu-512]] — Artículo 2.1.30. de la Ordenanza General de Urbanismo y Construcciones.
+- [[ddu-332]] — Circular DDU 332
+- [[ddu-383]] — Circular DDU 383
+- [[ddu-419]] — Circular DDU 419
+- [[ddu-512]] — Circular DDU 512
 - [[ddu-527]] — Circular DDU 527
 
 ### Es fundamento de

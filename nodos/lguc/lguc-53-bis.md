@@ -23,6 +23,9 @@ relaciones:
 <!-- generado:inicio -->
 ## Referenciado por
 
+### Interpretado por
+- [[ddu-530]] — Circular DDU 530
+
 ### Mencionado en
 - [[lguc-titulo-2-cap-3]] — Límites urbanos: artículos 52 a 56 (incluido el 53 bis).
 <!-- generado:fin -->

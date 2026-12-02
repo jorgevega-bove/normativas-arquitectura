@@ -90,3 +90,10 @@ DISTRIBUCIÓN.
 ## Notas
 
 - (No oficial) En el timbre de fecha el último dígito del año aparece sobreimpreso/borroso ("201?"); se transcribe 2010 por concordar con el encabezado "DDU ESPECIFICA N° 13 / 2010".
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Mencionado en
+- [[tema-seguridad-incendio]] — Entrada para seguridad contra incendio (Cap. 4.3 OGUC): tipos a–d y resistencia F, muros cortafuego, zona vertical de seguridad, detección, alumbrado, redes, compartimentación y Bomberos. GENERADO.
+<!-- generado:fin -->

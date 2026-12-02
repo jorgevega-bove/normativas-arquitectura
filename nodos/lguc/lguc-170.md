@@ -34,7 +34,12 @@ La estimación de los flujos vehiculares y peatonales inducidos por el proyecto,
 ## Referenciado por
 
 ### Citado por
+- [[ddu-449]] — Circular DDU 449
+- [[ddu-461]] — Circular DDU 461
+- [[ddu-480]] — Circular DDU 480
+- [[ddu-481]] — Circular DDU 481
 - [[ddu-528]] — Circular DDU 528
+- [[ddu-542]] — Circular DDU 542
 - [[def-oguc-mitigaciones-directas]] — Medidas u obras que, según el artículo 170 de la LGUC, deben ejecutar proyectos con crecimiento urbano por extensión o densificación que impacten la movilidad local, definidas en el IMIV.
 - [[ley-20958-1]] — Modifica la LGUC: planos de detalle (art. 28 ter) y Título V (arts. 168-186) con mitigaciones viales (informe IMIV, plazo de 60 días), aportes al espacio público en dinero u obras, planes de inversión y aportes reembolsables.
 - [[lguc-119-bis]] — Permite ejecutar ciertas obras con declaración jurada de inicio de obras firmada por arquitecto, archivada por la DOM con comprobante, sin permiso; la OGUC fija qué obras; cambios menores se informan al término.
@@ -45,6 +50,9 @@ La estimación de los flujos vehiculares y peatonales inducidos por el proyecto,
 - [[oguc-1.1.2]] — Glosario de unos 200 términos técnicos de la Ordenanza (antejardín, rasante, altura, coeficientes, superficie edificada, obras, zonas, estudios), con "urbanizar" y "urbanización voluntaria". Prevalecen sobre las definiciones de los IPT.
 - [[oguc-1.5.1]] — Proyectos de crecimiento urbano con impacto relevante en movilidad deben aprobar un IMIV. Se acompaña comprobante o certificado de exención al pedir permiso; el IMIV mayor se exige para el permiso, el básico o intermedio para la recepción.
 - [[oguc-1.6.5]] — Antecedentes que acompañan la declaración jurada de inicio según el caso; para piscinas a 1,5 m del deslinde: dominio, planos con medianería, especificaciones y presupuesto. Más cálculo de derechos, IMIV y, en ciertos casos, informe SEREMI y SAG.
+
+### Interpretado por
+- [[ddu-447]] — Circular DDU 447
 
 ### Es fundamento de
 - [[doc-comprobante-imiv]] — Documento emitido por el sistema electrónico de evaluación de impacto en movilidad (SEIM): comprobante de ingreso del Informe de Mitigación de Impacto Vial o certificado de que el proyecto no lo requiere. GENERADO, no es texto oficial.

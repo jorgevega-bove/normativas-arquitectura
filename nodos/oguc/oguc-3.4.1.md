@@ -71,9 +71,22 @@ Tratándose de la recepción definitiva de proyectos de loteo o de proyectos de 
 ## Referenciado por
 
 ### Citado por
+- [[ddu-165]] — Circular DDU 165
+- [[ddu-326]] — Circular DDU 326
+- [[ddu-447]] — Circular DDU 447
+- [[ddu-449]] — Circular DDU 449
+- [[ddu-501]] — Circular DDU 501
+- [[ddu-504]] — Circular DDU 504
 - [[ddu-528]] — Circular DDU 528
+- [[ddu-esp-11-09]] — Circular DDU-Específica N° 11/2009
 - [[oguc-3.4.1-bis]] — Si la recepción incluye terrenos cedidos para equipamiento (art. 70 LGUC), se exige certificado del Conservador de Bienes Raíces sin gravámenes y certificados de SII y servicios básicos sin deudas.
 - [[oguc-5.2.5]] — Recepción definitiva total o parcial: la pide el propietario; con revisor independiente la DOM revisa solo lo urbanístico (obligatorio en edificios de uso público); deben acompañarse los certificados del art. 5.2.6.
+
+### Interpretado por
+- [[ddu-287]] — Circular DDU 287
+- [[ddu-488]] — Circular DDU 488
+- [[ddu-547]] — Circular DDU 547
+- [[ddu-esp-55-09]] — Circular DDU-Específica N° 55/2009
 
 ### Es fundamento de
 - [[doc-certificados-ejecucion-urbanizacion]] — Certificados que emiten SERVIU, empresas sanitarias, eléctricas y de gas, la municipalidad y otros organismos acreditando que se ejecutaron las obras de urbanización; requisito de la recepción definitiva de las obras de urbanización de loteos, divisiones afectas, copropiedad afecta y urbanizaciones voluntarias (art. 3.4.1 OGUC). GENERADO, no es texto oficial.

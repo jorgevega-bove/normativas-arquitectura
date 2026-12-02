@@ -40,7 +40,13 @@ Sin perjuicio de lo anterior, los condominios de densificación predial que cont
 ## Referenciado por
 
 ### Citado por
+- [[ddu-373]] — Circular DDU 373
+- [[ddu-395]] — Circular DDU 395
 - [[oguc-6.2.9]] — Condominios de densificación predial (ley 21.442): hasta 3 viviendas nuevas más la existente, o 4 en predio vacío (hasta 12 con programa Minvu), en predios de 100 m2 o más, con normas propias de altura, adosamiento, distanciamientos y patio.
+
+### Interpretado por
+- [[ddu-351]] — Circular DDU 351
+- [[ddu-esp-59-07]] — Circular DDU-Específica N° 59/2007
 
 ### Mencionado en
 - [[oguc-titulo-2-cap-6]] — Agrupamiento de los edificios y su relación con el suelo: sistemas de agrupamiento, rasantes, distanciamientos, alturas, coeficientes, subdivisión, conjuntos armónicos y densidad (arts. 2.6.1 a 2.6.19).

@@ -87,3 +87,11 @@ Jefe División Desarrollo Urbano
 
 - (No oficial) Errata del original conservada: "densidad bruta de en un proyecto" y "siempre que se de cumplimiento" (num. 2).
 - Número de DDU-Específica "12", de circular "0220" y fecha "26 MAR. 2010" manuscritos/timbrados en el original.
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Mencionado en
+- [[tema-areas-riesgo]] — Entrada para predios en áreas de riesgo (inundación, remoción, falla geológica, volcán) o zonas no edificables: art. 60 LGUC, 2.1.17 OGUC, estudio fundado de riesgo, protección costera. GENERADO.
+- [[tema-constructibilidad-ocupacion-densidad]] — Entrada para coeficientes de constructibilidad y ocupación de suelo, densidad (hab/ha, 2,8 y 1,4 hab/vivienda), cómo se calcula la superficie edificada (100%/50%, subterráneos) y predios en dos zonas. GENERADO.
+<!-- generado:fin -->

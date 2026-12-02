@@ -99,3 +99,13 @@ Art. 55 LGUC Kart. 2.1.19 OGUC de división de predios rústicos.
 - (No oficial) Número de DDU-Específica "02" manuscrito; N° de circular "0182" y fecha timbrados.
 - (No oficial) Erratas del original conservadas: "artículo 55º y 2.1.19. de la Ley General" en MAT. (el 2.1.19 es de la Ordenanza), "AREA" sin tilde, "Sra. Ministro", "Antunez" sin tilde y "Kart." en la línea de referencia. El numeral 4 atribuye la competencia a la SEREMI "Metropolitana" aunque el caso es de la Región de Valparaíso; se transcribe tal cual.
 - (No oficial) Línea de referencia parcialmente tapada por la rúbrica de visación ("[ilegible]20/(9[ilegible]5)"). Se omiten las iniciales de visación (OFJ/CRR).
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Modificado por
+- [[ddu-447]] — Circular DDU 447
+
+### Mencionado en
+- [[tema-subdivision-loteo-urbanizacion]] — Entrada para dividir predios y urbanizar: subdivisión, loteo con urbanización, divisiones afectas, copropiedad en predio afecto, urbanizaciones voluntarias (D.S. 5/2025), cesiones obligatorias y voluntarias del art. 70 LGUC, urbanizador, garantías, recepción de urbanización y subdivisión rural. GENERADO.
+<!-- generado:fin -->

@@ -29,7 +29,13 @@ Las garantías caucionarán la correcta ejecución de las medidas de mitigación
 ## Referenciado por
 
 ### Citado por
+- [[ddu-449]] — Circular DDU 449
+- [[ddu-461]] — Circular DDU 461
+- [[ddu-466]] — Circular DDU 466
+- [[ddu-480]] — Circular DDU 480
+- [[ddu-500]] — Circular DDU 500
 - [[ddu-528]] — Circular DDU 528
+- [[ddu-540]] — Circular DDU 540
 - [[ley-20958-1]] — Modifica la LGUC: planos de detalle (art. 28 ter) y Título V (arts. 168-186) con mitigaciones viales (informe IMIV, plazo de 60 días), aportes al espacio público en dinero u obras, planes de inversión y aportes reembolsables.
 - [[ley-20958-3]] — Modifica la ley orgánica de Municipalidades: el municipio elabora y ejecuta el plan de inversiones en movilidad, recauda los aportes en cuenta especial, se pronuncia sobre informes viales y rinde cuenta de ellos.
 - [[lguc-179]] — Los aportes en dinero se pagan antes de la recepción municipal; alternativamente pueden materializarse en estudios, proyectos u obras del plan de inversiones, con presupuesto aprobado por el municipio, ejecutados antes de la recepción.
@@ -38,6 +44,9 @@ Las garantías caucionarán la correcta ejecución de las medidas de mitigación
 - [[oguc-1.5.1]] — Proyectos de crecimiento urbano con impacto relevante en movilidad deben aprobar un IMIV. Se acompaña comprobante o certificado de exención al pedir permiso; el IMIV mayor se exige para el permiso, el básico o intermedio para la recepción.
 - [[oguc-2.1.7-bis]] — El plan intercomunal puede exigir condiciones adicionales (obras fuera del terreno, movilidad, equipamiento, vivienda) previo estudio de impacto urbano aprobado por la Seremi en 15 días; son requisito de recepción, con garantía y caducidad.
 - [[oguc-2.1.10-bis]] — Materias del Plan Regulador Comunal: límite urbano, vialidad, utilidad pública, conservación histórica, zonificación (usos, constructibilidad, alturas, rasantes, densidad), integración social, cierros e incentivos (no en zonas típicas).
+
+### Interpretado por
+- [[ddu-447]] — Circular DDU 447
 
 ### Mencionado en
 - [[lguc-titulo-5-cap-2]] — Mitigaciones directas: artículos 170 a 174.

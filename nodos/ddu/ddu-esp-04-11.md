@@ -115,3 +115,10 @@ DISTRIBUCIÓN.
 - Número de DDU-Específica "04", de circular "0233" y fecha "04 ABR. 2011" manuscritos/timbrados en el original.
 - Se conservan literales: "4.3 ha" (con punto) en el punto 4 del ejemplo frente a "4,3 ha" en el resto; "0,348" en el factor de ponderación pese a que el % de la Zona B es 34,88; "hab/ha." con punto en la Zona A.
 - El cálculo de la pág. 2 se dispuso en tabla para conservar la alineación Zona A / Zona B del original.
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Mencionado en
+- [[tema-constructibilidad-ocupacion-densidad]] — Entrada para coeficientes de constructibilidad y ocupación de suelo, densidad (hab/ha, 2,8 y 1,4 hab/vivienda), cómo se calcula la superficie edificada (100%/50%, subterráneos) y predios en dos zonas. GENERADO.
+<!-- generado:fin -->

@@ -29,6 +29,9 @@ A estas ampliaciones no les será aplicable lo dispuesto en el artículo 1.4.17.
 <!-- generado:inicio -->
 ## Referenciado por
 
+### Citado por
+- [[ddu-469]] — Circular DDU 469
+
 ### Es fundamento de
 - [[tramite-vivienda-economica-dfl2]] — Qué es una vivienda económica o 'DFL 2' (hasta 140 m² edificados por vivienda), cómo se acoge el proyecto al pedir el permiso, qué normas especiales tiene en la OGUC (art. 6.1.5 superficies comunes, 6.1.8 conjuntos hasta 4 pisos, 6.2.5 loteo DFL 2) y qué beneficios tributarios da (contribuciones, rentas de arriendo, herencias), solo para personas naturales y hasta dos viviendas, desde la recepción definitiva. GENERADO, no es texto oficial.
 

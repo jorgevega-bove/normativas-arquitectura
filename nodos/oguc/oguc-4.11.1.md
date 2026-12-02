@@ -26,6 +26,9 @@ La altura libre para cada piso no será inferior a 2,20 m.
 <!-- generado:inicio -->
 ## Referenciado por
 
+### Interpretado por
+- [[ddu-197]] — Circular DDU 197
+
 ### Mencionado en
 - [[oguc-titulo-4-cap-11]] — Edificios de estacionamiento, centros de reparación automotor y estaciones de servicio automotor (arts. 4.11.1 a 4.11.9).
 - [[tema-estacionamientos]] — Entrada para estacionamientos: dotación del plan regulador, rebajas, otro predio, medidas 2,5 x 5 m, cuota para discapacidad, bicicletas, accesos y rampas, edificios de estacionamiento. GENERADO.

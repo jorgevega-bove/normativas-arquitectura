@@ -90,3 +90,13 @@ JEFE DIVISIÓN DE DESARROLLO URBANO
 - (No oficial) Número de DDU-Específica "23", de circular "0383" y fecha "16 JUN. 2010" timbrados/manuscritos en el original.
 - Las primeras letras del nombre del firmante quedan tapadas por el timbre; se lee "...VIER WOOD LARRAIN" (Javier Wood Larraín).
 - Erratas/puntuación del original conservadas ("Circular -Específica", "venta -,", "–en estos especiales casos -,").
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Citado por
+- [[ddu-345]] — Circular DDU 345
+
+### Mencionado en
+- [[tema-cambio-destino-usos-suelo]] — Tipos de uso de suelo, clases y escalas de equipamiento, actividades en una vivienda, usos congelados, patentes y autorización de cambio de destino. GENERADO, no es texto oficial.
+<!-- generado:fin -->

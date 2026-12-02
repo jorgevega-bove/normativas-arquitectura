@@ -30,6 +30,7 @@ Para solicitar las autorizaciones de los conjuntos de viviendas de que trata est
 ## Referenciado por
 
 ### Citado por
+- [[ddu-esp-02-07]] — Circular DDU-Específica N° 02/2007
 - [[oguc-2.2.10]] — Grados mínimos de urbanización exigidos para subdividir o urbanizar en área rural (art. 55 LGUC): agua potable, alcantarillado, aguas lluvias, pavimentación y electricidad; casos especiales de viviendas hasta 1.000 UF.
 
 ### Es fundamento de

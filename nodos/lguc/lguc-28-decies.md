@@ -40,9 +40,21 @@ g) Ser coherente, de manera tal que exista la debida armonía y coordinación en
 ## Referenciado por
 
 ### Citado por
+- [[ddu-466]] — Circular DDU 466
+- [[ddu-492]] — Circular DDU 492
+- [[ddu-493]] — Circular DDU 493
+- [[ddu-517]] — Circular DDU 517
+- [[ddu-523]] — Circular DDU 523
+- [[ddu-540]] — Circular DDU 540
+- [[ddu-550]] — Circular DDU 550
 - [[lguc-27-ter]] — El proceso de un IPT parte con acto de inicio y tiene tres etapas (preparación, diseño, aprobación). Termina automáticamente a los 3 años sin acuerdo para consulta pública; prórroga única de hasta la mitad, pedida 30 días antes.
 - [[oguc-2.1.8]] — Documentos del Plan Regulador Intercomunal: Memoria Explicativa (objetivos, diagnóstico, estudios de movilidad, energía, sanitaria, riesgos y protección, participación, EAE), Ordenanza y Planos.
 - [[oguc-2.1.10]] — El PRC lo elabora la Municipalidad y consta de memoria explicativa (diagnóstico, estudios técnicos), estudio de factibilidad sanitaria, ordenanza local y planos (1:20.000 a 1:2.500), con firma del Alcalde, Asesor Urbanista y arquitecto director.
+
+### Interpretado por
+- [[ddu-405]] — Circular DDU 405
+- [[ddu-481]] — Circular DDU 481
+- [[ddu-530]] — Circular DDU 530
 
 ### Mencionado en
 - [[lguc-titulo-2-cap-2-parrafo-preliminar]] — Ámbitos de competencia y medidas de transparencia en la planificación urbana: artículos 28 a 28 undecies.

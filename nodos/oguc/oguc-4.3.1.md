@@ -42,10 +42,13 @@ Para lograr los objetivos señalados en el inciso anterior, los edificios, en lo
 ## Referenciado por
 
 ### Interpretado por
-- [[ddu-386]] — Artículo 4.3.1. y siguientes de la Ordenanza General de Urbanismo y Construcciones. Aplicabilidad de condiciones de seguridad contra incendios a Terminal Aeroportuario.
-- [[ddu-esp-13-10]] — Aplicación de artículos 4.3.1. y 4.3.3. de la OGUC
-- [[ddu-esp-26-10]] — Aplicación artículos 4.3.1. y 4.3.20. de la OGUC Complementa DDU ESPECIFICA N°66 de 2007
-- [[ddu-esp-40-09]] — Aplicación artículos 4.3.1., 4.3.3., 4.3.4. y 4.3.5. de la OGUC, en lo relativo a exigencias de protección contra incendio, en el caso de un proyecto destinado a estadio, el cual contempla una estructura de techumbre…
+- [[ddu-287]] — Circular DDU 287
+- [[ddu-386]] — Circular DDU 386
+- [[ddu-esp-13-10]] — Circular DDU-Específica N° 13/2010
+- [[ddu-esp-26-10]] — Circular DDU-Específica N° 26/2010
+- [[ddu-esp-40-09]] — Circular DDU-Específica N° 40/2009
+- [[ddu-esp-57-09]] — Circular DDU-Específica N° 57/2009
+- [[ddu-esp-63-09]] — Circular DDU-Específica N° 63/2009
 
 ### Mencionado en
 - [[oguc-titulo-4-cap-3]] — Seguridad contra incendio: resistencia al fuego, clasificación de edificios, compartimentación, extintores, redes, detección y alarma (arts. 4.3.1 a 4.3.29).

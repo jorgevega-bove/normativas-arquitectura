@@ -60,6 +60,13 @@ Las enmiendas estarán exentas de cumplir con lo dispuesto en el artículo 28 oc
 <!-- generado:inicio -->
 ## Referenciado por
 
+### Citado por
+- [[ddu-492]] — Circular DDU 492
+- [[ddu-517]] — Circular DDU 517
+
+### Interpretado por
+- [[ddu-481]] — Circular DDU 481
+
 ### Mencionado en
 - [[oguc-titulo-2-cap-1]] — Planificación urbana y sus instrumentos: planes intercomunales, comunales y seccionales, límite urbano, imagen objetivo, participación, clases de equipamiento, usos de suelo y normas urbanísticas (arts. 2.1.1 a 2.1.43).
 - [[tema-areas-riesgo]] — Entrada para predios en áreas de riesgo (inundación, remoción, falla geológica, volcán) o zonas no edificables: art. 60 LGUC, 2.1.17 OGUC, estudio fundado de riesgo, protección costera. GENERADO.

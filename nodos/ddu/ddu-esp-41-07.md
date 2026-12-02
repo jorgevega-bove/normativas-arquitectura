@@ -99,3 +99,10 @@ DISTRIBUCIÓN.
 22. Mapoteca D.D.U.
 23. Oficina de Partes D.D.U.
 24. Oficina de Partes MINVU
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Citado por
+- [[ddu-esp-79-07]] — Circular DDU-Específica N° 79/2007
+<!-- generado:fin -->

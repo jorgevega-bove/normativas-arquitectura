@@ -226,6 +226,8 @@ Las obras de reposición de una vivienda que no se emplace en áreas afectas a u
 - [[oguc-7.4.1]] — La Seremi Minvu puede otorgar permisos y recepciones de zona de catástrofe si la DOM no responde en plazo, hace observaciones improcedentes o la obra está a más de 30 km de la DOM; pide informe a la DOM, que responde en 5 días hábiles.
 
 ### Interpretado por
+- [[ddu-534]] — Circular DDU 534
+- [[ddu-542]] — Circular DDU 542
 - [[ddu-553]] — Sobre condominios de densificación predial de hasta 4 viviendas (art. 6.2.9 OGUC) en zonas de catástrofe: se ejecutan con declaración jurada de inicio de obras, no permiso de edificación. Modifica DDU 534.
 
 ### Es fundamento de

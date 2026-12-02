@@ -34,6 +34,7 @@ relaciones:
 ## Referenciado por
 
 ### Citado por
+- [[ddu-509]] — Circular DDU 509
 - [[oguc-6.3.1]] — Urbanización mínima de viviendas sociales en área urbana y de expansión: agua potable, alcantarillado, aguas lluvia, pavimentación y electricidad, con soluciones simplificadas (arranques y uniones comunes para 2 viviendas, postes de madera).
 
 ### Mencionado en

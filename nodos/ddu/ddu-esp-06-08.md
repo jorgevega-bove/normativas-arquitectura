@@ -116,3 +116,10 @@ MEBP/ MLC
 
 - (No oficial) En la tabla, fila del tramo 2°, el original dice "3, ° 4° y 5°"; se conserva tal cual.
 - (No oficial) En la pág. 2 la coma tras "Acotado lo anterior" va precedida de una mancha del escaneo, no transcrita.
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Mencionado en
+- [[tema-permisos-recepcion]] — Qué requiere permiso, tipos de permiso, CIP, anteproyecto, acta de observaciones, derechos, modificación de proyecto (5.1.17, 5.1.18, D.S. 68), caducidad y recepción definitiva. GENERADO, no es texto oficial.
+<!-- generado:fin -->

@@ -29,6 +29,9 @@ relaciones:
 ### Citado por
 - [[oguc-7.4.1]] — La Seremi Minvu puede otorgar permisos y recepciones de zona de catástrofe si la DOM no responde en plazo, hace observaciones improcedentes o la obra está a más de 30 km de la DOM; pide informe a la DOM, que responde en 5 días hábiles.
 
+### Interpretado por
+- [[ddu-534]] — Circular DDU 534
+
 ### Mencionado en
 - [[oguc-titulo-7-cap-3]] — Recepciones de obras en zonas decretadas afectadas por catástrofe (arts. 7.3.1 a 7.3.4).
 - [[tema-catastrofe-reconstruccion]] — Entrada para construir, reparar o regularizar en zonas de catástrofe: art. 116 bis D LGUC y Título 7 OGUC (permisos, recepciones y declaraciones juradas simplificadas, rol de la SEREMI). GENERADO.

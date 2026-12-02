@@ -30,7 +30,19 @@ Excepcionalmente, tratándose de establecimientos de salud, educacionales y depo
 ## Referenciado por
 
 ### Citado por
+- [[ddu-291]] — Circular DDU 291
+- [[ddu-407]] — Circular DDU 407
+- [[ddu-457]] — Circular DDU 457
+- [[ddu-488]] — Circular DDU 488
+- [[ddu-506]] — Circular DDU 506
+- [[ddu-514]] — Circular DDU 514
 - [[lguc-144]] — Terminada la obra, propietario y arquitecto piden la recepción definitiva (parcial o total) a la DOM, con informes del arquitecto, revisor e ITO y plan de emergencia desde 100 personas; plazos del art. 118.
+
+### Interpretado por
+- [[ddu-328]] — Circular DDU 328
+- [[ddu-511]] — Circular DDU 511
+- [[ddu-513]] — Circular DDU 513
+- [[ddu-esp-06-07]] — Circular DDU-Específica N° 06/2007
 
 ### Es fundamento de
 - [[tramite-modificacion-proyecto]] — Cómo aprobar cambios a un proyecto con permiso vigente antes de la recepción definitiva (art. 5.1.17 OGUC), o a una obra con DJ de inicio archivada (art. 1.6.8): antecedentes, derechos de 0,75 % proporcional más 1,5 % por superficie nueva, regla del 5 % si cambió la norma (art. 5.1.18) y variaciones menores que se aprueban junto con la recepción (art. 5.2.8). GENERADO, no es texto oficial.

@@ -31,7 +31,11 @@ La Ordenanza General de Urbanismo y Construcciones podrá establecer indicadores
 ## Referenciado por
 
 ### Citado por
+- [[ddu-466]] — Circular DDU 466
+- [[ddu-499]] — Circular DDU 499
+- [[ddu-510]] — Circular DDU 510
 - [[ddu-518]] — Circular DDU 518
+- [[ddu-540]] — Circular DDU 540
 - [[def-oguc-actualizacion-de-un-instrumento-de-planificacion-territorial]] — Modificación, integral o no, de un IPT que resulta directamente de aplicar el artículo 28 sexies de la LGUC, según el procedimiento del artículo 2.1.4 bis de la OGUC.
 - [[lguc-27]] — Define la planificación urbana; los nuevos IPT y sus actualizaciones deben resguardar o incentivar viviendas de interés público (definidas aquí), con acceso a bienes públicos, participación comunitaria y reporte de seguimiento.
 - [[lguc-35]] — El Plan Regulador Intercomunal se compone de memoria explicativa (con indicadores de seguimiento), ordenanza y planos (zonificación, vialidad, riesgo, límite de extensión urbana, densidades), como un solo cuerpo normativo.
@@ -39,6 +43,14 @@ La Ordenanza General de Urbanismo y Construcciones podrá establecer indicadores
 - [[oguc-1.1.2]] — Glosario de unos 200 términos técnicos de la Ordenanza (antejardín, rasante, altura, coeficientes, superficie edificada, obras, zonas, estudios), con "urbanizar" y "urbanización voluntaria". Prevalecen sobre las definiciones de los IPT.
 - [[oguc-2.1.4-bis]] — Municipios y Seremi deben actualizar los IPT en máximo diez años: informe fundado, pronunciamiento en 60 días, respuesta en 30 e inicio de la actualización en 180 días; la Seremi puede evaluar de oficio un plan comunal.
 - [[oguc-2.1.13-ter]] — Cuando la actualización del PRC se hace por enmienda, la Seremi Minvu informa en 30 días sobre integración social; puede observar (20 días para subsanar) y el proyecto solo se promulga con su informe favorable.
+
+### Interpretado por
+- [[ddu-405]] — Circular DDU 405
+- [[ddu-411]] — Circular DDU 411
+- [[ddu-442]] — Circular DDU 442
+- [[ddu-481]] — Circular DDU 481
+- [[ddu-530]] — Circular DDU 530
+- [[ddu-538]] — Circular DDU 538
 
 ### Mencionado en
 - [[lguc-titulo-2-cap-2-parrafo-preliminar]] — Ámbitos de competencia y medidas de transparencia en la planificación urbana: artículos 28 a 28 undecies.

@@ -45,11 +45,18 @@ En los casos que un permiso cuente con informe favorable de un Revisor Independi
 ## Referenciado por
 
 ### Citado por
+- [[ddu-esp-21-07]] — Circular DDU-Específica N° 21/2007
 - [[oguc-2.1.19]] — Predios rústicos: subdivisión libre en lotes de 0,5 ha o más (DL 3.516, con certificado SAG); lotes menores y construcciones del art. 55 LGUC requieren informe Seremi Minvu y autorización Agricultura; vivienda hasta 1.000 UF (presupuesto +30%).
 - [[oguc-3.1.8]] — La DOM otorga el permiso de loteo, urbanización o división si cumple normas y antecedentes; resuelve en 30 días (15 con revisor independiente). Con observaciones, acta única y 60 días para subsanar, o rechazo. Derechos rebajados 30% con revisor.
 - [[oguc-5.1.4]] — Antecedentes y trámite para obra menor (15 días), ampliación de vivienda social, regularización anterior a 1959, alteración, reparación, reconstrucción, cambio de destino, demolición e instalaciones de residuos; algunas con declaración jurada.
 
 ### Interpretado por
+- [[ddu-169]] — Circular DDU 169
+- [[ddu-esp-06-07]] — Circular DDU-Específica N° 06/2007
+- [[ddu-esp-06-08]] — Circular DDU-Específica N° 06/2008
+- [[ddu-esp-08-15]] — Circular DDU-Específica N° 08/2015
+- [[ddu-esp-24-07]] — Circular DDU-Específica N° 24/2007
+- [[ddu-esp-27-07]] — Circular DDU-Específica N° 27/2007
 - [[ddu-esp-95-07]] — Circular DDU-Específica N° 95/2007
 
 ### Es fundamento de

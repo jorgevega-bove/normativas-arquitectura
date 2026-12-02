@@ -23,6 +23,9 @@ relaciones:
 <!-- generado:inicio -->
 ## Referenciado por
 
+### Citado por
+- [[ddu-466]] — Circular DDU 466
+
 ### Mencionado en
 - [[lguc-titulo-2-cap-7]] — Expropiaciones: artículos 83 a 86.
 <!-- generado:fin -->

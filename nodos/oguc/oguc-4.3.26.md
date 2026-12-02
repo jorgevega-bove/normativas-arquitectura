@@ -39,7 +39,7 @@ Tratándose de edificaciones con protección activa, se podrá aumentar la altur
 - [[oguc-4.3.1]] — Todo edificio debe cumplir normas mínimas de seguridad contra incendio según su destino (salvo rehabilitación con Estudio de Seguridad y art. 4.3.26). Define objetivos y protección pasiva y activa.
 
 ### Interpretado por
-- [[ddu-esp-36-09]] — Aplicación artículo 4.3.26. de la OGUC, edificaciones de un piso destinadas a equipamiento que no requieren protección contra el fuego.
+- [[ddu-esp-36-09]] — Circular DDU-Específica N° 36/2009
 
 ### Mencionado en
 - [[oguc-titulo-4-cap-3]] — Seguridad contra incendio: resistencia al fuego, clasificación de edificios, compartimentación, extintores, redes, detección y alarma (arts. 4.3.1 a 4.3.29).

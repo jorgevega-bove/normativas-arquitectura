@@ -44,6 +44,9 @@ Corresponderá al Ministerio de Transportes y Telecomunicaciones, a través de l
 ## Referenciado por
 
 ### Citado por
+- [[ddu-435]] — Circular DDU 435
+- [[ddu-449]] — Circular DDU 449
+- [[ddu-461]] — Circular DDU 461
 - [[ddu-528]] — Circular DDU 528
 - [[ley-20958-1]] — Modifica la LGUC: planos de detalle (art. 28 ter) y Título V (arts. 168-186) con mitigaciones viales (informe IMIV, plazo de 60 días), aportes al espacio público en dinero u obras, planes de inversión y aportes reembolsables.
 - [[ley-20958-transitorio-5]] — El proyecto de reglamento del art. 171 LGUC se publica y somete a consulta pública por treinta días; debe dictarse dentro de seis meses desde la publicación de la ley.
@@ -51,6 +54,9 @@ Corresponderá al Ministerio de Transportes y Telecomunicaciones, a través de l
 - [[lguc-179]] — Los aportes en dinero se pagan antes de la recepción municipal; alternativamente pueden materializarse en estudios, proyectos u obras del plan de inversiones, con presupuesto aprobado por el municipio, ejecutados antes de la recepción.
 - [[oguc-1.5.1]] — Proyectos de crecimiento urbano con impacto relevante en movilidad deben aprobar un IMIV. Se acompaña comprobante o certificado de exención al pedir permiso; el IMIV mayor se exige para el permiso, el básico o intermedio para la recepción.
 - [[oguc-anexo-ds-14-2018]] — Transitorio del D.S. 14/2018: sus modificaciones rigen a 18 o 30 meses del reglamento del art. 171 LGUC (según numeral); los primeros planes de inversiones en movilidad requieren consulta pública de 30 días.
+
+### Interpretado por
+- [[ddu-447]] — Circular DDU 447
 
 ### Mencionado en
 - [[lguc-titulo-5-cap-2]] — Mitigaciones directas: artículos 170 a 174.

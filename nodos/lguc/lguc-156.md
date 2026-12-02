@@ -28,7 +28,7 @@ En este caso, deberán hacerse constar en un acta los trabajos que se ejecuten, 
 - [[lguc-154]] — El propietario puede reclamar la demolición ante la justicia ordinaria en 10 días hábiles desde la notificación; sin orden de no innovar el alcalde demuele; con ella se suspende hasta fallo. Rige sin perjuicio del art. 156.
 
 ### Interpretado por
-- [[ddu-231]] — Aplicación de artículos 148 y 156 de la LGUC, referidos a la facultad de demolición de las municipalidades
+- [[ddu-231]] — Circular DDU 231
 
 ### Mencionado en
 - [[lguc-titulo-3-cap-2-parrafo-7]] — Demoliciones: artículos 148 a 157.

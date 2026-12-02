@@ -56,6 +56,11 @@ Tratándose de viviendas de interés público resultantes de la aplicación de l
 ## Referenciado por
 
 ### Citado por
+- [[ddu-165]] — Circular DDU 165
+- [[ddu-447]] — Circular DDU 447
+- [[ddu-449]] — Circular DDU 449
+- [[ddu-504]] — Circular DDU 504
+- [[ddu-508]] — Circular DDU 508
 - [[ddu-528]] — Circular DDU 528
 - [[oguc-2.2.4]] — El propietario debe urbanizar y ceder en loteos, en copropiedad con predio afecto a utilidad pública (máx. 44% del predio) y en divisiones afectas (máx. 30%). Puede urbanizar y ceder más, con aprobación municipal y un solo permiso.
 

@@ -25,6 +25,9 @@ relaciones:
 <!-- generado:inicio -->
 ## Referenciado por
 
+### Citado por
+- [[ddu-512]] — Circular DDU 512
+
 ### Interpretado por
 - [[ddu-esp-49-07]] — Circular DDU-Específica N° 49/2007
 

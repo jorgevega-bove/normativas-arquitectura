@@ -35,6 +35,13 @@ c) Estudiar los programas anuales de desarrollo comunal para la materialización
 <!-- generado:inicio -->
 ## Referenciado por
 
+### Citado por
+- [[ddu-287]] — Circular DDU 287
+
+### Interpretado por
+- [[ddu-076]] — Circular DDU 76
+- [[ddu-530]] — Circular DDU 530
+
 ### Mencionado en
 - [[lguc-titulo-1-cap-2]] — Funcionarios: artículos 8 a 15 de la LGUC.
 <!-- generado:fin -->

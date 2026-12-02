@@ -35,7 +35,8 @@ Los recintos nombrados en los incisos primero y segundo del presente artículo d
 ## Referenciado por
 
 ### Interpretado por
-- [[ddu-esp-63-07]] — Aplicación art. 4.5.6. de OGUC.
+- [[ddu-esp-13-08]] — Circular DDU-Específica N° 13/2008
+- [[ddu-esp-63-07]] — Circular DDU-Específica N° 63/2007
 
 ### Mencionado en
 - [[oguc-titulo-4-cap-5]] — Locales escolares y hogares estudiantiles (arts. 4.5.1 a 4.5.14).

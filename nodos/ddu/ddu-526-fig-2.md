@@ -37,3 +37,10 @@ Diagrama de estados de un IPT, en cuatro recuadros con título subrayado y una e
 Flechas: de EN DESARROLLO a VIGENTE, de VIGENTE a DEROGADO y de EN DESARROLLO hacia abajo a DESISTIDO. Entre EN DESARROLLO y VIGENTE baja una línea vertical discontinua, encabezada por un triángulo invertido y el rótulo "FECHA INICIO VIGENCIA", que separa los estados previos a la vigencia (en desarrollo, desistido) de los posteriores (vigente, derogado).
 
 Qué ilustra: numeral 5. Cada proceso (instrumento de origen, modificación, interpretación o plano de detalle) puede estar en uno de los cuatro estados; un proceso en desarrollo termina vigente o desistido, y uno vigente puede quedar derogado. El hito que separa ambas etapas es la fecha de inicio de vigencia.
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Mencionado en
+- [[ddu-526]] — Circular DDU 526
+<!-- generado:fin -->

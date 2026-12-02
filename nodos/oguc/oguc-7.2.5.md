@@ -32,6 +32,9 @@ Una vez vencido el plazo antes señalado y hasta antes de la recepción definiti
 <!-- generado:inicio -->
 ## Referenciado por
 
+### Interpretado por
+- [[ddu-534]] — Circular DDU 534
+
 ### Es fundamento de
 - [[form-2.1.2.2.1]] — Formulario para modificar, por nueva declaración jurada, una obra nueva habilitada por DJ de inicio (vivienda rural DS 10 en sitio del residente u obras rurales de apoyo hasta 100 m²) antes de la DJ de término (art. 1.6.8 OGUC). GENERADO, no es texto oficial.
 

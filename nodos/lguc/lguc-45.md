@@ -65,7 +65,11 @@ La subsanación de los errores de copia, de referencia, de cálculos numéricos 
 ## Referenciado por
 
 ### Citado por
+- [[ddu-492]] — Circular DDU 492
+- [[ddu-499]] — Circular DDU 499
 - [[ddu-526]] — Circular DDU 526
+- [[ddu-540]] — Circular DDU 540
+- [[ddu-550]] — Circular DDU 550
 - [[lguc-60]] — El plan regulador señala terrenos con riesgo (algunos no edificables ni subdivisibles) y franjas de restricción por infraestructura (aeropuertos, alta tensión, ductos) o actividades peligrosas; si se desafectan, rige la zona adyacente predominante.
 - [[lguc-184-bis]] — Las viviendas de interés público originadas en incentivos o condiciones se singularizan en permisos y recepciones; las pagadas solo con apoyo estatal solo se revenden a beneficiarios, y antes de la prohibición exigen autorización del Serviu.
 - [[oguc-1.4.1]] — Toda construcción, reconstrucción, reparación, alteración, ampliación o demolición, urbana o rural, requiere permiso de la DOM, que lo otorga si cumple IPT, LGUC y OGUC. Aprueba el uso o destino y singulariza viviendas de interés público.
@@ -76,6 +80,14 @@ La subsanación de los errores de copia, de referencia, de cálculos numéricos 
 - [[oguc-5.1.6]] — Documentos para el permiso de obra nueva: solicitud, CIP, planos, cuadro de superficies, cálculo estructural, especificaciones, topografía e informes de revisores; regla simplificada para proyectos menores.
 - [[oguc-5.2.5]] — Recepción definitiva total o parcial: la pide el propietario; con revisor independiente la DOM revisa solo lo urbanístico (obligatorio en edificios de uso público); deben acompañarse los certificados del art. 5.2.6.
 - [[oguc-5.2.6]] — La recepción definitiva solo se pide con la obra terminada y la urbanización recibida; se acompañan el expediente completo y certificados de agua, electricidad, gas, ascensores, informe de control de calidad y otros.
+
+### Interpretado por
+- [[ddu-129]] — Circular DDU 129
+- [[ddu-405]] — Circular DDU 405
+- [[ddu-466]] — Circular DDU 466
+- [[ddu-481]] — Circular DDU 481
+- [[ddu-530]] — Circular DDU 530
+- [[ddu-541]] — Circular DDU 541
 
 ### Mencionado en
 - [[lguc-titulo-2-cap-2-parrafo-4]] — Planificación urbana comunal: artículos 41 a 51, incluidos 43 bis y 43 ter.

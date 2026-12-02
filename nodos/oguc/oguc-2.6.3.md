@@ -131,8 +131,15 @@ Los Planes Reguladores Comunales, según sean las características ambientales, 
 - [[ddu-168]] — Instruye aplicar los arts. 2.6.11 a 2.6.14 OGUC: la edificación aislada puede sobrepasar rasantes si su sombra y altura no superan las del volumen teórico, con distanciamientos desde 10,50 m. Modificada por DDU 456.
 - [[ddu-270]] — Instruye sobre el distanciamiento a predios vecinos (1/6, 1/5 o 1/4 de la altura, desde 10,50 m) que el art. 2.6.12 OGUC exige a edificaciones aisladas acogidas al art. 2.6.11, incluso sobre edificación continua.
 - [[ddu-311]] — Circular DDU 311
+- [[ddu-459]] — Circular DDU 459
+- [[ddu-498]] — Circular DDU 498
+- [[ddu-534]] — Circular DDU 534
+- [[ddu-esp-08-08]] — Circular DDU-Específica N° 08/2008
 - [[ddu-esp-16-08]] — Circular DDU-Específica N° 16/2008
+- [[ddu-esp-25-07]] — Circular DDU-Específica N° 25/2007
+- [[ddu-esp-43-07]] — Circular DDU-Específica N° 43/2007
 - [[ddu-esp-71-07]] — Circular DDU-Específica N° 71/2007
+- [[ddu-esp-76-07]] — Circular DDU-Específica N° 76/2007
 - [[oguc-2.1.13]] — Enmiendas simplificadas al PRC (art. 45 LGUC) aprobadas por el Concejo: altura y densidad +-20% (50% con incentivos), constructibilidad, ocupación y predial 30% (50%), antejardín hasta 100%, cierros, rasantes, estacionamientos; sin imagen objetivo.
 - [[oguc-2.1.24]] — Los IPT definen los usos de suelo de cada zona entre seis tipos: residencial, equipamiento, actividades productivas, infraestructura, espacio público y área verde. Salas cuna y jardines infantiles siempre admitidos; regula antenas y paneles solares.
 - [[oguc-2.6.2]] — Adosamiento al deslinde: hasta 40% del deslinde común, altura máx. 3,5 m, envolvente de 45°, muro de 2 m mín. con F-60; no en antejardín. Se excede con autorización notarial del vecino; estacionamientos cubiertos hasta 2,5 m.
@@ -147,16 +154,23 @@ Los Planes Reguladores Comunales, según sean las características ambientales, 
 
 ### Interpretado por
 - [[ddu-109]] — Instruye aplicar rasantes (art. 2.6.3 OGUC) desde el suelo natural en deslindes y al medio del espacio público; con edificación continua sobre el máximo, desde su altura; no aplican si el ancho supera 100 m.
-- [[ddu-189]] — Modificaciones introducidas al artículo 2.6.3. de la OGUC por el D.S. 103 (V. y U.) sobre distanciamientos en construcciones en subterráneo
-- [[ddu-322]] — Aplicación inciso vigésimo del artículo 2.6.3. de la OGUC, sobre elementos exteriores ubicados en la parte superior de los edificios, aplicable a edificios acogidos a artículo 6.1.8. de la OGUC.
-- [[ddu-352]] — Aplicación incisos sexto del artículo 2.6.2. y décimo noveno del artículo 2.6.3. de la OGUC.
+- [[ddu-163]] — Circular DDU 163
+- [[ddu-189]] — Circular DDU 189
+- [[ddu-192]] — Circular DDU 192
+- [[ddu-287]] — Circular DDU 287
+- [[ddu-322]] — Circular DDU 322
+- [[ddu-352]] — Circular DDU 352
+- [[ddu-353]] — Circular DDU 353
 - [[ddu-354]] — Circular DDU 354
-- [[ddu-365]] — Aplicación de los artículos 2.6.3., 2.6.15. y 2.6.16. de la Ordenanza General de Urbanismo y Construcciones (OGUC), para permisos de edificación en dos o más predios. Deja sin efecto Circular Ord. N°262, DDU ESPECÍFICA…
+- [[ddu-365]] — Circular DDU 365
+- [[ddu-450]] — Circular DDU 450
 - [[ddu-456]] — Circular DDU 456
-- [[ddu-esp-01-11]] — Aplicación del artículo 2.6.3. inciso 13 de la OGUC, sobre distanciamientos y adosamientos de construcciones subterráneas. Reemplaza Circular Ord. N°0155 del 19 Febrero 2010; DDU- Específica N°05/2010, en virtud de…
-- [[ddu-esp-12-08]] — Aplicación del numeral 1. del inciso 13°, del artículo 2.6.3. de la OGUC
-- [[ddu-esp-60-07]] — Aplicación del artículo 2.6.3. de la OGUC en subterráneos.
-- [[ddu-esp-80-07]] — Aplicación de los artículos 2.6.11. y 2.6.3. de la OGUC.
+- [[ddu-esp-01-11]] — Circular DDU-Específica N° 01/2011
+- [[ddu-esp-12-08]] — Circular DDU-Específica N° 12/2008
+- [[ddu-esp-49-09]] — Circular DDU-Específica N° 49/2009
+- [[ddu-esp-60-07]] — Circular DDU-Específica N° 60/2007
+- [[ddu-esp-80-07]] — Circular DDU-Específica N° 80/2007
+- [[ddu-esp-96-07]] — Circular DDU-Específica N° 96/2007
 
 ### Ilustrado por
 - [[ddu-109-fig-1]] — Circular DDU 109, Figura 1)

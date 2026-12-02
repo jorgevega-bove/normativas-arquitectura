@@ -24,6 +24,7 @@ relaciones:
 ## Referenciado por
 
 ### Citado por
+- [[ddu-481]] — Circular DDU 481
 - [[lguc-116-bis-c]] — Obliga a la municipalidad a publicar en su sitio web, antes del quinto día hábil de cada mes, la resolución con los permisos otorgados el mes anterior; desde entonces se presumen conocidos para reclamar.
 
 ### Mencionado en

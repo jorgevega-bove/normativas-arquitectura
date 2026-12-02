@@ -37,8 +37,20 @@ Sin perjuicio de las multas que se contemplan en el artículo 20, la infracción
 <!-- generado:inicio -->
 ## Referenciado por
 
+### Citado por
+- [[ddu-460]] — Circular DDU 460
+- [[ddu-506]] — Circular DDU 506
+- [[ddu-514]] — Circular DDU 514
+
 ### Interpretado por
-- [[ddu-esp-84-07]] — Normativa aplicable a los cambios de destino de una vivienda, artículo 145 LGUC
+- [[ddu-217]] — Circular DDU 217
+- [[ddu-282]] — Circular DDU 282
+- [[ddu-338]] — Circular DDU 338
+- [[ddu-474]] — Circular DDU 474
+- [[ddu-511]] — Circular DDU 511
+- [[ddu-542]] — Circular DDU 542
+- [[ddu-esp-37-09]] — Circular DDU-Específica N° 37/2009
+- [[ddu-esp-84-07]] — Circular DDU-Específica N° 84/2007
 
 ### Es fundamento de
 - [[doc-certificado-recepcion-definitiva]] — Certificado que emite la DOM al recibir una obra (total o parcial); habilita su uso, consigna mitigaciones y condiciones garantizadas y viviendas de interés público, y paga 1 cuota de ahorro CORVI. GENERADO, no es texto oficial.

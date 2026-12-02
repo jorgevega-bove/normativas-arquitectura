@@ -23,6 +23,9 @@ relaciones:
 <!-- generado:inicio -->
 ## Referenciado por
 
+### Citado por
+- [[ddu-481]] — Circular DDU 481
+
 ### Mencionado en
 - [[lguc-titulo-2-cap-2-parrafo-2]] — Párrafo sin título propio, artículos 30 a 33 de la LGUC, dentro de la planificación urbana en particular.
 <!-- generado:fin -->

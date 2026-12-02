@@ -33,11 +33,22 @@ Al mismo procedimiento y efectos se sujetarán las urbanizaciones que excedan el
 ## Referenciado por
 
 ### Citado por
+- [[ddu-447]] — Circular DDU 447
+- [[ddu-455]] — Circular DDU 455
+- [[ddu-466]] — Circular DDU 466
+- [[ddu-504]] — Circular DDU 504
+- [[ddu-542]] — Circular DDU 542
+- [[ddu-esp-43-09]] — Circular DDU-Específica N° 43/2009
 - [[ley-21442-59]] — Todo condominio cumple los arts. 66, 67, 69, 70, 134–136 LGUC; acceso a bien nacional de uso público (circulaciones comunes hasta 400 m), paso de vehículos de emergencia y cierros opacos limitados a un tercio del deslinde y 50 m por tramo.
 - [[lguc-88]] — El Plan Maestro de Regeneración (Seremi Minvu o municipio, con la comunidad) puede desafectar espacios públicos si se compraron todos los inmuebles y modificar normas sin imagen objetivo; requiere concejo, decreto alcaldicio y Diario Oficial.
 - [[oguc-3.4.5]] — Con la recepción definitiva de la urbanización, las superficies cedidas (calles, pasajes, áreas verdes) pasan al dominio nacional de uso público y los terrenos de equipamiento al dominio municipal.
 - [[oguc-6.3.2]] — Las sanitarias y demás empresas de servicios no pueden exigir más que las normas mínimas de urbanización del título 6; el urbanizador mantiene las obligaciones de los arts. 134 a 136 LGUC.
 - [[oguc-anexo-ds-99-2008]] — Transitorio del D.S. 99/2008: terrenos cedidos para equipamiento antes de la ley 20.218 pueden inscribirse a nombre de la Municipalidad en el Conservador con plano de loteo y recepción definitiva.
+
+### Interpretado por
+- [[ddu-457]] — Circular DDU 457
+- [[ddu-536]] — Circular DDU 536
+- [[ddu-547]] — Circular DDU 547
 
 ### Es fundamento de
 - [[tramite-recepcion-obras-urbanizacion]] — Cómo pedir a la DOM la recepción total o parcial de las obras de urbanización de un loteo, división afecta, predio afecto en copropiedad o urbanización voluntaria: certificados de ejecución de pavimentación (SERVIU), sanitarios, eléctricos, gas, ornato y otros; plano definitivo; efectos: calles y áreas verdes pasan a bien nacional de uso público y al plan regulador, terrenos de equipamiento al municipio, y la DOM autoriza transferir los lotes. GENERADO, no es texto oficial.

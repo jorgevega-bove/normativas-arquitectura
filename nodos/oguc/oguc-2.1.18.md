@@ -32,6 +32,11 @@ Tratándose de áreas de protección de recursos de valor patrimonial cultural, 
 ## Referenciado por
 
 ### Citado por
+- [[ddu-175]] — Circular DDU 175
+- [[ddu-296]] — Circular DDU 296
+- [[ddu-466]] — Circular DDU 466
+- [[ddu-521]] — Circular DDU 521
+- [[ddu-540]] — Circular DDU 540
 - [[oguc-2.1.7]] — Planificación intercomunal: el plan regulador intercomunal rige unidades urbanas de varias comunas (metropolitana si supera 500.000 habitantes) y define límites de extensión urbana, vialidad, parques, densidades, riesgos, artículo 55 rural, etc.
 - [[oguc-2.1.8]] — Documentos del Plan Regulador Intercomunal: Memoria Explicativa (objetivos, diagnóstico, estudios de movilidad, energía, sanitaria, riesgos y protección, participación, EAE), Ordenanza y Planos.
 - [[oguc-2.1.10]] — El PRC lo elabora la Municipalidad y consta de memoria explicativa (diagnóstico, estudios técnicos), estudio de factibilidad sanitaria, ordenanza local y planos (1:20.000 a 1:2.500), con firma del Alcalde, Asesor Urbanista y arquitecto director.
@@ -39,9 +44,12 @@ Tratándose de áreas de protección de recursos de valor patrimonial cultural, 
 - [[oguc-2.1.13]] — Enmiendas simplificadas al PRC (art. 45 LGUC) aprobadas por el Concejo: altura y densidad +-20% (50% con incentivos), constructibilidad, ocupación y predial 30% (50%), antejardín hasta 100%, cierros, rasantes, estacionamientos; sin imagen objetivo.
 
 ### Interpretado por
-- [[ddu-230]] — Aplicación artículo 2.1.18. de la OGUC. Precisa numeral 3.2.1.1 "Otros Componentes de la Memoria Explicativa" letra b. "Áreas de protección de recurso de valor natural", de la Circular Ord. 0935 de fecha 01.12.09, DDU…
-- [[ddu-292]] — Aplicación del artículo 2.1.18. de la OGUC, respecto de la incorporación de los Monumentos Arqueológicos en los IPTs.
-- [[ddu-452]] — Aplicación artículo 2.1.18. de la OGUC. Áreas de protección de recursos de valor natural definidas por un IPT con anterioridad al D.S. N°10 (V. Y U.) de 2009, deben ser consideradas como áreas colocadas bajo protección…
+- [[ddu-219]] — Circular DDU 219
+- [[ddu-230]] — Circular DDU 230
+- [[ddu-292]] — Circular DDU 292
+- [[ddu-400]] — Circular DDU 400
+- [[ddu-452]] — Circular DDU 452
+- [[ddu-469]] — Circular DDU 469
 
 ### Es fundamento de
 - [[doc-autorizacion-seremi-conservacion-historica]] — Autorización previa de la SEREMI MINVU para demoler o refaccionar edificios en inmuebles o zonas de conservación histórica fijados por el plan regulador (art. 60 bis LGUC); se presenta a la DOM con el permiso de alteración o demolición. GENERADO, no es texto oficial.

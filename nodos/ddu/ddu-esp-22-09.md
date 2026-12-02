@@ -89,3 +89,13 @@ Jefe División de Desarrollo Urbano
 21. Mapoteca D.D.U.
 22. Oficina de Partes D.D.U.
 23. Oficina de Partes MINVU Ley 20.285 artículo 7 letra g
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Es fundamento de
+- [[doc-patente-profesional]] — Fotocopia de la patente profesional al día (o certificado de título si está exento) de cada profesional; certificado de inscripción vigente de revisores independientes y de cálculo. GENERADO, no es texto oficial.
+
+### Mencionado en
+- [[tema-revisores]] — Cuándo es obligatorio el revisor independiente o el de cálculo, qué revisan, efecto en plazos y derechos (-30%), responsabilidad e inspector técnico de obra. GENERADO, no es texto oficial.
+<!-- generado:fin -->

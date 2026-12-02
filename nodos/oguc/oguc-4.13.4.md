@@ -24,7 +24,12 @@ relaciones:
 ## Referenciado por
 
 ### Citado por
+- [[ddu-449]] — Circular DDU 449
+- [[ddu-esp-13-08]] — Circular DDU-Específica N° 13/2008
 - [[lguc-transitorio-44]] — Los aportes al espacio público exigibles 18 meses después del reglamento del artículo 171, y las mitigaciones directas 30 meses después; entre tanto se evalúan los EISTU e informes viales con las normas anteriores.
+
+### Interpretado por
+- [[ddu-461]] — Circular DDU 461
 
 ### Mencionado en
 - [[oguc-titulo-4-cap-13]] — Terminales de locomoción colectiva urbana: terminales de vehículos y depósitos, terminales externos y estaciones de intercambio modal (arts. 4.13.1 a 4.13.12).

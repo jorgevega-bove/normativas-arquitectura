@@ -22,6 +22,9 @@ relaciones:
 <!-- generado:inicio -->
 ## Referenciado por
 
+### Citado por
+- [[ddu-386]] — Circular DDU 386
+
 ### Mencionado en
 - [[lguc-titulo-1-cap-1]] — Normas de competencia de la LGUC, en los artículos 1 a 7 (incluido el 2 bis).
 <!-- generado:fin -->

@@ -32,6 +32,12 @@ Los notarios no autorizarán las escrituras ni los Conservadores de Bienes Raíc
 <!-- generado:inicio -->
 ## Referenciado por
 
+### Citado por
+- [[ddu-509]] — Circular DDU 509
+
+### Interpretado por
+- [[ddu-536]] — Circular DDU 536
+
 ### Mencionado en
 - [[lguc-titulo-3-cap-2-parrafo-4]] — Obligaciones del urbanizador: artículos 134 a 141, incluido el 138 bis.
 <!-- generado:fin -->

@@ -38,7 +38,11 @@ d) aquellos centros poblados de una comuna que la Secretaría Regional Ministeri
 ## Referenciado por
 
 ### Citado por
+- [[ddu-481]] — Circular DDU 481
 - [[lguc-38]] — Las disposiciones del plan intercomunal que alteren planes comunales se incorporan automáticamente como modificaciones; en comunas sin plan comunal, el intercomunal hace sus veces.
+
+### Interpretado por
+- [[ddu-530]] — Circular DDU 530
 
 ### Mencionado en
 - [[lguc-titulo-2-cap-2-parrafo-4]] — Planificación urbana comunal: artículos 41 a 51, incluidos 43 bis y 43 ter.

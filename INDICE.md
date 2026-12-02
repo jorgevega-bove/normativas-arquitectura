@@ -17,7 +17,7 @@ Grafo de normativa chilena de arquitectura y urbanismo (LGUC, OGUC, circulares D
 
 - [[ppda-concepcion]] — Decreto 6 (2018) MMA: Plan de Prevención y Descontaminación Atmosférica para Concepción Metropolitano (134 nodos)
 
-### DDU (494 nodos)
+### DDU (495 nodos)
 
 _Sin nodos de estructura de primer nivel._
 
@@ -142,7 +142,7 @@ _Sin nodos de estructura de primer nivel._
 
 ## Estadísticas
 
-Total de nodos: 2932
+Total de nodos: 2933
 
 ### Nodos por tipo
 
@@ -154,7 +154,7 @@ Total de nodos: 2932
 | definicion | 226 |
 | documento | 60 |
 | estructura | 303 |
-| figura | 26 |
+| figura | 27 |
 | formulario | 85 |
 | seccion | 34 |
 | tema | 30 |
@@ -165,19 +165,19 @@ Total de nodos: 2932
 | Relación | Cantidad |
 |---|---:|
 | alternativa | 39 |
-| cita | 1654 |
-| cita_externa | 662 |
-| deroga | 13 |
+| cita | 3652 |
+| cita_externa | 2075 |
+| deroga | 77 |
 | discrepa_con | 48 |
 | emitido_por | 15 |
 | fundamento | 1988 |
-| ilustra | 52 |
-| interpreta | 408 |
-| modifica | 26 |
+| ilustra | 54 |
+| interpreta | 1318 |
+| modifica | 141 |
 | requiere | 200 |
 | siguiente | 37 |
 | usa_formulario | 123 |
 
 ### Enlaces rotos
 
-25 referencias a 20 ids inexistentes (el grafo aún se está construyendo; detalle con `python3 herramientas/validar.py`).
+272 referencias a 177 ids inexistentes (el grafo aún se está construyendo; detalle con `python3 herramientas/validar.py`).

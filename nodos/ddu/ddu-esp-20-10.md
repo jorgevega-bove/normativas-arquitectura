@@ -105,3 +105,16 @@ DISTRIBUCIÓN.
 21. Mapoteca D.D.U.
 22. Oficina de Partes D.D.U.
 23. Oficina de Partes MINVU Ley 20.285 artículo 7 letra g
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Es fundamento de
+- [[tramite-loteo]] — Cómo aprobar ante la DOM la división de un terreno con apertura de calles: anteproyecto opcional (art. 3.1.4), permiso de loteo y urbanización (art. 3.1.5), cesiones obligatorias del art. 70 LGUC y 2.2.5 OGUC más cesiones voluntarias con autorización municipal (D.S. 5/2025), verificación de la DOM con acta de observaciones y 60 días para subsanar, derechos del 2 % del avalúo fiscal, prohibición de vender lotes antes de recibir o garantizar la urbanización; variantes con construcción simultánea y loteo D.F.L. 2. GENERADO, no es texto oficial.
+- [[tramite-vivienda-economica-dfl2]] — Qué es una vivienda económica o 'DFL 2' (hasta 140 m² edificados por vivienda), cómo se acoge el proyecto al pedir el permiso, qué normas especiales tiene en la OGUC (art. 6.1.5 superficies comunes, 6.1.8 conjuntos hasta 4 pisos, 6.2.5 loteo DFL 2) y qué beneficios tributarios da (contribuciones, rentas de arriendo, herencias), solo para personas naturales y hasta dos viviendas, desde la recepción definitiva. GENERADO, no es texto oficial.
+
+### Mencionado en
+- [[tema-altura-edificacion]] — Entrada para la altura máxima: cómo se expresa y mide (metros, 3,50 m por piso), mansardas, elementos sobre la azotea, aumentos por conjunto armónico, límites por material y altura sin plan regulador. GENERADO.
+- [[tema-copropiedad]] — Entrada para acoger un edificio o conjunto a copropiedad (Ley 21.442, D.S. 7/2025): certificado DOM, planos, exigencias urbanas, estacionamientos, cambio de destino y densificación predial. GENERADO.
+- [[tema-vivienda-economica-dfl2]] — Entrada para viviendas económicas hasta 140 m² (DFL 2 y Título 6 OGUC): beneficios, conjuntos del art. 6.1.8, loteos DFL 2, vivienda social y progresiva, densificación e integradas. GENERADO.
+<!-- generado:fin -->

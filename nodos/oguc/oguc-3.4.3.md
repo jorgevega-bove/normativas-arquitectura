@@ -38,7 +38,13 @@ Si la ejecución de las obras de urbanización hubiere sido garantizada, el Dire
 ## Referenciado por
 
 ### Citado por
+- [[ddu-165]] — Circular DDU 165
+- [[ddu-esp-22-07]] — Circular DDU-Específica N° 22/2007
 - [[oguc-2.2.4]] — El propietario debe urbanizar y ceder en loteos, en copropiedad con predio afecto a utilidad pública (máx. 44% del predio) y en divisiones afectas (máx. 30%). Puede urbanizar y ceder más, con aprobación municipal y un solo permiso.
+
+### Interpretado por
+- [[ddu-287]] — Circular DDU 287
+- [[ddu-504]] — Circular DDU 504
 
 ### Es fundamento de
 - [[doc-plano-loteo]] — Plano del loteo o de la división afecta a escala no menor de 1:1.000 con curvas de nivel, lotes, trazados y perfiles de vías nuevas, accesibilidad, cesiones, riesgos y cuadro de superficies con porcentajes de cesiones obligatorias y voluntarias (art. 3.1.4 N° 5 OGUC); al recibir las obras se entrega el plano definitivo. GENERADO, no es texto oficial.

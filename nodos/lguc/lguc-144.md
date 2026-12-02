@@ -49,6 +49,15 @@ Lo dispuesto en los artículos 12 y 118 bis será aplicable al caso de las resol
 ## Referenciado por
 
 ### Citado por
+- [[ddu-407]] — Circular DDU 407
+- [[ddu-447]] — Circular DDU 447
+- [[ddu-449]] — Circular DDU 449
+- [[ddu-466]] — Circular DDU 466
+- [[ddu-469]] — Circular DDU 469
+- [[ddu-504]] — Circular DDU 504
+- [[ddu-509]] — Circular DDU 509
+- [[ddu-525]] — Circular DDU 525
+- [[ddu-esp-38-07]] — Circular DDU-Específica N° 38/2007
 - [[ley-21442-articulo-segundo]] — Modifica la LGUC: añade al plan de emergencia y a la seguridad en los arts. 18, 105, 142 y 144, reemplazando "plan de evacuación" por "plan de emergencia" y "señalética" por "señalización".
 - [[ley-21442-transitorio-4]] — Los planes de emergencia y de evacuación (art. 40 de la ley y art. 144 LGUC) se elaboran y actualizan según la Norma Técnica que oficialice el Minvu.
 - [[oguc-1.4.7]] — Cuando la DOM omite verificar antecedentes (art. 116 bis A LGUC), la responsabilidad recae en el revisor independiente o arquitecto. Define "sin más trámite" (15 días) y ajuste al anteproyecto (constructibilidad hasta +20%).
@@ -56,8 +65,17 @@ Lo dispuesto en los artículos 12 y 118 bis será aplicable al caso de las resol
 - [[oguc-3.3.1]] — Garantía de obras de urbanización pendientes: la DOM fija plazo de ejecución y exige garantía por el monto total; se puede reemplazar o ampliar plazo por fuerza mayor. No procede urbanización garantizada para urbanizaciones voluntarias (2.2.4 Bis).
 
 ### Interpretado por
-- [[ddu-235]] — Artículos 142 y 144 de la LGUC, modificados por Ley N°20.389 (D.O. del 24.10.2009)
-- [[ddu-esp-17-10]] — Exigencia Plan de Evacuación, conforme a lo establecido en el inciso tercero del artículo 144 de la LGUC.
+- [[ddu-235]] — Circular DDU 235
+- [[ddu-273]] — Circular DDU 273
+- [[ddu-278]] — Circular DDU 278
+- [[ddu-284]] — Circular DDU 284
+- [[ddu-457]] — Circular DDU 457
+- [[ddu-488]] — Circular DDU 488
+- [[ddu-501]] — Circular DDU 501
+- [[ddu-508]] — Circular DDU 508
+- [[ddu-511]] — Circular DDU 511
+- [[ddu-513]] — Circular DDU 513
+- [[ddu-esp-17-10]] — Circular DDU-Específica N° 17/2010
 
 ### Es fundamento de
 - [[actor-arquitecto-proyectista]] — Arquitecto autor del proyecto: firma la solicitud y los planos, responde por superficies y niveles declarados, y en una sola vivienda puede informar bajo declaración jurada o actuar como revisor. GENERADO, no es texto oficial.

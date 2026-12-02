@@ -98,3 +98,12 @@ Art. 8° Ley 19.537; 2.6.15.OGUC. Conjunto Armónico y Ley de Copropiedad Inmobi
 
 - (No oficial) Número de DDU-Específica "19" manuscrito, número de circular "0358" y fecha "02 JUN. 2010" timbrados en el original.
 - (No oficial) Los pies de página del original rezan "Página 2 de 3" en las tres páginas; no se transcriben.
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Mencionado en
+- [[tema-conjunto-armonico-fusion]] — Entrada para el conjunto armónico (condiciones de dimensión y localización, aumentos de constructibilidad y altura, proyectos en varios predios) y el +30% de constructibilidad por fusión (art. 63 LGUC). GENERADO.
+- [[tema-copropiedad]] — Entrada para acoger un edificio o conjunto a copropiedad (Ley 21.442, D.S. 7/2025): certificado DOM, planos, exigencias urbanas, estacionamientos, cambio de destino y densificación predial. GENERADO.
+- [[tema-estacionamientos]] — Entrada para estacionamientos: dotación del plan regulador, rebajas, otro predio, medidas 2,5 x 5 m, cuota para discapacidad, bicicletas, accesos y rampas, edificios de estacionamiento. GENERADO.
+<!-- generado:fin -->

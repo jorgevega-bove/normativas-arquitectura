@@ -35,8 +35,10 @@ Adicionalmente, sin perjuicio de los distanciamientos mínimos establecidos en e
 ### Interpretado por
 - [[ddu-168]] — Instruye aplicar los arts. 2.6.11 a 2.6.14 OGUC: la edificación aislada puede sobrepasar rasantes si su sombra y altura no superan las del volumen teórico, con distanciamientos desde 10,50 m. Modificada por DDU 456.
 - [[ddu-270]] — Instruye sobre el distanciamiento a predios vecinos (1/6, 1/5 o 1/4 de la altura, desde 10,50 m) que el art. 2.6.12 OGUC exige a edificaciones aisladas acogidas al art. 2.6.11, incluso sobre edificación continua.
-- [[ddu-369]] — Artículo 2.6.12., de la Ordenanza General de Urbanismo y Construcciones. Complementa Circular DDU 168 , Circular DDU 270 y Circular DDU ESPECÍFICA N°08/09
+- [[ddu-369]] — Circular DDU 369
+- [[ddu-465]] — Circular DDU 465
 - [[ddu-497]] — Circular DDU 497
+- [[ddu-498]] — Circular DDU 498
 - [[ddu-esp-16-08]] — Circular DDU-Específica N° 16/2008
 
 ### Ilustrado por

@@ -23,6 +23,9 @@ relaciones:
 <!-- generado:inicio -->
 ## Referenciado por
 
+### Interpretado por
+- [[ddu-395]] — Circular DDU 395
+
 ### Mencionado en
 - [[oguc-titulo-4-cap-9]] — Hoteles, residenciales, hogares y hospederías (arts. 4.9.1 a 4.9.14).
 - [[tema-carga-ocupacion]] — Entrada para la carga de ocupación: tabla de m² por persona (art. 4.2.4 OGUC) y umbrales que gatillan exigencias de evacuación, incendio, plazos de la DOM, escalas de equipamiento y Bomberos. GENERADO.

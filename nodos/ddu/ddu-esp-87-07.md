@@ -87,3 +87,13 @@ Jefe División de Desarrollo Urbano
 - Número de DDU-Específica "87" y de circular "0946" manuscritos/timbrados en el original; fecha "05 NOV. 2007" timbrada.
 - Se cita además el Título 5 capítulo 1 de la OGUC (sin artículo específico).
 - Se omiten iniciales de visación y referencia interna (2279 / 45-11).
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Es fundamento de
+- [[tramite-certificado-informaciones-previas]] — Cómo pedir a la DOM el certificado con las normas urbanísticas que rigen un predio: quién puede pedirlo (cualquier interesado), formulario 5.1 con croquis, plazo de 7 días (15 sin catastro), contenido, vigencia mientras no cambien las normas, y reclamo ante la SEREMI si no se ajusta a derecho. Sirve también como certificado de número y de afectación a utilidad pública. GENERADO, no es texto oficial.
+
+### Mencionado en
+- [[tema-permisos-recepcion]] — Qué requiere permiso, tipos de permiso, CIP, anteproyecto, acta de observaciones, derechos, modificación de proyecto (5.1.17, 5.1.18, D.S. 68), caducidad y recepción definitiva. GENERADO, no es texto oficial.
+<!-- generado:fin -->

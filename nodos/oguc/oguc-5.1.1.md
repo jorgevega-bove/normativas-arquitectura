@@ -34,8 +34,14 @@ Tratándose de proyectos estatales de reconstrucción de viviendas afectadas, de
 <!-- generado:inicio -->
 ## Referenciado por
 
+### Citado por
+- [[ddu-124]] — Circular DDU 124
+- [[ddu-455]] — Circular DDU 455
+- [[ddu-474]] — Circular DDU 474
+
 ### Interpretado por
-- [[ddu-327]] — Obligación de obtener permiso de edificación para estación de servicio automotor emplazada en faja fiscal del MOP, en área urbana; artículo 116 de la LGUC, artículos 5.1.1. y 5.1.2. de la OGUC
+- [[ddu-327]] — Circular DDU 327
+- [[ddu-388]] — Circular DDU 388
 
 ### Es fundamento de
 - [[form-1-6.4]] — Formato del certificado que emite la DOM al regularizar una edificación construida antes del 31-07-1959 (art. 5.1.4 N° 2 B OGUC); vale como permiso y recepción definitiva. Lo llena y firma la DOM. GENERADO, no es texto oficial.

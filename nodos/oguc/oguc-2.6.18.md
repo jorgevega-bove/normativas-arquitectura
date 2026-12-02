@@ -24,7 +24,7 @@ relaciones:
 ## Referenciado por
 
 ### Interpretado por
-- [[ddu-453]] — Aplicación del artículo 2.6.4. y 2.6.18. de la Ordenanza General de Urbanismo y Construcciones (OGUC).
+- [[ddu-453]] — Circular DDU 453
 
 ### Mencionado en
 - [[oguc-titulo-2-cap-6]] — Agrupamiento de los edificios y su relación con el suelo: sistemas de agrupamiento, rasantes, distanciamientos, alturas, coeficientes, subdivisión, conjuntos armónicos y densidad (arts. 2.6.1 a 2.6.19).

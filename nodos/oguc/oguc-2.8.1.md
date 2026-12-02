@@ -37,7 +37,11 @@ El plan comunal de inversiones en infraestructura de movilidad y espacio públic
 ## Referenciado por
 
 ### Citado por
+- [[ddu-449]] — Circular DDU 449
 - [[oguc-anexo-ds-14-2018]] — Transitorio del D.S. 14/2018: sus modificaciones rigen a 18 o 30 meses del reglamento del art. 171 LGUC (según numeral); los primeros planes de inversiones en movilidad requieren consulta pública de 30 días.
+
+### Interpretado por
+- [[ddu-448]] — Circular DDU 448
 
 ### Mencionado en
 - [[oguc-titulo-2-cap-8]] — Planes comunales e intercomunales de inversiones en infraestructura de movilidad y espacio público (arts. 2.8.1 a 2.8.3).

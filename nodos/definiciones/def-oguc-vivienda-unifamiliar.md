@@ -20,3 +20,10 @@ relaciones:
 ## Texto literal
 
 "Vivienda unifamiliar": la destinada a residencia de una familia con salida independiente a una vía de uso público.
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Interpretado por
+- [[ddu-401]] — Circular DDU 401
+<!-- generado:fin -->

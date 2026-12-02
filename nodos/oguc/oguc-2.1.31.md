@@ -42,14 +42,20 @@ Las áreas verdes públicas o privadas señaladas como tales en los Instrumentos
 ## Referenciado por
 
 ### Citado por
+- [[ddu-219]] — Circular DDU 219
+- [[ddu-351]] — Circular DDU 351
+- [[ddu-513]] — Circular DDU 513
+- [[ddu-542]] — Circular DDU 542
+- [[ddu-546]] — Circular DDU 546
+- [[ddu-esp-31-10]] — Circular DDU-Específica N° 31/2010
 - [[oguc-1.6.3]] — Casos en que basta una declaración jurada de inicio de obras previo pago de derechos: obras menores listadas en 5.1.4, 5.1.6 y 7.2.3, edificaciones complementarias al área verde y piscinas privadas a 1,5 m o menos del deslinde.
 - [[oguc-2.1.24]] — Los IPT definen los usos de suelo de cada zona entre seis tipos: residencial, equipamiento, actividades productivas, infraestructura, espacio público y área verde. Salas cuna y jardines infantiles siempre admitidos; regula antenas y paneles solares.
 - [[oguc-2.2.8]] — Accesibilidad en espacios públicos nuevos o remodelados: ruta accesible (vereda mín. 1,20 m; parques 2,00 m), rampas (12% hasta 1,5 m), huella podotáctil, mobiliario, baños en parques de 2 ha o más y 1% de estacionamientos accesibles.
 - [[oguc-5.1.4]] — Antecedentes y trámite para obra menor (15 días), ampliación de vivienda social, regularización anterior a 1959, alteración, reparación, reconstrucción, cambio de destino, demolición e instalaciones de residuos; algunas con declaración jurada.
 
 ### Interpretado por
-- [[ddu-419]] — Artículos 116° de Ley General de Urbanismo y Construcciones y Artículos 2.1.30. y 2.1.31. de Ordenanza General de Urbanismo y Construcciones
-- [[ddu-423]] — Artículo 2.1.31. de la Ordenanza General de Urbanismo y Construcciones
+- [[ddu-419]] — Circular DDU 419
+- [[ddu-423]] — Circular DDU 423
 - [[ddu-527]] — Circular DDU 527
 
 ### Es fundamento de

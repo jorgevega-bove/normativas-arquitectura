@@ -33,7 +33,7 @@ La calidad de Revisor de Proyecto de Cálculo Estructural se acreditará mediant
 ## Referenciado por
 
 ### Interpretado por
-- [[ddu-esp-22-09]] — Aplicación del artículo 1.2.1. de la OGUC, en relación a la acreditación de la calidad de revisor independiente de las obras de edificación y de proyectos de cálculo estructural en la tramitación de expedientes en las…
+- [[ddu-esp-22-09]] — Circular DDU-Específica N° 22/2009
 
 ### Es fundamento de
 - [[actor-arquitecto-proyectista]] — Arquitecto autor del proyecto: firma la solicitud y los planos, responde por superficies y niveles declarados, y en una sola vivienda puede informar bajo declaración jurada o actuar como revisor. GENERADO, no es texto oficial.

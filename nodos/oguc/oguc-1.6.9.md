@@ -22,6 +22,9 @@ relaciones:
 <!-- generado:inicio -->
 ## Referenciado por
 
+### Interpretado por
+- [[ddu-542]] — Circular DDU 542
+
 ### Es fundamento de
 - [[form-1.1.2.2.1]] — Formulario para modificar, antes de la DJ de término, una obra menor habilitada con la declaración jurada de inicio 1.1.2.1.1 (obras del subsidio rural DS 10 o ampliaciones de equipamiento hasta 100 personas con revisor independiente); repite las certificaciones de la DJ de inicio y pide los antecedentes del art. 5.1.17. GENERADO, no es texto oficial.
 - [[form-1.1.2.2.3]] — Formulario para modificar, antes de la DJ de término, una ampliación de vivienda social, progresiva, de hasta 520 UF o infraestructura sanitaria habilitada con la DJ de inicio 1.1.2.1.3; antecedentes del art. 5.1.17 y derechos 0,75 % con rebaja del 50 % del art. 166 LGUC. GENERADO, no es texto oficial.

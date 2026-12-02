@@ -33,8 +33,12 @@ Una vez emitido el comprobante de archivo de la declaración jurada de inicio de
 ## Referenciado por
 
 ### Citado por
+- [[ddu-534]] — Circular DDU 534
 - [[oguc-1.6.3]] — Casos en que basta una declaración jurada de inicio de obras previo pago de derechos: obras menores listadas en 5.1.4, 5.1.6 y 7.2.3, edificaciones complementarias al área verde y piscinas privadas a 1,5 m o menos del deslinde.
 - [[oguc-5.1.3]] — Habilita obras auxiliares (instalación de faenas, cierros, andamios, bodegas de obra) con declaración jurada en formulario MINVU, firmada por propietario y arquitecto, mientras se tramita el permiso o dura la obra.
+
+### Interpretado por
+- [[ddu-542]] — Circular DDU 542
 
 ### Es fundamento de
 - [[actor-dom]] — Unidad municipal que emite certificados de informaciones previas, aprueba anteproyectos, otorga permisos, recibe obras, archiva declaraciones juradas y fiscaliza. GENERADO, no es texto oficial.

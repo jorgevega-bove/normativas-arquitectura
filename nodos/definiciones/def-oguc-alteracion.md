@@ -25,6 +25,9 @@ relaciones:
 <!-- generado:inicio -->
 ## Referenciado por
 
+### Citado por
+- [[ddu-474]] — Circular DDU 474
+
 ### Es fundamento de
 - [[form-2-1.3]] — Formulario con que el propietario (o promitente comprador) y el arquitecto piden a la DOM aprobar el anteproyecto de una alteración (supresión o adición en estructura o fachada, restauración, remodelación, rehabilitación). GENERADO, no es texto oficial.
 - [[form-2-3.3]] — Formulario único nacional para pedir a la DOM el permiso de alteración (art. 5.1.4 n.º 3 OGUC); anterior al D.S. 10, no advierte que fuera de zonas patrimoniales estas obras van hoy por declaración jurada; calcula derechos al 1,0 %. GENERADO, no es texto oficial.

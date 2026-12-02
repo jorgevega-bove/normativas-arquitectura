@@ -27,7 +27,12 @@ b) Dirigir las construcciones municipales que ejecute directamente el Municipio,
 ## Referenciado por
 
 ### Citado por
+- [[ddu-105]] — Circular DDU 105
+- [[ddu-462]] — Circular DDU 462
 - [[lguc-2-bis]] — Permite que la OGUC fije casos en que una técnica habilitante (p. ej. declaración o aviso) sustituya a permisos o autorizaciones de la ley, si basta para proteger su objeto, según la Ley Marco de Autorizaciones Sectoriales.
+
+### Interpretado por
+- [[ddu-076]] — Circular DDU 76
 
 ### Mencionado en
 - [[lguc-titulo-1-cap-2]] — Funcionarios: artículos 8 a 15 de la LGUC.

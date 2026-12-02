@@ -108,3 +108,17 @@ DFL N° 2, Artículo 17 de la Ley 19.537 sobre copropiedad inmobiliaria. Art 6.1
 - (No oficial) Nota agregada en recuadro rojo (pág. 2): el párrafo primero del número 3 fue dejado sin efecto por DDU 34, Circular Ord. N°0346 de 12-09-2017 (vigencia parcial). Ese párrafo aparece resaltado en amarillo en el original.
 - (No oficial) Erratas del original conservadas: numeración "3." repetida (debería ser 2 y 3), "cuya materias", "Sra. Ministro", "VIVIENDAS ECONOMICAS" sin tilde.
 - Número de DDU-Específica "25" manuscrito; circular "0405" y fecha timbrados en el original.
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Es fundamento de
+- [[tramite-permiso-ampliacion-mayor-100-m2]] — Ampliar una edificación con recepción definitiva en más de 100 m² requiere permiso de edificación con los mismos antecedentes, plazos y derechos (1,5 %) que una obra nueva (art. 5.1.6 OGUC), sobre la parte ampliada. GENERADO, no es texto oficial.
+- [[tramite-vivienda-economica-dfl2]] — Qué es una vivienda económica o 'DFL 2' (hasta 140 m² edificados por vivienda), cómo se acoge el proyecto al pedir el permiso, qué normas especiales tiene en la OGUC (art. 6.1.5 superficies comunes, 6.1.8 conjuntos hasta 4 pisos, 6.2.5 loteo DFL 2) y qué beneficios tributarios da (contribuciones, rentas de arriendo, herencias), solo para personas naturales y hasta dos viviendas, desde la recepción definitiva. GENERADO, no es texto oficial.
+
+### Mencionado en
+- [[tema-copropiedad]] — Entrada para acoger un edificio o conjunto a copropiedad (Ley 21.442, D.S. 7/2025): certificado DOM, planos, exigencias urbanas, estacionamientos, cambio de destino y densificación predial. GENERADO.
+- [[tema-distanciamientos-adosamiento]] — Entrada para distanciamientos a deslindes (tabla del art. 2.6.3), adosamiento (40%, 3,5 m, 45°, muro F-60; art. 2.6.2), vanos hacia el vecino y distancias entre edificios de un mismo proyecto. GENERADO.
+- [[tema-habitabilidad]] — Entrada para habitabilidad (Cap. 4.1 OGUC): locales habitables, altura mínima 2,30 m, ventanas, ductos, acústica, distancias entre edificios de un proyecto, mansarda y exigencias por destino. GENERADO.
+- [[tema-vivienda-economica-dfl2]] — Entrada para viviendas económicas hasta 140 m² (DFL 2 y Título 6 OGUC): beneficios, conjuntos del art. 6.1.8, loteos DFL 2, vivienda social y progresiva, densificación e integradas. GENERADO.
+<!-- generado:fin -->

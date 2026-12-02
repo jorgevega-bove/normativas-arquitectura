@@ -43,3 +43,10 @@ Esquema titulado "Estructura general de un IPT". A la izquierda, en texto vertic
 A la derecha, una llave agrupa cada familia y la rotula con su relación con el instrumento de origen: "MODIFICA" (modificaciones), "INTERPRETA" (interpretaciones) y "FIJA CON EXACTITUD" (planos de detalle). De cada rótulo sale una línea con flecha que vuelve al recuadro "INSTRUMENTO DE ORIGEN".
 
 Qué ilustra: numeral 4. El IPT que cada organismo debe publicar en su sitio electrónico comprende el instrumento de origen y todas sus modificaciones, interpretaciones y planos de detalle, que se refieren a ese instrumento de origen. La "X" indica que puede haber cualquier número de cada tipo.
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Mencionado en
+- [[ddu-526]] — Circular DDU 526
+<!-- generado:fin -->

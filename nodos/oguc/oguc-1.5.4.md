@@ -35,6 +35,7 @@ Lo dispuesto en este artículo será, también, aplicable a los casos que se hay
 ## Referenciado por
 
 ### Citado por
+- [[ddu-449]] — Circular DDU 449
 - [[oguc-1.5.3]] — La DOM no cursa la recepción definitiva de proyectos con IMIV si no se acredita la ejecución de las medidas o su garantía; aplica por etapas y a aportes al espacio público. El certificado consigna las medidas garantizadas.
 - [[oguc-3.3.1]] — Garantía de obras de urbanización pendientes: la DOM fija plazo de ejecución y exige garantía por el monto total; se puede reemplazar o ampliar plazo por fuerza mayor. No procede urbanización garantizada para urbanizaciones voluntarias (2.2.4 Bis).
 

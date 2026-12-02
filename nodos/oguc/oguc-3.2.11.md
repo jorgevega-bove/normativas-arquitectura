@@ -31,11 +31,13 @@ En ambos casos, será necesaria la presentación de un proyecto que señale las 
 ## Referenciado por
 
 ### Citado por
+- [[ddu-474]] — Circular DDU 474
+- [[ddu-547]] — Circular DDU 547
 - [[oguc-5.1.2]] — Lista las obras que no requieren permiso: no estructurales interiores o de fachada, cierros, mantención, piscinas a más de 1,5 m del deslinde, antenas, paneles solares, jardinería; algunas exigen archivar expediente.
 
 ### Interpretado por
 - [[ddu-528]] — Circular DDU 528
-- [[ddu-esp-55-09]] — Aplicación artículos 2.2.4. y 3.2.11. de la OGUC, obligación de ejecutar plantaciones y obras de ornato como parte de las obligaciones del urbanizador
+- [[ddu-esp-55-09]] — Circular DDU-Específica N° 55/2009
 
 ### Es fundamento de
 - [[doc-proyectos-urbanizacion]] — Planos y especificaciones de las obras de urbanización firmados por los profesionales competentes: agua potable, alcantarillado, aguas lluvias y grises, electricidad, alumbrado, gas, pavimentación, plantaciones y ornato y defensas del terreno, aprobados por cada servicio; se exigen en loteos y divisiones afectas (art. 3.1.5) y en la urbanización de predios afectos en copropiedad y urbanizaciones voluntarias (art. 3.1.6). GENERADO, no es texto oficial.

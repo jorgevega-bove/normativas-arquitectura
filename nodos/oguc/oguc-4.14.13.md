@@ -22,6 +22,9 @@ relaciones:
 <!-- generado:inicio -->
 ## Referenciado por
 
+### Citado por
+- [[ddu-376]] — Circular DDU 376
+
 ### Mencionado en
 - [[oguc-titulo-4-cap-14]] — Establecimientos industriales o de bodegaje (arts. 4.14.1 a 4.14.16).
 <!-- generado:fin -->

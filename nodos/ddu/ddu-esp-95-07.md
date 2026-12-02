@@ -111,6 +111,9 @@ OFJ/ MEB/ MLC
 <!-- generado:inicio -->
 ## Referenciado por
 
+### Modificado por
+- [[ddu-300]] — Circular DDU 300
+
 ### Es fundamento de
 - [[tramite-modificacion-proyecto]] — Cómo aprobar cambios a un proyecto con permiso vigente antes de la recepción definitiva (art. 5.1.17 OGUC), o a una obra con DJ de inicio archivada (art. 1.6.8): antecedentes, derechos de 0,75 % proporcional más 1,5 % por superficie nueva, regla del 5 % si cambió la norma (art. 5.1.18) y variaciones menores que se aprueban junto con la recepción (art. 5.2.8). GENERADO, no es texto oficial.
 

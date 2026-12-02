@@ -36,6 +36,7 @@ b) Que se encuentren en alguna de las situaciones contempladas en el inciso terc
 ## Referenciado por
 
 ### Citado por
+- [[ddu-291]] — Circular DDU 291
 - [[oguc-2.6.8]] — En caso de fusión de terrenos, los incrementos de constructibilidad de los Conjuntos Armónicos ya incluyen el 30% de aumento que otorga el art. 63 del DFL 458 (LGUC).
 - [[oguc-2.6.10]] — En conjuntos armónicos, subir el coeficiente de constructibilidad no permite exceder las alturas incrementadas (art. 2.6.9), ni el aumento de altura excede el coeficiente; ambos siguen sujetos a rasantes y distanciamientos.
 - [[oguc-2.6.19]] — Los planes reguladores comunales pueden reducir hasta en 25% los incrementos de altura y constructibilidad del conjunto armónico (arts. 2.6.5, 2.6.7 y 2.6.9) si se ubican en zona de conservación histórica.

@@ -37,10 +37,15 @@ Asimismo, la Ordenanza General establecerá otra forma, plazo y condiciones medi
 ## Referenciado por
 
 ### Citado por
+- [[ddu-542]] — Circular DDU 542
 - [[lguc-116]] — Exige permiso de la DOM, a solicitud del propietario, para construir, ampliar, alterar, reparar o demoler edificios y urbanizar (urbano o rural); fija excepciones y condiciones de otorgamiento y rechazo.
 - [[lguc-118-bis]] — Regula el reclamo ante la SEREMI contra resoluciones de la DOM: plazo de 30 días, contenido del escrito, admisibilidad y plazo de 40 días hábiles para resolver; permite también reposición ante la DOM.
 - [[lguc-119-bis]] — Permite ejecutar ciertas obras con declaración jurada de inicio de obras firmada por arquitecto, archivada por la DOM con comprobante, sin permiso; la OGUC fija qué obras; cambios menores se informan al término.
 - [[oguc-1.4.20]] — Publicidad del permiso (art. 116 bis C LGUC): carta a vecinos, letrero de 6 m2 por 60 días, avisos en Diario Oficial y diario local, y certificado de no reclamos a los 30 días. Se simplifica en edificios de hasta 14 m o menos de 5.000 m2.
+
+### Interpretado por
+- [[ddu-511]] — Circular DDU 511
+- [[ddu-525]] — Circular DDU 525
 
 ### Es fundamento de
 - [[actor-dom]] — Unidad municipal que emite certificados de informaciones previas, aprueba anteproyectos, otorga permisos, recibe obras, archiva declaraciones juradas y fiscaliza. GENERADO, no es texto oficial.

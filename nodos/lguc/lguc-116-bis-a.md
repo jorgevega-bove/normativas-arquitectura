@@ -36,9 +36,15 @@ En el desempeño de sus funciones, el revisor del proyecto de cálculo estructur
 ## Referenciado por
 
 ### Citado por
+- [[ddu-480]] — Circular DDU 480
 - [[oguc-1.2.5]] — Los revisores independientes responden subsidiariamente con el proyectista si su informe favorable acompaña la solicitud. No pueden actuar donde tengan otro rol (salvo vivienda única) y en recepciones informan la conformidad con el proyecto.
 - [[oguc-1.4.7]] — Cuando la DOM omite verificar antecedentes (art. 116 bis A LGUC), la responsabilidad recae en el revisor independiente o arquitecto. Define "sin más trámite" (15 días) y ajuste al anteproyecto (constructibilidad hasta +20%).
 - [[oguc-5.2.5]] — Recepción definitiva total o parcial: la pide el propietario; con revisor independiente la DOM revisa solo lo urbanístico (obligatorio en edificios de uso público); deben acompañarse los certificados del art. 5.2.6.
+
+### Interpretado por
+- [[ddu-273]] — Circular DDU 273
+- [[ddu-511]] — Circular DDU 511
+- [[ddu-513]] — Circular DDU 513
 
 ### Es fundamento de
 - [[actor-revisor-independiente]] — Profesional inscrito en el registro MINVU que revisa e informa a la DOM que el proyecto y la obra cumplen la normativa; obligatorio en edificios de uso público, voluntario en lo demás. Reduce plazos y derechos. GENERADO, no es texto oficial.

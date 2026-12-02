@@ -47,6 +47,12 @@ Lo dispuesto en este artículo regirá sin perjuicio de las normas que respecto 
 - [[oguc-2.1.3]] — Cada IPT se elabora según su ámbito de competencia; en territorios no planificados puede fijar disposiciones transitorias supletorias del otro nivel, que caducan al entrar en vigencia el instrumento propio y no obligan al nuevo.
 - [[oguc-6.6.4]] — Las Seremi (o la DDU) proponen al Minvu los beneficios de normas urbanísticas, de oficio o a solicitud de municipios o gobiernos regionales (respuesta en 20 días hábiles), con informe de potencial urbano y tope de densidad de 800, 600 o 400 hab/ha.
 
+### Interpretado por
+- [[ddu-405]] — Circular DDU 405
+- [[ddu-411]] — Circular DDU 411
+- [[ddu-481]] — Circular DDU 481
+- [[ddu-530]] — Circular DDU 530
+
 ### Es fundamento de
 - [[tramite-certificado-informaciones-previas]] — Cómo pedir a la DOM el certificado con las normas urbanísticas que rigen un predio: quién puede pedirlo (cualquier interesado), formulario 5.1 con croquis, plazo de 7 días (15 sin catastro), contenido, vigencia mientras no cambien las normas, y reclamo ante la SEREMI si no se ajusta a derecho. Sirve también como certificado de número y de afectación a utilidad pública. GENERADO, no es texto oficial.
 

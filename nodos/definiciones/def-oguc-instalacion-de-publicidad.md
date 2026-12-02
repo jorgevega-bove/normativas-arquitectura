@@ -25,6 +25,9 @@ Instalación de publicidad”: todo elemento publicitario ubicado en la vía pú
 <!-- generado:inicio -->
 ## Referenciado por
 
+### Citado por
+- [[ddu-171]] — Circular DDU 171
+
 ### Mencionado en
 - [[tema-cierros-obras-exteriores]] — Cierros, piscinas, pérgolas, quinchos, elementos en azotea, cuerpos salientes, ochavos, antenas y publicidad: si requieren permiso y qué normas cumplen. GENERADO, no es texto oficial.
 <!-- generado:fin -->

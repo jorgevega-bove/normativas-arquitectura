@@ -28,7 +28,11 @@ Con todo, las ciclovías no podrán afectar la ruta accesible a que se refiere e
 ## Referenciado por
 
 ### Citado por
+- [[ddu-241]] — Circular DDU 241
 - [[oguc-2.3.2]] — Clasifica las vías vehiculares (expresa, troncal, colectora, de servicio, local) con estándares mínimos: líneas oficiales 50/30/20/15/11 m, calzadas 21/14/14/7/7 m, aceras 4 a 2 m. Fija mínimos en obras de adecuación de vías existentes.
+
+### Interpretado por
+- [[ddu-288]] — Circular DDU 288
 
 ### Mencionado en
 - [[oguc-titulo-2-cap-3]] — Trazados viales urbanos: clasificación y características de las vías (arts. 2.3.1 a 2.3.10).

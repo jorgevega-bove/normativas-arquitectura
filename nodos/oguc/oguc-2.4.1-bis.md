@@ -42,6 +42,11 @@ Con todo, el Plan Regulador Comunal no podrá hacer exigencias de estacionamient
 ### Citado por
 - [[oguc-anexo-ds-109-2015]] — Transitorio del D.S. 109/2015: si el plan regulador no fija dotación, edificios con carga de ocupación sobre 50 personas deben tener 1 estacionamiento de bicicletas por cada 2 de autos, con canjes por autos.
 
+### Interpretado por
+- [[ddu-288]] — Circular DDU 288
+- [[ddu-340]] — Circular DDU 340
+- [[ddu-401]] — Circular DDU 401
+
 ### Mencionado en
 - [[oguc-titulo-2-cap-4]] — Estacionamientos, accesos y salidas vehiculares (arts. 2.4.1 a 2.4.6), incluidos los de bicicletas.
 - [[tema-estacionamientos]] — Entrada para estacionamientos: dotación del plan regulador, rebajas, otro predio, medidas 2,5 x 5 m, cuota para discapacidad, bicicletas, accesos y rampas, edificios de estacionamiento. GENERADO.

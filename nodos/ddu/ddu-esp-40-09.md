@@ -101,3 +101,13 @@ DISTRIBUCIÓN.
 
 - (No oficial) Errata del original conservada: el último punto (pág. 3) está numerado "3." en vez de "9."; también "Titulo 4", "DIVISION", "DISTRIBUCION", "ESPECIFICA" sin tilde.
 - Número de DDU-Específica "40", de circular "0665" y fecha "27 AGO. 2009" manuscritos/timbrados en el original.
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Citado por
+- [[ddu-esp-57-09]] — Circular DDU-Específica N° 57/2009
+
+### Mencionado en
+- [[tema-seguridad-incendio]] — Entrada para seguridad contra incendio (Cap. 4.3 OGUC): tipos a–d y resistencia F, muros cortafuego, zona vertical de seguridad, detección, alumbrado, redes, compartimentación y Bomberos. GENERADO.
+<!-- generado:fin -->

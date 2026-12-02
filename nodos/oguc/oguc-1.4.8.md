@@ -27,11 +27,12 @@ Cuando de la aplicación de los coeficientes o parámetros de las normas urbaní
 ## Referenciado por
 
 ### Citado por
+- [[ddu-385]] — Circular DDU 385
 - [[oguc-6.6.8]] — Se calcula la cantidad de viviendas para beneficiarios de programas del Estado sobre el total del proyecto (fracciones según art. 1.4.8); se singularizan en permiso y recepción, y la primera compraventa debe constar en escritura.
 
 ### Interpretado por
-- [[ddu-348]] — Aplicación de los artículos 1.4.8., 2.1.21. y 2.1.22. de la OGUC para el caso de la norma de densidad máxima.
-- [[ddu-355]] — Aplicación artículo 1.4.8. de la OGUC sobre coincidencia de levantamiento topográfico con plano de catastro.
+- [[ddu-348]] — Circular DDU 348
+- [[ddu-355]] — Circular DDU 355
 
 ### Es fundamento de
 - [[doc-levantamiento-topografico]] — Plano topográfico acotado con niveles, firmado por profesional o técnico competente y refrendado por el arquitecto; se omite si la información está en las plantas. GENERADO, no es texto oficial.

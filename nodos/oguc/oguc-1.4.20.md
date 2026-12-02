@@ -60,6 +60,9 @@ El propietario al momento de la solicitud del certificado, deberá acompañar co
 <!-- generado:inicio -->
 ## Referenciado por
 
+### Citado por
+- [[ddu-525]] — Circular DDU 525
+
 ### Es fundamento de
 - [[tramite-permiso-edificacion-obra-nueva]] — Cómo obtener de la DOM el permiso para construir un edificio nuevo: documentos (art. 5.1.6 OGUC), plazos (art. 118 LGUC), derechos (1,5 % del presupuesto), revisor independiente, anteproyecto opcional y casos en que se usa declaración jurada en vez de permiso. GENERADO, no es texto oficial.
 

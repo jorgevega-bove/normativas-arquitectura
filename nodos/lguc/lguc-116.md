@@ -70,8 +70,36 @@ La Dirección de Obras Municipales deberá exhibir, en el acceso principal a sus
 ## Referenciado por
 
 ### Citado por
+- [[ddu-124]] — Circular DDU 124
+- [[ddu-170]] — Circular DDU 170
+- [[ddu-219]] — Circular DDU 219
+- [[ddu-277]] — Circular DDU 277
+- [[ddu-279]] — Circular DDU 279
+- [[ddu-297]] — Circular DDU 297
+- [[ddu-338]] — Circular DDU 338
+- [[ddu-355]] — Circular DDU 355
+- [[ddu-385]] — Circular DDU 385
+- [[ddu-391]] — Circular DDU 391
+- [[ddu-396]] — Circular DDU 396
+- [[ddu-433]] — Circular DDU 433
+- [[ddu-447]] — Circular DDU 447
+- [[ddu-455]] — Circular DDU 455
+- [[ddu-466]] — Circular DDU 466
+- [[ddu-502]] — Circular DDU 502
+- [[ddu-504]] — Circular DDU 504
+- [[ddu-514]] — Circular DDU 514
+- [[ddu-521]] — Circular DDU 521
+- [[ddu-525]] — Circular DDU 525
 - [[ddu-527]] — Circular DDU 527
+- [[ddu-534]] — Circular DDU 534
+- [[ddu-547]] — Circular DDU 547
 - [[ddu-esp-03-14]] — Circular DDU-Específica N° 03/2014
+- [[ddu-esp-18-10]] — Circular DDU-Específica N° 18/2010
+- [[ddu-esp-37-09]] — Circular DDU-Específica N° 37/2009
+- [[ddu-esp-38-07]] — Circular DDU-Específica N° 38/2007
+- [[ddu-esp-70-07]] — Circular DDU-Específica N° 70/2007
+- [[ddu-esp-82-07]] — Circular DDU-Específica N° 82/2007
+- [[ddu-esp-98-07]] — Circular DDU-Específica N° 98/2007
 - [[lguc-62]] — Los usos no conformes con el plan quedan congelados: no puede aumentarse el volumen construido, salvo para mitigar impactos, mejorar arquitectura o ampliar cárceles hasta 50%. Industrias mal ubicadas deben trasladarse, con plazo mínimo de un año.
 - [[lguc-118-bis]] — Regula el reclamo ante la SEREMI contra resoluciones de la DOM: plazo de 30 días, contenido del escrito, admisibilidad y plazo de 40 días hábiles para resolver; permite también reposición ante la DOM.
 - [[lguc-119-bis]] — Permite ejecutar ciertas obras con declaración jurada de inicio de obras firmada por arquitecto, archivada por la DOM con comprobante, sin permiso; la OGUC fija qué obras; cambios menores se informan al término.
@@ -84,15 +112,42 @@ La Dirección de Obras Municipales deberá exhibir, en el acceso principal a sus
 - [[oguc-anexo-ds-37-2016]] — Transitorio D.S. 37/2016: ascensores y escaleras mecánicas existentes o en trámite quedan sujetos a mantención y certificación (art. 5.9.5), en el mes según último dígito del número municipal; fija primera certificación, carpeta y defectos graves.
 
 ### Interpretado por
-- [[ddu-312]] — Informa sobre publicación Ley N°20.917, que modifica art. 116 de la Ley General de Urbanismo y Construcciones. Deja sin efecto Circular Ord. N°371, de fecha 20.08.2015, DDU 293
-- [[ddu-327]] — Obligación de obtener permiso de edificación para estación de servicio automotor emplazada en faja fiscal del MOP, en área urbana; artículo 116 de la LGUC, artículos 5.1.1. y 5.1.2. de la OGUC
-- [[ddu-331]] — Aplicación del artículo 116 de la Ley General de Urbanismo y Construcciones (LGUC), a permisos de edificación y anteproyectos de edificación en concesiones mineras.
-- [[ddu-335]] — Aplicación de las disposiciones que introdujo en los artículos 55°, 116 y 146 de la Ley General de Urbanismo y Construcciones, la Ley N°20.943.-
-- [[ddu-363]] — Aplicación de las disposiciones que introdujo en los artículos 55°, 116 y 146 de la Ley General de Urbanismo y Construcciones, la Ley N°20.943, en relación a complejos deportivos con actividades educativas
-- [[ddu-388]] — Artículo 116 LGUC, 5.1.1. y 5.1.2. de la OGUC, sobre pertinencia de permiso del Director de Obras Municipales a las denominadas "lagunas cristalinas".
-- [[ddu-524]] — Inciso cuarto del artículo 116º de la Ley General de Urbanismo y Construcciones (LGUC). Infraestructura de Transporte ejecutada por el Estado. Caletas pesqueras artesanales.
-- [[ddu-esp-46-07]] — Artículo 4.3.14. OGUC. Muro Cortafuego. Artículo 116 LGUC
-- [[ddu-esp-56-09]] — Aplicación de inciso segundo de Artículo 1.2.4. de OGUC, y procedencia de revisión de normas urbanísticas en solicitudes de permisos y aprobaciones, conforme a Artículo 116 de la LGUC.
+- [[ddu-166]] — Circular DDU 166
+- [[ddu-182]] — Circular DDU 182
+- [[ddu-218]] — Circular DDU 218
+- [[ddu-222]] — Circular DDU 222
+- [[ddu-226]] — Circular DDU 226
+- [[ddu-239]] — Circular DDU 239
+- [[ddu-278]] — Circular DDU 278
+- [[ddu-287]] — Circular DDU 287
+- [[ddu-299]] — Circular DDU 299
+- [[ddu-312]] — Circular DDU 312
+- [[ddu-327]] — Circular DDU 327
+- [[ddu-331]] — Circular DDU 331
+- [[ddu-335]] — Circular DDU 335
+- [[ddu-363]] — Circular DDU 363
+- [[ddu-375]] — Circular DDU 375
+- [[ddu-388]] — Circular DDU 388
+- [[ddu-400]] — Circular DDU 400
+- [[ddu-417]] — Circular DDU 417
+- [[ddu-419]] — Circular DDU 419
+- [[ddu-431]] — Circular DDU 431
+- [[ddu-469]] — Circular DDU 469
+- [[ddu-474]] — Circular DDU 474
+- [[ddu-477]] — Circular DDU 477
+- [[ddu-511]] — Circular DDU 511
+- [[ddu-513]] — Circular DDU 513
+- [[ddu-522]] — Circular DDU 522
+- [[ddu-524]] — Circular DDU 524
+- [[ddu-529]] — Circular DDU 529
+- [[ddu-542]] — Circular DDU 542
+- [[ddu-546]] — Circular DDU 546
+- [[ddu-esp-09-08]] — Circular DDU-Específica N° 09/2008
+- [[ddu-esp-31-08]] — Circular DDU-Específica N° 31/2008
+- [[ddu-esp-46-07]] — Circular DDU-Específica N° 46/2007
+- [[ddu-esp-56-09]] — Circular DDU-Específica N° 56/2009
+- [[ddu-esp-59-07]] — Circular DDU-Específica N° 59/2007
+- [[ddu-esp-80-07]] — Circular DDU-Específica N° 80/2007
 
 ### Es fundamento de
 - [[actor-arquitecto-proyectista]] — Arquitecto autor del proyecto: firma la solicitud y los planos, responde por superficies y niveles declarados, y en una sola vivienda puede informar bajo declaración jurada o actuar como revisor. GENERADO, no es texto oficial.

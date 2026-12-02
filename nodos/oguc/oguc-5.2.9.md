@@ -26,6 +26,9 @@ Asimismo, podrán fiscalizar que los edificios que tengan instalados ascensores,
 <!-- generado:inicio -->
 ## Referenciado por
 
+### Citado por
+- [[ddu-474]] — Circular DDU 474
+
 ### Es fundamento de
 - [[tramite-recepcion-definitiva]] — Trámite final ante la DOM para que una obra con permiso pueda habitarse o usarse: cuándo pedirla (obra totalmente terminada o parte habilitable), informes del arquitecto, revisor independiente e ITO, legajo de certificados del art. 5.2.6 OGUC, plan de emergencia, plazos del art. 118 LGUC, 1 cuota CORVI, recepciones parciales, variaciones menores y régimen simplificado de obras menores. GENERADO, no es texto oficial.
 

@@ -30,6 +30,9 @@ De las recepciones definitivas y parciales de los proyectos que contemplen Mitig
 <!-- generado:inicio -->
 ## Referenciado por
 
+### Citado por
+- [[ddu-449]] — Circular DDU 449
+
 ### Mencionado en
 - [[oguc-titulo-1-cap-5]] — Mitigaciones directas y vigencia de los Informes de Mitigación de Impacto Vial exigidos a proyectos de urbanización y edificación (arts. 1.5.1 a 1.5.4).
 - [[tema-aportes-espacio-publico-imiv]] — Aporte al espacio público por densificación (densidad × 11 / 2.000, tope 44%, pago antes de la recepción), IMIV y planes de inversiones (Ley 20.958). GENERADO, no es texto oficial.

@@ -38,16 +38,20 @@ En el caso de cuerpos salientes, se computará la superficie horizontal de ellos
 
 ### Citado por
 - [[ddu-091]] — Para el límite de uso no habitacional en viviendas económicas (art. 165 LGUC: 20% o 30%), la superficie edificada se calcula sobre el terreno natural, excluyendo los pisos subterráneos del art. 6.1.7 OGUC.
+- [[ddu-512]] — Circular DDU 512
 - [[oguc-5.1.4]] — Antecedentes y trámite para obra menor (15 días), ampliación de vivienda social, regularización anterior a 1959, alteración, reparación, reconstrucción, cambio de destino, demolición e instalaciones de residuos; algunas con declaración jurada.
 - [[oguc-5.1.10]] — El coeficiente de ocupación de suelo se calcula con la superficie edificada del primer piso, determinada según el art. 5.1.11.
 - [[oguc-6.1.5]] — Para la superficie edificada de una vivienda no cuenta la parte de bienes comunes si es inferior al 20% de la vivienda; el excedente se prorratea y suma. Para derechos municipales se usa la superficie total sin la exención.
 
 ### Interpretado por
-- [[ddu-110]] — Artículos 5.1.11. y 6.1.5. de la O.G.U.C..
-- [[ddu-375]] — Cierre de balcones y terrazas en edificios acogidos a Ley N°19.537 sobre copropiedad inmobiliaria; artículo 5.1.11. Ordenanza General de Urbanismo y Construcciones.
-- [[ddu-esp-01-14]] — Aplicación artículo 5.1.11. de la O.G.U.C. Complementa Circular Ord. Nº300 de fecha 14.08.02, DDU 110.
-- [[ddu-esp-30-09]] — Aplicación del artículo 5.1.11. de la OGUC, en el cálculo de superficie abiertas, cuya cubierta esté en volado por dos o más lados convergentes
-- [[ddu-esp-75-07]] — Aplicación artículo 5.1.11. de la OGUC
+- [[ddu-110]] — Circular DDU 110
+- [[ddu-158]] — Circular DDU 158
+- [[ddu-375]] — Circular DDU 375
+- [[ddu-521]] — Circular DDU 521
+- [[ddu-546]] — Circular DDU 546
+- [[ddu-esp-01-14]] — Circular DDU-Específica N° 01/2014
+- [[ddu-esp-30-09]] — Circular DDU-Específica N° 30/2009
+- [[ddu-esp-75-07]] — Circular DDU-Específica N° 75/2007
 
 ### Es fundamento de
 - [[doc-cuadro-superficies]] — Cuadro con superficies parciales del proyecto y la carga de ocupación según destinos; base para normas urbanísticas, derechos y plazos. GENERADO, no es texto oficial.

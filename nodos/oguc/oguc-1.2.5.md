@@ -37,6 +37,9 @@ Cuando para las recepciones de obras sean contratados los servicios de un Reviso
 <!-- generado:inicio -->
 ## Referenciado por
 
+### Citado por
+- [[ddu-542]] — Circular DDU 542
+
 ### Es fundamento de
 - [[actor-arquitecto-proyectista]] — Arquitecto autor del proyecto: firma la solicitud y los planos, responde por superficies y niveles declarados, y en una sola vivienda puede informar bajo declaración jurada o actuar como revisor. GENERADO, no es texto oficial.
 - [[actor-revisor-independiente]] — Profesional inscrito en el registro MINVU que revisa e informa a la DOM que el proyecto y la obra cumplen la normativa; obligatorio en edificios de uso público, voluntario en lo demás. Reduce plazos y derechos. GENERADO, no es texto oficial.

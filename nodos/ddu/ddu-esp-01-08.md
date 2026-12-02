@@ -103,3 +103,10 @@ Art. 2.6.15. y 2.6.16. OGUC Conjunto Armónico.
 
 - (No oficial) En el numeral 2 el original dice "éstas se calcularan" (sin tilde); se conserva.
 - Número de DDU-Específica "01" y de circular "0002" manuscritos/timbrados en el original.
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Mencionado en
+- [[tema-conjunto-armonico-fusion]] — Entrada para el conjunto armónico (condiciones de dimensión y localización, aumentos de constructibilidad y altura, proyectos en varios predios) y el +30% de constructibilidad por fusión (art. 63 LGUC). GENERADO.
+<!-- generado:fin -->

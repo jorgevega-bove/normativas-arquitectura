@@ -25,6 +25,9 @@ Excepcionalmente, en los casos de predios interiores se podrá aceptar que acced
 <!-- generado:inicio -->
 ## Referenciado por
 
+### Interpretado por
+- [[ddu-547]] — Circular DDU 547
+
 ### Es fundamento de
 - [[form-3.1.0.1]] — Formulario único nacional para pedir a la DOM la aprobación del anteproyecto de loteo (art. 3.1.4 OGUC); trae datos del predio y afectaciones, lotes resultantes, cuadro de cesiones obligatorias y voluntarias, trámites previos, consignación sobre el 2 % del avalúo fiscal y lista de antecedentes. GENERADO, no es texto oficial.
 - [[form-3.1.1.1]] — Formulario único nacional para pedir el permiso de loteo y de ejecución de obras de urbanización (art. 3.1.5 OGUC); trae profesionales (arquitecto, constructor, ITO, revisor), cesiones, proyectos de urbanización con sus responsables, cálculo de derechos (2 % del avalúo fiscal, menos 30 % con revisor independiente) y lista de antecedentes. GENERADO, no es texto oficial.

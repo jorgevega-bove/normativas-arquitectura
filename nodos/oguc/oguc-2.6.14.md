@@ -34,6 +34,7 @@ relaciones:
 ## Referenciado por
 
 ### Citado por
+- [[ddu-369]] — Circular DDU 369
 - [[oguc-2.6.11]] — Las edificaciones aisladas pueden sobrepasar opcionalmente las rasantes si su sombra sobre los vecinos no supera la del volumen teórico edificable, con un plano comparativo; la DOM no revisa los cálculos.
 
 ### Interpretado por

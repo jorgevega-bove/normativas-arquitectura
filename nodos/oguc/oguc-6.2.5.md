@@ -35,13 +35,18 @@ Para efectos de la aplicación de las disposiciones de este artículo, se consid
 
 ### Citado por
 - [[ddu-168]] — Instruye aplicar los arts. 2.6.11 a 2.6.14 OGUC: la edificación aislada puede sobrepasar rasantes si su sombra y altura no superan las del volumen teórico, con distanciamientos desde 10,50 m. Modificada por DDU 456.
+- [[ddu-esp-54-09]] — Circular DDU-Específica N° 54/2009
+- [[ddu-esp-57-07]] — Circular DDU-Específica N° 57/2007
 - [[oguc-3.1.4]] — Antecedentes para aprobar anteproyectos de loteo ante la DOM: solicitud con declaración jurada, avalúo, CIP, planos (1:1.000; lotes, vías, cesiones, accesibilidad), cuadro de superficies y autorización municipal de cesiones voluntarias.
 - [[oguc-6.1.10]] — Las viviendas unifamiliares de conjuntos del art. 6.1.8 o de loteos con construcción simultánea en extensión cumplen entre sí las distancias del art. 4.1.15, sin aplicar el art. 2.6.3.
 - [[oguc-6.2.4]] — En área urbana un predio con vivienda económica puede subdividirse en dos o sumar otra vivienda una sola vez sin aplicar el IPT; en vivienda social, otras viviendas, con sitios mínimos y respetando rasantes y distanciamientos.
 
 ### Interpretado por
-- [[ddu-esp-14-10]] — Aplicación de los artículos 6.1.8. y 6.2.5. de la OGUC, en relación a las normas aplicables a los proyectos de conjuntos de viviendas económicas y a los loteos DFL N°2
-- [[ddu-esp-43-09]] — Aplicación artículo 2.2.5., 6.2.2. y 6.2.5. de la OGUC en lo relativo a cesiones de terrenos para equipamiento en loteos con construcción simultánea y loteos DFL-2.
+- [[ddu-287]] — Circular DDU 287
+- [[ddu-esp-14-10]] — Circular DDU-Específica N° 14/2010
+- [[ddu-esp-20-10]] — Circular DDU-Específica N° 20/2010
+- [[ddu-esp-31-10]] — Circular DDU-Específica N° 31/2010
+- [[ddu-esp-43-09]] — Circular DDU-Específica N° 43/2009
 
 ### Es fundamento de
 - [[tramite-loteo]] — Cómo aprobar ante la DOM la división de un terreno con apertura de calles: anteproyecto opcional (art. 3.1.4), permiso de loteo y urbanización (art. 3.1.5), cesiones obligatorias del art. 70 LGUC y 2.2.5 OGUC más cesiones voluntarias con autorización municipal (D.S. 5/2025), verificación de la DOM con acta de observaciones y 60 días para subsanar, derechos del 2 % del avalúo fiscal, prohibición de vender lotes antes de recibir o garantizar la urbanización; variantes con construcción simultánea y loteo D.F.L. 2. GENERADO, no es texto oficial.

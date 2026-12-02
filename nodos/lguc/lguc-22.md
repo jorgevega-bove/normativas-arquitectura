@@ -23,6 +23,7 @@ relaciones:
 ## Referenciado por
 
 ### Citado por
+- [[ddu-536]] — Circular DDU 536
 - [[ley-20898-12]] — Los directores de obras municipales responden según el art. 22 LGUC por verificar las condiciones de emplazamiento, la documentación exigida y los plazos de pronunciamiento.
 
 ### Mencionado en

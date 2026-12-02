@@ -27,10 +27,11 @@ Los locales comerciales que tengan accesos por galerías comerciales techadas y 
 ## Referenciado por
 
 ### Citado por
+- [[ddu-521]] — Circular DDU 521
 - [[ley-20898-5]] — Requisitos para regularizar microempresas inofensivas (hasta 250 m2) y equipamiento social (hasta 400 m2): anteriores a la ley, fuera de áreas de riesgo, sin reclamos, con normas de habitabilidad, fuego F-30, seguridad y estabilidad.
 
 ### Interpretado por
-- [[ddu-378]] — Aplicación de artículo 4.1.1., 4.1.2 y 4.1.4. de la Ordenanza General de Urbanismo y Construcciones.
+- [[ddu-378]] — Circular DDU 378
 
 ### Es fundamento de
 - [[tramite-regularizacion-microempresa-equipamiento-ley-20898]] — Cómo regularizar con la Ley 20.898 una edificación existente al 04-02-2016 destinada a microempresa inofensiva (hasta 250 m²) o equipamiento social (hasta 400 m²), aunque su uso no calce con el plan regulador: un solo certificado de la DOM vale como permiso y recepción; la DOM tiene 180 días hábiles; solicitudes hasta el 31-12-2027. GENERADO, no es texto oficial.

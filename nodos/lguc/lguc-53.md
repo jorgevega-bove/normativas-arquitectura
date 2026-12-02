@@ -51,7 +51,13 @@ La aprobación o modificación de planes reguladores comunales de aquellas comun
 ## Referenciado por
 
 ### Citado por
+- [[ddu-481]] — Circular DDU 481
+- [[ddu-550]] — Circular DDU 550
 - [[lguc-28-octies]] — Exige imagen objetivo con consulta pública (observaciones 30 días, 2 audiencias; concejo responde en 30 días, silencio vale) antes del anteproyecto de planes intercomunales, comunales y modificaciones integrales, de límite urbano o del 50%.
+
+### Interpretado por
+- [[ddu-530]] — Circular DDU 530
+- [[ddu-538]] — Circular DDU 538
 
 ### Mencionado en
 - [[lguc-titulo-2-cap-3]] — Límites urbanos: artículos 52 a 56 (incluido el 53 bis).

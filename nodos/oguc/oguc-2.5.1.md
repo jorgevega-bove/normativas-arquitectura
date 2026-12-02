@@ -41,6 +41,10 @@ En todo caso, el afectado por la declaración de abandono de su propiedad, si va
 <!-- generado:inicio -->
 ## Referenciado por
 
+### Interpretado por
+- [[ddu-205]] — Circular DDU 205
+- [[ddu-esp-68-07]] — Circular DDU-Específica N° 68/2007
+
 ### Mencionado en
 - [[oguc-titulo-2-cap-5]] — Cierros, propiedades abandonadas, líneas de edificación, ochavos y antejardines (arts. 2.5.1 a 2.5.8).
 - [[tema-cierros-obras-exteriores]] — Cierros, piscinas, pérgolas, quinchos, elementos en azotea, cuerpos salientes, ochavos, antenas y publicidad: si requieren permiso y qué normas cumplen. GENERADO, no es texto oficial.

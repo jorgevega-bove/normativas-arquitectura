@@ -29,7 +29,11 @@ Sin embargo, en caso de que se trate de variaciones menores en relación a detal
 ## Referenciado por
 
 ### Citado por
+- [[ddu-534]] — Circular DDU 534
 - [[oguc-7.2.5]] — Modificación de permisos de reconstrucción antes de la recepción: remite a los arts. 5.1.17, 3.1.9 y 1.6.8; solo dentro del plazo de 2 años, y vencido éste, hasta 5% más de superficie y 20% de lotes con las mismas normas.
+
+### Interpretado por
+- [[ddu-542]] — Circular DDU 542
 
 ### Es fundamento de
 - [[doc-lista-modificaciones-proyecto]] — Dos listas firmadas por el arquitecto que exige el art. 5.1.17: la de documentos que se agregan, reemplazan o eliminan del expediente, y la de modificaciones referidas a cada plano. GENERADO, no es texto oficial.

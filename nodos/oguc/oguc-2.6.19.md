@@ -27,6 +27,8 @@ relaciones:
 ## Referenciado por
 
 ### Citado por
+- [[ddu-400]] — Circular DDU 400
+- [[ddu-esp-01-08]] — Circular DDU-Específica N° 01/2008
 - [[oguc-anexo-ds-103-2007]] — Transitorio del D.S. 103/2007: la facultad del art. 2.6.19 puede ejercerse hasta por dos años desde su publicación, con el procedimiento del art. 2.1.14 inciso segundo.
 
 ### Mencionado en

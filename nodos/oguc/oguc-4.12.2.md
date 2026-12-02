@@ -22,6 +22,9 @@ relaciones:
 <!-- generado:inicio -->
 ## Referenciado por
 
+### Citado por
+- [[ddu-esp-46-07]] — Circular DDU-Específica N° 46/2007
+
 ### Mencionado en
 - [[oguc-titulo-4-cap-12]] — Caballerizas y establos (arts. 4.12.1 a 4.12.10).
 - [[tema-distanciamientos-adosamiento]] — Entrada para distanciamientos a deslindes (tabla del art. 2.6.3), adosamiento (40%, 3,5 m, 45°, muro F-60; art. 2.6.2), vanos hacia el vecino y distancias entre edificios de un mismo proyecto. GENERADO.

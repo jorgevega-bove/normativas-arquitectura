@@ -30,10 +30,27 @@ No podrá rechazarse el ingreso de una solicitud, si ésta cuenta con informe fa
 <!-- generado:inicio -->
 ## Referenciado por
 
+### Citado por
+- [[ddu-165]] — Circular DDU 165
+- [[ddu-184]] — Circular DDU 184
+- [[ddu-474]] — Circular DDU 474
+- [[ddu-513]] — Circular DDU 513
+- [[ddu-514]] — Circular DDU 514
+- [[ddu-534]] — Circular DDU 534
+- [[ddu-esp-31-08]] — Circular DDU-Específica N° 31/2008
+
 ### Interpretado por
-- [[ddu-484]] — Fecha de ingreso de un expediente cuando se realiza por medios electrónicos, Artículos 1.1.3 y 1.4.2. de la Ordenanza General de Urbanismo y Construcciones.
+- [[ddu-234]] — Circular DDU 234
+- [[ddu-278]] — Circular DDU 278
+- [[ddu-282]] — Circular DDU 282
+- [[ddu-287]] — Circular DDU 287
+- [[ddu-443]] — Circular DDU 443
+- [[ddu-463]] — Circular DDU 463
+- [[ddu-484]] — Circular DDU 484
+- [[ddu-488]] — Circular DDU 488
+- [[ddu-501]] — Circular DDU 501
 - [[ddu-528]] — Circular DDU 528
-- [[ddu-esp-98-07]] — Aplicación arts. 1.4.2 y 1.4.9 OGUC
+- [[ddu-esp-98-07]] — Circular DDU-Específica N° 98/2007
 
 ### Es fundamento de
 - [[actor-dom]] — Unidad municipal que emite certificados de informaciones previas, aprueba anteproyectos, otorga permisos, recibe obras, archiva declaraciones juradas y fiscaliza. GENERADO, no es texto oficial.

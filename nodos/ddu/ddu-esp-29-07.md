@@ -88,3 +88,14 @@ DISTRIBUCIÓN.
 22. Mapoteca D.D.U.
 23. Oficina de Partes D.D.U.
 24. Oficina de Partes MINVU
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Citado por
+- [[ddu-430]] — Circular DDU 430
+- [[ddu-505]] — Circular DDU 505
+
+### Mencionado en
+- [[tema-cambio-destino-usos-suelo]] — Tipos de uso de suelo, clases y escalas de equipamiento, actividades en una vivienda, usos congelados, patentes y autorización de cambio de destino. GENERADO, no es texto oficial.
+<!-- generado:fin -->

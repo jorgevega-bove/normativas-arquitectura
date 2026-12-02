@@ -25,6 +25,7 @@ Las personas jurídicas que presten el servicio de gestión y control mencionado
 ## Referenciado por
 
 ### Citado por
+- [[ddu-542]] — Circular DDU 542
 - [[oguc-1.2.5]] — Los revisores independientes responden subsidiariamente con el proyectista si su informe favorable acompaña la solicitud. No pueden actuar donde tengan otro rol (salvo vivienda única) y en recepciones informan la conformidad con el proyecto.
 - [[oguc-1.6.7]] — Las obras deben ejecutarse conforme a la declaración jurada en 3 años desde su archivo, o se debe presentar una nueva. El constructor mantiene Libro de Obras y control de calidad, que se entregan con la declaración de término.
 - [[oguc-5.1.8]] — Anteproyectos y proyectos se firman según el art. 1.2.2; cada profesional responde por lo que suscribe. El constructor debe mantener el Libro de Obras y el control de calidad y presentarlos en la recepción.

@@ -39,9 +39,12 @@ Producida esta última circunstancia, el Director de Obras Municipales podrá, p
 ## Referenciado por
 
 ### Citado por
+- [[ddu-461]] — Circular DDU 461
+- [[ddu-513]] — Circular DDU 513
 - [[oguc-2.2.4-bis-a]] — Proyectos aprobados en área rural (art. 55 LGUC) sin conexión vial deben unirse a una vía pública con tierra estabilizada y aguas lluvia; en área urbana desvinculada, pavimentar frente al predio hasta el eje (máx. 7 m). Exige mitigaciones IMIV.
 
 ### Interpretado por
+- [[ddu-449]] — Circular DDU 449
 - [[ddu-528]] — Circular DDU 528
 
 ### Mencionado en

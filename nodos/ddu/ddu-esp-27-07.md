@@ -93,3 +93,13 @@ Art. 126 y 130 LGUC 5.1.14. OGUC derechos municipales consignados en anteproyect
 21. Mapoteca D.D.U.
 22. Oficina de Partes D.D.U.
 23. Oficina de Partes MINVU
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Citado por
+- [[ddu-430]] — Circular DDU 430
+
+### Es fundamento de
+- [[tramite-anteproyecto-edificacion-obra-nueva]] — Trámite opcional previo al permiso: la DOM aprueba los aspectos urbanísticos esenciales de un proyecto y congela las normas con que se aprobó por 180 días (1 año si supera 10.000 m² o requiere pronunciamiento de otro servicio), contados desde la aprobación. Antecedentes del art. 5.1.5 OGUC, plazo de 15 días, consignación de hasta 10 % de los derechos, y regla de ajuste del permiso al anteproyecto (destinos y volumetría, +20 % de constructibilidad). GENERADO, no es texto oficial.
+<!-- generado:fin -->

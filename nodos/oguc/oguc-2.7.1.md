@@ -33,10 +33,11 @@ Tratándose de edificación continua, estos cuerpos salientes, excluidas las mar
 
 ### Citado por
 - [[ddu-497]] — Circular DDU 497
+- [[ddu-esp-30-09]] — Circular DDU-Específica N° 30/2009
 - [[oguc-2.1.13]] — Enmiendas simplificadas al PRC (art. 45 LGUC) aprobadas por el Concejo: altura y densidad +-20% (50% con incentivos), constructibilidad, ocupación y predial 30% (50%), antejardín hasta 100%, cierros, rasantes, estacionamientos; sin imagen objetivo.
 
 ### Interpretado por
-- [[ddu-esp-51-07]] — Aplicación artículo 2.7.1. OGUC
+- [[ddu-esp-51-07]] — Circular DDU-Específica N° 51/2007
 
 ### Mencionado en
 - [[oguc-titulo-2-cap-7]] — Salientes y decoraciones de la edificación sobre la línea de edificación y espacios públicos (arts. 2.7.1 a 2.7.11).

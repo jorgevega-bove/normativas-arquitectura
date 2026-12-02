@@ -131,3 +131,10 @@ Jefe División de Desarrollo Urbano
 - (No oficial) Complementa la Circular DDU-Específica N° 66 de 2007 (definición de "base del edificio").
 - (No oficial) Número de DDU-Específica "26" manuscrito; circular "0643" y fecha timbrados en el original.
 - (No oficial) "red seca e inerte" (pág. 2) se conserva tal cual en el original.
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Mencionado en
+- [[tema-seguridad-incendio]] — Entrada para seguridad contra incendio (Cap. 4.3 OGUC): tipos a–d y resistencia F, muros cortafuego, zona vertical de seguridad, detección, alumbrado, redes, compartimentación y Bomberos. GENERADO.
+<!-- generado:fin -->

@@ -28,6 +28,9 @@ Para efectos de las responsabilidades a las que alude el artículo 18 de la Ley 
 <!-- generado:inicio -->
 ## Referenciado por
 
+### Interpretado por
+- [[ddu-542]] — Circular DDU 542
+
 ### Es fundamento de
 - [[actor-dom]] — Unidad municipal que emite certificados de informaciones previas, aprueba anteproyectos, otorga permisos, recibe obras, archiva declaraciones juradas y fiscaliza. GENERADO, no es texto oficial.
 - [[doc-comprobante-archivo-declaracion-jurada]] — Comprobante timbrado y fechado que emite la DOM al archivar una declaración jurada de inicio de obras (tras el pago de derechos) o de término de ejecución; con el primero se puede construir y con el segundo habitar. GENERADO, no es texto oficial.

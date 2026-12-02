@@ -33,6 +33,11 @@ No se autorizarán construcciones de ningún tipo debajo de las líneas de alta 
 <!-- generado:inicio -->
 ## Referenciado por
 
+### Interpretado por
+- [[ddu-212]] — Circular DDU 212
+- [[ddu-esp-41-07]] — Circular DDU-Específica N° 41/2007
+- [[ddu-esp-79-07]] — Circular DDU-Específica N° 79/2007
+
 ### Mencionado en
 - [[oguc-titulo-5-cap-1]] — Capítulo sobre permisos de edificación y trámites (arts. 5.1.1 a 5.1.28): obras exentas, obra menor, anteproyecto, permiso de obra nueva, cálculo estructural, derechos, modificaciones, paralización y proyectos tipo.
 - [[tema-antejardin]] — Entrada para lo que se puede construir en el antejardín (caseta, pérgola, estacionamientos de visita), subterráneos y adosamientos bajo o en él, ochavos y cuerpos salientes (balcones, volados). GENERADO.

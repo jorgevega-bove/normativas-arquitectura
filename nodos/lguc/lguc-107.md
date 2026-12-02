@@ -26,10 +26,26 @@ Para este efecto se considerará como tales aquellas agrupaciones de construccio
 
 ### Citado por
 - [[ddu-168]] — Instruye aplicar los arts. 2.6.11 a 2.6.14 OGUC: la edificación aislada puede sobrepasar rasantes si su sombra y altura no superan las del volumen teórico, con distanciamientos desde 10,50 m. Modificada por DDU 456.
+- [[ddu-413]] — Circular DDU 413
+- [[ddu-447]] — Circular DDU 447
+- [[ddu-453]] — Circular DDU 453
+- [[ddu-466]] — Circular DDU 466
+- [[ddu-475]] — Circular DDU 475
+- [[ddu-496]] — Circular DDU 496
+- [[ddu-513]] — Circular DDU 513
+- [[ddu-540]] — Circular DDU 540
 - [[ddu-esp-03-08]] — El beneficio de fusión predial del art. 63 LGUC (+30% de coeficiente de constructibilidad) no permite aumentar la densidad máxima fijada por el plan regulador; esta solo se aumenta por las vías que la circular indica.
+- [[ddu-esp-07-09]] — Circular DDU-Específica N° 07/2009
 - [[lguc-184]] — Los planes comunales pueden dar incentivos normativos condicionados a vivienda de interés público, espacios públicos, equipamiento u obras de arte; su cumplimiento condiciona la recepción, desplaza arts. 63, 107-109 y protege zonas típicas.
 - [[oguc-2.1.10-bis]] — Materias del Plan Regulador Comunal: límite urbano, vialidad, utilidad pública, conservación histórica, zonificación (usos, constructibilidad, alturas, rasantes, densidad), integración social, cierros e incentivos (no en zonas típicas).
 - [[oguc-2.6.4]] — Conjunto Armónico: terreno de 2.500 m2 o más, manzana o fusión predial, o junto a Monumentos o inmuebles de conservación histórica; exige frente de 20 m a vía de 20 m (calzada 14 m desde 5.000 m2) y mejorar el espacio público.
+
+### Interpretado por
+- [[ddu-161]] — Circular DDU 161
+- [[ddu-365]] — Circular DDU 365
+- [[ddu-500]] — Circular DDU 500
+- [[ddu-esp-04-09]] — Circular DDU-Específica N° 04/2009
+- [[ddu-esp-20-08]] — Circular DDU-Específica N° 20/2008
 
 ### Mencionado en
 - [[lguc-titulo-3-cap-1-parrafo-2]] — Conjuntos armónicos: artículos 107 a 109.

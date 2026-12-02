@@ -33,10 +33,12 @@ relaciones:
 ## Referenciado por
 
 ### Citado por
+- [[ddu-337]] — Circular DDU 337
 - [[oguc-4.2.17]] — Pasillos en fondo de saco respecto de la escalera de evacuación: las puertas de las unidades no pueden estar a más de 10 m de la escalera, salvo pasillo protegido contra el fuego (art. 4.3.27).
 
 ### Interpretado por
-- [[ddu-esp-51-09]] — Aplicación artículos 4.2.17. y 4.3.27. de OGUC
+- [[ddu-336]] — Circular DDU 336
+- [[ddu-esp-51-09]] — Circular DDU-Específica N° 51/2009
 
 ### Mencionado en
 - [[oguc-titulo-4-cap-3]] — Seguridad contra incendio: resistencia al fuego, clasificación de edificios, compartimentación, extintores, redes, detección y alarma (arts. 4.3.1 a 4.3.29).

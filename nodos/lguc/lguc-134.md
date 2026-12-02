@@ -37,6 +37,15 @@ Asimismo, la Ordenanza General de Urbanismo y Construcciones establecerá las si
 ## Referenciado por
 
 ### Citado por
+- [[ddu-218]] — Circular DDU 218
+- [[ddu-287]] — Circular DDU 287
+- [[ddu-335]] — Circular DDU 335
+- [[ddu-447]] — Circular DDU 447
+- [[ddu-449]] — Circular DDU 449
+- [[ddu-455]] — Circular DDU 455
+- [[ddu-504]] — Circular DDU 504
+- [[ddu-esp-55-09]] — Circular DDU-Específica N° 55/2009
+- [[ddu-esp-59-07]] — Circular DDU-Específica N° 59/2007
 - [[def-oguc-urbanizar]] — Ejecutar las obras del artículo 134 de la LGUC, con las exigencias y efectos que fijan esa ley y la Ordenanza, tanto en el espacio público como al interior de un predio.
 - [[ley-20958-1]] — Modifica la LGUC: planos de detalle (art. 28 ter) y Título V (arts. 168-186) con mitigaciones viales (informe IMIV, plazo de 60 días), aportes al espacio público en dinero u obras, planes de inversión y aportes reembolsables.
 - [[ley-21442-59]] — Todo condominio cumple los arts. 66, 67, 69, 70, 134–136 LGUC; acceso a bien nacional de uso público (circulaciones comunes hasta 400 m), paso de vehículos de emergencia y cierros opacos limitados a un tercio del deslinde y 50 m por tramo.
@@ -48,8 +57,15 @@ Asimismo, la Ordenanza General de Urbanismo y Construcciones establecerá las si
 - [[oguc-6.3.2]] — Las sanitarias y demás empresas de servicios no pueden exigir más que las normas mínimas de urbanización del título 6; el urbanizador mantiene las obligaciones de los arts. 134 a 136 LGUC.
 
 ### Interpretado por
-- [[ddu-241]] — Artículo 134 de la LGUC, respecto de obligación de ejecutar obras de urbanización para ciclovías
+- [[ddu-082]] — Circular DDU 82
+- [[ddu-185]] — Circular DDU 185
+- [[ddu-241]] — Circular DDU 241
+- [[ddu-405]] — Circular DDU 405
+- [[ddu-435]] — Circular DDU 435
+- [[ddu-481]] — Circular DDU 481
 - [[ddu-528]] — Circular DDU 528
+- [[ddu-536]] — Circular DDU 536
+- [[ddu-547]] — Circular DDU 547
 
 ### Es fundamento de
 - [[doc-proyectos-urbanizacion]] — Planos y especificaciones de las obras de urbanización firmados por los profesionales competentes: agua potable, alcantarillado, aguas lluvias y grises, electricidad, alumbrado, gas, pavimentación, plantaciones y ornato y defensas del terreno, aprobados por cada servicio; se exigen en loteos y divisiones afectas (art. 3.1.5) y en la urbanización de predios afectos en copropiedad y urbanizaciones voluntarias (art. 3.1.6). GENERADO, no es texto oficial.

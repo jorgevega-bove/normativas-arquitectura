@@ -31,6 +31,9 @@ En los hogares estudiantiles, los dormitorios con capacidad de hasta 40 alumnos,
 <!-- generado:inicio -->
 ## Referenciado por
 
+### Citado por
+- [[ddu-esp-13-08]] — Circular DDU-Específica N° 13/2008
+
 ### Mencionado en
 - [[oguc-titulo-4-cap-5]] — Locales escolares y hogares estudiantiles (arts. 4.5.1 a 4.5.14).
 <!-- generado:fin -->

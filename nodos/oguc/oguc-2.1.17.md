@@ -52,6 +52,15 @@ El estudio fundado a que se refiere el inciso quinto determinará la magnitud y 
 ## Referenciado por
 
 ### Citado por
+- [[ddu-175]] — Circular DDU 175
+- [[ddu-296]] — Circular DDU 296
+- [[ddu-466]] — Circular DDU 466
+- [[ddu-481]] — Circular DDU 481
+- [[ddu-506]] — Circular DDU 506
+- [[ddu-509]] — Circular DDU 509
+- [[ddu-513]] — Circular DDU 513
+- [[ddu-521]] — Circular DDU 521
+- [[ddu-esp-31-10]] — Circular DDU-Específica N° 31/2010
 - [[oguc-2.1.7]] — Planificación intercomunal: el plan regulador intercomunal rige unidades urbanas de varias comunas (metropolitana si supera 500.000 habitantes) y define límites de extensión urbana, vialidad, parques, densidades, riesgos, artículo 55 rural, etc.
 - [[oguc-2.1.8]] — Documentos del Plan Regulador Intercomunal: Memoria Explicativa (objetivos, diagnóstico, estudios de movilidad, energía, sanitaria, riesgos y protección, participación, EAE), Ordenanza y Planos.
 - [[oguc-2.1.10]] — El PRC lo elabora la Municipalidad y consta de memoria explicativa (diagnóstico, estudios técnicos), estudio de factibilidad sanitaria, ordenanza local y planos (1:20.000 a 1:2.500), con firma del Alcalde, Asesor Urbanista y arquitecto director.
@@ -60,8 +69,13 @@ El estudio fundado a que se refiere el inciso quinto determinará la magnitud y 
 - [[oguc-anexo-ds-10-2009]] — Transitorio del D.S. 10/2009: los cambios al art. 2.3.3 rigen 180 días tras su publicación. Contraloría entiende "áreas de riesgo" del art. 2.1.10 como "áreas restringidas al desarrollo urbano".
 
 ### Interpretado por
-- [[ddu-482]] — Aplicación artículo 60º de la Ley General de Urbanismo y Construcciones, artículos 2.1.17. de la Ordenanza Genera l de Urbanismo y Construcciones en relación a las "Zonas no edificables". Aplicación del Párrafo 2° del…
-- [[ddu-esp-12-10]] — Aplicación de los artículos 2.1.17. y 2.2.5. de la OGUC sobre cálculo de densidad bruta en un proyecto de loteo de viviendas con construcción simultánea, en los casos de predios afectados por áreas de riesgo.
+- [[ddu-212]] — Circular DDU 212
+- [[ddu-219]] — Circular DDU 219
+- [[ddu-269]] — Circular DDU 269
+- [[ddu-469]] — Circular DDU 469
+- [[ddu-482]] — Circular DDU 482
+- [[ddu-552]] — Circular DDU 552
+- [[ddu-esp-12-10]] — Circular DDU-Específica N° 12/2010
 
 ### Mencionado en
 - [[oguc-titulo-2-cap-1]] — Planificación urbana y sus instrumentos: planes intercomunales, comunales y seccionales, límite urbano, imagen objetivo, participación, clases de equipamiento, usos de suelo y normas urbanísticas (arts. 2.1.1 a 2.1.43).

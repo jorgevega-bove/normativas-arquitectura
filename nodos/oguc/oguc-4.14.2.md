@@ -32,13 +32,27 @@ relaciones:
 ## Referenciado por
 
 ### Citado por
+- [[ddu-218]] — Circular DDU 218
+- [[ddu-345]] — Circular DDU 345
+- [[ddu-455]] — Circular DDU 455
+- [[ddu-459]] — Circular DDU 459
+- [[ddu-469]] — Circular DDU 469
+- [[ddu-522]] — Circular DDU 522
+- [[ddu-529]] — Circular DDU 529
+- [[ddu-esp-03-10]] — Circular DDU-Específica N° 03/2010
+- [[ddu-esp-29-07]] — Circular DDU-Específica N° 29/2007
+- [[ddu-esp-83-07]] — Circular DDU-Específica N° 83/2007
 - [[oguc-2.1.9-bis]] — Enmiendas no sustantivas al plan intercomunal: densidades +-20%, áreas verdes bajo 5%, vialidad, usos productivos; municipios opinan en 30 días, exposición 30 días y observaciones 15 días; aprueba el Consejo Regional sin imagen objetivo.
 - [[oguc-2.1.28]] — El uso Actividades Productivas abarca industrias e instalaciones de impacto similar; la Seremi de Salud las califica (inofensiva a peligrosa) y las inofensivas se asimilan a equipamiento comercio o servicios.
 - [[oguc-2.1.29]] — El uso Infraestructura abarca instalaciones y redes de transporte, sanitarias y energéticas; las redes y trazados siempre se admiten; en área rural intercomunal las instalaciones también. Con transformación las califica la Seremi de Salud.
 
 ### Interpretado por
-- [[ddu-376]] — Usos o destinos complementarios. Pertinencia aplicación artículo 4.14.2. de la Ordenanza General de Urbanismo y Construcciones; para efectos de aprobar un supermercado que cuenta con una panadería.
-- [[ddu-esp-34-09]] — Oportunidad en la que debe efectuarse la calificación a que se refiere el artículo 4.14.2. de la OGUC
+- [[ddu-376]] — Circular DDU 376
+- [[ddu-380]] — Circular DDU 380
+- [[ddu-491]] — Circular DDU 491
+- [[ddu-esp-23-10]] — Circular DDU-Específica N° 23/2010
+- [[ddu-esp-34-09]] — Circular DDU-Específica N° 34/2009
+- [[ddu-esp-50-09]] — Circular DDU-Específica N° 50/2009
 
 ### Mencionado en
 - [[oguc-titulo-4-cap-14]] — Establecimientos industriales o de bodegaje (arts. 4.14.1 a 4.14.16).

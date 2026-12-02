@@ -46,8 +46,8 @@ Cuando se requieran dos o más escaleras, éstas deberán disponerse de manera t
 - [[oguc-4.2.5]] — El ancho mínimo de cada tramo de vía de evacuación se determina por la carga de ocupación servida; reglas para piso de salida, convergencia de pisos y varias salidas. Las escaleras se rigen por el 4.2.10.
 
 ### Interpretado por
-- [[ddu-esp-33-10]] — Aplicación de Artículo 4.2.10. de la OGUC. Complementa Circular Ord. N°0948 de 07.12.2009., DDU-Específica N°60/2009.
-- [[ddu-esp-60-09]] — Aplicación artículos 4.2.10. y 4.2.15. de la OGUC
+- [[ddu-esp-33-10]] — Circular DDU-Específica N° 33/2010
+- [[ddu-esp-60-09]] — Circular DDU-Específica N° 60/2009
 
 ### Mencionado en
 - [[oguc-titulo-4-cap-2]] — Condiciones generales de seguridad: carga de ocupación, alturas mínimas, barandas, vías de evacuación, escaleras, pasillos, rampas, puertas de escape y señalización (arts. 4.2.1 a 4.2.29).

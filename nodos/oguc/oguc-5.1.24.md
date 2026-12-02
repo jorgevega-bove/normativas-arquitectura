@@ -68,6 +68,9 @@ Si la Dirección de Obras Municipales verificare durante el transcurso de la obr
 <!-- generado:inicio -->
 ## Referenciado por
 
+### Citado por
+- [[ddu-184]] — Circular DDU 184
+
 ### Mencionado en
 - [[oguc-titulo-5-cap-1]] — Capítulo sobre permisos de edificación y trámites (arts. 5.1.1 a 5.1.28): obras exentas, obra menor, anteproyecto, permiso de obra nueva, cálculo estructural, derechos, modificaciones, paralización y proyectos tipo.
 <!-- generado:fin -->

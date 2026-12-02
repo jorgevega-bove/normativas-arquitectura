@@ -34,6 +34,9 @@ Los sanatorios y hospitales deberán estar totalmente separados de los edificios
 <!-- generado:inicio -->
 ## Referenciado por
 
+### Citado por
+- [[ddu-esp-46-07]] — Circular DDU-Específica N° 46/2007
+
 ### Mencionado en
 - [[oguc-titulo-4-cap-4]] — Edificios de asistencia hospitalaria: consultorios y policlínicos, clínicas y casas de salud, sanatorios y hospitales (arts. 4.4.1 a 4.4.4).
 - [[tema-habitabilidad]] — Entrada para habitabilidad (Cap. 4.1 OGUC): locales habitables, altura mínima 2,30 m, ventanas, ductos, acústica, distancias entre edificios de un proyecto, mansarda y exigencias por destino. GENERADO.

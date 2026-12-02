@@ -59,20 +59,27 @@ En los predios de superficie superior a 500 m2 de uso habitacional, como asimism
 ## Referenciado por
 
 ### Citado por
+- [[ddu-365]] — Circular DDU 365
+- [[ddu-449]] — Circular DDU 449
+- [[ddu-534]] — Circular DDU 534
+- [[ddu-esp-01-09]] — Circular DDU-Específica N° 01/2009
+- [[ddu-esp-60-07]] — Circular DDU-Específica N° 60/2007
 - [[ddu-esp-85-07]] — Para aplicar rasantes en terrenos intervenidos, el suelo natural se determina con la topografía anterior o, si no existe, con la topografía circundante en un plano de profesional competente (art. 5.1.13 OGUC).
 - [[oguc-6.2.9]] — Condominios de densificación predial (ley 21.442): hasta 3 viviendas nuevas más la existente, o 4 en predio vacío (hasta 12 con programa Minvu), en predios de 100 m2 o más, con normas propias de altura, adosamiento, distanciamientos y patio.
 - [[oguc-7.2.3]] — Permisos simplificados en zonas de catástrofe para reconstruir viviendas o edificaciones dañadas, edificar nuevas dentro de un plan y reponer (aumento máx. 20%); solo normas urbanísticas básicas; declaración jurada de inicio si no hay restricciones.
 
 ### Interpretado por
-- [[ddu-148]] — Aplicación artículo 2.6.2. de la OGUC
-- [[ddu-352]] — Aplicación incisos sexto del artículo 2.6.2. y décimo noveno del artículo 2.6.3. de la OGUC.
-- [[ddu-414]] — Artículo 2.6.2. de la Ordenanza General de Urbanismo y Construcciones (OGUC).
+- [[ddu-148]] — Circular DDU 148
+- [[ddu-192]] — Circular DDU 192
+- [[ddu-287]] — Circular DDU 287
+- [[ddu-352]] — Circular DDU 352
+- [[ddu-414]] — Circular DDU 414
 - [[ddu-esp-03-14]] — Circular DDU-Específica N° 03/2014
-- [[ddu-esp-07-07]] — Aplicación artículos 2.6.2., 4.1.10. y 4.3.2.de la OGUC.
-- [[ddu-esp-08-08]] — Aplicación art. 2.6.2. de la OGUC.
-- [[ddu-esp-11-07]] — Aplicación art. 2.6.2. de la OGUC.
-- [[ddu-esp-50-07]] — Aplicación de artículo 2.6.2. de la OGUC para obras exteriores como piscinas, terrazas, pérgolas y otros.
-- [[ddu-esp-86-07]] — Aplicación del artículo 2.6.2. numeral 3. de la OGUC, altura del adosamiento en predios con nivel inclinado
+- [[ddu-esp-07-07]] — Circular DDU-Específica N° 07/2007
+- [[ddu-esp-08-08]] — Circular DDU-Específica N° 08/2008
+- [[ddu-esp-11-07]] — Circular DDU-Específica N° 11/2007
+- [[ddu-esp-50-07]] — Circular DDU-Específica N° 50/2007
+- [[ddu-esp-86-07]] — Circular DDU-Específica N° 86/2007
 
 ### Mencionado en
 - [[oguc-titulo-2-cap-6]] — Agrupamiento de los edificios y su relación con el suelo: sistemas de agrupamiento, rasantes, distanciamientos, alturas, coeficientes, subdivisión, conjuntos armónicos y densidad (arts. 2.6.1 a 2.6.19).

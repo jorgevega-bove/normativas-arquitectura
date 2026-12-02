@@ -21,3 +21,10 @@ relaciones:
 ## Texto literal
 
 “Imagen Objetivo”: Propuesta de desarrollo urbano del territorio a planificar, a través de la cual se pretende dar cumplimiento a los objetivos de planificación, cuyos contenidos y procedimiento de formulación se establecen en el artículo 2.1.5. de esta Ordenanza.
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Citado por
+- [[ddu-481]] — Circular DDU 481
+<!-- generado:fin -->

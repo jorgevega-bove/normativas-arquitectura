@@ -62,7 +62,25 @@ En virtud de lo dispuesto en este artículo, se entienden derogadas todas las ex
 ## Referenciado por
 
 ### Citado por
+- [[ddu-147]] — Circular DDU 147
+- [[ddu-165]] — Circular DDU 165
+- [[ddu-171]] — Circular DDU 171
+- [[ddu-252]] — Circular DDU 252
+- [[ddu-273]] — Circular DDU 273
+- [[ddu-367]] — Circular DDU 367
+- [[ddu-368]] — Circular DDU 368
+- [[ddu-389]] — Circular DDU 389
+- [[ddu-407]] — Circular DDU 407
+- [[ddu-431]] — Circular DDU 431
+- [[ddu-506]] — Circular DDU 506
+- [[ddu-521]] — Circular DDU 521
+- [[ddu-534]] — Circular DDU 534
+- [[ddu-542]] — Circular DDU 542
+- [[ddu-547]] — Circular DDU 547
 - [[ddu-553]] — Sobre condominios de densificación predial de hasta 4 viviendas (art. 6.2.9 OGUC) en zonas de catástrofe: se ejecutan con declaración jurada de inicio de obras, no permiso de edificación. Modifica DDU 534.
+- [[ddu-esp-04-08]] — Circular DDU-Específica N° 04/2008
+- [[ddu-esp-82-07]] — Circular DDU-Específica N° 82/2007
+- [[ddu-esp-97-07]] — Circular DDU-Específica N° 97/2007
 - [[ley-20898-2]] — Solicitud de regularización de viviendas ante la DOM con declaración, planos, informe profesional y avalúo del SII; la DOM resuelve en 90 días hábiles. Derechos rebajados 75% o 50%; 100% si hay propietario de 65 años o más o discapacidad.
 - [[ley-20898-3]] — Regularización de viviendas de hasta 140 m2 y avalúo hasta 2.000 UF, cumpliendo la OGUC, con excepciones en antejardín, estacionamientos, cierros (2,2 m), adosamientos, constructibilidad y ocupación (0,8); paga derechos plenos.
 - [[ley-20898-8]] — La DOM revisa en 180 días hábiles el cumplimiento de normas urbanísticas de microempresas y equipamiento social y otorga el certificado de regularización; se pagan los derechos del art. 130 LGUC.
@@ -87,7 +105,18 @@ En virtud de lo dispuesto en este artículo, se entienden derogadas todas las ex
 - [[oguc-7.4.1]] — La Seremi Minvu puede otorgar permisos y recepciones de zona de catástrofe si la DOM no responde en plazo, hace observaciones improcedentes o la obra está a más de 30 km de la DOM; pide informe a la DOM, que responde en 5 días hábiles.
 
 ### Interpretado por
-- [[ddu-esp-27-07]] — Aplicación artículo 126° y 130° de la LGUC, para anteproyecto.
+- [[ddu-135]] — Circular DDU 135
+- [[ddu-166]] — Circular DDU 166
+- [[ddu-169]] — Circular DDU 169
+- [[ddu-271]] — Circular DDU 271
+- [[ddu-280]] — Circular DDU 280
+- [[ddu-297]] — Circular DDU 297
+- [[ddu-511]] — Circular DDU 511
+- [[ddu-513]] — Circular DDU 513
+- [[ddu-esp-06-07]] — Circular DDU-Específica N° 06/2007
+- [[ddu-esp-08-15]] — Circular DDU-Específica N° 08/2015
+- [[ddu-esp-24-07]] — Circular DDU-Específica N° 24/2007
+- [[ddu-esp-27-07]] — Circular DDU-Específica N° 27/2007
 
 ### Es fundamento de
 - [[doc-certificado-avaluo-fiscal]] — Certificado del Servicio de Impuestos Internos con el avalúo fiscal del predio; base de los derechos de subdivisión y loteo (2 %) y prueba del tope de avalúo en la Ley 20.898. GENERADO, no es texto oficial.

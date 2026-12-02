@@ -35,7 +35,8 @@ Se exceptúan de cumplir con las distancias mínimas establecidas en el inciso a
 - [[oguc-6.1.10]] — Las viviendas unifamiliares de conjuntos del art. 6.1.8 o de loteos con construcción simultánea en extensión cumplen entre sí las distancias del art. 4.1.15, sin aplicar el art. 2.6.3.
 
 ### Interpretado por
-- [[ddu-esp-25-07]] — Ampliaciones de unidades acogidas al DFL N°2, en condominios, aplicación artículos 6.1.5., 6.1.8. y 4.1.15. OGUC.
+- [[ddu-192]] — Circular DDU 192
+- [[ddu-esp-25-07]] — Circular DDU-Específica N° 25/2007
 
 ### Mencionado en
 - [[oguc-titulo-4-cap-1]] — Condiciones de habitabilidad: requisitos de diseño, accesibilidad, iluminación, ventilación y dimensiones de las edificaciones (arts. 4.1.1 a 4.1.17).

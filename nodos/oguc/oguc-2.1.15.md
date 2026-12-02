@@ -57,8 +57,15 @@ Los procedimientos de aprobación del Plan a que se refiere el inciso anterior y
 ## Referenciado por
 
 ### Citado por
+- [[ddu-489]] — Circular DDU 489
+- [[ddu-492]] — Circular DDU 492
 - [[oguc-2.1.39]] — Procedimiento para que un municipio con PRC fije una Zona de Remodelación: Plan Seccional, consulta a Intendente e instituciones fiscales (60 días), decreto supremo del Minvu y publicación en el Diario Oficial.
 - [[oguc-2.1.40]] — Procedimiento para que la Seremi Minvu fije una Zona de Remodelación: Plan Seccional, consulta a Intendente, municipios e instituciones fiscales (60 días), decreto supremo con plazos, estímulos e impuestos y publicación en el Diario Oficial.
+
+### Interpretado por
+- [[ddu-279]] — Circular DDU 279
+- [[ddu-315]] — Circular DDU 315
+- [[ddu-481]] — Circular DDU 481
 
 ### Mencionado en
 - [[oguc-titulo-2-cap-1]] — Planificación urbana y sus instrumentos: planes intercomunales, comunales y seccionales, límite urbano, imagen objetivo, participación, clases de equipamiento, usos de suelo y normas urbanísticas (arts. 2.1.1 a 2.1.43).

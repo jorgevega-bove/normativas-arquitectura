@@ -36,6 +36,9 @@ Con todo, cuando sea necesario subdividir o urbanizar un terreno para complement
 ## Referenciado por
 
 ### Citado por
+- [[ddu-435]] — Circular DDU 435
+- [[ddu-455]] — Circular DDU 455
+- [[ddu-esp-02-07]] — Circular DDU-Específica N° 02/2007
 - [[oguc-2.1.19]] — Predios rústicos: subdivisión libre en lotes de 0,5 ha o más (DL 3.516, con certificado SAG); lotes menores y construcciones del art. 55 LGUC requieren informe Seremi Minvu y autorización Agricultura; vivienda hasta 1.000 UF (presupuesto +30%).
 - [[oguc-3.1.7]] — Subdivisión y urbanización fuera del límite urbano: trámite ante la Seremi de Agricultura (45 días, informe SAG) y la Seremi Minvu (30 días), luego la DOM. Exige IMIV si genera crecimiento urbano y conexión con una vía pública (2.2.4 Bis A).
 

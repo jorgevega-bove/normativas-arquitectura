@@ -163,6 +163,7 @@ Los proyectos que contemplen escaleras o rampas mecánicas, deberán adjuntar a 
 ## Referenciado por
 
 ### Citado por
+- [[ddu-351]] — Circular DDU 351
 - [[oguc-4.1.7]] — Edificios de uso público, de servicio a la comunidad y colectivos deben ser accesibles: ruta accesible (mín. 1,10 x 2,10 m), rampas (8% hasta 9 m), puertas de 0,90 m, mesones, baño preferencial, ascensores y baño en salas de más de 50 personas.
 - [[oguc-5.1.4]] — Antecedentes y trámite para obra menor (15 días), ampliación de vivienda social, regularización anterior a 1959, alteración, reparación, reconstrucción, cambio de destino, demolición e instalaciones de residuos; algunas con declaración jurada.
 - [[oguc-5.1.28]] — El MINVU puede autorizar proyectos tipo, de vivienda o equipamiento vecinal no industrializados y de viviendas industrializadas, ante SEREMI o ministerio, con aprobación previa, planos y especificaciones técnicas.

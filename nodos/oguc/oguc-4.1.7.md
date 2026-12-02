@@ -143,6 +143,7 @@ Los edificios a los que se refiere este artículo, no contarán con la obligaci�
 ## Referenciado por
 
 ### Citado por
+- [[ddu-esp-36-07]] — Circular DDU-Específica N° 36/2007
 - [[oguc-2.2.8]] — Accesibilidad en espacios públicos nuevos o remodelados: ruta accesible (vereda mín. 1,20 m; parques 2,00 m), rampas (12% hasta 1,5 m), huella podotáctil, mobiliario, baños en parques de 2 ha o más y 1% de estacionamientos accesibles.
 - [[oguc-2.4.2]] — Estacionamientos fuera del predio: hasta 300 m (vivienda) o 600 m (otros usos) con título acreditado; medidas mínimas 2,5 x 5 m; cuota de estacionamientos para discapacitados según tabla (1 a 1%); dobles hasta 30%.
 - [[oguc-2.6.17]] — Condominios tipo B deben dejar terreno común para vialidad, áreas verdes y equipamiento como un loteo; en tipos A y B se exige ruta accesible de 1,20 x 2,10 m y los pavimentos se reciben como obras complementarias.
@@ -160,9 +161,12 @@ Los edificios a los que se refiere este artículo, no contarán con la obligaci�
 - [[oguc-anexo-ds-201-1999]] — D.S. 201/1999: hasta el 31-12-2003 los edificios existentes de concurrencia de público (salud, educación) debían cumplir el art. 4.1.7 (accesibilidad); permiso antes del 31-12-2002; multas de 10 y 20 UTM.
 
 ### Interpretado por
-- [[ddu-373]] — Aplicación de los artículos 6.1.8. y 4.1.7. de la Ordenanza General de Urbanismo y Construcciones (OGUC).
-- [[ddu-395]] — Art. 4.1.7. Numeral 1 de OGUC. Complementa Circular Ord. N°167 DDU 351 del 08.05.2017.
-- [[ddu-402]] — Artículo 4.1.7. Ordenanza General de Urbanismo y Construcciones (OGUC). Rampas de acceso en edificios. Complementa Circular Ord. N°167 DDU 351 de fecha 08.05.2017.
+- [[ddu-115]] — Circular DDU 115
+- [[ddu-137]] — Circular DDU 137
+- [[ddu-351]] — Circular DDU 351
+- [[ddu-373]] — Circular DDU 373
+- [[ddu-395]] — Circular DDU 395
+- [[ddu-402]] — Circular DDU 402
 
 ### Es fundamento de
 - [[doc-plano-memoria-accesibilidad]] — Plano que grafica la ruta accesible, rampas y recintos, y memoria del arquitecto que demuestra el cumplimiento de accesibilidad universal; para los edificios del art. 4.1.7 OGUC. GENERADO, no es texto oficial.

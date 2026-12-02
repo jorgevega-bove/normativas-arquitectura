@@ -72,8 +72,9 @@ Excepcionalmente en el caso de techumbre no se requerirá proteger su estructura
 ## Referenciado por
 
 ### Interpretado por
-- [[ddu-345]] — Artículos 4.3.3. y 4.3.5. de la Ordenanza General de Urbanismo y Construcciones. Complementa Circulares Ord. N°384 DDU 117/2002 y N°383 DDU ESP. 23/2010
-- [[ddu-esp-40-09]] — Aplicación artículos 4.3.1., 4.3.3., 4.3.4. y 4.3.5. de la OGUC, en lo relativo a exigencias de protección contra incendio, en el caso de un proyecto destinado a estadio, el cual contempla una estructura de techumbre…
+- [[ddu-345]] — Circular DDU 345
+- [[ddu-esp-40-09]] — Circular DDU-Específica N° 40/2009
+- [[ddu-esp-46-07]] — Circular DDU-Específica N° 46/2007
 
 ### Mencionado en
 - [[oguc-titulo-4-cap-3]] — Seguridad contra incendio: resistencia al fuego, clasificación de edificios, compartimentación, extintores, redes, detección y alarma (arts. 4.3.1 a 4.3.29).

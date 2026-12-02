@@ -26,6 +26,9 @@ Las canalizaciones eléctricas de dichos sistemas deberán ser construidas con r
 <!-- generado:inicio -->
 ## Referenciado por
 
+### Citado por
+- [[ddu-235]] — Circular DDU 235
+
 ### Mencionado en
 - [[oguc-titulo-4-cap-3]] — Seguridad contra incendio: resistencia al fuego, clasificación de edificios, compartimentación, extintores, redes, detección y alarma (arts. 4.3.1 a 4.3.29).
 - [[tema-seguridad-incendio]] — Entrada para seguridad contra incendio (Cap. 4.3 OGUC): tipos a–d y resistencia F, muros cortafuego, zona vertical de seguridad, detección, alumbrado, redes, compartimentación y Bomberos. GENERADO.

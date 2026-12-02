@@ -25,8 +25,12 @@ relaciones:
 <!-- generado:inicio -->
 ## Referenciado por
 
+### Citado por
+- [[ddu-431]] — Circular DDU 431
+- [[ddu-536]] — Circular DDU 536
+
 ### Interpretado por
-- [[ddu-231]] — Aplicación de artículos 148 y 156 de la LGUC, referidos a la facultad de demolición de las municipalidades
+- [[ddu-231]] — Circular DDU 231
 
 ### Es fundamento de
 - [[tramite-permiso-demolicion]] — Demoler total o parcialmente un edificio: desde el 25-04-2026, fuera de inmuebles o áreas de protección patrimonial se hace con declaración jurada de inicio (0,75 %); el permiso (0,5 %) queda para inmuebles protegidos, con informe previo de arquitecto y autorización del CMN o la SEREMI en conservación histórica. Antecedentes del art. 5.1.4 N° 5 OGUC, certificado de desratización en demolición completa. GENERADO, no es texto oficial.

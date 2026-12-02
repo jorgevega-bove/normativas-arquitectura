@@ -24,7 +24,7 @@ relaciones:
 ## Referenciado por
 
 ### Interpretado por
-- [[ddu-esp-31-08]] — Aplicación artículo 116 de LGUC y artículos 4.1.8. y 4.1.9. de OGUC en relación a aplicación Art. 23 de Resolución N°7328/1976 de Ministerio de Salud
+- [[ddu-esp-31-08]] — Circular DDU-Específica N° 31/2008
 
 ### Mencionado en
 - [[oguc-titulo-4-cap-1]] — Condiciones de habitabilidad: requisitos de diseño, accesibilidad, iluminación, ventilación y dimensiones de las edificaciones (arts. 4.1.1 a 4.1.17).

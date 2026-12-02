@@ -44,13 +44,19 @@ Los derechos municipales serán los que se establecen en el artículo 130, rebaj
 ## Referenciado por
 
 ### Citado por
+- [[ddu-130]] — Circular DDU 130
+- [[ddu-304]] — Circular DDU 304
+- [[ddu-447]] — Circular DDU 447
 - [[ley-20898-11]] — El procedimiento para viviendas del terremoto no regulariza ampliaciones posteriores al certificado del SERVIU; para ellas se usa el Título I, el art. 166 LGUC u otras leyes.
 - [[lguc-133]] — Las construcciones sin permiso pagan, al regularizarse, recargo de 50% del derecho municipal; si no regularizan, el juez cobra derechos recargados en 100% más multa. Pagado, se emite certificado y queda regularizada si cumple el Plan Regulador.
 
 ### Interpretado por
-- [[ddu-esp-12-09]] — Aplicación artículo 166 de la LGUC y artículo 5.1.4. N°2 letras A y B de la OGUC. Cumplimiento de normas de habitabilidad en ampliaciones, cumplimiento de normas en regularizaciones anteriores a 1959
-- [[ddu-esp-22-10]] — Aplicación del artículo 166 de la LGUC, reglamentada en los artículos 5.1.4. N°2 letra A y 6.1.11. de la OGUC sobre ampliaciones de viviendas sociales, viviendas progresivas e infraestructuras sanitarias, emplazadas en…
-- [[ddu-esp-61-09]] — Aplicación artículo 166 de la LGUC y artículo 5.1.4. N°2 letra B, sobre regularización de construcciones anteriores al 31 de Julio de 1959.
+- [[ddu-287]] — Circular DDU 287
+- [[ddu-520]] — Circular DDU 520
+- [[ddu-esp-01-09]] — Circular DDU-Específica N° 01/2009
+- [[ddu-esp-12-09]] — Circular DDU-Específica N° 12/2009
+- [[ddu-esp-22-10]] — Circular DDU-Específica N° 22/2010
+- [[ddu-esp-61-09]] — Circular DDU-Específica N° 61/2009
 
 ### Es fundamento de
 - [[doc-declaracion-arquitecto-obra-menor]] — Declaración simple del arquitecto (o del profesional competente) de que la obra menor cumple la LGUC y la OGUC; en la ampliación de vivienda social, informe que certifica cómo cumple las normas reducidas del art. 166 LGUC. GENERADO, no es texto oficial.

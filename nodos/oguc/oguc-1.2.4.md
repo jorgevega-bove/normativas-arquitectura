@@ -25,8 +25,11 @@ El proyectista será responsable respecto de los cálculos de superficie edifica
 <!-- generado:inicio -->
 ## Referenciado por
 
+### Citado por
+- [[ddu-447]] — Circular DDU 447
+
 ### Interpretado por
-- [[ddu-esp-56-09]] — Aplicación de inciso segundo de Artículo 1.2.4. de OGUC, y procedencia de revisión de normas urbanísticas en solicitudes de permisos y aprobaciones, conforme a Artículo 116 de la LGUC.
+- [[ddu-esp-56-09]] — Circular DDU-Específica N° 56/2009
 
 ### Es fundamento de
 - [[actor-arquitecto-proyectista]] — Arquitecto autor del proyecto: firma la solicitud y los planos, responde por superficies y niveles declarados, y en una sola vivienda puede informar bajo declaración jurada o actuar como revisor. GENERADO, no es texto oficial.

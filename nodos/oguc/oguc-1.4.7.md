@@ -36,10 +36,14 @@ En el caso de anteproyectos de loteo, se entenderá que se mantienen los element
 <!-- generado:inicio -->
 ## Referenciado por
 
+### Citado por
+- [[ddu-447]] — Circular DDU 447
+
 ### Interpretado por
-- [[ddu-366]] — Aplicación artículo 1.4.7. de la Ordenanza General de Urbanismo y Construcciones (OGUC). Deja sin efecto Circular Ord. N°0847, del 20.10.2008, DDU-ESPECÍFICA 30/2008
+- [[ddu-366]] — Circular DDU 366
 - [[ddu-esp-01-07]] — Circular DDU-Específica N° 01/2007
-- [[ddu-esp-53-07]] — Aplicación artículo 1.4.7. de la OGUC
+- [[ddu-esp-21-10]] — Circular DDU-Específica N° 21/2010
+- [[ddu-esp-53-07]] — Circular DDU-Específica N° 53/2007
 
 ### Es fundamento de
 - [[actor-revisor-independiente]] — Profesional inscrito en el registro MINVU que revisa e informa a la DOM que el proyecto y la obra cumplen la normativa; obligatorio en edificios de uso público, voluntario en lo demás. Reduce plazos y derechos. GENERADO, no es texto oficial.

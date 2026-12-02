@@ -83,6 +83,9 @@ La Dirección de Obras Municipales tendrá un plazo máximo de sesenta días há
 - [[oguc-3.1.5]] — Legajo para permiso de loteo o división afecta y sus obras de urbanización: anteproyecto, plano, proyectos de urbanización, factibilidad sanitaria, memoria, mitigación vial (IMIV) y estudio de impacto urbano si corresponde.
 - [[oguc-5.1.6]] — Documentos para el permiso de obra nueva: solicitud, CIP, planos, cuadro de superficies, cálculo estructural, especificaciones, topografía e informes de revisores; regla simplificada para proyectos menores.
 
+### Interpretado por
+- [[ddu-540]] — Circular DDU 540
+
 ### Es fundamento de
 - [[doc-estudio-impacto-urbano]] — Estudio aprobado por la SEREMI MINVU, exigido en el permiso cuando corresponde según el art. 183 LGUC y el art. 2.1.7 bis OGUC. GENERADO, no es texto oficial.
 

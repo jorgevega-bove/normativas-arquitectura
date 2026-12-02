@@ -29,6 +29,9 @@ De existir modificaciones o cambios al proyecto aprobado, deberán acompañarse,
 <!-- generado:inicio -->
 ## Referenciado por
 
+### Citado por
+- [[ddu-534]] — Circular DDU 534
+
 ### Mencionado en
 - [[oguc-titulo-5-cap-2]] — Capítulo sobre fiscalización de obras y recepciones (arts. 5.2.1 a 5.2.10): inspección de la DOM, recepción definitiva total o parcial, documentos exigidos, ocupación antes de recibir y plano para Bomberos.
 - [[tema-instalaciones-servicios-higienicos]] — Entrada para instalaciones domiciliarias y su acreditación en la recepción (5.9.x OGUC), aguas grises, ascensores, telecomunicaciones y dotación de servicios higiénicos por destino. GENERADO.

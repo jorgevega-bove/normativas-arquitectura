@@ -24,8 +24,18 @@ relaciones:
 ## Referenciado por
 
 ### Citado por
+- [[ddu-221]] — Circular DDU 221
+- [[ddu-431]] — Circular DDU 431
+- [[ddu-447]] — Circular DDU 447
+- [[ddu-449]] — Circular DDU 449
+- [[ddu-esp-13-08]] — Circular DDU-Específica N° 13/2008
 - [[ley-20958-transitorio-1]] — Los aportes al espacio público son exigibles 18 meses después de publicado el reglamento del art. 171 LGUC y las mitigaciones directas a los 30 meses; mientras tanto rigen los estudios de impacto sobre transporte urbano anteriores.
 - [[lguc-transitorio-44]] — Los aportes al espacio público exigibles 18 meses después del reglamento del artículo 171, y las mitigaciones directas 30 meses después; entre tanto se evalúan los EISTU e informes viales con las normas anteriores.
+
+### Interpretado por
+- [[ddu-288]] — Circular DDU 288
+- [[ddu-340]] — Circular DDU 340
+- [[ddu-461]] — Circular DDU 461
 
 ### Mencionado en
 - [[oguc-titulo-2-cap-4]] — Estacionamientos, accesos y salidas vehiculares (arts. 2.4.1 a 2.4.6), incluidos los de bicicletas.

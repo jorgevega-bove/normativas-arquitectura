@@ -34,6 +34,9 @@ Cumplido lo anterior, las Secretarías Regionales Ministeriales de Vivienda y Ur
 <!-- generado:inicio -->
 ## Referenciado por
 
+### Citado por
+- [[ddu-534]] — Circular DDU 534
+
 ### Mencionado en
 - [[oguc-titulo-7-cap-4]] — Permisos y recepciones de obras otorgados por las SEREMI de Vivienda en zonas de catástrofe (arts. 7.4.1 y 7.4.2).
 - [[tema-catastrofe-reconstruccion]] — Entrada para construir, reparar o regularizar en zonas de catástrofe: art. 116 bis D LGUC y Título 7 OGUC (permisos, recepciones y declaraciones juradas simplificadas, rol de la SEREMI). GENERADO.

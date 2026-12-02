@@ -31,10 +31,15 @@ En los casos a que se refieren los numerales 1, 2 y 3 del artículo 2.2.4. y la 
 ## Referenciado por
 
 ### Citado por
+- [[ddu-449]] — Circular DDU 449
 - [[ddu-528]] — Circular DDU 528
 - [[oguc-2.2.4-bis]] — Regula las urbanizaciones voluntarias desvinculadas de la división del suelo, en espacio público o dentro de un predio: requieren aprobación municipal previa y permiso DOM, con requisitos de trazado, conexión, garantía, cesión y plano con memoria.
 - [[oguc-3.1.7]] — Subdivisión y urbanización fuera del límite urbano: trámite ante la Seremi de Agricultura (45 días, informe SAG) y la Seremi Minvu (30 días), luego la DOM. Exige IMIV si genera crecimiento urbano y conexión con una vía pública (2.2.4 Bis A).
 - [[oguc-7.2.3]] — Permisos simplificados en zonas de catástrofe para reconstruir viviendas o edificaciones dañadas, edificar nuevas dentro de un plan y reponer (aumento máx. 20%); solo normas urbanísticas básicas; declaración jurada de inicio si no hay restricciones.
+
+### Interpretado por
+- [[ddu-455]] — Circular DDU 455
+- [[ddu-547]] — Circular DDU 547
 
 ### Es fundamento de
 - [[tramite-urbanizacion-voluntaria]] — Cómo ejecutar obras de urbanización por iniciativa propia sin dividir el suelo (D.S. 5/2025): en el espacio público existente (cualquier interesado, con garantía por el total de las obras) o al interior del propio predio (propietario, con cesión gratuita de lo urbanizado); casos permitidos del art. 2.2.4 Bis, autorización previa de la municipalidad, permiso de la DOM con los antecedentes del art. 3.1.6, recepción definitiva y sin certificado de urbanización garantizada. GENERADO, no es texto oficial.

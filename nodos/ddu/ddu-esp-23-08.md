@@ -94,3 +94,14 @@ Jefe División de Desarrollo Urbano
 - (No oficial) La frase final del numeral 4 aparece tachada en rojo en el original, con recuadro agregado que indica que fue dejada sin efecto por aplicación de la Ley 20.791; se transcribe como tachado y nota al margen.
 - Número de DDU-Específica "23", de circular "0589" y fecha "22 JUL. 2008" manuscritos/timbrados en el original (año del timbre de fecha poco nítido; coincide con "/2008" del encabezado).
 - La DDU-Específica N° 92/2007 se deja en cita_externa por no existir código ddu- para circulares específicas.
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Modificado por
+- [[ddu-287]] — Circular DDU 287
+
+### Mencionado en
+- [[tema-cambio-destino-usos-suelo]] — Tipos de uso de suelo, clases y escalas de equipamiento, actividades en una vivienda, usos congelados, patentes y autorización de cambio de destino. GENERADO, no es texto oficial.
+- [[tema-constructibilidad-ocupacion-densidad]] — Entrada para coeficientes de constructibilidad y ocupación de suelo, densidad (hab/ha, 2,8 y 1,4 hab/vivienda), cómo se calcula la superficie edificada (100%/50%, subterráneos) y predios en dos zonas. GENERADO.
+<!-- generado:fin -->

@@ -49,6 +49,10 @@ e) Recepciones definitivas totales o parciales de cualquiera de las actuaciones 
 ### Citado por
 - [[oguc-anexo-ds-57-2023]] — Transitorio D.S. 57/2023: las nuevas exigencias no rigen para planes iniciados antes de su publicación; regula el envío mensual de información de las DOM, y la actualización a 10 años de planes (2 años; 5 si es modificación integral).
 
+### Interpretado por
+- [[ddu-481]] — Circular DDU 481
+- [[ddu-507]] — Circular DDU 507
+
 ### Mencionado en
 - [[oguc-titulo-1-cap-4]] — Disposiciones comunes a los permisos de urbanización y edificación (arts. 1.4.1 a 1.4.22): solicitudes, antecedentes, certificados, plazos, vigencia y sistema de información.
 <!-- generado:fin -->

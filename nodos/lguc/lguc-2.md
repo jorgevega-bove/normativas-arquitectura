@@ -29,6 +29,9 @@ Las Normas Técnicas, que contienen y definen las características técnicas de 
 <!-- generado:inicio -->
 ## Referenciado por
 
+### Citado por
+- [[ddu-514]] — Circular DDU 514
+
 ### Mencionado en
 - [[lguc-titulo-1-cap-1]] — Normas de competencia de la LGUC, en los artículos 1 a 7 (incluido el 2 bis).
 <!-- generado:fin -->

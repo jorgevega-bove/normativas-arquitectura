@@ -25,6 +25,9 @@ relaciones:
 <!-- generado:inicio -->
 ## Referenciado por
 
+### Citado por
+- [[ddu-474]] — Circular DDU 474
+
 ### Es fundamento de
 - [[form-2-1.4]] — Formulario con que el propietario (o promitente comprador) y el arquitecto piden a la DOM aprobar el anteproyecto de reconstrucción total o parcial de una edificación. GENERADO, no es texto oficial.
 - [[form-2-3.4]] — Formulario único nacional para pedir a la DOM el permiso de reconstrucción total o parcial (art. 5.1.4 n.º 3 OGUC); anterior al D.S. 10, no advierte que fuera de zonas patrimoniales va hoy por declaración jurada; derechos al 1,0 % sobre Tabla de Costos Unitarios. GENERADO, no es texto oficial.

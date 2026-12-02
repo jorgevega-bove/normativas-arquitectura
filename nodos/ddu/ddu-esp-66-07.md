@@ -100,3 +100,13 @@ Art. 4.3.9. y 4.3.20. de O.G.U.C.
 - En el numeral 7 el original dice "los edificios de 7 o más no pueden" (falta "pisos"); se conserva.
 - Encabezado sin tilde "ESPECIFICA", "DIVISION", "DISTRIBUCION" tal como el original.
 - Número de DDU-Específica "66", de circular "0625" y fecha "01 AGO. 2007" manuscritos/timbrados en el original.
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Citado por
+- [[ddu-esp-26-10]] — Circular DDU-Específica N° 26/2010
+
+### Mencionado en
+- [[tema-seguridad-incendio]] — Entrada para seguridad contra incendio (Cap. 4.3 OGUC): tipos a–d y resistencia F, muros cortafuego, zona vertical de seguridad, detección, alumbrado, redes, compartimentación y Bomberos. GENERADO.
+<!-- generado:fin -->

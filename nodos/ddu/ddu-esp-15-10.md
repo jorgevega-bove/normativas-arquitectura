@@ -94,3 +94,10 @@ JEFE DIVISION DE DESARROLLO URBANO
 - Número de DDU-Específica "15", de circular "0320" y fecha "17 MAYO 2010" manuscritos/timbrados en el original; el primer dígito del día está empastado pero se lee "1".
 - "NORMAS URBANISTICAS" y "JEFE DIVISION" (bajo la firma) sin tilde en el original; se conservan. "aún cuando" y "se dé" se conservan tal cual.
 - Se omiten iniciales de visación (OFJ / MEBP / MSB); se conserva la referencia "738/(35-11)".
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Mencionado en
+- [[tema-estacionamientos]] — Entrada para estacionamientos: dotación del plan regulador, rebajas, otro predio, medidas 2,5 x 5 m, cuota para discapacidad, bicicletas, accesos y rampas, edificios de estacionamiento. GENERADO.
+<!-- generado:fin -->

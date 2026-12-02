@@ -44,8 +44,12 @@ Sin perjuicio de lo antes señalado, las torres soporte de antenas y sistemas ra
 - [[lguc-116-bis-e]] — Regula torres soporte de antenas de telecomunicaciones en áreas urbanas y rurales, con exigencias especiales en áreas de riesgo y protección y reglas de altura y distancia; remite a los arts. 116 bis F a I.
 
 ### Interpretado por
+- [[ddu-252]] — Circular DDU 252
+- [[ddu-256]] — Circular DDU 256
 - [[ddu-266]] — Circular DDU 266
-- [[ddu-318]] — Obligación de presentar acuerdos de colocalización conforme al inciso final del artículo 116 bis G de la LGUC.
+- [[ddu-280]] — Circular DDU 280
+- [[ddu-310]] — Circular DDU 310
+- [[ddu-318]] — Circular DDU 318
 
 ### Mencionado en
 - [[lguc-titulo-3-cap-2-parrafo-1]] — Permisos: artículos 116 a 120, incluidos los 116 bis A a I, 118 bis, ter y quáter, y 119 bis.

@@ -29,11 +29,24 @@ Tratándose de normas técnicas de instalaciones o de urbanización, deberán se
 ## Referenciado por
 
 ### Citado por
+- [[ddu-236]] — Circular DDU 236
+- [[ddu-279]] — Circular DDU 279
+- [[ddu-351]] — Circular DDU 351
+- [[ddu-431]] — Circular DDU 431
+- [[ddu-441]] — Circular DDU 441
+- [[ddu-447]] — Circular DDU 447
+- [[ddu-469]] — Circular DDU 469
+- [[ddu-513]] — Circular DDU 513
 - [[ddu-531]] — Circular DDU 531
+- [[ddu-534]] — Circular DDU 534
 - [[oguc-5.9.3]] — Las instalaciones interiores de gas deben cumplir la normativa y se acreditan ante la DOM al pedir la recepción definitiva, con la declaración inscrita y acusada por la SEC.
 
 ### Interpretado por
-- [[ddu-484]] — Fecha de ingreso de un expediente cuando se realiza por medios electrónicos, Artículos 1.1.3 y 1.4.2. de la Ordenanza General de Urbanismo y Construcciones.
+- [[ddu-278]] — Circular DDU 278
+- [[ddu-484]] — Circular DDU 484
+- [[ddu-esp-17-07]] — Circular DDU-Específica N° 17/2007
+- [[ddu-esp-70-07]] — Circular DDU-Específica N° 70/2007
+- [[ddu-esp-87-07]] — Circular DDU-Específica N° 87/2007
 
 ### Es fundamento de
 - [[tramite-anteproyecto-edificacion-obra-nueva]] — Trámite opcional previo al permiso: la DOM aprueba los aspectos urbanísticos esenciales de un proyecto y congela las normas con que se aprobó por 180 días (1 año si supera 10.000 m² o requiere pronunciamiento de otro servicio), contados desde la aprobación. Antecedentes del art. 5.1.5 OGUC, plazo de 15 días, consignación de hasta 10 % de los derechos, y regla de ajuste del permiso al anteproyecto (destinos y volumetría, +20 % de constructibilidad). GENERADO, no es texto oficial.

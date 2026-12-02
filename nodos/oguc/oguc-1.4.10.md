@@ -38,9 +38,16 @@ En el caso de proyectos que requieran dos o más de las aprobaciones o permisos 
 <!-- generado:inicio -->
 ## Referenciado por
 
+### Citado por
+- [[ddu-297]] — Circular DDU 297
+- [[ddu-525]] — Circular DDU 525
+- [[ddu-esp-88-07]] — Circular DDU-Específica N° 88/2007
+
 ### Interpretado por
-- [[ddu-esp-02-09]] — Aplicación artículo 1.4.9. y 1.4.10 de la OGUC
-- [[ddu-esp-73-07]] — Aplicación artículos 1.4.9., 1.4.10. 1.4.11. OGUC, Plazos de otorgamiento de permisos y vigencia de anteproyectos
+- [[ddu-169]] — Circular DDU 169
+- [[ddu-esp-02-09]] — Circular DDU-Específica N° 02/2009
+- [[ddu-esp-19-09]] — Circular DDU-Específica N° 19/2009
+- [[ddu-esp-73-07]] — Circular DDU-Específica N° 73/2007
 
 ### Es fundamento de
 - [[doc-informe-arquitecto-proyectista]] — En permisos de una sola vivienda, viviendas progresivas o infraestructuras sanitarias, el arquitecto puede presentar un informe bajo declaración jurada en lugar del informe del revisor independiente. GENERADO, no es texto oficial.

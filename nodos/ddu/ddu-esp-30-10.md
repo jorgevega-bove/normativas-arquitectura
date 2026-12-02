@@ -80,3 +80,10 @@ DISTRIBUCIÓN.
 16. Cámara Chilena de la Construcción
 17. Instituto de la Construcción.
 18. Colegio de Arquitectos de Chile
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Mencionado en
+- [[tema-cambio-destino-usos-suelo]] — Tipos de uso de suelo, clases y escalas de equipamiento, actividades en una vivienda, usos congelados, patentes y autorización de cambio de destino. GENERADO, no es texto oficial.
+<!-- generado:fin -->

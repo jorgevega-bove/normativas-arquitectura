@@ -24,7 +24,14 @@ relaciones:
 ## Referenciado por
 
 ### Citado por
+- [[ddu-507]] — Circular DDU 507
+- [[ddu-525]] — Circular DDU 525
 - [[lguc-118-bis]] — Regula el reclamo ante la SEREMI contra resoluciones de la DOM: plazo de 30 días, contenido del escrito, admisibilidad y plazo de 40 días hábiles para resolver; permite también reposición ante la DOM.
+
+### Interpretado por
+- [[ddu-105]] — Circular DDU 105
+- [[ddu-511]] — Circular DDU 511
+- [[ddu-513]] — Circular DDU 513
 
 ### Mencionado en
 - [[lguc-titulo-1-cap-2]] — Funcionarios: artículos 8 a 15 de la LGUC.

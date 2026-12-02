@@ -38,7 +38,8 @@ En todos los casos que en una misma construcción se empleen dos o más clases, 
 ## Referenciado por
 
 ### Interpretado por
-- [[ddu-esp-41-09]] — Aplicación del párrafo quinto del inciso primero del artículo 5.3.2. de la OGUC en relación a preservación de elementos de construcción de madera
+- [[ddu-esp-18-10]] — Circular DDU-Específica N° 18/2010
+- [[ddu-esp-41-09]] — Circular DDU-Específica N° 41/2009
 
 ### Mencionado en
 - [[oguc-titulo-5-cap-3]] — Capítulo sobre clasificación de las construcciones (arts. 5.3.1 y 5.3.2).

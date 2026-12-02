@@ -29,10 +29,11 @@ Los locales no habitables sin ventanas o con ventanas fijas deberán ventilarse 
 ## Referenciado por
 
 ### Citado por
+- [[ddu-503]] — Circular DDU 503
 - [[oguc-6.4.1]] — Las condiciones arquitectónicas de la vivienda económica quedan a iniciativa del arquitecto, respetando habitabilidad (4.1.1 a 4.1.3). Fija programa mínimo de recintos y permite 16 m2 exteriores adicionales en regiones del sur y austral.
 
 ### Interpretado por
-- [[ddu-378]] — Aplicación de artículo 4.1.1., 4.1.2 y 4.1.4. de la Ordenanza General de Urbanismo y Construcciones.
+- [[ddu-378]] — Circular DDU 378
 
 ### Mencionado en
 - [[oguc-titulo-4-cap-1]] — Condiciones de habitabilidad: requisitos de diseño, accesibilidad, iluminación, ventilación y dimensiones de las edificaciones (arts. 4.1.1 a 4.1.17).

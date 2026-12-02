@@ -34,6 +34,9 @@ Las obras que se indican en el presente capítulo podrán ejecutarse fuera de lo
 <!-- generado:inicio -->
 ## Referenciado por
 
+### Interpretado por
+- [[ddu-542]] — Circular DDU 542
+
 ### Es fundamento de
 - [[form-1.1.2.1.1]] — Formulario obligatorio para habilitar por declaración jurada (sin permiso) las obras menores del párrafo final de la letra B del numeral 1 del art. 5.1.4 OGUC: obras del subsidio rural DS 10/2015 y ampliaciones de equipamiento (no salud ni educación) de hasta 100 personas con revisor independiente. No sirve para ampliar una vivienda común. GENERADO, no es texto oficial.
 - [[form-1.1.2.1.3]] — Formulario obligatorio para habilitar por declaración jurada (sin permiso) la ampliación de vivienda social, vivienda progresiva, vivienda de hasta 520 UF o infraestructura sanitaria (art. 5.1.4 N° 2 A OGUC y art. 166 LGUC), fuera de áreas de riesgo, protección, restricción o utilidad pública; derechos 0,75 % rebajados 50 %. GENERADO, no es texto oficial.

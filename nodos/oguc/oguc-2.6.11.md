@@ -30,7 +30,9 @@ No corresponderá a las Direcciones de Obras Municipales, ni al Revisor Independ
 
 ### Citado por
 - [[ddu-311]] — Circular DDU 311
+- [[ddu-369]] — Circular DDU 369
 - [[ddu-456]] — Circular DDU 456
+- [[ddu-465]] — Circular DDU 465
 - [[oguc-2.6.3]] — Edificación aislada: distanciamientos a deslindes (3 a 4 m con vano; 1,4 a 4 m sin vano) y rasantes de 80°, 70° o 60° según región; reglas para subterráneos (70% de ocupación), antenas, azoteas, piso mecánico y equipos sobre la altura.
 - [[oguc-2.6.10]] — En conjuntos armónicos, subir el coeficiente de constructibilidad no permite exceder las alturas incrementadas (art. 2.6.9), ni el aumento de altura excede el coeficiente; ambos siguen sujetos a rasantes y distanciamientos.
 - [[oguc-2.6.12]] — Cálculo de sombra: no se cuenta la proyectada sobre espacio público ni se pueden superar las sombras parciales (oriente, poniente, sur) ni la altura del volumen teórico; desde 10,5 m exige distanciamiento de 1/6, 1/5 o 1/4 de la altura.
@@ -42,10 +44,10 @@ No corresponderá a las Direcciones de Obras Municipales, ni al Revisor Independ
 - [[ddu-168]] — Instruye aplicar los arts. 2.6.11 a 2.6.14 OGUC: la edificación aislada puede sobrepasar rasantes si su sombra y altura no superan las del volumen teórico, con distanciamientos desde 10,50 m. Modificada por DDU 456.
 - [[ddu-270]] — Instruye sobre el distanciamiento a predios vecinos (1/6, 1/5 o 1/4 de la altura, desde 10,50 m) que el art. 2.6.12 OGUC exige a edificaciones aisladas acogidas al art. 2.6.11, incluso sobre edificación continua.
 - [[ddu-354]] — Circular DDU 354
-- [[ddu-498]] — Aplicación artículo 2.6.11. y siguientes de la OGUC. Altura del volumen teórico en un predio de forma irregular en zona sin límite de altura. Modifica punto 4 de Circular DDU-ESPECÍFICA Nº16/2008; Deja sin efecto…
+- [[ddu-498]] — Circular DDU 498
 - [[ddu-esp-16-08]] — Circular DDU-Específica N° 16/2008
 - [[ddu-esp-71-07]] — Circular DDU-Específica N° 71/2007
-- [[ddu-esp-80-07]] — Aplicación de los artículos 2.6.11. y 2.6.3. de la OGUC.
+- [[ddu-esp-80-07]] — Circular DDU-Específica N° 80/2007
 
 ### Es fundamento de
 - [[doc-plano-comparativo-sombras]] — Plano exigido solo si el proyecto se acoge al art. 2.6.11 OGUC (alternativa a rasantes por sombras). GENERADO, no es texto oficial.

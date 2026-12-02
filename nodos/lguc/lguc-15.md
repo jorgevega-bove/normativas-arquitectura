@@ -24,6 +24,9 @@ relaciones:
 ## Referenciado por
 
 ### Citado por
+- [[ddu-284]] — Circular DDU 284
+- [[ddu-507]] — Circular DDU 507
+- [[ddu-525]] — Circular DDU 525
 - [[lguc-116-bis-f]] — Torres de antenas de más de 12 m exigen permiso de instalación de la DOM, con requisitos de diseño, notificación a vecinos y distanciamientos; municipios fijan zonas preferentes en espacio público.
 - [[lguc-118-bis]] — Regula el reclamo ante la SEREMI contra resoluciones de la DOM: plazo de 30 días, contenido del escrito, admisibilidad y plazo de 40 días hábiles para resolver; permite también reposición ante la DOM.
 - [[oguc-1.4.12]] — Si en una reclamación la SEREMI estima ilegal o arbitrario el acto u omisión del DOM, debe solicitar sumario a la Contraloría General de la República.

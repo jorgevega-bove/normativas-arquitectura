@@ -34,9 +34,14 @@ Para efectos de las responsabilidades a las que alude el artículo 18, el archiv
 ## Referenciado por
 
 ### Citado por
+- [[ddu-513]] — Circular DDU 513
 - [[lguc-119-bis]] — Permite ejecutar ciertas obras con declaración jurada de inicio de obras firmada por arquitecto, archivada por la DOM con comprobante, sin permiso; la OGUC fija qué obras; cambios menores se informan al término.
 - [[lguc-145]] — Prohíbe habitar u ocupar una obra antes de su recepción definitiva o archivo de la declaración jurada de término; el cambio de destino de viviendas requiere autorización; la infracción puede acarrear desalojo.
 - [[lguc-179]] — Los aportes en dinero se pagan antes de la recepción municipal; alternativamente pueden materializarse en estudios, proyectos u obras del plan de inversiones, con presupuesto aprobado por el municipio, ejecutados antes de la recepción.
+
+### Interpretado por
+- [[ddu-511]] — Circular DDU 511
+- [[ddu-542]] — Circular DDU 542
 
 ### Es fundamento de
 - [[doc-acreditacion-mitigaciones-aportes]] — Documentación que acredita (o garantiza con boleta o póliza) la ejecución de las mitigaciones del IMIV, las condiciones del Estudio de Impacto Urbano y el pago o ejecución de los aportes al espacio público o cesiones de la Ley 20.958; requisito de la recepción definitiva y de la DJ de término. GENERADO, no es texto oficial.

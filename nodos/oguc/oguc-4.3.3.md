@@ -57,6 +57,7 @@ Elementos horizontales:
 ## Referenciado por
 
 ### Citado por
+- [[ddu-336]] — Circular DDU 336
 - [[def-oguc-muro-cortafuego]] — Muro que cumple la resistencia al fuego exigida según el artículo 4.3.3 de la Ordenanza.
 - [[oguc-1.1.2]] — Glosario de unos 200 términos técnicos de la Ordenanza (antejardín, rasante, altura, coeficientes, superficie edificada, obras, zonas, estudios), con "urbanizar" y "urbanización voluntaria". Prevalecen sobre las definiciones de los IPT.
 - [[oguc-4.1.11]] — Ascensor obligatorio desde 6 pisos en vivienda y 5 en otros usos (2 en hospitales y larga estadía); exige estudio de ascensores y fija cabina mínima 1,40 x 1,10 m, puertas de 0,90 m, caja, sala de máquinas, pozo, sensor sísmico y montacargas.
@@ -67,10 +68,16 @@ Elementos horizontales:
 - [[oguc-4.3.14]] — Muros cortafuego: sobresalen 0,50 m sobre la cubierta y 0,20 m de aleros combustibles; solo admiten vanos de circulación horizontal con cierre automático F-60; ductos que los atraviesan, con cierre automático.
 
 ### Interpretado por
-- [[ddu-117]] — Artículo 4.3.3. de O.G.U.C.
-- [[ddu-345]] — Artículos 4.3.3. y 4.3.5. de la Ordenanza General de Urbanismo y Construcciones. Complementa Circulares Ord. N°384 DDU 117/2002 y N°383 DDU ESP. 23/2010
-- [[ddu-esp-13-10]] — Aplicación de artículos 4.3.1. y 4.3.3. de la OGUC
-- [[ddu-esp-40-09]] — Aplicación artículos 4.3.1., 4.3.3., 4.3.4. y 4.3.5. de la OGUC, en lo relativo a exigencias de protección contra incendio, en el caso de un proyecto destinado a estadio, el cual contempla una estructura de techumbre…
+- [[ddu-117]] — Circular DDU 117
+- [[ddu-287]] — Circular DDU 287
+- [[ddu-345]] — Circular DDU 345
+- [[ddu-358]] — Circular DDU 358
+- [[ddu-386]] — Circular DDU 386
+- [[ddu-esp-02-11]] — Circular DDU-Específica N° 02/2011
+- [[ddu-esp-13-10]] — Circular DDU-Específica N° 13/2010
+- [[ddu-esp-40-09]] — Circular DDU-Específica N° 40/2009
+- [[ddu-esp-46-07]] — Circular DDU-Específica N° 46/2007
+- [[ddu-esp-57-09]] — Circular DDU-Específica N° 57/2009
 
 ### Mencionado en
 - [[oguc-titulo-4-cap-3]] — Seguridad contra incendio: resistencia al fuego, clasificación de edificios, compartimentación, extintores, redes, detección y alarma (arts. 4.3.1 a 4.3.29).

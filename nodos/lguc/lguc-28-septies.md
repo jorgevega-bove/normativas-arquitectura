@@ -31,6 +31,8 @@ Estos documentos, junto con su memoria explicativa y el informe ambiental, deber
 ## Referenciado por
 
 ### Citado por
+- [[ddu-493]] — Circular DDU 493
+- [[ddu-523]] — Circular DDU 523
 - [[lguc-28-undecies]] — El Minvu mantiene un Portal Único con un observatorio de precios del suelo (datos del SII), un sistema sobre la elaboración de los IPT y otro sobre el estado de tramitación de permisos. Su incumplimiento es grave falta de probidad.
 - [[oguc-2.1.4]] — Los IPT y sus modificaciones rigen desde la publicación del acto promulgatorio y su ordenanza en el sitio web del organismo (salvo vigencia diferida), con aviso en prensa o radio y Diario Oficial; se archivan en CBR, Minvu y municipio.
 - [[oguc-2.1.6]] — Municipios, gobiernos regionales y servicios informan a la Seremi nueve hitos de elaboración y aprobación de planes reguladores (inicio, imagen objetivo, acuerdo, consulta, aprobación, promulgación, publicación), por lo general en 15 días.
@@ -42,7 +44,11 @@ Estos documentos, junto con su memoria explicativa y el informe ambiental, deber
 - [[oguc-anexo-ds-57-2023]] — Transitorio D.S. 57/2023: las nuevas exigencias no rigen para planes iniciados antes de su publicación; regula el envío mensual de información de las DOM, y la actualización a 10 años de planes (2 años; 5 si es modificación integral).
 
 ### Interpretado por
+- [[ddu-405]] — Circular DDU 405
+- [[ddu-481]] — Circular DDU 481
+- [[ddu-517]] — Circular DDU 517
 - [[ddu-526]] — Circular DDU 526
+- [[ddu-530]] — Circular DDU 530
 
 ### Mencionado en
 - [[lguc-titulo-2-cap-2-parrafo-preliminar]] — Ámbitos de competencia y medidas de transparencia en la planificación urbana: artículos 28 a 28 undecies.

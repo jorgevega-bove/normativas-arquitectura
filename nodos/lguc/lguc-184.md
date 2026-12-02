@@ -34,6 +34,11 @@ En aquellos sectores protegidos bajo la categoría de Zona Típica, Zona de Cons
 ## Referenciado por
 
 ### Citado por
+- [[ddu-447]] — Circular DDU 447
+- [[ddu-492]] — Circular DDU 492
+- [[ddu-499]] — Circular DDU 499
+- [[ddu-513]] — Circular DDU 513
+- [[ddu-517]] — Circular DDU 517
 - [[ley-20958-1]] — Modifica la LGUC: planos de detalle (art. 28 ter) y Título V (arts. 168-186) con mitigaciones viales (informe IMIV, plazo de 60 días), aportes al espacio público en dinero u obras, planes de inversión y aportes reembolsables.
 - [[lguc-184-bis]] — Las viviendas de interés público originadas en incentivos o condiciones se singularizan en permisos y recepciones; las pagadas solo con apoyo estatal solo se revenden a beneficiarios, y antes de la prohibición exigen autorización del Serviu.
 - [[oguc-1.4.1]] — Toda construcción, reconstrucción, reparación, alteración, ampliación o demolición, urbana o rural, requiere permiso de la DOM, que lo otorga si cumple IPT, LGUC y OGUC. Aprueba el uso o destino y singulariza viviendas de interés público.
@@ -47,7 +52,15 @@ En aquellos sectores protegidos bajo la categoría de Zona Típica, Zona de Cons
 - [[oguc-5.2.6]] — La recepción definitiva solo se pide con la obra terminada y la urbanización recibida; se acompañan el expediente completo y certificados de agua, electricidad, gas, ascensores, informe de control de calidad y otros.
 
 ### Interpretado por
-- [[ddu-540]] — Imparte instrucciones para la aplicación de los artículos 183 y 184 de la Ley General de Urbanismo y Construcciones (LGUC). Condiciones e incentivos en las normas urbanísticas.
+- [[ddu-405]] — Circular DDU 405
+- [[ddu-413]] — Circular DDU 413
+- [[ddu-466]] — Circular DDU 466
+- [[ddu-475]] — Circular DDU 475
+- [[ddu-481]] — Circular DDU 481
+- [[ddu-500]] — Circular DDU 500
+- [[ddu-530]] — Circular DDU 530
+- [[ddu-538]] — Circular DDU 538
+- [[ddu-540]] — Circular DDU 540
 
 ### Es fundamento de
 - [[tramite-certificado-informaciones-previas]] — Cómo pedir a la DOM el certificado con las normas urbanísticas que rigen un predio: quién puede pedirlo (cualquier interesado), formulario 5.1 con croquis, plazo de 7 días (15 sin catastro), contenido, vigencia mientras no cambien las normas, y reclamo ante la SEREMI si no se ajusta a derecho. Sirve también como certificado de número y de afectación a utilidad pública. GENERADO, no es texto oficial.

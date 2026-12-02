@@ -31,6 +31,9 @@ No obstante que la superficie máxima de una vivienda económica es de 140 m2 ed
 <!-- generado:inicio -->
 ## Referenciado por
 
+### Interpretado por
+- [[ddu-503]] — Circular DDU 503
+
 ### Mencionado en
 - [[oguc-titulo-6-cap-4]] — Arquitectura de las viviendas económicas (arts. 6.4.1 y 6.4.2).
 - [[tema-habitabilidad]] — Entrada para habitabilidad (Cap. 4.1 OGUC): locales habitables, altura mínima 2,30 m, ventanas, ductos, acústica, distancias entre edificios de un proyecto, mansarda y exigencias por destino. GENERADO.

@@ -23,6 +23,8 @@ relaciones:
 ## Referenciado por
 
 ### Citado por
+- [[ddu-462]] — Circular DDU 462
+- [[ddu-esp-76-07]] — Circular DDU-Específica N° 76/2007
 - [[lguc-143]] — El constructor debe aplicar medidas de gestión y control de calidad (documento en obra y declaración jurada final); en edificios de uso público es obligatorio un ITO independiente inscrito. Exige Libro de Obras permanente en faena.
 
 ### Mencionado en

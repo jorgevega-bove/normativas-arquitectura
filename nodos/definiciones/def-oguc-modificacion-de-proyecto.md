@@ -26,6 +26,7 @@ relaciones:
 ## Referenciado por
 
 ### Interpretado por
+- [[ddu-esp-06-07]] — Circular DDU-Específica N° 06/2007
 - [[ddu-esp-95-07]] — Circular DDU-Específica N° 95/2007
 
 ### Es fundamento de

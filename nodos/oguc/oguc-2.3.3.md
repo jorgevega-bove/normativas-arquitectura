@@ -51,6 +51,10 @@ Donde se requiere encauzar aguas lluvias se deberá consultar badenes longitudin
 ## Referenciado por
 
 ### Citado por
+- [[ddu-198]] — Circular DDU 198
+- [[ddu-509]] — Circular DDU 509
+- [[ddu-513]] — Circular DDU 513
+- [[ddu-547]] — Circular DDU 547
 - [[oguc-2.1.10-bis]] — Materias del Plan Regulador Comunal: límite urbano, vialidad, utilidad pública, conservación histórica, zonificación (usos, constructibilidad, alturas, rasantes, densidad), integración social, cierros e incentivos (no en zonas típicas).
 - [[oguc-2.1.36]] — Cinco escalas de equipamiento por carga de ocupación y vía que enfrentan: mayor (más de 6.000 personas, vías expresas y troncales), mediano (1.000-6.000), menor (250-1.000), básico (100-250) y vecinal (hasta 100).
 - [[oguc-2.3.1]] — La red vial pública la define el instrumento de planificación (trazado y ancho entre líneas oficiales); permite asimilar vías existentes y fija criterios supletorios. Solo son franjas afectas las vías graficadas en el plan.
@@ -59,7 +63,10 @@ Donde se requiere encauzar aguas lluvias se deberá consultar badenes longitudin
 - [[oguc-anexo-ds-10-2009]] — Transitorio del D.S. 10/2009: los cambios al art. 2.3.3 rigen 180 días tras su publicación. Contraloría entiende "áreas de riesgo" del art. 2.1.10 como "áreas restringidas al desarrollo urbano".
 
 ### Interpretado por
-- [[ddu-esp-05-11]] — Aplicación número 1 del artículo 2.3.3. de la OGUC, sobre pasajes en general. Deja sin efecto Circulares DDU-ESPECIFICA N°24/2009, N°06/2010 y N°07/2010
+- [[ddu-223]] — Circular DDU 223
+- [[ddu-279]] — Circular DDU 279
+- [[ddu-442]] — Circular DDU 442
+- [[ddu-esp-05-11]] — Circular DDU-Específica N° 05/2011
 
 ### Mencionado en
 - [[oguc-titulo-2-cap-3]] — Trazados viales urbanos: clasificación y características de las vías (arts. 2.3.1 a 2.3.10).

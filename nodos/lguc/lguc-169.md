@@ -26,7 +26,12 @@ Lo anterior se aplicará a los proyectos ubicados dentro de los límites urbanos
 
 ### Citado por
 - [[ddu-032]] — Circular DDU 32
+- [[ddu-130]] — Circular DDU 130
 - [[ley-20958-1]] — Modifica la LGUC: planos de detalle (art. 28 ter) y Título V (arts. 168-186) con mitigaciones viales (informe IMIV, plazo de 60 días), aportes al espacio público en dinero u obras, planes de inversión y aportes reembolsables.
+
+### Interpretado por
+- [[ddu-353]] — Circular DDU 353
+- [[ddu-447]] — Circular DDU 447
 
 ### Mencionado en
 - [[lguc-titulo-5-cap-1]] — Principios aplicables a las mitigaciones y aportes: artículos 168 y 169.

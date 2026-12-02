@@ -27,6 +27,9 @@ La intervención de estos profesionales en una construcción requerirá acredita
 ## Referenciado por
 
 ### Citado por
+- [[ddu-226]] — Circular DDU 226
+- [[ddu-509]] — Circular DDU 509
+- [[ddu-521]] — Circular DDU 521
 - [[ley-20898-2]] — Solicitud de regularización de viviendas ante la DOM con declaración, planos, informe profesional y avalúo del SII; la DOM resuelve en 90 días hábiles. Derechos rebajados 75% o 50%; 100% si hay propietario de 65 años o más o discapacidad.
 - [[ley-20898-6]] — Documentos para la solicitud de permiso y recepción simultánea de microempresas y equipamiento social: declaración de dominio, planos 1:500 y 1:50, informe del profesional, certificado de actividad inofensiva y formulario de estadísticas.
 - [[lguc-116]] — Exige permiso de la DOM, a solicitud del propietario, para construir, ampliar, alterar, reparar o demoler edificios y urbanizar (urbano o rural); fija excepciones y condiciones de otorgamiento y rechazo.

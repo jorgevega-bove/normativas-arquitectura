@@ -30,13 +30,24 @@ En las urbanizaciones que ejecuten los Servicios Regionales o Metropolitano del 
 ## Referenciado por
 
 ### Citado por
+- [[ddu-165]] — Circular DDU 165
+- [[ddu-377]] — Circular DDU 377
+- [[ddu-509]] — Circular DDU 509
+- [[ddu-536]] — Circular DDU 536
+- [[ddu-541]] — Circular DDU 541
+- [[ddu-547]] — Circular DDU 547
+- [[ddu-esp-22-07]] — Circular DDU-Específica N° 22/2007
+- [[ddu-esp-42-07]] — Circular DDU-Específica N° 42/2007
 - [[ley-20958-1]] — Modifica la LGUC: planos de detalle (art. 28 ter) y Título V (arts. 168-186) con mitigaciones viales (informe IMIV, plazo de 60 días), aportes al espacio público en dinero u obras, planes de inversión y aportes reembolsables.
 - [[lguc-136]] — Mientras no estén ejecutadas las obras de urbanización no se puede enajenar ni prometer en venta lotes ni constituir comunidades; el DOM puede autorizar con garantía del art. 129, y el CBR exige certificado de urbanización.
 - [[lguc-140]] — El DOM puede autorizar, solo en zona urbana, subdividir y vender lotes de al menos 2 hectáreas frente a calles existentes sin urbanizar, si se ceden los espacios públicos y se rinde garantía; cada lote solo se enajena a una persona.
 
 ### Interpretado por
-- [[ddu-502]] — Inciso tercero del artículo 129º de la Ley General de Urbanismo y Construcciones (LGUC). Carta de resguardo en urbanizaciones que ejecuten los Servicios de Vivienda y Urbanización (SERVIU).
-- [[ddu-551]] — Artículos 129, 175 y 179 de la Ley General de Urbanismo y Construcciones. Artículos 2.2.5. Bis B, 2.2.5. Bis E y 5.2.6. de la Ordenanza General de Urbanismo y Construcciones.
+- [[ddu-464]] — Circular DDU 464
+- [[ddu-502]] — Circular DDU 502
+- [[ddu-504]] — Circular DDU 504
+- [[ddu-549]] — Circular DDU 549
+- [[ddu-551]] — Circular DDU 551
 
 ### Es fundamento de
 - [[doc-garantia-urbanizacion]] — Documento de garantía por el monto total de las obras de urbanización pendientes (boleta bancaria, póliza de seguro o valores hipotecarios reajustables) que permite a la DOM autorizar ventas de lotes antes de la recepción; también la garantía por el total de las obras que exige la urbanización voluntaria en el espacio público (art. 2.2.4 Bis), que no da certificado de urbanización garantizada. GENERADO, no es texto oficial.

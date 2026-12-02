@@ -93,3 +93,16 @@ Art. 133 LGUC 1.4.17. y 5.1.17. OGUC regularizaciones.
 - (No oficial) En el numeral 4 el original dice "en los artículo 5.1.17" (sin concordancia); se conserva.
 - Número de DDU-Específica "23", de circular "0391" y fecha "03 MAYO 2007" manuscritos/timbrados en el original.
 - El apellido de la firmante está parcialmente cubierto por el timbre ("O...NCEA JIMENEZ"); se transcribe como ORIANA FONCEA JIMENEZ.
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Citado por
+- [[ddu-esp-38-07]] — Circular DDU-Específica N° 38/2007
+
+### Es fundamento de
+- [[tramite-regularizacion-edificacion-anterior-1959]] — Cómo regularizar ante la DOM un edificio de cualquier uso construido antes del 31-07-1959: permiso de obra menor simplificado que solo exige uso de suelo, riesgo, protección y utilidad pública del plan regulador, más normas técnicas de habitabilidad, seguridad, estabilidad e instalaciones; prueba de antigüedad; plazo de obra menor; derechos con rebaja del 50 % según la LGUC. Incluye otras vías de regularización vigentes. GENERADO, no es texto oficial.
+
+### Mencionado en
+- [[tema-ley-del-mono-regularizaciones]] — Entrada para regularizar construcciones: Ley 20.898 (viviendas, microempresas y equipamiento social, plazo 31-12-2027), obras anteriores a 1959, recargo del art. 133 LGUC y leyes vencidas. GENERADO.
+<!-- generado:fin -->

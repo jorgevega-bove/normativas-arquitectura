@@ -102,3 +102,10 @@ MEBP / MLC
 - (No oficial) El original no tiene numeral "4.": la pág. 2 comienza con "Por su parte..." sin numerar y luego sigue "5.." (doble punto en el original); se conserva tal cual.
 - "AREA RURAL" sin tilde en el descriptor; se conserva.
 - Número de DDU-Específica "03", de circular "0148" y la fecha "18 FEB. 2010" manuscritos/timbrados en el original.
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Citado por
+- [[ddu-450]] — Circular DDU 450
+<!-- generado:fin -->

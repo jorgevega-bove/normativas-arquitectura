@@ -34,6 +34,9 @@ Los gastos que irrogue la aplicación de este artículo serán de cargo a los fo
 <!-- generado:inicio -->
 ## Referenciado por
 
+### Citado por
+- [[ddu-536]] — Circular DDU 536
+
 ### Mencionado en
 - [[lguc-titulo-3-cap-2-parrafo-7]] — Demoliciones: artículos 148 a 157.
 <!-- generado:fin -->

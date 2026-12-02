@@ -208,14 +208,26 @@ e) Cuando los municipios establezcan zonas de tránsito calmado, conforme a lo d
 ## Referenciado por
 
 ### Citado por
+- [[ddu-198]] — Circular DDU 198
+- [[ddu-218]] — Circular DDU 218
+- [[ddu-351]] — Circular DDU 351
+- [[ddu-469]] — Circular DDU 469
+- [[ddu-509]] — Circular DDU 509
+- [[ddu-547]] — Circular DDU 547
 - [[oguc-1.4.4]] — La DOM emite el Certificado de Informaciones Previas (CIP) en 7 días (15 sin catastro) con las normas urbanísticas del predio; vale mientras no cambie la normativa. Detalla su contenido y el reclamo ante la Seremi.
 - [[oguc-2.1.10-bis]] — Materias del Plan Regulador Comunal: límite urbano, vialidad, utilidad pública, conservación histórica, zonificación (usos, constructibilidad, alturas, rasantes, densidad), integración social, cierros e incentivos (no en zonas típicas).
 - [[oguc-2.2.4-bis]] — Regula las urbanizaciones voluntarias desvinculadas de la división del suelo, en espacio público o dentro de un predio: requieren aprobación municipal previa y permiso DOM, con requisitos de trazado, conexión, garantía, cesión y plano con memoria.
 - [[oguc-2.3.1]] — La red vial pública la define el instrumento de planificación (trazado y ancho entre líneas oficiales); permite asimilar vías existentes y fija criterios supletorios. Solo son franjas afectas las vías graficadas en el plan.
 
 ### Interpretado por
-- [[ddu-107]] — Artículo 2.3.2. punto 5. letra k)
-- [[ddu-esp-11-10]] — Aplicación artículo 2.3.2. de la OGUC, y Circular DDU 107 con relación a distancia máxima entre líneas oficiales y ancho de la calzada para una vía local.
+- [[ddu-107]] — Circular DDU 107
+- [[ddu-219]] — Circular DDU 219
+- [[ddu-223]] — Circular DDU 223
+- [[ddu-241]] — Circular DDU 241
+- [[ddu-279]] — Circular DDU 279
+- [[ddu-288]] — Circular DDU 288
+- [[ddu-esp-11-09]] — Circular DDU-Específica N° 11/2009
+- [[ddu-esp-11-10]] — Circular DDU-Específica N° 11/2010
 
 ### Es fundamento de
 - [[doc-autorizacion-municipal-urbanizacion-voluntaria]] — Aprobación previa de la municipalidad que exigen el art. 65 letra d) y el art. 70 LGUC para las urbanizaciones voluntarias desvinculadas de la división del suelo (art. 2.2.4 Bis OGUC) y para urbanizar y ceder más de lo obligatorio en loteos, divisiones afectas y copropiedad afecta (art. 2.2.4 inciso final); se pide con plano de perfil y memoria explicativa y se presenta luego a la DOM (arts. 3.1.4 N° 8 y 3.1.6 N° 3). GENERADO, no es texto oficial.

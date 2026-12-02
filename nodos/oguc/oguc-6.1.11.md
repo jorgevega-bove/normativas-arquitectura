@@ -40,6 +40,10 @@ Los permisos y recepciones de estas obras se tramitarán conforme al procedimien
 ### Citado por
 - [[oguc-5.1.4]] — Antecedentes y trámite para obra menor (15 días), ampliación de vivienda social, regularización anterior a 1959, alteración, reparación, reconstrucción, cambio de destino, demolición e instalaciones de residuos; algunas con declaración jurada.
 
+### Interpretado por
+- [[ddu-503]] — Circular DDU 503
+- [[ddu-esp-22-10]] — Circular DDU-Específica N° 22/2010
+
 ### Es fundamento de
 - [[form-1-1.3]] — Formulario del permiso simplificado para ampliar vivienda social, vivienda progresiva, infraestructura sanitaria o vivienda de hasta 520 UF (art. 166 LGUC y 5.1.4 N° 2 letra A OGUC): solo se revisan uso de suelo, riesgo, protección y utilidad pública; derechos rebajados 50 %. GENERADO, no es texto oficial.
 - [[form-1-3.2]] — Formulario con que propietario y profesional competente piden modificar un permiso de obra menor de ampliación de vivienda social, progresiva, de hasta 520 UF o infraestructura sanitaria (art. 5.1.4 N° 2 A OGUC, art. 166 LGUC); solo verifica uso de suelo, riesgo, protección y utilidad pública. GENERADO, no es texto oficial.

@@ -34,11 +34,14 @@ A las ampliaciones de viviendas a que se refiere el inciso primero del artículo
 <!-- generado:inicio -->
 ## Referenciado por
 
+### Citado por
+- [[ddu-447]] — Circular DDU 447
+
 ### Interpretado por
-- [[ddu-182]] — Aplicación artículo 116 y vigencia del artículo 133 de la LGUC
-- [[ddu-304]] — Imparte instrucciones sobre la aplicación del artículo 133 de la LGUC, a partir del dictamen N°4056, de 15 de enero de 2015, de Contraloría General de la República. Deja sin efecto la Circular Ordinario N°373, de 20 de…
-- [[ddu-esp-23-07]] — Vigencia de artículo 133° de la LGUC, procedimiento de regularización de construcciones.
-- [[ddu-esp-38-07]] — Vigencia de artículo 133° de la LGUC, procedimiento de regularización de construcciones.
+- [[ddu-182]] — Circular DDU 182
+- [[ddu-304]] — Circular DDU 304
+- [[ddu-esp-23-07]] — Circular DDU-Específica N° 23/2007
+- [[ddu-esp-38-07]] — Circular DDU-Específica N° 38/2007
 
 ### Es fundamento de
 - [[tramite-regularizacion-edificacion-anterior-1959]] — Cómo regularizar ante la DOM un edificio de cualquier uso construido antes del 31-07-1959: permiso de obra menor simplificado que solo exige uso de suelo, riesgo, protección y utilidad pública del plan regulador, más normas técnicas de habitabilidad, seguridad, estabilidad e instalaciones; prueba de antigüedad; plazo de obra menor; derechos con rebaja del 50 % según la LGUC. Incluye otras vías de regularización vigentes. GENERADO, no es texto oficial.

@@ -119,10 +119,15 @@ Del mismo modo, a los condominios de densificación predial que contemplen hasta
 ## Referenciado por
 
 ### Citado por
+- [[ddu-147]] — Circular DDU 147
+- [[ddu-165]] — Circular DDU 165
+- [[ddu-534]] — Circular DDU 534
+- [[ddu-esp-84-07]] — Circular DDU-Específica N° 84/2007
 - [[oguc-2.6.17]] — Condominios tipo B deben dejar terreno común para vialidad, áreas verdes y equipamiento como un loteo; en tipos A y B se exige ruta accesible de 1,20 x 2,10 m y los pavimentos se reciben como obras complementarias.
 - [[oguc-7.2.3]] — Permisos simplificados en zonas de catástrofe para reconstruir viviendas o edificaciones dañadas, edificar nuevas dentro de un plan y reponer (aumento máx. 20%); solo normas urbanísticas básicas; declaración jurada de inicio si no hay restricciones.
 
 ### Interpretado por
+- [[ddu-458]] — Circular DDU 458
 - [[ddu-553]] — Sobre condominios de densificación predial de hasta 4 viviendas (art. 6.2.9 OGUC) en zonas de catástrofe: se ejecutan con declaración jurada de inicio de obras, no permiso de edificación. Modifica DDU 534.
 
 ### Es fundamento de

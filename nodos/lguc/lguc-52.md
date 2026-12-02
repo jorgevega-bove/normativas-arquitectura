@@ -22,6 +22,10 @@ relaciones:
 <!-- generado:inicio -->
 ## Referenciado por
 
+### Citado por
+- [[ddu-219]] — Circular DDU 219
+- [[ddu-esp-10-09]] — Circular DDU-Específica N° 10/2009
+
 ### Mencionado en
 - [[lguc-titulo-2-cap-3]] — Límites urbanos: artículos 52 a 56 (incluido el 53 bis).
 <!-- generado:fin -->

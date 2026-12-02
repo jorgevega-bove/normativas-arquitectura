@@ -25,6 +25,9 @@ relaciones:
 <!-- generado:inicio -->
 ## Referenciado por
 
+### Citado por
+- [[ddu-474]] — Circular DDU 474
+
 ### Es fundamento de
 - [[form-2-3.5]] — Formulario único nacional para pedir a la DOM el permiso de reparación (renovación de elementos estructurales, art. 5.1.4 n.º 3 OGUC); anterior al D.S. 10, no advierte que fuera de zonas patrimoniales va hoy por declaración jurada; derechos al 1,0 %. GENERADO, no es texto oficial.
 - [[form-2-5.5]] — Formulario con que propietario y arquitecto piden a la DOM modificar un permiso de reparación antes de la recepción; su lista de antecedentes sigue más al art. 5.1.4 que al 5.1.17 OGUC y no trae cuadro de derechos ni de clasificación. GENERADO, no es texto oficial.

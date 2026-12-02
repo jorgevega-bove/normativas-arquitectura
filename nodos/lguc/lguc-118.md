@@ -55,6 +55,14 @@ La conclusión del procedimiento por silencio administrativo negativo es sin per
 ## Referenciado por
 
 ### Citado por
+- [[ddu-252]] — Circular DDU 252
+- [[ddu-297]] — Circular DDU 297
+- [[ddu-466]] — Circular DDU 466
+- [[ddu-513]] — Circular DDU 513
+- [[ddu-esp-55-09]] — Circular DDU-Específica N° 55/2009
+- [[ddu-esp-73-07]] — Circular DDU-Específica N° 73/2007
+- [[ddu-esp-88-07]] — Circular DDU-Específica N° 88/2007
+- [[ddu-esp-98-07]] — Circular DDU-Específica N° 98/2007
 - [[lguc-12]] — La Seremi Minvu resuelve los reclamos de particulares contra resoluciones del Director de Obras y ciertos rechazos del art. 118, por infringir la normativa de construcción, urbanización, IPT o normas técnicas.
 - [[lguc-116-bis-d]] — Zonas afectadas por catástrofe: la OGUC puede fijar procedimientos simplificados de permiso y recepción; la SEREMI puede otorgarlos si la DOM no responde u obra a más de 30 km; vigencia de 2 años.
 - [[lguc-118-bis]] — Regula el reclamo ante la SEREMI contra resoluciones de la DOM: plazo de 30 días, contenido del escrito, admisibilidad y plazo de 40 días hábiles para resolver; permite también reposición ante la DOM.
@@ -66,7 +74,11 @@ La conclusión del procedimiento por silencio administrativo negativo es sin per
 - [[oguc-7.4.1]] — La Seremi Minvu puede otorgar permisos y recepciones de zona de catástrofe si la DOM no responde en plazo, hace observaciones improcedentes o la obra está a más de 30 km de la DOM; pide informe a la DOM, que responde en 5 días hábiles.
 
 ### Interpretado por
-- [[ddu-esp-28-08]] — Procedencia de requerir pronunciamiento en etapa de observaciones conforme al artículo 1.4.9. de OGUC, y facultades SEREMI MINVU conferidas en los artículos 4°, 12 y 118 de la LGUC
+- [[ddu-284]] — Circular DDU 284
+- [[ddu-511]] — Circular DDU 511
+- [[ddu-525]] — Circular DDU 525
+- [[ddu-esp-19-09]] — Circular DDU-Específica N° 19/2009
+- [[ddu-esp-28-08]] — Circular DDU-Específica N° 28/2008
 
 ### Es fundamento de
 - [[actor-dom]] — Unidad municipal que emite certificados de informaciones previas, aprueba anteproyectos, otorga permisos, recibe obras, archiva declaraciones juradas y fiscaliza. GENERADO, no es texto oficial.

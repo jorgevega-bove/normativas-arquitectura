@@ -108,3 +108,10 @@ Jefe División de Desarrollo Urbano
 
 - (No oficial) Número de DDU-Específica "19" manuscrito, número de circular "0429" y fecha "30 JUN. 2009" timbrados en el original.
 - (No oficial) Se conserva "DDU-ESPECIFICA" sin tilde (num. 4) tal como en el original.
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Mencionado en
+- [[tema-plazos-silencio-administrativo]] — Plazos de la DOM (25 días hábiles, art. 118 LGUC), silencio negativo, acta de observaciones, vigencias, reclamo ante la SEREMI y cómputo de días. GENERADO, no es texto oficial.
+<!-- generado:fin -->

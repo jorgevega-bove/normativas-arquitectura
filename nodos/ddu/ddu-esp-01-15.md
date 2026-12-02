@@ -108,3 +108,10 @@ Jefe División de Desarrollo Urbano
 - (No oficial) Número de DDU-Específica "01" manuscrito; el N° de Circular Ord. y la fecha están en blanco en el ejemplar escaneado.
 - (No oficial) Erratas del original conservadas: "Dres. Directoras de Obras Municipales" (ítem 10) e "Instituto e la Construcción" (ítem 17) en la distribución.
 - (No oficial) Se omiten las iniciales de visación (JAV/MSB).
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Mencionado en
+- [[tema-conjunto-armonico-fusion]] — Entrada para el conjunto armónico (condiciones de dimensión y localización, aumentos de constructibilidad y altura, proyectos en varios predios) y el +30% de constructibilidad por fusión (art. 63 LGUC). GENERADO.
+<!-- generado:fin -->

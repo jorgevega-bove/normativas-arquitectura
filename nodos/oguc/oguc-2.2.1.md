@@ -62,6 +62,10 @@ Las obras a las que se refiere el numeral 3. son aquellas consignadas en el art�
 - [[ddu-528]] — Circular DDU 528
 - [[oguc-3.1.1]] — Requieren permiso de la DOM la subdivisión, la división afecta, el loteo, la urbanización de predios afectos a utilidad pública en copropiedad y la urbanización voluntaria. Las obras en espacio público (numeral 2 del 2.2.1) no lo requieren.
 
+### Interpretado por
+- [[ddu-547]] — Circular DDU 547
+- [[ddu-esp-59-07]] — Circular DDU-Específica N° 59/2007
+
 ### Es fundamento de
 - [[tramite-loteo]] — Cómo aprobar ante la DOM la división de un terreno con apertura de calles: anteproyecto opcional (art. 3.1.4), permiso de loteo y urbanización (art. 3.1.5), cesiones obligatorias del art. 70 LGUC y 2.2.5 OGUC más cesiones voluntarias con autorización municipal (D.S. 5/2025), verificación de la DOM con acta de observaciones y 60 días para subsanar, derechos del 2 % del avalúo fiscal, prohibición de vender lotes antes de recibir o garantizar la urbanización; variantes con construcción simultánea y loteo D.F.L. 2. GENERADO, no es texto oficial.
 - [[tramite-urbanizacion-voluntaria]] — Cómo ejecutar obras de urbanización por iniciativa propia sin dividir el suelo (D.S. 5/2025): en el espacio público existente (cualquier interesado, con garantía por el total de las obras) o al interior del propio predio (propietario, con cesión gratuita de lo urbanizado); casos permitidos del art. 2.2.4 Bis, autorización previa de la municipalidad, permiso de la DOM con los antecedentes del art. 3.1.6, recepción definitiva y sin certificado de urbanización garantizada. GENERADO, no es texto oficial.

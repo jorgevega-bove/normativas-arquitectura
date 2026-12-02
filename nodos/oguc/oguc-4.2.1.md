@@ -33,6 +33,11 @@ En aquellas instalaciones destinadas a albergar personas bajo régimen de privac
 <!-- generado:inicio -->
 ## Referenciado por
 
+### Citado por
+- [[ddu-336]] — Circular DDU 336
+- [[ddu-351]] — Circular DDU 351
+- [[ddu-esp-13-08]] — Circular DDU-Específica N° 13/2008
+
 ### Mencionado en
 - [[oguc-titulo-4-cap-2]] — Condiciones generales de seguridad: carga de ocupación, alturas mínimas, barandas, vías de evacuación, escaleras, pasillos, rampas, puertas de escape y señalización (arts. 4.2.1 a 4.2.29).
 - [[tema-escaleras-rampas-evacuacion]] — Entrada para vías de evacuación (Cap. 4.2 OGUC): número y ancho de escaleras, huella y contrahuella, distancias máximas, pasillos, rampas, puertas de escape, barandas y reglas por destino. GENERADO.

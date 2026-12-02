@@ -21,3 +21,10 @@ relaciones:
 ## Texto literal
 
 “Edificio”: toda edificación compuesta por uno o más recintos, cualquiera sea su destino.
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Interpretado por
+- [[ddu-450]] — Circular DDU 450
+<!-- generado:fin -->

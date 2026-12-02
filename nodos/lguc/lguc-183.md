@@ -31,6 +31,10 @@ En estos casos deberá considerarse el área de influencia total del proyecto pa
 ## Referenciado por
 
 ### Citado por
+- [[ddu-492]] — Circular DDU 492
+- [[ddu-499]] — Circular DDU 499
+- [[ddu-500]] — Circular DDU 500
+- [[ddu-517]] — Circular DDU 517
 - [[ley-20958-1]] — Modifica la LGUC: planos de detalle (art. 28 ter) y Título V (arts. 168-186) con mitigaciones viales (informe IMIV, plazo de 60 días), aportes al espacio público en dinero u obras, planes de inversión y aportes reembolsables.
 - [[lguc-184-bis]] — Las viviendas de interés público originadas en incentivos o condiciones se singularizan en permisos y recepciones; las pagadas solo con apoyo estatal solo se revenden a beneficiarios, y antes de la prohibición exigen autorización del Serviu.
 - [[oguc-1.4.1]] — Toda construcción, reconstrucción, reparación, alteración, ampliación o demolición, urbana o rural, requiere permiso de la DOM, que lo otorga si cumple IPT, LGUC y OGUC. Aprueba el uso o destino y singulariza viviendas de interés público.
@@ -47,7 +51,12 @@ En estos casos deberá considerarse el área de influencia total del proyecto pa
 - [[oguc-5.2.6]] — La recepción definitiva solo se pide con la obra terminada y la urbanización recibida; se acompañan el expediente completo y certificados de agua, electricidad, gas, ascensores, informe de control de calidad y otros.
 
 ### Interpretado por
-- [[ddu-540]] — Imparte instrucciones para la aplicación de los artículos 183 y 184 de la Ley General de Urbanismo y Construcciones (LGUC). Condiciones e incentivos en las normas urbanísticas.
+- [[ddu-405]] — Circular DDU 405
+- [[ddu-413]] — Circular DDU 413
+- [[ddu-475]] — Circular DDU 475
+- [[ddu-481]] — Circular DDU 481
+- [[ddu-530]] — Circular DDU 530
+- [[ddu-540]] — Circular DDU 540
 
 ### Es fundamento de
 - [[doc-estudio-impacto-urbano]] — Estudio aprobado por la SEREMI MINVU, exigido en el permiso cuando corresponde según el art. 183 LGUC y el art. 2.1.7 bis OGUC. GENERADO, no es texto oficial.

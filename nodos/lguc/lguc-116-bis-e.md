@@ -46,8 +46,14 @@ Lo dispuesto en este artículo no será exigible para las torres soporte de ante
 ## Referenciado por
 
 ### Citado por
+- [[ddu-525]] — Circular DDU 525
 - [[lguc-116-bis-f]] — Torres de antenas de más de 12 m exigen permiso de instalación de la DOM, con requisitos de diseño, notificación a vecinos y distanciamientos; municipios fijan zonas preferentes en espacio público.
 - [[lguc-116-bis-g]] — Torres de antenas de más de 3 y hasta 12 m requieren permiso del DOM, con aviso a vecinos 15 días antes y posible diseño alternativo; no se puede denegar por saturación.
+
+### Interpretado por
+- [[ddu-252]] — Circular DDU 252
+- [[ddu-255]] — Circular DDU 255
+- [[ddu-274]] — Circular DDU 274
 
 ### Mencionado en
 - [[lguc-titulo-3-cap-2-parrafo-1]] — Permisos: artículos 116 a 120, incluidos los 116 bis A a I, 118 bis, ter y quáter, y 119 bis.

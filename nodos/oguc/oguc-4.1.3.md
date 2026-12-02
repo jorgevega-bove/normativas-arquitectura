@@ -32,6 +32,7 @@ La salida del ducto al exterior, salvo especificación distinta contemplada en e
 ## Referenciado por
 
 ### Citado por
+- [[ddu-503]] — Circular DDU 503
 - [[oguc-6.4.1]] — Las condiciones arquitectónicas de la vivienda económica quedan a iniciativa del arquitecto, respetando habitabilidad (4.1.1 a 4.1.3). Fija programa mínimo de recintos y permite 16 m2 exteriores adicionales en regiones del sur y austral.
 
 ### Mencionado en

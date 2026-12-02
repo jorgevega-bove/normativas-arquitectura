@@ -91,8 +91,20 @@ En caso de edificaciones con dos o más destinos se calculará la carga de ocupa
 ## Referenciado por
 
 ### Citado por
+- [[ddu-235]] — Circular DDU 235
+- [[ddu-401]] — Circular DDU 401
+- [[ddu-417]] — Circular DDU 417
+- [[ddu-449]] — Circular DDU 449
+- [[ddu-455]] — Circular DDU 455
+- [[ddu-esp-60-09]] — Circular DDU-Específica N° 60/2009
 - [[oguc-2.2.5-bis]] — Cesiones por densificación: % = (densidad de ocupación x 11)/2.000 hasta 8.000 personas/ha y 44% sobre ese valor; solo cuenta el incremento de carga de ocupación; el equipamiento no menor a 200 m2; se perfecciona en la recepción.
 - [[oguc-4.1.11]] — Ascensor obligatorio desde 6 pisos en vivienda y 5 en otros usos (2 en hospitales y larga estadía); exige estudio de ascensores y fija cabina mínima 1,40 x 1,10 m, puertas de 0,90 m, caja, sala de máquinas, pozo, sensor sísmico y montacargas.
+
+### Interpretado por
+- [[ddu-137]] — Circular DDU 137
+- [[ddu-223]] — Circular DDU 223
+- [[ddu-447]] — Circular DDU 447
+- [[ddu-esp-13-08]] — Circular DDU-Específica N° 13/2008
 
 ### Mencionado en
 - [[oguc-titulo-4-cap-2]] — Condiciones generales de seguridad: carga de ocupación, alturas mínimas, barandas, vías de evacuación, escaleras, pasillos, rampas, puertas de escape y señalización (arts. 4.2.1 a 4.2.29).

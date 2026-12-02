@@ -45,6 +45,9 @@ El diseño de la línea de visión para los espacios libres a los que se refiere
 ### Citado por
 - [[oguc-4.8.1]] — Establecimientos deportivos y recreativos cumplen las condiciones generales de diseño, seguridad y habitabilidad; en graderías incluyen espacios libres de 1,20 x 0,90 m para sillas de ruedas según el art. 4.7.3.
 
+### Interpretado por
+- [[ddu-395]] — Circular DDU 395
+
 ### Mencionado en
 - [[oguc-titulo-4-cap-7]] — Teatros y otros locales de reuniones (arts. 4.7.1 a 4.7.25).
 - [[tema-accesibilidad-universal]] — Entrada para accesibilidad universal: art. 4.1.7 OGUC (ruta accesible, rampas, puertas, ascensores, baño accesible), espacio público (2.2.8), Ley 20.422 y plazos para edificios existentes. GENERADO.

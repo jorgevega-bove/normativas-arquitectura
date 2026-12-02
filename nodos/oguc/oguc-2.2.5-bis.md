@@ -54,11 +54,17 @@ Crecimiento urbano por densificación en sitios resultantes de condominios tipo 
 ## Referenciado por
 
 ### Citado por
+- [[ddu-449]] — Circular DDU 449
+- [[ddu-542]] — Circular DDU 542
+- [[ddu-547]] — Circular DDU 547
 - [[oguc-2.2.4-bis]] — Regula las urbanizaciones voluntarias desvinculadas de la división del suelo, en espacio público o dentro de un predio: requieren aprobación municipal previa y permiso DOM, con requisitos de trazado, conexión, garantía, cesión y plano con memoria.
 - [[oguc-2.2.5-bis-b]] — La obligación de ceder por densificación puede cumplirse con aporte en dinero equivalente al avalúo fiscal del terreno a ceder, o con estudios, proyectos, obras y medidas por igual valor (aportes reembolsables posibles).
 - [[oguc-2.2.5-bis-c]] — Tope de cesiones o aportes por densificación: 44% del terreno original o su avalúo fiscal, acumulativo por terreno; fija el criterio de mismo predio, ajuste por beneficios de constructibilidad y regla de conjunto armónico en varios predios.
 - [[oguc-2.2.5-bis-e]] — Permite cumplir la cesión por densificación combinando terreno con aportes en dinero, estudios, proyectos, obras o medidas, según el artículo 179 LGUC.
 - [[oguc-5.1.6]] — Documentos para el permiso de obra nueva: solicitud, CIP, planos, cuadro de superficies, cálculo estructural, especificaciones, topografía e informes de revisores; regla simplificada para proyectos menores.
+
+### Interpretado por
+- [[ddu-447]] — Circular DDU 447
 
 ### Es fundamento de
 - [[form-1-1.1]] — Formulario con que propietario y arquitecto piden a la DOM el permiso de obra menor para ampliar hasta 100 m² (art. 5.1.4 N° 1 letra A); trae superficies, normas urbanísticas, cesión o aporte, lista de antecedentes y cálculo de derechos (1,5 %). GENERADO, no es texto oficial.

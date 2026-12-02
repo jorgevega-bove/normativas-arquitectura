@@ -30,6 +30,9 @@ Respecto de los reclamos durante las faenas, resultará aplicable lo dispuesto e
 <!-- generado:inicio -->
 ## Referenciado por
 
+### Interpretado por
+- [[ddu-542]] — Circular DDU 542
+
 ### Es fundamento de
 - [[actor-constructor]] — Profesional competente (o empresa que actúa por uno) a cargo de ejecutar la obra: mantiene en obra el Libro de Obras, el legajo y las medidas de gestión y control de calidad, informa y declara su cumplimiento al terminar y responde por fallas de construcción. GENERADO, no es texto oficial.
 - [[actor-inspector-tecnico-obra]] — Profesional independiente del constructor, inscrito en el registro MINVU, que supervisa que la obra se ejecute conforme a las normas técnicas, al permiso y a sus modificaciones; obligatorio en edificios de uso público; informa en la recepción definitiva. GENERADO, no es texto oficial.

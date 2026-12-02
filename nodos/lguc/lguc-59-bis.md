@@ -41,6 +41,7 @@ Lo dispuesto en este artículo será sin perjuicio de las limitaciones estableci
 ## Referenciado por
 
 ### Citado por
+- [[ddu-447]] — Circular DDU 447
 - [[lguc-121]] — Permite a la DOM autorizar obras en terrenos afectos a expropiación (art. 59) si el propietario renuncia por escritura pública a indemnización; se fija el valor y plazo, y la renuncia se inscribe.
 - [[oguc-7.2.3]] — Permisos simplificados en zonas de catástrofe para reconstruir viviendas o edificaciones dañadas, edificar nuevas dentro de un plan y reponer (aumento máx. 20%); solo normas urbanísticas básicas; declaración jurada de inicio si no hay restricciones.
 

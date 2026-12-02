@@ -20,3 +20,10 @@ relaciones:
 ## Texto literal
 
 "Patio": superficie desprovista de toda construcción situada dentro de una propiedad y destinada al uso de sus ocupantes.
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Interpretado por
+- [[ddu-esp-47-09]] — Circular DDU-Específica N° 47/2009
+<!-- generado:fin -->

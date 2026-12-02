@@ -81,12 +81,13 @@ Para los efectos del presente Capítulo, se entenderá por componente, aquel pro
 ## Referenciado por
 
 ### Citado por
+- [[ddu-esp-40-09]] — Circular DDU-Específica N° 40/2009
 - [[oguc-4.3.3]] — Los edificios se proyectan según uno de cuatro tipos (a, b, c, d) con la resistencia al fuego F exigida a muros cortafuego, cajas de escalera, soportantes, tabiques, escaleras y techumbre; rige la mayor exigencia.
 - [[oguc-4.10.10]] — Centros comerciales cerrados de más de 500 personas: 2 m libres frente a locales, quioscos a 3 m, señales de salida a menos de 30 m, iluminación de emergencia con grupo electrógeno y señalización de prohibición de almacenar.
 - [[oguc-articulo-tercero]] — La OGUC rige 120 días después de su publicación; los incisos tercero y cuarto del art. 4.3.2 rigen desde el 17-06-1993.
 
 ### Interpretado por
-- [[ddu-esp-07-07]] — Aplicación artículos 2.6.2., 4.1.10. y 4.3.2.de la OGUC.
+- [[ddu-esp-07-07]] — Circular DDU-Específica N° 07/2007
 
 ### Mencionado en
 - [[oguc-titulo-4-cap-3]] — Seguridad contra incendio: resistencia al fuego, clasificación de edificios, compartimentación, extintores, redes, detección y alarma (arts. 4.3.1 a 4.3.29).

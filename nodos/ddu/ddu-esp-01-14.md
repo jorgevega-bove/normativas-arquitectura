@@ -98,3 +98,10 @@ DISTRIBUCIÓN:
 - (No oficial) La circular complementa la DDU 110 (Circular Ord. N° 300 de 14.08.02).
 - (No oficial) Erratas del original conservadas en la distribución: "Dres. Directoras de Obras Municipales" (ítem 10) e "Instituto e la Construcción" (ítem 17).
 - (No oficial) Se omiten las iniciales de visación (APC / JAV).
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Mencionado en
+- [[tema-constructibilidad-ocupacion-densidad]] — Entrada para coeficientes de constructibilidad y ocupación de suelo, densidad (hab/ha, 2,8 y 1,4 hab/vivienda), cómo se calcula la superficie edificada (100%/50%, subterráneos) y predios en dos zonas. GENERADO.
+<!-- generado:fin -->

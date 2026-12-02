@@ -116,3 +116,10 @@ DISTRIBUCIÓN.
 - (No oficial) La circular reemplaza íntegramente la DDU-Específica N° 05/2010 (Circular Ord. N° 0155 de 19.02.2010); se registra en "modifica".
 - (No oficial) Erratas del original conservadas: "DDU-Especifica" (sin tilde) en el numeral 1, "todas vez que" en la letra c, y "URBANISTICAS"/"SUBTERRANEAS" sin tilde en el título.
 - (No oficial) Se omiten las iniciales de visación (MEBP/MLC).
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Mencionado en
+- [[tema-subterraneos]] — Entrada para subterráneos: definición, adosamiento a deslindes y bajo antejardín, ocupación del 70%, constructibilidad, excavaciones y socalzados, evacuación y seguridad. GENERADO.
+<!-- generado:fin -->

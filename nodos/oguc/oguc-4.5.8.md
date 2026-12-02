@@ -99,6 +99,10 @@ Los locales escolares de nivel general básico y los hogares estudiantiles ubica
 <!-- generado:inicio -->
 ## Referenciado por
 
+### Citado por
+- [[ddu-351]] — Circular DDU 351
+- [[ddu-esp-13-08]] — Circular DDU-Específica N° 13/2008
+
 ### Mencionado en
 - [[oguc-titulo-4-cap-5]] — Locales escolares y hogares estudiantiles (arts. 4.5.1 a 4.5.14).
 - [[tema-accesibilidad-universal]] — Entrada para accesibilidad universal: art. 4.1.7 OGUC (ruta accesible, rampas, puertas, ascensores, baño accesible), espacio público (2.2.8), Ley 20.422 y plazos para edificios existentes. GENERADO.

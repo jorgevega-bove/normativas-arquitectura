@@ -29,11 +29,23 @@ Las acciones relativas a las infracciones a que se refiere este artículo, presc
 ## Referenciado por
 
 ### Citado por
+- [[ddu-181]] — Circular DDU 181
+- [[ddu-182]] — Circular DDU 182
+- [[ddu-278]] — Circular DDU 278
+- [[ddu-417]] — Circular DDU 417
+- [[ddu-455]] — Circular DDU 455
+- [[ddu-474]] — Circular DDU 474
+- [[ddu-542]] — Circular DDU 542
+- [[ddu-esp-19-07]] — Circular DDU-Específica N° 19/2007
 - [[lguc-142]] — La DOM fiscaliza las obras de edificación y urbanización y el destino de los edificios, con libre acceso de funcionarios y revisores independientes; Bomberos inspeccionan seguridad contra incendio en obra y tras la recepción e informan al DOM.
 - [[lguc-145]] — Prohíbe habitar u ocupar una obra antes de su recepción definitiva o archivo de la declaración jurada de término; el cambio de destino de viviendas requiere autorización; la infracción puede acarrear desalojo.
 - [[lguc-147]] — El incumplimiento de lo resuelto por el DOM se sanciona según arts. 20 y 21; el juez fija un último plazo para regularizar y luego ordena la clausura de la obra, alzable solo para subsanar las observaciones.
 - [[lguc-159-bis]] — Ascensores, montacargas y escaleras o rampas mecánicas deben instalarse y mantenerse por inscritos en registro Minvu, con certificación periódica visible e ingresada a la DOM. Multa de hasta 150 UF al propietario.
 - [[oguc-5.9.5]] — Instalación, mantención mensual y certificación (cada 1 o 2 años según destino) de ascensores, montacargas y escaleras mecánicas: normas NCh, registro Ley 20.296, plano general con número único, documentos de recepción y carpeta de ascensores.
+
+### Interpretado por
+- [[ddu-511]] — Circular DDU 511
+- [[ddu-513]] — Circular DDU 513
 
 ### Es fundamento de
 - [[tramite-declaracion-jurada-inicio-obras]] — Procedimiento obligatorio, en vez del permiso, para las obras que la OGUC enumera (alteraciones, reparaciones, reconstrucciones y demoliciones fuera de áreas patrimoniales, ampliaciones de vivienda social, ciertas obras nuevas y obras menores, piscinas a ≤1,5 m del deslinde, edificaciones complementarias al área verde, edificación, ampliación, reconstrucción y reposición de viviendas en zonas de catástrofe): formulario, antecedentes, 0,75 % de derechos, archivo sin revisión previa y vigencia de 3 años. GENERADO, no es texto oficial.

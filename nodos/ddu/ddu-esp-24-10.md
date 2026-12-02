@@ -92,3 +92,11 @@ JEFE DIVISIÓN DE DESARROLLO URBANO
 - (No oficial) Número de DDU-Específica "24", de circular "0494" y fecha "21 JUL. 2010" manuscritos/timbrados en el original.
 - El nombre del firmante queda parcialmente tapado por el timbre y la firma; se lee "...OD LARRAIN" (Javier Wood Larraín, mismo firmante de DDU-ESP-23-10).
 - "NORMAS URBANISTICAS" sin tilde en el original; se conserva.
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Mencionado en
+- [[tema-cambio-destino-usos-suelo]] — Tipos de uso de suelo, clases y escalas de equipamiento, actividades en una vivienda, usos congelados, patentes y autorización de cambio de destino. GENERADO, no es texto oficial.
+- [[tema-estacionamientos]] — Entrada para estacionamientos: dotación del plan regulador, rebajas, otro predio, medidas 2,5 x 5 m, cuota para discapacidad, bicicletas, accesos y rampas, edificios de estacionamiento. GENERADO.
+<!-- generado:fin -->

@@ -36,13 +36,16 @@ La falta de concordancia entre los destinos admitidos en el inciso primero y los
 ## Referenciado por
 
 ### Citado por
+- [[ddu-469]] — Circular DDU 469
 - [[oguc-6.1.6]] — En proyectos con usos no habitacionales (art. 165 LGUC) se distingue la superficie común habitacional, ligada a las viviendas, de la común no habitacional, que sirve a otros usos.
 
 ### Interpretado por
 - [[ddu-091]] — Para el límite de uso no habitacional en viviendas económicas (art. 165 LGUC: 20% o 30%), la superficie edificada se calcula sobre el terreno natural, excluyendo los pisos subterráneos del art. 6.1.7 OGUC.
-- [[ddu-374]] — Aplicación artículo 165° de la LGUC, sobre locales factibles de emplazar en conjuntos de viviendas económicas. Deja sin efecto frase final de número 1 de la Circular DDU 91. Deja sin efecto párrafo primero del número 3…
-- [[ddu-425]] — Aplicación artículos 58 y 165 de la LGUC, sobre procedencia de patente a locales factibles de emplazar en conjuntos de viviendas económicas. Complementa Circular DDU 374
-- [[ddu-esp-07-08]] — Aplicación del inciso primero del artículo 165° de la LGUC
+- [[ddu-374]] — Circular DDU 374
+- [[ddu-425]] — Circular DDU 425
+- [[ddu-466]] — Circular DDU 466
+- [[ddu-esp-07-08]] — Circular DDU-Específica N° 07/2008
+- [[ddu-esp-31-10]] — Circular DDU-Específica N° 31/2010
 
 ### Es fundamento de
 - [[tramite-vivienda-economica-dfl2]] — Qué es una vivienda económica o 'DFL 2' (hasta 140 m² edificados por vivienda), cómo se acoge el proyecto al pedir el permiso, qué normas especiales tiene en la OGUC (art. 6.1.5 superficies comunes, 6.1.8 conjuntos hasta 4 pisos, 6.2.5 loteo DFL 2) y qué beneficios tributarios da (contribuciones, rentas de arriendo, herencias), solo para personas naturales y hasta dos viviendas, desde la recepción definitiva. GENERADO, no es texto oficial.

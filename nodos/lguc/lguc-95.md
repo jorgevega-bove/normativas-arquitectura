@@ -32,6 +32,11 @@ En caso de que los terrenos se encuentren emplazados en áreas de riesgo o en á
 <!-- generado:inicio -->
 ## Referenciado por
 
+### Interpretado por
+- [[ddu-530]] — Circular DDU 530
+- [[ddu-541]] — Circular DDU 541
+- [[ddu-544]] — Circular DDU 544
+
 ### Mencionado en
 - [[lguc-titulo-2-cap-9]] — Habilitación normativa de terrenos para proyectos de vivienda de interés público u obras que promuevan el acceso equitativo a bienes públicos urbanos relevantes: artículos 92 a 99.
 <!-- generado:fin -->

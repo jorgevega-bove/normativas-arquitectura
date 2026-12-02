@@ -27,7 +27,16 @@ Los propietarios de terrenos afectos a declaratoria de utilidad pública podrán
 ## Referenciado por
 
 ### Citado por
+- [[ddu-165]] — Circular DDU 165
+- [[ddu-287]] — Circular DDU 287
+- [[ddu-335]] — Circular DDU 335
+- [[ddu-424]] — Circular DDU 424
+- [[ddu-455]] — Circular DDU 455
+- [[ddu-492]] — Circular DDU 492
 - [[ddu-526]] — Circular DDU 526
+- [[ddu-547]] — Circular DDU 547
+- [[ddu-esp-17-08]] — Circular DDU-Específica N° 17/2008
+- [[ddu-esp-23-08]] — Circular DDU-Específica N° 23/2008
 - [[ley-20958-transitorio-2]] — Si no hay plan comunal de inversiones al exigirse los aportes, el municipio cobra pero solo puede usar hasta un tercio en elaborar el plan; tras otros dos años puede pagar expropiaciones o usar el plan intercomunal.
 - [[lguc-51]] — Los trazados del plan comunal se materializan por expropiación, compra por licitación o directa (precio máximo la tasación de la DOM) o cesión de terrenos al urbanizar.
 - [[lguc-86]] — Mientras no se expropie, la parte de un inmueble declarada de utilidad pública está exenta de contribuciones; se acredita ante el SII con certificado de informaciones previas.
@@ -40,7 +49,13 @@ Los propietarios de terrenos afectos a declaratoria de utilidad pública podrán
 - [[oguc-2.3.1]] — La red vial pública la define el instrumento de planificación (trazado y ancho entre líneas oficiales); permite asimilar vías existentes y fija criterios supletorios. Solo son franjas afectas las vías graficadas en el plan.
 
 ### Interpretado por
-- [[ddu-283]] — Ley N°20.791 publicada en el D.O. del 29 de octubre de 2014. Aplicación artículo 28 Bis e inciso segundo artículo 59 LGUC en relación con planos de detalles.
+- [[ddu-219]] — Circular DDU 219
+- [[ddu-277]] — Circular DDU 277
+- [[ddu-279]] — Circular DDU 279
+- [[ddu-283]] — Circular DDU 283
+- [[ddu-396]] — Circular DDU 396
+- [[ddu-433]] — Circular DDU 433
+- [[ddu-469]] — Circular DDU 469
 - [[ddu-527]] — Circular DDU 527
 
 ### Es fundamento de

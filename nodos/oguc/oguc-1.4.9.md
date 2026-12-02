@@ -30,6 +30,13 @@ En el evento que el interesado no subsane o aclare las observaciones en un plazo
 ## Referenciado por
 
 ### Citado por
+- [[ddu-165]] — Circular DDU 165
+- [[ddu-297]] — Circular DDU 297
+- [[ddu-461]] — Circular DDU 461
+- [[ddu-466]] — Circular DDU 466
+- [[ddu-506]] — Circular DDU 506
+- [[ddu-525]] — Circular DDU 525
+- [[ddu-esp-88-07]] — Circular DDU-Específica N° 88/2007
 - [[oguc-1.5.1]] — Proyectos de crecimiento urbano con impacto relevante en movilidad deben aprobar un IMIV. Se acompaña comprobante o certificado de exención al pedir permiso; el IMIV mayor se exige para el permiso, el básico o intermedio para la recepción.
 - [[oguc-2.1.19]] — Predios rústicos: subdivisión libre en lotes de 0,5 ha o más (DL 3.516, con certificado SAG); lotes menores y construcciones del art. 55 LGUC requieren informe Seremi Minvu y autorización Agricultura; vivienda hasta 1.000 UF (presupuesto +30%).
 - [[oguc-3.1.4]] — Antecedentes para aprobar anteproyectos de loteo ante la DOM: solicitud con declaración jurada, avalúo, CIP, planos (1:1.000; lotes, vías, cesiones, accesibilidad), cuadro de superficies y autorización municipal de cesiones voluntarias.
@@ -39,10 +46,16 @@ En el evento que el interesado no subsane o aclare las observaciones en un plazo
 - [[oguc-transitorio-2]] — Transitorio D.S. 12/2021: el EISTU como antecedente del permiso rige hasta que entre en vigencia el SEIM; regula la transición de solicitudes pendientes ante Seremitt y DOM hacia el IMIV.
 
 ### Interpretado por
-- [[ddu-esp-02-09]] — Aplicación artículo 1.4.9. y 1.4.10 de la OGUC
-- [[ddu-esp-28-08]] — Procedencia de requerir pronunciamiento en etapa de observaciones conforme al artículo 1.4.9. de OGUC, y facultades SEREMI MINVU conferidas en los artículos 4°, 12 y 118 de la LGUC
-- [[ddu-esp-73-07]] — Aplicación artículos 1.4.9., 1.4.10. 1.4.11. OGUC, Plazos de otorgamiento de permisos y vigencia de anteproyectos
-- [[ddu-esp-98-07]] — Aplicación arts. 1.4.2 y 1.4.9 OGUC
+- [[ddu-169]] — Circular DDU 169
+- [[ddu-278]] — Circular DDU 278
+- [[ddu-284]] — Circular DDU 284
+- [[ddu-287]] — Circular DDU 287
+- [[ddu-429]] — Circular DDU 429
+- [[ddu-462]] — Circular DDU 462
+- [[ddu-esp-02-09]] — Circular DDU-Específica N° 02/2009
+- [[ddu-esp-28-08]] — Circular DDU-Específica N° 28/2008
+- [[ddu-esp-73-07]] — Circular DDU-Específica N° 73/2007
+- [[ddu-esp-98-07]] — Circular DDU-Específica N° 98/2007
 
 ### Es fundamento de
 - [[actor-dom]] — Unidad municipal que emite certificados de informaciones previas, aprueba anteproyectos, otorga permisos, recibe obras, archiva declaraciones juradas y fiscaliza. GENERADO, no es texto oficial.

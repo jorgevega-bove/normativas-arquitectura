@@ -100,3 +100,13 @@ Jefe División de Desarrollo Urbano
 
 - (No oficial) Versión modificada publicada por el MINVU: la DDU 547 (Circular Ord. N°362, de 25.06.2026) reemplazó en el punto 2 la frase "el artículo 2.2.4." por "los artículos 2.2.4. y 2.2.4. Bis" y reemplazó el punto 4 (ambos tachados en el original). Los recuadros rojos agregados se transcriben como notas al margen. Relación inversa: ddu-547 modifica esta circular.
 - (No oficial) El timbre de fecha muestra el año con sobreimpresión; se lee 2009, coherente con "DDU – ESPECÍFICA N° 55 / 2009".
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Modificado por
+- [[ddu-547]] — Circular DDU 547
+
+### Mencionado en
+- [[tema-subdivision-loteo-urbanizacion]] — Entrada para dividir predios y urbanizar: subdivisión, loteo con urbanización, divisiones afectas, copropiedad en predio afecto, urbanizaciones voluntarias (D.S. 5/2025), cesiones obligatorias y voluntarias del art. 70 LGUC, urbanizador, garantías, recepción de urbanización y subdivisión rural. GENERADO.
+<!-- generado:fin -->

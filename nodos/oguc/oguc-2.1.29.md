@@ -44,14 +44,35 @@ Las instalaciones o edificaciones de este tipo de uso que contemplen un proceso 
 <!-- generado:inicio -->
 ## Referenciado por
 
+### Citado por
+- [[ddu-287]] — Circular DDU 287
+- [[ddu-327]] — Circular DDU 327
+- [[ddu-376]] — Circular DDU 376
+- [[ddu-481]] — Circular DDU 481
+- [[ddu-491]] — Circular DDU 491
+- [[ddu-esp-09-08]] — Circular DDU-Específica N° 09/2008
+
 ### Interpretado por
-- [[ddu-218]] — Artículo 2.1.29. OGUC, modificado por D.S. N°8 (V. y U.) D.O. del 13.04.2009, deja sin efecto Circular Ord. N°0355 de fecha 30 de Junio del 2006, DDU 173.
-- [[ddu-323]] — Artículo 2.1.29. de La Ordenanza General de Urbanismo y Construcciones. Complementa Circular Ord. N°295 DDU 218.
-- [[ddu-332]] — Aplicación de los artículos 2.1.29. y 2.1.30. de la Ordenanza General de Urbanismo y Construcciones (OGUC).
-- [[ddu-450]] — Aplicación del artículo 2.1.29. de la OGUC, cuando se trata de aerogeneradores y centrales eólicas de generación de energía eléctrica o parques eólicos. Complementa Circular Ord. N° 0148 de fecha 18.02.2010…
-- [[ddu-459]] — Aplicación del artículo 2.1.29. de la OGUC, Clasificación de las edificaciones e instalaciones destinadas a Infraestructura Energética. Calefacción distrital.
-- [[ddu-esp-03-10]] — Aplicación del artículo 55 de la LGUC y artículo 2.1.29. de la OGUC, sobre centrales de generación eléctrica eólica, a emplazar en el área rural
-- [[ddu-esp-10-09]] — Aplicación artículo 2.1.29 OGUC a instalaciones o edificaciones de infraestructura en área rural normada por un Plan Regulador Intercomunal
+- [[ddu-205]] — Circular DDU 205
+- [[ddu-212]] — Circular DDU 212
+- [[ddu-218]] — Circular DDU 218
+- [[ddu-219]] — Circular DDU 219
+- [[ddu-323]] — Circular DDU 323
+- [[ddu-332]] — Circular DDU 332
+- [[ddu-450]] — Circular DDU 450
+- [[ddu-455]] — Circular DDU 455
+- [[ddu-459]] — Circular DDU 459
+- [[ddu-470]] — Circular DDU 470
+- [[ddu-477]] — Circular DDU 477
+- [[ddu-522]] — Circular DDU 522
+- [[ddu-524]] — Circular DDU 524
+- [[ddu-529]] — Circular DDU 529
+- [[ddu-esp-03-10]] — Circular DDU-Específica N° 03/2010
+- [[ddu-esp-10-09]] — Circular DDU-Específica N° 10/2009
+- [[ddu-esp-28-10]] — Circular DDU-Específica N° 28/2010
+- [[ddu-esp-41-07]] — Circular DDU-Específica N° 41/2007
+- [[ddu-esp-76-07]] — Circular DDU-Específica N° 76/2007
+- [[ddu-esp-79-07]] — Circular DDU-Específica N° 79/2007
 
 ### Mencionado en
 - [[oguc-titulo-2-cap-1]] — Planificación urbana y sus instrumentos: planes intercomunales, comunales y seccionales, límite urbano, imagen objetivo, participación, clases de equipamiento, usos de suelo y normas urbanísticas (arts. 2.1.1 a 2.1.43).

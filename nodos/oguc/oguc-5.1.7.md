@@ -56,6 +56,8 @@ Se exceptúan de la obligación de contar con proyecto de cálculo estructural, 
 ## Referenciado por
 
 ### Citado por
+- [[ddu-521]] — Circular DDU 521
+- [[ddu-534]] — Circular DDU 534
 - [[oguc-1.2.14]] — Planos de estructura, memoria de cálculo y mecánica de suelos son de exclusiva responsabilidad de sus profesionales, que asisten al constructor y dejan constancia en el Libro de Obras. DOM y revisor independiente no los revisan.
 - [[oguc-5.1.4]] — Antecedentes y trámite para obra menor (15 días), ampliación de vivienda social, regularización anterior a 1959, alteración, reparación, reconstrucción, cambio de destino, demolición e instalaciones de residuos; algunas con declaración jurada.
 - [[oguc-5.1.6]] — Documentos para el permiso de obra nueva: solicitud, CIP, planos, cuadro de superficies, cálculo estructural, especificaciones, topografía e informes de revisores; regla simplificada para proyectos menores.
@@ -69,7 +71,8 @@ Se exceptúan de la obligación de contar con proyecto de cálculo estructural, 
 - [[oguc-anexo-ds-2-2011]] — Transitorio D.S. 2/2011: por 4 años, permiso y recepción simplificados (DOM en 15 días) para viviendas unifamiliares de damnificados del terremoto de 2010, con solo normas esenciales; exentas de derechos las sociales o de hasta 520 UF.
 
 ### Interpretado por
-- [[ddu-382]] — Excepciones contempladas en el artículo 5.1.7. inciso final de la Ordenanza General de Urbanismo y Construcciones.
+- [[ddu-382]] — Circular DDU 382
+- [[ddu-esp-18-10]] — Circular DDU-Específica N° 18/2010
 
 ### Es fundamento de
 - [[actor-dom]] — Unidad municipal que emite certificados de informaciones previas, aprueba anteproyectos, otorga permisos, recibe obras, archiva declaraciones juradas y fiscaliza. GENERADO, no es texto oficial.

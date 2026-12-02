@@ -64,14 +64,17 @@ e) En él podrán disponerse instalaciones de agua potable del edificio, siempre
 ## Referenciado por
 
 ### Citado por
+- [[ddu-337]] — Circular DDU 337
+- [[ddu-esp-66-07]] — Circular DDU-Específica N° 66/2007
 - [[oguc-anexo-ds-183-2005]] — Transitorio del D.S. 183/2005: la modificación a la letra b) del numeral 4 del art. 4.3.7 rige un año después de publicado el decreto.
 
 ### Interpretado por
 - [[ddu-007]] — Aclara que la zona vertical de seguridad (art. 4.3.7 OGUC) no puede contener instalaciones, como nichos o gabinetes de medidores de gas, salvo las de emergencia (presurización, ventilación, iluminación).
-- [[ddu-329]] — Artículos 4.3.7. y 4.2.12. de OGUC relativos a la zona vertical de seguridad y de los artículos 4.3.7. y 4.3.9. de OGUC y su relación con el Decreto N°50 del Ministerio de Obras Públicas, de 2002, RIDAA.
-- [[ddu-372]] — Artículo 4.3.7. de la Ordenanza General de Urbanismo y Construcciones
-- [[ddu-esp-02-11]] — Artículo 4.3.7. de la OGUC en relación a la ubicación de la zona vertical de seguridad y la resistencia al fuego de sus elementos de construcción.
-- [[ddu-esp-26-09]] — Aplicación del artículo 4.3.7. de la OGUC, sobre la factibilidad de establecer conexiones adicionales a la red seca y húmeda y sus exigencias
+- [[ddu-329]] — Circular DDU 329
+- [[ddu-336]] — Circular DDU 336
+- [[ddu-372]] — Circular DDU 372
+- [[ddu-esp-02-11]] — Circular DDU-Específica N° 02/2011
+- [[ddu-esp-26-09]] — Circular DDU-Específica N° 26/2009
 
 ### Mencionado en
 - [[oguc-titulo-4-cap-3]] — Seguridad contra incendio: resistencia al fuego, clasificación de edificios, compartimentación, extintores, redes, detección y alarma (arts. 4.3.1 a 4.3.29).

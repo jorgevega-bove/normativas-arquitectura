@@ -22,6 +22,9 @@ relaciones:
 <!-- generado:inicio -->
 ## Referenciado por
 
+### Citado por
+- [[ddu-534]] — Circular DDU 534
+
 ### Mencionado en
 - [[oguc-titulo-7-cap-5]] — Proyectos de interés público: calificación y definición (arts. 7.5.1 y 7.5.2).
 - [[tema-catastrofe-reconstruccion]] — Entrada para construir, reparar o regularizar en zonas de catástrofe: art. 116 bis D LGUC y Título 7 OGUC (permisos, recepciones y declaraciones juradas simplificadas, rol de la SEREMI). GENERADO.

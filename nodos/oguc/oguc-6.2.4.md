@@ -25,9 +25,12 @@ Asimismo, en áreas urbanas los predios con una vivienda social podrán subdivid
 <!-- generado:inicio -->
 ## Referenciado por
 
+### Citado por
+- [[ddu-esp-84-07]] — Circular DDU-Específica N° 84/2007
+
 ### Interpretado por
-- [[ddu-esp-54-09]] — Aplicación de artículo 6.2.4. de la OGUC, en relación al proceso de subdivisión de un predio.
-- [[ddu-esp-57-07]] — Aplicación de artículo 6.2.4. de la OGUC
+- [[ddu-esp-54-09]] — Circular DDU-Específica N° 54/2009
+- [[ddu-esp-57-07]] — Circular DDU-Específica N° 57/2007
 
 ### Es fundamento de
 - [[tramite-subdivision-predial]] — Cómo dividir un predio urbano en lotes sin abrir calles: permiso de subdivisión de la DOM (art. 3.1.2 OGUC), lotes con acceso a espacio público y superficie predial mínima, derechos del 2 % del avalúo fiscal, acta de observaciones con 60 días para subsanar; si el predio está afecto a utilidad pública es 'división afecta' (permiso con el legajo del art. 3.1.5) y obliga a urbanizar y ceder la franja afecta hasta 30 %, más cesiones voluntarias con autorización municipal; casos rurales, lotes de 2 ha y vivienda económica. GENERADO, no es texto oficial.

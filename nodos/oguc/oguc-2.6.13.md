@@ -49,6 +49,9 @@ Sobre el trazado resultante se calculará la superficie de cada una de las tres 
 <!-- generado:inicio -->
 ## Referenciado por
 
+### Citado por
+- [[ddu-369]] — Circular DDU 369
+
 ### Interpretado por
 - [[ddu-168]] — Instruye aplicar los arts. 2.6.11 a 2.6.14 OGUC: la edificación aislada puede sobrepasar rasantes si su sombra y altura no superan las del volumen teórico, con distanciamientos desde 10,50 m. Modificada por DDU 456.
 - [[ddu-311]] — Circular DDU 311

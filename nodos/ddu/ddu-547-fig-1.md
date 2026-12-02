@@ -30,3 +30,10 @@ Diagrama de árbol, sin título, que clasifica las urbanizaciones voluntarias. T
 - esta última se divide a su vez en dos recuadros: "Predio afecto a declaratoria de utilidad pública" y "Predio no afecto a declaratoria de utilidad pública".
 
 Qué ilustra: introducción del numeral 7. Las urbanizaciones voluntarias del art. 2.2.4. Bis OGUC son de dos clases (en el espacio público existente, numeral 7.1, o al interior de un predio por su propietario, numeral 7.2), y las de la segunda clase tienen requisitos distintos según si el predio está afecto o no a declaratoria de utilidad pública (letras a y b del numeral 7.2).
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Mencionado en
+- [[ddu-547]] — Circular DDU 547
+<!-- generado:fin -->

@@ -935,17 +935,72 @@ Las definiciones de los vocablos contenidos en este artículo prevalecerán sobr
 - [[def-oguc-zona-vertical-de-seguridad]] — Vía vertical de evacuación protegida del fuego que permite desde cualquier nivel hasta la salida evacuar sin ser afectado por fuego, humo o gases.
 
 ### Citado por
+- [[ddu-115]] — Circular DDU 115
+- [[ddu-124]] — Circular DDU 124
+- [[ddu-149]] — Circular DDU 149
 - [[ddu-168]] — Instruye aplicar los arts. 2.6.11 a 2.6.14 OGUC: la edificación aislada puede sobrepasar rasantes si su sombra y altura no superan las del volumen teórico, con distanciamientos desde 10,50 m. Modificada por DDU 456.
+- [[ddu-171]] — Circular DDU 171
+- [[ddu-235]] — Circular DDU 235
 - [[ddu-270]] — Instruye sobre el distanciamiento a predios vecinos (1/6, 1/5 o 1/4 de la altura, desde 10,50 m) que el art. 2.6.12 OGUC exige a edificaciones aisladas acogidas al art. 2.6.11, incluso sobre edificación continua.
+- [[ddu-306]] — Circular DDU 306
+- [[ddu-327]] — Circular DDU 327
+- [[ddu-332]] — Circular DDU 332
+- [[ddu-345]] — Circular DDU 345
 - [[ddu-354]] — Circular DDU 354
+- [[ddu-361]] — Circular DDU 361
+- [[ddu-365]] — Circular DDU 365
+- [[ddu-366]] — Circular DDU 366
+- [[ddu-372]] — Circular DDU 372
+- [[ddu-373]] — Circular DDU 373
+- [[ddu-376]] — Circular DDU 376
+- [[ddu-383]] — Circular DDU 383
+- [[ddu-388]] — Circular DDU 388
+- [[ddu-401]] — Circular DDU 401
+- [[ddu-419]] — Circular DDU 419
+- [[ddu-423]] — Circular DDU 423
+- [[ddu-448]] — Circular DDU 448
+- [[ddu-449]] — Circular DDU 449
+- [[ddu-450]] — Circular DDU 450
+- [[ddu-455]] — Circular DDU 455
 - [[ddu-456]] — Circular DDU 456
+- [[ddu-459]] — Circular DDU 459
+- [[ddu-460]] — Circular DDU 460
+- [[ddu-466]] — Circular DDU 466
+- [[ddu-469]] — Circular DDU 469
+- [[ddu-479]] — Circular DDU 479
 - [[ddu-497]] — Circular DDU 497
+- [[ddu-498]] — Circular DDU 498
+- [[ddu-506]] — Circular DDU 506
+- [[ddu-511]] — Circular DDU 511
+- [[ddu-512]] — Circular DDU 512
+- [[ddu-513]] — Circular DDU 513
+- [[ddu-521]] — Circular DDU 521
 - [[ddu-527]] — Circular DDU 527
 - [[ddu-528]] — Circular DDU 528
+- [[ddu-534]] — Circular DDU 534
+- [[ddu-536]] — Circular DDU 536
+- [[ddu-538]] — Circular DDU 538
+- [[ddu-540]] — Circular DDU 540
+- [[ddu-546]] — Circular DDU 546
+- [[ddu-552]] — Circular DDU 552
+- [[ddu-esp-02-07]] — Circular DDU-Específica N° 02/2007
 - [[ddu-esp-03-08]] — El beneficio de fusión predial del art. 63 LGUC (+30% de coeficiente de constructibilidad) no permite aumentar la densidad máxima fijada por el plan regulador; esta solo se aumenta por las vías que la circular indica.
 - [[ddu-esp-03-14]] — Circular DDU-Específica N° 03/2014
+- [[ddu-esp-06-07]] — Circular DDU-Específica N° 06/2007
+- [[ddu-esp-12-09]] — Circular DDU-Específica N° 12/2009
+- [[ddu-esp-12-10]] — Circular DDU-Específica N° 12/2010
+- [[ddu-esp-13-08]] — Circular DDU-Específica N° 13/2008
 - [[ddu-esp-13-09]] — Circular DDU-Específica N° 13/2009
+- [[ddu-esp-14-07]] — Circular DDU-Específica N° 14/2007
+- [[ddu-esp-21-07]] — Circular DDU-Específica N° 21/2007
+- [[ddu-esp-24-07]] — Circular DDU-Específica N° 24/2007
+- [[ddu-esp-30-09]] — Circular DDU-Específica N° 30/2009
+- [[ddu-esp-47-07]] — Circular DDU-Específica N° 47/2007
+- [[ddu-esp-47-09]] — Circular DDU-Específica N° 47/2009
 - [[ddu-esp-49-07]] — Circular DDU-Específica N° 49/2007
+- [[ddu-esp-53-07]] — Circular DDU-Específica N° 53/2007
+- [[ddu-esp-61-09]] — Circular DDU-Específica N° 61/2009
+- [[ddu-esp-63-09]] — Circular DDU-Específica N° 63/2009
 - [[ddu-esp-71-07]] — Circular DDU-Específica N° 71/2007
 - [[ddu-esp-85-07]] — Para aplicar rasantes en terrenos intervenidos, el suelo natural se determina con la topografía anterior o, si no existe, con la topografía circundante en un plano de profesional competente (art. 5.1.13 OGUC).
 - [[oguc-2.1.13-bis]] — Enmiendas del PRC (art. 45 LGUC): cuota de vivienda de interés público como condición de la capacidad máxima, o incentivos en sectores definidos por cercanía a transporte (700 m), dos equipamientos (500 m) y área verde de 5.000 m2 (500 m).
@@ -954,9 +1009,29 @@ Las definiciones de los vocablos contenidos en este artículo prevalecerán sobr
 - [[oguc-anexo-ds-75-2001]] — Transitorio del D.S. 75/2001: equipamiento admitido según art. 2.1.36 en predios con equipamiento del plan regulador; densidad bruta o neta según art. 1.1.2 (neta si no se indica); rige a los 60 días.
 
 ### Interpretado por
-- [[ddu-313]] — Aplicación artículos 1.1.2. y 2.6.1. de la OGUC. Cuando no se establecen normas para la edificación continua.
-- [[ddu-391]] — Aplicación artículos 1.1.2. y 2.6.1. de la OGUC respecto de características de la edificación continua. Deja sin efecto Circular DDU 360.
-- [[ddu-424]] — Definición de Línea Oficial en artículo 1.1.2. de la Ordenanza General de Urbanismo y Construcciones.
+- [[ddu-137]] — Circular DDU 137
+- [[ddu-147]] — Circular DDU 147
+- [[ddu-158]] — Circular DDU 158
+- [[ddu-161]] — Circular DDU 161
+- [[ddu-288]] — Circular DDU 288
+- [[ddu-313]] — Circular DDU 313
+- [[ddu-351]] — Circular DDU 351
+- [[ddu-358]] — Circular DDU 358
+- [[ddu-391]] — Circular DDU 391
+- [[ddu-400]] — Circular DDU 400
+- [[ddu-424]] — Circular DDU 424
+- [[ddu-431]] — Circular DDU 431
+- [[ddu-447]] — Circular DDU 447
+- [[ddu-474]] — Circular DDU 474
+- [[ddu-481]] — Circular DDU 481
+- [[ddu-504]] — Circular DDU 504
+- [[ddu-542]] — Circular DDU 542
+- [[ddu-547]] — Circular DDU 547
+- [[ddu-esp-11-08]] — Circular DDU-Específica N° 11/2008
+- [[ddu-esp-20-07]] — Circular DDU-Específica N° 20/2007
+- [[ddu-esp-33-09]] — Circular DDU-Específica N° 33/2009
+- [[ddu-esp-49-09]] — Circular DDU-Específica N° 49/2009
+- [[ddu-esp-63-09]] — Circular DDU-Específica N° 63/2009
 - [[ddu-esp-95-07]] — Circular DDU-Específica N° 95/2007
 
 ### Mencionado en

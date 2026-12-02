@@ -38,6 +38,10 @@ Los planos indicados en los números 5 y 6 de este artículo podrán omitirse si
 <!-- generado:inicio -->
 ## Referenciado por
 
+### Citado por
+- [[ddu-165]] — Circular DDU 165
+- [[ddu-547]] — Circular DDU 547
+
 ### Es fundamento de
 - [[doc-certificado-avaluo-fiscal]] — Certificado del Servicio de Impuestos Internos con el avalúo fiscal del predio; base de los derechos de subdivisión y loteo (2 %) y prueba del tope de avalúo en la Ley 20.898. GENERADO, no es texto oficial.
 - [[doc-declaracion-dominio]] — Declaración jurada (o simple, según el artículo) en que el propietario afirma ser dueño del predio, con rol y datos de inscripción en el Conservador. GENERADO, no es texto oficial.

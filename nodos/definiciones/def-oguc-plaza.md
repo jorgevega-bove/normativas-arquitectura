@@ -20,3 +20,10 @@ relaciones:
 ## Texto literal
 
 "Plaza": espacio libre de uso público destinado, entre otros, al esparcimiento y circulación peatonal.
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Citado por
+- [[ddu-383]] — Circular DDU 383
+<!-- generado:fin -->

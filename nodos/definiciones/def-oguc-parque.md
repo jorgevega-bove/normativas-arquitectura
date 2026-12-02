@@ -20,3 +20,10 @@ relaciones:
 ## Texto literal
 
 "Parque": espacio libre de uso público arborizado, eventualmente dotado de instalaciones para el esparcimiento, recreación, prácticas deportivas, cultura, u otros.
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Citado por
+- [[ddu-512]] — Circular DDU 512
+<!-- generado:fin -->

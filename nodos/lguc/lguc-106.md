@@ -27,6 +27,13 @@ Las empresas a las que corresponda proveer a la obra de servicios sanitarios y d
 <!-- generado:inicio -->
 ## Referenciado por
 
+### Citado por
+- [[ddu-esp-40-09]] — Circular DDU-Específica N° 40/2009
+- [[ddu-esp-72-07]] — Circular DDU-Específica N° 72/2007
+
+### Interpretado por
+- [[ddu-511]] — Circular DDU 511
+
 ### Mencionado en
 - [[lguc-titulo-3-cap-1-parrafo-1]] — Diseño de obras de urbanización y edificación: artículos 105 y 106.
 <!-- generado:fin -->

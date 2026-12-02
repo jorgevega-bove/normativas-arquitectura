@@ -82,6 +82,11 @@ Tratándose de la recepción definitiva de edificaciones que en todo o en parte 
 ## Referenciado por
 
 ### Citado por
+- [[ddu-165]] — Circular DDU 165
+- [[ddu-449]] — Circular DDU 449
+- [[ddu-501]] — Circular DDU 501
+- [[ddu-502]] — Circular DDU 502
+- [[ddu-esp-12-09]] — Circular DDU-Específica N° 12/2009
 - [[oguc-1.6.13]] — Con la declaración de término se presentan: antecedentes de recepción de obra menor, pago de aportes (art. 179 LGUC), ejecución de mitigaciones del IMIV y nómina de profesionales con posible responsabilidad.
 - [[oguc-5.1.4]] — Antecedentes y trámite para obra menor (15 días), ampliación de vivienda social, regularización anterior a 1959, alteración, reparación, reconstrucción, cambio de destino, demolición e instalaciones de residuos; algunas con declaración jurada.
 - [[oguc-5.1.16]] — Pagados los derechos, en 3 días hábiles se entrega al interesado el cartón del permiso, boleta y legajo; el cartón se exhibe en la obra, y el constructor mantiene en ella legajo, Libro de Obras y control de calidad.
@@ -89,13 +94,18 @@ Tratándose de la recepción definitiva de edificaciones que en todo o en parte 
 - [[oguc-6.1.11]] — Las ampliaciones de viviendas sociales, progresivas e infraestructura sanitaria solo cumplen uso de suelo, riesgo, utilidad pública y normas técnicas básicas; no pueden pasar de 140 m2 totales y tienen trámite simplificado.
 
 ### Interpretado por
-- [[ddu-147]] — Aplicación artículos 5.1.4. y 5.2.6. de la OGUC para Obra Menor
-- [[ddu-326]] — Aplicación inciso quinto del artículo 5.2.6. de la Ordenanza General de Urbanismo y Construcciones (OGUC).
-- [[ddu-384]] — Aplicación del inciso quinto del artículo 5.2.6. de la Ordenanza General de Urbanismo y Construcciones (OGUC). Complementa Circular Ord. N°527, del 22.12.2016, DDU 326
-- [[ddu-508]] — Instruye respecto al procedimiento de recepción de obras conforme al artículo 5.2.6. de la OGUC y en el marco de la aplicación de la Ley 21.450
+- [[ddu-147]] — Circular DDU 147
+- [[ddu-282]] — Circular DDU 282
+- [[ddu-326]] — Circular DDU 326
+- [[ddu-384]] — Circular DDU 384
+- [[ddu-447]] — Circular DDU 447
+- [[ddu-488]] — Circular DDU 488
+- [[ddu-504]] — Circular DDU 504
+- [[ddu-508]] — Circular DDU 508
 - [[ddu-528]] — Circular DDU 528
-- [[ddu-551]] — Artículos 129, 175 y 179 de la Ley General de Urbanismo y Construcciones. Artículos 2.2.5. Bis B, 2.2.5. Bis E y 5.2.6. de la Ordenanza General de Urbanismo y Construcciones.
-- [[ddu-esp-72-07]] — Artículo 5.2.6. de OGUC., numeral 7. Exigencias de ensayos de hormigones en una obra
+- [[ddu-551]] — Circular DDU 551
+- [[ddu-esp-35-09]] — Circular DDU-Específica N° 35/2009
+- [[ddu-esp-72-07]] — Circular DDU-Específica N° 72/2007
 
 ### Es fundamento de
 - [[doc-acreditacion-mitigaciones-aportes]] — Documentación que acredita (o garantiza con boleta o póliza) la ejecución de las mitigaciones del IMIV, las condiciones del Estudio de Impacto Urbano y el pago o ejecución de los aportes al espacio público o cesiones de la Ley 20.958; requisito de la recepción definitiva y de la DJ de término. GENERADO, no es texto oficial.

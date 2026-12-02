@@ -40,7 +40,14 @@ La Ordenanza, al reglamentar estos estándares, reconocerá las condiciones loca
 ## Referenciado por
 
 ### Citado por
+- [[ddu-411]] — Circular DDU 411
 - [[ley-21442-55]] — Los nuevos condominios respetan la trama vial del IPT; si el predio excede la superficie fijada por la OGUC deben incorporar vías públicas y dividirse en sectores, salvo excepción del DOM con informe del arquitecto. Las vías pasan a uso público.
+
+### Interpretado por
+- [[ddu-405]] — Circular DDU 405
+- [[ddu-481]] — Circular DDU 481
+- [[ddu-530]] — Circular DDU 530
+- [[ddu-538]] — Circular DDU 538
 
 ### Mencionado en
 - [[lguc-titulo-2-cap-2-parrafo-preliminar]] — Ámbitos de competencia y medidas de transparencia en la planificación urbana: artículos 28 a 28 undecies.

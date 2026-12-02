@@ -30,6 +30,9 @@ relaciones:
 <!-- generado:inicio -->
 ## Referenciado por
 
+### Citado por
+- [[ddu-283]] — Circular DDU 283
+
 ### Mencionado en
 - [[oguc-titulo-1-cap-1]] — Normas de competencia, definiciones y plazos de la OGUC (arts. 1.1.1 a 1.1.7).
 <!-- generado:fin -->

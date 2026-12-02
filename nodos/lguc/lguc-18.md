@@ -69,6 +69,8 @@ Los plazos de prescripción se contarán desde la fecha de la recepción definit
 ## Referenciado por
 
 ### Citado por
+- [[ddu-226]] — Circular DDU 226
+- [[ddu-542]] — Circular DDU 542
 - [[ley-21442-articulo-segundo]] — Modifica la LGUC: añade al plan de emergencia y a la seguridad en los arts. 18, 105, 142 y 144, reemplazando "plan de evacuación" por "plan de emergencia" y "señalética" por "señalización".
 - [[lguc-19]] — Las causas por fallas del art. 18 van por juicio sumario o árbitro (5 años de ejercicio); si el inmueble comparte permiso de edificación se aplica la acción colectiva de la Ley del Consumidor, con mínimo 6 propietarios.
 - [[lguc-25]] — El Minvu debe disponer mecanismos que aseguren la calidad en viviendas con financiamiento estatal; los Serviu pueden hacerse parte en las causas por fallas del art. 18.
@@ -78,6 +80,13 @@ Los plazos de prescripción se contarán desde la fecha de la recepción definit
 - [[oguc-1.2.1]] — Los profesionales deben acreditar su calidad ante la DOM al pedir permisos (patente al día o certificado de título); también el constructor antes de iniciar obras, y los revisores con certificado de inscripción vigente.
 - [[oguc-1.6.14]] — La DOM archiva la declaración de término sin cobrar derechos y emite comprobante; desde entonces la obra puede habitarse y se considera recepción definitiva para la responsabilidad del art. 18 LGUC, sin impedir su fiscalización.
 - [[oguc-5.8.1]] — El propietario amenazado por maquinarias, grúas o andamios de una obra vecina puede pedir inspección a la DOM, que atiende según el art. 5.1.22; los daños se rigen por los arts. 18 y 19 de la LGUC.
+
+### Interpretado por
+- [[ddu-273]] — Circular DDU 273
+- [[ddu-361]] — Circular DDU 361
+- [[ddu-457]] — Circular DDU 457
+- [[ddu-511]] — Circular DDU 511
+- [[ddu-513]] — Circular DDU 513
 
 ### Es fundamento de
 - [[actor-constructor]] — Profesional competente (o empresa que actúa por uno) a cargo de ejecutar la obra: mantiene en obra el Libro de Obras, el legajo y las medidas de gestión y control de calidad, informa y declara su cumplimiento al terminar y responde por fallas de construcción. GENERADO, no es texto oficial.

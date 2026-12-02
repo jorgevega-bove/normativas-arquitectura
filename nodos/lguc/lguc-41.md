@@ -33,6 +33,15 @@ Con todo, para la promoción de la integración e inclusión urbana, los destino
 <!-- generado:inicio -->
 ## Referenciado por
 
+### Citado por
+- [[ddu-469]] — Circular DDU 469
+- [[ddu-492]] — Circular DDU 492
+- [[ddu-esp-69-07]] — Circular DDU-Específica N° 69/2007
+
+### Interpretado por
+- [[ddu-466]] — Circular DDU 466
+- [[ddu-530]] — Circular DDU 530
+
 ### Mencionado en
 - [[lguc-titulo-2-cap-2-parrafo-4]] — Planificación urbana comunal: artículos 41 a 51, incluidos 43 bis y 43 ter.
 <!-- generado:fin -->

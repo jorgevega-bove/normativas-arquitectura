@@ -35,43 +35,451 @@ Las interpretaciones emitidas por la División de Desarrollo Urbano y las Secret
 
 ### Citado por
 - [[ddu-032]] — Circular DDU 32
+- [[ddu-057]] — Circular DDU 57
 - [[ddu-075]] — Circular DDU 75
+- [[ddu-082]] — Circular DDU 82
 - [[ddu-091]] — Para el límite de uso no habitacional en viviendas económicas (art. 165 LGUC: 20% o 30%), la superficie edificada se calcula sobre el terreno natural, excluyendo los pisos subterráneos del art. 6.1.7 OGUC.
+- [[ddu-105]] — Circular DDU 105
+- [[ddu-107]] — Circular DDU 107
 - [[ddu-109]] — Instruye aplicar rasantes (art. 2.6.3 OGUC) desde el suelo natural en deslindes y al medio del espacio público; con edificación continua sobre el máximo, desde su altura; no aplican si el ancho supera 100 m.
+- [[ddu-110]] — Circular DDU 110
+- [[ddu-112]] — Circular DDU 112
+- [[ddu-117]] — Circular DDU 117
+- [[ddu-118]] — Circular DDU 118
+- [[ddu-124]] — Circular DDU 124
+- [[ddu-130]] — Circular DDU 130
+- [[ddu-133]] — Circular DDU 133
+- [[ddu-135]] — Circular DDU 135
+- [[ddu-137]] — Circular DDU 137
+- [[ddu-147]] — Circular DDU 147
+- [[ddu-148]] — Circular DDU 148
+- [[ddu-149]] — Circular DDU 149
 - [[ddu-155]] — Precisa la estructura de componentes del Plan Regional de Desarrollo Urbano (naturaleza indicativa, memoria, imagen objetivo, etc.) según el art. 2.1.5 OGUC; complementa la DDU 9.
 - [[ddu-156]] — Circular DDU 156
+- [[ddu-161]] — Circular DDU 161
+- [[ddu-165]] — Circular DDU 165
+- [[ddu-166]] — Circular DDU 166
 - [[ddu-168]] — Instruye aplicar los arts. 2.6.11 a 2.6.14 OGUC: la edificación aislada puede sobrepasar rasantes si su sombra y altura no superan las del volumen teórico, con distanciamientos desde 10,50 m. Modificada por DDU 456.
+- [[ddu-169]] — Circular DDU 169
+- [[ddu-170]] — Circular DDU 170
+- [[ddu-171]] — Circular DDU 171
+- [[ddu-175]] — Circular DDU 175
+- [[ddu-178]] — Circular DDU 178
+- [[ddu-181]] — Circular DDU 181
+- [[ddu-182]] — Circular DDU 182
+- [[ddu-184]] — Circular DDU 184
+- [[ddu-185]] — Circular DDU 185
+- [[ddu-188]] — Circular DDU 188
+- [[ddu-189]] — Circular DDU 189
+- [[ddu-192]] — Circular DDU 192
+- [[ddu-194]] — Circular DDU 194
+- [[ddu-195]] — Circular DDU 195
+- [[ddu-197]] — Circular DDU 197
+- [[ddu-198]] — Circular DDU 198
+- [[ddu-204]] — Circular DDU 204
+- [[ddu-205]] — Circular DDU 205
+- [[ddu-208]] — Circular DDU 208
+- [[ddu-212]] — Circular DDU 212
+- [[ddu-217]] — Circular DDU 217
+- [[ddu-218]] — Circular DDU 218
+- [[ddu-219]] — Circular DDU 219
+- [[ddu-220]] — Circular DDU 220
+- [[ddu-221]] — Circular DDU 221
+- [[ddu-222]] — Circular DDU 222
+- [[ddu-225]] — Circular DDU 225
+- [[ddu-226]] — Circular DDU 226
 - [[ddu-227]] — Circular DDU 227
+- [[ddu-230]] — Circular DDU 230
+- [[ddu-231]] — Circular DDU 231
+- [[ddu-235]] — Circular DDU 235
+- [[ddu-239]] — Circular DDU 239
+- [[ddu-252]] — Circular DDU 252
+- [[ddu-255]] — Circular DDU 255
+- [[ddu-256]] — Circular DDU 256
+- [[ddu-260]] — Circular DDU 260
 - [[ddu-266]] — Circular DDU 266
+- [[ddu-267]] — Circular DDU 267
+- [[ddu-269]] — Circular DDU 269
 - [[ddu-270]] — Instruye sobre el distanciamiento a predios vecinos (1/6, 1/5 o 1/4 de la altura, desde 10,50 m) que el art. 2.6.12 OGUC exige a edificaciones aisladas acogidas al art. 2.6.11, incluso sobre edificación continua.
+- [[ddu-271]] — Circular DDU 271
+- [[ddu-272]] — Circular DDU 272
+- [[ddu-273]] — Circular DDU 273
+- [[ddu-277]] — Circular DDU 277
+- [[ddu-278]] — Circular DDU 278
+- [[ddu-279]] — Circular DDU 279
+- [[ddu-280]] — Circular DDU 280
+- [[ddu-282]] — Circular DDU 282
+- [[ddu-283]] — Circular DDU 283
+- [[ddu-284]] — Circular DDU 284
+- [[ddu-286]] — Circular DDU 286
+- [[ddu-287]] — Circular DDU 287
+- [[ddu-288]] — Circular DDU 288
+- [[ddu-291]] — Circular DDU 291
+- [[ddu-292]] — Circular DDU 292
+- [[ddu-296]] — Circular DDU 296
+- [[ddu-297]] — Circular DDU 297
+- [[ddu-299]] — Circular DDU 299
+- [[ddu-300]] — Circular DDU 300
+- [[ddu-301]] — Circular DDU 301
+- [[ddu-304]] — Circular DDU 304
+- [[ddu-305]] — Circular DDU 305
+- [[ddu-310]] — Circular DDU 310
 - [[ddu-311]] — Circular DDU 311
+- [[ddu-312]] — Circular DDU 312
+- [[ddu-313]] — Circular DDU 313
+- [[ddu-315]] — Circular DDU 315
+- [[ddu-317]] — Circular DDU 317
+- [[ddu-318]] — Circular DDU 318
+- [[ddu-319]] — Circular DDU 319
+- [[ddu-320]] — Circular DDU 320
+- [[ddu-322]] — Circular DDU 322
+- [[ddu-323]] — Circular DDU 323
+- [[ddu-324]] — Circular DDU 324
 - [[ddu-325]] — Circular DDU 325
+- [[ddu-326]] — Circular DDU 326
+- [[ddu-327]] — Circular DDU 327
+- [[ddu-328]] — Circular DDU 328
+- [[ddu-329]] — Circular DDU 329
+- [[ddu-331]] — Circular DDU 331
+- [[ddu-332]] — Circular DDU 332
+- [[ddu-333]] — Circular DDU 333
+- [[ddu-334]] — Circular DDU 334
+- [[ddu-335]] — Circular DDU 335
+- [[ddu-336]] — Circular DDU 336
+- [[ddu-337]] — Circular DDU 337
+- [[ddu-338]] — Circular DDU 338
+- [[ddu-340]] — Circular DDU 340
+- [[ddu-342]] — Circular DDU 342
+- [[ddu-343]] — Circular DDU 343
+- [[ddu-344]] — Circular DDU 344
+- [[ddu-345]] — Circular DDU 345
+- [[ddu-346]] — Circular DDU 346
+- [[ddu-348]] — Circular DDU 348
+- [[ddu-350]] — Circular DDU 350
+- [[ddu-352]] — Circular DDU 352
 - [[ddu-354]] — Circular DDU 354
+- [[ddu-355]] — Circular DDU 355
+- [[ddu-356]] — Circular DDU 356
+- [[ddu-361]] — Circular DDU 361
+- [[ddu-363]] — Circular DDU 363
+- [[ddu-364]] — Circular DDU 364
+- [[ddu-365]] — Circular DDU 365
+- [[ddu-366]] — Circular DDU 366
+- [[ddu-367]] — Circular DDU 367
+- [[ddu-368]] — Circular DDU 368
+- [[ddu-369]] — Circular DDU 369
+- [[ddu-372]] — Circular DDU 372
+- [[ddu-373]] — Circular DDU 373
+- [[ddu-374]] — Circular DDU 374
+- [[ddu-375]] — Circular DDU 375
+- [[ddu-376]] — Circular DDU 376
+- [[ddu-377]] — Circular DDU 377
+- [[ddu-378]] — Circular DDU 378
+- [[ddu-380]] — Circular DDU 380
+- [[ddu-381]] — Circular DDU 381
+- [[ddu-382]] — Circular DDU 382
+- [[ddu-383]] — Circular DDU 383
+- [[ddu-384]] — Circular DDU 384
+- [[ddu-385]] — Circular DDU 385
+- [[ddu-386]] — Circular DDU 386
+- [[ddu-388]] — Circular DDU 388
+- [[ddu-389]] — Circular DDU 389
+- [[ddu-391]] — Circular DDU 391
+- [[ddu-395]] — Circular DDU 395
+- [[ddu-396]] — Circular DDU 396
+- [[ddu-398]] — Circular DDU 398
+- [[ddu-400]] — Circular DDU 400
+- [[ddu-401]] — Circular DDU 401
+- [[ddu-402]] — Circular DDU 402
+- [[ddu-404]] — Circular DDU 404
+- [[ddu-405]] — Circular DDU 405
+- [[ddu-406]] — Circular DDU 406
+- [[ddu-407]] — Circular DDU 407
+- [[ddu-411]] — Circular DDU 411
+- [[ddu-413]] — Circular DDU 413
+- [[ddu-414]] — Circular DDU 414
+- [[ddu-417]] — Circular DDU 417
+- [[ddu-419]] — Circular DDU 419
+- [[ddu-420]] — Circular DDU 420
+- [[ddu-421]] — Circular DDU 421
+- [[ddu-423]] — Circular DDU 423
+- [[ddu-424]] — Circular DDU 424
+- [[ddu-425]] — Circular DDU 425
+- [[ddu-427]] — Circular DDU 427
+- [[ddu-430]] — Circular DDU 430
+- [[ddu-431]] — Circular DDU 431
+- [[ddu-432]] — Circular DDU 432
+- [[ddu-433]] — Circular DDU 433
+- [[ddu-434]] — Circular DDU 434
+- [[ddu-435]] — Circular DDU 435
+- [[ddu-437]] — Circular DDU 437
+- [[ddu-438]] — Circular DDU 438
+- [[ddu-441]] — Circular DDU 441
+- [[ddu-442]] — Circular DDU 442
+- [[ddu-443]] — Circular DDU 443
+- [[ddu-444]] — Circular DDU 444
+- [[ddu-447]] — Circular DDU 447
+- [[ddu-448]] — Circular DDU 448
+- [[ddu-449]] — Circular DDU 449
+- [[ddu-450]] — Circular DDU 450
+- [[ddu-452]] — Circular DDU 452
+- [[ddu-453]] — Circular DDU 453
+- [[ddu-455]] — Circular DDU 455
 - [[ddu-456]] — Circular DDU 456
+- [[ddu-457]] — Circular DDU 457
+- [[ddu-459]] — Circular DDU 459
+- [[ddu-460]] — Circular DDU 460
+- [[ddu-461]] — Circular DDU 461
+- [[ddu-462]] — Circular DDU 462
+- [[ddu-463]] — Circular DDU 463
+- [[ddu-464]] — Circular DDU 464
+- [[ddu-465]] — Circular DDU 465
+- [[ddu-466]] — Circular DDU 466
+- [[ddu-468]] — Circular DDU 468
+- [[ddu-470]] — Circular DDU 470
+- [[ddu-471]] — Circular DDU 471
+- [[ddu-474]] — Circular DDU 474
+- [[ddu-475]] — Circular DDU 475
+- [[ddu-477]] — Circular DDU 477
+- [[ddu-479]] — Circular DDU 479
+- [[ddu-481]] — Circular DDU 481
+- [[ddu-482]] — Circular DDU 482
+- [[ddu-484]] — Circular DDU 484
+- [[ddu-485]] — Circular DDU 485
+- [[ddu-488]] — Circular DDU 488
+- [[ddu-489]] — Circular DDU 489
+- [[ddu-491]] — Circular DDU 491
+- [[ddu-492]] — Circular DDU 492
+- [[ddu-493]] — Circular DDU 493
+- [[ddu-495]] — Circular DDU 495
+- [[ddu-496]] — Circular DDU 496
 - [[ddu-497]] — Circular DDU 497
+- [[ddu-498]] — Circular DDU 498
+- [[ddu-499]] — Circular DDU 499
+- [[ddu-500]] — Circular DDU 500
+- [[ddu-501]] — Circular DDU 501
+- [[ddu-502]] — Circular DDU 502
+- [[ddu-503]] — Circular DDU 503
+- [[ddu-504]] — Circular DDU 504
+- [[ddu-505]] — Circular DDU 505
+- [[ddu-506]] — Circular DDU 506
+- [[ddu-507]] — Circular DDU 507
+- [[ddu-508]] — Circular DDU 508
+- [[ddu-510]] — Circular DDU 510
+- [[ddu-511]] — Circular DDU 511
+- [[ddu-512]] — Circular DDU 512
+- [[ddu-513]] — Circular DDU 513
+- [[ddu-514]] — Circular DDU 514
+- [[ddu-517]] — Circular DDU 517
 - [[ddu-518]] — Circular DDU 518
+- [[ddu-520]] — Circular DDU 520
+- [[ddu-521]] — Circular DDU 521
+- [[ddu-522]] — Circular DDU 522
+- [[ddu-523]] — Circular DDU 523
+- [[ddu-524]] — Circular DDU 524
+- [[ddu-525]] — Circular DDU 525
 - [[ddu-526]] — Circular DDU 526
 - [[ddu-527]] — Circular DDU 527
 - [[ddu-528]] — Circular DDU 528
+- [[ddu-529]] — Circular DDU 529
 - [[ddu-531]] — Circular DDU 531
 - [[ddu-532]] — Circular DDU 532
 - [[ddu-533]] — Circular DDU 533
+- [[ddu-534]] — Circular DDU 534
+- [[ddu-536]] — Circular DDU 536
 - [[ddu-537]] — Circular DDU 537
+- [[ddu-538]] — Circular DDU 538
+- [[ddu-539]] — Circular DDU 539
+- [[ddu-540]] — Circular DDU 540
+- [[ddu-541]] — Circular DDU 541
+- [[ddu-542]] — Circular DDU 542
+- [[ddu-543]] — Circular DDU 543
+- [[ddu-544]] — Circular DDU 544
+- [[ddu-545]] — Circular DDU 545
+- [[ddu-546]] — Circular DDU 546
+- [[ddu-547]] — Circular DDU 547
+- [[ddu-548]] — Circular DDU 548
+- [[ddu-549]] — Circular DDU 549
+- [[ddu-550]] — Circular DDU 550
+- [[ddu-551]] — Circular DDU 551
+- [[ddu-552]] — Circular DDU 552
 - [[ddu-553]] — Sobre condominios de densificación predial de hasta 4 viviendas (art. 6.2.9 OGUC) en zonas de catástrofe: se ejecutan con declaración jurada de inicio de obras, no permiso de edificación. Modifica DDU 534.
 - [[ddu-esp-01-07]] — Circular DDU-Específica N° 01/2007
+- [[ddu-esp-01-08]] — Circular DDU-Específica N° 01/2008
+- [[ddu-esp-01-09]] — Circular DDU-Específica N° 01/2009
+- [[ddu-esp-01-10]] — Circular DDU-Específica N° 01/2010
+- [[ddu-esp-01-11]] — Circular DDU-Específica N° 01/2011
+- [[ddu-esp-01-14]] — Circular DDU-Específica N° 01/2014
+- [[ddu-esp-01-15]] — Circular DDU-Específica N° 01/2015
+- [[ddu-esp-02-07]] — Circular DDU-Específica N° 02/2007
+- [[ddu-esp-02-09]] — Circular DDU-Específica N° 02/2009
+- [[ddu-esp-02-11]] — Circular DDU-Específica N° 02/2011
 - [[ddu-esp-03-08]] — El beneficio de fusión predial del art. 63 LGUC (+30% de coeficiente de constructibilidad) no permite aumentar la densidad máxima fijada por el plan regulador; esta solo se aumenta por las vías que la circular indica.
+- [[ddu-esp-03-09]] — Circular DDU-Específica N° 03/2009
+- [[ddu-esp-03-10]] — Circular DDU-Específica N° 03/2010
+- [[ddu-esp-03-11]] — Circular DDU-Específica N° 03/2011
 - [[ddu-esp-03-14]] — Circular DDU-Específica N° 03/2014
+- [[ddu-esp-03-15]] — Circular DDU-Específica N° 03/2015
+- [[ddu-esp-04-08]] — Circular DDU-Específica N° 04/2008
+- [[ddu-esp-04-09]] — Circular DDU-Específica N° 04/2009
+- [[ddu-esp-04-11]] — Circular DDU-Específica N° 04/2011
+- [[ddu-esp-04-15]] — Circular DDU-Específica N° 04/2015
+- [[ddu-esp-05-07]] — Circular DDU-Específica N° 05/2007
+- [[ddu-esp-05-08]] — Circular DDU-Específica N° 05/2008
+- [[ddu-esp-05-11]] — Circular DDU-Específica N° 05/2011
+- [[ddu-esp-05-15]] — Circular DDU-Específica N° 05/2015
+- [[ddu-esp-06-07]] — Circular DDU-Específica N° 06/2007
+- [[ddu-esp-06-08]] — Circular DDU-Específica N° 06/2008
+- [[ddu-esp-07-07]] — Circular DDU-Específica N° 07/2007
+- [[ddu-esp-07-08]] — Circular DDU-Específica N° 07/2008
+- [[ddu-esp-07-09]] — Circular DDU-Específica N° 07/2009
+- [[ddu-esp-08-08]] — Circular DDU-Específica N° 08/2008
+- [[ddu-esp-08-10]] — Circular DDU-Específica N° 08/2010
+- [[ddu-esp-08-15]] — Circular DDU-Específica N° 08/2015
+- [[ddu-esp-09-08]] — Circular DDU-Específica N° 09/2008
+- [[ddu-esp-09-10]] — Circular DDU-Específica N° 09/2010
+- [[ddu-esp-10-09]] — Circular DDU-Específica N° 10/2009
+- [[ddu-esp-11-07]] — Circular DDU-Específica N° 11/2007
+- [[ddu-esp-11-08]] — Circular DDU-Específica N° 11/2008
+- [[ddu-esp-11-10]] — Circular DDU-Específica N° 11/2010
+- [[ddu-esp-12-08]] — Circular DDU-Específica N° 12/2008
+- [[ddu-esp-12-09]] — Circular DDU-Específica N° 12/2009
+- [[ddu-esp-12-10]] — Circular DDU-Específica N° 12/2010
+- [[ddu-esp-13-08]] — Circular DDU-Específica N° 13/2008
 - [[ddu-esp-13-09]] — Circular DDU-Específica N° 13/2009
+- [[ddu-esp-13-10]] — Circular DDU-Específica N° 13/2010
+- [[ddu-esp-14-07]] — Circular DDU-Específica N° 14/2007
+- [[ddu-esp-14-10]] — Circular DDU-Específica N° 14/2010
+- [[ddu-esp-15-10]] — Circular DDU-Específica N° 15/2010
 - [[ddu-esp-16-08]] — Circular DDU-Específica N° 16/2008
+- [[ddu-esp-17-07]] — Circular DDU-Específica N° 17/2007
+- [[ddu-esp-17-08]] — Circular DDU-Específica N° 17/2008
+- [[ddu-esp-17-09]] — Circular DDU-Específica N° 17/2009
+- [[ddu-esp-17-10]] — Circular DDU-Específica N° 17/2010
+- [[ddu-esp-18-10]] — Circular DDU-Específica N° 18/2010
+- [[ddu-esp-19-07]] — Circular DDU-Específica N° 19/2007
+- [[ddu-esp-19-09]] — Circular DDU-Específica N° 19/2009
+- [[ddu-esp-19-10]] — Circular DDU-Específica N° 19/2010
+- [[ddu-esp-20-07]] — Circular DDU-Específica N° 20/2007
+- [[ddu-esp-20-08]] — Circular DDU-Específica N° 20/2008
+- [[ddu-esp-20-10]] — Circular DDU-Específica N° 20/2010
+- [[ddu-esp-21-07]] — Circular DDU-Específica N° 21/2007
+- [[ddu-esp-21-10]] — Circular DDU-Específica N° 21/2010
+- [[ddu-esp-22-07]] — Circular DDU-Específica N° 22/2007
+- [[ddu-esp-22-09]] — Circular DDU-Específica N° 22/2009
+- [[ddu-esp-22-10]] — Circular DDU-Específica N° 22/2010
+- [[ddu-esp-23-07]] — Circular DDU-Específica N° 23/2007
+- [[ddu-esp-23-08]] — Circular DDU-Específica N° 23/2008
+- [[ddu-esp-23-10]] — Circular DDU-Específica N° 23/2010
+- [[ddu-esp-24-07]] — Circular DDU-Específica N° 24/2007
+- [[ddu-esp-24-10]] — Circular DDU-Específica N° 24/2010
+- [[ddu-esp-25-07]] — Circular DDU-Específica N° 25/2007
+- [[ddu-esp-26-09]] — Circular DDU-Específica N° 26/2009
+- [[ddu-esp-26-10]] — Circular DDU-Específica N° 26/2010
+- [[ddu-esp-27-07]] — Circular DDU-Específica N° 27/2007
+- [[ddu-esp-27-10]] — Circular DDU-Específica N° 27/2010
+- [[ddu-esp-28-07]] — Circular DDU-Específica N° 28/2007
+- [[ddu-esp-28-10]] — Circular DDU-Específica N° 28/2010
+- [[ddu-esp-29-07]] — Circular DDU-Específica N° 29/2007
+- [[ddu-esp-30-09]] — Circular DDU-Específica N° 30/2009
+- [[ddu-esp-30-10]] — Circular DDU-Específica N° 30/2010
+- [[ddu-esp-31-08]] — Circular DDU-Específica N° 31/2008
+- [[ddu-esp-31-09]] — Circular DDU-Específica N° 31/2009
+- [[ddu-esp-31-10]] — Circular DDU-Específica N° 31/2010
+- [[ddu-esp-32-10]] — Circular DDU-Específica N° 32/2010
+- [[ddu-esp-33-07]] — Circular DDU-Específica N° 33/2007
+- [[ddu-esp-33-09]] — Circular DDU-Específica N° 33/2009
+- [[ddu-esp-33-10]] — Circular DDU-Específica N° 33/2010
+- [[ddu-esp-34-09]] — Circular DDU-Específica N° 34/2009
+- [[ddu-esp-35-09]] — Circular DDU-Específica N° 35/2009
+- [[ddu-esp-36-07]] — Circular DDU-Específica N° 36/2007
+- [[ddu-esp-36-09]] — Circular DDU-Específica N° 36/2009
+- [[ddu-esp-37-09]] — Circular DDU-Específica N° 37/2009
+- [[ddu-esp-38-07]] — Circular DDU-Específica N° 38/2007
+- [[ddu-esp-39-09]] — Circular DDU-Específica N° 39/2009
+- [[ddu-esp-40-09]] — Circular DDU-Específica N° 40/2009
+- [[ddu-esp-41-07]] — Circular DDU-Específica N° 41/2007
+- [[ddu-esp-41-09]] — Circular DDU-Específica N° 41/2009
+- [[ddu-esp-42-07]] — Circular DDU-Específica N° 42/2007
+- [[ddu-esp-42-09]] — Circular DDU-Específica N° 42/2009
+- [[ddu-esp-43-07]] — Circular DDU-Específica N° 43/2007
+- [[ddu-esp-43-09]] — Circular DDU-Específica N° 43/2009
+- [[ddu-esp-45-09]] — Circular DDU-Específica N° 45/2009
+- [[ddu-esp-46-07]] — Circular DDU-Específica N° 46/2007
+- [[ddu-esp-47-07]] — Circular DDU-Específica N° 47/2007
+- [[ddu-esp-47-09]] — Circular DDU-Específica N° 47/2009
+- [[ddu-esp-48-09]] — Circular DDU-Específica N° 48/2009
 - [[ddu-esp-49-07]] — Circular DDU-Específica N° 49/2007
+- [[ddu-esp-49-09]] — Circular DDU-Específica N° 49/2009
+- [[ddu-esp-50-07]] — Circular DDU-Específica N° 50/2007
+- [[ddu-esp-50-09]] — Circular DDU-Específica N° 50/2009
+- [[ddu-esp-51-09]] — Circular DDU-Específica N° 51/2009
+- [[ddu-esp-52-09]] — Circular DDU-Específica N° 52/2009
+- [[ddu-esp-53-07]] — Circular DDU-Específica N° 53/2007
+- [[ddu-esp-54-07]] — Circular DDU-Específica N° 54/2007
+- [[ddu-esp-54-09]] — Circular DDU-Específica N° 54/2009
+- [[ddu-esp-55-07]] — Circular DDU-Específica N° 55/2007
+- [[ddu-esp-55-09]] — Circular DDU-Específica N° 55/2009
+- [[ddu-esp-56-09]] — Circular DDU-Específica N° 56/2009
+- [[ddu-esp-57-07]] — Circular DDU-Específica N° 57/2007
+- [[ddu-esp-57-09]] — Circular DDU-Específica N° 57/2009
+- [[ddu-esp-59-07]] — Circular DDU-Específica N° 59/2007
+- [[ddu-esp-59-09]] — Circular DDU-Específica N° 59/2009
+- [[ddu-esp-60-07]] — Circular DDU-Específica N° 60/2007
+- [[ddu-esp-60-09]] — Circular DDU-Específica N° 60/2009
+- [[ddu-esp-61-07]] — Circular DDU-Específica N° 61/2007
+- [[ddu-esp-61-09]] — Circular DDU-Específica N° 61/2009
+- [[ddu-esp-62-09]] — Circular DDU-Específica N° 62/2009
+- [[ddu-esp-63-07]] — Circular DDU-Específica N° 63/2007
+- [[ddu-esp-63-09]] — Circular DDU-Específica N° 63/2009
+- [[ddu-esp-65-07]] — Circular DDU-Específica N° 65/2007
+- [[ddu-esp-66-07]] — Circular DDU-Específica N° 66/2007
+- [[ddu-esp-68-07]] — Circular DDU-Específica N° 68/2007
+- [[ddu-esp-69-07]] — Circular DDU-Específica N° 69/2007
+- [[ddu-esp-70-07]] — Circular DDU-Específica N° 70/2007
 - [[ddu-esp-71-07]] — Circular DDU-Específica N° 71/2007
+- [[ddu-esp-72-07]] — Circular DDU-Específica N° 72/2007
+- [[ddu-esp-73-07]] — Circular DDU-Específica N° 73/2007
+- [[ddu-esp-75-07]] — Circular DDU-Específica N° 75/2007
+- [[ddu-esp-76-07]] — Circular DDU-Específica N° 76/2007
+- [[ddu-esp-77-07]] — Circular DDU-Específica N° 77/2007
+- [[ddu-esp-79-07]] — Circular DDU-Específica N° 79/2007
+- [[ddu-esp-80-07]] — Circular DDU-Específica N° 80/2007
+- [[ddu-esp-83-07]] — Circular DDU-Específica N° 83/2007
+- [[ddu-esp-84-07]] — Circular DDU-Específica N° 84/2007
 - [[ddu-esp-85-07]] — Para aplicar rasantes en terrenos intervenidos, el suelo natural se determina con la topografía anterior o, si no existe, con la topografía circundante en un plano de profesional competente (art. 5.1.13 OGUC).
+- [[ddu-esp-86-07]] — Circular DDU-Específica N° 86/2007
+- [[ddu-esp-88-07]] — Circular DDU-Específica N° 88/2007
+- [[ddu-esp-89-07]] — Circular DDU-Específica N° 89/2007
+- [[ddu-esp-91-07]] — Circular DDU-Específica N° 91/2007
 - [[ddu-esp-95-07]] — Circular DDU-Específica N° 95/2007
+- [[ddu-esp-96-07]] — Circular DDU-Específica N° 96/2007
+- [[ddu-esp-98-07]] — Circular DDU-Específica N° 98/2007
 - [[lguc-116]] — Exige permiso de la DOM, a solicitud del propietario, para construir, ampliar, alterar, reparar o demoler edificios y urbanizar (urbano o rural); fija excepciones y condiciones de otorgamiento y rechazo.
 
 ### Interpretado por
-- [[ddu-180]] — Artículo 4° de la LGUC
-- [[ddu-esp-28-08]] — Procedencia de requerir pronunciamiento en etapa de observaciones conforme al artículo 1.4.9. de OGUC, y facultades SEREMI MINVU conferidas en los artículos 4°, 12 y 118 de la LGUC
+- [[ddu-160]] — Circular DDU 160
+- [[ddu-180]] — Circular DDU 180
+- [[ddu-223]] — Circular DDU 223
+- [[ddu-234]] — Circular DDU 234
+- [[ddu-236]] — Circular DDU 236
+- [[ddu-241]] — Circular DDU 241
+- [[ddu-254]] — Circular DDU 254
+- [[ddu-306]] — Circular DDU 306
+- [[ddu-351]] — Circular DDU 351
+- [[ddu-357]] — Circular DDU 357
+- [[ddu-358]] — Circular DDU 358
+- [[ddu-359]] — Circular DDU 359
+- [[ddu-370]] — Circular DDU 370
+- [[ddu-390]] — Circular DDU 390
+- [[ddu-429]] — Circular DDU 429
+- [[ddu-440]] — Circular DDU 440
+- [[ddu-446]] — Circular DDU 446
+- [[ddu-451]] — Circular DDU 451
+- [[ddu-458]] — Circular DDU 458
+- [[ddu-516]] — Circular DDU 516
+- [[ddu-530]] — Circular DDU 530
+- [[ddu-esp-28-08]] — Circular DDU-Específica N° 28/2008
 
 ### Mencionado en
 - [[lguc-titulo-1-cap-1]] — Normas de competencia de la LGUC, en los artículos 1 a 7 (incluido el 2 bis).

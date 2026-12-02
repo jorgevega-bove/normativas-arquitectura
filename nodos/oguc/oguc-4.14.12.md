@@ -27,6 +27,9 @@ Los establecimientos que ocupen más de 50 personas tendrán una sala destinada 
 <!-- generado:inicio -->
 ## Referenciado por
 
+### Citado por
+- [[ddu-351]] — Circular DDU 351
+
 ### Mencionado en
 - [[oguc-titulo-4-cap-14]] — Establecimientos industriales o de bodegaje (arts. 4.14.1 a 4.14.16).
 - [[tema-accesibilidad-universal]] — Entrada para accesibilidad universal: art. 4.1.7 OGUC (ruta accesible, rampas, puertas, ascensores, baño accesible), espacio público (2.2.8), Ley 20.422 y plazos para edificios existentes. GENERADO.

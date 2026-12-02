@@ -26,6 +26,10 @@ En las comunas que carezcan de Plan Regulador Comunal harán los efectos de tal 
 ## Referenciado por
 
 ### Citado por
+- [[ddu-296]] — Circular DDU 296
+- [[ddu-315]] — Circular DDU 315
+- [[ddu-473]] — Circular DDU 473
+- [[ddu-492]] — Circular DDU 492
 - [[oguc-6.1.12]] — Define como proyectos Serviu del art. 50 LGUC los dirigidos a la marginalidad habitacional, y su procedimiento para modificar planes reguladores: solicitud a la Seremi, consulta al municipio (30 días), decreto supremo del Minvu y Diario Oficial.
 
 ### Mencionado en

@@ -58,6 +58,7 @@ Si en el transcurso de la obra cambiare el propietario o alguno de los profesion
 ## Referenciado por
 
 ### Citado por
+- [[ddu-542]] — Circular DDU 542
 - [[oguc-1.6.7]] — Las obras deben ejecutarse conforme a la declaración jurada en 3 años desde su archivo, o se debe presentar una nueva. El constructor mantiene Libro de Obras y control de calidad, que se entregan con la declaración de término.
 - [[oguc-5.1.8]] — Anteproyectos y proyectos se firman según el art. 1.2.2; cada profesional responde por lo que suscribe. El constructor debe mantener el Libro de Obras y el control de calidad y presentarlos en la recepción.
 

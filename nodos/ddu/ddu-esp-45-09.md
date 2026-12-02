@@ -88,3 +88,10 @@ Subrogante
 
 - (No oficial) Erratas del original conservadas: "el destino de esté permitido" y "éste local" (num. 3), "CLASIFICACION ... SEGUN ... CONDICION ACUSTICA" sin tildes.
 - Número de DDU-Específica "45" manuscrito y número de circular "0698" y fecha timbrados en el original.
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Mencionado en
+- [[tema-habitabilidad]] — Entrada para habitabilidad (Cap. 4.1 OGUC): locales habitables, altura mínima 2,30 m, ventanas, ductos, acústica, distancias entre edificios de un proyecto, mansarda y exigencias por destino. GENERADO.
+<!-- generado:fin -->

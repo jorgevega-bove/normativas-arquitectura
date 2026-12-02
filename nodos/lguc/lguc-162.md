@@ -53,11 +53,14 @@ Sin perjuicio de lo señalado en los incisos anteriores, en las viviendas econó
 ## Referenciado por
 
 ### Citado por
+- [[ddu-287]] — Circular DDU 287
 - [[ddu-527]] — Circular DDU 527
 - [[lguc-59-bis]] — Mientras no se expropie la parte afecta a utilidad pública, no puede aumentarse el volumen existente; se permite reconstruir tras fuerza mayor y una vivienda de hasta dos pisos en lotes sin construcciones; excepciones por el art. 121.
 
 ### Interpretado por
-- [[ddu-170]] — Aplicación inciso noveno del artículo 162° de la LGUC
+- [[ddu-170]] — Circular DDU 170
+- [[ddu-466]] — Circular DDU 466
+- [[ddu-esp-84-07]] — Circular DDU-Específica N° 84/2007
 
 ### Es fundamento de
 - [[tramite-vivienda-economica-dfl2]] — Qué es una vivienda económica o 'DFL 2' (hasta 140 m² edificados por vivienda), cómo se acoge el proyecto al pedir el permiso, qué normas especiales tiene en la OGUC (art. 6.1.5 superficies comunes, 6.1.8 conjuntos hasta 4 pisos, 6.2.5 loteo DFL 2) y qué beneficios tributarios da (contribuciones, rentas de arriendo, herencias), solo para personas naturales y hasta dos viviendas, desde la recepción definitiva. GENERADO, no es texto oficial.

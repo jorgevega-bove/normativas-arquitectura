@@ -33,6 +33,9 @@ Los anchos fijados para los patios, pasillos y otros espacios libres se medirán
 <!-- generado:inicio -->
 ## Referenciado por
 
+### Interpretado por
+- [[ddu-333]] — Circular DDU 333
+
 ### Mencionado en
 - [[oguc-titulo-4-cap-7]] — Teatros y otros locales de reuniones (arts. 4.7.1 a 4.7.25).
 <!-- generado:fin -->

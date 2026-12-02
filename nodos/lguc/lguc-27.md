@@ -36,6 +36,11 @@ La Ordenanza General podrá establecer mecanismos de reporte y seguimiento peri�
 ## Referenciado por
 
 ### Citado por
+- [[ddu-455]] — Circular DDU 455
+- [[ddu-469]] — Circular DDU 469
+- [[ddu-473]] — Circular DDU 473
+- [[ddu-492]] — Circular DDU 492
+- [[ddu-544]] — Circular DDU 544
 - [[def-oguc-areas-de-desarrollo-prioritario-para-viviendas-de-interes-publico]] — Norma de resguardo con que los planes reguladores intercomunales o metropolitanos identifican áreas urbanas para integración social en torno a infraestructura pública y promover vivienda de interés público (art. 27 LGUC).
 - [[lguc-184-bis]] — Las viviendas de interés público originadas en incentivos o condiciones se singularizan en permisos y recepciones; las pagadas solo con apoyo estatal solo se revenden a beneficiarios, y antes de la prohibición exigen autorización del Serviu.
 - [[oguc-1.1.2]] — Glosario de unos 200 términos técnicos de la Ordenanza (antejardín, rasante, altura, coeficientes, superficie edificada, obras, zonas, estudios), con "urbanizar" y "urbanización voluntaria". Prevalecen sobre las definiciones de los IPT.
@@ -49,7 +54,11 @@ La Ordenanza General podrá establecer mecanismos de reporte y seguimiento peri�
 - [[oguc-7.5.2]] — Proyecto de interés público es el que considera viviendas de interés público o bienes públicos urbanos relevantes, según el art. 27 de la LGUC.
 
 ### Interpretado por
-- [[ddu-499]] — Posibilidad de que "viviendas de interés público" sean destinadas a beneficiarios del subsidio de arriendo. Aplicación de los artículos 27 y 184 bis de la LGUC.
+- [[ddu-466]] — Circular DDU 466
+- [[ddu-480]] — Circular DDU 480
+- [[ddu-499]] — Circular DDU 499
+- [[ddu-530]] — Circular DDU 530
+- [[ddu-540]] — Circular DDU 540
 
 ### Mencionado en
 - [[lguc-titulo-2-cap-1]] — Definiciones de planificación urbana en la LGUC: artículos 27, 27 bis y 27 ter.

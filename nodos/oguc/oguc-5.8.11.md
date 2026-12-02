@@ -31,8 +31,12 @@ Todo reclamo de cualquier persona deberá interponerse con el procedimiento esta
 <!-- generado:inicio -->
 ## Referenciado por
 
+### Citado por
+- [[ddu-esp-01-11]] — Circular DDU-Específica N° 01/2011
+
 ### Interpretado por
-- [[ddu-181]] — Socalzados, entibaciones o tensores, aplicación artículos 5.1.3., 5.8.3. y 5.8.11. de OGUC
+- [[ddu-181]] — Circular DDU 181
+- [[ddu-220]] — Circular DDU 220
 
 ### Mencionado en
 - [[oguc-titulo-5-cap-8]] — Capítulo sobre faenas constructivas: cierros provisionales, andamios, excavaciones para subterráneos y demoliciones (arts. 5.8.1 a 5.8.12).

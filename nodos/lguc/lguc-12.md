@@ -25,6 +25,9 @@ relaciones:
 ## Referenciado por
 
 ### Citado por
+- [[ddu-284]] — Circular DDU 284
+- [[ddu-466]] — Circular DDU 466
+- [[ddu-521]] — Circular DDU 521
 - [[lguc-118]] — La DOM tiene 25 días hábiles para pronunciarse sobre permisos de construcción (15 con revisor independiente; 50 o 30 si carga de ocupación sobre 1.000; 15 obras menores); vencido, rige silencio negativo.
 - [[lguc-118-bis]] — Regula el reclamo ante la SEREMI contra resoluciones de la DOM: plazo de 30 días, contenido del escrito, admisibilidad y plazo de 40 días hábiles para resolver; permite también reposición ante la DOM.
 - [[lguc-118-ter]] — Las resoluciones de la SEREMI sobre reclamos se impugnan ante la Corte de Apelaciones dentro de 15 días hábiles; contra la sentencia proceden casación en la forma y el fondo en 10 días.
@@ -32,7 +35,10 @@ relaciones:
 - [[oguc-1.4.12]] — Si en una reclamación la SEREMI estima ilegal o arbitrario el acto u omisión del DOM, debe solicitar sumario a la Contraloría General de la República.
 
 ### Interpretado por
-- [[ddu-esp-28-08]] — Procedencia de requerir pronunciamiento en etapa de observaciones conforme al artículo 1.4.9. de OGUC, y facultades SEREMI MINVU conferidas en los artículos 4°, 12 y 118 de la LGUC
+- [[ddu-511]] — Circular DDU 511
+- [[ddu-513]] — Circular DDU 513
+- [[ddu-525]] — Circular DDU 525
+- [[ddu-esp-28-08]] — Circular DDU-Específica N° 28/2008
 
 ### Es fundamento de
 - [[form-18]] — Modelo para que el propietario, vencido el plazo de la DOM sin respuesta, declare su voluntad de tener la solicitud por rechazada y así poder reclamar ante la SEREMI. GENERADO, no es texto oficial.

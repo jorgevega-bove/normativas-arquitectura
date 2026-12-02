@@ -33,12 +33,14 @@ b) Que se emplacen en predios que enfrenten vías expresas o troncales en al men
 ## Referenciado por
 
 ### Citado por
+- [[ddu-291]] — Circular DDU 291
+- [[ddu-esp-01-08]] — Circular DDU-Específica N° 01/2008
 - [[oguc-2.6.10]] — En conjuntos armónicos, subir el coeficiente de constructibilidad no permite exceder las alturas incrementadas (art. 2.6.9), ni el aumento de altura excede el coeficiente; ambos siguen sujetos a rasantes y distanciamientos.
 - [[oguc-2.6.16]] — En conjuntos armónicos en varios predios no rigen rasantes ni distanciamientos entre predios del proyecto y se puede redistribuir la capacidad de edificación; modificar exige aceptación de los demás propietarios.
 - [[oguc-2.6.19]] — Los planes reguladores comunales pueden reducir hasta en 25% los incrementos de altura y constructibilidad del conjunto armónico (arts. 2.6.5, 2.6.7 y 2.6.9) si se ubican en zona de conservación histórica.
 
 ### Interpretado por
-- [[ddu-esp-05-08]] — Aplicación del artículo 2.6.9. de la OGUC, respecto de las alturas de edificación
+- [[ddu-esp-05-08]] — Circular DDU-Específica N° 05/2008
 
 ### Mencionado en
 - [[oguc-titulo-2-cap-6]] — Agrupamiento de los edificios y su relación con el suelo: sistemas de agrupamiento, rasantes, distanciamientos, alturas, coeficientes, subdivisión, conjuntos armónicos y densidad (arts. 2.6.1 a 2.6.19).

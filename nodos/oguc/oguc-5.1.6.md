@@ -157,7 +157,27 @@ b. Proyectos en área rural que correspondan al uso de suelo actividades product
 ## Referenciado por
 
 ### Citado por
+- [[ddu-147]] — Circular DDU 147
+- [[ddu-165]] — Circular DDU 165
+- [[ddu-181]] — Circular DDU 181
+- [[ddu-184]] — Circular DDU 184
+- [[ddu-338]] — Circular DDU 338
+- [[ddu-351]] — Circular DDU 351
+- [[ddu-395]] — Circular DDU 395
+- [[ddu-431]] — Circular DDU 431
+- [[ddu-447]] — Circular DDU 447
+- [[ddu-449]] — Circular DDU 449
+- [[ddu-469]] — Circular DDU 469
+- [[ddu-474]] — Circular DDU 474
+- [[ddu-502]] — Circular DDU 502
+- [[ddu-504]] — Circular DDU 504
+- [[ddu-505]] — Circular DDU 505
+- [[ddu-506]] — Circular DDU 506
+- [[ddu-534]] — Circular DDU 534
 - [[ddu-553]] — Sobre condominios de densificación predial de hasta 4 viviendas (art. 6.2.9 OGUC) en zonas de catástrofe: se ejecutan con declaración jurada de inicio de obras, no permiso de edificación. Modifica DDU 534.
+- [[ddu-esp-13-08]] — Circular DDU-Específica N° 13/2008
+- [[ddu-esp-31-08]] — Circular DDU-Específica N° 31/2008
+- [[ddu-esp-56-09]] — Circular DDU-Específica N° 56/2009
 - [[oguc-1.6.3]] — Casos en que basta una declaración jurada de inicio de obras previo pago de derechos: obras menores listadas en 5.1.4, 5.1.6 y 7.2.3, edificaciones complementarias al área verde y piscinas privadas a 1,5 m o menos del deslinde.
 - [[oguc-1.6.5]] — Antecedentes que acompañan la declaración jurada de inicio según el caso; para piscinas a 1,5 m del deslinde: dominio, planos con medianería, especificaciones y presupuesto. Más cálculo de derechos, IMIV y, en ciertos casos, informe SEREMI y SAG.
 - [[oguc-2.1.19]] — Predios rústicos: subdivisión libre en lotes de 0,5 ha o más (DL 3.516, con certificado SAG); lotes menores y construcciones del art. 55 LGUC requieren informe Seremi Minvu y autorización Agricultura; vivienda hasta 1.000 UF (presupuesto +30%).
@@ -166,6 +186,13 @@ b. Proyectos en área rural que correspondan al uso de suelo actividades product
 - [[oguc-5.9.5]] — Instalación, mantención mensual y certificación (cada 1 o 2 años según destino) de ascensores, montacargas y escaleras mecánicas: normas NCh, registro Ley 20.296, plano general con número único, documentos de recepción y carpeta de ascensores.
 - [[oguc-6.2.8]] — Conjuntos de viviendas económicas en área rural (art. 55 LGUC) requieren infraestructura y servicios mínimos informados por la SEREMI, y se tramitan como loteo con construcción simultánea.
 - [[oguc-6.2.9]] — Condominios de densificación predial (ley 21.442): hasta 3 viviendas nuevas más la existente, o 4 en predio vacío (hasta 12 con programa Minvu), en predios de 100 m2 o más, con normas propias de altura, adosamiento, distanciamientos y patio.
+
+### Interpretado por
+- [[ddu-149]] — Circular DDU 149
+- [[ddu-301]] — Circular DDU 301
+- [[ddu-331]] — Circular DDU 331
+- [[ddu-457]] — Circular DDU 457
+- [[ddu-542]] — Circular DDU 542
 
 ### Es fundamento de
 - [[actor-arquitecto-proyectista]] — Arquitecto autor del proyecto: firma la solicitud y los planos, responde por superficies y niveles declarados, y en una sola vivienda puede informar bajo declaración jurada o actuar como revisor. GENERADO, no es texto oficial.

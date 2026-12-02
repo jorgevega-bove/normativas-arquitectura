@@ -36,6 +36,9 @@ La infracción de los deberes señalados en el inciso anterior será considerada
 ## Referenciado por
 
 ### Citado por
+- [[ddu-493]] — Circular DDU 493
+- [[ddu-517]] — Circular DDU 517
+- [[ddu-550]] — Circular DDU 550
 - [[lguc-27-ter]] — El proceso de un IPT parte con acto de inicio y tiene tres etapas (preparación, diseño, aprobación). Termina automáticamente a los 3 años sin acuerdo para consulta pública; prórroga única de hasta la mitad, pedida 30 días antes.
 - [[lguc-28-octies]] — Exige imagen objetivo con consulta pública (observaciones 30 días, 2 audiencias; concejo responde en 30 días, silencio vale) antes del anteproyecto de planes intercomunales, comunales y modificaciones integrales, de límite urbano o del 50%.
 - [[lguc-28-sexies]] — Los instrumentos de planificación deben actualizarse: el organismo encargado elabora un informe bienal de monitoreo con indicadores, concluye si se requiere actualizar y lo publica en el último trimestre del año.
@@ -49,7 +52,11 @@ La infracción de los deberes señalados en el inciso anterior será considerada
 - [[oguc-7.1.6]] — El decreto supremo que aprueba planes o modificaciones por catástrofe se publica en el Diario Oficial con la ordenanza y los documentos se archivan en varios organismos; si cambia el límite urbano se informa al SII en 5 días.
 
 ### Interpretado por
+- [[ddu-405]] — Circular DDU 405
+- [[ddu-481]] — Circular DDU 481
+- [[ddu-507]] — Circular DDU 507
 - [[ddu-526]] — Circular DDU 526
+- [[ddu-530]] — Circular DDU 530
 
 ### Ilustrado por
 - [[ddu-526-fig-1]] — Circular DDU 526, Estructura general de un IPT

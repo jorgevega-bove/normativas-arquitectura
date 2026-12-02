@@ -26,6 +26,9 @@ La clausura sólo podrá ser alzada para dar lugar al cumplimiento de las observ
 <!-- generado:inicio -->
 ## Referenciado por
 
+### Citado por
+- [[ddu-536]] — Circular DDU 536
+
 ### Mencionado en
 - [[lguc-titulo-3-cap-2-parrafo-6]] — Paralización de obras: artículos 146 y 147.
 <!-- generado:fin -->

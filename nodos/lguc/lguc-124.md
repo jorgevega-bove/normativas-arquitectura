@@ -25,12 +25,18 @@ Si, vencido el plazo correspondiente, el beneficiario no retirare las referidas 
 ## Referenciado por
 
 ### Citado por
+- [[ddu-171]] — Circular DDU 171
+- [[ddu-447]] — Circular DDU 447
+- [[ddu-455]] — Circular DDU 455
+- [[ddu-479]] — Circular DDU 479
+- [[ddu-521]] — Circular DDU 521
+- [[ddu-525]] — Circular DDU 525
 - [[lguc-116-bis-f]] — Torres de antenas de más de 12 m exigen permiso de instalación de la DOM, con requisitos de diseño, notificación a vecinos y distanciamientos; municipios fijan zonas preferentes en espacio público.
 - [[lguc-122]] — En los antejardines fijados por planes reguladores solo se permiten las construcciones que la OGUC o el plan admitan expresamente; pueden autorizarse construcciones provisorias (art. 124).
 
 ### Interpretado por
-- [[ddu-342]] — Aplicación de los artículos 124° de la LGUC y 5.1.2. de la OGUC.
-- [[ddu-506]] — Artículo 124º de la Ley General de Urbanismo y Construcciones
+- [[ddu-342]] — Circular DDU 342
+- [[ddu-506]] — Circular DDU 506
 
 ### Mencionado en
 - [[lguc-titulo-3-cap-2-parrafo-2]] — Autorizaciones especiales para edificación: artículos 121 a 125.

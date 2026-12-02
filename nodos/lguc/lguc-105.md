@@ -47,6 +47,12 @@ j) Características y condiciones tendientes a prevenir los delitos y garantizar
 ## Referenciado por
 
 ### Citado por
+- [[ddu-386]] — Circular DDU 386
+- [[ddu-447]] — Circular DDU 447
+- [[ddu-480]] — Circular DDU 480
+- [[ddu-513]] — Circular DDU 513
+- [[ddu-esp-40-09]] — Circular DDU-Específica N° 40/2009
+- [[ddu-esp-72-07]] — Circular DDU-Específica N° 72/2007
 - [[ley-21442-articulo-segundo]] — Modifica la LGUC: añade al plan de emergencia y a la seguridad en los arts. 18, 105, 142 y 144, reemplazando "plan de evacuación" por "plan de emergencia" y "señalética" por "señalización".
 
 ### Mencionado en

@@ -48,7 +48,13 @@ La Ordenanza General contemplará normas relativas a los "conjuntos armónicos d
 ## Referenciado por
 
 ### Citado por
+- [[ddu-279]] — Circular DDU 279
+- [[ddu-437]] — Circular DDU 437
+- [[ddu-466]] — Circular DDU 466
+- [[ddu-492]] — Circular DDU 492
 - [[ddu-526]] — Circular DDU 526
+- [[ddu-550]] — Circular DDU 550
+- [[ddu-esp-54-07]] — Circular DDU-Específica N° 54/2007
 - [[ley-20958-1]] — Modifica la LGUC: planos de detalle (art. 28 ter) y Título V (arts. 168-186) con mitigaciones viales (informe IMIV, plazo de 60 días), aportes al espacio público en dinero u obras, planes de inversión y aportes reembolsables.
 - [[lguc-27-ter]] — El proceso de un IPT parte con acto de inicio y tiene tres etapas (preparación, diseño, aprobación). Termina automáticamente a los 3 años sin acuerdo para consulta pública; prórroga única de hasta la mitad, pedida 30 días antes.
 - [[lguc-28-ter]] — Los planos de detalle también fijan diseño de espacios públicos, límites de zonas, agrupamiento y arquitectura en sectores con monumentos, conservación histórica o estilo exigido. Exigen audiencias y exposición de 30 días.
@@ -64,7 +70,14 @@ La Ordenanza General contemplará normas relativas a los "conjuntos armónicos d
 - [[oguc-anexo-ds-29-2026]] — Transitorio D.S. 29/2026: la exigencia de normas para vivienda de interés público se aplica a planes en trámite sin proceso de aprobación iniciado; otras nuevas exigencias no rigen para procedimientos con acto de inicio previo.
 
 ### Interpretado por
-- [[ddu-118]] — Artículo 43 de la L.G.U.C. y artículo 2.1.11 de su O.G.U.C.
+- [[ddu-118]] — Circular DDU 118
+- [[ddu-129]] — Circular DDU 129
+- [[ddu-405]] — Circular DDU 405
+- [[ddu-438]] — Circular DDU 438
+- [[ddu-481]] — Circular DDU 481
+- [[ddu-493]] — Circular DDU 493
+- [[ddu-530]] — Circular DDU 530
+- [[ddu-538]] — Circular DDU 538
 
 ### Mencionado en
 - [[lguc-titulo-2-cap-2-parrafo-4]] — Planificación urbana comunal: artículos 41 a 51, incluidos 43 bis y 43 ter.

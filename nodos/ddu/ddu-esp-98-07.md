@@ -101,3 +101,13 @@ Saluda atentamente,
 - Números de DDU-Específica "98" y de circular "1075" manuscritos/timbrados en el original.
 - Recuadro agregado en pág. 2: el numeral 3 de la Circular DDU 287 deja sin efecto el párrafo 2° del numeral 3 (tachado en el original), en atención al Dictamen Nº 016/2015 de la CGR. ddu-287 en `cita` solo por esa nota agregada.
 - Se conservan erratas del original: "aclarar, la pertinencia", "las Circular Ord.", "DDU Especifica" (sin tilde), "el DOM", "la cúal", "Ley General su Ordenanza", "sea rechaza".
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Modificado por
+- [[ddu-287]] — Circular DDU 287
+
+### Mencionado en
+- [[tema-plazos-silencio-administrativo]] — Plazos de la DOM (25 días hábiles, art. 118 LGUC), silencio negativo, acta de observaciones, vigencias, reclamo ante la SEREMI y cómputo de días. GENERADO, no es texto oficial.
+<!-- generado:fin -->

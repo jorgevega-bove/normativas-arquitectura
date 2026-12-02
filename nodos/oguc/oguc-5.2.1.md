@@ -25,6 +25,8 @@ relaciones:
 
 ### Citado por
 - [[ddu-126]] — Aclara la Ley 19.749 de microempresas familiares en casas habitación: actividades inofensivas permitidas, quién las califica y requisitos municipales (registro, declaración jurada, informe sanitario).
+- [[ddu-499]] — Circular DDU 499
+- [[ddu-534]] — Circular DDU 534
 - [[oguc-7.3.1]] — Las normas de los arts. 5.2.1 a 5.2.4 sobre construcción se aplican a obras ejecutadas conforme a los arts. 7.2.2 y 7.2.3 y a las del Capítulo 6 del Título 1.
 
 ### Es fundamento de

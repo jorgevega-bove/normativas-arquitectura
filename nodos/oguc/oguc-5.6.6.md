@@ -40,6 +40,9 @@ Los entramados de hormigón armado se fabricarán de acuerdo con las normas ofic
 ### Citado por
 - [[oguc-5.3.2]] — Restricciones por clase: C hasta 4 pisos y 5 m; D, G, H, I hasta 2 pisos y 2,60 m; F un piso y 3,5 m; E y H madera cumplen art. 5.6.8; uniones entre clases con resguardos sísmicos y térmicos.
 
+### Interpretado por
+- [[ddu-esp-41-09]] — Circular DDU-Específica N° 41/2009
+
 ### Mencionado en
 - [[oguc-titulo-5-cap-6]] — Capítulo sobre condiciones mínimas de elementos sin cálculo de estabilidad: albañilería, pilares, cadenas, dinteles, tabiques, entramados de piso y madera (arts. 5.6.1 a 5.6.13).
 <!-- generado:fin -->

@@ -25,6 +25,8 @@ El Director de Obras podrá otorgar facilidades para el pago de derechos por per
 ## Referenciado por
 
 ### Citado por
+- [[ddu-480]] — Circular DDU 480
+- [[ddu-542]] — Circular DDU 542
 - [[lguc-116]] — Exige permiso de la DOM, a solicitud del propietario, para construir, ampliar, alterar, reparar o demoler edificios y urbanizar (urbano o rural); fija excepciones y condiciones de otorgamiento y rechazo.
 - [[oguc-1.6.6]] — Presentada la declaración jurada de inicio, la DOM emite el giro de derechos en 3 días hábiles; pagado, la archiva y emite comprobante, desde lo cual pueden ejecutarse las obras. No hay facilidades de pago.
 - [[oguc-5.1.14]] — Procedimiento para calcular los derechos municipales del art. 130 LGUC: tabla de costos MINVU, descuentos de 10% a 50% por unidades repetidas, facilidades de pago y rebaja de 30% con revisor independiente.

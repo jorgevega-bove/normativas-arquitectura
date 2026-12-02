@@ -30,6 +30,7 @@ relaciones:
 ## Referenciado por
 
 ### Citado por
+- [[ddu-509]] — Circular DDU 509
 - [[oguc-2.6.17]] — Condominios tipo B deben dejar terreno común para vialidad, áreas verdes y equipamiento como un loteo; en tipos A y B se exige ruta accesible de 1,20 x 2,10 m y los pavimentos se reciben como obras complementarias.
 
 ### Mencionado en

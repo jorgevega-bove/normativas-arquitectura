@@ -35,11 +35,15 @@ En los casos que el Plan Regulador Comunal o Seccional no consulte disposiciones
 ## Referenciado por
 
 ### Citado por
+- [[ddu-400]] — Circular DDU 400
+- [[ddu-414]] — Circular DDU 414
+- [[ddu-esp-11-07]] — Circular DDU-Específica N° 11/2007
 - [[oguc-2.6.2]] — Adosamiento al deslinde: hasta 40% del deslinde común, altura máx. 3,5 m, envolvente de 45°, muro de 2 m mín. con F-60; no en antejardín. Se excede con autorización notarial del vecino; estacionamientos cubiertos hasta 2,5 m.
 
 ### Interpretado por
-- [[ddu-313]] — Aplicación artículos 1.1.2. y 2.6.1. de la OGUC. Cuando no se establecen normas para la edificación continua.
-- [[ddu-391]] — Aplicación artículos 1.1.2. y 2.6.1. de la OGUC respecto de características de la edificación continua. Deja sin efecto Circular DDU 360.
+- [[ddu-148]] — Circular DDU 148
+- [[ddu-313]] — Circular DDU 313
+- [[ddu-391]] — Circular DDU 391
 - [[ddu-esp-03-14]] — Circular DDU-Específica N° 03/2014
 
 ### Mencionado en

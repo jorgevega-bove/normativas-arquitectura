@@ -34,10 +34,20 @@ Las postergaciones de permisos a que se refiere el artículo 117 de la Ley Gener
 ## Referenciado por
 
 ### Citado por
+- [[ddu-547]] — Circular DDU 547
 - [[oguc-3.1.4]] — Antecedentes para aprobar anteproyectos de loteo ante la DOM: solicitud con declaración jurada, avalúo, CIP, planos (1:1.000; lotes, vías, cesiones, accesibilidad), cuadro de superficies y autorización municipal de cesiones voluntarias.
 
 ### Interpretado por
-- [[ddu-112]] — Artículo 1.4.11. de O.G.U.C.
+- [[ddu-112]] — Circular DDU 112
+- [[ddu-149]] — Circular DDU 149
+- [[ddu-166]] — Circular DDU 166
+- [[ddu-169]] — Circular DDU 169
+- [[ddu-236]] — Circular DDU 236
+- [[ddu-429]] — Circular DDU 429
+- [[ddu-444]] — Circular DDU 444
+- [[ddu-462]] — Circular DDU 462
+- [[ddu-esp-70-07]] — Circular DDU-Específica N° 70/2007
+- [[ddu-esp-73-07]] — Circular DDU-Específica N° 73/2007
 
 ### Es fundamento de
 - [[doc-resolucion-anteproyecto]] — Resolución de la DOM que aprueba un anteproyecto; su fotocopia se acompaña al permiso para que este se rija por las normas con que se aprobó. GENERADO, no es texto oficial.

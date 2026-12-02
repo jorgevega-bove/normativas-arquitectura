@@ -216,6 +216,9 @@ Con todo, si las aceras existentes fuesen inferiores a 0,90 m de ancho y/o por l
 - [[oguc-4.1.7]] — Edificios de uso público, de servicio a la comunidad y colectivos deben ser accesibles: ruta accesible (mín. 1,10 x 2,10 m), rampas (8% hasta 9 m), puertas de 0,90 m, mesones, baño preferencial, ascensores y baño en salas de más de 50 personas.
 - [[oguc-anexo-ds-30-2023]] — Transitorio del D.S. 30/2023: la exigencia de servicios higiénicos del numeral 10 del art. 2.2.8 rige 24 meses después de su publicación.
 
+### Interpretado por
+- [[ddu-351]] — Circular DDU 351
+
 ### Mencionado en
 - [[oguc-titulo-2-cap-2]] — Normas de urbanización, estándares de obras fuera del terreno propio, cesiones y aportes al espacio público (incluido su cumplimiento alternativo y pago en dinero) (arts. 2.2.1 a 2.2.10).
 - [[tema-accesibilidad-universal]] — Entrada para accesibilidad universal: art. 4.1.7 OGUC (ruta accesible, rampas, puertas, ascensores, baño accesible), espacio público (2.2.8), Ley 20.422 y plazos para edificios existentes. GENERADO.

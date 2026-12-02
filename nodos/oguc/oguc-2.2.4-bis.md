@@ -72,6 +72,9 @@ Para efectos de solicitar la autorización previa de la municipalidad, el intere
 ## Referenciado por
 
 ### Citado por
+- [[ddu-447]] — Circular DDU 447
+- [[ddu-534]] — Circular DDU 534
+- [[ddu-536]] — Circular DDU 536
 - [[oguc-2.2.1]] — La urbanización solo en área urbana (rural excepcional, art. 55 LGUC) y tiene tres gestiones: obras del propietario en su predio ligadas a la división, obras públicas y urbanización voluntaria. Fija la contribución de pavimentación (Ley 8.946).
 - [[oguc-2.2.4-bis-a]] — Proyectos aprobados en área rural (art. 55 LGUC) sin conexión vial deben unirse a una vía pública con tierra estabilizada y aguas lluvia; en área urbana desvinculada, pavimentar frente al predio hasta el eje (máx. 7 m). Exige mitigaciones IMIV.
 - [[oguc-2.2.9]] — Las vías y áreas verdes de loteos, divisiones afectas, copropiedad con utilidad pública y urbanizaciones voluntarias en predio pasan al Plan Regulador Comunal al recibirse las obras; regula el archivo de planos en la DOM y el Conservador.
@@ -84,8 +87,14 @@ Para efectos de solicitar la autorización previa de la municipalidad, el intere
 - [[oguc-3.4.3]] — Un loteo se entiende recibido al emitir la DOM el certificado de recepción definitiva de la urbanización (igual en casos de 2.2.4 y 2.2.4 Bis); fija contenido, recepciones parciales y urbanización garantizada, y autoriza enajenar.
 
 ### Interpretado por
-- [[ddu-435]] — Pertinencia de exigir condiciones especiales de accesibilidad en las autorizaciones a que alude el artículo 55 de la LGUC y aplicación del artículo 2.2.4. bis de la OGUC.
+- [[ddu-435]] — Circular DDU 435
+- [[ddu-449]] — Circular DDU 449
+- [[ddu-455]] — Circular DDU 455
 - [[ddu-528]] — Circular DDU 528
+- [[ddu-547]] — Circular DDU 547
+
+### Ilustrado por
+- [[ddu-547-fig-1]] — Circular DDU 547, Rótulos literales: Urbanizaciones voluntarias desvinculadas del proceso de división del suelo · En el espacio público por un interesado · Al interior de un predio por parte de su propietario · Predio afecto a declaratoria de utilidad pública · Predio no afecto a declaratoria de utilidad pública
 
 ### Es fundamento de
 - [[doc-autorizacion-municipal-urbanizacion-voluntaria]] — Aprobación previa de la municipalidad que exigen el art. 65 letra d) y el art. 70 LGUC para las urbanizaciones voluntarias desvinculadas de la división del suelo (art. 2.2.4 Bis OGUC) y para urbanizar y ceder más de lo obligatorio en loteos, divisiones afectas y copropiedad afecta (art. 2.2.4 inciso final); se pide con plano de perfil y memoria explicativa y se presenta luego a la DOM (arts. 3.1.4 N° 8 y 3.1.6 N° 3). GENERADO, no es texto oficial.

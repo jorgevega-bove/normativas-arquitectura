@@ -86,3 +86,10 @@ Jefe División de Desarrollo Urbano
 ## Notas
 
 - (No oficial) Número de DDU-Específica "26" manuscrito; circular "0470" y fecha timbrados en el original.
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Mencionado en
+- [[tema-seguridad-incendio]] — Entrada para seguridad contra incendio (Cap. 4.3 OGUC): tipos a–d y resistencia F, muros cortafuego, zona vertical de seguridad, detección, alumbrado, redes, compartimentación y Bomberos. GENERADO.
+<!-- generado:fin -->

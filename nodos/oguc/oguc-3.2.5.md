@@ -59,9 +59,14 @@ Para la determinación del pavimento de las veredas se deberá considerar las di
 ## Referenciado por
 
 ### Citado por
+- [[ddu-351]] — Circular DDU 351
+- [[ddu-509]] — Circular DDU 509
 - [[oguc-2.2.10]] — Grados mínimos de urbanización exigidos para subdividir o urbanizar en área rural (art. 55 LGUC): agua potable, alcantarillado, aguas lluvias, pavimentación y electricidad; casos especiales de viviendas hasta 1.000 UF.
 - [[oguc-2.6.17]] — Condominios tipo B deben dejar terreno común para vialidad, áreas verdes y equipamiento como un loteo; en tipos A y B se exige ruta accesible de 1,20 x 2,10 m y los pavimentos se reciben como obras complementarias.
 - [[oguc-6.3.3]] — Urbanización mínima de conjuntos de viviendas en área rural: agua potable, alcantarillado (red, fosa séptica o planta, con excepciones desde 300 o 1000 m2), aguas lluvia, pavimentación del art. 3.2.5 y electricidad.
+
+### Interpretado por
+- [[ddu-133]] — Circular DDU 133
 
 ### Es fundamento de
 - [[doc-proyectos-urbanizacion]] — Planos y especificaciones de las obras de urbanización firmados por los profesionales competentes: agua potable, alcantarillado, aguas lluvias y grises, electricidad, alumbrado, gas, pavimentación, plantaciones y ornato y defensas del terreno, aprobados por cada servicio; se exigen en loteos y divisiones afectas (art. 3.1.5) y en la urbanización de predios afectos en copropiedad y urbanizaciones voluntarias (art. 3.1.6). GENERADO, no es texto oficial.

@@ -36,7 +36,7 @@ En la solicitud de recepción definitiva parcial se deberán adjuntar los certif
 ## Referenciado por
 
 ### Interpretado por
-- [[ddu-317]] — Complementa Circular Ord. N°205 de fecha 14.04.15, DDU 282, en relación con la aplicación del artículo 5.1.23. de la OGUC.
+- [[ddu-317]] — Circular DDU 317
 
 ### Es fundamento de
 - [[doc-certificado-recepcion-definitiva]] — Certificado que emite la DOM al recibir una obra (total o parcial); habilita su uso, consigna mitigaciones y condiciones garantizadas y viviendas de interés público, y paga 1 cuota de ahorro CORVI. GENERADO, no es texto oficial.

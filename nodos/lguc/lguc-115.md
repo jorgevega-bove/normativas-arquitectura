@@ -22,6 +22,9 @@ relaciones:
 <!-- generado:inicio -->
 ## Referenciado por
 
+### Citado por
+- [[ddu-130]] — Circular DDU 130
+
 ### Mencionado en
 - [[lguc-titulo-3-cap-1-parrafo-3]] — Edificios y viviendas acogidos a la Ley de Propiedad Horizontal: artículos 110 a 115.
 <!-- generado:fin -->

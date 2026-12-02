@@ -42,7 +42,16 @@ Para los efectos de su aprobación, modificación y aplicación, estos documento
 ## Referenciado por
 
 ### Citado por
+- [[ddu-296]] — Circular DDU 296
+- [[ddu-305]] — Circular DDU 305
+- [[ddu-492]] — Circular DDU 492
 - [[oguc-6.1.12]] — Define como proyectos Serviu del art. 50 LGUC los dirigidos a la marginalidad habitacional, y su procedimiento para modificar planes reguladores: solicitud a la Seremi, consulta al municipio (30 días), decreto supremo del Minvu y Diario Oficial.
+
+### Interpretado por
+- [[ddu-405]] — Circular DDU 405
+- [[ddu-481]] — Circular DDU 481
+- [[ddu-530]] — Circular DDU 530
+- [[ddu-538]] — Circular DDU 538
 
 ### Mencionado en
 - [[lguc-titulo-2-cap-2-parrafo-4]] — Planificación urbana comunal: artículos 41 a 51, incluidos 43 bis y 43 ter.

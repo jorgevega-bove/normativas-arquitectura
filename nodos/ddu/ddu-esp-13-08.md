@@ -107,3 +107,11 @@ Jefe División de Desarrollo Urbano
 - (No oficial) Errata del original conservada: "Sra. Ministro" (distribución, 1) y "disposiciones especificas" sin tilde (num. 2).
 - Número de DDU-Específica "13", de circular "0456" y fecha "03 JUN. 2008" manuscritos/timbrados; el año del timbre está empastado (se lee "2008", coherente con el encabezado y el ANT.).
 - El ítem 6 de la distribución aparece repetido al final de la pág. 2 y al inicio de la pág. 3 en el original.
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Mencionado en
+- [[tema-carga-ocupacion]] — Entrada para la carga de ocupación: tabla de m² por persona (art. 4.2.4 OGUC) y umbrales que gatillan exigencias de evacuación, incendio, plazos de la DOM, escalas de equipamiento y Bomberos. GENERADO.
+- [[tema-habitabilidad]] — Entrada para habitabilidad (Cap. 4.1 OGUC): locales habitables, altura mínima 2,30 m, ventanas, ductos, acústica, distancias entre edificios de un proyecto, mansarda y exigencias por destino. GENERADO.
+<!-- generado:fin -->

@@ -85,20 +85,26 @@ Las obras que se deban realizar en conformidad a los dos incisos anteriores del 
 
 ### Citado por
 - [[ddu-168]] — Instruye aplicar los arts. 2.6.11 a 2.6.14 OGUC: la edificación aislada puede sobrepasar rasantes si su sombra y altura no superan las del volumen teórico, con distanciamientos desde 10,50 m. Modificada por DDU 456.
+- [[ddu-365]] — Circular DDU 365
+- [[ddu-513]] — Circular DDU 513
+- [[ddu-esp-01-08]] — Circular DDU-Específica N° 01/2008
 - [[ddu-esp-03-08]] — El beneficio de fusión predial del art. 63 LGUC (+30% de coeficiente de constructibilidad) no permite aumentar la densidad máxima fijada por el plan regulador; esta solo se aumenta por las vías que la circular indica.
 - [[oguc-2.6.5]] — Los Conjuntos Armónicos por dimensión pueden exceder la constructibilidad del plan regulador hasta 50% (terreno o manzana) o 30% (fusión predial); hasta 75% si son viviendas de hasta 90 m2 en los casos del art. 2.1.22.
 - [[oguc-2.6.7]] — Conjuntos Armónicos por localización y ampliación (monumentos o inmuebles de conservación histórica) pueden aumentar la constructibilidad hasta 50%, y hasta 75% si son viviendas de hasta 90 m2 en situaciones del art. 2.1.22.
 - [[oguc-2.6.15]] — Un conjunto armónico puede dividirse en partes (predios de al menos 2.500 m2) o emplazarse en 2 o más predios colindantes con solicitud firmada por todos los dueños, plano de emplazamiento, servidumbres y registro especial de la DOM.
 
 ### Interpretado por
-- [[ddu-453]] — Aplicación del artículo 2.6.4. y 2.6.18. de la Ordenanza General de Urbanismo y Construcciones (OGUC).
-- [[ddu-496]] — Deja sin efecto Circular Ord. Nº 474 de fecha 12.07.2007, DDU-ESPECÍFICA Nº35/2007 e instruye sobre la aplicación del artículo 2.6.4. de la Ordenanza General de Urbanismo y Construcciones (OGUC) en casos que indica.
-- [[ddu-esp-01-15]] — Aplicación numeral 1 letra a) artículo 2.6.4. de la OGUC -condición de dimensión en proyecto que se acoge a conjunto armónico-, cuando el predio se encuentra en dos zonas del Plan Regulador Comunal con distinta…
-- [[ddu-esp-07-09]] — Aplicación artículo 2.6.4. de la OGUC, requisitos para acogerse a la "condición de uso"
-- [[ddu-esp-11-09]] — Aplicación inciso segundo letra a) del artículo 2.6.4. de la OGUC, requisito que debe cumplir la vía que enfrenta un proyecto que se acoge a "conjunto armónico"
-- [[ddu-esp-14-07]] — Aplicación artículo 2.6.4. de la OGUC, concepto de “manzana existente”
-- [[ddu-esp-20-08]] — Improcedencia de acoger loteos con construcción simultánea, a los artículos 2.6.4., 2.6.15. y 2.6.16. de la OGUC
-- [[ddu-esp-89-07]] — Aplicación artículos 2.6.4. y 2.6.15. de la OGUC. Conjunto armónico, división en partes de un predio con proyecto de conjunto armónico
+- [[ddu-291]] — Circular DDU 291
+- [[ddu-453]] — Circular DDU 453
+- [[ddu-496]] — Circular DDU 496
+- [[ddu-547]] — Circular DDU 547
+- [[ddu-esp-01-15]] — Circular DDU-Específica N° 01/2015
+- [[ddu-esp-04-09]] — Circular DDU-Específica N° 04/2009
+- [[ddu-esp-07-09]] — Circular DDU-Específica N° 07/2009
+- [[ddu-esp-11-09]] — Circular DDU-Específica N° 11/2009
+- [[ddu-esp-14-07]] — Circular DDU-Específica N° 14/2007
+- [[ddu-esp-20-08]] — Circular DDU-Específica N° 20/2008
+- [[ddu-esp-89-07]] — Circular DDU-Específica N° 89/2007
 
 ### Es fundamento de
 - [[tramite-fusion-predial]] — Cómo unir dos o más predios en uno ante la DOM: solicitud con declaración de dominio y plano firmado por propietario y arquitecto; la DOM aprueba sin más trámite (15 días hábiles según art. 118 LGUC); da 30 % más de constructibilidad y, desde 2.500 m², acceso a conjunto armónico (cuyas obras de vía y espacio público se tramitan con permiso de urbanización del art. 3.1.6); incluye la subdivisión y fusión simultánea. GENERADO, no es texto oficial.

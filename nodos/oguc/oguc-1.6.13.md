@@ -30,6 +30,9 @@ d) Una nómina que contenga la individualización del arquitecto que realizó el
 <!-- generado:inicio -->
 ## Referenciado por
 
+### Interpretado por
+- [[ddu-542]] — Circular DDU 542
+
 ### Es fundamento de
 - [[doc-acreditacion-mitigaciones-aportes]] — Documentación que acredita (o garantiza con boleta o póliza) la ejecución de las mitigaciones del IMIV, las condiciones del Estudio de Impacto Urbano y el pago o ejecución de los aportes al espacio público o cesiones de la Ley 20.958; requisito de la recepción definitiva y de la DJ de término. GENERADO, no es texto oficial.
 - [[doc-certificado-registro-proyectos-inmobiliarios]] — Certificado que acredita el registro del proyecto (y su modificación) en el Registro de Proyectos Inmobiliarios de la Ley 18.168, con el informe del proyectista de telecomunicaciones y las mediciones del instalador; se exige en la recepción cuando corresponde. GENERADO, no es texto oficial.

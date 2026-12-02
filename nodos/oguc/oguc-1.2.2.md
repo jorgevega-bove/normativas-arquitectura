@@ -30,6 +30,12 @@ No corresponderá al Director de Obras Municipales ni al Revisor Independiente n
 ## Referenciado por
 
 ### Citado por
+- [[ddu-171]] — Circular DDU 171
+- [[ddu-271]] — Circular DDU 271
+- [[ddu-355]] — Circular DDU 355
+- [[ddu-365]] — Circular DDU 365
+- [[ddu-385]] — Circular DDU 385
+- [[ddu-465]] — Circular DDU 465
 - [[oguc-1.4.8]] — Las normas urbanísticas sobre superficie, deslindes, pendientes y niveles se aplican con el plano topográfico firmado, si se acompaña. Las fracciones desde 0,5 en coeficientes y parámetros se aproximan al entero superior.
 - [[oguc-1.6.2]] — Define la declaración jurada suscrita por propietario, arquitecto y profesionales (tipos: inicio y término de obras, obras auxiliares), los documentos que la acompañan y su aplicación fuera del límite urbano (art. 55 LGUC).
 - [[oguc-3.1.4]] — Antecedentes para aprobar anteproyectos de loteo ante la DOM: solicitud con declaración jurada, avalúo, CIP, planos (1:1.000; lotes, vías, cesiones, accesibilidad), cuadro de superficies y autorización municipal de cesiones voluntarias.
@@ -37,7 +43,7 @@ No corresponderá al Director de Obras Municipales ni al Revisor Independiente n
 - [[oguc-5.1.8]] — Anteproyectos y proyectos se firman según el art. 1.2.2; cada profesional responde por lo que suscribe. El constructor debe mantener el Libro de Obras y el control de calidad y presentarlos en la recepción.
 
 ### Interpretado por
-- [[ddu-esp-88-07]] — Señala aplicación artículos 1.2.2. y 3.1.3. OGUC, para el caso de aprobar anteproyecto en predio que requiere ser fusionado y subdividido
+- [[ddu-esp-88-07]] — Circular DDU-Específica N° 88/2007
 
 ### Es fundamento de
 - [[actor-arquitecto-proyectista]] — Arquitecto autor del proyecto: firma la solicitud y los planos, responde por superficies y niveles declarados, y en una sola vivienda puede informar bajo declaración jurada o actuar como revisor. GENERADO, no es texto oficial.

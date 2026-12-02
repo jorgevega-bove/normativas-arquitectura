@@ -99,3 +99,10 @@ Art. 1.4.9.; 1.4.10 OGUC plazos de cumplimiento de observaciones.
 - (No oficial) El nombre del firmante (Luis Eduardo Bresciani Lecannelier) queda parcialmente tapado por el timbre; se marca [ilegible] la parte oculta.
 - (No oficial) Erratas del original conservadas: "Sra. Ministro" y "Sres. Contraloría Interna MINVU" en la distribución.
 - (No oficial) Se omiten las iniciales de visación (OFJ/MEB/CRR).
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Mencionado en
+- [[tema-plazos-silencio-administrativo]] — Plazos de la DOM (25 días hábiles, art. 118 LGUC), silencio negativo, acta de observaciones, vigencias, reclamo ante la SEREMI y cómputo de días. GENERADO, no es texto oficial.
+<!-- generado:fin -->

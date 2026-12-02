@@ -29,10 +29,18 @@ Lo mismo podrá ordenarse tratándose de obras de infraestructura de transporte,
 <!-- generado:inicio -->
 ## Referenciado por
 
+### Citado por
+- [[ddu-182]] — Circular DDU 182
+- [[ddu-363]] — Circular DDU 363
+- [[ddu-417]] — Circular DDU 417
+- [[ddu-455]] — Circular DDU 455
+- [[ddu-536]] — Circular DDU 536
+- [[ddu-542]] — Circular DDU 542
+
 ### Interpretado por
-- [[ddu-335]] — Aplicación de las disposiciones que introdujo en los artículos 55°, 116 y 146 de la Ley General de Urbanismo y Construcciones, la Ley N°20.943.-
-- [[ddu-363]] — Aplicación de las disposiciones que introdujo en los artículos 55°, 116 y 146 de la Ley General de Urbanismo y Construcciones, la Ley N°20.943, en relación a complejos deportivos con actividades educativas
-- [[ddu-esp-19-07]] — Aplicación artículo 146° de la LGUC.
+- [[ddu-335]] — Circular DDU 335
+- [[ddu-511]] — Circular DDU 511
+- [[ddu-esp-19-07]] — Circular DDU-Específica N° 19/2007
 
 ### Mencionado en
 - [[lguc-titulo-3-cap-2-parrafo-6]] — Paralización de obras: artículos 146 y 147.

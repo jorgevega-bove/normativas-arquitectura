@@ -24,6 +24,12 @@ Asimismo, los proyectos de edificación que se presenten con posterioridad a la 
 <!-- generado:inicio -->
 ## Referenciado por
 
+### Citado por
+- [[ddu-449]] — Circular DDU 449
+
+### Interpretado por
+- [[ddu-447]] — Circular DDU 447
+
 ### Mencionado en
 - [[oguc-titulo-2-cap-2]] — Normas de urbanización, estándares de obras fuera del terreno propio, cesiones y aportes al espacio público (incluido su cumplimiento alternativo y pago en dinero) (arts. 2.2.1 a 2.2.10).
 - [[tema-aportes-espacio-publico-imiv]] — Aporte al espacio público por densificación (densidad × 11 / 2.000, tope 44%, pago antes de la recepción), IMIV y planes de inversiones (Ley 20.958). GENERADO, no es texto oficial.

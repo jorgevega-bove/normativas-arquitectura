@@ -98,3 +98,10 @@ JAV/UGG
 - El primer dígito de la referencia "706 (101-4)" y la "JA" de "JAV/UGG" quedan cruzados por las iniciales manuscritas; se leen como 7 y JA.
 - Nombre del firmante parcialmente cubierto por el timbre ("PABLO CONTRUCCI LIRA").
 - Número de DDU-Específica "03", de circular "0293" y la fecha "25 JUN. 2015" manuscritos/timbrados en el original.
+
+<!-- generado:inicio -->
+## Referenciado por
+
+### Mencionado en
+- [[tema-constructibilidad-ocupacion-densidad]] — Entrada para coeficientes de constructibilidad y ocupación de suelo, densidad (hab/ha, 2,8 y 1,4 hab/vivienda), cómo se calcula la superficie edificada (100%/50%, subterráneos) y predios en dos zonas. GENERADO.
+<!-- generado:fin -->

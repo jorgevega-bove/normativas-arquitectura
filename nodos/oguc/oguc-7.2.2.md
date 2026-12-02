@@ -66,9 +66,13 @@ Permisos para nuevas construcciones que formen parte de un plan de reconstrucci�
 
 ### Citado por
 - [[ddu-532]] — Circular DDU 532
+- [[ddu-547]] — Circular DDU 547
 - [[oguc-7.3.1]] — Las normas de los arts. 5.2.1 a 5.2.4 sobre construcción se aplican a obras ejecutadas conforme a los arts. 7.2.2 y 7.2.3 y a las del Capítulo 6 del Título 1.
 - [[oguc-7.3.3]] — Recepción definitiva, total o parcial, de obras de reconstrucción o regularización en zonas de catástrofe (7.2.2 y 7.2.3): se pide a la DOM o Seremi con certificados de instalaciones e informe del arquitecto; debe haber una recepción total.
 - [[oguc-7.4.1]] — La Seremi Minvu puede otorgar permisos y recepciones de zona de catástrofe si la DOM no responde en plazo, hace observaciones improcedentes o la obra está a más de 30 km de la DOM; pide informe a la DOM, que responde en 5 días hábiles.
+
+### Interpretado por
+- [[ddu-534]] — Circular DDU 534
 
 ### Mencionado en
 - [[oguc-titulo-7-cap-2]] — Normas especiales y procedimientos simplificados para permisos de obras en zonas de catástrofe: disposiciones comunes, regularización de construcciones existentes, reparaciones y modificaciones (arts. 7.2.1 a 7.2.5).

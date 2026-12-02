@@ -57,14 +57,25 @@ Autoconsumo, o aquel que lo reemplace. Sin perjuicio de lo dispuesto en el artí
 ## Referenciado por
 
 ### Citado por
+- [[ddu-324]] — Circular DDU 324
+- [[ddu-376]] — Circular DDU 376
+- [[ddu-448]] — Circular DDU 448
+- [[ddu-481]] — Circular DDU 481
+- [[ddu-505]] — Circular DDU 505
+- [[ddu-esp-54-07]] — Circular DDU-Específica N° 54/2007
 - [[oguc-4.5.3]] — La DOM solo tramita permisos de locales escolares si el plan regulador permite equipamiento educacional (jardines infantiles siempre admitidos). Hogares estudiantiles como vivienda. No se usan sin recepción definitiva.
 
 ### Interpretado por
-- [[ddu-359]] — Artículos 2.1.24. 2.1.27. y 2.1.33. de la Ordenanza General de Urbanismo y Construcciones (OGUC).
-- [[ddu-432]] — Artículos 2.1.24. 2.1.27. y 2.1.33. de la Ordenanza General de Urbanismo y Construcciones (OGUC).
-- [[ddu-434]] — Artículos 2.1.24., 2.1.27. y 2.1.33. de la Ordenanza General de Urbanismo y Construcciones (OGUC)
-- [[ddu-esp-30-10]] — Ámbito de aplicación de lo dispuesto en el artículo 2.1.24. de la OGUC, en relación al emplazamiento de los destinos de sala cuna y jardines infantiles en las zonas de uso residencial y/o en las zonas que permita…
-- [[ddu-esp-76-07]] — Aplicación artículo 2.1.24. de la OGUC
+- [[ddu-205]] — Circular DDU 205
+- [[ddu-272]] — Circular DDU 272
+- [[ddu-359]] — Circular DDU 359
+- [[ddu-432]] — Circular DDU 432
+- [[ddu-434]] — Circular DDU 434
+- [[ddu-468]] — Circular DDU 468
+- [[ddu-474]] — Circular DDU 474
+- [[ddu-485]] — Circular DDU 485
+- [[ddu-esp-30-10]] — Circular DDU-Específica N° 30/2010
+- [[ddu-esp-76-07]] — Circular DDU-Específica N° 76/2007
 
 ### Mencionado en
 - [[oguc-titulo-2-cap-1]] — Planificación urbana y sus instrumentos: planes intercomunales, comunales y seccionales, límite urbano, imagen objetivo, participación, clases de equipamiento, usos de suelo y normas urbanísticas (arts. 2.1.1 a 2.1.43).

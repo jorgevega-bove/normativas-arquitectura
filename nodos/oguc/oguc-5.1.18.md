@@ -26,16 +26,23 @@ En el mismo período señalado en el inciso anterior, el propietario podrá modi
 ## Referenciado por
 
 ### Citado por
+- [[ddu-165]] — Circular DDU 165
+- [[ddu-306]] — Circular DDU 306
+- [[ddu-514]] — Circular DDU 514
+- [[ddu-542]] — Circular DDU 542
+- [[ddu-esp-12-09]] — Circular DDU-Específica N° 12/2009
 - [[ddu-esp-95-07]] — Circular DDU-Específica N° 95/2007
 - [[oguc-1.6.8]] — Modificaciones durante la obra se tramitan con el mismo procedimiento (art. 5.1.17) antes del término; derechos sobre presupuesto o tabla de costos del Minvu. Variaciones menores pueden informarse con la declaración de término.
 - [[oguc-anexo-ds-68-2026]] — Permisos de edificación sin recepción definitiva pueden acogerse al D.S. 68/2026 mediante modificación de proyecto con aumento de hasta 20% de superficie, sin nuevos destinos, dentro de 2 años.
 
 ### Interpretado por
-- [[ddu-291]] — Aplicación del artículo 5.1.18. de la OGUC, cuando un proyecto tiene la calidad de conjunto armónico.
-- [[ddu-328]] — Aplicación inciso segundo artículo 5.1.18. de la OGUC.
+- [[ddu-291]] — Circular DDU 291
+- [[ddu-328]] — Circular DDU 328
+- [[ddu-427]] — Circular DDU 427
 - [[ddu-531]] — Circular DDU 531
-- [[ddu-esp-17-07]] — Aplicación artículo 5.1.18. de la OGUC
-- [[ddu-esp-21-07]] — Aplicación artículos 5.1.17. y 5.1.18. de la OGUC.
+- [[ddu-esp-17-07]] — Circular DDU-Específica N° 17/2007
+- [[ddu-esp-21-07]] — Circular DDU-Específica N° 21/2007
+- [[ddu-esp-21-10]] — Circular DDU-Específica N° 21/2010
 
 ### Es fundamento de
 - [[form-1-3.1]] — Formulario con que propietario y arquitecto piden a la DOM modificar un permiso de obra menor de ampliación hasta 100 m² (art. 5.1.4 N° 1 A OGUC) antes de la recepción; antecedentes del art. 5.1.17, cuadros permiso otorgado vs. modificado y aporte Ley 20.958. GENERADO, no es texto oficial.
